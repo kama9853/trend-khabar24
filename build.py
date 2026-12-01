@@ -2,19 +2,31 @@ import json
 import pathlib
 import html
 import datetime
-from urllib.parse import urlsplit
+import re
+
+from urllib.parse import urlsplit, quote
 from xml.sax.saxutils import escape
 
-P = pathlib.Path(__file__).parent
+# =====================================
+# CONFIGURATION
+# =====================================
+
+P = pathlib.Path(__file__).resolve().parent
+
 C = json.loads(
-    (P / "config.json").read_text(encoding="utf-8")
+    (P / "config.json").read_text(
+        encoding="utf-8"
+    )
 )
 
 O = P / "public"
-O.mkdir(exist_ok=True)
+O.mkdir(parents=True, exist_ok=True)
 
 NAME = C.get("name", "Trend Khabar 24")
-BASE = C.get("site_url", "").rstrip("/")
+
+BASE = str(
+    C.get("site_url", "")
+).rstrip("/")
 
 if not BASE:
     BASE = "https://kama9853.github.io/trend-khabar24"
@@ -23,35 +35,211 @@ E = lambda s: html.escape(str(s), quote=True)
 
 A = []
 
+# =====================================
+# LOAD ARTICLES
+# =====================================
+
 for file in (P / "content").glob("*.json"):
     try:
         a = json.loads(
             file.read_text(encoding="utf-8")
         )
 
-        if a.get("published") is True:
+        slug = str(a.get("slug", ""))
+
+        if (
+            a.get("published") is True
+            and re.fullmatch(r"[a-zA-Z0-9_-]+", slug)
+        ):
             A.append(a)
 
-    except Exception as e:
-        print("Skipped:", file.name, str(e))
+    except Exception as error:
+        print("Skipped:", file.name, str(error))
 
 A.sort(
-    key=lambda a: a.get("date", ""),
+    key=lambda a: str(a.get("date", "")),
     reverse=True
 )
 
+# =====================================
+# HELPER FUNCTIONS
+# =====================================
 
 def write(path, content):
+
     target = O / path
+
     target.parent.mkdir(
         parents=True,
         exist_ok=True
     )
+
     target.write_text(
         content,
         encoding="utf-8"
     )
 
+
+def safe_url(url):
+
+    try:
+        parsed = urlsplit(str(url))
+
+        return (
+            parsed.scheme in ("https", "http")
+            and bool(parsed.netloc)
+        )
+
+    except ValueError:
+        return False
+
+
+def image_path(a):
+
+    if not isinstance(a, dict):
+        return ""
+
+    image = a.get("image", {})
+
+    if not isinstance(image, dict):
+        return ""
+
+    path = str(image.get("path", ""))
+
+    if not path.startswith("images/"):
+        return ""
+
+    target = (O / path).resolve()
+
+    if not target.is_relative_to(O.resolve()):
+        return ""
+
+    if not target.is_file():
+        return ""
+
+    if target.suffix.lower() not in (
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".webp",
+        ".svg"
+    ):
+        return ""
+
+    return quote(path, safe="/")
+
+
+def real_image(a):
+
+    if not isinstance(a, dict):
+        return ""
+
+    image = a.get("image", {})
+
+    if not isinstance(image, dict):
+        return ""
+
+    if image.get("fallback"):
+        return ""
+
+    return image_path(a)
+
+
+def image_html(a, article=False):
+
+    path = image_path(a)
+
+    if not path:
+        return """
+<div class="cover">
+TREND&nbsp;<b>KHABAR 24</b>
+</div>
+"""
+
+    image = a.get("image", {})
+
+    alt = E(
+        image.get("alt")
+        or a.get("title", "")
+    )
+
+    loading = "eager" if article else "lazy"
+
+    priority = (
+        'fetchpriority="high"'
+        if article else ""
+    )
+
+    return f"""
+<img
+class="news-image"
+src="{E(path)}"
+alt="{alt}"
+loading="{loading}"
+{priority}
+decoding="async">
+"""
+
+
+def image_credit(a):
+
+    if not real_image(a):
+        return ""
+
+    image = a.get("image", {})
+
+    author = E(
+        image.get("author") or ""
+    )
+
+    license_name = E(
+        image.get("license") or ""
+    )
+
+    source = image.get("source", "")
+
+    license_url = image.get(
+        "license_url", ""
+    )
+
+    parts = ["संदर्भ चित्र"]
+
+    if author:
+        parts.append(author)
+
+    if license_name:
+
+        if safe_url(license_url):
+
+            parts.append(
+                f'<a href="{E(license_url)}" '
+                'target="_blank" '
+                'rel="noopener noreferrer">'
+                f'{license_name}</a>'
+            )
+
+        else:
+            parts.append(license_name)
+
+    if safe_url(source):
+
+        parts.append(
+            f'<a href="{E(source)}" '
+            'target="_blank" '
+            'rel="noopener noreferrer">'
+            'मूल फोटो</a>'
+        )
+
+    return (
+        '<div class="image-credit">'
+        + " | ".join(parts)
+        + "</div>"
+    )
+
+
+# =====================================
+# WEBSITE DESIGN
+# =====================================
 
 CSS = """
 * {
@@ -166,7 +354,8 @@ main {
 }
 
 .cover {
-    min-height: 160px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     background: linear-gradient(
         135deg, #101c32, #304d78
     );
@@ -182,6 +371,27 @@ main {
 
 .cover b {
     color: #ff6659;
+}
+
+.news-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #101c32;
+}
+
+.image-credit {
+    padding: 7px 12px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.image-credit a {
+    color: #174e90;
+    text-decoration: underline;
 }
 
 .card-body {
@@ -254,6 +464,19 @@ article img {
     border-radius: 10px;
 }
 
+article .news-image {
+    margin-top: 18px;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    background: transparent;
+}
+
+article .cover {
+    margin-top: 18px;
+    border-radius: 10px;
+}
+
 .notice {
     background: #edf4ff;
     border-left: 4px solid #285ca8;
@@ -276,6 +499,7 @@ footer a {
 }
 
 @media(max-width: 600px) {
+
     nav {
         justify-content: flex-start;
     }
@@ -291,11 +515,18 @@ footer a {
     main {
         padding: 18px 12px;
     }
+
+    .card h2 {
+        font-size: 20px;
+    }
 }
 """
 
 write("style.css", CSS)
 
+# =====================================
+# HTML TEMPLATE AND SEO
+# =====================================
 
 def page(
     title,
@@ -306,17 +537,48 @@ def page(
 ):
 
     canonical = BASE + path
+
     schema = ""
+    og_image = ""
+    twitter_image = ""
+
+    photo = real_image(article)
+
+    if photo:
+
+        photo_url = BASE + "/" + photo
+
+        og_image = (
+            f'<meta property="og:image" '
+            f'content="{E(photo_url)}">'
+        )
+
+        twitter_image = (
+            f'<meta name="twitter:image" '
+            f'content="{E(photo_url)}">'
+        )
+
+    else:
+        photo_url = ""
+
+    twitter_card = (
+        "summary_large_image"
+        if photo_url else "summary"
+    )
 
     if article:
+
         data = {
             "@context": "https://schema.org",
-            "@type": "Article",
+            "@type": "NewsArticle",
             "headline": title,
             "description": desc,
             "datePublished": article.get("date", ""),
             "mainEntityOfPage": canonical,
             "inLanguage": "hi",
+            "articleSection": article.get(
+                "category", "खबरें"
+            ),
             "author": {
                 "@type": "Organization",
                 "name": NAME,
@@ -327,6 +589,12 @@ def page(
                 "name": NAME
             }
         }
+
+        if article.get("updated"):
+            data["dateModified"] = article["updated"]
+
+        if photo_url:
+            data["image"] = [photo_url]
 
         raw = json.dumps(
             data,
@@ -346,34 +614,70 @@ def page(
 
     year = datetime.date.today().year
 
+    og_type = "article" if article else "website"
+
     return f"""<!DOCTYPE html>
 <html lang="hi">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport"
 content="width=device-width, initial-scale=1">
 
 <title>{E(title)} | {E(NAME)}</title>
 
-<meta name="description" content="{E(desc)}">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#101c32">
+<meta name="description"
+content="{E(desc)}">
 
-<link rel="canonical" href="{E(canonical)}">
-<link rel="stylesheet" href="style.css">
+<meta name="robots"
+content="index, follow, max-image-preview:large">
+
+<meta name="theme-color"
+content="#101c32">
+
+<link rel="canonical"
+href="{E(canonical)}">
+
+<link rel="stylesheet"
+href="style.css">
 
 <link rel="alternate"
 type="application/rss+xml"
 title="{E(NAME)}"
 href="rss.xml">
 
-<meta property="og:title" content="{E(title)}">
-<meta property="og:description" content="{E(desc)}">
-<meta property="og:url" content="{E(canonical)}">
-<meta property="og:site_name" content="{E(NAME)}">
-<meta property="og:locale" content="hi_IN">
+<meta property="og:title"
+content="{E(title)}">
+
+<meta property="og:description"
+content="{E(desc)}">
+
+<meta property="og:url"
+content="{E(canonical)}">
+
+<meta property="og:site_name"
+content="{E(NAME)}">
+
+<meta property="og:locale"
+content="hi_IN">
+
 <meta property="og:type"
-content="{'article' if article else 'website'}">
+content="{og_type}">
+
+{og_image}
+
+<meta name="twitter:card"
+content="{twitter_card}">
+
+<meta name="twitter:title"
+content="{E(title)}">
+
+<meta name="twitter:description"
+content="{E(desc)}">
+
+{twitter_image}
 
 {schema}
 
@@ -382,40 +686,61 @@ content="{'article' if article else 'website'}">
 <body>
 
 <header>
+
 <a class="logo" href="./">
 TREND <b>KHABAR 24</b>
 </a>
+
 <small>भारत की ट्रेंडिंग खबरें</small>
+
 </header>
 
 <nav>
+
 <a href="./">होम</a>
+
 <a href="categories.html">कैटेगरी</a>
+
 <a href="about.html">हमारे बारे में</a>
+
 <a href="editorial.html">संपादकीय नीति</a>
+
 <a href="contact.html">संपर्क</a>
+
 </nav>
 
 <div class="breaking">
+
 <strong>ताजा खबर</strong>
+
 <span>{E(latest)}</span>
+
 </div>
 
 <main>
+
 {body}
+
 </main>
 
 <footer>
 
 <strong>TREND KHABAR 24</strong>
 
-<p>भारत की ट्रेंडिंग खबरें और उपयोगी जानकारी</p>
+<p>
+भारत की ट्रेंडिंग खबरें और उपयोगी जानकारी
+</p>
 
 <a href="about.html">हमारे बारे में</a>
+
 <a href="privacy.html">गोपनीयता</a>
+
 <a href="editorial.html">संपादकीय नीति</a>
+
 <a href="contact.html">संपर्क</a>
+
 <a href="terms.html">शर्तें</a>
+
 <a href="rss.xml">RSS</a>
 
 <p>© {year} {E(NAME)}</p>
@@ -423,76 +748,91 @@ TREND <b>KHABAR 24</b>
 </footer>
 
 </body>
+
 </html>
 """
 
 
-def safe_url(url):
-    try:
-        parsed = urlsplit(str(url))
-        return (
-            parsed.scheme in ("https", "http")
-            and bool(parsed.netloc)
-        )
-    except ValueError:
-        return False
-
+# =====================================
+# ARTICLE CARDS
+# =====================================
 
 def card(a):
 
     slug = E(a["slug"])
+
     title = E(a.get("title", ""))
+
     desc = E(a.get("description", ""))
-    category = E(a.get("category", "खबरें"))
+
+    category = E(
+        a.get("category", "खबरें")
+    )
+
     date = E(a.get("date", ""))
 
     return f"""
 <div class="card">
 
 <a href="{slug}.html">
-<div class="cover">
-TREND&nbsp;<b>KHABAR 24</b>
-</div>
+
+{image_html(a)}
+
 </a>
+
+{image_credit(a)}
 
 <div class="card-body">
 
 <span class="tag">{category}</span>
 
 <h2>
+
 <a href="{slug}.html">{title}</a>
+
 </h2>
 
 <p>{desc}</p>
 
 <div class="date">{date}</div>
 
-<a class="read-more" href="{slug}.html">
+<a class="read-more"
+href="{slug}.html">
+
 पूरी खबर पढ़ें →
+
 </a>
 
 </div>
+
 </div>
 """
 
 
+# =====================================
+# GENERATE ARTICLE PAGES
+# =====================================
+
 cards = []
+
 categories = {}
+
 paths = ["/"]
+
+real_count = 0
+
+fallback_count = 0
 
 for a in A:
 
-    slug = str(a.get("slug", ""))
-
-    if not slug or not all(
-        c.isalnum() or c in "-_"
-        for c in slug
-    ):
-        continue
+    slug = str(a["slug"])
 
     title = a.get("title", "")
+
     desc = a.get("description", "")
+
     category = a.get("category", "खबरें")
+
     date = a.get("date", "")
 
     path = "/" + slug + ".html"
@@ -506,9 +846,13 @@ for a in A:
 
     for s in a.get("sources", []):
 
+        if not isinstance(s, dict):
+            continue
+
         url = s.get("url", "")
 
         if safe_url(url):
+
             sources += (
                 '<p><a target="_blank" '
                 'rel="noopener noreferrer" '
@@ -518,7 +862,28 @@ for a in A:
             )
 
     if not sources:
-        sources = "<p>स्रोत उपलब्ध नहीं हैं।</p>"
+
+        sources = (
+            "<p>स्रोत उपलब्ध नहीं हैं।</p>"
+        )
+
+    related = [
+        item for item in A
+        if item["slug"] != slug
+        and item.get("category") == category
+    ][:3]
+
+    related_html = ""
+
+    if related:
+
+        related_html = (
+            '<h2 class="section-title">'
+            'संबंधित खबरें</h2>'
+            '<div class="grid">'
+            + "".join(card(item) for item in related)
+            + "</div>"
+        )
 
     body = f"""
 <article>
@@ -528,12 +893,20 @@ for a in A:
 <h1>{E(title)}</h1>
 
 <div class="date">
+
 प्रकाशित: {E(date)}
+
 </div>
 
+{image_html(a, article=True)}
+
+{image_credit(a)}
+
 <div class="notice">
+
 यह AI-सहायता प्राप्त लेख है।
 महत्वपूर्ण जानकारी के लिए मूल स्रोत देखें।
+
 </div>
 
 {paragraphs}
@@ -542,24 +915,54 @@ for a in A:
 
 {sources}
 
-<p><a href="./">← सभी खबरें देखें</a></p>
+<p>
+
+<a href="./">← सभी खबरें देखें</a>
+
+</p>
 
 </article>
+
+{related_html}
 """
 
     write(
         slug + ".html",
-        page(title, body, desc, path, a)
+        page(
+            title,
+            body,
+            desc,
+            path,
+            a
+        )
     )
 
     paths.append(path)
 
-    cards.append(card(a))
+    article_card = card(a)
+
+    cards.append(article_card)
 
     categories.setdefault(
         category, []
-    ).append(card(a))
+    ).append(article_card)
 
+    if real_image(a):
+
+        real_count += 1
+
+        print("Real image:", slug)
+
+    else:
+
+        fallback_count += 1
+
+        print("Fallback image:", slug)
+
+
+# =====================================
+# HOMEPAGE
+# =====================================
 
 home = (
     '<h1 class="section-title">'
@@ -582,7 +985,14 @@ write(
 )
 
 
-category_body = '<h1>खबरों की कैटेगरी</h1>'
+# =====================================
+# CATEGORY PAGE
+# =====================================
+
+category_body = (
+    '<h1 class="section-title">'
+    'खबरों की कैटेगरी</h1>'
+)
 
 for category, items in categories.items():
 
@@ -607,7 +1017,12 @@ write(
 paths.append("/categories.html")
 
 
+# =====================================
+# IMPORTANT WEBSITE PAGES
+# =====================================
+
 pages = {
+
     "about": (
         "हमारे बारे में",
         "Trend Khabar 24 भारत के ट्रेंडिंग "
@@ -663,6 +1078,10 @@ for key, (title, body) in pages.items():
     paths.append(path)
 
 
+# =====================================
+# ROBOTS.TXT
+# =====================================
+
 write(
     "robots.txt",
     "User-agent: *\n"
@@ -671,13 +1090,17 @@ write(
 )
 
 
+# =====================================
+# XML SITEMAP
+# =====================================
+
 sitemap = (
     '<?xml version="1.0" encoding="UTF-8"?>'
     '<urlset xmlns="http://www.sitemaps.org/'
     'schemas/sitemap/0.9">'
 )
 
-for path in paths:
+for path in dict.fromkeys(paths):
 
     sitemap += (
         "<url><loc>"
@@ -690,9 +1113,15 @@ sitemap += "</urlset>"
 write("sitemap.xml", sitemap)
 
 
+# =====================================
+# RSS FEED
+# =====================================
+
 rss = (
     '<?xml version="1.0" encoding="UTF-8"?>'
-    '<rss version="2.0"><channel>'
+    '<rss version="2.0" '
+    'xmlns:media="http://search.yahoo.com/mrss/">'
+    '<channel>'
     "<title>" + escape(NAME) + "</title>"
     "<link>" + escape(BASE + "/") + "</link>"
     "<description>Hindi Trending News</description>"
@@ -701,7 +1130,12 @@ rss = (
 
 for a in A[:50]:
 
-    url = BASE + "/" + str(a["slug"]) + ".html"
+    url = (
+        BASE
+        + "/"
+        + str(a["slug"])
+        + ".html"
+    )
 
     rss += (
         "<item>"
@@ -717,15 +1151,51 @@ for a in A[:50]:
         "<description>"
         + escape(str(a.get("description", "")))
         + "</description>"
-        "</item>"
     )
+
+    photo = real_image(a)
+
+    if photo:
+
+        photo_url = BASE + "/" + photo
+
+        rss += (
+            f'<media:thumbnail '
+            f'url="{E(photo_url)}"/>'
+        )
+
+    rss += "</item>"
 
 rss += "</channel></rss>"
 
 write("rss.xml", rss)
 
+
+# =====================================
+# GITHUB PAGES
+# =====================================
+
 write(".nojekyll", "")
 
+
+# =====================================
+# BUILD REPORT
+# =====================================
+
+print("=" * 50)
+
+print("WEBSITE BUILD REPORT")
+
 print("Website build successful")
+
 print("Published articles:", len(cards))
+
+print("Real images:", real_count)
+
+print("Fallback images:", fallback_count)
+
+print("Categories:", len(categories))
+
 print("Website URL:", BASE)
+
+print("=" * 50)
