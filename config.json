@@ -1,7 +1,7 @@
 {
   "name": "Trend Khabar 24",
   "site_url": "",
-  "daily_limit": 10,
+  "daily_limit": 999999,
   "auto_publish": true,
   "model": "gemini-3.1-flash-lite",
   "contact": ""
