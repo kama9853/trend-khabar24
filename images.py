@@ -231,9 +231,11 @@ def main():
             if isinstance(image, dict):
                 old_path = image.get("path", "")
 
-                if old_path and (
-                    ROOT / "public" / old_path
-                ).is_file():
+                                if (
+                    old_path
+                    and not image.get("fallback", False)
+                    and (ROOT / "public" / old_path).is_file()
+                ):
                     continue
 
             article["image"] = create_image(article)
