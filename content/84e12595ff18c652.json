@@ -25,5 +25,14 @@
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "कप्तान",
   "date": "2026-12-02",
-  "slug": "84e12595ff18c652"
+  "slug": "84e12595ff18c652",
+  "image": {
+    "path": "images/84e12595ff18c652.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र",
+    "source": "https://commons.wikimedia.org/wiki/File:Captainarmbandfifa.jpg",
+    "author": "Dominus Merlinus",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false
+  }
 }
