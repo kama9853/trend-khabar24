@@ -2,14 +2,12 @@ name: Deploy website to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
-
+    branches: [main]
   workflow_dispatch:
-
   workflow_run:
     workflows: ["Trending articles"]
     types: [completed]
-    branches: ["main"]
+    branches: [main]
 
 permissions:
   contents: read
@@ -35,8 +33,16 @@ jobs:
         with:
           ref: main
 
-      - name: Check website
-        run: test -f public/index.html
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build website
+        run: |
+          python build.py
+          test -f public/index.html
+          test -f public/style.css
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -44,7 +50,7 @@ jobs:
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: public
 
       - name: Deploy website
         id: deployment
