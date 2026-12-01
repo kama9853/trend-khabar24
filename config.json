@@ -3,6 +3,6 @@
   "site_url": "",
   "daily_limit": 10,
   "auto_publish": true,
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "contact": ""
 }
