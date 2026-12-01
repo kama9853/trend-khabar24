@@ -21,7 +21,9 @@ def main():
         if count>=C['daily_limit']: break
         if not t['topic'] or t['topic'].casefold().strip() in seen: continue
         try: a=generate(t)
-        except Exception as e: print('Stopped:',type(e).__name__,str(e)[:200]); break
+        except Exception as e:
+    print('Stopped:', type(e).__name__, str(e)[:200])
+    raise
         import hashlib
         slug=hashlib.sha256(t['topic'].casefold().encode()).hexdigest()[:16]; a.update(topic=t['topic'],date=today,slug=slug); (D/(slug+'.json')).write_text(json.dumps(a,ensure_ascii=False,indent=2)); count+=1; seen.add(t['topic'].casefold().strip()); time.sleep(2)
 if __name__=='__main__': main()
