@@ -111,7 +111,8 @@ main {
 }
 
 .cover {
-    min-height: 160px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     background: linear-gradient(
         135deg, #101c32, #304d78
     );
@@ -127,6 +128,27 @@ main {
 
 .cover b {
     color: #ff6659;
+}
+
+.news-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #101c32;
+}
+
+.image-credit {
+    padding: 7px 12px;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.image-credit a {
+    color: #174e90;
+    text-decoration: underline;
 }
 
 .card-body {
@@ -199,6 +221,19 @@ article img {
     border-radius: 10px;
 }
 
+article .news-image {
+    margin-top: 18px;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    background: transparent;
+}
+
+article .cover {
+    margin-top: 18px;
+    border-radius: 10px;
+}
+
 .notice {
     background: #edf4ff;
     border-left: 4px solid #285ca8;
@@ -221,6 +256,7 @@ footer a {
 }
 
 @media(max-width: 600px) {
+
     nav {
         justify-content: flex-start;
     }
@@ -235,5 +271,9 @@ footer a {
 
     main {
         padding: 18px 12px;
+    }
+
+    .card h2 {
+        font-size: 20px;
     }
 }
