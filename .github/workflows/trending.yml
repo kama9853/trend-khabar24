@@ -29,7 +29,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python run.py
-
+      - name: Generate article images
+        run: python images.py
       - name: Build website
         run: python build.py
 
