@@ -119,9 +119,6 @@ Topic and news leads:
                     {"text": prompt}
                 ]
             }
-        ],
-        "tools": [
-            {"google_search": {}}
         ]
     }
 
