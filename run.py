@@ -112,15 +112,18 @@ If evidence is insufficient, set verified to false.
 Topic and news leads:
 """ + json.dumps(t, ensure_ascii=False)
 
-    body = {
+        body = {
         "contents": [
             {
                 "parts": [
                     {"text": prompt}
                 ]
             }
+        ],
+        "tools": [
+            {"google_search": {}}
         ]
-    }
+        }
 
     model = C["model"]
 
