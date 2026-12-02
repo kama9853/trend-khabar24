@@ -32,12 +32,13 @@
   "date": "2026-12-02",
   "slug": "0374cad1b8a40fb9",
   "image": {
-    "path": "images/0374cad1b8a40fb9.svg",
-    "alt": "Trend Khabar 24 - खेल",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
-    "license_url": "",
-    "fallback": true
+    "path": "images/0374cad1b8a40fb9.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: St John's College Chapel, Cambridge, UK - Diliff.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:St_John%27s_College_Chapel,_Cambridge,_UK_-_Diliff.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false
   }
 }

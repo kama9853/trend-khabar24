@@ -27,12 +27,13 @@
   "date": "2026-12-02",
   "slug": "d965792f3d280d54",
   "image": {
-    "path": "images/d965792f3d280d54.svg",
-    "alt": "Trend Khabar 24 - खेल",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
-    "license_url": "",
-    "fallback": true
+    "path": "images/d965792f3d280d54.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: 20220917 St. Ursula Munich 10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20220917_St._Ursula_Munich_10.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "fallback": false,
+    "modified": false
   }
 }

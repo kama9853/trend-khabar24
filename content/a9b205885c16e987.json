@@ -27,12 +27,13 @@
   "date": "2026-12-02",
   "slug": "a9b205885c16e987",
   "image": {
-    "path": "images/a9b205885c16e987.svg",
-    "alt": "Trend Khabar 24 - खेल",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
+    "path": "images/a9b205885c16e987.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Australia satellite plane.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Australia_satellite_plane.jpg",
+    "author": "Reto Stöckl / NASA Goddard Space Flight Center",
+    "license": "Public domain",
     "license_url": "",
-    "fallback": true
+    "fallback": false,
+    "modified": false
   }
 }

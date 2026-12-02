@@ -32,12 +32,13 @@
   "date": "2026-12-02",
   "slug": "46ebb8ccdaac33a2",
   "image": {
-    "path": "images/46ebb8ccdaac33a2.svg",
-    "alt": "Trend Khabar 24 - खेल",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
-    "license_url": "",
-    "fallback": true
+    "path": "images/46ebb8ccdaac33a2.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Numancia, Aklan.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Numancia,_Aklan.JPG",
+    "author": "Glidesephlin",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false
   }
 }
