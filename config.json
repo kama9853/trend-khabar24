@@ -1,6 +1,6 @@
 {
   "name": "Trend Khabar 24",
-  "site_url": "https://trend-khabar24-news.manojsingh470661.workers.dev",
+  "site_url": "https://trend-khabar24.pages.dev",
   "daily_limit": 999999,
   "auto_publish": true,
   "model": "gemini-3.1-flash-lite",
