@@ -2,7 +2,7 @@
   "name": "Trend Khabar 24",
   "site_url": "https://trend-khabar24.pages.dev",
   "daily_limit": 100,
-  "auto_publish": false,
+  "auto_publish": true,
   "model": "gemini-3.1-flash-lite",
   "contact": "",
   "global_news": true,
