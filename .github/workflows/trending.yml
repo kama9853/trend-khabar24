@@ -1,9 +1,8 @@
-
 name: Trending articles
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -16,10 +15,11 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -29,8 +29,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python run.py
+
       - name: Generate article images
         run: python images.py
+
       - name: Build website
         run: python build.py
 
@@ -41,5 +43,6 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "Update trending articles"
-            git push
+            git pull --rebase origin main
+            git push origin main
           fi
