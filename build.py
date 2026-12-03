@@ -1199,3 +1199,338 @@ print("Categories:", len(categories))
 print("Website URL:", BASE)
 
 print("=" * 50)
+
+# =====================================
+# ADVANCED SEO 2.0
+# =====================================
+
+from datetime import timezone, timedelta
+from email.utils import format_datetime
+
+def seo_date(value):
+    try:
+        dt = datetime.datetime.fromisoformat(
+            str(value).replace("Z", "+00:00")
+        )
+        if dt.tzinfo is None:
+            dt = dt.replace(
+                tzinfo=timezone(timedelta(hours=5, minutes=30))
+            )
+        return dt
+    except (ValueError, TypeError):
+        return None
+
+
+# GOOGLE NEWS SITEMAP
+
+now = datetime.datetime.now(timezone.utc)
+
+news_items = []
+
+for a in A:
+    dt = seo_date(a.get("date"))
+
+    if not dt:
+        continue
+
+    if not timedelta(0) <= now - dt <= timedelta(days=2):
+        continue
+
+    url = BASE + "/" + str(a["slug"]) + ".html"
+
+    news_items.append(
+        "<url>"
+        "<loc>" + escape(url) + "</loc>"
+        "<news:news>"
+        "<news:publication>"
+        "<news:name>" + escape(NAME) + "</news:name>"
+        "<news:language>hi</news:language>"
+        "</news:publication>"
+        "<news:publication_date>"
+        + dt.isoformat() +
+        "</news:publication_date>"
+        "<news:title>"
+        + escape(str(a.get("title", ""))) +
+        "</news:title>"
+        "</news:news>"
+        "</url>"
+    )
+
+news_xml = (
+    '<?xml version="1.0" encoding="UTF-8"?>'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+    'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'
+    + "".join(news_items[:1000])
+    + "</urlset>"
+)
+
+write("news-sitemap.xml", news_xml)
+
+
+# ADVANCED XML SITEMAP
+
+article_dates = {}
+
+for a in A:
+    dt = seo_date(a.get("updated")) or seo_date(a.get("date"))
+
+    if dt:
+        article_dates["/" + str(a["slug"]) + ".html"] = dt
+
+advanced_sitemap = (
+    '<?xml version="1.0" encoding="UTF-8"?>'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+)
+
+for path in dict.fromkeys(paths):
+
+    advanced_sitemap += (
+        "<url><loc>"
+        + escape(BASE + path)
+        + "</loc>"
+    )
+
+    if path in article_dates:
+        advanced_sitemap += (
+            "<lastmod>"
+            + article_dates[path].isoformat()
+            + "</lastmod>"
+        )
+
+    advanced_sitemap += "</url>"
+
+advanced_sitemap += "</urlset>"
+
+write("sitemap.xml", advanced_sitemap)
+
+
+# ROBOTS UPDATE
+
+write(
+    "robots.txt",
+    "User-agent: *\n"
+    "Allow: /\n"
+    f"Sitemap: {BASE}/sitemap.xml\n"
+    f"Sitemap: {BASE}/news-sitemap.xml\n"
+)
+
+
+# WEBSITE FAVICON
+
+write(
+    "favicon.svg",
+    """<svg xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 100 100">
+    <rect width="100" height="100"
+    rx="18" fill="#101c32"/>
+    <text x="50" y="43" font-size="32"
+    font-weight="bold" text-anchor="middle"
+    fill="white">TK</text>
+    <text x="50" y="80" font-size="35"
+    font-weight="bold" text-anchor="middle"
+    fill="#ff5147">24</text>
+    </svg>"""
+)
+
+
+# ORGANIZATION AND WEBSITE SCHEMA
+
+organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": BASE + "/#organization",
+    "name": NAME,
+    "url": BASE + "/",
+    "logo": BASE + "/favicon.svg"
+}
+
+website = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": NAME,
+    "url": BASE + "/",
+    "inLanguage": "hi",
+    "publisher": {
+        "@id": BASE + "/#organization"
+    }
+}
+
+
+def seo_script(data):
+    return (
+        '<script type="application/ld+json">'
+        + json.dumps(
+            data,
+            ensure_ascii=False
+        ).replace("<", "\\u003c")
+        + "</script>"
+    )
+
+
+# SOCIAL SHARE AND BREADCRUMBS
+
+for a in A:
+
+    slug = str(a["slug"])
+    target = O / (slug + ".html")
+
+    if not target.exists():
+        continue
+
+    url = BASE + "/" + slug + ".html"
+    title = str(a.get("title", ""))
+
+    whatsapp = (
+        "https://wa.me/?text="
+        + quote(title + "\n" + url, safe="")
+    )
+
+    facebook = (
+        "https://www.facebook.com/sharer/sharer.php?u="
+        + quote(url, safe="")
+    )
+
+    telegram = (
+        "https://t.me/share/url?url="
+        + quote(url, safe="")
+        + "&text="
+        + quote(title, safe="")
+    )
+
+    share = f"""
+    <div class="share-box">
+    <strong>खबर शेयर करें</strong>
+    <div class="share-buttons">
+    <a class="wa" href="{E(whatsapp)}"
+    target="_blank" rel="noopener noreferrer">
+    WhatsApp</a>
+
+    <a class="fb" href="{E(facebook)}"
+    target="_blank" rel="noopener noreferrer">
+    Facebook</a>
+
+    <a class="tg" href="{E(telegram)}"
+    target="_blank" rel="noopener noreferrer">
+    Telegram</a>
+    </div>
+    </div>
+    """
+
+    breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "होम",
+                "item": BASE + "/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": title,
+                "item": url
+            }
+        ]
+    }
+
+    content = target.read_text(encoding="utf-8")
+
+    content = content.replace(
+        "</head>",
+        seo_script(breadcrumb) + "\n</head>",
+        1
+    )
+
+    content = content.replace(
+        "</article>",
+        share + "</article>",
+        1
+    )
+
+    target.write_text(content, encoding="utf-8")
+
+
+# GLOBAL SEO
+
+for path in dict.fromkeys(paths):
+
+    target = O / (
+        "index.html" if path == "/" else path.lstrip("/")
+    )
+
+    if not target.is_file():
+        continue
+
+    content = target.read_text(encoding="utf-8")
+
+    extra = (
+        '<link rel="icon" type="image/svg+xml" '
+        'href="favicon.svg">'
+        + seo_script(organization)
+    )
+
+    if path == "/":
+        extra += seo_script(website)
+
+    content = content.replace(
+        "</head>",
+        extra + "\n</head>",
+        1
+    )
+
+    target.write_text(content, encoding="utf-8")
+
+
+# SOCIAL BUTTON DESIGN
+
+extra_css = """
+.share-box {
+    margin: 25px 0;
+    padding: 18px;
+    background: #f1f4f8;
+    border-radius: 10px;
+}
+
+.share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.share-buttons a {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.share-buttons .wa {
+    background: #128c7e;
+}
+
+.share-buttons .fb {
+    background: #1877f2;
+}
+
+.share-buttons .tg {
+    background: #0088cc;
+}
+"""
+
+write("style.css", CSS + extra_css)
+
+
+print("=" * 50)
+print("ADVANCED SEO 2.0 COMPLETE")
+print("News sitemap:", BASE + "/news-sitemap.xml")
+print("Recent news:", len(news_items[:1000]))
+print("Social sharing enabled")
+print("Breadcrumb schema enabled")
+print("Organization schema enabled")
+print("Website schema enabled")
+print("Favicon enabled")
+print("=" * 50)
