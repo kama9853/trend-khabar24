@@ -41,5 +41,19 @@
   "topic": "klay thompson",
   "date": "2026-12-04",
   "slug": "af4f54232696615e",
-  "created_at": "2026-12-04T12:17:49.535531+05:30"
+  "created_at": "2026-12-04T12:17:49.535531+05:30",
+  "image": {
+    "path": "images/af4f54232696615e.jpg",
+    "alt": "Reference image: Klay Thompson Washington State.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Klay_Thompson_Washington_State.jpg",
+    "author": "https://www.flickr.com/photos/neontommy/",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Klay Thompson",
+    "file_title": "File:Klay Thompson Washington State.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }

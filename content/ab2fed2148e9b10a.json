@@ -37,12 +37,17 @@
   "slug": "ab2fed2148e9b10a",
   "created_at": "2026-12-04T09:56:22.538241+05:30",
   "image": {
-    "path": "images/ab2fed2148e9b10a.svg",
-    "alt": "Trend Khabar 24 - Esportes",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
+    "path": "images/ab2fed2148e9b10a.jpg",
+    "alt": "Reference image: Madame Sul-Te-Wan - Negro Trail Blazers of California.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Madame_Sul-Te-Wan_-_Negro_Trail_Blazers_of_California.jpg",
+    "author": "Unknown photographerUnknown photographer",
+    "license": "Public domain",
     "license_url": "",
-    "fallback": true
-  }
+    "fallback": false,
+    "modified": false,
+    "search_query": "trail blazers",
+    "file_title": "File:Madame Sul-Te-Wan - Negro Trail Blazers of California.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }

@@ -41,5 +41,15 @@
   "topic": "fgc",
   "date": "2026-12-04",
   "slug": "ad50eb21ca1137a5",
-  "created_at": "2026-12-04T19:54:00.564445+05:30"
+  "created_at": "2026-12-04T19:54:00.564445+05:30",
+  "image": {
+    "path": "images/ad50eb21ca1137a5.svg",
+    "alt": "Trend Khabar 24 - Economia",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796423009.5738618
 }

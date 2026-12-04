@@ -46,5 +46,19 @@
   "topic": "nasa",
   "date": "2026-12-04",
   "slug": "ab2ae1ac4bba8052",
-  "created_at": "2026-12-04T19:43:25.425641+05:30"
+  "created_at": "2026-12-04T19:43:25.425641+05:30",
+  "image": {
+    "path": "images/ab2ae1ac4bba8052.png",
+    "alt": "Reference image: NASA Lunar Terrain Vehicle.png",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA_Lunar_Terrain_Vehicle.png",
+    "author": "NASA",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "NASA lunar",
+    "file_title": "File:NASA Lunar Terrain Vehicle.png",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }

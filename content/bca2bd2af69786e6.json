@@ -36,5 +36,15 @@
   "topic": "熊元プロレス",
   "date": "2026-12-04",
   "slug": "bca2bd2af69786e6",
-  "created_at": "2026-12-04T17:21:51.246892+05:30"
+  "created_at": "2026-12-04T17:21:51.246892+05:30",
+  "image": {
+    "path": "images/bca2bd2af69786e6.svg",
+    "alt": "Trend Khabar 24 - エンタメ",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796423009.5738618
 }

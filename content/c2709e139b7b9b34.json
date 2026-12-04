@@ -36,5 +36,19 @@
   "topic": "south africa national cricket team vs bangladesh national cricket team match scorecard",
   "date": "2026-12-04",
   "slug": "c2709e139b7b9b34",
-  "created_at": "2026-12-04T17:14:45.413617+05:30"
+  "created_at": "2026-12-04T17:14:45.413617+05:30",
+  "image": {
+    "path": "images/c2709e139b7b9b34.png",
+    "alt": "Reference image: South Africa Election 1974.png",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Africa_Election_1974.png",
+    "author": "Icantfindanunusedusernamewhyme",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "South Africa",
+    "file_title": "File:South Africa Election 1974.png",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }

@@ -1,0 +1,40 @@
+{
+  "title": "Proposed Old Age Security Legislation Faces Legislative Setback",
+  "description": "Recent legislative efforts regarding Old Age Security pensions have stalled, sparking criticism from opposition members regarding support for Canadian seniors.",
+  "category": "Politics",
+  "image_query": "Canadian Parliament, senior citizens, government building, Ottawa",
+  "paragraphs": [
+    "Recent legislative attempts to adjust Old Age Security pensions have failed to pass, according to reports from Journal Saint-François and CFNJ. The proposed measures, which notably lacked provisions for the indexation of pensions for individuals aged 65 to 74, have been met with significant resistance.",
+    "The failure of the bill has drawn sharp criticism from opposition figures. Martin Champoux, as reported by L'Express de Drummondville, has accused the Liberal government of abandoning seniors, specifically targeting the influence of Mark Carney in his critique of the current policy direction."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Journal Saint-François - Pensions de vieillesse: le projet de loi ne passe pas",
+      "url": "https://journalsaint-francois.ca/pensions-de-vieillesse-le-projet-de-loi-ne-passe-pas/"
+    },
+    {
+      "title": "L'Express de Drummondville - «Les libéraux de Mark Carney abandonnent les aînés» – Martin Champoux",
+      "url": "https://www.journalexpress.ca/regional-et-national/les-liberaux-de-mark-carney-abandonnent-les-aines-martin-champoux/"
+    },
+    {
+      "title": "CFNJ - Pas d’indexation de la pension pour les 65-74 ans",
+      "url": "https://cfnj.net/pas-dindexation-de-la-pension-pour-les-65-74-ans/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vieillesse",
+  "date": "2026-12-05",
+  "slug": "9780881749f6ee03",
+  "created_at": "2026-12-05T03:51:56.372325+05:30"
+}

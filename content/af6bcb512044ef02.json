@@ -82,12 +82,17 @@
   "slug": "af6bcb512044ef02",
   "created_at": "2026-12-04T09:57:59.630785+05:30",
   "image": {
-    "path": "images/af6bcb512044ef02.svg",
-    "alt": "Trend Khabar 24 - Política",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
+    "path": "images/af6bcb512044ef02.png",
+    "alt": "Reference image: Tribunal de Cuentas (donativos).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Tribunal_de_Cuentas_(donativos).png",
+    "author": "Cabildo de Buenos Aires",
+    "license": "Public domain",
     "license_url": "",
-    "fallback": true
-  }
+    "fallback": false,
+    "modified": false,
+    "search_query": "tribunal cuentas",
+    "file_title": "File:Tribunal de Cuentas (donativos).png",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }

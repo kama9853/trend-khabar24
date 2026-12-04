@@ -31,5 +31,15 @@
   "topic": "al-khaleej vs al-ittihad",
   "date": "2026-12-04",
   "slug": "c1f07556fe962b7e",
-  "created_at": "2026-12-04T19:54:10.915056+05:30"
+  "created_at": "2026-12-04T19:54:10.915056+05:30",
+  "image": {
+    "path": "images/c1f07556fe962b7e.svg",
+    "alt": "Trend Khabar 24 - الرياضة",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796423009.5738618
 }

@@ -41,5 +41,15 @@
   "topic": "l.l.bean",
   "date": "2026-12-04",
   "slug": "b6dbc1c41a391aae",
-  "created_at": "2026-12-04T19:52:46.854270+05:30"
+  "created_at": "2026-12-04T19:52:46.854270+05:30",
+  "image": {
+    "path": "images/b6dbc1c41a391aae.svg",
+    "alt": "Trend Khabar 24 - Business",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796423009.5738618
 }

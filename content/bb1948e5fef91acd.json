@@ -41,5 +41,19 @@
   "topic": "ケンタッキー",
   "date": "2026-12-04",
   "slug": "bb1948e5fef91acd",
-  "created_at": "2026-12-04T17:12:31.353906+05:30"
+  "created_at": "2026-12-04T17:12:31.353906+05:30",
+  "image": {
+    "path": "images/bb1948e5fef91acd.jpg",
+    "alt": "Reference image: Henry Holiday food in ancient Egypt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_Holiday_food_in_ancient_Egypt.jpg",
+    "author": "Henry Holiday",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "holiday food",
+    "file_title": "File:Henry Holiday food in ancient Egypt.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796423009.5738618
 }
