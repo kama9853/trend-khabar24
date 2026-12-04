@@ -1,0 +1,45 @@
+{
+  "title": "Preston Advances to Australian Championship Final",
+  "description": "Preston has secured a spot in the Australian Championship final following a late victory, while other sporting events continue across the country.",
+  "category": "Sports",
+  "image_query": "Australian football match, soccer stadium, Preston football team",
+  "paragraphs": [
+    "Preston has advanced to the Australian Championship final after a late goal from Cianci secured a victory in their recent match. The team is set to compete for the title following a competitive lead-up to the final stages of the tournament.",
+    "In other sporting news, the Australian Championship semi-finals have highlighted local efforts, including the Broadmeadow Magic team. Meanwhile, the broader Australian sporting calendar remains busy with the Australian Open golf tournament and the upcoming Australian Endurance Championship finale at Sandown."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Hrvatski Vjesnik - Championship: Sydney United to tackle Preston in Friday night blockbuster in Melbourne",
+      "url": "https://vjesnik.com.au/2026/11/sydney-united-to-tackle-preston-in-friday-night-blockbuster-in-melbourne/"
+    },
+    {
+      "title": "6 News Australia - Cianci scores late winner as Preston advance to Australian Championship final - 6 News Australia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0RxNE16YVAtbXo4SThDNU95VTFEVTRVM1lqTU5YcHNod2dfUmM0UTJwanNXUVBnOXZjVFlVVllESVVoZ2pYX3NSZzRzRWhPVHdEOVJROFVJclkwaXBmMnB4TFNCNXlFWGhVUkdCVkpFTnhXVGFuNllyREJ2WFBpVEhzV3ZQMFpmM2dwTXpDUS1PVDJCUUpUU05CaXdtM3FlTVF2RFhDem1HZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aus championship",
+  "date": "2026-12-04",
+  "slug": "36e67b11833db2ed",
+  "created_at": "2026-12-04T19:58:42.073570+05:30",
+  "image": {
+    "path": "images/36e67b11833db2ed.svg",
+    "alt": "Trend Khabar 24 - Sports",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796395308.5730917
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Italian Authorities Seek Support Measures for Olive Oil Sector",
+  "description": "The Italian government and Puglia regional authorities are working on financial interventions to support the olive oil industry amid ongoing market challenges.",
+  "category": "Economy",
+  "image_query": "olive oil production, Italy olive grove, agriculture industry",
+  "paragraphs": [
+    "Italian agricultural authorities, including the Ministry and the Puglia regional government, are currently developing measures to support the olive oil supply chain. According to reports from AgroNotizie and PugliaLive, these interventions aim to address liquidity issues, manage product stocks, and enhance the overall value of the sector while awaiting regulatory approval from Brussels.",
+    "Local reports from Gazzetta H24 indicate that stakeholders have requested a 150 million euro plan to help revitalize the industry. These efforts are focused on stabilizing the market for the region's olive oil production, often referred to as 'green gold'."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AgroNotizie - Olio Evo, le misure per uscire dalla crisi in attesa del via libera di Bruxelles",
+      "url": "https://agronotizie.imagelinenetwork.com/agricoltura-economia-politica/2026/12/04/olio-evo-le-misure-per-uscire-dalla-crisi-in-attesa-del-via-libera-di-bruxelles/90032"
+    },
+    {
+      "title": "PugliaLive - Olivicoltura, Ministero e Regione Puglia al lavoro per rafforzare gli interventi a sostegno della filiera: focus su liquidità, giacenze e valorizzazione del prodotto",
+      "url": "https://www.puglialive.net/olivicoltura-ministero-e-regione-puglia-al-lavoro-per-rafforzare-gli-interventi-a-sostegno-della-filiera-focus-su-liquidita-giacenze-e-valorizzazione-del-prodotto/"
+    },
+    {
+      "title": "Gazzetta H24 - Per l’oro verde pugliese chiesto un piano da 150 milioni per rilanciare il settore",
+      "url": "https://www.gazzettah24.it/per-loro-verde-pugliese-chiesto-un-piano-da-150-milioni-per-rilanciare-il-settore/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "olio",
+  "date": "2026-12-04",
+  "slug": "68945ae581a73257",
+  "created_at": "2026-12-04T20:09:54.248818+05:30",
+  "image": {
+    "path": "images/68945ae581a73257.jpg",
+    "alt": "Reference image: FRESH OLIVE OIL OF SUPERIOR QUALITY.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FRESH_OLIVE_OIL_OF_SUPERIOR_QUALITY.jpg",
+    "author": "Amenduni",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "olive oil",
+    "file_title": "File:FRESH OLIVE OIL OF SUPERIOR QUALITY.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

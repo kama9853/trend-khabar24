@@ -38,14 +38,13 @@
   "slug": "42bdcd933ea407b1",
   "created_at": "2026-12-04T17:24:13.557249+05:30",
   "image": {
-    "path": "images/42bdcd933ea407b1.jpg",
-    "alt": "Reference image: South Africa cricket team 1888-9.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:South_Africa_cricket_team_1888-9.jpg",
-    "author": "The original uploader was Jguk at English Wikipedia.",
-    "license": "Public domain",
+    "path": "images/42bdcd933ea407b1.svg",
+    "alt": "Trend Khabar 24 - Sports",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
     "license_url": "",
-    "fallback": false,
-    "modified": false
+    "fallback": true
   },
-  "image_retry_at": 1796385710.424993
+  "image_retry_at": 0
 }

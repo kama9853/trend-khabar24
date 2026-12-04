@@ -1,0 +1,50 @@
+{
+  "title": "対円で19年ぶりのウォン高水準、韓国で日本旅行や円預金への関心高まる",
+  "description": "為替市場で円安・ウォン高が進行し、100円が810〜820ウォン台を記録。19年ぶりの低水準となる中、韓国国内では日本旅行や円預金への関心が高まっています。",
+  "category": "経済",
+  "image_query": "Japanese Yen and South Korean Won currency exchange, Seoul street scene, financial market chart",
+  "paragraphs": [
+    "為替市場において円安・ウォン高が急速に進行しており、100円が810〜820ウォン台で推移するなど、約19年ぶりの低水準を記録していることが複数の報道で明らかになった。聯合ニュースによると、韓日の実質実効為替レートの差は過去最大の28.24ポイントに達している。",
+    "この円安傾向を受け、韓国国内では日本旅行の計画や円預金、両替の需要が増加していると中央日報や毎日経済などが報じている。一方で、韓国の証券市場ではKOSPIの急落など不安定な動きも見られており、今後の為替動向については半導体輸出などの経済指標が影響するとの見方も出ている。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    5,
+    6,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "聯合ニュース - 対円で19年ぶりウォン高 韓日の実質実効為替レート差が過去最大28.24P",
+      "url": "https://jp.yna.co.kr/view/AJP20261202004700882"
+    },
+    {
+      "title": "朝鮮日報 - 100円＝810ウォン台に…19年ぶりの円安ウォン高水準 - 朝鮮日報",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSEtDcFl0NkQxUFFRZmRDT25jNVVLODhMYzAyOXJlckNlQmN0NE80VlBvclBCWEJWMnRsdHowNi1YQ0hyLTF2ZnJDM3RMdFhEN2NaSkhfT2FoTEVTaUhvNWpVazR2aFAtMmJ0b3ZCWUlCUFNOaGRwd2J0d0XSAXxBVV95cUxPRUhLQ3BZdDZEMVBRUWZkQ09uYzVVSzg4TGMwMjlyZXJDZUJjdDRPNFZQb3JQQlhCVjJ0bHR6MDYtWENIci0xdmZyQzN0THRYRDdjWkpIX09haExFU2lIbzVqVWs0dmhQLTJidG92QllJQlBTTmhkcHdidHdF?oc=5"
+    },
+    {
+      "title": "中央日報 - 「円安」の中、マンジャロブームまで…両替も預金も増える円＝韓国 - 中央日報",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9weEkta0lqb29PSFJVMURWY1BkWXhXQklNNDRZLUtWclppa3NCdHRhcW9WbmhndVhaRHZnUzNBTW4zUV84VFZGMG1QWkNuNjM0WWZSeA?oc=5"
+    },
+    {
+      "title": "매일경제 - 「年末に日本旅行でも行ってみようか」…10万円の両替は82万ウォン台、「19年ぶりの安値」 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1OGdRWEdxdDJ4ZURsWmFCM0JXbXB5T04xS3JYVk94TkpsS040bTFsb2x0TW96R0ZNMm5uQkhwN2xzdFMxVk9lWDZ2MUpMMXJmRkE?oc=5"
+    },
+    {
+      "title": "조선일보 - ウォン高に円安重なり…100円＝820ウォン台、19年ぶり低水準 - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQektUYWJnVTFNOXIzQWN0VWJDeUVZT1M2ZG5qdGpPaEY5YS1JcmlUMFIxdEpFWkJ1RkFaemN1aFJMM1hYUVBYMjg3TzY1QnhLMUs4QTBleXc3LThjaFRXYXQtT3l6dkZmSm5ZUF9Kb0VwN19yVmNoRkdfRkIxMHJ3Qw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ウォン 円",
+  "date": "2026-12-04",
+  "slug": "d328e815cdb0cc96",
+  "created_at": "2026-12-04T19:57:22.187691+05:30"
+}

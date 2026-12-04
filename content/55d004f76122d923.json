@@ -1,0 +1,54 @@
+{
+  "title": "अहमदाबाद में 'कैप्सूल सिस्टम' का प्रयोग: यातायात प्रबंधन पर उठ रहे सवाल",
+  "description": "अहमदाबाद में यातायात कम करने के लिए लागू की गई कैप्सूल सिस्टम के विफल होने और इसके प्रभावों पर स्थानीय मीडिया की रिपोर्ट।",
+  "category": "City News",
+  "image_query": "Ahmedabad traffic, road junction, city infrastructure, traffic management",
+  "paragraphs": [
+    "गुजरात समाचार और जीएसटीवी की रिपोर्ट के अनुसार, अहमदाबाद में यातायात की समस्या को कम करने के लिए लागू की गई 'कैप्सूल सिस्टम' को लेकर विवाद बढ़ गया है। पश्चिमी अहमदाबाद में इस प्रणाली के विफल रहने के बाद, अब इसे पूर्वी क्षेत्र के बापू नगर में लागू किया गया है, जिससे स्थानीय लोगों को लंबी दूरी तय करने की परेशानी का सामना करना पड़ रहा है।",
+    "मीडिया रिपोर्ट्स में दावा किया गया है कि इस डिजाइन के कारण शहर के करीब 30 जंक्शन बंद कर दिए गए हैं, जिसके चलते प्रशासन अब इस पूरी व्यवस्था की समीक्षा करने की योजना बना रहा है। गुजरात फर्स्ट के अनुसार, पकवान जंक्शन पर भी यह प्रयोग विफल रहा था, जिसके बाद से इस प्रणाली की प्रभावशीलता पर सवाल उठाए जा रहे हैं।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Gujarat Samachar - અમદાવાદ: પશ્ચિમમાં નિષ્ફળ ગયેલી 'કેપ્સ્યુલ સિસ્ટમ' હવે પૂર્…",
+      "url": "https://www.gujaratsamachar.com/news/ahmedabad/ahmedabad-the-capsule-system-that-failed-in-the-west-is-now-in-bapunagar-in-the-east-relief-from-traffic-jams-or-the-headache-of-long-detours-42752325195"
+    },
+    {
+      "title": "GSTV Gujarati news - ટ્રાફિક ઘટાડવાના નામે અમદાવાદીઓની હાડમારી! કેપ્સુલ ડિઝાઈનથી 30 જંકશન બંધ, હવે થશે સમીક્ષા",
+      "url": "https://www.gstv.in/news/gujarat/ahmedabad/the-ordeal-of-the-people-of-ahmedabad-in-the-name-of-reducing-traffic-30-junctions-closed-due-to-capsule-design-now-a-review-will-be-conducted"
+    },
+    {
+      "title": "Gujarat First - Ahmedabad ના Pakwan Junction પર લાગુ કરાયેલી કેપ્સ્યુલ સિસ્ટમનો પ્રયોગ કેમ થયો ફ્લોપ? જાણો",
+      "url": "https://www.gujaratfirst.com/shorts/ahmedabad-sg-highway-pakwan-junction-capsule-system-experiment-fails-within-24-hours/356112/"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "અમદાવાદ",
+  "date": "2026-12-04",
+  "slug": "55d004f76122d923",
+  "created_at": "2026-12-04T19:38:41.947565+05:30",
+  "image": {
+    "path": "images/55d004f76122d923.jpg",
+    "alt": "Reference image: Road Junction - geograph.org.uk - 171215.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Road_Junction_-_geograph.org.uk_-_171215.jpg",
+    "author": "Dave Fergusson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "road junction",
+    "file_title": "File:Road Junction - geograph.org.uk - 171215.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

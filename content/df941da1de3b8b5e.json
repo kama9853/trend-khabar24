@@ -1,0 +1,35 @@
+{
+  "title": "Oportunidades en el mercado de ocasión y avisos sobre la ITV en Alemania",
+  "description": "Repasamos una oferta destacada de un Maserati de segunda mano y las advertencias sobre la inspección técnica de vehículos en Alemania.",
+  "category": "Motor",
+  "image_query": "Maserati Grecale GT car, German vehicle inspection station",
+  "paragraphs": [
+    "El portal Autobild.de ha reportado una oferta en el mercado de vehículos de ocasión, destacando un Maserati Grecale GT con 30.000 kilómetros recorridos que ha reducido su precio en 3.700 euros, situándose actualmente en 42.999 euros.",
+    "Por otro lado, el medio T-Online informa sobre la importancia de verificar la validez de la inspección técnica (TÜV) en Alemania, recordando a los conductores la necesidad de estar atentos a las fechas de vencimiento para evitar sanciones y garantizar la seguridad vial."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Autobild.de - 300-PS-Maserati mit 30.000 km steht zum Verkauf – jetzt 3700 Euro billiger",
+      "url": "https://www.autobild.de/artikel/deals-carwow-gebrauchtwagen-maserati-grecale-gt-42999-euro-28911887.html"
+    },
+    {
+      "title": "T-Online - Farbwechsel am Auto: Wer jetzt dringend zum TÜV muss",
+      "url": "https://www.t-online.de/mobilitaet/aktuelles/id_101558498/schon-ein-blick-verraet-es-diese-autos-muessen-jetzt-schnell-zum-tuev.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "auto bild",
+  "date": "2026-12-04",
+  "slug": "df941da1de3b8b5e",
+  "created_at": "2026-12-04T19:40:55.322955+05:30"
+}

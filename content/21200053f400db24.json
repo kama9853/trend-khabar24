@@ -1,0 +1,59 @@
+{
+  "title": "Sydney Flames Overtake Perth Lynx in WNBL Standings",
+  "description": "The Sydney Flames have secured a significant victory over the Perth Lynx, causing the Lynx to lose their top position on the WNBL ladder.",
+  "category": "Sports",
+  "image_query": "WNBL basketball game, Sydney Flames, Perth Lynx, Australian women's basketball",
+  "paragraphs": [
+    "The Sydney Flames have climbed the WNBL ladder after a decisive victory over the Perth Lynx on their home court. According to reports from The Canberra Times and The West Australian, the loss has resulted in the Perth Lynx surrendering their spot at the top of the league standings.",
+    "In other league action, the Adelaide Lightning secured a narrow win against the Southside Melbourne Flyers, as reported by multiple regional outlets including The Northern Daily Leader and The Maitland Mercury."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "The Canberra Times - Lynx humbled on home court as Flames flex WNBL muscle",
+      "url": "https://www.canberratimes.com.au/story/9403630/lynx-humbled-on-home-court-as-flames-flex-wnbl-muscle/"
+    },
+    {
+      "title": "The West Australian - Wake up call: Lynx cop reality check and lose top spot",
+      "url": "https://thewest.com.au/sport/basketball/perth-lynx-cop-reality-check-from-sydney-flames-and-drop-from-top-spot-on-the-wnbl-ladder-c-23254595"
+    },
+    {
+      "title": "The Northern Daily Leader - Lightning edge brave Flyers in WNBL - The Northern Daily Leader",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYmY3eTFQaXlOWnVFUEtsSmJvaGFlOXZxZ0lyYTE2Z1EtNlM3YVNfU3V6QjFOcHJVUkNzN3VuOG1WeEhzZlJ5N0gwTlNQX3BDTm9FcEVWbzJxSjM2bk5FZGM4Yl81bzlEQVBhSkt4MkY1V0ZSZlM3SGphRnZmYnhtdlFCSU50YlF1ME9xWkUzMUpNUlE?oc=5"
+    },
+    {
+      "title": "The Maitland Mercury - Lightning edge brave Flyers in WNBL - The Maitland Mercury",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWlQakUtWGhWbUF6ZzBzcmVBaXpSXzdhMWVxbWViNXNOLTExZTVaLTdFTDJrUkg1bFJ3QVl5OXloUDVYSXFpTDJVblNTRTdtcXZMaE94ZzVuYUQ1VEJSRWZtZnl5RnBndW9ENHlKOEZzMUQycW85Wk1vWmNYSXR6ZTluZC1tbjF4RHZoNm9R?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wnbl",
+  "date": "2026-12-04",
+  "slug": "21200053f400db24",
+  "created_at": "2026-12-04T19:49:03.532856+05:30",
+  "image": {
+    "path": "images/21200053f400db24.jpg",
+    "alt": "Reference image: Perth Lynx coaches 8 December 2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Perth_Lynx_coaches_8_December_2022.jpg",
+    "author": "DaHuzyBru",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Perth Lynx",
+    "file_title": "File:Perth Lynx coaches 8 December 2022.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

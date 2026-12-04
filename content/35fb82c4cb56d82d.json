@@ -38,14 +38,13 @@
   "slug": "35fb82c4cb56d82d",
   "created_at": "2026-12-04T17:13:12.203125+05:30",
   "image": {
-    "path": "images/35fb82c4cb56d82d.png",
-    "alt": "Reference image: Bad Bunny sig.png",
-    "source": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_sig.png",
-    "author": "Bad Bunny",
-    "license": "Public domain",
+    "path": "images/35fb82c4cb56d82d.svg",
+    "alt": "Trend Khabar 24 - Entertainment",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
     "license_url": "",
-    "fallback": false,
-    "modified": false
+    "fallback": true
   },
-  "image_retry_at": 1796385710.424993
+  "image_retry_at": 0
 }

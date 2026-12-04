@@ -1,0 +1,54 @@
+{
+  "title": "STF inicia julgamento sobre Lei da Dosimetria",
+  "description": "O Supremo Tribunal Federal começou a julgar a constitucionalidade da Lei da Dosimetria, norma que pode impactar penas de centenas de condenados.",
+  "category": "Justiça",
+  "image_query": "Supremo Tribunal Federal building Brasilia",
+  "paragraphs": [
+    "O Supremo Tribunal Federal (STF) deu início nesta sexta-feira, 4 de dezembro, ao julgamento sobre a constitucionalidade da Lei da Dosimetria. Segundo informações do Poder360 e do STF Notícias, a análise da norma pode ter reflexos diretos na aplicação de penas para 455 condenados.",
+    "O debate jurídico, que também é acompanhado por veículos como a CBN, levanta questionamentos sobre possíveis impactos em sentenças relacionadas aos atos de 8 de janeiro e outros processos judiciais de grande repercussão. O tribunal avalia se a legislação está em conformidade com a Constituição Federal."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Poder360 - STF começa a julgar dosimetria que pode beneficiar 455 condenados",
+      "url": "https://www.poder360.com.br/poder-justica/stf-comeca-a-julgar-dosimetria-que-pode-beneficiar-455-condenados/"
+    },
+    {
+      "title": "stf noticias - Entenda: STF vai julgar ações contra Lei da Dosimetria",
+      "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/"
+    },
+    {
+      "title": "Instagram - LEI DA DOSIMETRIA | O Supremo Tribunal Federal começa a julgar às 11h desta sexta-feira, 4, a constitucionalidade da Lei da Dosimetria, que prevê a redução das penas de condenados pela trama golpista e pelos atos de 8 de Janeiro, entre eles o ex-pres - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JNlR4ajZTU2R5WWJ0MGVySmZDUVdyYm5ROEV6UVBHMERqUkZwSTBma2tuenBUY1lsdC1oTGpFdnhqUWxKVHRuUV9NMkRyaVhsRXc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "supremo tribunal federal",
+  "date": "2026-12-04",
+  "slug": "4c1acd2f5ca95fd4",
+  "created_at": "2026-12-04T19:51:30.488442+05:30",
+  "image": {
+    "path": "images/4c1acd2f5ca95fd4.jpg",
+    "alt": "Reference image: Supremo Tribunal Federal (5596638711).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(5596638711).jpg",
+    "author": "Ronaldo SM from Aguas Claras, Brasil",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Supremo Tribunal",
+    "file_title": "File:Supremo Tribunal Federal (5596638711).jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

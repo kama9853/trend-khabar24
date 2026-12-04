@@ -33,14 +33,13 @@
   "slug": "24e5aba8282f6dc4",
   "created_at": "2026-12-04T12:14:59.356228+05:30",
   "image": {
-    "path": "images/24e5aba8282f6dc4.jpg",
-    "alt": "Reference image: Example of a blank white square.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Example_of_a_blank_white_square.jpg",
-    "author": "Joe bitten",
-    "license": "Public domain",
+    "path": "images/24e5aba8282f6dc4.svg",
+    "alt": "Trend Khabar 24 - Weather",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
     "license_url": "",
-    "fallback": false,
-    "modified": false
+    "fallback": true
   },
-  "image_retry_at": 1796385710.424993
+  "image_retry_at": 0
 }

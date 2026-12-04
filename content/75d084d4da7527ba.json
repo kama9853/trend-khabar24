@@ -1,0 +1,55 @@
+{
+  "title": "Actualités : entre enjeux énergétiques et vigilance à la pompe",
+  "description": "Un tour d'horizon de l'actualité française concernant les pompes à chaleur, les prix des carburants et les rappels techniques automobiles.",
+  "category": "Actualités",
+  "image_query": "gas station pump, heat pump, car maintenance, fuel prices",
+  "paragraphs": [
+    "Le secteur de l'énergie et de l'équipement domestique reste sous tension. Alors que le leasing pour les pompes à chaleur a été lancé le 17 novembre, des consommateurs expriment leur mécontentement face à des installations décevantes, menant certains à obtenir l'annulation de leur vente en justice, selon Actu.fr. Parallèlement, MoneyVox rapporte de nouvelles restrictions concernant le financement de ces équipements via MaPrimeRénov'.",
+    "Sur le front des carburants, la vigilance reste de mise. Boursorama met en garde contre la persistance d'arnaques à la pompe en France, tandis que le débat sur les prix se poursuit, Michel-Édouard Leclerc affirmant vouloir « tacler » TotalEnergies sur ses tarifs, comme le rapporte Le Figaro. Par ailleurs, le secteur automobile fait face à des enjeux techniques, avec un rappel de plus de 6 000 véhicules BMW en raison d'un défaut sur une pompe à liquide de refroidissement, selon L'argus."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Actu.fr - Lorraine. Ils pensaient économiser en achetant une pompe à chaleur : déçus, ils font annuler la vente en justice",
+      "url": "https://actu.fr/grand-est/metz_57463/lorraine-ils-pensaient-economiser-en-achetant-une-pompe-a-chaleur-decus-ils-font-annuler-la-vente-en-justice_65129172.html"
+    },
+    {
+      "title": "Tout Sur Mes Finances - Leasing pompe à chaleur : coup d’envoi des offres le 17 novembre - Tout Sur Mes Finances",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2NTclpjamk5TlhRQmtDTGl6MHNtVE9CNERzbWlQQTJfX2tqcUtVWmU5RUo4NUtCTi1EZnJmdGhwNHpXVG04V1h2U1pQUkgyNXcyUzU3c3AyazIyUGlybUNlZ0MzRjNYMHBlMGVkOENkSGtHdTZ0LUJ2TEROWk5qbnNXRUxRaGVGTVhjOXl5TXJhZE90V3JBUUoyY19pZmo5ajJjX2poZU5OeVVraVE?oc=5"
+    },
+    {
+      "title": "MoneyVox - MaPrimeRénov' : une nouvelle interdiction pour financer votre pompe à chaleur - MoneyVox",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZTB5SUozaFlRelhoRmdQSF9uOHMtV1YwS05LcHhxcGRYdmNBNFQ4OXFpcTNhMGdKWVliY2ZwWkNneGE2V0RNZzl5ZGk2RFFHWmZDSnpxSFF1bEtZUzZTNXZITXBxWVV0bUZCNS15cTFWeFNIclpPNUNFYkdsYmtIUFRQV09mc29GSmZJQWROVFFieVZJRlA3eUpVM2p1ZEZFLUE4VTNRZFpxWmtpbFYtUjBXYTVTaWU2LUdlc1lYbnAxdw?oc=5"
+    },
+    {
+      "title": "Boursorama - Comment fonctionne l'arnaque à la pompe à essence qui continue de faire des victimes en France ? - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSjI4NXF3V2RyQXdtYVBESl9SZVo0d2ZrRTFjdUFqeXk0NG1CZ0tzX3M3cm9FYWVUQjR2bzJNT2ZxZWpxbWtmNkZkOXpVVTZ2WGFaT0lyaDZGU3VFLUhFcVhyd005YkJwS3l4cGhzaWNWQmhXSkUtRlc5TjdpYUZSXzNxMU9kTGMxYzhKSkNhSDhxamcxUk9XMldIRGVhXzNqSVJjSVZHLXcwRklOUmhUVXlpUDNwYzNRcnNmclM1bjYyNm1Hd2RQU3U1ZW9UazZTUWNNc0ktOWdWRkpVRnU1T19lOS1IWDNDVzJqOU1tbXRlVEMxRm9TejlIdHFGNDUtdHNIa2wxNXBOdw?oc=5"
+    },
+    {
+      "title": "Le Figaro - Carburants : «On vient tacler» TotalEnergies sur les prix à la pompe, assure Michel-Édouard Leclerc - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZl9POXNiZndyMzR3SFlEVER1MmkxN2lubVd2aW1TRmI0SWh0ZnlTd3Jic25HSFJZcm1RaTlxUHZlLWpUd0pYR2tHc1NQUkVrZE1kR1B6UlprMHpKNzl1OGplTmR3dTRaU3BBVUItRDBFOWdocE55QzJjZFVwVm5KY3dOTXYzeXc5SXJyMUpSMDlPd3lEY3h0cGdLZWlseG1tTDZjR05aSnVhR2s3TlRNZ2VUTUtsX293Tko0eUgwMS01cjg2c21IMWRYRExDVmwzYmNTdDZB?oc=5"
+    },
+    {
+      "title": "L'argus - Rappel BMW. Plus de 6 000 véhicules concernés par un problème de pompe à liquide de refroidissement - L'argus",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaG1kRjZoTFZtTks2dW9NSjZGR2RkV2dPQlp6WkJZS2sycFNvMXowVHQtLTRMOW02cTdLZV9ua3VSeGl6ZGxKanRZZUxjcjA5NnhpSTAycFFFaDRKSWliWDRud0ZhRmZGcGxZOHY5Rmd2N0NEakY1N0EwNUlob3hkNU5WRUxxRFRFN0xPUjgweGJvVXc1Z3F6Y2ZDdXpoQldrVGhQSF9SN1F2LWZuTFQ3M3lScW4yME00aElpNm5MVTFMU2FzOGRPcmdGdDQyaEJkbHNpY2N5c0FmQmw3Y3d4aUtDbHhmUVpCQmxz?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pompe",
+  "date": "2026-12-04",
+  "slug": "75d084d4da7527ba",
+  "created_at": "2026-12-04T19:45:04.914718+05:30"
+}

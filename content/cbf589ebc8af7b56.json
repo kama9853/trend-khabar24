@@ -1,0 +1,40 @@
+{
+  "title": "ترامب يحدد حدود دعمه لجنسن هوانغ وسط تساؤلات حول تحقيقات إنفيديا",
+  "description": "تقارير إعلامية تشير إلى تباين في مواقف الرئيس ترامب تجاه الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ، مع دعوات لوقف التحقيقات في حال عدم وجود مخالفات.",
+  "category": "أخبار دولية",
+  "image_query": "Donald Trump, Jensen Huang, Nvidia logo, US politics",
+  "paragraphs": [
+    "أشارت تقارير صادرة عن صحيفتي نيويورك تايمز وواشنطن بوست إلى وجود حدود لدعم الرئيس الأمريكي دونالد ترامب لجنسن هوانغ، الرئيس التنفيذي لشركة إنفيديا، وذلك في ظل تطورات سياسية واقتصادية متلاحقة.",
+    "من جانبها، ذكرت وكالة أذر نيوز أن ترامب دعا إلى ضرورة وقف التحقيقات الجارية بشأن شركة إنفيديا في حال لم يتم العثور على أي مخالفات قانونية، مما يضع مستقبل الشركة تحت المجهر في ظل التوجهات الإدارية الجديدة."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html"
+    },
+    {
+      "title": "The Washington Post - Tracking Trump: The president defends Huang; Trump considers replacing Hegseth; Trump celebrates Nobel reshuffle; and more",
+      "url": "https://www.washingtonpost.com/the-seven-trump/2026/12/03/tracking-trump-president-defends-huang-trump-considers-replacing-hegseth-trump-celebrates-nobel-reshuffle-more/"
+    },
+    {
+      "title": "AzerNews - Trump calls for Nvidia investigation to be halted if no violations are found",
+      "url": "https://www.azernews.az/region/268627.html"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "forex factory",
+  "date": "2026-12-04",
+  "slug": "cbf589ebc8af7b56",
+  "created_at": "2026-12-04T19:46:26.493245+05:30"
+}

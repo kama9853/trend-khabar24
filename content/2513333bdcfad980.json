@@ -1,0 +1,40 @@
+{
+  "title": "Stellantis avalia ajustes em operações no Brasil e parcerias estratégicas",
+  "description": "A montadora Stellantis enfrenta movimentações em suas unidades brasileiras, com relatos de redução em Pernambuco e estudos de novas parcerias com a chinesa Dongfeng.",
+  "category": "Economia",
+  "image_query": "Stellantis factory Brazil car manufacturing",
+  "paragraphs": [
+    "A Stellantis planeja realizar um enxugamento em suas operações localizadas em Pernambuco, conforme reportado pelo jornal O Globo. A medida sinaliza uma reestruturação da montadora em uma de suas principais bases produtivas no país.",
+    "Simultaneamente, a empresa avalia a ampliação de sua parceria com a chinesa Dongfeng para o mercado sul-americano, segundo a Istoé. Paralelamente, a Quatro Rodas aponta que a DFM, marca da Dongfeng, estuda a produção nacional e observa fábricas no Rio de Janeiro, incluindo unidades ligadas à Stellantis ou à Nissan."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "O GLOBO - Stellantis vai enxugar operação em Pernambuco",
+      "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/stellantis-vai-enxugar-operacao-em-pernambuco.ghtml"
+    },
+    {
+      "title": "ISTOÉ Independente - Stellantis estuda ampliar parceria com chinesa Dongfeng para a América do Sul",
+      "url": "https://istoe.com.br/stellantis-dongfeng-parceria-america-do-sul-brasil"
+    },
+    {
+      "title": "Quatro Rodas - DFM confirma produção nacional e mira fábricas da Nissan ou Stellantis no Rio de Janeiro",
+      "url": "https://quatrorodas.abril.com.br/noticias/dfm-confirma-producao-nacional-e-mira-fabricas-da-nissan-ou-stellantis-no-rio-de-janeiro/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stellantis",
+  "date": "2026-12-04",
+  "slug": "2513333bdcfad980",
+  "created_at": "2026-12-04T20:02:02.187115+05:30"
+}

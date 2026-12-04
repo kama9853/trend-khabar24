@@ -1,0 +1,64 @@
+{
+  "title": "UK Government Announces Ransomware Payment Ban for Public Sector",
+  "description": "The UK government is introducing a new policy to ban public sector organisations and critical infrastructure from paying ransoms to cybercriminals.",
+  "category": "Technology",
+  "image_query": "UK government building, cybersecurity, digital security, data protection",
+  "paragraphs": [
+    "The UK government has announced plans to implement a first-of-its-kind ban on ransomware payments, specifically targeting the public sector and critical national infrastructure. According to reports from the BBC and Reuters, the policy aims to deter cyberattacks by preventing organisations such as hospitals, schools, and power plants from meeting the financial demands of hackers.",
+    "As noted by Computer Weekly and SecurityWeek, this initiative is part of a broader strategy to strengthen the nation's cyber resilience. The government intends to make the UK a difficult environment for conducting ransomware operations, while also introducing tighter requirements for reporting cyber incidents to authorities."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK - Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+      "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+    },
+    {
+      "title": "BBC - Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.com/news/articles/c804wv23dk5yo"
+    },
+    {
+      "title": "Reuters - Britain to ban ransom payments, tighten cyberattack reporting rules",
+      "url": "https://www.reuters.com/legal/government/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-2026-12-03/"
+    },
+    {
+      "title": "Computer Weekly - UK public sector ransomware payment ban resurfaces - Computer Weekly",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQmNsX2RzclJaa2hfRzBWb1NkOHh5VFNoNGd0YmlMNk9oX2VscFJDLUdPNENRVnZMLWNhTzhxUlRYVHBvRjE1WU1fLXJubl9lTDJfYkZVT05oRV9SeW16aVJYSG1NTk5sa2lKX2xVQ1BpQmZBOTVIdUhGRlpPSXVkME9TR2lzQjVsNkJxdzlibnU5YmVDWEpzazZTVkU?oc=5"
+    },
+    {
+      "title": "SecurityWeek - UK Advances Targeted Ransomware Payment Ban - SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQREZxNXpudVRiMzNIZndfcENqSlRwNkhFR25BZmdjU1QxQkl6dXBzMk14WlpvcG0tVWpMMDhBTTZ3MV9LLXg1WUdkekd2Q3BodEdmWk1IWnVsU1UxZEViMDVVNDB0ckdJd0R4b0tnWUlWVUN2LWgtX3dsTmd6QkJ5UG45WdIBgwFBVV95cUxQREZxNXpudVRiMzNIZndfcENqSlRwNkhFR25BZmdjU1QxQkl6dXBzMk14WlpvcG0tVWpMMDhBTTZ3MV9LLXg1WUdkekd2Q3BodEdmWk1IWnVsU1UxZEViMDVVNDB0ckdJd0R4b0tnWUlWVUN2LWgtX3dsTmd6QkJ5UG45WQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "uk ransomware payment ban public sector",
+  "date": "2026-12-04",
+  "slug": "3c7c5f0ba9475168",
+  "created_at": "2026-12-04T19:58:14.241038+05:30",
+  "image": {
+    "path": "images/3c7c5f0ba9475168.jpg",
+    "alt": "Reference image: Stamp of Albania - 2017 - Colnect 754237 - The European Day of Personal Data Protection.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Albania_-_2017_-_Colnect_754237_-_The_European_Day_of_Personal_Data_Protection.jpeg",
+    "author": "Post of Albania",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "data protection",
+    "file_title": "File:Stamp of Albania - 2017 - Colnect 754237 - The European Day of Personal Data Protection.jpeg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

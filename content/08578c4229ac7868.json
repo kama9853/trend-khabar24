@@ -1,0 +1,54 @@
+{
+  "title": "Auslosung für den türkischen Pokal: Gegner der Top-Clubs stehen fest",
+  "description": "Die Paarungen für den Ziraat Türkiye Kupası wurden offiziell ausgelost. Erfahren Sie, auf welche Gegner Galatasaray, Fenerbahçe, Beşiktaş und Trabzonspor treffen.",
+  "category": "Sport",
+  "image_query": "Ziraat Turkish Cup trophy football stadium",
+  "paragraphs": [
+    "Die Auslosung für den türkischen Fußballpokal, den Ziraat Türkiye Kupası, ist abgeschlossen. Wie die Zeitungen Hürriyet und Cumhuriyet berichten, wurden die Paarungen für die kommenden Runden festgelegt, wodurch die Gegner der großen Vereine Galatasaray, Fenerbahçe, Beşiktaş und Trabzonspor nun bekannt sind.",
+    "Der Wettbewerb genießt in der Türkei einen hohen Stellenwert. So betonte Sinem Üstüner laut dikGAZETE.com die Ambitionen des Rekordsiegers, den Pokal erneut gewinnen zu wollen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Hürriyet - Türkiye Kupası kura çekimi yapıldı! Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri belli oldu",
+      "url": "https://www.hurriyet.com.tr/sporarena/turkiye-kupasi-kura-cekimi-yapildi-besiktas-fenerbahce-galatasaray-ve-trabzonsporun-rakipleri-belli-oldu-43401105"
+    },
+    {
+      "title": "Cumhuriyet - Türkiye Kupası'nda kura çekimi tamamlandı: İşte Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un rakipleri...",
+      "url": "https://www.cumhuriyet.com.tr/spor/turkiye-kupasi-nda-kura-cekimi-tamamlandi-iste-galatasaray-fenerbahce-besiktas-ve-trabzonspor-un-rakipleri-2561959"
+    },
+    {
+      "title": "dikGAZETE.com - Sinem Üstüner: \"Türkiye Kupası’nı en çok kazanan takım olarak yine kupayı almayı hedefliyoruz\"",
+      "url": "https://www.dikgazete.com/haber/sinem-ustuner-turkiye-kupasi-ni-en-cok-kazanan-takim-olarak-yine-kupayi-almayi-hedefliyoruz-1043478.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ziraat türkiye kupası",
+  "date": "2026-12-04",
+  "slug": "08578c4229ac7868",
+  "created_at": "2026-12-04T19:49:13.212858+05:30",
+  "image": {
+    "path": "images/08578c4229ac7868.jpg",
+    "alt": "Reference image: Ziraat Türkiye Kupası 2018-2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ziraat_T%C3%BCrkiye_Kupas%C4%B1_2018-2019.jpg",
+    "author": "Olmamisbadem",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "ziraat türkiye kupası",
+    "file_title": "File:Ziraat Türkiye Kupası 2018-2019.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Tunisie : actualités économiques et enjeux environnementaux",
+  "description": "Un point sur les récents développements en Tunisie, incluant les financements internationaux, les débats budgétaires et les préoccupations environnementales.",
+  "category": "Actualités internationales",
+  "image_query": "Tunis cityscape, Tunisian flag, economic development",
+  "paragraphs": [
+    "La Tunisie fait face à une actualité riche en investissements internationaux. Selon l'Agence Ecofin, la Chine a accordé un don de 30 millions de dollars pour des projets de développement. Parallèlement, l'Agence Française de Développement (AFD) a alloué 79 millions de dollars destinés au secteur ferroviaire, à l'assainissement et à la formation touristique, tandis que la France finance trois chantiers majeurs à hauteur de 72,5 millions d'euros, rapporte TSA.",
+    "Sur le plan intérieur, le Parlement tunisien examine le projet de loi de finances pour 2027, qui ne prévoit pas de nouvelles hausses d'impôts selon l'APAnews, bien que ce texte soit contesté par le mouvement Echaâb, d'après Kapitalis. Par ailleurs, des préoccupations environnementales ont émergé à Gabès, où trois associations ont mis en demeure le groupe français Roullier pour des faits de pollution, comme l'indique Africaradio.",
+    "Enfin, concernant la santé publique, plusieurs médias locaux, dont Mosaique FM, Tunisie Numerique et Nessma TV, ont rapporté que les niveaux d'exposition aux champs électromagnétiques en Tunisie sont considérés comme faibles et sûrs."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Mosaique FM - Champs électromagnétiques : Une exposition faible en Tunisie",
+      "url": "https://www.mosaiquefm.net/fr/national-tunisie/1539251/champs-electromagnetiques-une-exposition-faible-en-tunisie"
+    },
+    {
+      "title": "Tunisie Numerique - 5G, Wi-Fi et antennes relais : les niveaux d’exposition aux ondes en Tunisie sont-ils préoccupants",
+      "url": "https://www.tunisienumerique.com/5g-wi-fi-et-antennes-relais-les-niveaux-dexposition-aux-ondes-en-tunisie-sont-ils-preoccupants/"
+    },
+    {
+      "title": "Nessma TV - ANFR : les niveaux d’exposition aux champs électromagnétiques en tunisie sont sûrs",
+      "url": "https://www.nessma.tv/fr/nationale/actu/anfr-les-niveaux-dexposition-aux-champs-electromagnetiques-sont-surs/607054"
+    },
+    {
+      "title": "TSA - Tout Sur l'Algérie - Tunisie : la France accorde 72,5 millions d’euros pour financer trois grands chantiers - TSA - Tout Sur l'Algérie",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEV6MlFLc0VwczNHSUhqQkxqOHVhV1gtcjN0MXBVRnJ2V2pLU0p1S1RKcUwzVkIyVjlFekhKV1RxQl9LdE9rT3FPb2wzc0phbi1NdUo0dmhDVjVIRTY2UUdtTDVBSzFqVUpBaW1FdVQ5RXVYT25MUlRjMDVLUFc1R0xJLVBKVFhHaTFpNnQ4SFZOMUZiQnRDUklPY3diUEhPcWlkcXJ1cU5TYUduYzFBNA?oc=5"
+    },
+    {
+      "title": "africaradio.com - Tunisie. Trois associations mettent en demeure le groupe français Roullier sur la pollution à Gabès - africaradio.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSjBmLU52Mk5JdlJ2NDA4N3h2bXNJWFFtVVZ2MzY4QTMtemZaMTB4ZjI2RVd1ZE9vdVllWHQ1d3d3MUxFbDNhY2hEMFhaU3BWVk9VNmR5dG51N1p6SjhiZ1Z3YkpFbEdfN3hRNWZiMEI2ODYwMi1aVTdoV2NjdHpScmxfUzlDbVpUaS1GcGdDSl84cVFiS3ZsclJXTURnb3g0RmQxbXc5SmE3OTF0V3lpZzJ1Q1lCbDlVckY2YTdrMHh4ejh3QWlKcGpBRUR5NHRyT1ZtdFh4eHM2OEE?oc=5"
+    },
+    {
+      "title": "AGENCE ECOFIN - Tunisie : la Chine accorde un don de 30 millions $ pour financer des projets de développement - AGENCE ECOFIN",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM25WOGMwZVE5cnRORWJnT2JoTzdlM0ZjNFI0c29zazZHek8wMWJ5TFBwcFlBSXprMktYb2huVHhLQjh6RG9IT0xhNS1DR3FmcGtlVlE4VzEyaFlST2RJMXl3U3d0Ym9fb0c5bUZIOTVYSHBXR2ZUS19Za1NKbnhoM2pEZkxDT2FvNGtVY3ltSWJMZkJUY2FsOFAzSktEQ3BuWnBnUXRrMDVPRGtyNm1acnk0SHhoemQzSk1FU1FlWnRGa2FqbV9Fa3JIbGpIM19XSTNpazE3aTk?oc=5"
+    },
+    {
+      "title": "APAnews - Agence de Presse Africaine - Tunisie : le Parlement examine un budget 2027 sans nouvelle hausse d’impôts - APAnews - Agence de Presse Africaine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzVKT0JkM0xOZ1lqc21HaXBZWGM3U2FvZTdjMTFNSVpudTVZRGItUmg4bERrelhUNFFCQ09vcmhiMm9EOEFIN2pmSk5oRjRUMjlIMEtaTE5pRFpFb0JsWEpGMDVKYjlTSE1wM0J5dlJQLWRPN1h4NXlOLUpBUmxsTnFPT0Y0YW5JdkpKQW52eVpjMldLZTJrRzV1ZEU5QXZRQ2pfYWFSRQ?oc=5"
+    },
+    {
+      "title": "Africa News Agency - Tunisie : l’AFD accorde 79 millions $ pour le rail, l’assainissement et la formation touristique - Africa News Agency",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3B5NUMzWloySHp1cUVaenZBMEdybDYwUHZfWWppLXVlMTZFN3drQkJZT2FiRS1UYW9wLWRMXzc0WTVGbUlXeXBBN3FCY0NHVzlQQnhZS1h6WE5wRVJPS0w2bG5USk1wWk41bjRzVTRMVE1aMG0tcTlWR1NoeEZYcXltMkFoYWtVM19RSURURG1FOVM3T2FMbHNseDJ5TmlYanRFMUQwQmFsczU3dXRiRFRnN0dCUzFhamIzYTlB?oc=5"
+    },
+    {
+      "title": "Kapitalis - Tunisie | Le mouvement Echaâb rejette le projet de loi de finances 2027 - Kapitalis",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUV5QjFPNzV1MHowU1lvRG9kUW84MUYzdkwzeUR5QUx4dFFTdFlBa0oxZEV2aklkbjhXRkREM0FqUFRtRlcyWGV3SG1kc3Flbjlyb1V4cVhubzdWVGRySnduT2hWQjlScHFpMXJLYzVWUG84TGxtTVBHak9OVENiQW1RX3IwWTFhMmdZVmZoVHFvTXhic2lHeDR6czNCVTVfMHQ5YXVqenAxaXdoVVpoTw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tunisie",
+  "date": "2026-12-04",
+  "slug": "2400da07ff67fdf1",
+  "created_at": "2026-12-04T20:08:07.671248+05:30",
+  "image": {
+    "path": "images/2400da07ff67fdf1.jpg",
+    "alt": "Reference image: Flag of Tunisian regency.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisian_regency.jpg",
+    "author": "Fevzi Kurtoğlu",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Tunisian flag",
+    "file_title": "File:Flag of Tunisian regency.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

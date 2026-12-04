@@ -1,0 +1,35 @@
+{
+  "title": "Mississippi Faces Ongoing Severe Weather Risks Through Sunday",
+  "description": "Meteorologists in Mississippi are monitoring severe weather threats, with forecasts indicating lingering storms today and an increased risk of severe activity by Sunday.",
+  "category": "Weather",
+  "image_query": "severe weather, storm clouds, Mississippi weather, lightning, meteorology",
+  "paragraphs": [
+    "Central Mississippi is currently under a marginal severe weather risk as storms continue to move through the region. According to local reports from WLBT and WTVA, residents should remain alert as a few storms linger today, with a 1/5 risk level currently in place.",
+    "Looking ahead to the weekend, weather outlooks indicate that conditions may deteriorate. Forecasters are tracking another round of potentially severe weather arriving later this weekend, with some reports noting a 3/5 risk level for Sunday. Residents are advised to monitor local updates as the situation develops."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WLBT - First Alert Forecast: A few storms linger today, but another round arrives later this weekend",
+      "url": "https://www.wlbt.com/2026/12/04/first-alert-forecast-few-storms-linger-today-another-round-arrives-later-this-weekend/"
+    },
+    {
+      "title": "WTVA - 1/5 severe weather risk today; 3/5 risk on Sunday",
+      "url": "https://www.wtva.com/2026/12/04/15-severe-weather-risk-today-35-risk-sunday/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wlbt weather",
+  "date": "2026-12-04",
+  "slug": "2c3a553bc22050c5",
+  "created_at": "2026-12-04T19:54:49.953197+05:30"
+}

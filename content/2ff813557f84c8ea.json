@@ -1,0 +1,40 @@
+{
+  "title": "Shelter-in-Place Order Issued During Police Incident in South Minneapolis",
+  "description": "Authorities have issued a shelter-in-place order for a neighborhood in south Minneapolis due to a significant police presence and emergency response.",
+  "category": "Public Safety",
+  "image_query": "Minneapolis police cruiser, emergency vehicle, police tape, south Minneapolis street",
+  "paragraphs": [
+    "Local authorities have issued a shelter-in-place order for residents in south Minneapolis as law enforcement manages a large-scale emergency response in the area. FOX 9, KSTP, and CBS News report that a significant police presence is currently on the scene.",
+    "The nature of the incident remains under investigation, and officials have advised those in the vicinity to remain indoors while the situation is addressed. No further details regarding the cause of the police activity have been confirmed at this time."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "FOX 9 Minneapolis-St. Paul - Shelter-in-place alert issued amid large police presence in south Minneapolis",
+      "url": "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis"
+    },
+    {
+      "title": "5 EYEWITNESS NEWS - Large emergency response prompts shelter-in-place in south Minneapolis",
+      "url": "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/"
+    },
+    {
+      "title": "CBS News - Shelter-in-place order issued for south Minneapolis police incident",
+      "url": "https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "shelter in place minneapolis",
+  "date": "2026-12-04",
+  "slug": "2ff813557f84c8ea",
+  "created_at": "2026-12-04T19:36:37.130381+05:30"
+}

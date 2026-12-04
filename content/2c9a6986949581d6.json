@@ -1,0 +1,54 @@
+{
+  "title": "দক্ষিণ আফ্রিকা সিরিজের জন্য বাংলাদেশ টি-টোয়েন্টি দল ঘোষণা",
+  "description": "দক্ষিণ আফ্রিকার বিপক্ষে আসন্ন টি-টোয়েন্টি সিরিজের জন্য বাংলাদেশ ক্রিকেট বোর্ড দল ঘোষণা করেছে, যেখানে নতুন মুখ হিসেবে আরিফুল ইসলামকে অন্তর্ভুক্ত করা হয়েছে।",
+  "category": "Sports",
+  "image_query": "Bangladesh national cricket team, Ariful Islam, cricket stadium, BCB",
+  "paragraphs": [
+    "দক্ষিণ আফ্রিকার বিপক্ষে আসন্ন টি-টোয়েন্টি সিরিজের জন্য বাংলাদেশ ক্রিকেট বোর্ড (বিসিবি) তাদের দল ঘোষণা করেছে। এই সিরিজে প্রথমবারের মতো জাতীয় দলে ডাক পেয়েছেন তরুণ ক্রিকেটার আরিফুল ইসলাম।",
+    "ক্রিকবাজ, ট্যাপম্যাড এবং ঢাকা ট্রিবিউনের প্রতিবেদন অনুযায়ী, আরিফুল ইসলামের অন্তর্ভুক্তির পাশাপাশি তাসকিন আহমেদ এবং শামীম হোসেনকে দলে ফিরিয়ে আনা হয়েছে। বিসিবি এই সিরিজের জন্য দল গঠনের প্রক্রিয়া সম্পন্ন করেছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricbuzz - Bangladesh call-up uncapped Ariful Islam for South Africa T20Is",
+      "url": "https://www.cricbuzz.com/cricket-news/141135/bangladesh-call-up-uncapped-ariful-islam-for-south-africa-t20is-cricbuzzcom"
+    },
+    {
+      "title": "Tapmad - Bangladesh Recall Taskin and Shamim for South Africa T20I Series",
+      "url": "https://www.tapmad.com/blog/bangladesh-announce-squad-for-south-africa-t20-series/9190-5-0"
+    },
+    {
+      "title": "Dhaka Tribune - BCB announces T20 squad for South Aftica series",
+      "url": "https://www.dhakatribune.com/sport/cricket/426365/bcb-announces-t20-squad-for-south-aftica-series"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "south africa national cricket team vs bangladesh national cricket team",
+  "date": "2026-12-04",
+  "slug": "2c9a6986949581d6",
+  "created_at": "2026-12-04T19:52:28.631907+05:30",
+  "image": {
+    "path": "images/2c9a6986949581d6.jpg",
+    "alt": "Reference image: Ariful Islam Tipu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ariful_Islam_Tipu.jpg",
+    "author": "Ariful Islam Tipu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Ariful Islam",
+    "file_title": "File:Ariful Islam Tipu.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796395308.5730917
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Actualizaciones sobre el Ingreso Mínimo Vital y el mercado laboral",
+  "description": "Información reciente sobre la compatibilidad del Ingreso Mínimo Vital con empleos temporales y datos sobre el mercado laboral en Estados Unidos.",
+  "category": "Economía",
+  "image_query": "Spanish social security office, unemployment office, office work",
+  "paragraphs": [
+    "Diversos medios han reportado recientemente sobre la compatibilidad del Ingreso Mínimo Vital (IMV) con la obtención de ingresos laborales. Según informaciones recogidas por Telecinco y OkDiario, la Seguridad Social permite mantener la percepción de esta ayuda incluso al acceder a empleos temporales, una medida que también se extiende a jóvenes menores de 30 años, tal como señala el diario Información.",
+    "En el ámbito internacional, el mercado laboral de Estados Unidos ha mostrado datos inesperados en noviembre. La Vanguardia y Yahoo informan que la economía estadounidense registró una pérdida de puestos de trabajo durante dicho mes, aunque la tasa de desempleo se situó en el 4,0%."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Telecinco - Qué pasa con el IMV si encuentras un trabajo temporal de solo unos meses",
+      "url": "https://www.telecinco.es/noticias/economia/20261204/que-pasa-imv-encuentras-trabajo-temporal-tres-meses_18_020544058.html"
+    },
+    {
+      "title": "Información - El Ingreso Mínimo Vital también es para jóvenes menores de 30 años: lo confirma la Seguridad Social",
+      "url": "https://www.informacion.es/videos/2026/12/03/ingreso-minimo-vital-jovenes-menores-137150889.html"
+    },
+    {
+      "title": "OkDiario - La Seguridad Social lo confirma: se permite cobrar el Ingreso Mínimo Vital aunque encuentres trabajo y supe...",
+      "url": "https://okdiario.com/economia/seguridad-social-lo-confirma-permite-cobrar-ingreso-minimo-vital-aunque-encuentres-trabajo-superes-6-000-euros-anuales-21279991"
+    },
+    {
+      "title": "La Vanguardia - La economía de EE.UU. sorprende al destruir 6.000 puestos de trabajo en noviembre - La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUdKTUN5NlVFUXdTWV9lZm5ONWJQZzRtbWJMd250UmJrN3B2bDFIVjYxWGNxREFLZWtEYTlKMGJpOEk5RS0weXRfWGxrU2hLbEZZVGNMZzctOWpyV05MM2kzTHlXQWV4MFRZcEExOGsxUHEydko0dk0teXZoS0xBN0RnVlhvRXhVRHo2S3RPcnlnQ012aHM1bU1waGxnU09jSDk3dmZ6Y1V1UE5la1JJd2hKTGZxb25PMkl6bThraFpCeWNE0gHKAUFVX3lxTE9iZEd5U1FWRS1sV21JNUdVdXh4dXJIQ0YxOXNPdVJwR1k3c09TTUphUDBRQnhJR1NQakJrbWQ5OFQ1NTJxMW9MakNTaUMtVTMtLW5fQ3p1M2UxQTQ1R0pJSFRRVUdRTmlwZlA4NW1pa2RiVU5sZlNkcGFkTTFVcDJtZzNuSzEwbXVJV2pkQVJyMGdid3lVZE9qb2NJaU96ZjY4WHJyUlRyQVhCemlUN3RVQnBTaDM1YWFNeXY2LUZvR3Rza2h2dU5JdFE?oc=5"
+    },
+    {
+      "title": "Yahoo - Economía EEUU pierde inesperadamente puestos de trabajo en noviembre, pero tasa de desempleo cae al 4,0% - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkJ3eW1ua1F5dWxELVh4Vmw5YmROV3RVMmlVbFdvNWtibTNrNkZIUmhlZ1Q5N1huSjh3enkxVjFpWmRmWHowUFdxamNfR21XNFMwampSeGFoakJPZmt0SWtmUENIOGlBcm84XzhRcHU3SGQ0cE9mZk8xQ05oQ3duVGlZWkVmYldOSmZzcWNqdXlxLUtweFdmNnZwTVhweHNySU1GeQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "trabajo",
+  "date": "2026-12-04",
+  "slug": "ea1e829f9b293bd2",
+  "created_at": "2026-12-04T20:01:38.110787+05:30"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Actualités du TGV : entre innovations de design et défis opérationnels",
+  "description": "Le point sur l'actualité du TGV en France, marqué par le déploiement de nouveaux modèles Inoui, des critiques sur la qualité de service et des perturbations récurrentes.",
+  "category": "Transports",
+  "image_query": "TGV Inoui train station France",
+  "paragraphs": [
+    "Le réseau ferroviaire français fait face à une actualité contrastée concernant le TGV. D'une part, le nouveau TGV Inoui, dont le design a été conçu par le studio japonais Nendo, suscite un intérêt croissant, notamment pour ses éléments de design intérieur. D'autre part, les usagers continuent de faire part de leur mécontentement face à la dégradation de la qualité de service. Des signalements récents font état de suppressions de lignes, comme celle du TGV Paris-Nice en fin de journée, et de difficultés récurrentes sur certains axes, qualifiées de « parcours du combattant » par les voyageurs quotidiens.",
+    "La fiabilité du réseau reste également un sujet de préoccupation majeure. Des incidents techniques, tels que des pannes de train en gare de l'Est ou des blocages prolongés en tunnel, continuent d'impacter le trafic et les passagers. Parallèlement, le paysage de la distribution évolue, avec l'arrivée de nouveaux acteurs comme Uber permettant désormais la réservation de billets, une offre que les usagers comparent avec les services de SNCF Connect."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Nice-Matin - « Cette décision est une catastrophe » : l’incompréhension des usagers de la SNCF face à la disparition du TGV Paris-Nice de fin de journée",
+      "url": "https://www.nicematin.com/societe/transports/cette-decision-est-une-catastrophe-l-incomprehension-des-usagers-de-la-sncf-face-a-la-disparition-du-tgv-paris-nice-de-fin-de-journee-10768953"
+    },
+    {
+      "title": "Actu.fr - Retards, suppressions de TGV… Vivre au Mans et prendre le train pour aller à Paris : « un parcours du combattant »",
+      "url": "https://actu.fr/pays-de-la-loire/le-mans_72181/retards-suppressions-de-tgv-vivre-au-mans-et-prendre-le-train-pour-aller-a-paris-un-parcours-du-combattant_65122733.html"
+    },
+    {
+      "title": "pragmatika.media - Le studio japonais nendo a conçu le nouveau TGV INOUI en France. - pragmatika.media",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3FINTdiZW1ielJsNVRRbEhEVmdwTDY3eUFvanNjUV91XzAtT0czR2ttWUNFelFUQzdUS3lEcGFTbHFIVUoybU0zaDc5SXF6OEFTd1BXU0pjZl9pNmxlOUg3S2hOTlU3UjhrNHlKZWdvLTNsczdrZHIzZS1weFlGejZINnFEczRQUkFBMVBHaFltZmdMaXQ0MkQ5VWUtd2ZLWXFyX1BtME5JTjJpd1gzdWFlQmJKR05UQWhzem5n?oc=5"
+    },
+    {
+      "title": "Selectra - Uber vend désormais vos billets de TGV : ce que vous gagnez vraiment par rapport à SNCF Connect - Selectra",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdXhDVldBTHprRVViRDV1SzkweW1fd0h0Yld3cEtKR1p5MGhyZS1qRUhFN3V6LWt3b2JrMEFyaFFsczEzOUY2TWRra3ppdFdhNGNFYXEydFFaUTdVeTFmRnJ6WEdrQ0ltVkkzODVnZ3FjWUh2aTFNcDB1QzJCaGhZeUlhLWFic01yd2Jv?oc=5"
+    },
+    {
+      "title": "L'Union - Le trafic ferroviaire perturbé à la gare de l’Est en raison de la panne d’un train - L'Union",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbzlNYzBmWmRjbFl4SGczdHhqZndFbmJEbFBGLVRpcDlXTXBUVzFRQTNMa3BPMEE3bFBvVDBlVFRpeENKVzlENUJfdTY1MTk2ZElsR3VmVHhUWi14eGJ1Z1ZreERPMzJnNHJqZkEyeUd6TFZUQWh4Z2RxaFVpYmN1MGs0STIzV3lQeEdjQTZkQ2JLX3E5bDNhbk5ObkluazJfcEJTRlZoZEk1N2diX2VBSS0wUHppWU5ULWlESVFNN08wWnlnR0l3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tgv",
+  "date": "2026-12-04",
+  "slug": "7afee6ac839c7f8b",
+  "created_at": "2026-12-04T19:35:01.016531+05:30"
+}

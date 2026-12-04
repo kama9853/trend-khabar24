@@ -1,0 +1,35 @@
+{
+  "title": "ユーロ圏の10月小売売上高は0.4%増、欧州統計局が発表",
+  "description": "欧州連合（EU）統計局の発表によると、2026年10月のユーロ圏における小売売上高は前月比で0.4%増加したことが明らかになりました。",
+  "category": "経済",
+  "image_query": "Eurozone economy, European Union flag, retail shopping, economic statistics",
+  "paragraphs": [
+    "EU統計局は、2026年10月のユーロ圏の小売売上高が前月比で0.4%増加したと発表しました。この結果については、時事通信やInvesting.comなどの複数のメディアが報じています。",
+    "今回の統計は、ユーロ圏の個人消費動向を示す重要な指標として注目されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ファイナンス - 10月のユーロ圏小売売上高、0．4％増＝EU統計局(時事通信)",
+      "url": "https://finance.yahoo.co.jp/news/detail/54395879c2ce6caff1a98e76e7733ea02d6cd60e"
+    },
+    {
+      "title": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース - ユーロ圏の小売販売量、2026年10月に0.4%増加",
+      "url": "https://jp.investing.com/news/economic-indicators/article-93CH-1779578"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "経済指標",
+  "date": "2026-12-04",
+  "slug": "71deb7d5c19ced79",
+  "created_at": "2026-12-04T19:51:49.246380+05:30"
+}

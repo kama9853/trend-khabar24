@@ -1,0 +1,50 @@
+{
+  "title": "Kaffee-Markt unter Druck: Steigende Preise für Agrarrohstoffe",
+  "description": "Während lokale Kaffeeröstereien wachsen, stehen die globalen Rohstoffmärkte unter Preisdruck. Gleichzeitig beleuchten neue Berichte gesundheitliche Aspekte des Kaffeekonsums.",
+  "category": "Wirtschaft",
+  "image_query": "coffee beans, coffee roasting, commodity market, coffee cup",
+  "paragraphs": [
+    "Der globale Markt für Agrarrohstoffe steht derzeit unter Beobachtung, da die Preise für wichtige Güter wie Kaffee und Zucker unter Druck geraten sind. Laut Berichten von Capital.de und MarketScreener Schweiz spiegeln die aktuellen Marktbewegungen eine angespannte Situation bei den Rohstoffpreisen wider.",
+    "Ungeachtet der globalen Marktlage zeigt sich im lokalen Bereich eine anhaltende Begeisterung für das Handwerk: Verschiedene regionale Röstereien, etwa in der Seenplatte oder in Augsburg, verzeichnen ein stetiges Wachstum. Parallel dazu wird in der Gesundheitsberichterstattung regelmäßig über die Auswirkungen des Kaffeekonsums auf den menschlichen Körper, wie etwa den Schutz vor Diabetes oder Lebererkrankungen, diskutiert."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Capital.de - Kaffee und Zucker: Warum sind Agrarrohstoffe gerade so teuer?",
+      "url": "https://www.capital.de/geld-versicherungen/kaffee-und-zucker--warum-sind-agrarrohstoffe-gerade-so-teuer---38645540.html"
+    },
+    {
+      "title": "MarketScreener Schweiz - Londoner Kakao steigt auf höchsten Stand seit einem Monat, Zucker legt ebenfalls zu",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/softs-londoner-kakao-steigt-auf-hoechsten-stand-seit-einem-monat-zucker-legt-leicht-zu-ce7851dcdc8bf522"
+    },
+    {
+      "title": "HNA - Kleine Dorf-Rösterei wächst immer weiter: „Ich wollte die besten Kaffees der Welt rösten“ - HNA",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLWJ3YTNpbzhFQjFzM1RxamtROTNiUl9LaFZMUDRsY01Nc283WTdDaUV6aFVYd1lxTlVzVk5XdHdaU1hMaHRMc2JiY2NGSGN0c3NzZ3AwWkI5ZlBsbXhTaDZuUWpwYzBTVnBBb3JqMnltdzF1M21jMEFQUFZJMGN3OGJfWVc2NXl0aThwYnZZdmRNc0lVUkc0aVRjNEMzT1RqQTBNcjFrU19sR2VHRHBDWHpEZzNvX2JZZzBmaXY0Rk9qZ0ZOcUJyc2xQQ00xNlE1S2htbnRpU1lwZFU5WDY4?oc=5"
+    },
+    {
+      "title": "Augsburger Allgemeine - „Koffein wirkt bei mir nicht“: Warum dieser Schreiner aus Augsburg jetzt Kaffee röstet und verkauft - Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeTFKeHFFLTR1M2k0YS1qeHNMUk1HZW53ZEZsdVFzX29OMENYUFp0RHVMYVZlODlUQW0zVnN6TE9PV2hLRWdJY2k3MjI2a3NYVnhmWlgzZG9ucm0yVkpjQ0I2NFhrUGRYdUlOTmpuMEZVejYxbmZmRDg2emV1OTQ1NVc2U09HUXhRRkx6ZFlSUVREbEdhOVFOQklnb2ZfUFlsam82QURNSHFoNWpnQ1lHNmRaVzh4bXBQLWwyV3oyclVJZHF3U2NMVS04WFVnNWI2UE9WUFF3eTJwNmc4WEFWZnptVHlxZU9D?oc=5"
+    },
+    {
+      "title": "Blick - Mehrere Tassen Kaffee am Tag? Was das für deine Leber bedeuten könnte - Blick",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTmtxbjQwczFNMGJhV1UzbDU4NDhDdUZQZkFINEtDN000OGRvZXAyWHFIeFoySWpJdXluaEJUcUlNZlVmUzhlU19lU2JIc2Z3Z3BKWjc3ZmtzeDZ1NktQamlZUzc5UlQyOVVEaTJJZzNfeGJQNTBqS2IyS09xM1o4cXpKallYa1pzVUtaQ3dBM3hJSmFNalBCLVpQbkxjUmluQTdaVE5MWUlDM2dCYVNBYTdGc1dndw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kaffee",
+  "date": "2026-12-04",
+  "slug": "b8077e5c7de1ae48",
+  "created_at": "2026-12-04T20:07:57.448278+05:30"
+}
