@@ -375,13 +375,18 @@ RULES:
 - Sensitive medical, financial, election,
   crime and emergency claims require human review.
 - Return valid JSON only.
-
+- Always generate image_query in English.
+- Use 2 to 6 specific image search keywords.
+- Focus on the main person, place, organization or subject.
+- Never suggest an unrelated photograph.
+- Avoid generic words like breaking news or trending news.
 Required JSON format:
 
 {{
   "title": "News title",
   "description": "SEO description",
   "category": "News category",
+  "image_query": "English image search keywords",
   "paragraphs": ["Paragraph 1", "Paragraph 2"],
   "verified": false,
   "requires_review": true,
@@ -492,7 +497,8 @@ uncertain or potentially harmful claims.
             )
 
         article[key] = value.strip()
-
+    image_query = article.get("image_query", "")
+    article["image_query"] = image_query.strip()[:200] if isinstance(image_query, str) else ""
     paragraphs = article.get(
         "paragraphs", []
     )
