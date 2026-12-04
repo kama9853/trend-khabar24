@@ -1,0 +1,55 @@
+{
+  "title": "ICE Expands Social Media Monitoring Amid Reports of Increased Enforcement",
+  "description": "Reports indicate U.S. Immigration and Customs Enforcement is intensifying social media surveillance, while local communities report increased detention activity.",
+  "category": "Immigration",
+  "image_query": "ICE agent, immigration enforcement, social media monitoring, US government building",
+  "paragraphs": [
+    "U.S. Immigration and Customs Enforcement (ICE) has reportedly intensified its efforts to monitor social media activity, according to investigations by Telemundo, Univision, and El País. These reports suggest that the agency is utilizing digital surveillance as part of its broader enforcement strategy, raising concerns among privacy advocates regarding civil liberties and freedom of expression.",
+    "Concurrent with these reports, local news outlets have documented increased ICE activity across several regions. In California, officials in Brentwood have issued statements following reports of local detentions, while The Press Democrat reported that at least seven individuals were taken into custody in Sonoma County. Additionally, reports from Oregon describe community disruptions linked to mass immigration appointment scheduling."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Telemundo - ICE intensifica esfuerzos para monitorear publicaciones en redes sociales, según una investigación",
+      "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841"
+    },
+    {
+      "title": "Univision - Plan de ICE para revisar publicaciones en redes sociales genera dudas sobre privacidad y libre expresión",
+      "url": "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video"
+    },
+    {
+      "title": "EL PAÍS - El ICE amplía la vigilancia de redes sociales para alcanzar la cuota de 3.000 arrestos diarios, según una investigación",
+      "url": "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html"
+    },
+    {
+      "title": "Contra Costa News - Following More ICE Detentions, Brentwood Mayor Issues Second Statement - Contra Costa News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekVMbE9yeFFtMkhpM2RGWTAxUmdZTGJzTXpkdEk2Y2hKenhzdVJvTlh0T3lOUkh1dmFfa2ZKZW1ONUZiV3FXbnd6VTBESnhmS21aMnIwZWdTRVBmTTdMR2UtYzI0eXRCQjJ0R1gyb2l0QWxsVmRoejBEMHBGTW90V0JEM0tEMmJueEpDam1meUhlR3ZPSjhuV3M3T2trN1NLV3JjYWh5Tkh0Zw?oc=5"
+    },
+    {
+      "title": "Contra Costa Herald - Brentwood mayor issues another statement following reports of ICE activity in city - Contra Costa Herald",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQW4tTU96RzNybFZPQnk1U25lVXJlZlYtLXFlZkRCTktURjhMOWZOWWpqajFaVEp2VDI4cThPLTUyYXBVcFBLMHFxVWNRWkNndk9YY055QUJua3N4Nk80TGprRG5hTGJEX2NnTi1xTWdJb19FNl9iZk5iNGNLaU5laDB0cTR3bWpSYUdVMHpFcE5MNUU5TVcxRUF4bGZ2MEo2all3TWVuRm9CN1ZlNWFQSXhpcw?oc=5"
+    },
+    {
+      "title": "The Press Democrat - Al menos 7 personas fueron detenidas por agentes de ICE en el Condado de Sonoma - The Press Democrat",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTnpod2RhVklrcWF4OTl6VUpFWUZlYWN1V0piV3FXRFpuMFNMYTZlYWZCUWFaeEl5aW5DSllTcndKcVktQ0lKbXVrMnV1N216WmlYYUpQUkxoZkotU2hfTGhBUHZUdGN3bHhSZi03TTYxX0I2dVg2ZFVfMk00bU5ETlhORHYxQjE1VFFBZDE3VndKTk1PblRvVF9McWZIaFFVZXNyZmRNcXpzMWZtZWJBQ3hXdDR4U2pGa0twR1J3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "servicio de control de inmigración y aduanas",
+  "date": "2026-12-04",
+  "slug": "8b4f1e680c732069",
+  "created_at": "2026-12-04T17:28:04.015410+05:30"
+}

@@ -76,5 +76,15 @@
   "topic": "dispatch season 2",
   "date": "2026-12-04",
   "slug": "21c167e380def458",
-  "created_at": "2026-12-04T12:14:37.761727+05:30"
+  "created_at": "2026-12-04T12:14:37.761727+05:30",
+  "image": {
+    "path": "images/21c167e380def458.svg",
+    "alt": "Trend Khabar 24 - Entertainment",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
 }

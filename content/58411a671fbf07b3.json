@@ -51,5 +51,15 @@
   "topic": "ゴジラエルニーニョ",
   "date": "2026-12-04",
   "slug": "58411a671fbf07b3",
-  "created_at": "2026-12-04T12:18:30.634567+05:30"
+  "created_at": "2026-12-04T12:18:30.634567+05:30",
+  "image": {
+    "path": "images/58411a671fbf07b3.svg",
+    "alt": "Trend Khabar 24 - 社会",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
 }

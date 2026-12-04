@@ -1,0 +1,61 @@
+{
+  "title": "Großbritannien plant schärfere Gesetze gegen Ticket-Wiederverkäufer",
+  "description": "Die britische Regierung plant eine neue Gesetzgebung, um den Ticket-Weiterverkauf zu regulieren und hohe Bußgelder für Plattformen einzuführen.",
+  "category": "Wirtschaft",
+  "image_query": "concert ticket, stadium crowd, UK government building",
+  "paragraphs": [
+    "Die britische Regierung unter der Führung von Burnham plant eine Gesetzesinitiative, um den unregulierten Weiterverkauf von Tickets für Live-Veranstaltungen einzudämmen. Wie unter anderem 'The Guardian' und 'The Hollywood Reporter' berichten, sollen Ticket-Resale-Plattformen bei Verstößen mit erheblichen Geldstrafen belegt werden, um die Praxis des sogenannten Ticket-Scalpings zu unterbinden.",
+    "Während die Gesetzgebung in Großbritannien vorangetrieben wird, laufen für Fans in Deutschland, Österreich und der Schweiz die Vorbereitungen für zahlreiche Konzertankündigungen im Jahr 2027, darunter Auftritte von Künstlern wie Bruno Mars und den Backstreet Boys. Ticketmaster ist dabei als Anbieter für verschiedene Vorverkaufsphasen involviert."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "The Times - Burnham’s crackdown on touts will only lead to higher prices",
+      "url": "https://www.thetimes.com/culture/music/article/burnhams-crackdown-on-touts-3cm5rskm7"
+    },
+    {
+      "title": "The Hollywood Reporter - Music and Sports Fans, Rejoice: The U.K. Fast-Tracks Law to Ban Live Event Ticket Scalping",
+      "url": "https://www.hollywoodreporter.com/business/business-news/uk-law-ban-live-event-ticket-scalping-1236764839/"
+    },
+    {
+      "title": "The Guardian - Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation",
+      "url": "https://www.theguardian.com/money/2026/dec/01/touting-legislation-ticket-resale-websites-fines"
+    },
+    {
+      "title": "Ticketmaster Österreich - Bruno Mars kündigt neue Termine der \"The Romantic Tour\" für 2027 an: Stadion-Konzert in Wien bestätigt - Ticketmaster Österreich",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHdWQUh5dXVadi1UQnN6MEktSUNybGJHS3NSdFFJT2l1SmtaMUJ0R2dfZFVfWEVWYXpsMzZOZFJaVG13U3BJZjkwMWNJZ0cxeW9VMTNVTndhUXZsRmdCMkM5QUxnZlF0cVFrVklnSjdpME1qOXhVNnNRbE9BelpRcUo4ZDVQTG9kY19lQzFmQmtRb3RWTnVidVVENi1heUNYekpTV2RuSDhUeWs1b3N6QQ?oc=5"
+    },
+    {
+      "title": "Ticketmaster Schweiz - Bruno Mars live in Zürich: Jetzt für den Artist Presale anmelden - Ticketmaster Schweiz",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmxoYktubE5ReG5RUzVxd3BMb3ZKOExLX1IySjkwLVZaY3FrX2t5OXFiNkFpZFFyZGF4Q0tlNzlKdjR4ZElxa2V6bnJsNG1BMHRrT2pYU1JjUkVUdWQzWHBsS0tpNUpyRmNiZ0ZsdVhuY1JXdlZPVi1CR25uRGpIenJxZ2N3b3RqeUg0NGw5ZlQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ticketmaster",
+  "date": "2026-12-04",
+  "slug": "282ec13ef2bf744d",
+  "created_at": "2026-12-04T17:11:39.023143+05:30",
+  "image": {
+    "path": "images/282ec13ef2bf744d.jpg",
+    "alt": "Reference image: Ticketmaster Dominates the U.S. Ticketing Landscape (Apr. 2023 Mar. 2024).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ticketmaster_Dominates_the_U.S._Ticketing_Landscape_(Apr._2023_Mar._2024).jpg",
+    "author": "Statista",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

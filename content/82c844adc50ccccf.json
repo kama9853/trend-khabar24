@@ -1,0 +1,56 @@
+{
+  "title": "Bundesliga-Auftakt und Debatten um Spielerbelastung",
+  "description": "Der FC Bayern München eröffnet den Bundesliga-Spieltag gegen den SC Paderborn, während die Spielergewerkschaft FIFPRO erneut vor der hohen Belastung der Profis warnt.",
+  "category": "Sport",
+  "image_query": "FC Bayern Munich Allianz Arena football match",
+  "paragraphs": [
+    "Der FC Bayern München startet in den aktuellen Bundesliga-Spieltag mit einer Begegnung gegen den SC Paderborn. Wie unter anderem der Kicker und die Süddeutsche Zeitung berichten, steht das Spiel im Fokus des Interesses, wobei Fragen zur personellen Aufstellung des Rekordmeisters offen bleiben.",
+    "Parallel dazu wächst der Druck auf die Fußballverbände: Die Spielergewerkschaft FIFPRO fordert laut Berichten von FAZ und Deutschlandfunk verstärkt Schutzmaßnahmen für Profis. Angesichts der hohen körperlichen Belastung mahnt die Gewerkschaft mehr Ruhephasen für die Spieler an."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Kicker - Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
+      "url": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel"
+    },
+    {
+      "title": "SZ.de - Fußball-Bundesliga - FC Bayern eröffnet Spieltag gegen Paderborn - Bayern - SZ.de",
+      "url": "https://www.sueddeutsche.de/bayern/fussball-bundesliga-fc-bayern-eroeffnet-spieltag-gegen-paderborn-dpa.urn-newsml-dpa-com-20090101-261204-930-93813"
+    },
+    {
+      "title": "Deutschlandfunk - Schutzmaßnahmen gefordert - Belastung im Fußball: Spielergewerkschaft FIFPRO schlägt Alarm - Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLW1Dd1FmV3RiNXV2VW1hRFJxWVNQSE5jVFhCVmVSTHJwQm8xNGIySFFQQ2g4R1NyUEVGV0JTdnRJN1NnRU5kckl6bWhWRUllU0hqOWQwLXV1UmtJc2ZGdWlLT1pIdnFCUUZ4Zms3Z2VWRjRDbFpSTXdFck45YkswOVBGNDVnaURzcmlaMU9sUnU1a1czcnlLcHlGZ1Q3enlSdUxFOHh3?oc=5"
+    },
+    {
+      "title": "FAZ - Spielergewerkschaft Fifpro fordert mehr Freizeit im Fußball - FAZ",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEdpMzdIa2liZHplWUxSUUxzSFUtc1ZLWm5vTGhmdFJWLWJWc3BEd09hVHRPXzVjUVdCeTFfSmhmRWJSa2pZbXhLRUJfcUNyMGxFdGNvVkJZXzJveTVaQXowb1I3OGZoaTZHcGcyNkhnOEFSbExpcUx4cjRPZDJUWTJLTGdYV3dKV1dlNzRteDVPZ01QNEVpVFprd1JhcG1Tdl9nY2lycXJrazJTYUJodVNzQ00xS2JZM1J3V0ZWcXg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fußball",
+  "date": "2026-12-04",
+  "slug": "82c844adc50ccccf",
+  "created_at": "2026-12-04T17:24:55.868370+05:30",
+  "image": {
+    "path": "images/82c844adc50ccccf.png",
+    "alt": "Reference image: Fussball-Bundesliga 2009.-10..png",
+    "source": "https://commons.wikimedia.org/wiki/File:Fussball-Bundesliga_2009.-10..png",
+    "author": "Created by: Lencer (Talk)Edited by: F.Pavkovic (Talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

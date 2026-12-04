@@ -1,0 +1,35 @@
+{
+  "title": "বিশ্ববাজারে জ্বালানি তেলের দাম কমেছে",
+  "description": "যুক্তরাষ্ট্রের জ্বালানি সরবরাহ বৃদ্ধির ফলে আন্তর্জাতিক বাজারে অপরিশোধিত তেলের দাম কমেছে বলে বিভিন্ন গণমাধ্যমে উঠে এসেছে।",
+  "category": "অর্থনীতি",
+  "image_query": "crude oil barrels, global oil market, fuel price chart",
+  "paragraphs": [
+    "আন্তর্জাতিক বাজারে জ্বালানি তেলের দামে নিম্নমুখী প্রবণতা লক্ষ্য করা গেছে। বাংলা ট্রিবিউনের প্রতিবেদন অনুযায়ী, যুক্তরাষ্ট্রে জ্বালানি সরবরাহ বৃদ্ধির ফলে বিশ্ববাজারে তেলের দাম আরও কমেছে।",
+    "এনটিভিবিডি-এর তথ্যমতে, বিশ্ববাজারে জ্বালানি তেলের দাম হ্রাসের বিষয়টি নিশ্চিত করা হয়েছে। সরবরাহ পরিস্থিতির উন্নতির কারণে এই দরপতন ঘটেছে বলে ধারণা করা হচ্ছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Bangla Tribune - যুক্তরাষ্ট্রের সরবরাহ বাড়ায় তেলের দামে আরও পতন",
+      "url": "https://www.banglatribune.com/foreign/985077/%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%B0%E0%A6%AC%E0%A6%B0%E0%A6%BE%E0%A6%B9-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F-%E0%A6%A4%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%AA%E0%A6%A4%E0%A6%A8"
+    },
+    {
+      "title": "Ntvbd - বিশ্ববাজারে জ্বালানি তেলের দাম কমলো",
+      "url": "https://www.ntvbd.com/world/news-1847093"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "জ্বালানি",
+  "date": "2026-12-04",
+  "slug": "ca114d5338c2505a",
+  "created_at": "2026-12-04T17:31:43.366998+05:30"
+}

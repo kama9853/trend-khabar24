@@ -1,0 +1,55 @@
+{
+  "title": "Desarticulada una organización criminal vinculada a los Ñetas en Madrid",
+  "description": "Las autoridades han detenido a doce personas, incluido el presunto líder, en una operación contra el narcotráfico en el distrito de Puente de Vallecas.",
+  "category": "Sucesos",
+  "image_query": "Spanish police operation, Puente de Vallecas, Madrid police, crime scene tape",
+  "paragraphs": [
+    "Una operación policial desarrollada en el distrito madrileño de Puente de Vallecas ha culminado con la desarticulación de una organización criminal presuntamente vinculada a la banda de los Ñetas. Según informan diversos medios como El Mundo y El País, un total de doce personas han sido detenidas, entre las que se encuentra el supuesto cabecilla del grupo.",
+    "Durante el operativo, las fuerzas de seguridad han incautado diversas cantidades de droga y armas de fuego. De acuerdo con reportes de ABC, la banda utilizaba un local de apuestas como tapadera para sus actividades ilícitas. La investigación, que ha movilizado a las autoridades en la capital, continúa abierta para esclarecer el alcance total de la red delictiva."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - Golpe a la cúpula de los Ñetas en Puente de Vallecas: 12 detenidos y requisadas armas de fuego y droga",
+      "url": "https://www.elmundo.es/madrid/2026/12/04/6b119deee4d4d84e468b459e.html"
+    },
+    {
+      "title": "EL PAÍS - Doce detenidos, entre ellos el líder de los ‘Ñeta’, por tráfico de drogas en Madrid",
+      "url": "https://elpais.com/espana/madrid/2026-12-04/doce-detenidos-entre-ellos-el-lider-de-los-neta-por-trafico-de-drogas-en-madrid.html"
+    },
+    {
+      "title": "Cadena SER - Desarticulada una organización criminal vinculada a los Ñetas en Madrid",
+      "url": "https://cadenaser.com/cmadrid/2026/12/04/desarticulada-una-organizacion-criminal-vinculada-a-los-netas-en-madrid-radio-madrid/"
+    },
+    {
+      "title": "ABC - Un local de apuestas como tapadera y cocaína en las papeleras: cae una banda de los Ñetas en Puente de Vallecas - ABC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSTBYR3Y2aktSM3k0ZWs0UkJ4OVUyazladWd5UC11NzZ4QTZqWlQ3ZTlkQTQwbzBqVGRxVEUxcDVHTmJ5dFdsdGRNbDhVc0t0OW1BTVFhNEM1QzFlWGdUTlYtUVRTQkpHS2RYcmlNYm1CYWZNdTFTNWNXVEFZNFBMTHdOQWRzTGpKUGJMLUl1eUd6QTIxZndfUnMwdlZHWS02Q0FQUnJ1bGgtZ1XSAbABQVVfeXFMT3pRWXE4aHp4U250bWtKWnBJMEFsT2NPYTcwbFhSaVYzclVWcUNyTXd6Nl9qNkxub1BGSTBTV3RYOWNFNGtSclBpYVE0RDR4cnh0VktHV0w3Q2pWc3VXdXAzWFE4UVRkbG1JcUhOLXpDR3pSQkEtMVZ6bVkzcEE5WGNTZFBld1RMbDMzZ2p5QmlaaWtzMGZFcFZ2TUlKMW41NmJ4ckhid0RnTlpoV3pEUWw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ñetas",
+  "date": "2026-12-04",
+  "slug": "5d0ae73b9ea7fde0",
+  "created_at": "2026-12-04T17:19:26.492141+05:30",
+  "image": {
+    "path": "images/5d0ae73b9ea7fde0.svg",
+    "alt": "Trend Khabar 24 - Sucesos",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
+}

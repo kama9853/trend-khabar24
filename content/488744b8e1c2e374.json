@@ -1,0 +1,61 @@
+{
+  "title": "F1 : Max Verstappen domine les premiers essais libres à Abou Dhabi",
+  "description": "Pour le dernier Grand Prix de la saison 2026, Max Verstappen a signé le meilleur temps lors de la première séance d'essais libres sur le circuit de Yas Marina.",
+  "category": "Sport",
+  "image_query": "Max Verstappen Formula 1 Abu Dhabi Yas Marina circuit",
+  "paragraphs": [
+    "À l'occasion du dernier Grand Prix de la saison 2026, Max Verstappen a pris les devants lors de la première séance d'essais libres (EL1) à Abou Dhabi. Le pilote néerlandais a réalisé le meilleur chrono, devançant les Ferrari de Charles Leclerc et Lewis Hamilton, selon les informations rapportées par plusieurs médias spécialisés dont L'Équipe et Motorsport.com.",
+    "Ce week-end sur le circuit de Yas Marina marque également une étape symbolique pour le pilote français Pierre Gasly, qui s'apprête à battre le record de départs en Grand Prix détenu par Alain Prost. Par ailleurs, en marge de la compétition, Max Verstappen a récemment officialisé qu'il attendait son deuxième enfant avec Kelly Piquet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Pour le dernier Grand Prix de la saison, Max Verstappen signe le meilleur temps des premiers essais à Abu Dhabi",
+      "url": "https://www.lequipe.fr/Formule-1/Actualites/Verstappen-meilleur-temps-des-premiers-essais-a-abu-dhabi-devant-leclerc-et-hamilton/1748386"
+    },
+    {
+      "title": "Motorsport.com France - EL1 - Max Verstappen devance les Ferrari à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/el1-gp-abu-dhabi-verstappen-devance-ferrari/10880346/"
+    },
+    {
+      "title": "Le Mag Sport Auto - F1 – EL1 à Abou Dhabi : Verstappen débute idéalement devant Leclerc et Hamilton - Le Mag Sport Auto",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcll5dDBQTTV3VDcyY1FSWVpNLXE4MzRINllGMW9fbndWbUdQMEZSaGFSUzNaWXdwZnoyNm5sQ0V0eFhVeFJ0cGRoZlVXSmNPWjFJVnlzWWxJbVhlZFh5Z1NXSDZDTmZkeGw5SU5XNXA1VUtqaE5LLXBrNnJjSjdPZmFXWXRVWU5sQnVNYXotVjVIdkRKWmRRZktrek9MV25nSFhiT0NfYTZtSW9lVGVzVjB6dmRfYVM0aWY2alFNTQ?oc=5"
+    },
+    {
+      "title": "Motorcycle Sports - GP d'Abou Dabi FP1 : Verstappen le plus rapide devant Leclerc et Hamilton, tandis qu'Iwasa brille chez Red Bull - Motorcycle Sports",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRjd5REUzVEFSZnFYRkUxWTdpUHN1UXptNkZPYVhPbFJWMjRfbmN5UnJlYnpNanJFLW1TZnEtN1ZPUk02TnpEWjJEcXF2aEpIQVVWUDJGN0hYcjM5Rmd1a0JuVi1VbU5YZWF3eHdyeE80QnBqRUh3SXZnaWJuTjZ1R0JHSm13bF8ybHhMWVN5TThONS1lQlBsWjBBMzR4N2tfakUtSmdkYzNOblZWTFpaVDIyaEhUOHZQS0tkdUNyQ200c1BFQ0FqR3hwSWFUcnhjTVlYNUFWTHQ?oc=5"
+    },
+    {
+      "title": "Dosya Haber - F1 : à Abou Dhabi, Pierre Gasly va dépasser le record d'Alain Prost - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0pHUlFRRzRlTnZVb3cxU05ZWnlUbGZPUC1EcU9EaGxPTGszMnk2b3VMbXRlR0RuUE5qd3lvRkI4VUxieFczQW1yQUppSEZSekktakVGMGtUTG1MX003alg1ZUZ2ME1GX05iSWk0TmhvQmVLWWhkN0Nid09uZ2l2YlUtYll3YUJCNzJWQ3BGVnIwQmhNM0FjVUVEOEI2ZnB1bnZwcFRSSGZRUm8?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grand prix de formule 1 d'abou dabi",
+  "date": "2026-12-04",
+  "slug": "488744b8e1c2e374",
+  "created_at": "2026-12-04T17:21:13.319255+05:30",
+  "image": {
+    "path": "images/488744b8e1c2e374.jpg",
+    "alt": "Reference image: Etihad (Abu Dhabi Grand Prix Livery), A6-BLV, Boeing 787-9 Dreamliner (49570156078).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Etihad_(Abu_Dhabi_Grand_Prix_Livery),_A6-BLV,_Boeing_787-9_Dreamliner_(49570156078).jpg",
+    "author": "Anna Zvereva from Tallinn, Estonia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Debate Intensifies Over the Future of the Quebec Model",
+  "description": "Prominent Quebec media outlets are calling for a re-evaluation of the provincial state model, sparking a broader discussion on governance and administrative efficiency.",
+  "category": "Politics",
+  "image_query": "Quebec National Assembly, Montreal cityscape, Quebec government building",
+  "paragraphs": [
+    "Several major Quebec news organizations, including Le Journal de Montréal, La Presse, and Le Devoir, have recently published editorials and opinion pieces advocating for a critical review of the current Quebec state model. These publications suggest that the province faces significant challenges regarding administrative efficiency and the need to adapt its governance structures to meet future demands.",
+    "The discourse highlights a shared concern among commentators that relying on past practices may not be sufficient to address contemporary issues. While the specific proposals vary, the consensus across these independent outlets points to a growing public and media appetite for structural reform within the provincial government."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Montréal - Revoir le modèle québécois",
+      "url": "https://www.journaldemontreal.com/2026/12/04/revoir-le-modele-quebecois"
+    },
+    {
+      "title": "La Presse - Efficacité de l’État | Pour que le passé ne soit pas garant de l’avenir",
+      "url": "https://www.lapresse.ca/dialogue/lettres-d-opinion/2026-12-04/efficacite-de-l-etat/pour-que-le-passe-ne-soit-pas-garant-de-l-avenir.php"
+    },
+    {
+      "title": "Le Devoir - Libre opinion | Le recadrage de l’État québécois est un défi encore possible",
+      "url": "https://www.ledevoir.com/opinion/libre-opinion/1029653/recadrage-etat-quebecois-est-defi-encore-possible"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "le journal de montréal",
+  "date": "2026-12-04",
+  "slug": "334f8e3395ad16c8",
+  "created_at": "2026-12-04T17:22:35.248783+05:30",
+  "image": {
+    "path": "images/334f8e3395ad16c8.jpg",
+    "alt": "Reference image: Affiche du journal Le Devoir, Rue Saint-Vincent, Montréal, QC, vers 1924.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Affiche_du_journal_Le_Devoir,_Rue_Saint-Vincent,_Montr%C3%A9al,_QC,_vers_1924.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

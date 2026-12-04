@@ -1,0 +1,51 @@
+{
+  "title": "Canadian Weather Outlook: Mild Conditions Possible Through December",
+  "description": "Meteorologists are analyzing potential weather patterns for December in Canada, with reports suggesting the possibility of milder temperatures leading up to the holiday season.",
+  "category": "Weather",
+  "image_query": "Canadian winter landscape, snowy weather, thermometer, winter season",
+  "paragraphs": [
+    "As Canadians head into the final month of 2026, weather experts are evaluating whether the country will experience a milder December. According to reports from the Journal de Québec and MétéoMédia, there is speculation regarding whether the month will remain relatively warm leading up to Christmas, with some analysts looking at historical data to see if past weather trends might repeat.",
+    "Additionally, Radio-Canada reports that the influence of a 'Super El Niño' is being monitored to determine its potential impact on winter conditions, particularly across the Maritimes. While long-range forecasts remain subject to change, the current outlook highlights a period of uncertainty regarding the severity of the upcoming winter weather."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Journal de Québec - De la douceur jusqu’à Noël? Voici à quoi pourrait ressembler la météo du mois de décembre",
+      "url": "https://www.journaldequebec.com/2026/12/02/de-la-douceur-jusqua-noel--voici-a-quoi-pourrait-ressembler-le-mois-de-decembre"
+    },
+    {
+      "title": "MétéoMédia - Décembre record : l’histoire pourrait-elle se répéter?",
+      "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/decembre-record-histoire-pourrait-elle-se-repeter"
+    },
+    {
+      "title": "Radio-Canada - Super El Niño : à quoi s’attendre cet hiver dans les Maritimes?",
+      "url": "https://ici.radio-canada.ca/en-bref/1-10824434/super-el-nino-a-quoi-s-attendre-cet-hiver-dans-maritimes"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "décembre",
+  "date": "2026-12-04",
+  "slug": "3162cf79ebee6fb2",
+  "created_at": "2026-12-04T17:26:27.734505+05:30",
+  "image": {
+    "path": "images/3162cf79ebee6fb2.jpg",
+    "alt": "Reference image: Ibrahim Boubacar Keïta par Claude Truong-Ngoc décembre 2013 (cropped 2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ibrahim_Boubacar_Ke%C3%AFta_par_Claude_Truong-Ngoc_d%C3%A9cembre_2013_(cropped_2).jpg",
+    "author": "Photo Claude TRUONG-NGOC",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

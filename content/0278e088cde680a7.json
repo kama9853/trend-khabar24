@@ -1,0 +1,40 @@
+{
+  "title": "U.S. Defense Budget Proposals Spark Debate Among Republican Lawmakers",
+  "description": "Military leaders and political figures are divided over a proposed $1.5 trillion defense budget, with internal party friction emerging regarding spending priorities.",
+  "category": "Politics",
+  "image_query": "US Capitol building, Pentagon, Donald Trump, US military",
+  "paragraphs": [
+    "U.S. military leadership is urging Congress to finalize the National Defense Authorization Act (NDAA) to ensure continued funding for defense operations. According to The Hill, officials are emphasizing the urgency of passing the legislation to maintain military readiness.",
+    "Fox News reports that Donald Trump has expressed support for a $1.5 trillion defense budget request, citing an '80 Star Letter' as evidence of backing. However, the proposal faces internal opposition; Benzinga reports that Representative Marjorie Taylor Greene has publicly pushed back against the spending plan, raising concerns regarding the Pentagon's audit status and broader fiscal priorities."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Hill - US military leaders press Congress to pass NDAA",
+      "url": "https://thehill.com/newsletters/defense-national-security/6258668-us-military-leaders-press-congress-to-pass-ndaa/"
+    },
+    {
+      "title": "Fox News - Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
+      "url": "https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request"
+    },
+    {
+      "title": "Benzinga - Marjorie Taylor Greene Pushes Back on Trump's $1.5 Trillion Defense Budget",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/63818636/marjorie-taylor-greene-trump-defense-budget-pentagon-audit-iran-war"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fox news",
+  "date": "2026-12-04",
+  "slug": "0278e088cde680a7",
+  "created_at": "2026-12-04T17:28:22.449211+05:30"
+}

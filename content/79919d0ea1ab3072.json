@@ -1,0 +1,45 @@
+{
+  "title": "Benjamin Védrines : entre nouveaux défis en parapente et documentaire sur les Drus",
+  "description": "L'alpiniste Benjamin Védrines fait l'actualité avec le récit de ses récents exploits en parapente et la sortie d'un documentaire sur son ascension en solo des Drus.",
+  "category": "Sports",
+  "image_query": "Benjamin Védrines mountaineer paragliding Alps",
+  "paragraphs": [
+    "L'alpiniste Benjamin Védrines est au cœur de l'actualité sportive avec le partage de ses récentes aventures. Selon Montagnes Magazine, l'athlète est revenu sur les détails techniques et les imprévus de son dernier défi, marqué par une mésaventure avec son parapente.",
+    "Parallèlement, Le Dauphiné Libéré rapporte la sortie du documentaire « Face à Face », qui met en lumière l'ascension en solitaire réalisée par Védrines dans les Drus. Ce film propose une immersion inédite dans la préparation et l'exécution de cet exploit en haute montagne."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Montagnes Magazine - [Vidéo] Parapente déchiré et chrono déchaîné : Benjamin Védrines raconte son dernier défi",
+      "url": "https://www.montagnes-magazine.com/videos-video-parapente-dechire-chrono-dechaine-benjamin-vedrines-raconte-dernier-defi"
+    },
+    {
+      "title": "Le Dauphiné Libéré - Chamonix. Benjamin Védrines se dévoile comme jamais dans Face à Face, un documentaire retraçant son exploit solo dans l’ascension des Drus",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/02/benjamin-vedrines-se-devoile-comme-jamais-dans-face-a-face-un-documentaire-retracant-son-exploit-solo-dans-l-ascension-des-drus"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "benjamin vedrines",
+  "date": "2026-12-04",
+  "slug": "79919d0ea1ab3072",
+  "created_at": "2026-12-04T17:30:58.059662+05:30",
+  "image": {
+    "path": "images/79919d0ea1ab3072.svg",
+    "alt": "Trend Khabar 24 - Sports",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
+}

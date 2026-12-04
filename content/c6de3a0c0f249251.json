@@ -1,0 +1,50 @@
+{
+  "title": "Recent New York Lottery Winners and Housing Opportunities",
+  "description": "A summary of recent New York lottery prize claims, including major Mega Millions and Powerball wins, alongside updates on affordable housing lotteries in the Bronx and Manhattan.",
+  "category": "News",
+  "image_query": "New York Lottery sign, Mega Millions logo, Powerball ticket, New York City housing",
+  "paragraphs": [
+    "New York residents have seen a series of significant lottery wins recently. According to Greater Long Island, a $5 million Mega Millions ticket was sold at a Williston Park cigar shop, following a $3 million win in Floral Park. Additionally, NewYorkUpstate.com reported that a Powerball player in Upstate New York secured a $200,000 prize, while NEWS10 ABC confirmed a $1 million scratch-off ticket was claimed in Poughkeepsie. A Take 5 winning ticket was also recently sold on Staten Island, as noted by SILive.com.",
+    "Beyond traditional lottery games, New York City continues to manage affordable housing lotteries. New York YIMBY reported the launch of a housing lottery for 3011 Bronxwood Avenue in the Bronx, and PIX11 noted that an affordable housing lottery has also opened in Manhattan's Financial District."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    7,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NewYorkUpstate.com - Upstate New York Powerball player wins $200,000 - NewYorkUpstate.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXEtQnd2RzNJUVUxOHpkckN5ek9rVmd0RmpGZmVzaWRWWTRjbHFqZF92X3o2SDZtZE5iTE1BbnVqOHJFS2JGN2JORWplX1VZakRaNnc5eENManRnRk9oOHFsTnVUWHkxQWp5OUc1NVZndndXUG9jTWxkeGJqNUpCTXJhcnlKaEcxVElmaHZ1UGNpUXp5RUVZeVRn?oc=5"
+    },
+    {
+      "title": "SILive.com - N.Y. Lottery: Winning TAKE 5 ticket sold on Staten Island - SILive.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzhwczFQZTNhdzBnVmpvdU1TSFpLVnlMZVc1Q2NpS3VEODNtdzZKa25Na1lvM1BIMjhfNnN2U3ZhMkhDZ0d3c1FtRWhYR3ZrM2Z5azg0bFZweklZZW1pMTJIWExzUk1JZC1XblhpMGFFc3JtdEo5YU50X0xQdUgyckltckJ6UEdxNTRXZW1Sd25Ba1BZU2R5R1JLN05aeFU?oc=5"
+    },
+    {
+      "title": "Greater Long Island - $5M Mega Millions ticket sold in Williston Park cigar shop, days after $3M Floral Park win - Greater Long Island",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXFkaGtBUGl2MG53c3c3anl3VFFVQmU2cy1wRk84Nk95bEtGOWE2Nm1nczdtbUExUnlaN3dQeEJjREhic2FEOVhJazdCbk91YTdPQnNlNFFlTkQzcktDMkJiYWhWQTk3NnN4cHVCUmRBY195V3BTN0V1c2FpM1NZMC04OG1sc2dp?oc=5"
+    },
+    {
+      "title": "NEWS10 ABC - $1M-winning scratch-off ticket claimed in Poughkeepsie - NEWS10 ABC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbVJCVk13X19wcEU2MUkxVkdTSlV6Vm1mSXZVMmN2UVRhRlZpRUJtLTRNbHNCUVh2T2ozNS1ocEdkN1VITGxPdm5JckhhazBWemJia3B4T1VlaEpBbkFxYUYxMERXYjJTa3NrNDhfZDNpWEo1QVN4QVJ5MkxOUWdQaWc0d0J2UHhUcnY2TGpkaGMtVDdZdEhTOUtpLXZObGwteDNqUUJPeHXSAagBQVVfeXFMTW1SQlZNd19fcHBFNjFJMVZHU0pVelZtZkl2VTJjdlFUYUZWaUVCbS00TWxzQlFYdk9qMzUtaHBHZDdVSExsT3ZuSXJIYWswVnpiYmtweE9VZWhKQW5BcWFGMTBEV2IyU2tzazQ4X2QzaVhKNUFTeEFSeTJMTlFnUGlnNHdCdlB4VHJ2NkxqZGhjLVQ3WXRIUzlLaS12TmxsLXgzalFCT3h1?oc=5"
+    },
+    {
+      "title": "PIX11 - Affordable housing lottery opens in the Financial District - PIX11",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamFiejhPQlpnaXhLSkEyZ1FkTVN0ZEw3UDQwdzNId3VoYXYzcmhHTHNGZmwyUU9DYldLR2NzcTI1OE02dFVUdi02cHc4MmFwczhXMkU1OE8xUDlpS2NMUWlUdFNqdy0zSlhJSUNKTXlHTnltUHFiVUE2ajd5aHBNMUVYc3pRc1Y1MVRaR1A0bWJqMjZ0ZmREbjZCT3R0Nl9zUUU1RVJB0gGrAUFVX3lxTE1YWndvTjVhX2VFVVo1SVZDaUJjczd0N0FIZHg2MGw4akR6VXFxWlJrcGVfWnNIcnp4MXJNeHdEcFE3TzBTQ3BGQXMxempURXVEQ0huTDFMUmRmbFBXa2pxUWViZUFKZHpqcExKVVlGR2dSX2pETEhCQ2UxUjFTUU9MYjJMSmZncklnWGtWZFdYb3RDLUlkM1N4ZGtIVEtVbUFCVU9ybG9EOVlkQQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "new york lottery",
+  "date": "2026-12-04",
+  "slug": "c6de3a0c0f249251",
+  "created_at": "2026-12-04T17:13:03.000687+05:30"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Middle Tennessee Braces for Severe Storms and Heavy Rainfall This Weekend",
+  "description": "Meteorologists in Nashville are warning of two rounds of severe weather and significant rainfall expected to impact Middle Tennessee throughout the upcoming weekend.",
+  "category": "Weather",
+  "image_query": "Nashville Tennessee storm clouds rain weather forecast",
+  "paragraphs": [
+    "Residents in Middle Tennessee are preparing for a wet and potentially volatile weekend as multiple weather outlets report two distinct rounds of severe weather. Forecasters at WSMV, WKRN, and WZTV have issued alerts regarding the incoming system, which is expected to bring heavy rainfall and gusty winds to the Nashville area.",
+    "According to reports from local news sources, the region could see significant precipitation, with some estimates suggesting up to three inches of rain. The severe weather risk is expected to persist through the weekend, prompting officials to advise residents to stay updated on the latest local forecasts."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "WSMV - First Alert Weather Days: Two rounds of soaking rain, gusty wind, & strong storms for Middle Tennessee",
+      "url": "https://www.wsmv.com/2026/12/03/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee/"
+    },
+    {
+      "title": "WKRN News 2 - 2 severe storm risks to impact Middle TN this weekend",
+      "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-3-2026/"
+    },
+    {
+      "title": "WZTV - Two rounds of possible severe weather, heavy rainfall this weekend in Middle Tennessee",
+      "url": "https://fox17.com/weather/two-rounds-of-possible-severe-weather-heavy-rainfall-this-weekend-in-middle-tennessee"
+    },
+    {
+      "title": "Rolling Out - Nashville’s soggy weekend brings 3 inches and storm risk - Rolling Out",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lMk1BSnhHSG9Id19KUFZqZU9Yc1lUMFFKV19XQWctcWllRV91bVYzRmZ5b3NmVzlSQjJMQ3JWMFR5U0hUTzJ6ZVEtdnVGTkN6VzJuWWJYX21TUnpKMWliRW41S29UbnNmQ2tHUjR4WFljNjJ4X1BpNGp5RUQwZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nashville weather",
+  "date": "2026-12-04",
+  "slug": "1259afb758b28ef0",
+  "created_at": "2026-12-04T17:22:17.367039+05:30",
+  "image": {
+    "path": "images/1259afb758b28ef0.jpg",
+    "alt": "Reference image: Nashville Life and Casualty weather beacon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nashville_Life_and_Casualty_weather_beacon.jpg",
+    "author": "Kaldari",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
+}

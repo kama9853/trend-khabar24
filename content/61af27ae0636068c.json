@@ -1,0 +1,35 @@
+{
+  "title": "Situação de Márcio Canella no TSE permanece sem definição",
+  "description": "O julgamento do deputado Márcio Canella não foi pautado pelo ministro Nunes Marques, mantendo a incerteza sobre sua diplomação enquanto permanece preso.",
+  "category": "Política",
+  "image_query": "Kassio Nunes Marques, TSE, Brazilian courthouse, politics",
+  "paragraphs": [
+    "O futuro político do deputado Márcio Canella segue indefinido, uma vez que o ministro Kassio Nunes Marques, do Tribunal Superior Eleitoral (TSE), ainda não marcou o julgamento do caso. Segundo informações do jornal O Globo e do portal Tempo Real, a ausência de uma data para a análise permite que o parlamentar possa ser diplomado mesmo estando detido.",
+    "O caso gera expectativas sobre os procedimentos da Justiça Eleitoral, em um momento em que o tribunal também debate critérios de punição para parlamentares envolvidos em denúncias graves. Até o momento, não há previsão de quando o processo será levado a plenário para uma decisão definitiva."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "O GLOBO - Nunes Marques não marca julgamento de Canella, que pode ser diplomado mesmo preso",
+      "url": "https://oglobo.globo.com/blogs/bela-megale/post/2026/12/nunes-marques-nao-marca-julgamento-de-canella-que-pode-ser-diplomado-mesmo-preso.ghtml"
+    },
+    {
+      "title": "Tempo Real - Sem julgamento marcado no TSE, Márcio Canella pode ser diplomado como deputado dentro do presídio",
+      "url": "https://temporealrj.com/tse-nao-marca-julgamento-de-marcio-canella-diploma/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kassio nunes marques",
+  "date": "2026-12-04",
+  "slug": "61af27ae0636068c",
+  "created_at": "2026-12-04T17:25:23.797475+05:30"
+}

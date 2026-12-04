@@ -1,0 +1,40 @@
+{
+  "title": "El futuro de los centros de datos en España ante los recursos judiciales y el cambio político",
+  "description": "El Tribunal Supremo admite recursos contra el decreto de centros de datos mientras se debate su futuro legislativo y el impacto de posibles cambios políticos.",
+  "category": "Política",
+  "image_query": "data center server room technology infrastructure Spain",
+  "paragraphs": [
+    "El Tribunal Supremo ha admitido a trámite diversos recursos presentados contra el decreto que regula la instalación de centros de datos en España, según informa Expansión. Esta decisión judicial añade incertidumbre al marco normativo actual que rige este sector estratégico.",
+    "Por su parte, OkDiario señala que el líder del Partido Popular, Alberto Núñez Feijóo, ha manifestado su intención de derogar la normativa vigente para impulsar la capacidad tecnológica del país. En paralelo, El Periódico apunta a que un posible escenario de gobierno entre PP y Vox podría acelerar el despliegue de estas infraestructuras, vinculando su desarrollo a la gestión de recursos energéticos e hídricos."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "OkDiario - Feijóo derogará de inmediato la ley de centros de datos para convertir a España en una potencia tecnológica...",
+      "url": "https://okdiario.com/espana/feijoo-derogara-inmediato-ley-centros-datos-convertir-espana-potencia-tecnologica-21338183"
+    },
+    {
+      "title": "Expansión - El Supremo admite los recursos contra el decreto de centros de datos",
+      "url": "https://www.expansion.com/empresas/2026/12/02/supremo-admite-recursos-decreto-centros-datos.html"
+    },
+    {
+      "title": "El Periódico - El triunfo de PP y Vox asegura un acelerón en el despliegue de centros de datos en España",
+      "url": "https://www.elperiodico.com/es/tecnologia/20261202/pp-vox-gobierno-espana-ia-centros-datos-energia-agua-137055631"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "okdiario",
+  "date": "2026-12-04",
+  "slug": "d57eac1ee5998a56",
+  "created_at": "2026-12-04T17:31:07.251671+05:30"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "LINEヤフー、Yahoo!メール等の個人情報を最長7年間無断で外部送信",
+  "description": "LINEヤフーが提供するYahoo!メールなどのサービスにおいて、設定の不備により個人情報が最長7年間にわたり外部へ送信されていたことが判明しました。",
+  "category": "テクノロジー",
+  "image_query": "LINE Yahoo logo, smartphone security, data privacy, server room",
+  "paragraphs": [
+    "LINEヤフーは、同社が提供する「Yahoo!メール」などのサービスにおいて、設定の不備によりユーザーの個人情報が外部へ送信されていたと発表しました。日本経済新聞や朝日新聞などの報道によると、この状態は最長で7年間にわたって続いていたとされています。",
+    "今回の事案では、メールの件名や宛先などが無断で外部送信されていた可能性があり、朝日新聞は「通信の秘密」に抵触する可能性があると報じています。対象となったのは9つのアプリで、設定の不備が原因とされています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "日本経済新聞 - LINEヤフー、Yahoo!メールなどの個人情報を無断で外部送信 最長7年",
+      "url": "https://www.nikkei.com/article/DGXZQOUC047A70U6A201C2000000/"
+    },
+    {
+      "title": "Yahoo!ニュース - Yahoo!メール、メールの件名など外部送信 9アプリで設定不備、最長7年間",
+      "url": "https://news.yahoo.co.jp/articles/ad8555964a849ae0af5ea348d128cba671d1fda9"
+    },
+    {
+      "title": "47NEWS - 【速報】LINEヤフー、最長7年個人情報流出",
+      "url": "https://www.47news.jp/15331308.html"
+    },
+    {
+      "title": "朝日新聞 - 「Yahoo!メール」宛先も無断で外部送信 通信の秘密に抵触か - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Fb3NrMFo0R2J2THFheWRWWnJsX21UbVhKblp0MEJ5Rkx1Rzktd00yVUlMVHkwdEF4anJRWERrWjlWUXFrQ2VsNFUtNzlVcHAyLWNGZ0JKNVBHN0lPOXIwSzRod0VlMUE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lineヤフー",
+  "date": "2026-12-04",
+  "slug": "c06379079b03b243",
+  "created_at": "2026-12-04T17:27:36.016530+05:30"
+}

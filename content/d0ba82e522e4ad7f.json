@@ -1,0 +1,60 @@
+{
+  "title": "Rio de Janeiro registra segunda morte por mpox em 2026",
+  "description": "Estado do Rio confirma novo óbito pela doença, enquanto autoridades de saúde em diversas regiões do Brasil reforçam medidas de vigilância e prevenção.",
+  "category": "Saúde",
+  "image_query": "mpox virus medical laboratory, public health awareness, healthcare professionals",
+  "paragraphs": [
+    "O estado do Rio de Janeiro confirmou a segunda morte por mpox no ano de 2026. Segundo informações veiculadas pelo O Globo e pela CNN Brasil, o estado já contabiliza mais de 600 casos da doença ao longo deste ano, conforme reportado pelo Correio da Manhã.",
+    "Diante da circulação contínua do vírus, órgãos de saúde em diferentes municípios brasileiros, como Jundiaí (SP), Itapira (SP), Alagoinhas (BA) e no estado do Amazonas, intensificaram as ações de vigilância e as orientações à população sobre sintomas e formas de prevenção. Especialistas reforçam que, embora a doença tenha tido menor visibilidade recente, ela permanece em circulação, exigindo atenção contínua dos sistemas de saúde."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    5,
+    7,
+    8,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "O GLOBO - Rio confirma segunda morte por Mpox em 2026; veja o que sabe sobre os casos",
+      "url": "https://oglobo.globo.com/rio/noticia/2026/12/04/rio-confirma-segunda-morte-por-mpox-em-2026-veja-o-que-sabe-sobre-os-casos.ghtml"
+    },
+    {
+      "title": "CNN Brasil - Rio de Janeiro confirma segunda morte por Mpox no Brasil em 2026",
+      "url": "https://www.cnnbrasil.com.br/saude/rio-de-janeiro-confirma-segunda-morte-por-mpox-no-brasil-em-2026/"
+    },
+    {
+      "title": "Prefeitura de Jundiaí - Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção - Prefeitura de Jundiaí",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXJYaDZqdmI0WTU3ZGstSEpGbk1lTFczMEtEMHo0YlNUN2F2cWR5V0ZWU29CNkdVZHZJQzVPLU41c3RCZXlPSmhwalJYejBHNlVDeXRCRlUzQi15MDk4Szk3ZVRlQ2xTSHZLR3l2OTVMR1NSZURON2pISmgyVFpmOUtvNVhZaHp0SGRFVVJMaE5oeml5WXlxb2JwbmVOT2pETFhIWlJKRWdaRVEzNEYwcjkwR0xTRWRBV0IyQjlCaDlCU1U?oc=5"
+    },
+    {
+      "title": "Prefeitura Municipal de Itapira-SP - Instituto Adolfo Lutz confirma caso positivo de Mpox no município - Prefeitura Municipal de Itapira-SP",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTNmMG1qQ3NGWnNCbmwtbmdLdDBWVmtiVFExWURNNWZTNnZPN00tdUttMjFrR2g4aWNVWHNaOGxrUUdfRFBxSU11bkVWQllaR18wTTR3Y3M1NU9aTTh4RjRjVG1uRHlsRXJyRDRjRDdOU0J6RGViRlV4UEZERFFQQW9qQTE2Mkx2OWJKNzc0VnFBWnh0MVNBcVNrbExhTUtURGNGcHZtLU4?oc=5"
+    },
+    {
+      "title": "Prefeitura de Alagoinhas - Saúde confirma primeiro caso de Mpox em Alagoinhas - Prefeitura de Alagoinhas",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcl9LNmd5QzE1S2lRSDVid1M4U0t6NU5xR2oxZE1tYWdyYnZlNUo2b1V5aHNVZUJ1WUxOVG4tMm0zQXotNFF1UWFRVUhMaE83ZjlmRk16WEF5cXgtcDJMelhtZzBNYmpOeHRISFVBQzZFM0VhV3RtSHlEUUdYaHYyeURuWlpuWldpZXdXcFpTWHpDV1lkdU5UdEtR?oc=5"
+    },
+    {
+      "title": "Rádio Rio Mar - Fundação de Vigilância em Saúde do Amazonas reforça orientações de prevenção da Mpox - Rádio Rio Mar",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVR0d082UzRtd3lCT3BfdktlVHNOU3dUVHlDYzZRVHNUWmMtN2haVGFCckN0Q1JRMHB5dzhFNmdMX0czeklvNDJudVpERjZnNTg2bE5SbnFDZG5TOFFhUFBmejdHZjNfbnc5UG0wYlRPc2Z3ZTMzUUVpbU10Q0FjdFhhQ1B3THBobjhJMEJMZmdQTnFqcU9PUDI1SzZxNGZhbHBIb1ZjalEyejRtWDctYW5MMEk?oc=5"
+    },
+    {
+      "title": "Correio da Manhã - Estado do Rio tem segunda morte por mpox; casos passam de 600 em 2026 - Correio da Manhã",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnR3ZDR0ZTNFcHhCVmV5d1pjV2YtZG85TlNmN2ZfYWdsM1NieW1VSmlyR1UwMTNuUHdpNDVwMk1oNXVpWVF3QXNSU1U5TEpPcXdSRHNITmMxd1B6aktHZHA0XzZYeEI5X3AtLUQwVXhXYjNKYXVLOVdzbmNXQ1g5VENJcDROdEdoYVFTS002WXNsSHE1bVBRYWJtTnBIeXVMNzB0dDd3ZXJoV1ppOUFrdGxwV2JMZVJxQmx6YkQ2V1Fpckk2VlhiYXNCdHJ1OXpwU2pz?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mpox doença",
+  "date": "2026-12-04",
+  "slug": "d0ba82e522e4ad7f",
+  "created_at": "2026-12-04T17:23:24.059939+05:30"
+}

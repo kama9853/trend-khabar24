@@ -56,5 +56,15 @@
   "topic": "গাজীপুর",
   "date": "2026-12-04",
   "slug": "15b35921db0cb26c",
-  "created_at": "2026-12-04T12:18:40.638979+05:30"
+  "created_at": "2026-12-04T12:18:40.638979+05:30",
+  "image": {
+    "path": "images/15b35921db0cb26c.svg",
+    "alt": "Trend Khabar 24 - বাংলাদেশ",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
 }

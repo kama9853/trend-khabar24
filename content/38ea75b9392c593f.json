@@ -1,0 +1,45 @@
+{
+  "title": "Tesla Faces Regulatory Hurdles and Merger Speculation Following Annual Meeting",
+  "description": "Tesla has received partial approval for driver assistance technology in China, while investors continue to speculate on a potential merger with SpaceX.",
+  "category": "Business",
+  "image_query": "Tesla electric vehicle, Elon Musk, Tesla logo, Tesla factory",
+  "paragraphs": [
+    "Tesla has secured partial approval from Chinese regulators for its advanced driver assistance technology, according to a report from Bloomberg. Meanwhile, the company's recent annual meeting concluded with shareholders approving executive pay and the appointment of directors, though it left investors seeking more clarity on broader corporate strategy.",
+    "Market speculation regarding a potential merger between Tesla and SpaceX remains a significant point of discussion among analysts. While Reuters reports that the two companies have yet to reach an agreement on a deal, other outlets like Barron's have highlighted the ongoing interest in the possibility. Additionally, CEO Elon Musk has recently commented on the operational challenges facing the company's future 'Cybercab' project, describing the taxi business as a difficult endeavor."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    7,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Bloomberg.com - Tesla Gets Partial China Nod for Advanced Driver Assistance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/tesla-gets-partial-china-nod-for-advanced-driver-assistance"
+    },
+    {
+      "title": "Reuters - Tesla, SpaceX yet to agree on mega merger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5"
+    },
+    {
+      "title": "Barron's - Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5"
+    },
+    {
+      "title": "Investing.com Canada - Tesla shareholders approve directors, executive pay, and auditor at annual meeting - Investing.com Canada",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3pFMmdCWDVaSV8zWjNnUkVZUXZjbzBULVVhZHNtaVBhNy1jWGhaaF9nckhhQmdtWVNKTXlUNlQ0TmxzRE1kYndva2lsQ0hibFRVTE5aQ1RfV1BwYktPN1lFY0JKdDdHMVZjNWFmdE5RZGlaUXVNMXZvdGlnSUUweWU5Nkh5TUFDNXBkN2YyQ04wYVFDQmtLbmNZNXlDUWdSQ2pmLUxhSnRQVURQU3J2VFZtVm5fY29MV2QzdjdtWVJEQ1RSM2gzMzVOVUZDRnNBMEV2a2NXa2Q?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tesla",
+  "date": "2026-12-04",
+  "slug": "38ea75b9392c593f",
+  "created_at": "2026-12-04T17:24:32.354245+05:30"
+}

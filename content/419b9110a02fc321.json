@@ -1,0 +1,60 @@
+{
+  "title": "Tödlicher Verkehrsunfall in Schwäbisch Gmünd: Fußgängerin verstorben",
+  "description": "In Schwäbisch Gmünd kam es zu einem schweren Verkehrsunfall, bei dem eine 57-jährige Fußgängerin von einem Auto erfasst wurde und noch vor Ort verstarb.",
+  "category": "Nachrichten",
+  "image_query": "Schwäbisch Gmünd city street, police investigation, accident scene, traffic roundabout",
+  "paragraphs": [
+    "Bei einem schweren Verkehrsunfall in Schwäbisch Gmünd ist am Freitag eine 57-jährige Fußgängerin ums Leben gekommen. Wie unter anderem der SWR und die Gmünder Tagespost berichten, wurde die Frau von einem Auto erfasst, nachdem das Fahrzeug zuvor über einen Kreisverkehr gefahren war.",
+    "Die Einsatzkräfte konnten der Frau vor Ort nicht mehr helfen; sie verstarb noch an der Unfallstelle. Die polizeilichen Ermittlungen zum genauen Hergang des Vorfalls dauern an."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "SWR - Tödlicher Unfall: Auto schanzt über Kreisverkehr und erfasst Fußgängerin",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/ulm/auto-erfasst-fussgaengerin-tot-kreisverkehr-schwaebisch-gmuend-100.html"
+    },
+    {
+      "title": "DIE ZEIT - Auto erfasst 57-Jährige: Fußgängerin stirbt nach Unfall am Kreisverkehr",
+      "url": "https://www.zeit.de/news/2026-12/04/fussgaengerin-stirbt-nach-unfall-am-kreisverkehr"
+    },
+    {
+      "title": "Gmünder Tagespost - Tödlicher Unfall am frühen Morgen in Gmünd: Auto erfasst 57-jährige Fußgängerin",
+      "url": "https://www.gmuender-tagespost.de/ostalb/schwaebisch-gmuend/stadt-schwaebisch-gmuend/verkehrsunfall-schwaebisch-gmuend-57-jaehrige-toedlich-verletzt-94622244.html"
+    },
+    {
+      "title": "Zeitungsverlag Waiblingen - Fußgängerin stirbt nach Unfall am Kreisverkehr in Schwäbisch Gmünd - Zeitungsverlag Waiblingen",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMjlKTmZLb0lRNVRsa25sSS1HWEpqVy1yUkhhUTdoY2pBTHRYSldKbnhWNWtnMjg3eW5HWFN1bEFnU21lTmdMQ1pqZTZSeEVJWFlZeFpuNjZkRVR0dzZzWDBnREg5TFhvWUtsd2dyaU1sbDJtUkY1bW1mNVQwVnRyODFYNFUzMzkzUktpS05KdnpoSTNmU0FzYTgtdGtxU3dPX2N2bVNLa1VISHVyam9WVGNlWHczTVR4U2o4UmNEbnFRZE81ZXlxVDBnM2dHbUpxUnRva2ZqN2w?oc=5"
+    },
+    {
+      "title": "Schwarzwälder Bote - Tödlicher Unfall in Schwäbisch-Gmünd: Von Auto erfasst - Fußgängerin stirbt vor Ort - Schwarzwälder Bote",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa21qZEc3RENicVpLVW5RQzdvN3hOUEVqTVc5N21fdDlFem9CV19WLUpsNGxhN1hMTi10cmtkQ1RoVUFXemJzRzZyVnJMa21Oam5jVVZXZ0Z0Qm4wbWh1am1TNzZiRWhNTEhOdkR4dmdaMmdTdHhLVVE3a0RmWUtVbFpHY3Uwa3NvMmhJMTNyS3RoNUc0eF9zZm1pSFQ5aU9uNVE0VG1YV0hWNDdlYXNwRF9Jc3hoUzA1azlQaXRxSm50YXRhbm0tajV3QUVEXzlaMlFqUHRXSEVLSlVtZGF2STQ5V2dkbU5m?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schwäbisch gmünd",
+  "date": "2026-12-04",
+  "slug": "419b9110a02fc321",
+  "created_at": "2026-12-04T17:15:51.155390+05:30",
+  "image": {
+    "path": "images/419b9110a02fc321.svg",
+    "alt": "Trend Khabar 24 - Nachrichten",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
+}

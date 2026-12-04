@@ -71,5 +71,15 @@
   "topic": "captain amarinder singh",
   "date": "2026-12-04",
   "slug": "922224e94cf70b80",
-  "created_at": "2026-12-04T12:16:43.834784+05:30"
+  "created_at": "2026-12-04T12:16:43.834784+05:30",
+  "image": {
+    "path": "images/922224e94cf70b80.svg",
+    "alt": "Trend Khabar 24 - राजनीति",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
 }

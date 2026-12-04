@@ -1,0 +1,45 @@
+{
+  "title": "Five killed in incident at Russian nuclear research facility in Sarov",
+  "description": "Authorities have confirmed that five people died following an incident at a nuclear research centre in Sarov, Russia, with few details currently available.",
+  "category": "World News",
+  "image_query": "Sarov nuclear research centre, Russian nuclear facility, Sarov Russia",
+  "paragraphs": [
+    "Five people have been killed following an incident at a nuclear research centre in Sarov, Russia, according to reports from multiple international news outlets. While authorities have confirmed the fatalities, specific details regarding the nature of the event remain limited.",
+    "Sources including Reuters, the ABC, and The Guardian report that the facility, known for its secretive nuclear weapons research, experienced an incident that resulted in the deaths of five staff members. Some reports have characterized the event as a fire, though official information remains sparse as investigations continue."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Five dead in incident at Russian nuclear centre, authorities say",
+      "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422"
+    },
+    {
+      "title": "The Guardian - Five killed in fire at Russian nuclear research centre",
+      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+      "title": "Reuters - Five staff at Russian nuclear arms research facility killed in unspecified incident - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5"
+    },
+    {
+      "title": "Al Jazeera - Five staff killed in fire ‘incident’ at Russian nuclear research centre - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sarov",
+  "date": "2026-12-04",
+  "slug": "d28d7ff978267bea",
+  "created_at": "2026-12-04T17:20:55.360969+05:30"
+}

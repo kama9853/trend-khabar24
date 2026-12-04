@@ -1,0 +1,50 @@
+{
+  "title": "Bordeaux : un accident entre deux camions perturbe fortement la rocade",
+  "description": "La circulation sur la rocade intérieure de Bordeaux est fortement ralentie ce vendredi matin suite à un accident impliquant deux poids lourds.",
+  "category": "Transports",
+  "image_query": "Bordeaux ring road traffic jam, trucks accident, highway congestion",
+  "paragraphs": [
+    "La circulation sur la rocade intérieure de Bordeaux est fortement perturbée ce vendredi matin. Selon Sud Ouest et Actu.fr, un accident impliquant deux poids lourds est à l'origine de cet incident.",
+    "Wit Fm rapporte que le trafic a été mis à l'arrêt sur cet axe majeur. Les autorités locales font état d'importants ralentissements, avec plus de 10 kilomètres de bouchons signalés par Actu.fr en raison de cet événement."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Wit Fm - Rocade bordelaise : trafic à l'arrêt sur la rocade intérieure après un accident ce vendredi matin",
+      "url": "https://www.witfm.fr/rocade-bordelaise-trafic-a-l-arret-sur-la-rocade-interieure-apres-un-accident-ce-vendredi-matin"
+    },
+    {
+      "title": "Sud Ouest - Accident entre deux camions sur la rocade de Bordeaux, la circulation très perturbée ce vendredi",
+      "url": "https://www.sudouest.fr/economie/transports/rocade-de-bordeaux/accident-entre-deux-camions-sur-la-rocade-de-bordeaux-la-circulation-tres-perturbee-ce-vendredi-matin-31778659.php"
+    },
+    {
+      "title": "Actu.fr - Un accident entre camions paralyse la rocade de Bordeaux : déjà plus de 10 kilomètres de bouchons",
+      "url": "https://actu.fr/nouvelle-aquitaine/bouliac_33065/un-accident-entre-camions-paralyse-la-rocade-de-bordeaux-deja-plus-de-10-kilometres-de-bouchons_65137201.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "accident rocade bordeaux",
+  "date": "2026-12-04",
+  "slug": "6a8494fc5f994fe6",
+  "created_at": "2026-12-04T17:13:56.923669+05:30",
+  "image": {
+    "path": "images/6a8494fc5f994fe6.svg",
+    "alt": "Trend Khabar 24 - Transports",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796385710.424993
+}

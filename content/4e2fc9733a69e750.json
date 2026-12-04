@@ -41,5 +41,16 @@
   "topic": "kyshawn george",
   "date": "2026-12-04",
   "slug": "4e2fc9733a69e750",
-  "created_at": "2026-12-04T12:15:51.855448+05:30"
+  "created_at": "2026-12-04T12:15:51.855448+05:30",
+  "image": {
+    "path": "images/4e2fc9733a69e750.jpg",
+    "alt": "Reference image: 2025 Kyshawn George (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Kyshawn_George_(cropped).jpg",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
 }

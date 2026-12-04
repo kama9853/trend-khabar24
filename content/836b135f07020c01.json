@@ -36,5 +36,16 @@
   "topic": "السودان",
   "date": "2026-12-04",
   "slug": "836b135f07020c01",
-  "created_at": "2026-12-04T12:16:16.441580+05:30"
+  "created_at": "2026-12-04T12:16:16.441580+05:30",
+  "image": {
+    "path": "images/836b135f07020c01.png",
+    "alt": "Reference image: السودان.png",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86.png",
+    "author": "Ayman8513",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796385710.424993
 }
