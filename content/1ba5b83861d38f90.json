@@ -1,0 +1,40 @@
+{
+  "title": "মন্টেরি বনাম গুয়াদালাজারা ফুটবল ম্যাচ: বর্তমান পরিস্থিতি",
+  "description": "মন্টেরি এবং গুয়াদালাজারার মধ্যকার ফুটবল ম্যাচের সময়সূচী পরিবর্তন এবং সাম্প্রতিক ফলাফল নিয়ে তথ্য।",
+  "category": "Sports",
+  "image_query": "Monterrey vs Guadalajara football match, Liga MX",
+  "paragraphs": [
+    "মেক্সিকান ফুটবল লিগের গুরুত্বপূর্ণ দল মন্টেরি এবং গুয়াদালাজারার (চিভাস) মধ্যকার ম্যাচটি নিয়ে বিভিন্ন তথ্য পাওয়া গেছে। ইয়াহু নিউজের প্রতিবেদন অনুযায়ী, এই ম্যাচটি স্থগিত করা হয়েছিল এবং এর সময়সূচী পরিবর্তনের কারণ ও নতুন তারিখ নিয়ে আলোচনা রয়েছে।",
+    "ইনফোবে-এর তথ্যমতে, সেমিফাইনালের প্রথম লেগে মন্টেরি এবং গুয়াদালাজারা গোলশূন্য ড্র করেছে। তবে বিভিন্ন সংবাদমাধ্যমের তথ্যে ম্যাচের সময়সূচী নিয়ে ভিন্নতা থাকায় এই বিষয়ে বিস্তারিত যাচাইয়ের প্রয়োজন রয়েছে।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "شبكة تواصل الإخبارية - Monterrey vs Chivas de Guadalajara EN VIVO: resultado y minuto a minuto",
+      "url": "https://twaslnews1.twaslnews.com/8802328/"
+    },
+    {
+      "title": "Yahoo - Rayados vs. Chivas, postergado: Por qué se retrasa y cuándo se juega el partido",
+      "url": "https://es-us.noticias.yahoo.com/deportes/rayados-vs-chivas-postergado-retrasa-023803564.html"
+    },
+    {
+      "title": "Infobae - El Guadalajara empata sin goles con el Monterrey en la ida de las semifinales",
+      "url": "https://www.infobae.com/america/agencias/2026/12/04/el-guadalajara-empata-sin-goles-con-el-monterrey-en-la-ida-de-las-semifinales/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "monterrey vs guadalajara",
+  "date": "2026-12-04",
+  "slug": "1ba5b83861d38f90",
+  "created_at": "2026-12-04T12:21:57.268296+05:30"
+}

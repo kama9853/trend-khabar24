@@ -1,0 +1,56 @@
+{
+  "title": "Dificultades en la gestión de las ayudas al vehículo eléctrico en España",
+  "description": "El sector automotriz enfrenta incertidumbre ante la lentitud en la entrega de subvenciones del Plan Auto+ y la falta de fondos, mientras se debate el futuro de la movilidad eléctrica.",
+  "category": "Economía",
+  "image_query": "electric vehicle charging station Spain",
+  "paragraphs": [
+    "El despliegue del Plan Auto+ para el fomento del vehículo eléctrico en España atraviesa un momento de incertidumbre. Diversas fuentes, incluyendo Marca y TarifaLuzHora, han señalado problemas significativos en la gestión de las ayudas, advirtiendo sobre la falta de fondos disponibles y la lentitud en los plazos de entrega para los solicitantes en lista de espera.",
+    "Por otro lado, el sector automotriz, representado por organizaciones como Anfac, ha solicitado al Gobierno la renovación de las ayudas y la activación de planes adicionales para otras tecnologías. Mientras tanto, el Ministerio de Industria ha comenzado a adjudicar los primeros 1,6 millones de euros, según informa elDiario.es, en un contexto donde expertos y medios como El Economista subrayan la necesidad de acelerar la adopción del coche eléctrico para cumplir con los objetivos climáticos fijados para 2030."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "MARCA - La cruda realidad del Plan Auto+: a este ritmo, las ayudas necesitarían 29 años para ser entregadas",
+      "url": "https://www.marca.com/coches-y-motos/coches/2026/12/03/cruda-realidad-plan-auto-ritmo-ayudas-necesitarian-29-anos-entregadas.html"
+    },
+    {
+      "title": "TarifaLuzHora - Plan Auto+ sin fondos: qué pasa con tu ayuda para el coche eléctrico si estás en lista de espera",
+      "url": "https://tarifaluzhora.es/noticias/plan-auto-2026-sin-fondos-lista-espera-ayuda"
+    },
+    {
+      "title": "elDiario.es - La adjudicación de ayudas a coches eléctricos arranca: Industria reparte los primeros 1,6 millones de euros",
+      "url": "https://www.eldiario.es/motor/ecomovilidad/adjudicacion-ayudas-coches-electricos-arranca-industria-reparte-primeros-1-6-millones-euros_1_13712430.html"
+    },
+    {
+      "title": "Expansión - Anfac pide al Gobierno de PP y Vox renovar las ayudas al coche eléctrico y activar un Plan Renove para otras tecnologías - Expansión",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNk9Zc2pSTk80ZkZVcHA1SG91REdnVHJ5TkoycFM1WUVqcU9OZmh6Nk1RSTB2bkN2RF9uZWxuR0ZFNnZ1cXZ2czVhZ1dtck55al9QWHRwYk96UUEyckp1VFNUYnFQVWwxaDdkUlpWLW5TTUNuSzZlN0dDZmtFblhVblFKZ1dTRHFyMTk5X3ZxZHFRY1RlTFZtZUtLZVFNUUpCVzRwZDhENDBvQTV1XzZwLUJzVE9yem1rMXlhV0RmLVA4OFQ3eDhUY0VobzlncW02ekh5T1pYX0VEUVg2X01j0gHfAUFVX3lxTFBoaVlDZkVrQ2M0bnp1X05RNzNFLXozVDRZdDNobmd3S1IySGVxQXZQeGVodmx5ZDBPZHlleUFSSXpHWE01M3Q0T0otd2NQZWYyRE5JdHBaR1hiSU1TbHl1eFkzRUNBdWJQd2FkNm4xQjlNWE1pRFZpUEpaQUlPU3d0ZktYTWhMRTRQZ3FRcnlMQ0QxOUs4YXg4c3FucHpKZmNJN2hKa0VYQ0RHY3czX0p3N3UxcHo0QmFmNW0zOEVYRmJYdGJ2bUgxSW0xMVAxMk9HalRJcElUNGVKUDU1Z0E?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vehículo eléctrico",
+  "date": "2026-12-04",
+  "slug": "dbbbe471b7b9d03f",
+  "created_at": "2026-12-04T12:19:55.041282+05:30",
+  "image": {
+    "path": "images/dbbbe471b7b9d03f.jpg",
+    "alt": "Reference image: Vehículo eléctrico (Valencia, España) visto de atrás.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Veh%C3%ADculo_el%C3%A9ctrico_(Valencia,_Espa%C3%B1a)_visto_de_atr%C3%A1s.jpg",
+    "author": "Ferbr1 19:25, 6 June 2008 (UTC)",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796367702.8340354
+}

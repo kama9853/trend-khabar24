@@ -1,0 +1,61 @@
+{
+  "title": "Federal Court Finds Woolworths Misled Customers with Fake Discounts",
+  "description": "The Federal Court of Australia has ruled that supermarket giant Woolworths misled consumers through deceptive discount promotions, as the company also manages a separate data security incident.",
+  "category": "Business",
+  "image_query": "Woolworths supermarket store front, Australian grocery shopping, Federal Court of Australia building",
+  "paragraphs": [
+    "The Federal Court of Australia has ruled that supermarket chain Woolworths misled customers by promoting 'fake' discounts. According to reports from the ABC, SMH, and The Guardian, the court found that the retailer engaged in deceptive conduct regarding its pricing strategies, which impacted millions of shoppers.",
+    "In addition to the legal ruling on pricing, Woolworths is currently addressing a separate security issue involving its Everyday Rewards program. The Australian Financial Review reports that the company has issued a warning regarding a hack of the loyalty system, though no ransom demands have been confirmed at this time."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Woolworths misled customers with fake discounts, court finds",
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
+    },
+    {
+      "title": "SMH.com.au - Woolies’ sham discounts misled millions of shoppers, court finds",
+      "url": "https://www.smh.com.au/business/consumer-affairs/woolies-sham-discounts-misled-millions-of-shoppers-court-finds-20261204-p61jkc.html"
+    },
+    {
+      "title": "BBC - Woolworths: Australian grocery giant misled customers with fake discounts, court rules",
+      "url": "https://www.bbc.com/news/articles/ckgj3wdp62glo"
+    },
+    {
+      "title": "AFR - Woolworths warns of Everyday Rewards hack, no ransom demand yet - AFR",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFpOUkNMdWN0b0xFdDdrRHhBSExvc1JzSVZ1dmFDeDRCc3FQLUJvWXhrUlo5TjY5S3Nldy1pcTcxay1IVDVEYUpjbkx0ZXJmdnRxRlpLTWsweHJ3ODBRUExzSTBrOFkzemdDZDRpX002andncGloOXFFVlgyYTRDSXZiUGw1eFk3cXBkeUw1TXFndktBTEdEWFk0N25BLWU1WFI0bW5QdWxvanc4WnliMEtCZkVHQQ?oc=5"
+    },
+    {
+      "title": "The Guardian - Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbkJKQVdleGwxSUJGRjRjRlFweEI3aW0tRU5TRFFuM01mS2M2YjA5VTRWWUNnVlF0RXA5Rkt2ZTFXRGctdkFwcC1feHdWajlqOTZUS1VGVEJHc1JCYU9YS1pWUXJNNVlEeG9fRXZRY0JMeTR2SldNZHh3WTE2cFhqTUtfbkRCdndiLThrV0FnVEZFckJ6OVFKY2x1ODhkYWZYM25OaURlaXVqNjg4N0hVaXB2RTQ5aWVnWGhfSW9YUTV0eVhINFlTRVE4eGdINjg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "supermarket",
+  "date": "2026-12-04",
+  "slug": "e0200583d081260a",
+  "created_at": "2026-12-04T12:30:08.040528+05:30",
+  "image": {
+    "path": "images/e0200583d081260a.jpg",
+    "alt": "Reference image: Sainsbury's supermarket - geograph.org.uk - 5453977.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_supermarket_-_geograph.org.uk_-_5453977.jpg",
+    "author": "Ian Taylor",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796367702.8340354
+}

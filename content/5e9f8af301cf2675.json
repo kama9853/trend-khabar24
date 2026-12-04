@@ -1,0 +1,40 @@
+{
+  "title": "Incendio en un edificio del Bronx deja a una persona en estado crítico",
+  "description": "Un grave incendio en un edificio del Bronx, Nueva York, ha dejado a una persona en estado crítico tras ser rescatada por los bomberos.",
+  "category": "Internacional",
+  "image_query": "New York City fire department Bronx building fire",
+  "paragraphs": [
+    "Un incendio de grandes proporciones se ha registrado en un edificio ubicado en el Bronx, Nueva York, según informan medios como ABC y Antena 3. Las autoridades locales han intervenido en el lugar para controlar las llamas y asistir a los afectados.",
+    "Durante las labores de rescate, los bomberos lograron sacar a una persona que se encontraba atrapada en el interior del inmueble. Según las fuentes consultadas, la víctima se encuentra actualmente en estado crítico."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Antena 3 Noticias - Un incendio en un edificio del Bronx, en Nueva York, deja a una persona en estado crítico",
+      "url": "https://www.antena3.com/noticias/mundo/incendio-edificio-bronx-nueva-york-deja-persona-estado-critico_202612036b1110add5ef9f61f4b807b6.html"
+    },
+    {
+      "title": "ABC - Un incendio de grandes proporciones se desata en el interior de un edificio de Nueva York",
+      "url": "https://www.abc.es/espana/incendio-grandes-proporciones-desata-interior-edificio-nueva-20261202234823-nt.html"
+    },
+    {
+      "title": "Facebook - 🚨 Aparatoso incendio en Nueva York: los bomberos rescatan en estado crítico a una persona atrapada en un edificio en el Bronx 🎥 EFE #NuevaYork #Incendio #Bronx #EstadosUnidos #Bomberos",
+      "url": "https://www.facebook.com/InfobaeEspana/videos/aparatoso-incendio-en-nueva-york-los-bomberos-rescatan-en-estado-cr%C3%ADtico-a-una-p/1946510949650806/"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "edificio",
+  "date": "2026-12-04",
+  "slug": "5e9f8af301cf2675",
+  "created_at": "2026-12-04T12:23:08.081600+05:30"
+}

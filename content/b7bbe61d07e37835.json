@@ -1,0 +1,40 @@
+{
+  "title": "Federal Government Approves Major Hunter Valley Coal Mine Extension",
+  "description": "The Australian federal government has granted approval for a significant expansion of a coal mine in the Hunter Valley, allowing operations to continue until 2045.",
+  "category": "Environment",
+  "image_query": "Hunter Valley coal mine, open cut coal mining, Australian coal industry",
+  "paragraphs": [
+    "The Australian federal government has officially approved a major extension for a coal mine located in the Hunter Valley. According to reports from ABC News and SBS, the approval permits the continuation of coal extraction at the site until 2045.",
+    "The decision has drawn criticism from environmental advocates, with The Guardian reporting concerns regarding the project's impact on the climate and local ecology. The approval marks a significant development in the ongoing debate over the future of coal mining in Australia."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine?",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology"
+    },
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Massive Hunter mine extension will allow coal extraction until 2045",
+      "url": "https://www.abc.net.au/news/2026-12-03/federal-government-approves-massive-hunter-coal-mine-extension/107456822"
+    },
+    {
+      "title": "SBS - Albanese government approves giant coalmine extension",
+      "url": "https://www.sbs.com.au/news/video/albanese-government-approves-giant-coalmine-extension/8rzjxbzx9"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "coal",
+  "date": "2026-12-04",
+  "slug": "b7bbe61d07e37835",
+  "created_at": "2026-12-04T12:21:07.911538+05:30"
+}

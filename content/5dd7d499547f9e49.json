@@ -1,0 +1,55 @@
+{
+  "title": "Elysée-Palast weist gefälschtes Transkript eines Macron-Burnham-Gesprächs zurück",
+  "description": "Die französische Regierung hat ein angebliches Transkript eines Gesprächs zwischen Emmanuel Macron und Andy Burnham als grobe Fälschung bezeichnet, das von Moskau für Drohungen genutzt wurde.",
+  "category": "Politik",
+  "image_query": "Emmanuel Macron, Andy Burnham, Kremlin, diplomacy, fake news",
+  "paragraphs": [
+    "Der Élysée-Palast hat ein im Internet kursierendes Transkript eines angeblichen Telefongesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Politiker Andy Burnham scharf zurückgewiesen. Wie unter anderem 'Le Monde' und 'Le Figaro' berichten, stufte Paris das Dokument als „grobe Fälschung“ ein.",
+    "Trotz der Dementis aus Frankreich und Großbritannien hat Moskau das Dokument zum Anlass genommen, die Botschafter beider Länder einzubestellen. Laut Berichten von 'n-tv' und dem 'Parisien' nutzte der stellvertretende Vorsitzende des russischen Sicherheitsrates, Dmitri Medwedew, die Fälschung zudem für aggressive Rhetorik und nukleare Drohungen gegen Europa."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Le Monde.fr - EN DIRECT, guerre en Ukraine : Moscou dit croire à « l’authenticité » du document, qualifié de « faux grossier » par Paris, à l’origine de la convocation par le Kremlin des ambassadeurs français et britannique",
+      "url": "https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-moscou-dit-croire-a-l-authenticite-du-document-qualifie-de-faux-grossier-par-paris-a-l-origine-de-la-convocation-par-moscou-des-ambassadeurs-francais-et-britannique_6816226_3210.html"
+    },
+    {
+      "title": "Le Figaro - Kaliningrad, guerre en Ukraine jusqu’en 2029 : l’Élysée dénonce le «faux grossier» d’une «conversation» entre Macron et Burnham",
+      "url": "https://www.lefigaro.fr/international/un-faux-grossier-selon-l-elysee-la-conversation-entre-macron-et-burnham-qui-preparerait-une-guerre-contre-la-russie-20261203"
+    },
+    {
+      "title": "Le Parisien - Guerre en Ukraine : « Tout est faux », Dmitri Medvedev brandit la menace nucléaire contre la France... après une fake news grossière",
+      "url": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-tout-est-faux-dmitri-medvedev-brandit-la-menace-nucleaire-contre-la-france-apres-une-fake-news-grossiere-03-12-2026-W6KCVLQHLJESNMPST4BF6RTXDE.php"
+    },
+    {
+      "title": "n-tv.de - Botschafter einbestellt: Kreml empört sich über vermeintliches Gespräch zwischen Macron und Burnham - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLVpXN2hCT3d4VzA3X1lKdlNkV2dPZmJKZlpZQWw3bi1lQTRkS2pGU0lNS3hpSEZTT0N4YXBBTGV2M29YSEN2SjZTbFd6d3BWS3JHNEZ0VlEwZk5mLUxKdGVWd2JGVnRPdkd1MEpJaDgtZG1mMFEwMEZfMlRsT0FjWnBVWHM4Mk91UUpsZW5tYm1kUXRldnVYbDlWRkh0SVN4dDQ3MmplMmhlV3A0NlozNU1McExlQ1ZsTGpRWmdR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "macron burnham",
+  "date": "2026-12-04",
+  "slug": "5dd7d499547f9e49",
+  "created_at": "2026-12-04T12:19:36.101625+05:30",
+  "image": {
+    "path": "images/5dd7d499547f9e49.svg",
+    "alt": "Trend Khabar 24 - Politik",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796367702.8340354
+}

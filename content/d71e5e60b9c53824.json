@@ -1,0 +1,40 @@
+{
+  "title": "تذبذب حاد في أسعار الذهب: تقارير متضاربة حول اتجاهات السوق",
+  "description": "تشهد أسعار الذهب حالة من عدم الاستقرار في الأسواق، حيث تباينت التقارير الإعلامية بين رصد ارتفاعات قياسية وانخفاضات حادة في الأسعار.",
+  "category": "الاقتصاد",
+  "image_query": "gold bars, gold market, financial charts, gold jewelry",
+  "paragraphs": [
+    "أفادت تقارير إعلامية متضاربة حول حركة أسعار الذهب في الأسواق؛ حيث أشارت منصة 'مانوراما أونلاين' إلى تسجيل ارتفاعات قياسية تجاوزت فيها الأسعار حاجز 95 ألفاً، مرجعة ذلك إلى ستة أسباب اقتصادية رئيسية.",
+    "في المقابل، نقلت كل من 'كيرالا كومودي' و'ديبيكا' تقارير تشير إلى اتجاه معاكس، حيث سجلت الأسعار انخفاضات ملحوظة بلغت 1440 روبية و880 روبية للجرام الواحد على التوالي، مما يعكس حالة من التذبذب وعدم الاستقرار في تقييم المعدن النفيس."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Manorama Online - സ്വർണവില വൈകിട്ട് കുത്തനെ കയറി; 95,000 ഭേദിച്ച് കേരളത്തിലും മുന്നേറ്റം, സ്വർണക്കുതിപ്പിന് 6 കാരണങ്ങൾ",
+      "url": "https://www.manoramaonline.com/business/commodity/2026/12/03/kerala-gold-price-surge-94040-us-fed-aks.html"
+    },
+    {
+      "title": "Kerala Kaumudi - സ്വർണവില കുത്തനെ താഴേക്ക്; പവന് കുറഞ്ഞത് 1,440 രൂപ, ഇന്നത്തെ നിരക്കറിയാം",
+      "url": "https://www.keralakaumudi.com/news-360/business/kerala-gold-price-drops-today-1832345"
+    },
+    {
+      "title": "Deepika.com - മലക്കംമറിഞ്ഞ് തെന്നിവീണ് സ്വർണം; പവന് കുറഞ്ഞത് 880 രൂപ",
+      "url": "https://www.deepika.com/business/all/gold-rate/gold-rate-today-224812"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "സ്വര്ണം",
+  "date": "2026-12-04",
+  "slug": "d71e5e60b9c53824",
+  "created_at": "2026-12-04T12:20:03.904269+05:30"
+}

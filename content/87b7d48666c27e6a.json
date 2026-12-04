@@ -1,0 +1,55 @@
+{
+  "title": "中国軍爆撃機が東シナ海で飛行、自衛隊がスクランブル対応",
+  "description": "東シナ海で中国軍の爆撃機と情報収集機が飛行し、自衛隊機が緊急発進（スクランブル）しました。中国側は「権益侵害」を主張していますが、日本政府はこれを否定しています。",
+  "category": "国際情勢",
+  "image_query": "Chinese military aircraft, H-6 bomber, Japan Air Self-Defense Force, East China Sea",
+  "paragraphs": [
+    "12月2日、東シナ海上において中国軍のH-6爆撃機1機とY-9情報収集機2機が飛行し、これを受けて航空自衛隊の戦闘機が緊急発進（スクランブル）を行いました。ロイター通信やJディフェンスニュースによると、中国軍機は日本から約150キロの地点まで接近しました。",
+    "この飛行に対し、中国外務省は日本側に対して「権益侵害」の停止を要求しました。これに対し、木原官房長官は「中国側の指摘は受け入れられない」と反論し、自衛隊の活動は正当なものであるとの立場を強調しています。中国側は今回の飛行を「日本の挑発行為」への対応であると主張しています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 中国爆撃機が日本から約150キロに接近、自衛隊機がスクランブル 中国外務省、日本に「権益侵害」停止を要求（ロイター）",
+      "url": "https://news.yahoo.co.jp/articles/8f52ae2056a718f87f4ae478489fa936fdc15d03"
+    },
+    {
+      "title": "TBS NEWS DIG - 木原官房長官「中国側の指摘は受け入れられない」 中国軍が“日本の挑発行為”への対応として戦闘即応パトロールを実施",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3131165"
+    },
+    {
+      "title": "J ディフェンス ニュース - 中国軍爆撃機1機と情報収集機2機が東シナ海上を飛行（12月2日、H-6、Y-9） - J ディフェンス ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56ZEpGNmZnTTZrUTM5SldiMzdYVkpvZkljeW5SOTMtdEQzTmlEX2hTMndxaGNqaF9nbDVURTBwMG9kT0NrUGVxTGdVUW1GYkVlWE5mcGE4NVJRLTc3?oc=5"
+    },
+    {
+      "title": "Reuters - 中国爆撃機が日本から約150キロに接近、自衛隊機がスクランブル 中国外務省、日本に「権益侵害」停止を要求 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FRHU3NkZmVXJlc2h6bXk3UTdWQ3ZrU2ZmYU5IZVVRTUh3ZGxJMGlESGRHNGZ3dFVtUm45MHdmMjNVSjhWc0w2cHkxZEMtd0ZnOU9GZ0c4ajlGWGQtS0Y1LWpWUUdTV0xQLXZZYVRaRU5SSklROTE3cWxDY1Nidw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "爆撃機",
+  "date": "2026-12-04",
+  "slug": "87b7d48666c27e6a",
+  "created_at": "2026-12-04T12:27:58.952303+05:30",
+  "image": {
+    "path": "images/87b7d48666c27e6a.svg",
+    "alt": "Trend Khabar 24 - 国際情勢",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796367702.8340354
+}

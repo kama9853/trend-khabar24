@@ -1,0 +1,51 @@
+{
+  "title": "ANU student sentenced for role in elaborate kidnapping scam",
+  "description": "A student at the Australian National University has been sentenced in the ACT Supreme Court for their involvement in a scam that involved impersonating police to extort money.",
+  "category": "Crime",
+  "image_query": "ACT Supreme Court, Canberra, Australian National University, police investigation",
+  "paragraphs": [
+    "An Australian National University (ANU) student has been sentenced in the ACT Supreme Court for their role in a sophisticated scam that targeted another Chinese student. According to reports from the ABC and The Canberra Times, the perpetrator handcuffed the victim while posing as a police officer as part of a scheme that ultimately defrauded the victim of $500,000.",
+    "The scam involved convincing the victim's family that she had been kidnapped, with the perpetrator playing a central role in the deception. Region Canberra reported that the incident involved the use of fake police authority to facilitate the extortion. The case highlights the ongoing risks associated with targeted scams involving international students."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - ANU student handcuffed fellow Chinese student in fake money laundering scam",
+      "url": "https://www.abc.net.au/news/2026-12-04/chinese-anu-student-fake-money-laundering-scam-deportation/107450286"
+    },
+    {
+      "title": "The Canberra Times - Her family was told she had been kidnapped. A fake police officer played a role in the scam",
+      "url": "https://www.canberratimes.com.au/story/9403106/zheming-zhang-sentenced-in-act-supreme-court-over-role-in-canberra-scam/"
+    },
+    {
+      "title": "Region Canberra - Fake Chinese police officer handcuffed woman before she was scammed out of $500,000",
+      "url": "https://region.com.au/fake-chinese-police-officer-handcuffed-woman-before-she-was-scammed-out-of-500000/1020271/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "money laundering",
+  "date": "2026-12-04",
+  "slug": "6ea4aee0f947129d",
+  "created_at": "2026-12-04T12:27:19.372749+05:30",
+  "image": {
+    "path": "images/6ea4aee0f947129d.jpg",
+    "alt": "Reference image: Money Laundering Cycle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Money_Laundering_Cycle.jpg",
+    "author": "AyomitopeI",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "fallback": false,
+    "modified": false
+  },
+  "image_retry_at": 1796367702.8340354
+}
