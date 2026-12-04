@@ -36,5 +36,15 @@
   "topic": "nfp data",
   "date": "2026-12-04",
   "slug": "8072fc6c91f98e71",
-  "created_at": "2026-12-04T19:52:38.378488+05:30"
+  "created_at": "2026-12-04T19:52:38.378488+05:30",
+  "image": {
+    "path": "images/8072fc6c91f98e71.svg",
+    "alt": "Trend Khabar 24 - Business",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796406485.714904
 }

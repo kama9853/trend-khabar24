@@ -1,0 +1,35 @@
+{
+  "title": "熊本県で震度4を観測する地震が発生",
+  "description": "熊本県で震度4を観測する地震が発生しました。気象庁によると、この地震による津波の心配はありません。",
+  "category": "国内ニュース",
+  "image_query": "Kumamoto earthquake, seismic intensity map, Japan Meteorological Agency",
+  "paragraphs": [
+    "気象庁の発表によると、熊本県で震度4を観測する地震が発生しました。この地震による津波の心配はないとのことです。",
+    "ウェザーニュースやNHKニュースなどの報道機関が伝えており、地震発生後の状況について注意が呼びかけられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ウェザーニュース - 熊本県熊本地方でM4.5の地震 熊本県で震度4 津波の心配なし",
+      "url": "https://weathernews.jp/news/202612/031301quake/"
+    },
+    {
+      "title": "NHKニュース - 【地震情報】熊本で震度4 津波の心配なし - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13el94aHFLMW8tclNwRlhIRzJiREF6QUFWaVhXb2plbDhocW85eE1oTkZmRkNIMXBYWnlxOEFzMU1YYnJqbEl1cGtVRjRnRE51UDFZYWtnVWpWRWg0VDYw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "地震速報",
+  "date": "2026-12-04",
+  "slug": "de18f07d1c4701f9",
+  "created_at": "2026-12-04T23:17:49.835910+05:30"
+}

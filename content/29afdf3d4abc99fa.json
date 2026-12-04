@@ -1,0 +1,74 @@
+{
+  "title": "Frente fria traz chuvas intensas e queda de temperatura ao Brasil",
+  "description": "Uma nova frente fria avança pelo país, provocando chuvas fortes no Centro-Oeste e Sudeste, enquanto auxilia no combate a queimadas na região Norte.",
+  "category": "Clima",
+  "image_query": "heavy rain storm clouds Brazil weather map",
+  "paragraphs": [
+    "Uma nova frente fria está avançando pelo território brasileiro, causando instabilidade climática e queda nas temperaturas nas regiões Sul e Sudeste, conforme reportado por veículos como G1 e CNN Brasil. O fenômeno tem provocado alertas de tempestades e chuvas intensas em estados do Sudeste e do Centro-Oeste, incluindo Goiás e Mato Grosso do Sul.",
+    "Simultaneamente, a chegada dessas precipitações à região Norte é vista como um fator positivo para reduzir as condições favoráveis às queimadas, segundo informações do INMET e do G1. O Instituto Nacional de Meteorologia (INMET) emitiu avisos de atenção para o Norte e Mato Grosso, enquanto a previsão indica tempo instável e risco de temporais para o fim de semana em diversas áreas do país."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "G1 - Temperaturas caem no Sul e Sudeste; chuva pode ajudar a reduzir queimadas no Norte",
+      "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/04/temperaturas-caem-no-sul-e-sudeste-chuva-pode-ajudar-a-reduzir-queimadas-no-norte.ghtml"
+    },
+    {
+      "title": "INMET - Chuvas ganham força na Região Norte e podem contribuir para reduzir condições favoráveis às queimadas",
+      "url": "https://portal.inmet.gov.br/noticias/chuvas-ganham-for%C3%A7a-na-regi%C3%A3o-norte-e-podem-contribuir-para-reduzir-condi%C3%A7%C3%B5es-favor%C3%A1veis-%C3%A0s-queimadas"
+    },
+    {
+      "title": "Agência Brasil - Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXU2b05xQnRxVjA2YnQyZGJycnhYTHQtY2hEX2k4dWtPd2pDY3NzblRkbWsxWWYwTGJrMXY4WXNaVlFNX3NqUExQX0VLczh5YUtXcVROOUVvN0RwWTMzZG8zR2s1a2VSY1l5Nk5RRjVHSThpWW1LZXNnSzZ4bUNxUGZsNzhOVS1tYzc1c0tfZlVSeGplcUx5eHZYNDdIcDBDdjBlNmVsdG9HQi1NNmhJdVF5RzM4a1UxME1KblVTTk13TVhfSjN6NUtrX2VHUQ?oc=5"
+    },
+    {
+      "title": "CNN Brasil - Frente fria atinge Sul e Sudeste e chuvas no Norte podem reduzir queimadas - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSDh6WF9NWlBGWWlwVXRFVFJ2Tmk0TjN0akVtRDU5ZEpJX1RCUzZSZGRrcDhEeVNDZUVpSjd6RndabUVsYXh3T0M0MjNKWi1OdzRuckNhOWQyUVZaZWREdGJHSWFSX2g4Z3hXTkctOGxQOVpDZms4WWhGanZIdlBMaHBoSXBrNExWMlhlRkdIN0czUWV5UkI5NHhWaVc5Tk1CTmVvRlBHTlZFVGFVeHd3bWZGZnNDSlJSZkNsdQ?oc=5"
+    },
+    {
+      "title": "Clima ao vivo - Frente fria mantém alertas de tempestade no Sudeste e Centro-Oeste, e INMET emite aviso laranja para o Norte e Mato Grosso - Clima ao vivo",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLUxSOUhaMjJETVlrRjdIQlY2NFdLYjVHN2pIRUlzZFdDSDQxY2kxbUdMN2Q1a2k3MlNzcEJDZmJTWm9kczF2MmtkMl8tNXNlM1lYYUtEWUpidmJWQkhsZHY0WWdmWTg4ek11MlZ0Y0d5cWYzUG1jQlZ0dHZ6T1NqdzBuVE00NHZhX1VES0JjWTFSN0FIRUJwdGdhWGxkM1VDX3VmOGp1dXI0UklsMHJOdGhnT2tRUG5wb3hDbHF6SFhfamlENDJXVlNoUUtkXzRVazFKeUpQNGFjZXFwaWxUOTB1bDE2OGxRemRaOTFzTzlxMEYxeXlieGtjbi1GaGM?oc=5"
+    },
+    {
+      "title": "Diário da Manhã - Frente fria favorece chuvas intensas em Goiás e outras regiões do país - Diário da Manhã",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDV4Q3Q4am9xMFFmclB6LUtPVTROYmNGZGVlODBHbzZuWlAtc1VXc25MTFZyM0lLelgxSFRrQ192RnZ5bEFodEFrd0ZmU0F4N3A0MjYyQ2xqSm5EYVFPeG5ueGNZN3h4ajdHQ0I0YzJHNXlidHFwTU1uZXA2dHhPZlpYeHRSYXcwalkzZHh2ajN2OUh6Y2w1enZ5eTZ5dEhuXzBlRTl3?oc=5"
+    },
+    {
+      "title": "JD1 Notícias - Frente fria afasta calor e mantém risco de temporais em MS nesta sexta - JD1 Notícias",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUll3WlZQc1JaSi14QnNuV2JkSWZTYWxrN1Y5SUtuWnExRjhlOGdETDd3RWtSYVJ1aDJUN0xpMmFVMi1ZT1JwYUFzOFZvcF9FaFZjMVpnbUNTUm9ZdkNTdXZDR0k4UlVqRTZtZ0xJN01WOWEybjdJd0xjTFA1TGRvZk02MEhPeTI2a1NpMTFiOHRrTVI0ZDUxNERQVkFBZEszM0JxU1otWWZvQ3pmYzdLSmVmYVUzZFowOUFnN2N3YVF4bGkt?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "frente fria",
+  "date": "2026-12-04",
+  "slug": "29afdf3d4abc99fa",
+  "created_at": "2026-12-04T23:13:24.693018+05:30",
+  "image": {
+    "path": "images/29afdf3d4abc99fa.jpg",
+    "alt": "Reference image: After heavy rain. - geograph.org.uk - 477219.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:After_heavy_rain._-_geograph.org.uk_-_477219.jpg",
+    "author": "John Upton",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "heavy rain",
+    "file_title": "File:After heavy rain. - geograph.org.uk - 477219.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
+}

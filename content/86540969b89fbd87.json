@@ -1,0 +1,45 @@
+{
+  "title": "Fallece el sacerdote José Araujo González a los 92 años",
+  "description": "El sacerdote José Araujo González, quien fuera párroco de San Lorenzo y la Divina Pastora en Cádiz durante 25 años, ha fallecido a los 92 años de edad.",
+  "category": "Religión",
+  "image_query": "Catholic priest church altar",
+  "paragraphs": [
+    "El sacerdote José Araujo González ha fallecido a los 92 años de edad, según han informado medios locales. Araujo fue una figura destacada en la vida religiosa de Cádiz, donde ejerció como párroco de las iglesias de San Lorenzo y la Divina Pastora durante un periodo de 25 años.",
+    "La noticia de su deceso ha sido confirmada por fuentes como Diario de Cádiz y Mundo Cofrade, destacando su larga trayectoria pastoral al servicio de la comunidad gaditana."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Diario de Cádiz - Muere el sacerdote José Araujo González a los 92 años de edad",
+      "url": "https://www.diariodecadiz.es/cadiz/muere-sacerdote-jose-araujo-gonzalez_0_2008664161.html"
+    },
+    {
+      "title": "Mundo Cofrade - Muere José Araujo, párroco de San Lorenzo y la Divina Pastora de Cádiz durante 25 años",
+      "url": "https://www.mundocofrade.es/articulo/actualidad/muere-jose-araujo-parroco-san-lorenzo-divina-pastora-cadiz-25-anos/20261204183109008861.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sacerdote",
+  "date": "2026-12-04",
+  "slug": "86540969b89fbd87",
+  "created_at": "2026-12-04T23:13:15.571316+05:30",
+  "image": {
+    "path": "images/86540969b89fbd87.svg",
+    "alt": "Trend Khabar 24 - Religión",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796406485.714904
+}

@@ -51,5 +51,19 @@
   "topic": "stuttgart",
   "date": "2026-12-04",
   "slug": "811aa6f8568ff360",
-  "created_at": "2026-12-04T19:53:13.664742+05:30"
+  "created_at": "2026-12-04T19:53:13.664742+05:30",
+  "image": {
+    "path": "images/811aa6f8568ff360.png",
+    "alt": "Reference image: Organigramm VfB Stuttgart.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Organigramm_VfB_Stuttgart.png",
+    "author": "Flisim",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "VfB Stuttgart",
+    "file_title": "File:Organigramm VfB Stuttgart.png",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }

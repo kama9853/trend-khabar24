@@ -51,5 +51,19 @@
   "topic": "pompe",
   "date": "2026-12-04",
   "slug": "75d084d4da7527ba",
-  "created_at": "2026-12-04T19:45:04.914718+05:30"
+  "created_at": "2026-12-04T19:45:04.914718+05:30",
+  "image": {
+    "path": "images/75d084d4da7527ba.jpg",
+    "alt": "Reference image: Mobil gas station sign at night.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobil_gas_station_sign_at_night.jpg",
+    "author": "Eric Polk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "gas station",
+    "file_title": "File:Mobil gas station sign at night.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }

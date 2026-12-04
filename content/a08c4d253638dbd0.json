@@ -36,5 +36,19 @@
   "topic": "satya nadella",
   "date": "2026-12-04",
   "slug": "a08c4d253638dbd0",
-  "created_at": "2026-12-04T19:34:34.790214+05:30"
+  "created_at": "2026-12-04T19:34:34.790214+05:30",
+  "image": {
+    "path": "images/a08c4d253638dbd0.jpg",
+    "alt": "Reference image: Satya Nadella (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Satya_Nadella_(cropped).jpg",
+    "author": "Briansmale",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Satya Nadella",
+    "file_title": "File:Satya Nadella (cropped).jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }

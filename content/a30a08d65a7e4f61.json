@@ -61,5 +61,15 @@
   "topic": "鈴木芽吹",
   "date": "2026-12-04",
   "slug": "a30a08d65a7e4f61",
-  "created_at": "2026-12-04T20:11:32.479246+05:30"
+  "created_at": "2026-12-04T20:11:32.479246+05:30",
+  "image": {
+    "path": "images/a30a08d65a7e4f61.svg",
+    "alt": "Trend Khabar 24 - スポーツ",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796406485.714904
 }

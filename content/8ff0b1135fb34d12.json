@@ -41,5 +41,19 @@
   "topic": "luis miguel canciones",
   "date": "2026-12-04",
   "slug": "8ff0b1135fb34d12",
-  "created_at": "2026-12-04T19:56:46.399667+05:30"
+  "created_at": "2026-12-04T19:56:46.399667+05:30",
+  "image": {
+    "path": "images/8ff0b1135fb34d12.jpg",
+    "alt": "Reference image: Luis Miguel (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Luis_Miguel_(cropped).jpg",
+    "author": "Julio Enriquez",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Luis Miguel",
+    "file_title": "File:Luis Miguel (cropped).jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }

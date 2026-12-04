@@ -41,5 +41,19 @@
   "topic": "sorteo copa del rey",
   "date": "2026-12-04",
   "slug": "a693429f70cdd24a",
-  "created_at": "2026-12-04T17:25:14.521341+05:30"
+  "created_at": "2026-12-04T17:25:14.521341+05:30",
+  "image": {
+    "path": "images/a693429f70cdd24a.jpg",
+    "alt": "Reference image: Paulo Futre holding the Copa del Rey trophy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Paulo_Futre_holding_the_Copa_del_Rey_trophy.jpg",
+    "author": "DIARIO AS",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Copa del Rey trophy",
+    "file_title": "File:Paulo Futre holding the Copa del Rey trophy.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }

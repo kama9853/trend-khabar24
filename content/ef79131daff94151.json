@@ -1,0 +1,50 @@
+{
+  "title": "金融庁、大企業向け融資の規制緩和へ　貸金業法改正案を提出方針",
+  "description": "金融庁は、ファンドが大企業へ融資しやすくするための貸金業法改正案を提出する方針を固めました。金融審議会の作業部会が報告書案を了承しており、成長投資の促進を目指します。",
+  "category": "経済",
+  "image_query": "Financial Services Agency Japan, office building, finance, investment",
+  "paragraphs": [
+    "金融庁は、投資ファンドなどが大企業に対して融資を行いやすくするため、貸金業法の改正案を国会に提出する方針を固めた。朝日新聞や日本経済新聞などの報道によると、金融審議会の作業部会がこの方針を盛り込んだ報告書案を了承した。",
+    "今回の規制緩和は、高市政権が掲げる成長投資の促進を後押しする狙いがある。現行の貸金業法では大企業向け融資に制約があるが、改正により資金供給の多様化を図り、企業の成長を支援する環境を整える考えだ。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ファンドが大企業向け融資しやすく 金融庁、貸金業法改正案提出へ（朝日新聞）",
+      "url": "https://news.yahoo.co.jp/articles/24e630f02d48de286a51cf7c247c793f3b9559f9"
+    },
+    {
+      "title": "日本経済新聞 - 大企業向け融資の貸金業新設、金融審議会の作業部会が了承",
+      "url": "https://www.nikkei.com/article/DGXZQOUB040LW0U6A201C2000000/"
+    },
+    {
+      "title": "時事ドットコム - 大企業向け融資の規制緩和 貸金業法改正へ―金融審報告書案",
+      "url": "https://www.jiji.com/jc/article?k=2026120304870&g=eco"
+    },
+    {
+      "title": "朝日新聞 - ファンドが大企業向け融資しやすく 金融庁、貸金業法改正案提出へ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWLU9aNk9BOFdrajU0Um5uczRBTnNldWktRWljdTZpSFFaRVVfSnU0OFViTXZuUndtakxhaC0xNVo5Yy1RTWVocWhmSkdNNUtlWVJIeWJRNE5pYkQ5bzJtbWdMVXJJbjg?oc=5"
+    },
+    {
+      "title": "Bloomberg.com - ファンドの企業融資促進へ、金融庁部会が報告書案－高市政権の成長投資を後押し - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vNkNBZThNcXJFWGEwVUtrX2c3WGJVODRNaGh6enJzajI5WmdpQXAxbE1QMmFaNTJrTkMxaXRha1lCenhjdm9iaW1vU2NqQ0VEd3ByYk5tNHo0OHdkM19hQUp0ZlhKNXg0RlVNM29TUUQteFUwT1kw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "金融庁",
+  "date": "2026-12-04",
+  "slug": "ef79131daff94151",
+  "created_at": "2026-12-04T23:13:41.925459+05:30"
+}

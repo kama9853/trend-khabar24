@@ -41,5 +41,19 @@
   "topic": "john wayne airport",
   "date": "2026-12-04",
   "slug": "74e1af2415004f6c",
-  "created_at": "2026-12-04T19:48:52.827328+05:30"
+  "created_at": "2026-12-04T19:48:52.827328+05:30",
+  "image": {
+    "path": "images/74e1af2415004f6c.jpg",
+    "alt": "Reference image: John Wayne - still portrait.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Wayne_-_still_portrait.jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "John Wayne",
+    "file_title": "File:John Wayne - still portrait.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796406485.714904
 }
