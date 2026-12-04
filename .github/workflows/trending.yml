@@ -1,5 +1,7 @@
 name: Trending articles
-
+concurrency:
+  group: trend-khabar24-publish
+  cancel-in-progress: false
 on:
   schedule:
     - cron: '0 */3 * * *'
@@ -8,9 +10,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: trending-articles
-  cancel-in-progress: false
 
 jobs:
   generate:
