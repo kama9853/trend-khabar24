@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / 'content'
 OUTPUT = ROOT / 'public' / 'images'
 OUTPUT.mkdir(parents=True, exist_ok=True)
-HEADERS = {'User-Agent': 'TrendKhabar24/5.0 (https://github.com/kama9853/trend-khabar24)', 'Accept': '*/*'}
+HEADERS = {'User-Agent': 'TrendKhabar24/6.0 (https://github.com/kama9853/trend-khabar24)', 'Accept': '*/*'}
 MAX = 32 * 1024 * 1024
 try:
     from PIL import Image, ImageOps
@@ -59,30 +59,34 @@ def openverse(q):
 def words(s):
     return {w.casefold() for w in re.findall(r'[^\W_]+',s) if len(w)>=3 and not w.isdigit() and w.casefold() not in {'the','and','news','latest','match','city','united','photo','image','reference','today','with','from','breaking','trending','photograph','file','jpg','png','webp'}}
 
+BAD = re.compile(r'blank|signature|autograph|\bsig\b|placeholder|white square|test image|coat of arms|election results|\bmap\b|\bchart\b|\bgraph\b', re.I)
+GENERIC = {'concert','album','cover','poster','stage','performance','team','national','football','cricket','game','sports','police','accident','scene','weather','news','release','date','time','logo','movie','film','studio','school','building','city','street','injury','verdict','royal','security','tournament','league','recruitment','schedule','factory','fire','response','industrial','safety','video','development','reference','image','photo','latest','today','world','cup','election'}
+
 def relevant(q,title):
-    a,b=words(q),words(title)
-    return bool(a and len(a & b)>=min(2,len(a)))
+    if BAD.search(title): return False
+    a=words(q)-GENERIC; b=words(title)
+    return len(a)>=2 and a <= b
 
 def queries(a):
     out=[]
-    for k in ('image_query','topic','title'):
-        t=str(a.get(k) or '').strip()[:160]
-        if t: out.append(t)
-    for source in a.get('sources',[])[:4]:
-        if isinstance(source,dict):
-            t=str(source.get('title','')).split(' - ',1)[-1][:160]
-            if t: out.append(t)
-    # Search exact names separately for sports and other multi-entity topics.
-    for t in list(out):
-        parts=re.split(r'\s+(?:vs\.?|versus|बनाम)\s+',t,flags=re.I)
-        if len(parts)>1: out.extend(x.strip() for x in parts if x.strip())
-    return list(dict.fromkeys(out))[:8]
+    for t in (a.get('image_query',''),a.get('topic','')):
+        for part in re.split(r'[,;|\n]|\s+(?:vs\.?|versus|बनाम)\s+',str(t or ''),flags=re.I):
+            part=part.strip()
+            if not part or len(part)>100: continue
+            out.append(part)
+            tokens=part.split()
+            if 2<len(tokens)<=8:
+                short=' '.join(tokens[:2])
+                if not (words(short)&GENERIC): out.append(short)
+    return list(dict.fromkeys(out))[:6]
 
 def entity_images(q,lang):
     # Only exact entity labels; never assume a fuzzy match is the right person.
     for language in dict.fromkeys([lang,'en']):
         data=api('https://www.wikidata.org/w/api.php',{'action':'wbsearchentities','search':q,'language':language,'uselang':language,'limit':5,'format':'json'})
-        for hit in data.get('search',[]):
+        hits=[h for h in data.get('search',[]) if str(h.get('label','')).casefold().strip()==q.casefold().strip()]
+        if len(hits)!=1: continue
+        for hit in hits:
             label=str(hit.get('label',''))
             if label.casefold().strip()!=q.casefold().strip(): continue
             eid=hit.get('id','')
@@ -101,6 +105,7 @@ def save(data,slug):
             if im.width*im.height>40_000_000: raise ValueError('Pixel limit')
             im=ImageOps.exif_transpose(im).convert('RGB')
             im.thumbnail((1200,675),Image.Resampling.LANCZOS)
+            if max(hi-lo for lo,hi in im.getextrema())<12: raise ValueError('Blank image')
             filename=slug+'.jpg'; im.save(OUTPUT/filename,'JPEG',quality=85,optimize=True)
     else:
         ext='.jpg' if data.startswith(b'\xff\xd8\xff') else '.png' if data.startswith(b'\x89PNG\r\n\x1a\n') else '.webp' if data[:4]==b'RIFF' and data[8:12]==b'WEBP' else None
@@ -117,16 +122,16 @@ def fallback(a):
 def create(a):
     slug=a['slug']; attempts=0; seen=set()
     for q in queries(a):
-        for provider in (commons,openverse,entity_images):
+        for provider in (entity_images,commons):
             try:
                 for r in (provider(q, a.get('language','en')) if provider is entity_images else provider(q)):
                     u=r['url'] or ''; p=urllib.parse.urlsplit(u)
-                    if p.scheme!='https' or p.hostname!='upload.wikimedia.org' or p.username or p.password or u in seen or not (r.get('entity_match') or relevant(q,r['title'])): continue
+                    if p.scheme!='https' or p.hostname!='upload.wikimedia.org' or p.username or p.password or u in seen or BAD.search(r['title']) or not (r.get('entity_match') or relevant(q,r['title'])): continue
                     seen.add(u); attempts+=1
                     try:
                         f=save(request(u),slug)
                         print('FOUND',slug,provider.__name__,r['title'])
-                        return dict(path='images/'+f,alt='Reference image: '+r['title'].removeprefix('File:'),source=r['source'],author=r['author'],license=r['license'],license_url=r['license_url'],fallback=False,modified=Image is not None)
+                        return dict(path='images/'+f,alt='Reference image: '+r['title'].removeprefix('File:'),source=r['source'],author=r['author'],license=r['license'],license_url=r['license_url'],fallback=False,modified=Image is not None,search_query=q,file_title=r['title'],image_version=6)
                     except Exception as e: print('Download warning:',e)
                     if attempts>=8: return fallback(a)
             except Exception as e: print('Search warning:',provider.__name__,e)
@@ -136,7 +141,7 @@ def create(a):
 
 def main():
     counts=dict(real=0,fallback=0,skipped=0,errors=0)
-    now=time.time(); budget=100; processed=0
+    now=time.time(); budget=40; processed=0
     def priority(p):
         try:
             a=json.loads(p.read_text(encoding='utf-8')); return (float(a.get('image_retry_at',0)),p.name)
@@ -148,7 +153,14 @@ def main():
             if not re.fullmatch(r'[a-zA-Z0-9_-]+',a['slug']): raise ValueError('Invalid slug')
             old=a.get('image') or {}; path=old.get('path','') if isinstance(old,dict) else ''
             exists=bool(re.fullmatch(r'images/[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp|svg)',path) and (ROOT/'public'/path).is_file())
-            if exists and not old.get('fallback') and not path.endswith('.svg'): counts['skipped']+=1; continue
+            if exists and not old.get('fallback') and not path.endswith('.svg'):
+                label=str(old.get('file_title') or old.get('alt') or '')
+                suspect=BAD.search(label) or re.search(r'\b(?:1888|1889|1974)\b',label)
+                if not suspect: counts['skipped']+=1; continue
+                print('REPAIR',a['slug'],label)
+                a['image']=fallback(a); a['image_retry_at']=0
+                tmp=p.with_suffix('.json.tmp'); tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
+                exists=False
             if exists and now-float(a.get('image_retry_at',0))<86400: counts['skipped']+=1; continue
             if processed>=budget: continue
             processed+=1; a['image']=create(a); a['image_retry_at']=now
