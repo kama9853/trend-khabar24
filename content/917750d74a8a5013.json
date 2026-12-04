@@ -1,0 +1,54 @@
+{
+  "title": "109シネマズ、不正アクセスによりチケット新規販売を一時停止",
+  "description": "109シネマズは、不正アクセスの影響を受け、12月4日から6日までの期間、オンラインおよび劇場窓口でのチケット新規販売を停止すると発表しました。",
+  "category": "社会",
+  "paragraphs": [
+    "109シネマズを運営する各社は、不正アクセスの影響により、12月4日から6日までの上映分について、オンラインおよび劇場窓口でのチケット新規販売を停止したと発表しました。朝日新聞や日本経済新聞などの報道によると、この措置はシステムへの不正アクセスへの対応によるものです。",
+    "7日以降のチケット販売や営業体制については、決定次第改めて案内するとしています。なお、今回の販売停止期間は、映画『VIVANT』の公開週末と重なっており、利用者に影響が出ています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    7,
+    9,
+    11
+  ],
+  "sources": [
+    {
+      "title": "テレ朝NEWS - 「109シネマズ」チケット新規販売を中止 不正アクセス影響で4日上映分から6日まで",
+      "url": "https://news.tv-asahi.co.jp/news_economy/articles/000552523.html"
+    },
+    {
+      "title": "日本経済新聞 - 109シネマズ、不正アクセスで6日までの券売停止 窓口販売も - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YQzFINDB0RExZemE1dGNlYVotSkxaRmFGM21XUldKd2xCS2hiYTRQR3FZX01FWGpoOWRIS2g3NEIyV3kwUTlBVktvNkNUTENoRnNWNFZUYUJCOVRQWFZoWW9pVFh5bzVNREw1ag?oc=5"
+    },
+    {
+      "title": "AV Watch - 109シネマズ、12月4日～6日のチケット販売を窓口・オンラインともに停止 - AV Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrNGJlVDJMZGthbVJLdFZxU1hWNVVrN2N1VW9DcDJxcW12bkY2SG9FWFdLZHNRVTZ6T3JDWWpUaEJxejBTRFQ1M01TcElteVdleGVRMUZZSnVTajFLdC1Fc1JMcw?oc=5"
+    },
+    {
+      "title": "朝日新聞 - 109シネマズ、4～6日の新規チケット販売停止 不正アクセス対応 [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqWVA4SDhTV3JvT3RxekVJOTR4XzBMRm1mSHk0dVVhb1lQRlp0ZVo3ZHoyblFqbXFkb2lBWTVnM3pRazIxbXN3ZzQtclpQNnFhNjZNcVN6TmtvMFlLTk1IQVRDd2dMVVE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "109",
+  "date": "2026-12-04",
+  "slug": "917750d74a8a5013",
+  "created_at": "2026-12-04T09:50:21.849487+05:30",
+  "image": {
+    "path": "images/917750d74a8a5013.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Locomotive ChS4-109 2012 G1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Locomotive_ChS4-109_2012_G1.jpg",
+    "author": "George Chernilevsky",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false
+  }
+}

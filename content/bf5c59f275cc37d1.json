@@ -1,0 +1,58 @@
+{
+  "title": "茨城県議会議員選挙が告示、98人が立候補し激戦の様相",
+  "description": "2026年12月4日、茨城県議会議員選挙が告示されました。午前11時時点で98人が立候補しており、来春の統一地方選の前哨戦として注目されています。",
+  "category": "国内政治",
+  "paragraphs": [
+    "2026年12月4日、茨城県議会議員選挙が告示されました。NHKニュースによると、午前11時時点で98人が立候補を届け出ています。各選挙区では激戦が予想されており、来春に予定されている統一地方選挙の前哨戦としても注目を集めています。",
+    "産経ニュースによると、今回の選挙では日本維新の会の新人候補と離党届を提出した現職が競合する動きも見られます。各メディアの報道では、つくば市や土浦市など一部の選挙区で激戦が予想される一方、無投票となる選挙区の可能性も報じられており、地域によって明暗が分かれる構図となっています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5,
+    7,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "産経ニュース - 維新新人vs離党届提出の現職、茨城県議選で競合 離反相次ぎ「茨城維新の会」年内解散へ",
+      "url": "https://www.sankei.com/article/20261203-OEDJ37T345I2DOUJFQQKHCFTBE/?outputType=asynd"
+    },
+    {
+      "title": "NHKニュース - 茨城県議会議員選挙が告示 98人立候補（午前11時） - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fRHdERU5RQkQxWEhubzl5MVk5clFjMnB6UWVMOHBneXBvTDdBXzJqVnhJb18wVzl5dFFvNEljMDBiNUJ1U2xFY1BSektUNGc4WEZDbUFZSVBYR0IxYllJ?oc=5"
+    },
+    {
+      "title": "NEWSつくば - つくばは5人超の10人、土浦は3人超の6人立候補へ 県議選あす告示 - NEWSつくば",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QY1cteWdHMzktOWFKZ3F0NjVtVkhlUGx3blM2SDZvZ2pnbk96WDV6V3h1RENCeFNHdURuSzJRd2J0eWJOTjBKQVBfMA?oc=5"
+    },
+    {
+      "title": "LuckyFM茨城放送 - 県議選 つくばは乱戦 土浦は激戦 つくばみらいは無投票か 明暗分かれる構図 | 政・経 | ニュース一覧 - LuckyFM茨城放送",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoVjZjUl9nS05VYTl4X1FQM3lVTmdfLWFoblNJa2ptUWdUWm03R0lDZWtORV93cVpJemJJdlU0VWZNR2ZNYUhYOVVzXzdlcDhzejRZRENR?oc=5"
+    },
+    {
+      "title": "47NEWS - 来春統一選の前哨戦火ぶた 茨城県議選4日告示 - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BcHI1cGhkRE5QUjlibnBvcTV5LVB3VGJ3dUFDbVByNVVmc3EtNTlYdW1YLXVBVWtNNGwxc3NJRk9HSHliREF1V2xZaw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "茨城県議会議員選挙",
+  "date": "2026-12-04",
+  "slug": "bf5c59f275cc37d1",
+  "created_at": "2026-12-04T09:54:29.981382+05:30",
+  "image": {
+    "path": "images/bf5c59f275cc37d1.svg",
+    "alt": "Trend Khabar 24 - 国内政治",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  }
+}

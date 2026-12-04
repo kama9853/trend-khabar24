@@ -1,0 +1,44 @@
+{
+  "title": "Capturado en Colombia un cabecilla de la organización ecuatoriana 'Los Tiguerones'",
+  "description": "Las autoridades colombianas han detenido en Antioquia a un importante líder de la banda criminal ecuatoriana 'Los Tiguerones', tras una operación de inteligencia.",
+  "category": "Internacional",
+  "paragraphs": [
+    "Un destacado cabecilla de la organización narcoterrorista ecuatoriana conocida como 'Los Tiguerones' ha sido capturado en el departamento de Antioquia, Colombia. Según reportes de medios como Revista Semana y Noticias RCN, el individuo, identificado bajo el alias de 'Joel', fue localizado gracias a información que permitió su arresto tras ser presuntamente traicionado por un colaborador cercano.",
+    "La detención de este presunto narcotraficante ha sido confirmada por diversas fuentes periodísticas, marcando un golpe significativo contra la estructura de esta banda criminal que opera en la región. El operativo subraya la cooperación en materia de seguridad frente a la delincuencia organizada transnacional."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Revista Semana - Alias Joel, temido cabecilla ecuatoriano capturado en Antioquia, fue traicionado por hombre de confianza",
+      "url": "https://www.semana.com/nacion/articulo/alias-joel-temido-cabecilla-ecuatoriano-capturado-en-antioquia-fue-traicionado-por-hombre-de-confianza/202627/"
+    },
+    {
+      "title": "Noticias RCN - Máximo cabecilla de la organización narcoterrorista ecuatoriana “Los Tiguerones” fue capturado en Antioquia",
+      "url": "https://www.noticiasrcn.com/colombia/maximo-cabecilla-de-la-organizacion-narcoterrorista-ecuatoriana-los-tiguerones-fue-capturado-en-antioquia-1088348"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "delincuencia organizada",
+  "date": "2026-12-04",
+  "slug": "f152665bf568bdfa",
+  "created_at": "2026-12-04T09:46:06.515447+05:30",
+  "image": {
+    "path": "images/f152665bf568bdfa.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Oficina Nacional Contra la Delincuencia Organizada y Financiamiento al Terrorismo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oficina_Nacional_Contra_la_Delincuencia_Organizada_y_Financiamiento_al_Terrorismo.jpg",
+    "author": "2012EDUARDO",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false
+  }
+}

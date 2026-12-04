@@ -1,0 +1,34 @@
+{
+  "title": "Storm System Leaves Las Vegas Following Heavy Rainfall and Flooding",
+  "description": "A powerful storm system has moved out of the Las Vegas Valley after causing significant rainfall, road flooding, and a fatality.",
+  "category": "Weather",
+  "paragraphs": [
+    "A significant storm system that brought heavy rain and flood threats to the Las Vegas area has begun to clear, according to reports from the Las Vegas Review-Journal. The weather event caused widespread disruption, with KTNV reporting that motorists became stranded on flooded roadways throughout the region.",
+    "Tragedy struck during the storm as KSNV reported that a body was recovered from a flooded wash near the Las Vegas Strip. While the storm has moved out of the valley, local infrastructure, including detention basins, continues to be monitored for flood mitigation as the region recovers from the heavy precipitation."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Las Vegas Review-Journal - Flood watch continues for Las Vegas Valley as December storm leaves",
+      "url": "https://www.reviewjournal.com/local/weather/flood-watch-continues-for-las-vegas-valley-as-december-storm-leaves-3921768/"
+    },
+    {
+      "title": "KSNV - Body recovered from flooded wash near Las Vegas Strip - KSNV",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORE4zcVl0ZmRzUGpMS0dIQ295b0xiU2hRMmYwYWgwX1hTUjFBX0k1QThwU01xdXlyMXVwQWdLWUlQTVNmcEZQWHE3WHd6YzNUU2V0TDBkWE5aZHlLTFNBQ2JBOWpWV21lQWh4d3V5emFhWlVnNG5fM2tlakdzOW1WZndjcm0wMnBmUzNYVVBDSEM4c3p3TWRvQkhNTmc2RFR5LU5HSTFoYWRINGwwSkctRktXQTk1eFE0NlE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "las vegas flooding today",
+  "date": "2026-12-04",
+  "slug": "8df814166e94530e",
+  "created_at": "2026-12-04T09:45:23.909973+05:30"
+}

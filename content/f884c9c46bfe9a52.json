@@ -1,0 +1,44 @@
+{
+  "title": "NHL Schedule Highlights: Stars Face Kraken Among Thursday Night Matchups",
+  "description": "A look at the upcoming NHL schedule featuring the Dallas Stars and Seattle Kraken, along with a full slate of games across the league.",
+  "category": "Sports",
+  "paragraphs": [
+    "The NHL schedule for Thursday features a busy night of action, highlighted by a matchup between the Dallas Stars and the Seattle Kraken. According to ESPN, this game is one of 12 contests scheduled across the league.",
+    "NHL.com's 'NHL Tonight' program is providing coverage and analysis of the evening's matchups and player statistics as teams continue their regular season play."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ESPN - NHL Tonight: What to watch in Stars-Kraken, 11 other games on Thursday",
+      "url": "https://www.espn.com/nhl/story/_/id/50664992/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+      "title": "NHL.com - NHL Tonight: First Things First",
+      "url": "https://www.nhl.com/video/nhl-tonight-first-things-first-6409175059112"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nhl stats",
+  "date": "2026-12-04",
+  "slug": "f884c9c46bfe9a52",
+  "created_at": "2026-12-04T09:47:35.845023+05:30",
+  "image": {
+    "path": "images/f884c9c46bfe9a52.png",
+    "alt": "विषय से संबंधित संदर्भ चित्र: NHL season stats for a player.png",
+    "source": "https://commons.wikimedia.org/wiki/File:NHL_season_stats_for_a_player.png",
+    "author": "National Hockey League",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false
+  }
+}

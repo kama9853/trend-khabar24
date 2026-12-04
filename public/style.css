@@ -277,3 +277,120 @@ footer a {
         font-size: 20px;
     }
 }
+
+.share-box {
+    margin: 25px 0;
+    padding: 18px;
+    background: #f1f4f8;
+    border-radius: 10px;
+}
+
+.share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.share-buttons a {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.share-buttons .wa {
+    background: #128c7e;
+}
+
+.share-buttons .fb {
+    background: #1877f2;
+}
+
+.share-buttons .tg {
+    background: #0088cc;
+}
+
+.global-selector {
+    display:flex;
+    gap:8px;
+    overflow-x:auto;
+    padding:12px;
+    background:#101c32;
+    white-space:nowrap;
+}
+
+.global-selector a {
+    color:white;
+    background:#263d60;
+    padding:7px 14px;
+    border-radius:20px;
+    font-size:13px
+
+}
+
+.global-selector a:hover {
+    background:#d71920;
+}
+
+.global-tools {
+    display:flex;
+    gap:10px;
+    margin:15px 0;
+}
+
+.global-search {
+    flex:1;
+    min-width:0;
+    padding:13px;
+    border:1px solid #aaa;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.dark-toggle {
+    border:0;
+    background:#101c32;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+html.dark body {
+    background:#0f172a;
+    color:#f1f5f9;
+}
+
+html.dark article,
+html.dark .card,
+html.dark .breaking {
+    background:#1e293b;
+    color:#f1f5f9;
+}
+
+html.dark .card p,
+html.dark .date {
+    color:#cbd5e1;
+}
+
+html.dark .notice {
+    background:#263d60;
+    color:white;
+}
+
+.global-pagination {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+    padding:25px;
+}
+
+.global-pagination a {
+    background:#d71920;
+    color:white;
+    padding:8px 15px;
+    border-radius:6px;
+}

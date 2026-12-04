@@ -1,0 +1,44 @@
+{
+  "title": "Wetterlage in Deutschland: Droht eine sibirische Kältewelle?",
+  "description": "Aktuelle Berichte über eine mögliche Kältewelle in Deutschland sorgen für Diskussionen. Meteorologen bewerten die Lage und die Wahrscheinlichkeit extremer Temperaturen.",
+  "category": "Wetter",
+  "paragraphs": [
+    "In den vergangenen Tagen gab es verstärkt Spekulationen über eine mögliche massive Kältewelle, die Deutschland erreichen könnte. Während einige Medienberichte, darunter BILD und die Berliner Zeitung, auf die theoretische Möglichkeit sibirischer Kaltluft hinweisen, die bei einer entsprechenden Wetterlage nach Deutschland strömen könnte, mahnen Experten zur Besonnenheit.",
+    "Der Deutsche Wetterdienst (DWD) und weitere Meteorologen betonen laut Nacionale, dass eine solche Kältewelle derzeit nicht unmittelbar bevorsteht. Während in Teilen des Balkans und der Alpenregion bereits deutlich tiefere Temperaturen und Schneefälle verzeichnet wurden, bleibt die konkrete Entwicklung für Deutschland unsicher. Eine verlässliche Vorhersage für extreme Minusgrade liegt aktuell nicht vor."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "BILD - Bis minus 15 Grad: Massive Kältewelle könnte Deutschland treffen",
+      "url": "https://www.bild.de/news/wetter/bis-minus-15-grad-massive-kaeltewelle-koennte-deutschland-treffen-6b0ffbbe39eb86163fa36b9a"
+    },
+    {
+      "title": "Berliner Zeitung - Eisluft vor der Grenze, Glatteis bei uns: Jetzt fehlt der Sibirien-Kälte nur noch ein Hoch",
+      "url": "https://www.berliner-zeitung.de/article/eisluft-vor-der-grenze-glatteis-bei-uns-jetzt-fehlt-der-sibirien-kaelte-nur-noch-ein-hoch-10663995"
+    },
+    {
+      "title": "Nacionale - Kommt die Kältewelle aus Sibirien nach Deutschland? Vorerst nicht – was DWD und Meteorologen sagen - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUtFOGFkQ0ZaQzhodTk4Z1cwXzJCRGYycFd5b091Y3k3VHB2NUlGMjNWT24zSldOQjc1NEd2TDFTRDJmSV91bV9iSkV1Tk9pWEtGcXRxYlhabGs2MmtmckJERTZ3RnFUWDhFcU5nWFNMQi05aEstRFVKX2lyc1NxMUlNODlWX2V2RC00UTZwalljQ2V3MVY2Mll5cWVOd21kQjBNRWhBVVF2bk1XQmZPTGVqcnUwY2NhX3A3MTdwZ2xLN3Bt?oc=5"
+    },
+    {
+      "title": "Merkur - Minus 22 Grad-Marke geknackt: Kältewelle packt Alpenregion - und jetzt droht auch noch über ein Meter Schnee - Merkur",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb2FuOHNGMFMxaFVUaHZZbU1OWlkta2NKeFBHSmFlTGlVOEtyalR4QmVRMzctaXFOTzVmU1dTUXEtSlJEYWlLaGRPSkZfX0dFOUdVU3ZtXzFoWV9wamY3SmdsVVAzXzBzZ0hIM3E4ZWhiek9SR2tFVTFsekVXRktPeXo4c3p3NlJwWDl0X21EMUZDQmpPa3FwVldqSzNsRnlVdUdOS2VQR3pBWUoySktjSmJBejM3V2IwZXNkMEpxVzFDTTNQZTdJcGhtSkZoc3dmSW1YVWI1bkpMUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wetter kältewelle",
+  "date": "2026-12-04",
+  "slug": "8bbbca9a2b25adb2",
+  "created_at": "2026-12-04T09:43:51.366849+05:30"
+}

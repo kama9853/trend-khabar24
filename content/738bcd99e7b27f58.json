@@ -1,0 +1,59 @@
+{
+  "title": "Google Launches Gemini 4 Models Amid Legal Challenges in US Schools",
+  "description": "Google has introduced new Gemini 4 AI models, including 'Live' and 'Neon' versions, while simultaneously facing a lawsuit from US parents seeking to remove the technology from schools.",
+  "category": "Technology",
+  "paragraphs": [
+    "Google has expanded its artificial intelligence portfolio with the introduction of Gemini 4 Live and Gemini 4 Live Translate, which the company claims offer significant speed improvements. Additionally, reports indicate the rollout of a 'Gemini 4 Neon' mode for subscribers, with some industry testing suggesting the model performs strongly in debugging tasks.",
+    "While Google advances its AI capabilities, the company is facing legal pressure in the United States. Parents have filed a lawsuit against Google, demanding the removal of Gemini AI technology from schools, citing concerns regarding potential harm to children. The legal action has been reported by multiple outlets, including The Guardian and Al Jazeera."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "blog.google - Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "Ars Technica - Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    },
+    {
+      "title": "The Guardian - US parents sue Google to ‘eliminate’ Gemini AI technology from schools | US news - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5"
+    },
+    {
+      "title": "Search Engine Roundtable - Google AI Mode Gets Gemini 4 Neon For Subscribers - Search Engine Roundtable",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5"
+    },
+    {
+      "title": "Al Jazeera - US parents sue Google demanding removal of Gemini AI from schools - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5"
+    },
+    {
+      "title": "VentureBeat - We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5"
+    },
+    {
+      "title": "jetstream.blog - Google Rolls Out “Gemini 4 Neon” AI Mode - jetstream.blog",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEb256TEU2TnVIM1QyXzc2Qm5OMDdTMXRCdFpVUkNEVGdfbkdrbC1vbTllNWhxMExPNWhYYXhhMXROUlJZSUVTQU9aWjFwaVZadEhfZmRhNDZGS0Y2dUwtUk5TcjQzRHFPdlRTMldfcGk?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gemini ai",
+  "date": "2026-12-04",
+  "slug": "738bcd99e7b27f58",
+  "created_at": "2026-12-04T09:45:15.238537+05:30"
+}

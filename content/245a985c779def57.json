@@ -1,0 +1,59 @@
+{
+  "title": "Jornada de tablas en el Campeonato Mundial de Ajedrez 2026",
+  "description": "El enfrentamiento entre Gukesh Dommaraju y Javokhir Sindarov continúa sin cambios tras una nueva partida en tablas en el Campeonato Mundial de Ajedrez.",
+  "category": "Deportes",
+  "paragraphs": [
+    "La octava partida del Campeonato Mundial de Ajedrez 2026 finalizó en tablas, manteniendo la tensión en el duelo entre Gukesh Dommaraju y Javokhir Sindarov. Según reportes de The Guardian y Chess.com, el encuentro se resolvió rápidamente, permitiendo que Sindarov mantenga su posición mientras Gukesh busca recortar distancias en el marcador global.",
+    "Por otro lado, en el ámbito del ajedrez internacional, el London Chess Classic sigue su curso con el uzbeko Abdusattorov alcanzando el liderato, mientras que Hikaru Nakamura ha destacado recientemente al igualar una marca histórica de Magnus Carlsen, según informan medios especializados."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Gukesh Dommaraju draws another blank as Javokhir Sindarov inches closer to world chess title",
+      "url": "https://www.theguardian.com/sport/2026/dec/03/world-chess-championship-2026-game-8-gukesh-sindarov-draw"
+    },
+    {
+      "title": "Chess.com - FIDE World Championship 2026 Game 8: Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails",
+      "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8"
+    },
+    {
+      "title": "The Hindu - Another day, another draw in World chess championship",
+      "url": "https://www.thehindu.com/sport/another-day-another-draw-in-world-chess-championship/article71774496.ece"
+    },
+    {
+      "title": "DAZN - Hikaru Nakamura prolonga su racha de victorias e iguala una hazaña de Magnus Carlsen - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdmFjVEQ2a0NUZFdfWEpvWnJGNG9YWlI5UE1GUzJBM2ZTTzZEMlpEaEgyUGZ4ZjE3OHV6b2dXcEFsNHhYUGFPM1VHU3lLM1ItQjNHMnZzejNYaHJtcnl2WEVkSllGUHo4WFdaQ3FNQnJkeG5kTW9JQ1dEemtjS2JCQ19MRF9wa3UySVN3Wm5oSThLMkh0dXZYdFhwaW5kamtEZ3RZcGxXcTBGZnMwNkVWbEx6VDlfa2pseTA5dUdqdWNYS281bVFzck4tUFJZVFFVUHVEWElR?oc=5"
+    },
+    {
+      "title": "World Chess - El 'otro' uzbeko también gana: Abdusattorov se suma al liderato del London Chess Classic - World Chess",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUTFqbV84MG9qTXNVTHAxVFhfZERBcVpuOENMeTllREV1T0xjaUFvZnhuV19UdTdyMzExdXNWYVNRbHJsRWhieXBBWkhnNFczeUR3LTVUMjhLMGp5VS03MUZ2QUtZdk5HTXFTeHBOTzYtNUZfV09MZ3ZMNTVRRm9zU3BHRFhRUVJR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chess",
+  "date": "2026-12-04",
+  "slug": "245a985c779def57",
+  "created_at": "2026-12-04T09:59:41.502747+05:30",
+  "image": {
+    "path": "images/245a985c779def57.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Chess game Staunton No. 6 perfil view 8.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fallback": false,
+    "modified": false
+  }
+}

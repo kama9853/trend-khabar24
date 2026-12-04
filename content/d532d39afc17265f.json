@@ -1,0 +1,44 @@
+{
+  "title": "فالنسيا يتغلب على ريال خايين في كأس ملك إسبانيا",
+  "description": "تأهل نادي فالنسيا بعد فوزه على ريال خايين بهدفين دون رد في منافسات كأس ملك إسبانيا، بفضل تألق اللاعب هارفي إليوت.",
+  "category": "الرياضة",
+  "paragraphs": [
+    "نجح نادي فالنسيا في حسم مواجهته أمام ريال خايين ضمن منافسات كأس ملك إسبانيا، حيث انتهت المباراة بفوز فالنسيا بهدفين نظيفين.",
+    "وذكرت تقارير صحفية، منها 'دياريو أس' و'دياريو خايين'، أن اللاعب هارفي إليوت كان العنصر الحاسم في اللقاء، حيث سجل هدفي الفوز لفريقه ليقوده إلى تجاوز هذه المرحلة من البطولة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Diario AS - Harvey Elliott luce en La Victoria",
+      "url": "https://as.com/futbol/copa_del_rey/harvey-elliott-luce-en-la-victoria-f202612-n/"
+    },
+    {
+      "title": "www.diariojaen.es - El Real Jaén da la cara, pero no puede con un Valencia que resuelve con goles de Elliot (0-2)",
+      "url": "https://www.diariojaen.es/deportes/el-real-jaen-da-la-cara-pero-no-puede-con-un-valencia-que-resuelve-con-goles-de-elliot-0-2-LC11756814"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "real jaén vs valencia",
+  "date": "2026-12-04",
+  "slug": "d532d39afc17265f",
+  "created_at": "2026-12-04T09:58:16.049340+05:30",
+  "image": {
+    "path": "images/d532d39afc17265f.jpg",
+    "alt": "विषय से संबंधित संदर्भ चित्र: Cartel Diario Jaén sobre centenario Real Jaén 24J 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cartel_Diario_Ja%C3%A9n_sobre_centenario_Real_Ja%C3%A9n_24J_01.jpg",
+    "author": "Veinticuatro de Jahén",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fallback": false,
+    "modified": false
+  }
+}
