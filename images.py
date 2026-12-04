@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent
 CONTENT = ROOT / 'content'
 OUTPUT = ROOT / 'public' / 'images'
 OUTPUT.mkdir(parents=True, exist_ok=True)
-HEADERS = {'User-Agent': 'TrendKhabar24/4.0 (https://github.com/kama9853/trend-khabar24)', 'Accept': '*/*'}
+HEADERS = {'User-Agent': 'TrendKhabar24/5.0 (https://github.com/kama9853/trend-khabar24)', 'Accept': '*/*'}
 MAX = 32 * 1024 * 1024
 try:
     from PIL import Image, ImageOps
@@ -24,15 +24,20 @@ def request(url, limit=MAX):
     return data
 
 def api(url, params):
-    return json.loads(request(url + '?' + urllib.parse.urlencode(params), 8*1024*1024))
+    data = json.loads(request(url + '?' + urllib.parse.urlencode(params), 8*1024*1024))
+    if 'error' in data: raise ValueError(str(data['error']))
+    return data
 
 def license_ok(name, url, author):
     if name == 'Public domain':
         return True
     return bool(re.fullmatch(r'CC0|CC BY(?:-SA)? [234]\.0', name) and url.startswith('https://creativecommons.org/') and (author or name == 'CC0'))
 
-def commons(q):
-    data = api('https://commons.wikimedia.org/w/api.php', {'action':'query','generator':'search','gsrsearch':q+' filetype:bitmap','gsrnamespace':6,'gsrlimit':12,'prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiurlwidth':1200,'format':'json','formatversion':2})
+def commons(q, filename=None):
+    params = {'action':'query','prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiurlwidth':1200,'format':'json','formatversion':2}
+    if filename: params['titles'] = 'File:' + filename.removeprefix('File:')
+    else: params.update(generator='search',gsrsearch=q+' filetype:bitmap',gsrnamespace=6,gsrlimit=20)
+    data = api('https://commons.wikimedia.org/w/api.php', params)
     for p in sorted(data.get('query',{}).get('pages',[]),key=lambda p:p.get('index',999)):
         for i in p.get('imageinfo',[])[:1]:
             m=i.get('extmetadata',{}); g=lambda k:clean(m.get(k,{}).get('value',''))
@@ -49,10 +54,10 @@ def openverse(q):
         if urllib.parse.urlsplit(u).hostname!='upload.wikimedia.org': continue
         # Recheck original Commons metadata rather than trusting aggregated licensing.
         filename=urllib.parse.unquote(urllib.parse.urlsplit(u).path.rsplit('/',1)[-1])
-        if filename: yield from commons('intitle:"'+filename.replace('"','')+'"')
+        if filename: yield from commons(q, filename)
 
 def words(s):
-    return {w.casefold() for w in re.findall(r'[^\W_]+',s) if len(w)>=3 and w.casefold() not in {'the','and','news','latest','match','city','united','photo','image','reference','today','with','from','breaking','trending','photograph'}}
+    return {w.casefold() for w in re.findall(r'[^\W_]+',s) if len(w)>=3 and not w.isdigit() and w.casefold() not in {'the','and','news','latest','match','city','united','photo','image','reference','today','with','from','breaking','trending','photograph','file','jpg','png','webp'}}
 
 def relevant(q,title):
     a,b=words(q),words(title)
@@ -61,13 +66,34 @@ def relevant(q,title):
 def queries(a):
     out=[]
     for k in ('image_query','topic','title'):
-        s=str(a.get(k) or '').strip()[:160]
-        if s: out.append(s)
-    for s in a.get('sources',[])[:3]:
-        if isinstance(s,dict):
-            t=str(s.get('title','')).split(' - ',1)[-1][:160]
-            if t and t.isascii(): out.append(t)
-    return list(dict.fromkeys(out))[:4]
+        t=str(a.get(k) or '').strip()[:160]
+        if t: out.append(t)
+    for source in a.get('sources',[])[:4]:
+        if isinstance(source,dict):
+            t=str(source.get('title','')).split(' - ',1)[-1][:160]
+            if t: out.append(t)
+    # Search exact names separately for sports and other multi-entity topics.
+    for t in list(out):
+        parts=re.split(r'\s+(?:vs\.?|versus|बनाम)\s+',t,flags=re.I)
+        if len(parts)>1: out.extend(x.strip() for x in parts if x.strip())
+    return list(dict.fromkeys(out))[:8]
+
+def entity_images(q,lang):
+    # Only exact entity labels; never assume a fuzzy match is the right person.
+    for language in dict.fromkeys([lang,'en']):
+        data=api('https://www.wikidata.org/w/api.php',{'action':'wbsearchentities','search':q,'language':language,'uselang':language,'limit':5,'format':'json'})
+        for hit in data.get('search',[]):
+            label=str(hit.get('label',''))
+            if label.casefold().strip()!=q.casefold().strip(): continue
+            eid=hit.get('id','')
+            if not re.fullmatch(r'Q[0-9]+',eid): continue
+            d=api('https://www.wikidata.org/w/api.php',{'action':'wbgetentities','ids':eid,'props':'claims','format':'json'})
+            for claim in d.get('entities',{}).get(eid,{}).get('claims',{}).get('P18',[])[:2]:
+                filename=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
+                if isinstance(filename,str):
+                    for r in commons(q,filename):
+                        r['entity_match']=True
+                        yield r
 
 def save(data,slug):
     if Image is not None:
@@ -91,25 +117,31 @@ def fallback(a):
 def create(a):
     slug=a['slug']; attempts=0; seen=set()
     for q in queries(a):
-        for provider in (commons,openverse):
+        for provider in (commons,openverse,entity_images):
             try:
-                for r in provider(q):
+                for r in (provider(q, a.get('language','en')) if provider is entity_images else provider(q)):
                     u=r['url'] or ''; p=urllib.parse.urlsplit(u)
-                    if p.scheme!='https' or p.hostname!='upload.wikimedia.org' or p.username or p.password or u in seen or not relevant(q,r['title']): continue
+                    if p.scheme!='https' or p.hostname!='upload.wikimedia.org' or p.username or p.password or u in seen or not (r.get('entity_match') or relevant(q,r['title'])): continue
                     seen.add(u); attempts+=1
                     try:
                         f=save(request(u),slug)
+                        print('FOUND',slug,provider.__name__,r['title'])
                         return dict(path='images/'+f,alt='Reference image: '+r['title'].removeprefix('File:'),source=r['source'],author=r['author'],license=r['license'],license_url=r['license_url'],fallback=False,modified=Image is not None)
                     except Exception as e: print('Download warning:',e)
                     if attempts>=8: return fallback(a)
             except Exception as e: print('Search warning:',provider.__name__,e)
             time.sleep(0.5)
+    print('NO MATCH',slug,'queries:',queries(a),'downloads attempted:',attempts)
     return fallback(a)
 
 def main():
     counts=dict(real=0,fallback=0,skipped=0,errors=0)
-    now=time.time(); budget=60; processed=0
-    for p in sorted(CONTENT.glob('*.json'),key=lambda p:p.stat().st_mtime,reverse=True):
+    now=time.time(); budget=100; processed=0
+    def priority(p):
+        try:
+            a=json.loads(p.read_text(encoding='utf-8')); return (float(a.get('image_retry_at',0)),p.name)
+        except Exception: return (0,p.name)
+    for p in sorted(CONTENT.glob('*.json'),key=priority):
         try:
             a=json.loads(p.read_text(encoding='utf-8'))
             if not a.get('published'): continue
@@ -118,7 +150,7 @@ def main():
             exists=bool(re.fullmatch(r'images/[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp|svg)',path) and (ROOT/'public'/path).is_file())
             if exists and not old.get('fallback') and not path.endswith('.svg'): counts['skipped']+=1; continue
             if exists and now-float(a.get('image_retry_at',0))<86400: counts['skipped']+=1; continue
-            if processed>=budget: break
+            if processed>=budget: continue
             processed+=1; a['image']=create(a); a['image_retry_at']=now
             tmp=p.with_suffix('.json.tmp'); tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
             counts['fallback' if a['image']['fallback'] else 'real']+=1
