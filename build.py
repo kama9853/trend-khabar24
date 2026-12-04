@@ -1534,3 +1534,113 @@ print("Organization schema enabled")
 print("Website schema enabled")
 print("Favicon enabled")
 print("=" * 50)
+
+# =====================================
+# GLOBAL NEWS + MULTILINGUAL SEO 3.0
+# =====================================
+
+from collections import defaultdict
+from datetime import timezone, timedelta
+from email.utils import format_datetime
+
+COUNTRY_LIST = C.get("countries", [])
+
+LOCALES = {
+    "hi": "hi_IN",
+    "en": "en_US",
+    "de": "de_DE",
+    "fr": "fr_FR",
+    "es": "es_ES",
+    "pt": "pt_BR",
+    "ar": "ar_SA",
+    "ja": "ja_JP",
+    "bn": "bn_BD"
+}
+
+LANGUAGE_NAMES = {
+    "hi": "हिंदी",
+    "en": "English",
+    "de": "Deutsch",
+    "fr": "Français",
+    "es": "Español",
+    "pt": "Português",
+    "ar": "العربية",
+    "ja": "日本語",
+    "bn": "বাংলা"
+}
+
+TEXT = {
+    "hi": ["ताजा खबरें", "पूरी खबर पढ़ें", "खबर खोजें", "होम", "स्रोत"],
+    "en": ["Latest News", "Read more", "Search news", "Home", "Sources"],
+    "de": ["Aktuelle Nachrichten", "Weiterlesen", "Nachrichten suchen", "Startseite", "Quellen"],
+    "fr": ["Dernières actualités", "Lire la suite", "Rechercher", "Accueil", "Sources"],
+    "es": ["Últimas noticias", "Leer más", "Buscar noticias", "Inicio", "Fuentes"],
+    "pt": ["Últimas notícias", "Leia mais", "Pesquisar notícias", "Início", "Fontes"],
+    "ar": ["آخر الأخبار", "اقرأ المزيد", "بحث الأخبار", "الرئيسية", "المصادر"],
+    "ja": ["最新ニュース", "続きを読む", "ニュース検索", "ホーム", "情報源"],
+    "bn": ["সর্বশেষ সংবাদ", "আরও পড়ুন", "সংবাদ খুঁজুন", "হোম", "সূত্র"]
+}
+
+GROUPS = defaultdict(list)
+
+def global_lang(a):
+    lang = str(a.get("language", "hi")).lower()
+    return lang if lang in TEXT else "hi"
+
+def global_geo(a):
+    geo = str(a.get("geo", "IN")).upper()
+    return geo if re.fullmatch(r"[A-Z]{2}", geo) else "IN"
+
+def edition_path(lang, geo):
+    return lang + "-" + geo.lower()
+
+def global_url(path):
+    return BASE + "/" + path.lstrip("/")
+
+for a in A:
+    GROUPS[(global_lang(a), global_geo(a))].append(a)
+
+# =====================================
+# COUNTRY AND LANGUAGE SELECTOR
+# =====================================
+
+selector = '<div class="global-selector">'
+
+for country in COUNTRY_LIST:
+
+    lang = country.get("language", "en")
+    geo = country.get("geo", "US")
+
+    if lang not in TEXT:
+        continue
+
+    if not re.fullmatch(r"[A-Z]{2}", geo):
+        continue
+
+    folder = edition_path(lang, geo)
+
+    selector += (
+        f'<a href="{E(global_url(folder + "/"))}">'
+        f'{E(country.get("name", geo))} · '
+        f'{E(LANGUAGE_NAMES.get(lang, lang))}'
+        '</a>'
+    )
+
+selector += "</div>"
+
+GLOBAL_CSS = """
+.global-selector {
+    display:flex;
+    gap:8px;
+    overflow-x:auto;
+    padding:12px;
+    background:#101c32;
+    white-space:nowrap;
+}
+
+.global-selector a {
+    color:white;
+    background:#263d60;
+    padding:7px 14px;
+    border-radius:20px;
+    font-size:13px
