@@ -1644,3 +1644,667 @@ GLOBAL_CSS = """
     padding:7px 14px;
     border-radius:20px;
     font-size:13px
+
+}
+
+.global-selector a:hover {
+    background:#d71920;
+}
+
+.global-tools {
+    display:flex;
+    gap:10px;
+    margin:15px 0;
+}
+
+.global-search {
+    flex:1;
+    min-width:0;
+    padding:13px;
+    border:1px solid #aaa;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.dark-toggle {
+    border:0;
+    background:#101c32;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+html.dark body {
+    background:#0f172a;
+    color:#f1f5f9;
+}
+
+html.dark article,
+html.dark .card,
+html.dark .breaking {
+    background:#1e293b;
+    color:#f1f5f9;
+}
+
+html.dark .card p,
+html.dark .date {
+    color:#cbd5e1;
+}
+
+html.dark .notice {
+    background:#263d60;
+    color:white;
+}
+
+.global-pagination {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+    padding:25px;
+}
+
+.global-pagination a {
+    background:#d71920;
+    color:white;
+    padding:8px 15px;
+    border-radius:6px;
+}
+"""
+
+css_file = O / "style.css"
+
+if css_file.exists():
+    css = css_file.read_text(encoding="utf-8")
+    if ".global-selector" not in css:
+        write("style.css", css + GLOBAL_CSS)
+
+GLOBAL_JS = """
+function toggleDark(){
+    const root = document.documentElement;
+    root.classList.toggle('dark');
+    try {
+        localStorage.setItem(
+            'darkMode',
+            root.classList.contains('dark') ? '1' : '0'
+        );
+    } catch(e){}
+}
+
+try {
+    if(localStorage.getItem('darkMode') === '1'){
+        document.documentElement.classList.add('dark');
+    }
+} catch(e){}
+
+function searchNews(value){
+    const query = value.toLowerCase();
+    document.querySelectorAll('.card').forEach(card => {
+        card.style.display =
+            card.textContent.toLowerCase().includes(query)
+            ? '' : 'none';
+    });
+}
+"""
+
+write("global.js", GLOBAL_JS)
+
+
+def global_tools(lang):
+    return f"""
+    <div class="global-tools">
+    <input class="global-search"
+    type="search"
+    aria-label="{E(TEXT[lang][2])}"
+    placeholder="{E(TEXT[lang][2])}"
+    oninput="searchNews(this.value)">
+    <button class="dark-toggle"
+    aria-label="Dark mode"
+    onclick="toggleDark()">◐</button>
+    </div>
+    """
+
+
+# =====================================
+# GLOBAL ARTICLE CARDS
+# =====================================
+
+def global_card(a):
+
+    lang = global_lang(a)
+
+    result = card(a)
+
+    result = result.replace(
+        f'href="{E(a["slug"])}.html"',
+        f'href="{E(global_url(a["slug"] + ".html"))}"'
+    )
+
+    result = result.replace(
+        'src="images/',
+        f'src="{E(BASE)}/images/'
+    )
+
+    result = result.replace(
+        "पूरी खबर पढ़ें",
+        TEXT[lang][1]
+    )
+
+    return result
+
+
+# =====================================
+# MULTILINGUAL HTML TEMPLATE
+# =====================================
+
+def global_page(title, body, desc, path, lang, geo, has_news=True):
+
+    direction = "rtl" if lang == "ar" else "ltr"
+
+    locale = lang + "_" + geo
+
+    robots = (
+        "index, follow, max-image-preview:large"
+        if has_news else "noindex, follow"
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="{E(lang)}-{E(geo)}" dir="{direction}">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>{E(title)} | {E(NAME)}</title>
+
+<meta name="description" content="{E(desc)}">
+
+<meta name="robots" content="{robots}">
+
+<link rel="canonical"
+href="{E(global_url(path))}">
+
+<link rel="stylesheet"
+href="{E(global_url('style.css'))}">
+
+<link rel="alternate"
+type="application/rss+xml"
+href="{E(global_url(edition_path(lang, geo) + '/rss.xml'))}">
+
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{E(global_url(path))}">
+<meta property="og:locale" content="{E(locale)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{E(NAME)}">
+
+<meta name="twitter:card" content="summary">
+
+</head>
+
+<body>
+
+<header>
+
+<a class="logo" href="{E(BASE)}/">
+TREND <b>KHABAR 24</b>
+</a>
+
+<small>{E(title)}</small>
+
+</header>
+
+{selector}
+
+<main>
+
+{global_tools(lang)}
+
+{body}
+
+</main>
+
+<footer>
+
+<strong>{E(NAME)}</strong>
+
+<p>© {datetime.date.today().year} {E(NAME)}</p>
+
+<a href="{E(global_url('about.html'))}">About</a>
+
+<a href="{E(global_url('privacy.html'))}">Privacy</a>
+
+<a href="{E(global_url('editorial.html'))}">Editorial</a>
+
+<a href="{E(global_url('contact.html'))}">Contact</a>
+
+</footer>
+
+<script src="{E(global_url('global.js'))}"></script>
+
+</body>
+</html>
+"""
+
+
+# =====================================
+# COUNTRY PAGES AND PAGINATION
+# =====================================
+
+GLOBAL_PATHS = []
+
+PAGE_SIZE = 30
+
+EMPTY_TEXT = {
+    "hi": "नई खबरें जल्द उपलब्ध होंगी।",
+    "en": "News will be available soon.",
+    "de": "Nachrichten folgen in Kürze.",
+    "fr": "Les actualités seront bientôt disponibles.",
+    "es": "Próximamente habrá noticias.",
+    "pt": "Notícias disponíveis em breve.",
+    "ar": "ستتوفر الأخبار قريبًا.",
+    "ja": "ニュースは近日公開予定です。",
+    "bn": "শীঘ্রই সংবাদ প্রকাশিত হবে।"
+}
+
+for country in COUNTRY_LIST:
+
+    lang = country.get("language", "en")
+
+    geo = country.get("geo", "US")
+
+    if lang not in TEXT:
+        continue
+
+    if not re.fullmatch(r"[A-Z]{2}", geo):
+        continue
+
+    folder = edition_path(lang, geo)
+
+    articles = GROUPS.get((lang, geo), [])
+
+    country_name = country.get("name", geo)
+
+    total_pages = max(
+        1,
+        (len(articles) + PAGE_SIZE - 1) // PAGE_SIZE
+    )
+
+    for number in range(1, total_pages + 1):
+
+        start = (number - 1) * PAGE_SIZE
+
+        items = articles[start:start + PAGE_SIZE]
+
+        filename = (
+            "index.html" if number == 1
+            else f"page-{number}.html"
+        )
+
+        path = (
+            folder + "/" if number == 1
+            else folder + "/" + filename
+        )
+
+        title = TEXT[lang][0] + " - " + country_name
+
+        if number > 1:
+            title += " | " + str(number)
+
+        body = (
+            '<h1 class="section-title">'
+            + E(title)
+            + '</h1><div class="grid">'
+            + (
+                "".join(global_card(a) for a in items)
+                or "<p>" + E(EMPTY_TEXT[lang]) + "</p>"
+            )
+            + "</div>"
+        )
+
+        if total_pages > 1:
+
+            body += '<div class="global-pagination">'
+
+            for n in range(1, total_pages + 1):
+
+                link = (
+                    folder + "/" if n == 1
+                    else folder + f"/page-{n}.html"
+                )
+
+                body += (
+                    f'<a href="{E(global_url(link))}">'
+                    f'{n}</a>'
+                )
+
+            body += "</div>"
+
+        write(
+            folder + "/" + filename,
+            global_page(
+                title,
+                body,
+                title,
+                path,
+                lang,
+                geo,
+                bool(articles)
+            )
+        )
+
+        if articles:
+            GLOBAL_PATHS.append("/" + path)
+
+    # =================================
+    # COUNTRY RSS FEED
+    # =================================
+
+    feed = (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<rss version="2.0"><channel>'
+        '<title>'
+        + escape(NAME + " - " + country_name)
+        + '</title>'
+        '<link>'
+        + escape(global_url(folder + "/"))
+        + '</link>'
+        '<description>'
+        + escape(TEXT[lang][0])
+        + '</description>'
+        '<language>'
+        + escape(lang)
+        + '</language>'
+    )
+
+    for a in articles[:50]:
+
+        url = global_url(a["slug"] + ".html")
+
+        feed += (
+            "<item>"
+            "<title>"
+            + escape(str(a.get("title", "")))
+            + "</title>"
+            "<link>"
+            + escape(url)
+            + "</link>"
+            "<guid>"
+            + escape(url)
+            + "</guid>"
+            "<description>"
+            + escape(str(a.get("description", "")))
+            + "</description>"
+            "</item>"
+        )
+
+    feed += "</channel></rss>"
+
+    write(folder + "/rss.xml", feed)
+
+
+# =====================================
+# UPGRADE EXISTING ARTICLE SEO
+# =====================================
+
+ARTICLE_LANGS = {}
+
+for a in A:
+
+    target = O / (a["slug"] + ".html")
+
+    if not target.exists():
+        continue
+
+    lang = global_lang(a)
+
+    geo = global_geo(a)
+
+    ARTICLE_LANGS[target.name] = lang
+
+    direction = "rtl" if lang == "ar" else "ltr"
+
+    content = target.read_text(encoding="utf-8")
+
+    content = re.sub(
+        r'<html[^>]*>',
+        f'<html lang="{lang}-{geo}" dir="{direction}">',
+        content,
+        count=1
+    )
+
+    content = re.sub(
+        r'("inLanguage"\s*:\s*")[^"]+(")',
+        lambda m: m.group(1) + lang + m.group(2),
+        content
+    )
+
+    content = re.sub(
+        r'(<meta property="og:locale"\s+content=")[^"]+(")',
+        lambda m: m.group(1) + lang + "_" + geo + m.group(2),
+        content
+    )
+
+    content = content.replace(
+        "भारत की ट्रेंडिंग खबरें",
+        E(TEXT[lang][0])
+    )
+
+    content = content.replace(
+        "पूरी खबर पढ़ें",
+        TEXT[lang][1]
+    )
+
+    content = content.replace(
+        "जानकारी के स्रोत",
+        TEXT[lang][4]
+    )
+
+    target.write_text(
+        content,
+        encoding="utf-8"
+    )
+
+
+# =====================================
+# GLOBAL NAVIGATION
+# =====================================
+
+for target in O.glob("*.html"):
+
+    content = target.read_text(encoding="utf-8")
+
+    if "</header>" not in content:
+        continue
+
+    if 'class="global-selector"' not in content:
+
+        content = content.replace(
+            "</header>",
+            "</header>" + selector,
+            1
+        )
+
+    if 'src="global.js"' not in content:
+
+        content = content.replace(
+            "</body>",
+            '<script src="global.js"></script></body>'
+        )
+
+    if "<main>" in content and 'class="global-tools"' not in content:
+
+        lang = ARTICLE_LANGS.get(target.name, "hi")
+
+        content = content.replace(
+            "<main>",
+            "<main>" + global_tools(lang),
+            1
+        )
+
+    target.write_text(
+        content,
+        encoding="utf-8"
+    )
+
+
+# =====================================
+# GLOBAL XML SITEMAP
+# =====================================
+
+ALL_PATHS = list(
+    dict.fromkeys(paths + GLOBAL_PATHS)
+)
+
+global_sitemap = (
+    '<?xml version="1.0" encoding="UTF-8"?>'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+)
+
+article_dates_global = {
+    "/" + a["slug"] + ".html":
+    str(a.get("updated") or a.get("date", ""))
+    for a in A
+}
+
+for path in ALL_PATHS:
+
+    global_sitemap += (
+        "<url><loc>"
+        + escape(BASE + path)
+        + "</loc>"
+    )
+
+    lastmod = article_dates_global.get(path, "")
+
+    try:
+
+        parsed_date = datetime.datetime.fromisoformat(
+            lastmod.replace("Z", "+00:00")
+        )
+
+        global_sitemap += (
+            "<lastmod>"
+            + parsed_date.date().isoformat()
+            + "</lastmod>"
+        )
+
+    except (ValueError, TypeError):
+        pass
+
+    global_sitemap += "</url>"
+
+global_sitemap += "</urlset>"
+
+write("sitemap.xml", global_sitemap)
+
+
+# =====================================
+# MULTILINGUAL GOOGLE NEWS SITEMAP
+# =====================================
+
+now = datetime.datetime.now(timezone.utc)
+
+news_sitemap = (
+    '<?xml version="1.0" encoding="UTF-8"?>'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+    'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'
+)
+
+news_count = 0
+
+for a in A:
+
+    if news_count >= 1000:
+        break
+
+    try:
+
+        published = datetime.datetime.fromisoformat(
+            str(
+                a.get("created_at")
+                or a.get("date")
+            ).replace("Z", "+00:00")
+        )
+
+        if published.tzinfo is None:
+
+            published = published.replace(
+                tzinfo=timezone.utc
+            )
+
+        if not timedelta(0) <= now - published <= timedelta(days=2):
+            continue
+
+    except (ValueError, TypeError):
+        continue
+
+    news_sitemap += (
+        "<url>"
+        "<loc>"
+        + escape(global_url(a["slug"] + ".html"))
+        + "</loc>"
+        "<news:news>"
+        "<news:publication>"
+        "<news:name>"
+        + escape(NAME)
+        + "</news:name>"
+        "<news:language>"
+        + escape(global_lang(a))
+        + "</news:language>"
+        "</news:publication>"
+        "<news:publication_date>"
+        + published.isoformat()
+        + "</news:publication_date>"
+        "<news:title>"
+        + escape(str(a.get("title", "")))
+        + "</news:title>"
+        "</news:news>"
+        "</url>"
+    )
+
+    news_count += 1
+
+news_sitemap += "</urlset>"
+
+write("news-sitemap.xml", news_sitemap)
+
+
+# =====================================
+# SEARCH ENGINE CRAWLING
+# =====================================
+
+write(
+    "robots.txt",
+    "User-agent: *\n"
+    "Allow: /\n"
+    f"Sitemap: {BASE}/sitemap.xml\n"
+    f"Sitemap: {BASE}/news-sitemap.xml\n"
+)
+
+
+# =====================================
+# FINAL BUILD REPORT
+# =====================================
+
+print("=" * 50)
+
+print("GLOBAL SEO 3.0 BUILD COMPLETE")
+
+print("Configured countries:", len(COUNTRY_LIST))
+
+print("Active country editions:", len(GROUPS))
+
+print("Languages:", len(set(global_lang(a) for a in A)))
+
+print("Published articles:", len(A))
+
+print("Global pages:", len(GLOBAL_PATHS))
+
+print("Google News articles:", news_count)
+
+print("=" * 50)
+
+# END OF GLOBAL SEO 3.0
