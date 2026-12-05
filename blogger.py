@@ -11,7 +11,9 @@ response = requests.post(
     },
     timeout=30
 )
-
+if not response.ok:
+    print("OAuth error:", response.json().get("error"))
+    print("Description:", response.json().get("error_description"))
 response.raise_for_status()
 token = response.json()["access_token"]
 
