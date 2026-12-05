@@ -1,202 +1,532 @@
 import os
 import json
-import html
-import pathlib
 import time
+import html
+import hashlib
+from pathlib import Path
+from urllib.parse import quote, urlparse
+
 import requests
 
-ROOT = pathlib.Path(__file__).resolve().parent
-CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-SITE = CONFIG["site_url"].rstrip("/")
-BLOG_ID = os.environ["BLOGGER_BLOG_ID"].strip()
+ROOT = Path(__file__).resolve().parent
+CONTENT = ROOT / "content"
+PUBLIC = ROOT / "public"
 
-response = requests.post(
-    "https://oauth2.googleapis.com/token",
-    data={
-        "client_id": os.environ["BLOGGER_CLIENT_ID"].strip(),
-        "client_secret": os.environ["BLOGGER_CLIENT_SECRET"].strip(),
-        "refresh_token": os.environ["BLOGGER_REFRESH_TOKEN"].strip(),
-        "grant_type": "refresh_token"
-    },
-    timeout=30
-)
+SITE_URL = "https://trend-khabar24.pages.dev"
 
-response.raise_for_status()
+CLIENT_ID = os.getenv("BLOGGER_CLIENT_ID")
+CLIENT_SECRET = os.getenv("BLOGGER_CLIENT_SECRET")
+REFRESH_TOKEN = os.getenv("BLOGGER_REFRESH_TOKEN")
+BLOG_ID = os.getenv("BLOGGER_BLOG_ID")
 
-session = requests.Session()
-session.headers.update({
-    "Authorization": "Bearer " + response.json()["access_token"]
-})
+API = "https://www.googleapis.com/blogger/v3"
 
-API = f"https://www.googleapis.com/blogger/v3/blogs/{BLOG_ID}"
+SESSION = requests.Session()
 
-response = session.get(API, timeout=30)
-response.raise_for_status()
-print("Connected:", response.json()["name"])
 
-existing = set()
-page_token = None
+class QuotaError(Exception):
+    pass
 
-while True:
-    params = {
-        "maxResults": 100,
-        "fetchBodies": "false"
-    }
 
-    if page_token:
-        params["pageToken"] = page_token
+def escape(value):
+    return html.escape(str(value or ""), quote=True)
 
-    response = session.get(
-        API + "/posts",
-        params=params,
+
+def safe_url(value):
+    value = str(value or "")
+    if urlparse(value).scheme in ("https", "http"):
+        return escape(value)
+    return ""
+
+
+def authenticate():
+    if not all([
+        CLIENT_ID,
+        CLIENT_SECRET,
+        REFRESH_TOKEN,
+        BLOG_ID
+    ]):
+        raise RuntimeError("Blogger secrets missing")
+
+    response = requests.post(
+        "https://oauth2.googleapis.com/token",
+        data={
+            "client_id": CLIENT_ID,
+            "client_secret": CLIENT_SECRET,
+            "refresh_token": REFRESH_TOKEN,
+            "grant_type": "refresh_token"
+        },
         timeout=60
     )
+
     response.raise_for_status()
-    data = response.json()
 
-    for post in data.get("items", []):
-        existing.update(post.get("labels", []))
+    token = response.json()["access_token"]
 
-    page_token = data.get("nextPageToken")
+    SESSION.headers.update({
+        "Authorization": "Bearer " + token,
+        "Content-Type": "application/json"
+    })
 
-    if not page_token:
-        break
+    print("Blogger connected successfully", flush=True)
 
-articles = []
 
-for path in (ROOT / "content").glob("*.json"):
-    article = json.loads(path.read_text(encoding="utf-8"))
+def request(method, path, **kwargs):
+    for attempt in range(4):
 
-    if article.get("published") is not True:
-        continue
-
-    if article.get("requires_review"):
-        continue
-
-    if not article.get("slug") or not article.get("title"):
-        continue
-
-    articles.append(article)
-
-articles.sort(
-    key=lambda a: a.get("created_at") or a.get("date", ""),
-    reverse=True
-)
-
-published = 0
-skipped = 0
-errors = 0
-
-for article in articles:
-    slug = article["slug"]
-    marker = "TK24-" + slug
-
-    if marker in existing:
-        skipped += 1
-        continue
-
-    esc = html.escape
-    title = article["title"]
-    content = []
-
-    image = article.get("image") or {}
-
-    if isinstance(image, dict):
-        path = image.get("path", "")
-
-        if path.startswith("images/") and (ROOT / "public" / path).is_file():
-            image_url = SITE + "/" + path
-
-            content.append(
-                f'<img src="{esc(image_url)}" '
-                f'alt="{esc(title)}" '
-                'style="width:100%;height:auto;" />'
-            )
-
-            credit = " | ".join(
-                str(image[k])
-                for k in ("author", "license")
-                if image.get(k)
-            )
-
-            if credit:
-                content.append(
-                    f"<small>{esc(credit)}</small>"
-                )
-
-            for key in ("source", "license_url"):
-                url = image.get(key, "")
-                if isinstance(url, str) and url.startswith("https://"):
-                    content.append(
-                        f'<p><a href="{esc(url)}">{esc(key)}</a></p>'
-                    )
-
-    for paragraph in article.get("paragraphs", []):
-        content.append(f"<p>{esc(str(paragraph))}</p>")
-
-    content.append("<h3>Sources</h3><ul>")
-
-    for source in article.get("sources", []):
-        url = source.get("url", "")
-
-        if url.startswith("https://"):
-            name = source.get("title", "Source")
-
-            content.append(
-                f'<li><a href="{esc(url)}" '
-                f'rel="nofollow">{esc(name)}</a></li>'
-            )
-
-    content.append("</ul>")
-
-    if article.get("verification_method"):
-        content.append(
-            f'<p><small>{esc(article["verification_method"])}</small></p>'
+        response = SESSION.request(
+            method,
+            API + path,
+            timeout=90,
+            **kwargs
         )
 
-    content.append(
-        f'<p><a href="{esc(SITE + "/" + slug + ".html")}">'
-        'Read original article</a></p>'
+        if response.status_code in (403, 429):
+            raise QuotaError(
+                "Blogger quota or permission restriction"
+            )
+
+        if response.status_code == 401:
+            authenticate()
+            continue
+
+        if response.status_code >= 500:
+            time.sleep(5 * (attempt + 1))
+            continue
+
+        response.raise_for_status()
+
+        if response.content:
+            return response.json()
+
+        return {}
+
+    raise RuntimeError("Blogger request failed")
+
+
+def existing_posts():
+
+    posts = {}
+    page_token = None
+
+    while True:
+
+        params = {
+            "maxResults": 100,
+            "fetchBodies": "true",
+            "status": "live",
+            "view": "ADMIN"
+        }
+
+        if page_token:
+            params["pageToken"] = page_token
+
+        data = request(
+            "GET",
+            f"/blogs/{BLOG_ID}/posts",
+            params=params
+        )
+
+        for post in data.get("items", []):
+
+            for label in post.get("labels", []):
+
+                if label.startswith("TK24-"):
+                    slug = label[5:]
+                    posts[slug] = post
+
+        page_token = data.get("nextPageToken")
+
+        if not page_token:
+            break
+
+    return posts
+
+
+def image_html(article):
+
+    image = article.get("image") or {}
+    path = str(image.get("path") or "")
+
+    if not path.startswith("images/"):
+        return ""
+
+    file = (PUBLIC / path).resolve()
+
+    if not file.is_relative_to(PUBLIC.resolve()):
+        return ""
+
+    if not file.is_file():
+        return ""
+
+    if image.get("image_version") != 11:
+        return ""
+
+    url = SITE_URL + "/" + quote(path, safe="/")
+
+    alt = escape(
+        image.get("alt") or article.get("title")
     )
 
-    labels = list(dict.fromkeys([
-        "Trend Khabar 24x7",
-        str(article.get("category") or "News"),
-        str(article.get("country") or "India"),
-        str(article.get("language") or "hi"),
-        marker
-    ]))
+    output = (
+        '<figure style="margin:15px 0;">'
+        f'<img src="{escape(url)}" '
+        f'alt="{alt}" '
+        'style="width:100%;height:auto;'
+        'border-radius:10px;" />'
+    )
 
-    payload = {
+    if image.get("generated"):
+
+        output += (
+            '<figcaption>'
+            '<strong>AI-generated illustration '
+            '— Not an actual news photograph.</strong>'
+            '</figcaption>'
+        )
+
+    else:
+
+        output += (
+            "<figcaption>"
+            "Reference photograph. "
+            f"Credit: {escape(image.get('author'))} "
+            f"| {escape(image.get('license'))}"
+        )
+
+        source = safe_url(image.get("source"))
+        license_url = safe_url(
+            image.get("license_url")
+        )
+
+        if source:
+            output += (
+                f' | <a href="{source}">'
+                'Image source</a>'
+            )
+
+        if license_url:
+            output += (
+                f' | <a href="{license_url}">'
+                'License</a>'
+            )
+
+        if image.get("modified"):
+            output += " | Resized or modified"
+
+        output += "</figcaption>"
+
+    output += "</figure>"
+
+    return output
+
+
+def article_html(article):
+
+    parts = []
+
+    image = image_html(article)
+
+    if image:
+        parts.append(image)
+
+    description = article.get("description")
+
+    if description:
+        parts.append(
+            f"<p><strong>{escape(description)}"
+            "</strong></p>"
+        )
+
+    paragraphs = article.get("paragraphs") or []
+
+    if isinstance(paragraphs, str):
+        paragraphs = paragraphs.split("\n")
+
+    for paragraph in paragraphs:
+
+        if isinstance(paragraph, dict):
+
+            heading = paragraph.get("heading")
+
+            if heading:
+                parts.append(
+                    f"<h2>{escape(heading)}</h2>"
+                )
+
+            paragraph = (
+                paragraph.get("text")
+                or paragraph.get("content")
+                or ""
+            )
+
+        if paragraph:
+            parts.append(
+                f"<p>{escape(paragraph)}</p>"
+            )
+
+    sources = article.get("sources") or []
+
+    if sources:
+
+        parts.append("<h3>News Sources</h3><ul>")
+
+        for source in sources:
+
+            if not isinstance(source, dict):
+                continue
+
+            url = safe_url(source.get("url"))
+
+            title = escape(
+                source.get("title") or "News source"
+            )
+
+            if url:
+                parts.append(
+                    f'<li><a href="{url}" '
+                    'target="_blank" '
+                    'rel="noopener noreferrer">'
+                    f"{title}</a></li>"
+                )
+
+        parts.append("</ul>")
+
+    slug = quote(str(article["slug"]), safe="")
+
+    original = SITE_URL + "/" + slug + ".html"
+
+    parts.append(
+        '<hr><p>Original article: '
+        f'<a href="{escape(original)}">'
+        'Trend Khabar 24</a></p>'
+    )
+
+    return "\n".join(parts)
+
+
+def labels_for(article):
+
+    labels = [
+        "TK24-" + str(article["slug"]),
+        "Trend Khabar 24",
+        article.get("category"),
+        article.get("country"),
+        article.get("language")
+    ]
+
+    return list(dict.fromkeys(
+        str(label)[:200]
+        for label in labels
+        if label
+    ))
+
+
+def fingerprint(article):
+
+    data = {
+        "title": article.get("title"),
+        "description": article.get("description"),
+        "paragraphs": article.get("paragraphs"),
+        "sources": article.get("sources"),
+        "image": article.get("image"),
+        "labels": labels_for(article)
+    }
+
+    return hashlib.sha256(
+        json.dumps(
+            data,
+            ensure_ascii=False,
+            sort_keys=True
+        ).encode("utf-8")
+    ).hexdigest()[:24]
+
+
+def payload_for(article):
+
+    signature = fingerprint(article)
+
+    content = article_html(article)
+
+    content += (
+        f"\n<!-- TK24-SYNC:{signature} -->"
+    )
+
+    labels = labels_for(article)
+
+    labels.append("TK24-SYNC-" + signature)
+
+    return {
         "kind": "blogger#post",
-        "title": title,
-        "content": "\n".join(content),
+        "title": str(article["title"]),
+        "content": content,
         "labels": labels
     }
 
-    response = session.post(
-        API + "/posts",
-        json=payload,
-        timeout=60
+
+def publish(article):
+
+    return request(
+        "POST",
+        f"/blogs/{BLOG_ID}/posts",
+        json=payload_for(article)
     )
 
-    if response.ok:
-        published += 1
-        existing.add(marker)
-        print("Published:", title)
-        print(response.json().get("url", ""))
-    else:
-        errors += 1
-        print("Publish error:", response.status_code)
 
-        if response.status_code in (401, 403, 429):
+def update(article, post):
+
+    return request(
+        "PATCH",
+        f"/blogs/{BLOG_ID}/posts/{post['id']}",
+        json=payload_for(article)
+    )
+
+
+def load_articles():
+
+    articles = []
+
+    for file in CONTENT.glob("*.json"):
+
+        try:
+
+            article = json.loads(
+                file.read_text(encoding="utf-8")
+            )
+
+            if not article.get("published"):
+                continue
+
+            if article.get("requires_review"):
+                continue
+
+            if not article.get("slug"):
+                continue
+
+            if not article.get("title"):
+                continue
+
+            articles.append(article)
+
+        except Exception as error:
+
+            print(
+                "Invalid article:",
+                file.name,
+                type(error).__name__,
+                flush=True
+            )
+
+    return sorted(
+        articles,
+        key=lambda article: str(
+            article.get("created_at")
+            or article.get("date")
+            or ""
+        ),
+        reverse=True
+    )
+
+
+def main():
+
+    print(
+        "Trend Khabar 24 - Blogger Publisher V2",
+        flush=True
+    )
+
+    authenticate()
+
+    posts = existing_posts()
+    articles = load_articles()
+
+    created = 0
+    updated = 0
+    skipped = 0
+    failed = 0
+
+    print("Existing posts:", len(posts))
+    print("Available articles:", len(articles))
+
+    for article in articles:
+
+        slug = str(article["slug"])
+
+        try:
+
+            old_post = posts.get(slug)
+
+            signature = fingerprint(article)
+
+            sync_label = "TK24-SYNC-" + signature
+
+            if old_post:
+
+                if sync_label in old_post.get(
+                    "labels", []
+                ):
+
+                    skipped += 1
+                    continue
+
+                result = update(
+                    article,
+                    old_post
+                )
+
+                posts[slug] = result
+
+                updated += 1
+
+                print(
+                    "UPDATED:",
+                    article["title"],
+                    flush=True
+                )
+
+            else:
+
+                result = publish(article)
+
+                posts[slug] = result
+
+                created += 1
+
+                print(
+                    "PUBLISHED:",
+                    article["title"],
+                    flush=True
+                )
+
+            time.sleep(3)
+
+        except QuotaError as error:
+
+            print(
+                "PENDING:",
+                str(error),
+                flush=True
+            )
+
             break
 
-    time.sleep(3)
+        except Exception as error:
 
-print("Published:", published)
-print("Skipped duplicates:", skipped)
-print("Errors:", errors)
+            failed += 1
 
-if errors:
-    raise SystemExit(1)
+            print(
+                "ERROR:",
+                slug,
+                type(error).__name__,
+                flush=True
+            )
+
+    print("\nBLOGGER SYNC REPORT")
+    print("New posts:", created)
+    print("Updated posts:", updated)
+    print("Skipped:", skipped)
+    print("Failed:", failed)
+
+
+if __name__ == "__main__":
+    main()
