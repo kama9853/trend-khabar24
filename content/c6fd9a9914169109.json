@@ -41,5 +41,19 @@
   "topic": "us job data today",
   "date": "2026-12-04",
   "slug": "c6fd9a9914169109",
-  "created_at": "2026-12-04T19:36:26.846465+05:30"
+  "created_at": "2026-12-04T19:36:26.846465+05:30",
+  "image": {
+    "path": "images/c6fd9a9914169109.jpg",
+    "alt": "Reference image: Financial Solutions-Gravevine in Market Parade - geograph.org.uk - 792209.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Financial_Solutions-Gravevine_in_Market_Parade_-_geograph.org.uk_-_792209.jpg",
+    "author": "Basher Eyre",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "financial market",
+    "file_title": "File:Financial Solutions-Gravevine in Market Parade - geograph.org.uk - 792209.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
 }

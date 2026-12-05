@@ -31,5 +31,15 @@
   "topic": "neom vs al kholood",
   "date": "2026-12-04",
   "slug": "cc033c4f182cb0ef",
-  "created_at": "2026-12-04T19:57:10.983705+05:30"
+  "created_at": "2026-12-04T19:57:10.983705+05:30",
+  "image": {
+    "path": "images/cc033c4f182cb0ef.svg",
+    "alt": "Trend Khabar 24 - رياضة",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796451672.0876672
 }

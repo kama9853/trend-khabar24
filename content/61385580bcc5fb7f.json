@@ -1,0 +1,54 @@
+{
+  "title": "Take-Two Interactive DMCA Notices Suggest GTA VI PC Release",
+  "description": "Recent copyright enforcement actions by Take-Two Interactive against unofficial GTA VI ports have led to industry speculation regarding a future PC release.",
+  "category": "Technology",
+  "image_query": "Grand Theft Auto VI logo, Rockstar Games, PC gaming, Take-Two Interactive",
+  "paragraphs": [
+    "Take-Two Interactive has initiated a series of DMCA takedown notices targeting unofficial PC ports of the upcoming title Grand Theft Auto VI. Reports from PCMag UK, TechPowerUp, and Notebookcheck indicate that these legal actions are being interpreted by industry observers as a strong indicator that an official PC version of the game is in development.",
+    "While Rockstar Games has not yet provided an official release date or platform confirmation for the PC version, the copyright complaints have drawn significant attention. The enforcement efforts are aimed at preventing the distribution of unauthorized software claiming to be GTA VI for PC."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "PCMag UK - GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+      "url": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports"
+    },
+    {
+      "title": "TechPowerUp - Take-Two Sends New DMCA Wave Against GTA 6 PC Ports",
+      "url": "https://www.techpowerup.com/355468/take-two-sends-new-dmca-wave-against-gta-6-pc-ports"
+    },
+    {
+      "title": "Notebookcheck - Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+      "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gta vi game",
+  "date": "2026-12-05",
+  "slug": "61385580bcc5fb7f",
+  "created_at": "2026-12-05T11:51:04.398418+05:30",
+  "image": {
+    "path": "images/61385580bcc5fb7f.png",
+    "alt": "Reference image: Grand Theft Auto VI trailer 1 date.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_VI_trailer_1_date.png",
+    "author": "Rockstar Games",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Grand Theft Auto VI logo",
+    "file_title": "File:Grand Theft Auto VI trailer 1 date.png",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
+}

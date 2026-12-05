@@ -51,5 +51,19 @@
   "topic": "rússia",
   "date": "2026-12-04",
   "slug": "c580cdbfb8d6d01f",
-  "created_at": "2026-12-04T17:29:13.603038+05:30"
+  "created_at": "2026-12-04T17:29:13.603038+05:30",
+  "image": {
+    "path": "images/c580cdbfb8d6d01f.jpg",
+    "alt": "Reference image: RIAN archive 500897 Control panel of the first Russian nuclear reactor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_500897_Control_panel_of_the_first_Russian_nuclear_reactor.jpg",
+    "author": "Prihodko / Борис Приходько",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Russian nuclear",
+    "file_title": "File:RIAN archive 500897 Control panel of the first Russian nuclear reactor.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
 }

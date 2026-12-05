@@ -36,5 +36,19 @@
   "topic": "montceau-les-mines",
   "date": "2026-12-04",
   "slug": "d0aec1d8fe0042a0",
-  "created_at": "2026-12-04T17:18:11.003122+05:30"
+  "created_at": "2026-12-04T17:18:11.003122+05:30",
+  "image": {
+    "path": "images/d0aec1d8fe0042a0.jpg",
+    "alt": "Reference image: CPA Gare de Montceau-les-Mines Coqueugn 1900.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CPA_Gare_de_Montceau-les-Mines_Coqueugn_1900.jpg",
+    "author": "Indication : Phototypie J. Coqueugniot",
+    "license": "Public domain",
+    "license_url": "",
+    "fallback": false,
+    "modified": false,
+    "search_query": "montceau-les-mines",
+    "file_title": "File:CPA Gare de Montceau-les-Mines Coqueugn 1900.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
 }

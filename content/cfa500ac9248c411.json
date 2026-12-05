@@ -36,5 +36,15 @@
   "topic": "super 90 cricket league",
   "date": "2026-12-04",
   "slug": "cfa500ac9248c411",
-  "created_at": "2026-12-04T17:29:43.350164+05:30"
+  "created_at": "2026-12-04T17:29:43.350164+05:30",
+  "image": {
+    "path": "images/cfa500ac9248c411.svg",
+    "alt": "Trend Khabar 24 - Sports",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796451672.0876672
 }

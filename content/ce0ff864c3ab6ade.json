@@ -46,5 +46,15 @@
   "topic": "الشحانية ضد الغرافة",
   "date": "2026-12-04",
   "slug": "ce0ff864c3ab6ade",
-  "created_at": "2026-12-04T19:42:09.043288+05:30"
+  "created_at": "2026-12-04T19:42:09.043288+05:30",
+  "image": {
+    "path": "images/ce0ff864c3ab6ade.svg",
+    "alt": "Trend Khabar 24 - رياضة",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796451672.0876672
 }

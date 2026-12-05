@@ -46,5 +46,15 @@
   "topic": "imax",
   "date": "2026-12-04",
   "slug": "d5ccdc775c4b4793",
-  "created_at": "2026-12-04T19:54:20.552877+05:30"
+  "created_at": "2026-12-04T19:54:20.552877+05:30",
+  "image": {
+    "path": "images/d5ccdc775c4b4793.svg",
+    "alt": "Trend Khabar 24 - エンタメ",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796451672.0876672
 }

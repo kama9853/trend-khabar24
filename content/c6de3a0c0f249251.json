@@ -46,5 +46,15 @@
   "topic": "new york lottery",
   "date": "2026-12-04",
   "slug": "c6de3a0c0f249251",
-  "created_at": "2026-12-04T17:13:03.000687+05:30"
+  "created_at": "2026-12-04T17:13:03.000687+05:30",
+  "image": {
+    "path": "images/c6de3a0c0f249251.svg",
+    "alt": "Trend Khabar 24 - News",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
+  },
+  "image_retry_at": 1796451672.0876672
 }

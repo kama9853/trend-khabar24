@@ -38,17 +38,13 @@
   "slug": "b0f34ba604bc7c3b",
   "created_at": "2026-12-04T17:21:04.684563+05:30",
   "image": {
-    "path": "images/b0f34ba604bc7c3b.png",
-    "alt": "Reference image: South Africa Election 1974.png",
-    "source": "https://commons.wikimedia.org/wiki/File:South_Africa_Election_1974.png",
-    "author": "Icantfindanunusedusernamewhyme",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "fallback": false,
-    "modified": false,
-    "search_query": "South Africa",
-    "file_title": "File:South Africa Election 1974.png",
-    "image_version": 6
+    "path": "images/b0f34ba604bc7c3b.svg",
+    "alt": "Trend Khabar 24 - Sport",
+    "source": "",
+    "author": "Trend Khabar 24",
+    "license": "",
+    "license_url": "",
+    "fallback": true
   },
-  "image_retry_at": 1796423009.5738618
+  "image_retry_at": 0
 }

@@ -61,5 +61,19 @@
   "topic": "ouges",
   "date": "2026-12-04",
   "slug": "d2303d29c9d89509",
-  "created_at": "2026-12-04T17:23:02.206816+05:30"
+  "created_at": "2026-12-04T17:23:02.206816+05:30",
+  "image": {
+    "path": "images/d2303d29c9d89509.jpg",
+    "alt": "Reference image: Burnt Out Cars - geograph.org.uk - 67160.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burnt_Out_Cars_-_geograph.org.uk_-_67160.jpg",
+    "author": "Lee Kindness",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "burnt cars",
+    "file_title": "File:Burnt Out Cars - geograph.org.uk - 67160.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
 }

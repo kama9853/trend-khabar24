@@ -41,5 +41,19 @@
   "topic": "olivia colman",
   "date": "2026-12-04",
   "slug": "d4d63941d7ad413d",
-  "created_at": "2026-12-04T17:15:42.341193+05:30"
+  "created_at": "2026-12-04T17:15:42.341193+05:30",
+  "image": {
+    "path": "images/d4d63941d7ad413d.jpg",
+    "alt": "Reference image: Olivia Colman Soccer Aid for UNICEF 2024.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Olivia_Colman_Soccer_Aid_for_UNICEF_2024.jpg",
+    "author": "Soccer Aid for UNICEF",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "fallback": false,
+    "modified": false,
+    "search_query": "Olivia Colman",
+    "file_title": "File:Olivia Colman Soccer Aid for UNICEF 2024.jpg",
+    "image_version": 6
+  },
+  "image_retry_at": 1796451672.0876672
 }
