@@ -1,172 +1,978 @@
-import json, re, html, time, io, os, urllib.request, urllib.parse
+import json
+import re
+import html
+import time
+import io
+import urllib.request
+import urllib.parse
+import urllib.error
+import unicodedata
 from pathlib import Path
-from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent
-CONTENT = ROOT / 'content'
-OUTPUT = ROOT / 'public' / 'images'
+CONTENT = ROOT / "content"
+OUTPUT = ROOT / "public" / "images"
+
 OUTPUT.mkdir(parents=True, exist_ok=True)
-HEADERS = {'User-Agent': 'TrendKhabar24/6.0 (https://github.com/kama9853/trend-khabar24)', 'Accept': '*/*'}
-MAX = 32 * 1024 * 1024
+
+VERSION = 9
+MAX_BYTES = 32 * 1024 * 1024
+
+HEADERS = {
+    "User-Agent": (
+        "TrendKhabar24/9.0 "
+        "(https://github.com/kama9853/trend-khabar24)"
+    ),
+    "Accept": "*/*"
+}
+
 try:
     from PIL import Image, ImageOps
 except ImportError:
     Image = ImageOps = None
 
-def clean(s):
-    return html.unescape(re.sub(r'<[^>]+>', '', str(s or ''))).strip()
+CACHE = {}
 
-def request(url, limit=MAX):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=15) as r:
-        data = r.read(limit + 1)
-    if len(data) > limit:
-        raise ValueError('Response too large')
-    return data
+STOP = set("""
+the and with from news latest today
+breaking trending photo image reference
+file jpg jpeg png webp announces
+announced new release released update
+about after before during offers report
+official details information
+""".split())
+
+GENERIC = set("""
+team game sports football cricket
+movie film concert album poster logo
+stage city weather police accident
+security event world cup school building
+factory fire market technology
+performance tournament league
+""".split())
+
+BAD = re.compile(
+    r"blank|signature|autograph|"
+    r"\bsig\b|placeholder|white square|"
+    r"test image|coat of arms|"
+    r"election results|\bchart\b|"
+    r"\bgraph\b|\bdiagram\b|"
+    r"watermark|stock certificate",
+    re.I
+)
+
+
+def clean(value):
+    return html.unescape(
+        re.sub(
+            r"<[^>]+>",
+            "",
+            str(value or "")
+        )
+    ).strip()
+
+
+def normalize(value):
+    value = unicodedata.normalize(
+        "NFKC",
+        clean(value)
+    )
+
+    return " ".join(
+        value.replace("_", " ")
+        .casefold()
+        .split()
+    )
+
+
+def words(value):
+    return {
+        w.casefold()
+        for w in re.findall(
+            r"[^\W_]+",
+            normalize(value)
+        )
+        if len(w) >= 2
+        and not w.isdigit()
+        and w not in STOP
+    }
+
+
+def request(url, limit=MAX_BYTES):
+
+    parsed = urllib.parse.urlsplit(url)
+
+    if parsed.scheme != "https":
+        raise ValueError("HTTPS required")
+
+    if parsed.username or parsed.password:
+        raise ValueError("Invalid URL")
+
+    for attempt in range(3):
+
+        try:
+
+            req = urllib.request.Request(
+                url,
+                headers=HEADERS
+            )
+
+            with urllib.request.urlopen(
+                req,
+                timeout=20
+            ) as response:
+
+                data = response.read(limit + 1)
+
+            if len(data) > limit:
+                raise ValueError(
+                    "Response too large"
+                )
+
+            return data
+
+        except urllib.error.HTTPError as error:
+
+            if error.code not in (
+                429, 500, 502, 503, 504
+            ):
+                raise
+
+            if attempt == 2:
+                raise
+
+            time.sleep(5 * (attempt + 1))
+
+        except (
+            urllib.error.URLError,
+            TimeoutError
+        ):
+
+            if attempt == 2:
+                raise
+
+            time.sleep(3 * (attempt + 1))
+
 
 def api(url, params):
-    data = json.loads(request(url + '?' + urllib.parse.urlencode(params), 8*1024*1024))
-    if 'error' in data: raise ValueError(str(data['error']))
+
+    address = (
+        url + "?" +
+        urllib.parse.urlencode(params)
+    )
+
+    if address in CACHE:
+        return CACHE[address]
+
+    data = json.loads(
+        request(
+            address,
+            8 * 1024 * 1024
+        )
+    )
+
+    if "error" in data:
+        raise ValueError(
+            str(data["error"])
+        )
+
+    if len(CACHE) >= 1000:
+        CACHE.clear()
+
+    CACHE[address] = data
+
     return data
 
+
 def license_ok(name, url, author):
-    if name == 'Public domain':
+
+    if name == "Public domain":
         return True
-    return bool(re.fullmatch(r'CC0|CC BY(?:-SA)? [234]\.0', name) and url.startswith('https://creativecommons.org/') and (author or name == 'CC0'))
 
-def commons(q, filename=None):
-    params = {'action':'query','prop':'imageinfo','iiprop':'url|size|mime|extmetadata','iiurlwidth':1200,'format':'json','formatversion':2}
-    if filename: params['titles'] = 'File:' + filename.removeprefix('File:')
-    else: params.update(generator='search',gsrsearch=q+' filetype:bitmap',gsrnamespace=6,gsrlimit=20)
-    data = api('https://commons.wikimedia.org/w/api.php', params)
-    for p in sorted(data.get('query',{}).get('pages',[]),key=lambda p:p.get('index',999)):
-        for i in p.get('imageinfo',[])[:1]:
-            m=i.get('extmetadata',{}); g=lambda k:clean(m.get(k,{}).get('value',''))
-            name, url, author=g('LicenseShortName'),g('LicenseUrl'),g('Artist')
-            if not license_ok(name,url,author) or g('Restrictions') or 'non-commercial' in g('Permission').lower(): continue
-            if i.get('width',0)<600 or i.get('height',0)<300 or i.get('mime') not in ('image/jpeg','image/png','image/webp'): continue
-            yield dict(title=p.get('title',''),url=i.get('thumburl') or i.get('url'),source=i.get('descriptionurl',''),license=name,license_url=url,author=author)
+    if name == "CC0":
+        return url.startswith(
+            "https://creativecommons.org/"
+        )
 
-def openverse(q):
-    data=api('https://api.openverse.org/v1/images/',{'q':q,'license':'cc0,pdm,by,by-sa','page_size':12,'mature':'false'})
-    for i in data.get('results',[]):
-        # Restrict downloads to Wikimedia's known image host; other providers need separate validation.
-        u=i.get('url') or ''
-        if urllib.parse.urlsplit(u).hostname!='upload.wikimedia.org': continue
-        # Recheck original Commons metadata rather than trusting aggregated licensing.
-        filename=urllib.parse.unquote(urllib.parse.urlsplit(u).path.rsplit('/',1)[-1])
-        if filename: yield from commons(q, filename)
+    return bool(
+        re.fullmatch(
+            r"CC BY(?:-SA)? [234]\.0",
+            name
+        )
+        and url.startswith(
+            "https://creativecommons.org/"
+        )
+        and author
+    )
 
-def words(s):
-    return {w.casefold() for w in re.findall(r'[^\W_]+',s) if len(w)>=3 and not w.isdigit() and w.casefold() not in {'the','and','news','latest','match','city','united','photo','image','reference','today','with','from','breaking','trending','photograph','file','jpg','png','webp'}}
 
-BAD = re.compile(r'blank|signature|autograph|\bsig\b|placeholder|white square|test image|coat of arms|election results|\bmap\b|\bchart\b|\bgraph\b', re.I)
-GENERIC = {'concert','album','cover','poster','stage','performance','team','national','football','cricket','game','sports','police','accident','scene','weather','news','release','date','time','logo','movie','film','studio','school','building','city','street','injury','verdict','royal','security','tournament','league','recruitment','schedule','factory','fire','response','industrial','safety','video','development','reference','image','photo','latest','today','world','cup','election'}
+def commons(query, filename=None):
 
-def relevant(q,title):
-    if BAD.search(title): return False
-    a=words(q)-GENERIC; b=words(title)
-    return len(a)>=2 and a <= b
+    params = {
+        "action": "query",
+        "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata",
+        "iiurlwidth": 1200,
+        "format": "json",
+        "formatversion": 2
+    }
 
-def queries(a):
-    out=[]
-    for t in (a.get('image_query',''),a.get('topic','')):
-        for part in re.split(r'[,;|\n]|\s+(?:vs\.?|versus|बनाम)\s+',str(t or ''),flags=re.I):
-            part=part.strip()
-            if not part or len(part)>100: continue
-            out.append(part)
-            tokens=part.split()
-            if 2<len(tokens)<=8:
-                short=' '.join(tokens[:2])
-                if not (words(short)&GENERIC): out.append(short)
-    return list(dict.fromkeys(out))[:6]
+    if filename:
 
-def entity_images(q,lang):
-    # Only exact entity labels; never assume a fuzzy match is the right person.
-    for language in dict.fromkeys([lang,'en']):
-        data=api('https://www.wikidata.org/w/api.php',{'action':'wbsearchentities','search':q,'language':language,'uselang':language,'limit':5,'format':'json'})
-        hits=[h for h in data.get('search',[]) if str(h.get('label','')).casefold().strip()==q.casefold().strip()]
-        if len(hits)!=1: continue
-        for hit in hits:
-            label=str(hit.get('label',''))
-            if label.casefold().strip()!=q.casefold().strip(): continue
-            eid=hit.get('id','')
-            if not re.fullmatch(r'Q[0-9]+',eid): continue
-            d=api('https://www.wikidata.org/w/api.php',{'action':'wbgetentities','ids':eid,'props':'claims','format':'json'})
-            for claim in d.get('entities',{}).get(eid,{}).get('claims',{}).get('P18',[])[:2]:
-                filename=claim.get('mainsnak',{}).get('datavalue',{}).get('value')
-                if isinstance(filename,str):
-                    for r in commons(q,filename):
-                        r['entity_match']=True
-                        yield r
+        params["titles"] = (
+            "File:" +
+            filename.removeprefix("File:")
+        )
 
-def save(data,slug):
-    if Image is not None:
-        with Image.open(io.BytesIO(data)) as im:
-            if im.width*im.height>40_000_000: raise ValueError('Pixel limit')
-            im=ImageOps.exif_transpose(im).convert('RGB')
-            im.thumbnail((1200,675),Image.Resampling.LANCZOS)
-            if max(hi-lo for lo,hi in im.getextrema())<12: raise ValueError('Blank image')
-            filename=slug+'.jpg'; im.save(OUTPUT/filename,'JPEG',quality=85,optimize=True)
     else:
-        ext='.jpg' if data.startswith(b'\xff\xd8\xff') else '.png' if data.startswith(b'\x89PNG\r\n\x1a\n') else '.webp' if data[:4]==b'RIFF' and data[8:12]==b'WEBP' else None
-        if not ext: raise ValueError('Invalid image')
-        filename=slug+ext; (OUTPUT/filename).write_bytes(data)
+
+        params.update({
+            "generator": "search",
+            "gsrsearch": (
+                query + " filetype:bitmap"
+            ),
+            "gsrnamespace": 6,
+            "gsrlimit": 20
+        })
+
+    data = api(
+        "https://commons.wikimedia.org/w/api.php",
+        params
+    )
+
+    pages = data.get(
+        "query", {}
+    ).get("pages", [])
+
+    pages.sort(
+        key=lambda p: p.get("index", 999)
+    )
+
+    for page in pages:
+
+        title = page.get("title", "")
+
+        if BAD.search(title):
+            continue
+
+        for item in page.get(
+            "imageinfo", []
+        )[:1]:
+
+            metadata = item.get(
+                "extmetadata", {}
+            )
+
+            def meta(key):
+
+                return clean(
+                    metadata.get(
+                        key, {}
+                    ).get("value", "")
+                )
+
+            license_name = meta(
+                "LicenseShortName"
+            )
+
+            license_url = meta(
+                "LicenseUrl"
+            )
+
+            author = meta("Artist")
+
+            if not license_ok(
+                license_name,
+                license_url,
+                author
+            ):
+                continue
+
+            if meta("Restrictions"):
+                continue
+
+            if "non-commercial" in meta(
+                "Permission"
+            ).lower():
+                continue
+
+            if item.get("width", 0) < 600:
+                continue
+
+            if item.get("height", 0) < 300:
+                continue
+
+            if item.get("mime") not in (
+                "image/jpeg",
+                "image/png",
+                "image/webp"
+            ):
+                continue
+
+            yield {
+                "title": title,
+                "description": meta(
+                    "ImageDescription"
+                )[:1500],
+                "url": (
+                    item.get("thumburl")
+                    or item.get("url")
+                ),
+                "source": item.get(
+                    "descriptionurl", ""
+                ),
+                "license": license_name,
+                "license_url": license_url,
+                "author": author
+            }
+
+
+def openverse(query):
+
+    data = api(
+        "https://api.openverse.org/v1/images/",
+        {
+            "q": query,
+            "license": "cc0,pdm,by,by-sa",
+            "page_size": 20,
+            "mature": "false"
+        }
+    )
+
+    for item in data.get("results", []):
+
+        url = item.get("url") or ""
+
+        parsed = urllib.parse.urlsplit(url)
+
+        if parsed.hostname != (
+            "upload.wikimedia.org"
+        ):
+            continue
+
+        filename = urllib.parse.unquote(
+            parsed.path.rsplit("/", 1)[-1]
+        )
+
+        if filename:
+            yield from commons(
+                query,
+                filename
+            )
+
+
+def language_code(value):
+
+    value = str(value or "en").lower()
+
+    if re.fullmatch(r"[a-z]{2,3}", value):
+        return value
+
+    return "en"
+
+
+def wikipedia(query, language):
+
+    language = language_code(language)
+
+    data = api(
+        f"https://{language}.wikipedia.org/w/api.php",
+        {
+            "action": "query",
+            "titles": query,
+            "redirects": 1,
+            "prop": "pageimages|langlinks",
+            "piprop": "name",
+            "pilicense": "free",
+            "lllang": "en",
+            "format": "json",
+            "formatversion": 2
+        }
+    )
+
+    for page in data.get(
+        "query", {}
+    ).get("pages", []):
+
+        if page.get("missing"):
+            continue
+
+        if normalize(
+            page.get("title", "")
+        ) != normalize(query):
+            continue
+
+        filename = page.get("pageimage")
+
+        if filename:
+
+            for result in commons(
+                query,
+                filename
+            ):
+
+                result["entity_match"] = True
+
+                yield result
+
+
+def entity_images(query, language):
+
+    language = language_code(language)
+
+    for lang in dict.fromkeys(
+        [language, "en"]
+    ):
+
+        data = api(
+            "https://www.wikidata.org/w/api.php",
+            {
+                "action": "wbsearchentities",
+                "search": query,
+                "language": lang,
+                "uselang": lang,
+                "limit": 5,
+                "format": "json"
+            }
+        )
+
+        matches = [
+            item
+            for item in data.get("search", [])
+            if normalize(
+                item.get("label", "")
+            ) == normalize(query)
+        ]
+
+        if len(matches) != 1:
+            continue
+
+        entity_id = matches[0].get("id", "")
+
+        if not re.fullmatch(
+            r"Q[0-9]+",
+            entity_id
+        ):
+            continue
+
+        data = api(
+            "https://www.wikidata.org/w/api.php",
+            {
+                "action": "wbgetentities",
+                "ids": entity_id,
+                "props": "claims|labels",
+                "languages": "en",
+                "format": "json"
+            }
+        )
+
+        entity = data.get(
+            "entities", {}
+        ).get(entity_id, {})
+
+        english = entity.get(
+            "labels", {}
+        ).get(
+            "en", {}
+        ).get("value", query)
+
+        for claim in entity.get(
+            "claims", {}
+        ).get("P18", []):
+
+            filename = claim.get(
+                "mainsnak", {}
+            ).get(
+                "datavalue", {}
+            ).get("value")
+
+            if not isinstance(filename, str):
+                continue
+
+            for result in commons(
+                english,
+                filename
+            ):
+
+                result["entity_match"] = True
+                result["entity_label"] = english
+
+                yield result
+
+
+def queries(article):
+
+    output = []
+
+    values = [
+        article.get("image_query", ""),
+        article.get("topic", ""),
+        article.get("title", "")
+    ]
+
+    for value in values:
+
+        if isinstance(value, list):
+            value = ", ".join(
+                map(str, value)
+            )
+
+        for part in re.split(
+            r"[,;|\n]",
+            str(value or "")
+        ):
+
+            part = part.strip()
+
+            if not 2 <= len(part) <= 150:
+                continue
+
+            if not words(part):
+                continue
+
+            output.append(part)
+
+    return list(dict.fromkeys(output))
+
+
+def context_ok(article, result):
+
+    context = normalize(
+        str(article.get("title", "")) +
+        " " +
+        str(article.get("topic", "")) +
+        " " +
+        str(article.get("image_query", ""))
+    )
+
+    candidate = normalize(
+        result.get("title", "") +
+        " " +
+        result.get("description", "")
+    )
+
+    if BAD.search(
+        result.get("title", "")
+    ):
+        return False
+
+    if "jeep" in context:
+
+        if any(
+            word in candidate
+            for word in (
+                "aircraft",
+                "airplane",
+                "grumman",
+                "torpedo bomber",
+                "warplane"
+            )
+        ):
+            return False
+
+        if "jeep" not in candidate:
+            return False
+
+    if "avengers" in context:
+
+        if any(
+            word in candidate
+            for word in (
+                "aircraft",
+                "torpedo bomber",
+                "grumman"
+            )
+        ):
+            return False
+
+    return True
+
+
+def relevance_score(query, result):
+
+    query_words = words(query) - GENERIC
+
+    title_words = words(
+        result.get("title", "")
+    )
+
+    description_words = words(
+        result.get("description", "")
+    )
+
+    if not query_words:
+        return 0
+
+    matched = query_words & title_words
+
+    if (
+        len(query_words) >= 2
+        and query_words <= title_words
+    ):
+        return 100
+
+    if (
+        len(query_words) >= 2
+        and query_words <= (
+            title_words | description_words
+        )
+        and len(matched) >= 1
+    ):
+        return 85
+
+    if result.get("entity_match"):
+
+        label = normalize(
+            result.get("entity_label", query)
+        )
+
+        if label:
+            return 80
+
+    return 0
+
+
+def save(data, slug):
+
+    if Image is not None:
+
+        with Image.open(
+            io.BytesIO(data)
+        ) as image:
+
+            if (
+                image.width * image.height
+                > 40000000
+            ):
+                raise ValueError(
+                    "Pixel limit"
+                )
+
+            image = ImageOps.exif_transpose(
+                image
+            ).convert("RGB")
+
+            if image.width < 300:
+                raise ValueError(
+                    "Small image"
+                )
+
+            if image.height < 200:
+                raise ValueError(
+                    "Small image"
+                )
+
+            if max(
+                high - low
+                for low, high
+                in image.getextrema()
+            ) < 12:
+                raise ValueError(
+                    "Blank image"
+                )
+
+            image.thumbnail(
+                (1200, 800),
+                Image.Resampling.LANCZOS
+            )
+
+            filename = slug + ".jpg"
+
+            temporary = OUTPUT / (
+                slug + ".tmp"
+            )
+
+            image.save(
+                temporary,
+                "JPEG",
+                quality=85,
+                optimize=True
+            )
+
+            temporary.replace(
+                OUTPUT / filename
+            )
+
+            return filename
+
+    if data.startswith(b"\xff\xd8\xff"):
+        extension = ".jpg"
+
+    elif data.startswith(
+        b"\x89PNG\r\n\x1a\n"
+    ):
+        extension = ".png"
+
+    elif (
+        data[:4] == b"RIFF"
+        and data[8:12] == b"WEBP"
+    ):
+        extension = ".webp"
+
+    else:
+        raise ValueError("Invalid image")
+
+    filename = slug + extension
+
+    (OUTPUT / filename).write_bytes(data)
+
     return filename
 
-def fallback(a):
-    slug=a['slug']; category=html.escape(str(a.get('category','News')))
-    filename=slug+'.svg'
-    (OUTPUT/filename).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675"><rect width="1200" height="675" fill="#101c32"/><g fill="white" text-anchor="middle" font-family="sans-serif"><text x="600" y="300" font-size="55">{category}</text><text x="600" y="420" font-size="48">TREND KHABAR 24</text></g></svg>',encoding='utf-8')
-    return dict(path='images/'+filename,alt='Trend Khabar 24 - '+str(a.get('category','')),source='',author='Trend Khabar 24',license='',license_url='',fallback=True)
 
-def create(a):
-    slug=a['slug']; attempts=0; seen=set()
-    for q in queries(a):
-        for provider in (entity_images,commons):
+def category_style(category):
+
+    value = normalize(category)
+
+    groups = [
+        (
+            ["sport", "खेल", "খেলা",
+             "スポーツ", "esport", "deport"],
+            "#064e3b", "#16a34a", "SPORTS"
+        ),
+        (
+            ["tech", "तकनीक",
+             "テクノロジー", "tecnolog"],
+            "#172554", "#2563eb", "TECH"
+        ),
+        (
+            ["business", "econom", "finance",
+             "व्यापार", "経済", "अर्थ"],
+            "#134e4a", "#0d9488", "BUSINESS"
+        ),
+        (
+            ["entertain", "movie", "cinema",
+             "मनोरंजन", "映画"],
+            "#581c87", "#9333ea", "ENTERTAINMENT"
+        ),
+        (
+            ["politic", "राजनीति", "政治"],
+            "#450a0a", "#b91c1c", "POLITICS"
+        ),
+        (
+            ["weather", "मौसम", "天気"],
+            "#0c4a6e", "#0284c7", "WEATHER"
+        ),
+        (
+            ["auto", "vehicle", "car"],
+            "#27272a", "#71717a", "AUTOMOTIVE"
+        ),
+        (
+            ["health", "स्वास्थ्य", "健康"],
+            "#064e3b", "#059669", "HEALTH"
+        )
+    ]
+
+    for keys, dark, light, label in groups:
+
+        if any(
+            key in value
+            for key in keys
+        ):
+            return dark, light, label
+
+    return (
+        "#101c32",
+        "#334e78",
+        "NEWS"
+    )
+
+
+def fallback(article):
+
+    slug = article["slug"]
+
+    category = html.escape(
+        str(article.get("category", "News"))
+    )
+
+    dark, light, label = category_style(
+        article.get("category", "")
+    )
+
+    filename = slug + ".svg"
+
+    svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="1200" height="675"
+ viewBox="0 0 1200 675">
+
+<defs>
+<linearGradient id="bg"
+ x1="0%" y1="0%"
+ x2="100%" y2="100%">
+<stop stop-color="{dark}"/>
+<stop offset="100%"
+ stop-color="{light}"/>
+</linearGradient>
+</defs>
+
+<rect width="1200" height="675"
+ fill="url(#bg)"/>
+
+<circle cx="1080" cy="90" r="280"
+ fill="white" opacity=".07"/>
+
+<circle cx="90" cy="630" r="300"
+ fill="white" opacity=".05"/>
+
+<rect x="80" y="80" width="14"
+ height="100" fill="#ef4444"/>
+
+<g font-family="Arial,sans-serif"
+ fill="white" text-anchor="middle">
+
+<text x="600" y="260"
+ font-size="62"
+ font-weight="bold">{category}</text>
+
+<text x="600" y="340"
+ font-size="30"
+ letter-spacing="5">{label}</text>
+
+<text x="600" y="465"
+ font-size="52"
+ font-weight="bold">TREND
+<tspan fill="#ff5252"> KHABAR 24</tspan>
+</text>
+
+<text x="600" y="540"
+ font-size="23"
+ opacity=".8">NEWS ILLUSTRATION</text>
+
+</g>
+</svg>
+"""
+
+    (OUTPUT / filename).write_text(
+        svg,
+        encoding="utf-8"
+    )
+
+    return {
+        "path": "images/" + filename,
+        "alt": (
+            "News illustration - " +
+            str(article.get("category", ""))
+        ),
+        "source": "",
+        "author": "Trend Khabar 24",
+        "license": "",
+        "license_url": "",
+        "fallback": True,
+        "image_version": VERSION
+    }
+
+
+def create(article):
+
+    slug = article["slug"]
+
+    language = language_code(
+        article.get("language", "en")
+    )
+
+    seen = set()
+
+    for query in queries(article):
+
+        providers = [
+            (
+                "commons",
+                lambda: commons(query)
+            ),
+            (
+                "wikipedia",
+                lambda: wikipedia(
+                    query,
+                    language
+                )
+            ),
+            (
+                "wikidata",
+                lambda: entity_images(
+                    query,
+                    language
+                )
+            ),
+            (
+                "openverse",
+                lambda: openverse(query)
+            )
+        ]
+
+        for provider, search in providers:
+
             try:
-                for r in (provider(q, a.get('language','en')) if provider is entity_images else provider(q)):
-                    u=r['url'] or ''; p=urllib.parse.urlsplit(u)
-                    if p.scheme!='https' or p.hostname!='upload.wikimedia.org' or p.username or p.password or u in seen or BAD.search(r['title']) or not (r.get('entity_match') or relevant(q,r['title'])): continue
-                    seen.add(u); attempts+=1
+
+                candidates = []
+
+                for result in search():
+
+                    url = result.get("url") or ""
+
+                    parsed = urllib.parse.urlsplit(
+                        url
+                    )
+
+                    if parsed.scheme != "https":
+                        continue
+
+                    if parsed.hostname != (
+                        "upload.wikimedia.org"
+                    ):
+                        continue
+
+                    if url in seen:
+                        continue
+
+                    if not context_ok(
+                        article,
+                        result
+                    ):
+                        continue
+
+                    score = relevance_score(
+                        query,
+                        result
+                    )
+
+                    if score < 80:
+                        continue
+
+                    candidates.append(
+                        (score, result)
+                    )
+
+                candidates.sort(
+                    key=lambda x: x[0],
+                    reverse=True
+                )
+
+                for score, result in candidates:
+
+                    url = result["url"]
+
+                    if url in seen:
+                        continue
+
+                    seen.add(url)
+
                     try:
-                        f=save(request(u),slug)
-                        print('FOUND',slug,provider.__name__,r['title'])
-                        return dict(path='images/'+f,alt='Reference image: '+r['title'].removeprefix('File:'),source=r['source'],author=r['author'],license=r['license'],license_url=r['license_url'],fallback=False,modified=Image is not None,search_query=q,file_title=r['title'],image_version=6)
-                    except Exception as e: print('Download warning:',e)
-                    if attempts>=8: return fallback(a)
-            except Exception as e: print('Search warning:',provider.__name__,e)
-            time.sleep(0.5)
-    print('NO MATCH',slug,'queries:',queries(a),'downloads attempted:',attempts)
-    return fallback(a)
 
-def main():
-    counts=dict(real=0,fallback=0,skipped=0,errors=0)
-    now=time.time(); budget=40; processed=0
-    def priority(p):
-        try:
-            a=json.loads(p.read_text(encoding='utf-8')); return (float(a.get('image_retry_at',0)),p.name)
-        except Exception: return (0,p.name)
-    for p in sorted(CONTENT.glob('*.json'),key=priority):
-        try:
-            a=json.loads(p.read_text(encoding='utf-8'))
-            if not a.get('published'): continue
-            if not re.fullmatch(r'[a-zA-Z0-9_-]+',a['slug']): raise ValueError('Invalid slug')
-            old=a.get('image') or {}; path=old.get('path','') if isinstance(old,dict) else ''
-            exists=bool(re.fullmatch(r'images/[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp|svg)',path) and (ROOT/'public'/path).is_file())
-            if exists and not old.get('fallback') and not path.endswith('.svg'):
-                label=str(old.get('file_title') or old.get('alt') or '')
-                suspect=BAD.search(label) or re.search(r'\b(?:1888|1889|1974)\b',label)
-                if not suspect: counts['skipped']+=1; continue
-                print('REPAIR',a['slug'],label)
-                a['image']=fallback(a); a['image_retry_at']=0
-                tmp=p.with_suffix('.json.tmp'); tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
-                exists=False
-            if exists and now-float(a.get('image_retry_at',0))<86400: counts['skipped']+=1; continue
-            if processed>=budget: continue
-            processed+=1; a['image']=create(a); a['image_retry_at']=now
-            tmp=p.with_suffix('.json.tmp'); tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(p)
-            counts['fallback' if a['image']['fallback'] else 'real']+=1
-        except Exception as e: counts['errors']+=1; print('Image error:',p.name,e)
-    print('IMAGE GENERATION REPORT',counts)
+                        filename = save(
+                            request(url),
+                            slug
+                        )
 
-if __name__=='__main__': main()
+                        print(
+                            "FOUND",
+                            slug,
+                            provider,
+                            result["title"],
+                            "score:",
+                            score
+                        )
+
+                        return {
+                            "path": (
+                                "
