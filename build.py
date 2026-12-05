@@ -2316,7 +2316,7 @@ print("=" * 50)
 from pathlib import Path
 import re
 
-MONETAG_ENABLED = True
+MONETAG_ENABLED = False
 
 MONETAG_CODE = '''
 <script src="https://quge5.com/88/tag.min.js" data-zone="321002" async data-cfasync="false"></script>
