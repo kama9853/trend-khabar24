@@ -1,7 +1,9 @@
 name: Trending articles
+
 concurrency:
   group: trend-khabar24-publish
   cancel-in-progress: false
+
 on:
   schedule:
     - cron: '0 */3 * * *'
@@ -9,7 +11,6 @@ on:
 
 permissions:
   contents: write
-
 
 jobs:
   generate:
@@ -23,6 +24,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests pillow
 
       - name: Generate articles
         env:
@@ -45,3 +49,11 @@ jobs:
             git pull --rebase origin main
             git push origin main
           fi
+
+      - name: Publish to Blogger
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+        run: python blogger.py
