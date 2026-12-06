@@ -1,0 +1,50 @@
+{
+  "title": "Debate intensifies over the impact of artificial intelligence",
+  "description": "Media outlets explore the divide between existential fears of an 'AI apocalypse' and the immediate, practical changes occurring in the labor market.",
+  "category": "Technology",
+  "image_query": "artificial intelligence, technology, digital transformation, office workspace",
+  "paragraphs": [
+    "Public discourse surrounding artificial intelligence has intensified, with various commentators weighing the risks of an 'AI apocalypse' against the tangible, present-day effects of the technology. While some reports, such as those from The Telegraph, discuss strategies to mitigate potential long-term risks, other outlets including The Guardian and The Irish Times have questioned the framing of these existential warnings, comparing them to alarmist rhetoric.",
+    "Simultaneously, attention has shifted toward the immediate economic impact of AI. The Independent reports that data is beginning to emerge regarding the first instances of job displacement attributed to AI, while WEEX notes that the technology is actively altering labor market dynamics even in sectors where total job elimination has not yet occurred."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    5,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Here’s my problem with the AI apocalypse: how can the end of the world seem so boring? | Emma Brockes",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/03/ai-apocalypse-boring-serious-cyber-hacking"
+    },
+    {
+      "title": "The Telegraph - How to stop the four horsemen of the AI apocalypse - The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGlGTGZ3cTNwMlljMmwyRU8tZW83RVpRX2poT0RETEI5WXNzTG9HU2I1aWVUdFpWUjBsMy1hRzZRcWY5ZXlvdzFvYXFQZUNROG1aR1o4RWE3ODdVeUxDcDRaenFfbGJYTUprZDNyTDAzOE1CV2djQ3ZBLW9LeDlINk5wQXpyOWVUcEJad3Nyd2dLWjVJbXV6MUxCSEU2aEdU?oc=5"
+    },
+    {
+      "title": "The Independent - ‘AI job apocalypse’: Data reveals where the first casualties are appearing - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaC1xb3hpMEVlazg2cGt4azBzYTJIVkRTNjhrd09hSTVqa29lMTJWNWh5RjdMQUNOY1N3WEM1VnZSdC1oTVlWYlNGcWpXQ0swMUtqUFhxb0dxbGRiVWM2aDhsWnlfMVE0RDBPb0hkUGw0cHgwaEJKbkxuNW1uMGVxM01ZVzY?oc=5"
+    },
+    {
+      "title": "The Irish Times - Jennifer O'Connell: AI warnings sound like a drunk on a street corner shouting about the apocalypse - The Irish Times",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONThMMmZ6TGQyNDBENTJoWG5wRTZVaG5HdE94NWhQTU0wTHZkNWtGUGVZNGJVMDNlanlaVXlid3FjbkNmVzAyaTA5QkNsekVxZWZKSzNEUGxsdW1Ed255eHAxd2tqbnhpQXhSeTBIbjlKR292TmFLV1pfczBBZ25nQ0xaVmZsMmFUcUQ1Q1RtdUgxVmp1QjV0LUZIYjFnYmd1ckkzdG9KMDZscjBVS1hGVmlnbmVOM1BfU3IxcnkwdUNlZFc3cl9Id25vMm9vOVozZXYzQzRTNVRPaVo3?oc=5"
+    },
+    {
+      "title": "WEEX - AI is Changing the Labor Market Even If It Hasn't Eliminated Jobs - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXBnN3NMSl9HVUdyZV8wdlpwVTExNUxjbE1BZzMtWUc1dFZBTHB6bFlIWlQ2aXFXMnhnY1FCTEMydUJheFRYUjEwYXVOZXdNUFV0aUxkTjFvYnVqdnpNQkhISTRWQUZQeW02cS16c1ROMmowaXBSTHdldHZ5eF9nOU9MZ01JVmZnNGpVcUJJOHZ1QVp5ZUVEMTBJajhTcTFFLW9XUzhJaURYNUYzbGgybTNtWl9wQUh3c1BVelJWcw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ai apocalypse",
+  "date": "2026-12-06",
+  "slug": "f41ba72f4060ef86",
+  "created_at": "2026-12-06T14:48:47.895947+05:30"
+}

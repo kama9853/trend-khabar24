@@ -1,0 +1,45 @@
+{
+  "title": "Canadian tourist survives crocodile attack at Mexican resort",
+  "description": "A Canadian man from British Columbia is recovering after being attacked by a crocodile while swimming at a resort in Cozumel, Mexico.",
+  "category": "World News",
+  "image_query": "crocodile, Cozumel beach, Mexico resort, wildlife warning",
+  "paragraphs": [
+    "A Canadian tourist from British Columbia is recovering after surviving a crocodile attack at a resort in Cozumel, Mexico. According to multiple reports, the man was swimming when the incident occurred, prompting beachgoers to intervene and assist in his rescue.",
+    "The victim, identified in reports as a resident of Peachland, B.C., was hospitalized following the encounter. While the incident has drawn international attention, local media and international outlets, including CBC and Global News, confirm that the tourist survived the attack."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CBC - 'It's surreal': B.C. man survives crocodile attack in Mexico",
+      "url": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700"
+    },
+    {
+      "title": "Global News - Canadian tourist attacked by crocodile on Mexico beach: reports",
+      "url": "https://globalnews.ca/news/12179007/canadian-tourist-crocodile-attack-cozumel-mexico-reports/"
+    },
+    {
+      "title": "Castanet - Peachland tourist hospitalized in Mexico after crocodile attack at Cozumel resort - Castanet",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW13VndjYjl5dkwyY19FOXBPQ2czRXBGYnJ0MGMySkhQSHJldlBBdTlhNl9PbXI1d2RzRWhabEg4dHU2TnhSLThUZWd5RXF2THdiVzlXMDlEbXhLNWJ1dTBJTV9HZ0JLNXg0OWZUSEdGaGstZjdyVmpOWnRXWE5fV2ZiZTR5OFFqeEZqQnlyX2tyN3FjaTBBSmNTeW9JclpWUjBKQlpDc21iUWhBV0V6MVJvanBTTURTMmRtYm9oTWh2V3hyYTFZ?oc=5"
+    },
+    {
+      "title": "Mexico News Daily - Beachgoers spring into action, save tourist from crocodile attack in Cozumel - Mexico News Daily",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXNIVFNVa2NuTzJOT1cwSjVBcXFLeXJRQ2txUWRBdXdKcmFubDBuOWgyLWFTeHNodVBvT25fQjFiQzdod3lJTGJvTjRvSHFhQjN0d3hrUFg4c3k3OEZkZnQxMVZYQUdLYTBaMkVmSERrMC1Rc3R2anNOTTNwalZWTXB5UVktTXhRTjZLa1ZCekxuME1Ic2I2OWlJbDBDS19YSHdkNA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "crocodile attack mexico",
+  "date": "2026-12-06",
+  "slug": "4d91583f1ace8264",
+  "created_at": "2026-12-06T14:54:45.077129+05:30"
+}

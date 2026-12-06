@@ -1,0 +1,40 @@
+{
+  "title": "Debatte um Rentenreform und Lebenshaltungskosten in der Türkei",
+  "description": "Berichte über geplante Anpassungen des Renteneintrittsalters und soziale Proteste wegen steigender Lebenshaltungskosten in der Türkei.",
+  "category": "Politik",
+  "image_query": "Turkish flag, retirement concept, protest, economic struggle",
+  "paragraphs": [
+    "Medienberichten zufolge steht die Türkei vor weiteren Anpassungen des Renteneintrittsalters. Laut Informationen von Vietnam.vn soll das Rentenalter ab dem Jahr 2027 schrittweise weiter angehoben werden. Parallel dazu gibt es in der türkischen Presse, darunter die Sabır Gazetesi, Diskussionen über mögliche Änderungen bei den Alters- und Beitragsanforderungen für das gestaffelte Rentensystem.",
+    "Gleichzeitig wächst der soziale Druck durch die wirtschaftliche Lage. Wie die Zeitung BirGün berichtet, kam es in Kartal zu Protesten von Arbeitern und Rentnern, die eine Verbesserung ihrer Lebensbedingungen und eine Anpassung an die gestiegenen Lebenshaltungskosten forderten."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Vietnam.vn - 6 Aralık Sabah Haberleri: Emeklilik yaşı 2027'den itibaren artmaya devam edecek; Çocuk kimliklendirme işlemlerinin dolandırıcılığa dönüşmesi önleniyor.",
+      "url": "https://www.vietnam.vn/tr/tin-sang-6-12-tuoi-nghi-huu-tiep-tuc-tang-tu-nam-2027-khong-de-thu-tuc-dinh-danh-cho-tre-tro-thanh-cai-bay-lua-dao"
+    },
+    {
+      "title": "Sabır Gazetesi - Kademeli Emeklilikte Yeni Gelişme! Yaş Ve Prim Şartları Nasıl Değişecek?",
+      "url": "https://www.sabirgazetesi.com/kademeli-emeklilikte-yeni-gelisme-yas-ve-prim-sartlari-nasil-degisecek"
+    },
+    {
+      "title": "BirGün Gazetesi - Kartal’da geçim isyanı: İşçinin de emeklinin de talebi insanca yaşam - Hüseyin İrfan Fırat yazdı",
+      "url": "https://www.birgun.net/makale/kartalda-gecim-isyani-iscinin-de-emeklinin-de-talebi-insanca-yasam-749594"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "emeklilik",
+  "date": "2026-12-06",
+  "slug": "22ae60927de0cc30",
+  "created_at": "2026-12-06T14:45:28.859660+05:30"
+}

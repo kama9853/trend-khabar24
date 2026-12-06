@@ -1,0 +1,40 @@
+{
+  "title": "Großeinsatz der Feuerwehr in Hille nach Brand auf der Pohlschen Heide",
+  "description": "In Hille kam es zu einem größeren Feuerwehreinsatz auf der Pohlschen Heide. Die Bevölkerung wurde aufgrund der Rauchentwicklung vor Geruchsbelästigungen gewarnt.",
+  "category": "Lokales",
+  "image_query": "fire department operation, fire truck, smoke, Hille, emergency services",
+  "paragraphs": [
+    "In der Gemeinde Hille hat ein Brand auf der Pohlschen Heide am Wochenende einen Großeinsatz der Feuerwehr ausgelöst. Wie das Mindener Tageblatt und die Lippische Landes-Zeitung berichten, waren rund 70 Einsatzkräfte vor Ort, um das Feuer zu bekämpfen.",
+    "Im Zuge der Löscharbeiten gab es zudem Warnmeldungen an die Bevölkerung bezüglich einer möglichen Geruchsbelästigung durch den Rauch. Weitere Details zur Brandursache oder zum Ausmaß des Schadens wurden bisher nicht bekannt gegeben."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Mindener Tageblatt - Großeinsatz in Hille: 70 Feuerwehrkräfte löschen Brand auf der Pohlschen Heide",
+      "url": "https://www.mt.de/lokales/hille/Grosseinsatz-in-Hille-70-Feuerwehrkraefte-loeschen-Brand-auf-der-Pohlschen-Heide-24478817.html"
+    },
+    {
+      "title": "Lippische Landes-Zeitung - Großeinsatz in Hille: 70 Feuerwehrkräfte löschen Brand auf der Pohlschen Heide",
+      "url": "https://www.lz.de/owl/24478848_Grosseinsatz-in-Hille-70-Feuerwehrkraefte-loeschen-Brand-auf-der-Pohlschen-Heide.html"
+    },
+    {
+      "title": "Neue Westfälische - Großeinsatz in Hille wegen Brand auf der Pohlschen Heide – Warnung vor Geruchsbelästigung - Neue Westfälische",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORkRQRXFLOWtjckRlWEs2UEVPS0RDRDlUbU1SSE9GRzZ3cVhLb282NkxkZ2lIMGhpSmQ3ejZjZ3ZzdHBZel9hUlVxN1V6UU1NV1hUS052RlN3UURGczJHSGd5Q1pjYWJTc1dQRVllWUVyOGtHd0NHUmVFdDRLVFNkcmpVaEV0VTBsekZxRFJkTEZXUzhudGJUYngyT1JYWVJpcXp5ZkdmdWtDRFJvYUhqYnpoVHF6MWlnNU4wWnEtRC1JaUxJU0steWJpcWpWMEdfN1pIVjJGX1pXLWVQZllreUJIaWh6MHRxVHBEYw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hille",
+  "date": "2026-12-06",
+  "slug": "fd86242d451cbeec",
+  "created_at": "2026-12-06T14:52:55.392777+05:30"
+}

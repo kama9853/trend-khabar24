@@ -1,0 +1,40 @@
+{
+  "title": "Israel meldet Tötung eines Hamas-Kommandeurs bei Luftangriff im Gazastreifen",
+  "description": "Nach Angaben des israelischen Militärs wurde ein hochrangiger Hamas-Kommandeur bei einem gezielten Luftschlag im Gazastreifen getötet.",
+  "category": "Politik",
+  "image_query": "Gaza Strip conflict, Israeli military, smoke over Gaza, Middle East news",
+  "paragraphs": [
+    "Das israelische Militär hat nach eigenen Angaben einen hochrangigen Hamas-Kommandeur bei einem Luftangriff im Gazastreifen getötet. Wie unter anderem Al Jazeera und U.S. News & World Report berichten, identifizierte die israelische Armee den Getöteten als Nafez Sabih, der als Kommandeur innerhalb der Hamas-Strukturen fungierte.",
+    "Auch der israelische Ministerpräsident Benjamin Netanjahu bestätigte den Angriff auf den Hamas-Funktionär. Berichten von Haaretz zufolge ereignete sich der Vorfall vor dem Hintergrund einer fragilen Waffenruhe, wobei bei dem Angriff nach ersten Meldungen insgesamt sechs Personen ums Leben gekommen sein sollen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera - Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+    },
+    {
+      "title": "U.S. News & World Report - Israeli Military Says Chief of Hamas' Armed Wing Killed in Gaza Strike",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-06/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike"
+    },
+    {
+      "title": "Haaretz - Netanyahu Says IDF Struck Hamas Chief as Gaza Strike Reportedly Kills Six",
+      "url": "https://www.haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "strike",
+  "date": "2026-12-06",
+  "slug": "2e65d81e804caf51",
+  "created_at": "2026-12-06T14:47:24.011569+05:30"
+}

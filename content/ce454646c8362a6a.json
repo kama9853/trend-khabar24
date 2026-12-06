@@ -1,0 +1,50 @@
+{
+  "title": "日銀、今月中に1.5%程度への利上げ方針を政府に伝達",
+  "description": "日本銀行が今月中に政策金利を1.5%程度まで引き上げる方針を政府に伝えたことが複数の報道で明らかになりました。物価抑制に向けた動きとして注目されています。",
+  "category": "経済",
+  "image_query": "Bank of Japan headquarters, Japanese yen, financial news, interest rate",
+  "paragraphs": [
+    "日本銀行が今月中に政策金利を1.5%程度まで引き上げる方針を固め、政府に伝達したことが複数の報道機関により報じられました。今回の利上げは物価抑制を目的としたものとみられています。",
+    "中日新聞などの報道によると、今回の決定が実施されれば、年3回の利上げは37年ぶりとなります。金融市場や今後の経済への影響について、専門家や市場関係者の間で関心が高まっています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    7,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 日銀 1.5%程度に今月利上げへ",
+      "url": "https://news.yahoo.co.jp/pickup/6605253"
+    },
+    {
+      "title": "47NEWS - 【速報】日銀、今月利上げ方針を政府に伝達",
+      "url": "https://www.47news.jp/15338106.html"
+    },
+    {
+      "title": "沖縄タイムス社 - 日銀、今月利上げ方針を政府に伝達 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94MDFnWTk1SzVzc0N5Sk5XNXBZQWpvcldxYVdDcGxxc2diM0Nvb2lTZFlkekZDUlZ4MDl2bEo4T0kzOTFpNlpPNFhfbFJURlh1SmhoSFJhMlpBeHJQWXc?oc=5"
+    },
+    {
+      "title": "京都新聞デジタル - 日銀、今月利上げ方針を政府に伝達 - 京都新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qX3pmZ0w0b0hRSnVmRnhfdExkb0xlZUpUWEpkYV94QUtoemJpYUVkSUw5SHMyUGxpWUJ2eWFBZkNfUkxNZ0JMeE9yeW95RW50MXF0ZFJVeWE?oc=5"
+    },
+    {
+      "title": "中日新聞Web - 【独自】日銀、１・５％に今月利上げへ 物価抑制、３７年ぶり年３回 - 中日新聞Web",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NbkwwWUV4Rmk1NEtxb3p5YURiMFFxbUZsSFB3TkhrR3hCYV9TbmU3TnVMeF9kQzhrOUppZmVSQ1lub3N3bnEtRTd5UVFlUmpWNmpKUmk0aXZuLVhFNllOUHJpc2pUcEk?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "利上げ",
+  "date": "2026-12-06",
+  "slug": "ce454646c8362a6a",
+  "created_at": "2026-12-06T14:55:52.075586+05:30"
+}

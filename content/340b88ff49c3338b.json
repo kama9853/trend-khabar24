@@ -1,0 +1,40 @@
+{
+  "title": "伊藤智洋氏が解説する今後の市場展望と株価指数先物の動向",
+  "description": "市場アナリストの伊藤智洋氏による週間マーケット展望をまとめました。米国の金融政策やAI関連銘柄の動向を見極めつつ、押し目を狙う戦略が示されています。",
+  "category": "経済",
+  "image_query": "stock market chart, financial analyst, Japanese stock exchange, trading screen",
+  "paragraphs": [
+    "株探が報じた伊藤智洋氏による12月6日版のマーケット・シナリオでは、今後の市場展望として米国の金融政策やAI関連銘柄の底入れを見極める重要性が指摘されています。同氏は、株価指数先物において押し目を狙ったロング対応を検討する戦略を示唆しました。",
+    "また、四季報オンラインでは日経平均株価の動向について、ローソク足の「上ヒゲ」形成が持つ意味合いを分析する記事が掲載されています。市場関係者の間では、今後の相場展開を見極めるための指標として、こうしたテクニカル分析や政策動向への注目が高まっています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "株探 - 伊藤智洋が読むマーケット・シナリオ【週間展望】 12月6日版",
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612060052"
+    },
+    {
+      "title": "Yahoo!ファイナンス - 株価指数先物 【週間展望】―米国の金融政策、AI関連の底入れを見極めつつ、押し目を狙うロング対応(株探ニュース)",
+      "url": "https://finance.yahoo.co.jp/news/detail/f5c8927da9e657f552b95b03655f1a52393d1d2e"
+    },
+    {
+      "title": "四季報オンライン - 日経平均6万円割れ､ローソク足｢上ヒゲ｣形成が意味すること",
+      "url": "https://shikiho.toyokeizai.net/news/0/966807"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "伊藤智洋",
+  "date": "2026-12-06",
+  "slug": "340b88ff49c3338b",
+  "created_at": "2026-12-06T14:38:34.883977+05:30"
+}
