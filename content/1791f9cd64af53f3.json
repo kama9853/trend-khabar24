@@ -1,0 +1,35 @@
+{
+  "title": "Quebec Drivers Face Fines for Winter Tire Non-Compliance",
+  "description": "Authorities in Quebec are actively enforcing winter tire regulations, with reports indicating over 1,200 fines issued in Montreal for vehicles lacking appropriate equipment.",
+  "category": "Public Safety",
+  "image_query": "winter tires, police traffic stop, Quebec winter driving, road safety",
+  "paragraphs": [
+    "Law enforcement agencies in Quebec are conducting inspections to ensure vehicles are equipped with mandatory winter tires. According to reports from Noovo Info, more than 1,200 drivers in Montreal have already been issued fines for failing to comply with provincial winter tire requirements.",
+    "In addition to enforcement efforts in Montreal, Radio-Canada reports that police in Trois-Rivières are also actively verifying that motorists are using proper winter equipment. While some individual motorists have expressed frustration regarding the application of these fines, the provincial mandate remains a key focus for road safety authorities during the winter season."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Radio-Canada - La police de Trois-Rivières vérifie les pneus d’hiver",
+      "url": "https://ici.radio-canada.ca/article/info/2305189/barrage-pneus-hiver-trois-rivieres"
+    },
+    {
+      "title": "Noovo Info - Plus de 1200 conducteurs montréalais ont reçu des contraventions pour des pneus non adaptés à l’hiver",
+      "url": "https://www.noovo.info/nouvelles/patrouille/article/plus-de-1200-conducteurs-montrealais-ont-recu-des-contraventions-pour-des-pneus-non-adaptes-a-lhiver/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "contravention",
+  "date": "2026-12-06",
+  "slug": "1791f9cd64af53f3",
+  "created_at": "2026-12-06T19:21:22.120504+05:30"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Beijing Experiences Significant Snowfall",
+  "description": "Reports indicate that Beijing has experienced snowfall, with local authorities implementing measures to manage the conditions.",
+  "category": "Weather",
+  "image_query": "Beijing winter snow, Beijing North Railway Station snow, snowy cityscape China",
+  "paragraphs": [
+    "Multiple reports indicate that Beijing has experienced snowfall as of early December 2026. According to local sources, including coverage from Sohu and China Press, authorities have initiated efforts to clear snow and maintain safety, particularly around transportation hubs like the Beijing North Railway Station.",
+    "While international weather reports continue to track global climate patterns, including the impact of El Niño on severe weather events, the recent snowfall in Beijing has been noted as a significant local weather development for the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Sohu - 清积雪 守安全 暖人心｜北京北站地区三道防线迎战风雪",
+      "url": "https://www.sohu.com/a/1111124911_163278"
+    },
+    {
+      "title": "马六甲人 - 北京下雪了 料明早白雪盖京城",
+      "url": "https://www.chinapress.com.my/20261206/%E5%8C%97%E4%BA%AC%E4%B8%8B%E9%9B%AA%E4%BA%86-%E6%96%99%E6%98%8E%E6%97%A9%E7%99%BD%E9%9B%AA%E7%9B%96%E4%BA%AC%E5%9F%8E/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "天气",
+  "date": "2026-12-06",
+  "slug": "d9c74d0c4fd7b80a",
+  "created_at": "2026-12-06T19:29:57.061845+05:30"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "韓国で「大雪」の時期に雨予報　南部では強風や雷雨に警戒",
+  "description": "韓国では暦の上で大雪にあたる時期ですが、各地で雨が降る予報が出ています。南部や済州島では強風や雷雨の恐れがあるため注意が必要です。",
+  "category": "国際ニュース",
+  "image_query": "South Korea rainy weather, heavy rain, weather forecast",
+  "paragraphs": [
+    "韓国の気象情報によると、暦の上で「大雪（テソル）」とされる時期であるにもかかわらず、10日にかけて全国的に雪ではなく雨が降る見込みです。韓国経済などの報道によれば、各地で雨が続く予報となっています。",
+    "また、YTNやMイコノミーニュースによると、月曜日には南部地方や済州島を中心に、強風を伴う激しい雨や雷雨が発生する可能性があると報じられています。気象状況の変化に注意が必要です。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "한국경제 - '대설'에도 눈 안 온다…10일까지 전국에 '비, 비, 비' [날씨]",
+      "url": "https://www.hankyung.com/article/2026120624447"
+    },
+    {
+      "title": "YTN - 내일 남부, 강풍 동반 강한 비",
+      "url": "https://www.ytn.co.kr/_ln/0108_202612062150591272"
+    },
+    {
+      "title": "M이코노미뉴스 - 월요일 전국에 비...남부·제주 오후부터 돌풍·천둥번개",
+      "url": "https://www.m-economynews.com/news/article.html?no=74053"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "내일 날씨",
+  "date": "2026-12-06",
+  "slug": "d142e340aaa8840e",
+  "created_at": "2026-12-06T19:27:16.482242+05:30"
+}

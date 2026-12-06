@@ -1,0 +1,35 @@
+{
+  "title": "Upcoming Changes to Disability Parking and Identification Cards in France",
+  "description": "French authorities are phasing out older disability identification cards, with new requirements for parking access taking effect on January 1, 2027.",
+  "category": "Public Policy",
+  "image_query": "disability parking permit France, French disability card, accessibility signage",
+  "paragraphs": [
+    "According to reports from 20 Minutes and Capital.fr, holders of older disability identification cards in France are being urged to complete necessary administrative procedures before December 31, 2026. Starting January 1, 2027, these legacy cards will no longer be valid.",
+    "The transition is part of broader updates to accessibility regulations, which include changes to the rules governing reserved parking spaces for individuals with disabilities. Citizens are advised to verify their documentation status to ensure continued access to these services."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "20 Minutes - Ce qui change au 1er janvier pour le stationnement réservé aux handicapés",
+      "url": "https://www.20minutes.fr/societe/4267856-20261204-stationnement-reserve-personnes-handicapees-change-1er-janvier-2027"
+    },
+    {
+      "title": "Capital.fr - Votre carte d'invalidité ne sera plus valable au 1er janvier : la démarche à faire avant le 31 décembre",
+      "url": "https://www.capital.fr/economie-politique/votre-carte-d-invalidite-ne-sera-plus-valable-au-1er-janvier-la-demarche-a-faire-avant-le-31-decembre-1532438"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "carte d'invalidité",
+  "date": "2026-12-06",
+  "slug": "e48b1d3ae2cc1e05",
+  "created_at": "2026-12-06T19:32:55.212900+05:30"
+}

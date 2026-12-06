@@ -1,0 +1,35 @@
+{
+  "title": "বেসিকতাস ও সামসুনস্পোরের মধ্যকার সুপার লিগ ম্যাচ",
+  "description": "তুর্কি সুপার লিগে বেসিকতাস এবং সামসুনস্পোরের মধ্যকার ফুটবল ম্যাচের সর্বশেষ পরিস্থিতি এবং খেলার আপডেট।",
+  "category": "Sports",
+  "image_query": "Besiktas vs Samsunspor football match",
+  "paragraphs": [
+    "তুর্কি সুপার লিগে বেসিকতাস এবং সামসুনস্পোরের মধ্যকার ম্যাচটি নিয়ে ফুটবল ভক্তদের মধ্যে আগ্রহ তৈরি হয়েছে। হাবেরতুর্ক-এর প্রতিবেদন অনুযায়ী, এই ম্যাচের লাইভ আপডেট এবং গুরুত্বপূর্ণ মুহূর্তগুলো নিয়ে বিস্তারিত তথ্য প্রকাশ করা হয়েছে।",
+    "তবে এই ম্যাচের চূড়ান্ত ফলাফল বা স্কোর সম্পর্কে নির্ভরযোগ্য তথ্যের ঘাটতি রয়েছে। এছাড়া এনটিভি স্পোর-এর অন্য একটি প্রতিবেদনে ভিনসেঞ্জো ইতালিয়ানোর রদভান ইলমাজকে নিয়ে মন্তব্যের বিষয়টি উঠে এসেছে, যা সরাসরি এই ম্যাচের সাথে সম্পর্কিত নয়।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Habertürk - Beşiktaş - Samsunspor maçı canlı anlatım: BJK Samsun Süper Lig maçı kaç kaç, maç skoru ve önemli pozisyonlar",
+      "url": "https://www.haberturk.com/spor/besiktas-samsunspor-maci-canli-anlatim-bjk-samsun-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932683"
+    },
+    {
+      "title": "NTVSpor - Vincenzo Italiano'dan Rıdvan Yılmaz yanıtı! Neden ilk 11'de olmadığını açıkladı",
+      "url": "https://www.ntvspor.net/futbol/galeri-vincenzo-italianodan-ridvan-yilmaz-yaniti-neden-ilk-11de-olmadigini-acikladi-434287"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "beşiktaş vs samsunspor",
+  "date": "2026-12-06",
+  "slug": "7dd0166907ff4249",
+  "created_at": "2026-12-06T19:22:42.353075+05:30"
+}
