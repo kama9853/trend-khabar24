@@ -1,0 +1,60 @@
+{
+  "title": "Tensions en mer Baltique : la Pologne intercepte un appareil russe",
+  "description": "Plusieurs sources confirment l'interception d'un avion de reconnaissance russe Il-20 par des chasseurs polonais au-dessus de la mer Baltique, dans un contexte de multiplication des incidents aériens.",
+  "category": "International",
+  "image_query": "Polish Air Force fighter jet, Russian Il-20 reconnaissance aircraft, Baltic Sea military aviation",
+  "paragraphs": [
+    "Les autorités polonaises ont procédé à l'interception d'un avion de reconnaissance russe de type Il-20 au-dessus de la mer Baltique. Selon les informations rapportées par plusieurs médias, dont La Libre.be et Euronews, cette opération a été menée par des chasseurs polonais afin de sécuriser l'espace aérien.",
+    "Cet événement s'inscrit dans une série d'incidents récents dans la région. RTL Info souligne une multiplication des interceptions d'appareils russes par la Pologne au cours de la semaine écoulée, tandis que d'autres sources, comme Informat.ro, précisent que l'appareil russe a été intercepté après avoir été jugé dangereux pour la circulation aérienne environnante."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "RTL Info - Les incidents se multiplient au-dessus de la mer Baltique : la Pologne intercepte un troisième appareil russe en une semaine",
+      "url": "https://www.rtl.be/actu/monde/international/les-incidents-se-multiplient-au-dessus-de-la-mer-baltique-la-pologne-intercepte/2026-12-04/article/808823"
+    },
+    {
+      "title": "La Libre.be - La Pologne intercepte un avion de reconnaissance russe au-dessus de la mer Baltique",
+      "url": "https://www.lalibre.be/international/europe/2026/12/02/la-pologne-intercepte-un-avion-de-reconnaissance-russe-au-dessus-de-la-mer-baltique-ZFJKSARHABDS3PJLACQQ2P5W7Q/"
+    },
+    {
+      "title": "Mezha.net - Des chasseurs polonais interceptent un Il-20 russe au-dessus de la mer Baltique - le ministre de la Défense",
+      "url": "https://mezha.net/fr/news/mezha-dbd6778396333f239e7f7bf7_des-chasseurs-polonais-interceptent-un-il/"
+    },
+    {
+      "title": "Euronews.com - Des avions de chasse polonais interceptent un avion de reconnaissance russe au-dessus de la mer Baltique - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEQxaGI0b3AwZzJHdEJ1RG9iOFk0TlUybWtpZFNTWDVGZGpfVUJPUF9zMGFxX1Z3TjZGQjdZTk44NjVwQTZWbTB1X1JFNEEzSlVOY1dkNEJDZlZvVGxJYnV3OG96cnQ0cXJabVZicXZZQ2VQR0V2dElLX0JRbXEzQTRIMDdkelk1TFhCZU9rUDBSaHlPN1VYdk1DQlVXNzN5amxNaHFrM0NpYkdFUjlZZGxkNDhlYXlLS3V2aVBYWkNDcG8?oc=5"
+    },
+    {
+      "title": "Informat.ro - Des avions polonais ont intercepté un avion russe Il-20 après que celui-ci a représenté un danger pour d’autres appareils - Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWhvdG95N0JxcGtDOTRtUDZoZmc0bEtoTjBnNVlYZk95YlJwVFFGaWRmaTVkTlhHRE5ETTRHYi0yYTJHelVnbjVkY2RXazM2UW5DZmNOQzJRbnluYmJHb3lVMXZFWDFjOXBlYmNHQ0ZoMTNtVDBRRTJJMzV6Z3pvSTd0V1JGamdBOHZZZTR2SVJtdEsyYXdJME4zeDctV0xZVnVtMGdmN3h5TzQxQk5mRlIwQ2oxdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "avion de reconnaissance",
+  "date": "2026-12-06",
+  "slug": "7d151dd4c4de91a6",
+  "created_at": "2026-12-06T23:21:15.978889+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/mC83wkRY/571456ca8971.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}
