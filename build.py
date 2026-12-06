@@ -104,6 +104,10 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
+    remote = str(image.get("remote_url", ""))
+    if urlsplit(remote).scheme == "https" and urlsplit(remote).netloc == "i.ibb.co":
+        return remote
+
     path = str(image.get("path", ""))
 
     if not path.startswith("images/"):
@@ -202,7 +206,9 @@ def image_credit(a):
         "license_url", ""
     )
 
-    parts = ["संदर्भ चित्र"]
+    parts = ["AI-generated illustration — not an actual news photo" if image.get("generated") else "संदर्भ चित्र"]
+    if image.get("modified"):
+        parts.append("Resized or modified")
 
     if author:
         parts.append(author)
@@ -546,7 +552,7 @@ def page(
 
     if photo:
 
-        photo_url = BASE + "/" + photo
+        photo_url = photo if photo.startswith("https://") else BASE + "/" + photo
 
         og_image = (
             f'<meta property="og:image" '
@@ -1157,7 +1163,7 @@ for a in A[:50]:
 
     if photo:
 
-        photo_url = BASE + "/" + photo
+        photo_url = photo if photo.startswith("https://") else BASE + "/" + photo
 
         rss += (
             f'<media:thumbnail '
