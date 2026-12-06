@@ -104,7 +104,7 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("image_version") not in (13, 14, 15, 16, 17):
+    if image.get("image_version") not in (13, 14, 15, 16, 17, 18):
         return ""
 
     remote = str(image.get("remote_url", ""))
@@ -209,7 +209,7 @@ def image_credit(a):
         "license_url", ""
     )
 
-    parts = ["Editorial graphic — not a news photo" if image.get("graphic") else "AI-generated illustration — not an actual news photo" if image.get("generated") else "संदर्भ चित्र"]
+    parts = ["Editorial graphic — not a news photo" if image.get("graphic") else "AI-generated illustration — not an actual news photo" if image.get("generated") else "Reference photo — not necessarily the reported event"]
     if image.get("modified"):
         parts.append("Resized or modified")
 
@@ -236,7 +236,7 @@ def image_credit(a):
             f'<a href="{E(source)}" '
             'target="_blank" '
             'rel="noopener noreferrer">'
-            'मूल फोटो</a>'
+            'Image source</a>'
         )
 
     return (
@@ -766,6 +766,8 @@ TREND <b>KHABAR 24</b>
 # ARTICLE CARDS
 # =====================================
 
+CARD_LABELS = {'hi': 'पूरी खबर पढ़ें', 'en': 'Read more', 'de': 'Weiterlesen', 'fr': 'Lire la suite', 'es': 'Leer más', 'pt': 'Leia mais', 'ar': 'اقرأ المزيد', 'ja': '続きを読む', 'bn': 'আরও পড়ুন'}
+
 def card(a):
 
     slug = E(a["slug"])
@@ -781,7 +783,7 @@ def card(a):
     date = E(a.get("date", ""))
 
     return f"""
-<div class="card">
+<div class="card" lang="{E(str(a.get("language", "hi")))}" dir="{"rtl" if a.get("language") == "ar" else "ltr"}">
 
 <a href="{slug}.html">
 
@@ -808,7 +810,7 @@ def card(a):
 <a class="read-more"
 href="{slug}.html">
 
-पूरी खबर पढ़ें →
+{E(CARD_LABELS.get(str(a.get("language", "hi")).lower(), "Read more"))} →
 
 </a>
 
@@ -2335,3 +2337,6 @@ for a in A:
     target.write_text(content,encoding="utf-8")
 write("reach.css", """.tk-discovery{margin:1.5rem 0}.tk-tag{display:inline-block;padding:.35rem .7rem;margin:.2rem;border:1px solid #94a3b8;border-radius:1rem;font-size:.85rem}.tk-discovery button{font:inherit;padding:.6rem 1rem;border:0;border-radius:.5rem;background:#164e87;color:white;cursor:pointer}img{max-width:100%;height:auto}""")
 write("reach.js", """document.addEventListener('click',async e=>{const b=e.target.closest('[data-tk-share]');if(!b)return;const url=document.querySelector('link[rel=canonical]')?.href||location.href;try{if(navigator.share){await navigator.share({title:document.title,url});}else if(navigator.clipboard){await navigator.clipboard.writeText(url);b.textContent='Copied';}else{prompt('Copy link',url);}}catch(e){if(e.name!=='AbortError')prompt('Copy link',url);}});""")
+
+with (O / "style.css").open("a", encoding="utf-8") as f:
+    f.write("\nhtml.dark .image-credit{color:#cbd5e1}html.dark .image-credit a{color:#93c5fd}html.dark .read-more{color:#fca5a5}.card[dir=rtl] .card-body{text-align:right}\n")
