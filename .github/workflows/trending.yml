@@ -21,8 +21,10 @@ jobs:
       GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
       GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
       GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
-
+      IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+      
     steps:
+    
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
