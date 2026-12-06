@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "6dcce4448cd0337c",
   "created_at": "2026-12-04T17:31:16.522438+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/6dcce4448cd0337c.svg",
     "alt": "Trend Khabar 24 - Loterias",
     "source": "",
@@ -50,6 +51,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

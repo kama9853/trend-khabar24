@@ -1,0 +1,40 @@
+{
+  "title": "गोल्ड लोन नीलामी पर RBI की सख्ती: कर्जदाताओं को दी संयम बरतने की सलाह",
+  "description": "भारतीय रिजर्व बैंक (RBI) ने गोल्ड लोन देने वाली संस्थाओं से गहनों की नीलामी को अंतिम विकल्प के रूप में इस्तेमाल करने और उधारकर्ताओं को राहत देने का आग्रह किया है।",
+  "category": "Business",
+  "image_query": "Reserve Bank of India building, gold jewelry, gold loan, banking sector India",
+  "paragraphs": [
+    "भारतीय रिजर्व बैंक (RBI) ने गोल्ड लोन देने वाली वित्तीय संस्थाओं को निर्देश दिया है कि वे गहनों की नीलामी को केवल अंतिम विकल्प के रूप में ही अपनाएं। रॉयटर्स और ट्रेडिंगव्यू की रिपोर्ट के अनुसार, केंद्रीय बैंक ने कर्जदाताओं से उधारकर्ताओं को राहत देने और नीलामी प्रक्रिया में संयम बरतने का आग्रह किया है।",
+    "RBI ने स्पष्ट किया है कि वर्तमान में गोल्ड लोन के कारण प्रणालीगत जोखिम (systemic risk) की कोई स्थिति नहीं है। हालांकि, बिगगो फाइनेंस की रिपोर्ट में उल्लेख किया गया है कि सोने की कीमतों में गिरावट के कारण कुछ उधारकर्ताओं के लिए लोन-टू-वैल्यू (LTV) अनुपात प्रभावित हुआ है, जिससे मार्जिन कॉल की स्थिति उत्पन्न हो रही है।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Reuters - India central bank sees no systemic risk in gold loans, urges restraint on auctions",
+      "url": "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/"
+    },
+    {
+      "title": "TradingView - RBI Tells Gold Lenders To Make Jewellery Auctions A Last Resort, Urges Borrower Relief",
+      "url": "https://www.tradingview.com/news/moodys:9f62775b433fc:0-rbi-tells-gold-lenders-to-make-jewellery-auctions-a-last-resort-urges-borrower-relief/"
+    },
+    {
+      "title": "BigGo Finance - Gold Slump Pushes Indian Gold Loan Borrowers Into Margin Calls as LTV Caps Breach",
+      "url": "https://finance.biggo.com/news/cf9316a1-4893-4f08-9efc-06e59a0018f9"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sitharaman comments gold collateral value",
+  "date": "2026-12-06",
+  "slug": "c4f6bd6115f0c501",
+  "created_at": "2026-12-06T19:59:39.574359+05:30"
+}

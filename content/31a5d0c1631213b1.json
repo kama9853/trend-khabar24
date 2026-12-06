@@ -1,0 +1,50 @@
+{
+  "title": "Tödlicher Lawinenabgang in Vorarlberg: Deutscher Skitourengeher verstorben",
+  "description": "Bei einer Skitour im österreichischen Montafon kam ein 60-jähriger Deutscher ums Leben, nachdem er von einer Lawine mitgerissen wurde.",
+  "category": "Nachrichten",
+  "image_query": "avalanche mountain rescue Vorarlberg Alps",
+  "paragraphs": [
+    "Bei einem Lawinenabgang in der österreichischen Region Montafon ist ein 60-jähriger Skitourengeher aus Deutschland tödlich verunglückt. Wie unter anderem der Bayerische Rundfunk (BR) und die Vorarlberger Nachrichten berichten, ereignete sich der Vorfall in der Nähe von Gargellen.",
+    "Nach Angaben verschiedener Medienberichte wurde der Mann von den Schneemassen mitgerissen. Rettungskräfte konnten den Verunglückten nur noch tot bergen. Die genauen Umstände des Unglücks sind Gegenstand weiterer Untersuchungen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    6,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BR - Lawine reißt Skitourengeher mit: Deutscher stirbt in Vorarlberg",
+      "url": "https://www.br.de/nachrichten/deutschland-welt/lawine-reisst-skitourengeher-mit-deutscher-stirbt-in-vorarlberg,Vd1OlGr"
+    },
+    {
+      "title": "vorarlberg.ORF.at - Tourengeher kam in Lawine ums Leben",
+      "url": "https://vorarlberg.orf.at/stories/3382616/"
+    },
+    {
+      "title": "Kronen Zeitung - Unfall im Montafon - Skitourengeher (60) von Lawine mitgerissen – tot - Kronen Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zNDNlZkxnVmp3MDV2bHVSZG5EbnIwQ3VyckFMMzNreGZVZDUzVktCRHQ5Tkw3S0hQMDlHeFVUMy02UQ?oc=5"
+    },
+    {
+      "title": "Heute - Tragödie in Gargellen – Lawine reißt zwei Skitourengeher mit – Mann (60) tot - Heute",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGxwYjNSU2VLZzAtS2Vpb2ltbXRnaGw0cW1JZ29MQnZ3Qlhab0RacUM2M2ZTTzRwcFplV1R2THFEUmIxME5WT0pFLTBfUXV4c3hyeVBqc3hjRHpOU2ZBSlhOOHNiQl96cF9ILUtTUWlObzRkd1NrbHZhRlM0RlozQVp6WnFqOVRfYlE?oc=5"
+    },
+    {
+      "title": "Der Standard - Ein Toter nach Lawinenabgang im Montafon - Der Standard",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanlJRTBsSjhSUnAyYW1IVGhpR1F4dktVSENQMDBsRXUyY3ROOTRhajF0WjNwNWh4VE1Qb1o4dWVSTVN3R29IUHJ6eFpsdDZ4M2k0bHNwc1hId0NuRlRJTEtFWFoteURyWHEzWXh4OWpJY2VvS1JlSEswQUM1UGhaVHVMdDlOdENocWpjRGEzOGY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lawine",
+  "date": "2026-12-06",
+  "slug": "31a5d0c1631213b1",
+  "created_at": "2026-12-06T20:00:23.670386+05:30"
+}

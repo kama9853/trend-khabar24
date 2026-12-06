@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "cca80aed18c39113",
   "created_at": "2026-12-04T12:15:09.614297+05:30",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/cca80aed18c39113.svg",
     "alt": "Trend Khabar 24 - Politics",
     "source": "",
@@ -50,6 +51,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

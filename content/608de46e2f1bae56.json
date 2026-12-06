@@ -32,7 +32,8 @@
   "date": "2026-12-04",
   "slug": "608de46e2f1bae56",
   "created_at": "2026-12-04T12:26:28.841277+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/608de46e2f1bae56.svg",
     "alt": "Trend Khabar 24 - ক্রীড়া",
     "source": "",
@@ -40,6 +41,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

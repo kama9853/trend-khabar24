@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "7ec0c7d92f2c2daf",
   "created_at": "2026-12-04T17:20:36.267667+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/7ec0c7d92f2c2daf.jpg",
     "alt": "Reference image: Oleksandr Usyk.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Oleksandr_Usyk.jpg",
@@ -61,6 +62,5 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

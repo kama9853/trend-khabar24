@@ -32,7 +32,8 @@
   "date": "2026-12-04",
   "slug": "c18105c414d945da",
   "created_at": "2026-12-04T19:36:12.452797+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/c18105c414d945da.jpg",
     "alt": "Reference image: Katrina Kaif at the Bharat audio launch.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Katrina_Kaif_at_the_Bharat_audio_launch.jpg",
@@ -44,6 +45,5 @@
     "search_query": "Katrina Kaif",
     "file_title": "File:Katrina Kaif at the Bharat audio launch.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

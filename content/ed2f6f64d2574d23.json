@@ -73,7 +73,8 @@
   "date": "2026-12-04",
   "slug": "ed2f6f64d2574d23",
   "created_at": "2026-12-04T12:28:08.098024+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/ed2f6f64d2574d23.svg",
     "alt": "Trend Khabar 24 - खेल",
     "source": "",
@@ -81,6 +82,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

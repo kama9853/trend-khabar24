@@ -31,7 +31,8 @@
   "topic": "ব্যাংক",
   "date": "2026-12-03",
   "slug": "b2d7781dc84a5fc3",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/b2d7781dc84a5fc3.svg",
     "alt": "Trend Khabar 24 - व्यापार",
     "source": "",
@@ -39,6 +40,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

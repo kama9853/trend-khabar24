@@ -1,0 +1,40 @@
+{
+  "title": "Nova Pan Am busca retorno ao mercado com operação de voos fretados",
+  "description": "A marca Pan Am planeja retomar atividades aéreas nos Estados Unidos utilizando um Airbus A320 usado através da nova subsidiária Clipper Air Charters.",
+  "category": "Aviação",
+  "image_query": "Airbus A320 Pan Am livery aircraft",
+  "paragraphs": [
+    "A marca Pan Am está articulando um retorno ao setor aéreo com foco em operações de voos fretados nos Estados Unidos. Segundo informações dos portais Airway, Kiosque da Aviação e AeroIN, a empresa criou a subsidiária Clipper Air Charters para viabilizar o projeto.",
+    "O plano de retomada das operações envolve a utilização de uma aeronave Airbus A320 usada. A companhia já deu início aos trâmites legais, solicitando as autorizações necessárias junto aos órgãos reguladores americanos para operar voos charter."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AIRWAY - Nova Pan Am quer voltar a voar com apenas um Airbus A320 usado",
+      "url": "https://www.airway.com.br/nova-pan-am-quer-voltar-a-voar-com-apenas-um-airbus-a320-usado/"
+    },
+    {
+      "title": "Kiosque da Aviação - Pan Am cria Clipper Air Charters para desenvolver operações de voos charter",
+      "url": "https://kiosquedaaviacao.pt/pan-am-cria-clipper-air-charters-para-desenvolver-operacoes-de-voos-charter/"
+    },
+    {
+      "title": "AEROIN - Volta “trinfual” da Pan Am avança com solicitação de autorização para operar voos fretados nos EUA",
+      "url": "https://aeroin.net/volta-trinfual-da-pan-am-avanca-com-solicitacao-de-autorizacao-para-operar-voos-fretados-nos-eua/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "airbus a320",
+  "date": "2026-12-06",
+  "slug": "3dff2e4da217f37d",
+  "created_at": "2026-12-06T19:46:57.274419+05:30"
+}

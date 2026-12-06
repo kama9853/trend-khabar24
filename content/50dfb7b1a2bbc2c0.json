@@ -32,7 +32,8 @@
   "date": "2026-12-04",
   "slug": "50dfb7b1a2bbc2c0",
   "created_at": "2026-12-04T12:22:50.151704+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/50dfb7b1a2bbc2c0.svg",
     "alt": "Trend Khabar 24 - Kultur",
     "source": "",
@@ -40,6 +41,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

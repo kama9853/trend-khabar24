@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "08578c4229ac7868",
   "created_at": "2026-12-04T19:49:13.212858+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/08578c4229ac7868.jpg",
     "alt": "Reference image: Ziraat Türkiye Kupası 2018-2019.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Ziraat_T%C3%BCrkiye_Kupas%C4%B1_2018-2019.jpg",
@@ -49,6 +50,5 @@
     "search_query": "ziraat türkiye kupası",
     "file_title": "File:Ziraat Türkiye Kupası 2018-2019.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

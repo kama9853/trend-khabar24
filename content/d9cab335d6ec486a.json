@@ -1,0 +1,50 @@
+{
+  "title": "Bollène : insécurité et développement logistique au cœur de l'actualité",
+  "description": "La ville de Bollène est marquée par des faits de violence ayant conduit à des poursuites judiciaires, tandis que le secteur logistique poursuit son expansion avec la livraison d'un vaste parc.",
+  "category": "Actualités",
+  "image_query": "Bollène city sign, police tape, logistics warehouse",
+  "paragraphs": [
+    "La commune de Bollène fait face à une actualité judiciaire préoccupante. Selon La Provence et Le Dauphiné Libéré, plusieurs agressions ont été signalées, dont une attaque violente au domicile d'un habitant. Le parquet d'Avignon s'est saisi de l'un de ces dossiers, menant au défèrement de trois mineurs devant un juge d'instruction.",
+    "Parallèlement, le paysage économique local évolue avec l'achèvement d'un important projet industriel. Comme le rapportent Presse Agence, Voxlog et L'Écho du Mardi, les entreprises Altarea et WDP ont finalisé la construction d'un parc logistique d'une superficie de 260 000 m² sur le territoire de la commune."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "La Provence - Agressions à Bollène : le parquet d'Avignon se saisit d'une des affaires, trois mineurs déférés devant un juge d'instruction",
+      "url": "https://www.laprovence.com/article/faits-divers-justice/61171219241520/agressions-a-bollene-le-parquet-davignon-se-saisit-dune-des-affaires-trois-mineurs-deferes-devant-un-juge-dinstruction"
+    },
+    {
+      "title": "Le Dauphiné Libéré - Vaucluse. Un homme attaqué et tabassé chez lui par plusieurs individus à Bollène",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/04/un-homme-attaque-et-tabasse-chez-lui-par-plusieurs-individus-a-bollene"
+    },
+    {
+      "title": "Presse Agence - Bollène : Altarea et WDP finalisent un parc logistique de 260 000 m² - Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLW5FcnlLcFFHS2l0c2V4S25UOVUxaGpieTRiY2NPSmNMcGJjS3dGT2RqMzk0TjVlOFRoaEUxNVF2ZEpocjFGX1lzVzQ2QzRmdk1qZXFJZlJhSGtXaGw2Z3ZLXzJJOXlCak93VjdvLWdkb1pXdnBpRFRkanN4YW0wMGlweXQ4Rm1QdEdpVDlUYXV4Zm5wc2phZUduMnJBS1lDQnZZeURZVDFKRG5oa21hUHJENkV4bnM3LVZtQms5OWg?oc=5"
+    },
+    {
+      "title": "Voxlog - WDP reçoit le dernier entrepôt de son parc logistique de Bollène (84), à côté d'un autre en projet chez Argan - Voxlog",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSkhDWUcyQ2xYN2J2c0xXaHlwWUZTLVFEWTliUjFZMExrekZkdWZObEthLVNOcG9QRE9jQXJqdUpaNmJzWFlLUWZjeC1ySXhKRmdocHozdWRQM21MeW84eXRYMDVzWHRBaWc2RXhrZXM1RDZWVzBYc0R0SnlESE5KNnFqX2ctTTI2VXJSTlROeTU4dm5UVEJ6YXVRaU9EdTd3Qk1yRVQzaDEyODFXeW81MzIyM1Y0S1VWT2E1VHNwNkk4bEo3dUxVZ0tWWGtkaDJSTWljVUZ1SUQ1QWM?oc=5"
+    },
+    {
+      "title": "L'Écho du Mardi - Altarea vient de livrer le dernier bâtiment du parc logistique de Bollène - L'Écho du Mardi",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTkxpSzg3dkxvZl9uM2FubGxPMG1HakRQYzB0SHRUVkZGcFp3Z2w4cXFROFh4YlRqWmo4OHpCRHB4SHpVa1VOa3JpNU5kd2poRHYwMldQQTJsc0lkejN2aVNzWEZUZmxmUi1kajlySWpYMlViSm9BWUQwMldrVWptYmZOSldlRmpvNjNzOFJoU0hlQWtRWTBIdEdyU3JjSERWalpFdjk0RVB1anZkV08xZm5iVzZfZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bollène",
+  "date": "2026-12-06",
+  "slug": "d9cab335d6ec486a",
+  "created_at": "2026-12-06T19:55:52.075928+05:30"
+}

@@ -26,7 +26,8 @@
   "topic": "हैं",
   "date": "2026-12-03",
   "slug": "599f9daa94e15632",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/599f9daa94e15632.svg",
     "alt": "Trend Khabar 24 - राजनीति",
     "source": "",
@@ -34,6 +35,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

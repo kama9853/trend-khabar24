@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "8874437e4c26ed94",
   "created_at": "2026-12-04T12:23:51.780699+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/8874437e4c26ed94.jpg",
     "alt": "Reference image: Andy Burnham on 13 August 2024 (cropped 2).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Andy_Burnham_on_13_August_2024_(cropped_2).jpg",
@@ -46,6 +47,5 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

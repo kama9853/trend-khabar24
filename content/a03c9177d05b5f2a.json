@@ -67,7 +67,8 @@
   "date": "2026-12-04",
   "slug": "a03c9177d05b5f2a",
   "created_at": "2026-12-04T19:53:49.786637+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/a03c9177d05b5f2a.jpg",
     "alt": "Reference image: Shinzō Abe with King Felipe VI & Queen Letizia of Spain at the Guest House Akasaka Palace in 2017 (3).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_with_King_Felipe_VI_%26_Queen_Letizia_of_Spain_at_the_Guest_House_Akasaka_Palace_in_2017_(3).jpg",
@@ -79,6 +80,5 @@
     "search_query": "King Felipe VI of Spain",
     "file_title": "File:Shinzō Abe with King Felipe VI & Queen Letizia of Spain at the Guest House Akasaka Palace in 2017 (3).jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

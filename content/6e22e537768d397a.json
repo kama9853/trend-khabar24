@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "6e22e537768d397a",
   "created_at": "2026-12-04T23:12:49.594188+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/6e22e537768d397a.png",
     "alt": "Reference image: American High logo.png",
     "source": "https://commons.wikimedia.org/wiki/File:American_High_logo.png",
@@ -69,6 +70,5 @@
     "search_query": "American high",
     "file_title": "File:American High logo.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

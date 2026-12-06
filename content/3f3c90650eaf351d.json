@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "3f3c90650eaf351d",
   "created_at": "2026-12-04T12:22:15.358894+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/3f3c90650eaf351d.svg",
     "alt": "Trend Khabar 24 - Technology",
     "source": "",
@@ -60,6 +61,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

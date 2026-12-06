@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "0682fe4cc087706e",
   "created_at": "2026-12-04T20:11:08.466572+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/0682fe4cc087706e.svg",
     "alt": "Trend Khabar 24 - الرياضة",
     "source": "",
@@ -45,6 +46,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

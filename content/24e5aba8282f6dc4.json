@@ -32,7 +32,8 @@
   "date": "2026-12-04",
   "slug": "24e5aba8282f6dc4",
   "created_at": "2026-12-04T12:14:59.356228+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/24e5aba8282f6dc4.jpg",
     "alt": "Reference image: Francesco Foschi (1710-1780) - Snowy Landscape - B.M.355 - Bowes Museum.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Francesco_Foschi_(1710-1780)_-_Snowy_Landscape_-_B.M.355_-_Bowes_Museum.jpg",
@@ -44,6 +45,5 @@
     "search_query": "snowy landscape",
     "file_title": "File:Francesco Foschi (1710-1780) - Snowy Landscape - B.M.355 - Bowes Museum.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

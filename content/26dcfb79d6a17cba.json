@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "26dcfb79d6a17cba",
   "created_at": "2026-12-04T23:17:14.267736+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/26dcfb79d6a17cba.jpg",
     "alt": "Reference image: Mitsuo Tsukahara.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Mitsuo_Tsukahara.jpg",
@@ -54,6 +55,5 @@
     "search_query": "Mitsuo Tsukahara",
     "file_title": "File:Mitsuo Tsukahara.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

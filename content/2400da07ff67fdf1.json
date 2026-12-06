@@ -68,7 +68,8 @@
   "date": "2026-12-04",
   "slug": "2400da07ff67fdf1",
   "created_at": "2026-12-04T20:08:07.671248+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/2400da07ff67fdf1.jpg",
     "alt": "Reference image: Flag of Tunisian regency.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisian_regency.jpg",
@@ -80,6 +81,5 @@
     "search_query": "Tunisian flag",
     "file_title": "File:Flag of Tunisian regency.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

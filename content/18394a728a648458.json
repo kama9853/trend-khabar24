@@ -26,7 +26,8 @@
   "topic": "ఇల్లు ఇల్లాలు పిల్లలు",
   "date": "2026-12-02",
   "slug": "18394a728a648458",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/18394a728a648458.svg",
     "alt": "Trend Khabar 24 - मनोरंजन",
     "source": "",
@@ -34,6 +35,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

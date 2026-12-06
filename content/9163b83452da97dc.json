@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "9163b83452da97dc",
   "created_at": "2026-12-04T19:33:12.808903+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/9163b83452da97dc.jpg",
     "alt": "Reference image: Philippine-stock-market-board.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Philippine-stock-market-board.jpg",
@@ -49,6 +50,5 @@
     "search_query": "stock market",
     "file_title": "File:Philippine-stock-market-board.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

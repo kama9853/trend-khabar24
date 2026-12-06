@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "bcaf0397f633e26c",
   "created_at": "2026-12-04T17:20:26.535137+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/bcaf0397f633e26c.png",
     "alt": "Reference image: Meigs field USGS 2002 (Cropped, Soldier Field).png",
     "source": "https://commons.wikimedia.org/wiki/File:Meigs_field_USGS_2002_(Cropped,_Soldier_Field).png",
@@ -59,6 +60,5 @@
     "search_query": "Soldier Field",
     "file_title": "File:Meigs field USGS 2002 (Cropped, Soldier Field).png",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

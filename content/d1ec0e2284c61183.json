@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "d1ec0e2284c61183",
   "created_at": "2026-12-04T17:21:22.757893+05:30",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/d1ec0e2284c61183.jpg",
     "alt": "Reference image: Saeimas priekšsēdētāja Ināra Mūrniece tiekas ar Dānijas kroņprinci un kroņprincesi (32330476388).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Saeimas_priek%C5%A1s%C4%93d%C4%93t%C4%81ja_In%C4%81ra_M%C5%ABrniece_tiekas_ar_D%C4%81nijas_kro%C5%86princi_un_kro%C5%86princesi_(32330476388).jpg",
@@ -49,6 +50,5 @@
     "search_query": "maría de dinamarca",
     "file_title": "File:Saeimas priekšsēdētāja Ināra Mūrniece tiekas ar Dānijas kroņprinci un kroņprincesi (32330476388).jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

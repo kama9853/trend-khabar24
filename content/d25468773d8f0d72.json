@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "d25468773d8f0d72",
   "created_at": "2026-12-04T12:27:50.077513+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/d25468773d8f0d72.svg",
     "alt": "Trend Khabar 24 - Deportes",
     "source": "",
@@ -46,5 +47,5 @@
     "license_url": "",
     "fallback": true
   },
-  "image_retry_at": 1796367702.8340354
+  "image_retry_after": 1796653853
 }

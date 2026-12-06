@@ -53,7 +53,8 @@
   "date": "2026-12-04",
   "slug": "55907ff6568574e8",
   "created_at": "2026-12-04T19:56:55.252166+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/55907ff6568574e8.png",
     "alt": "Reference image: Financial Charts of NGU 2016 3.png",
     "source": "https://commons.wikimedia.org/wiki/File:Financial_Charts_of_NGU_2016_3.png",
@@ -65,6 +66,5 @@
     "search_query": "financial charts",
     "file_title": "File:Financial Charts of NGU 2016 3.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

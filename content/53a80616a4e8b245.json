@@ -62,7 +62,8 @@
   "date": "2026-12-04",
   "slug": "53a80616a4e8b245",
   "created_at": "2026-12-04T19:47:51.138558+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/53a80616a4e8b245.png",
     "alt": "Reference image: Wheeler Winston Dixon and Robert Downey Sr. in 2016.png",
     "source": "https://commons.wikimedia.org/wiki/File:Wheeler_Winston_Dixon_and_Robert_Downey_Sr._in_2016.png",
@@ -74,6 +75,5 @@
     "search_query": "Robert Downey",
     "file_title": "File:Wheeler Winston Dixon and Robert Downey Sr. in 2016.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

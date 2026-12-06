@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "559e8c9f00ba4613",
   "created_at": "2026-12-04T17:23:47.359248+05:30",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/559e8c9f00ba4613.png",
     "alt": "Reference image: South Africa Election 1974.png",
     "source": "https://commons.wikimedia.org/wiki/File:South_Africa_Election_1974.png",
@@ -49,6 +50,5 @@
     "search_query": "South Africa",
     "file_title": "File:South Africa Election 1974.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

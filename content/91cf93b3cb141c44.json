@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "91cf93b3cb141c44",
   "created_at": "2026-12-04T12:16:34.981797+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/91cf93b3cb141c44.jpg",
     "alt": "Reference image: CommonwealthPrimeMinisters1944.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:CommonwealthPrimeMinisters1944.jpg",
@@ -56,6 +57,5 @@
     "license_url": "",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

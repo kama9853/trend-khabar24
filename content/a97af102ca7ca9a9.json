@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "a97af102ca7ca9a9",
   "created_at": "2026-12-04T20:08:16.336937+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/a97af102ca7ca9a9.png",
     "alt": "Reference image: Real Zaragoza emblem 1932.png",
     "source": "https://commons.wikimedia.org/wiki/File:Real_Zaragoza_emblem_1932.png",
@@ -59,6 +60,5 @@
     "search_query": "Real Zaragoza",
     "file_title": "File:Real Zaragoza emblem 1932.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

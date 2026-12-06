@@ -31,7 +31,8 @@
   "topic": "ભારતીય રાષ્ટ્રીય ક્રિકેટ ટીમ",
   "date": "2026-12-03",
   "slug": "209ac765d0fdf5eb",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/209ac765d0fdf5eb.svg",
     "alt": "Trend Khabar 24 - खेल",
     "source": "",
@@ -39,6 +40,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

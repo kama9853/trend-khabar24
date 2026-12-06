@@ -72,7 +72,8 @@
   "date": "2026-12-04",
   "slug": "b4592912fa08779b",
   "created_at": "2026-12-04T19:46:44.359712+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/b4592912fa08779b.jpg",
     "alt": "Reference image: Akira AIZAWA 220507a11.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Akira_AIZAWA_220507a11.jpg",
@@ -84,6 +85,5 @@
     "search_query": "Akira Aizawa",
     "file_title": "File:Akira AIZAWA 220507a11.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

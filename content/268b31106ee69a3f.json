@@ -1,0 +1,50 @@
+{
+  "title": "OpenAI y Anthropic identifican debilidades en sistemas de cifrado actuales",
+  "description": "OpenAI y Anthropic han publicado un comunicado conjunto sobre vulnerabilidades matemáticas en protocolos de cifrado, aunque descartan una amenaza inmediata.",
+  "category": "Tecnología",
+  "image_query": "OpenAI Anthropic logo technology security data encryption",
+  "paragraphs": [
+    "OpenAI y Anthropic han emitido un comunicado conjunto en el que informan sobre el hallazgo de debilidades matemáticas en algunos de los sistemas criptográficos que actualmente protegen las comunicaciones en Internet. Según reportan medios como 20 Minutos y LaSexta, estas vulnerabilidades fueron detectadas durante el desarrollo de sus modelos de inteligencia artificial.",
+    "A pesar de la preocupación generada en sectores como el de las criptomonedas, las compañías han aclarado que, si bien existen fallos, no se enfrenta una amenaza inmediata para la seguridad digital. Este hallazgo coincide con las recomendaciones de la Agencia de Seguridad Nacional (NSA) de Estados Unidos, que ha instado a una transición hacia la criptografía post-cuántica para salvaguardar los sistemas de seguridad nacional."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "OpenAI - Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "title": "National Security Agency (NSA) (.gov) - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "title": "TradingView - OpenAI y Anthropic dicen que la criptografía tiene debilidades, pero no enfrenta una amenaza inmediata - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xa1FLYlhBcDVOTGJwSjJBRTJ2NFVueXJNamR5R3M2cGVDTnBWUHhQZ1liaUlfWm9rTFVfUWVraWdlM205XzNyUHdWX0VIbi14RnlmUjdEV1E0UjRULTVmRjJURmp6RFRPMTY4WEtNOA?oc=5"
+    },
+    {
+      "title": "20 Minutos - Investigaciones de OpenAI y Anthropic hallan debilidades matemáticas en algunos de los sistemas criptográficos que protegen internet - 20 Minutos",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM1FyTVJOckdQYzdVUHBqR2I3bEhLWVk0V3JzQlhlSTZDX1YtYnRCdDVKUnJPYUtHc2tTMFEyMmZ4b2ZwdGVpRmFEN0ROVy1EaWc4TFRldGFwekFIYkU3Wlh1REp0Z0Y4dFk5TEl6SGotNEFObjJELTUwRV9NZkpZUFVXeFZKQU9nNkNGdFFreFdwZHA3WUZRSmdtaFJqbDFrUkRPVE5GNmhkYXhHQTZGRThrY2FRN2pIVWNLMVEtMkxQVHhNT0pBaHQ5TlBqMF9WYjQxNnVISGNGYTFTVjdpVzQ5alFtczVLWUw3RGdQWDVxNFRtY04xeUVlbTFzbTV2MzdCZjlB?oc=5"
+    },
+    {
+      "title": "LaSexta - OpenAI y Anthropic detectan vulnerabilidades matemáticas en los sistemas que protegen Internet - LaSexta",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOWjBUeHBoODVoNExCMER6QUs2dldaZ2FwUnppc0Z6Y2NZRWItYXBFQTZSMmZpOEY0R1VnMGRYTW1SMXcxZG5TMjJnajVzbEd5M0JHUDh6eWozWjNva0hseUlhZFNiTEF5eVVHdkJfUXVVSDNtRzBlWE9uYzYwaGk1M05VbGRKNTJ6amJURkZTd1lfZUR4QzhUUnZJcjNhNUM4a0ltM0pFbExuYUpzSzRsNXR0b1dSMTQwdkNBcWdBQkw4cnpId0JPSEZZTWkzSzZWN0h2SE9UMGFxaERyNlhxdjZmUW4ydDQ1MkdXR2k4ZE1QVHVxcTBPUmtGMW95VzNwbC1kUVhnTWRuMXlOMHo4VjVKMmVSSklCbEt1MTBYdk5lS0gtU0VsZGtmbXVWV1VQX1JWN3J5b09CVkF4MUw5dHFzQjRmS0NxaUHSAcoCQVVfeXFMT0haR1RWZlkxT0NfeFI0UjhweU1JZzdaTE93NEZoMmEycEd4cWx5M1cxZ19wSnA3WVlPSC1ZLURER2VYN0g2aUdSRkpRUk1hZjg1VHE3TTlLWFlERlVFMnZNYWtyTlBVd0g2ZW9LdUNhZHZqTmk4VEhRMU9HRkZ6U000TllVTmZoVVhQYjdHeWpzNmVScWhkZ1dncGg0eER2VW9HcVJuVzY1ams5VW8ya0Yzd3lXOVROSGtHdzlzZi1uenlKZWJhd2Q2QTVxN1ZFSUNOQm1XWjZEVUxHUTVYd0g1WEx1TlRMdkZnYTNOQUJZLWNWd040aERWRXFLSk1zdXZyejhKc2FVWGNReWxuU3RvZlUtM3pVZG84VXdScWlMVUpMZ0FBNlZsTDlwUjlZQnJ3Q25ITWw1R2VtV1NyRXlNQ05VWG8zRWxn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "openai",
+  "date": "2026-12-06",
+  "slug": "268b31106ee69a3f",
+  "created_at": "2026-12-06T19:46:48.051877+05:30"
+}

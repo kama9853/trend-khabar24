@@ -1,0 +1,40 @@
+{
+  "title": "Climat : 2026 confirmée comme l'année la plus chaude jamais enregistrée en France",
+  "description": "L'année 2026 s'impose comme la plus chaude en France depuis 1900, selon les bilans climatiques officiels, marquant une tendance au réchauffement durable.",
+  "category": "Environnement",
+  "image_query": "climate change France temperature record, weather data visualization, global warming impact",
+  "paragraphs": [
+    "L'année 2026 restera dans les annales comme la plus chaude jamais enregistrée en France depuis le début des relevés en 1900. Selon Météo-France et des rapports relayés par La Nouvelle République, les conditions météorologiques observées tout au long de l'année confirment une tendance au réchauffement climatique marqué, malgré des épisodes pluvieux localisés comme ceux observés en novembre dans la Vienne.",
+    "BFM souligne que ces records de températures, accompagnés d'incendies de forêt, illustrent une évolution climatique préoccupante. Les experts notent que si 2026 est aujourd'hui considérée comme une année de chaleur extrême, les projections climatiques suggèrent que ces niveaux de température pourraient être perçus comme relativement modérés d'ici la fin du siècle, en 2100."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "METEO France - Bilan climatique de l’année 2026, année la plus chaude jamais enregistrée en France",
+      "url": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
+    },
+    {
+      "title": "lanouvellerepublique.fr - Malgré les pluies de novembre dans la Vienne, le compte n’y est pas pour 2026, année la plus chaude depuis 1900",
+      "url": "https://www.lanouvellerepublique.fr/vienne/commune/benassay/malgre-les-pluies-de-novembre-dans-la-vienne-le-compte-n-y-est-pas-pour-2026-annee-la-plus-chaude-depuis-1900-1796565349"
+    },
+    {
+      "title": "BFM - L’année 2026 \"préfigure l’avenir\" pourtant elle sera jugée \"un peu fraîche\" en 2100: les chiffres affolants du climat en France, entre hectares brûlés et records de températures",
+      "url": "https://www.bfmtv.com/environnement/climat/l-annee-2026-prefigure-l-avenir-pourtant-elle-sera-jugee-un-peu-fraiche-en-2100-les-chiffres-affolants-du-climat-en-france-entre-hectares-brules-et-records-de-temperatures_AN-202612060048.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "température",
+  "date": "2026-12-06",
+  "slug": "90b7f9bc8d352e93",
+  "created_at": "2026-12-06T19:46:38.848215+05:30"
+}

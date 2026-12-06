@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "b713903267d370cb",
   "created_at": "2026-12-04T23:13:06.851085+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/b713903267d370cb.jpg",
     "alt": "Reference image: Denis Alibec - Petrolul Ploiesti vs Farul Constanta, 16 September 2022.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Denis_Alibec_-_Petrolul_Ploiesti_vs_Farul_Constanta,_16_September_2022.jpg",
@@ -54,6 +55,5 @@
     "search_query": "Farul Constanta",
     "file_title": "File:Denis Alibec - Petrolul Ploiesti vs Farul Constanta, 16 September 2022.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

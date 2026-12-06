@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "72eb7944d31f447a",
   "created_at": "2026-12-04T23:14:53.689392+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/72eb7944d31f447a.jpg",
     "alt": "Reference image: Mary Rose Tudor (CatherineAragon?) by Michel Sittow.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Mary_Rose_Tudor_(CatherineAragon%3F)_by_Michel_Sittow.jpg",
@@ -64,6 +65,5 @@
     "search_query": "Michel Mary",
     "file_title": "File:Mary Rose Tudor (CatherineAragon?) by Michel Sittow.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

@@ -31,7 +31,7 @@
   "topic": "bayern",
   "date": "2026-12-02",
   "slug": "52b07f18c831ba4b",
-  "image": {
+  "quarantined_image": {
     "path": "images/52b07f18c831ba4b.jpg",
     "alt": "विषय से संबंधित संदर्भ चित्र",
     "source": "https://commons.wikimedia.org/wiki/File:Regensburg,_D.-Martin-Luther-Stra%C3%9Fe_17,_2017-06_CN-02.jpg",
@@ -39,5 +39,6 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fallback": false
-  }
+  },
+  "image_retry_after": 1796653865
 }

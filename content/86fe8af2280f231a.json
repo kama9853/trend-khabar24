@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "86fe8af2280f231a",
   "created_at": "2026-12-04T12:26:10.658059+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/86fe8af2280f231a.svg",
     "alt": "Trend Khabar 24 - Infraestructuras",
     "source": "",
@@ -55,6 +56,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

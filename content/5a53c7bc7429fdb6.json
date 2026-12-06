@@ -1,0 +1,35 @@
+{
+  "title": "Toronto Blue Jays Navigate Offseason Moves Amidst Looming MLB Lockout",
+  "description": "The Toronto Blue Jays have secured several player contracts, including Jazz Chisholm Jr., as the organization prepares for a potential MLB lockout.",
+  "category": "Sports",
+  "image_query": "Toronto Blue Jays baseball stadium, Rogers Centre, MLB baseball game",
+  "paragraphs": [
+    "The Toronto Blue Jays have been active in the free agent market, finalizing multiple player contracts ahead of a potential MLB lockout. Among the notable additions is Jazz Chisholm Jr., who has agreed to a one-year deal with a player option for 2028, according to MLB.com. Additionally, reports from CBC indicate the team has secured three other contracts as the league faces uncertainty regarding labor negotiations.",
+    "While the team continues to address roster needs, analysts are evaluating the club's pre-lockout performance and long-term strategy. As the organization prepares for the 2027 season, discussions remain focused on how these acquisitions will impact the team's competitive standing and salary structure under the current league environment."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CBC - Blue Jays add 3 more contracts as lockout looms over MLB",
+      "url": "https://www.cbc.ca/sports/baseball/mlb/blue-jays-free-agent-signings-9.7442251"
+    },
+    {
+      "title": "MLB.com - Jazz, Blue Jays agree to one-year deal with player option for '28",
+      "url": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "toronto blue jays",
+  "date": "2026-12-06",
+  "slug": "5a53c7bc7429fdb6",
+  "created_at": "2026-12-06T20:00:07.873014+05:30"
+}

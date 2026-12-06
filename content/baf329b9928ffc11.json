@@ -48,7 +48,8 @@
   "date": "2026-12-04",
   "slug": "baf329b9928ffc11",
   "created_at": "2026-12-04T20:08:29.331838+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/baf329b9928ffc11.jpg",
     "alt": "Reference image: Celina Leão recebe viaturas para reforçar o combate ao feminicídio (52748772957).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Celina_Le%C3%A3o_recebe_viaturas_para_refor%C3%A7ar_o_combate_ao_feminic%C3%ADdio_(52748772957).jpg",
@@ -60,6 +61,5 @@
     "search_query": "Celina Leão",
     "file_title": "File:Celina Leão recebe viaturas para reforçar o combate ao feminicídio (52748772957).jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

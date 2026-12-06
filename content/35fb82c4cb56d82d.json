@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "35fb82c4cb56d82d",
   "created_at": "2026-12-04T17:13:12.203125+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/35fb82c4cb56d82d.png",
     "alt": "Reference image: Bad Bunny Medellin.png",
     "source": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_Medellin.png",
@@ -49,6 +50,5 @@
     "search_query": "Bad Bunny",
     "file_title": "File:Bad Bunny Medellin.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

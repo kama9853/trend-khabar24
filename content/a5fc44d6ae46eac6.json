@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "a5fc44d6ae46eac6",
   "created_at": "2026-12-04T23:16:29.593390+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/a5fc44d6ae46eac6.png",
     "alt": "Reference image: Roman Kemp 2019.png",
     "source": "https://commons.wikimedia.org/wiki/File:Roman_Kemp_2019.png",
@@ -54,6 +55,5 @@
     "search_query": "Roman Kemp",
     "file_title": "File:Roman Kemp 2019.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

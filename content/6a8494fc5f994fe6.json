@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "6a8494fc5f994fe6",
   "created_at": "2026-12-04T17:13:56.923669+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/6a8494fc5f994fe6.svg",
     "alt": "Trend Khabar 24 - Transports",
     "source": "",
@@ -45,6 +46,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

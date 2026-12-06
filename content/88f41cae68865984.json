@@ -56,7 +56,8 @@
   "topic": "drdo chief jagannath nayak",
   "date": "2026-12-02",
   "slug": "88f41cae68865984",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/88f41cae68865984.svg",
     "alt": "Trend Khabar 24 - राष्ट्रीय",
     "source": "",
@@ -64,6 +65,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

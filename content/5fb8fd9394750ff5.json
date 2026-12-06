@@ -46,7 +46,7 @@
   "date": "2026-12-04",
   "slug": "5fb8fd9394750ff5",
   "created_at": "2026-12-04T09:53:18.261196+05:30",
-  "image": {
+  "quarantined_image": {
     "path": "images/5fb8fd9394750ff5.jpg",
     "alt": "विषय से संबंधित संदर्भ चित्र: Washington Wizards vs Heat 2014.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Washington_Wizards_vs_Heat_2014.jpg",
@@ -55,5 +55,6 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "fallback": false,
     "modified": false
-  }
+  },
+  "image_retry_after": 1796653871
 }

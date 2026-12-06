@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "21200053f400db24",
   "created_at": "2026-12-04T19:49:03.532856+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/21200053f400db24.jpg",
     "alt": "Reference image: Perth Lynx coaches 8 December 2022.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Perth_Lynx_coaches_8_December_2022.jpg",
@@ -54,6 +55,5 @@
     "search_query": "Perth Lynx",
     "file_title": "File:Perth Lynx coaches 8 December 2022.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

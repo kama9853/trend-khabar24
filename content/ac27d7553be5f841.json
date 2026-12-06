@@ -62,7 +62,8 @@
   "date": "2026-12-04",
   "slug": "ac27d7553be5f841",
   "created_at": "2026-12-04T17:19:35.258490+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/ac27d7553be5f841.jpg",
     "alt": "Reference image: Medical students LASUTH, Nigeria.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Medical_students_LASUTH,_Nigeria.jpg",
@@ -74,6 +75,5 @@
     "search_query": "medical students",
     "file_title": "File:Medical students LASUTH, Nigeria.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

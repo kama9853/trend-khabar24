@@ -36,7 +36,8 @@
   "topic": "heg share price",
   "date": "2026-12-02",
   "slug": "cd9677c4741b7691",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/cd9677c4741b7691.svg",
     "alt": "Trend Khabar 24 - Business",
     "source": "",
@@ -44,6 +45,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "267b5908df35a12b",
   "created_at": "2026-12-04T19:51:39.157195+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/267b5908df35a12b.svg",
     "alt": "Trend Khabar 24 - أخبار ملكية",
     "source": "",
@@ -60,6 +61,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

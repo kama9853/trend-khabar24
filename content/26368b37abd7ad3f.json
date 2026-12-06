@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "26368b37abd7ad3f",
   "created_at": "2026-12-04T23:13:33.245895+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/26368b37abd7ad3f.jpg",
     "alt": "Reference image: 20210526—Paul Walter Hauser, interview for \"Cruella\", LosCriticologos (05m21s).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:20210526%E2%80%94Paul_Walter_Hauser,_interview_for_%22Cruella%22,_LosCriticologos_(05m21s).jpg",
@@ -49,6 +50,5 @@
     "search_query": "Paul Walter Hauser",
     "file_title": "File:20210526—Paul Walter Hauser, interview for \"Cruella\", LosCriticologos (05m21s).jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

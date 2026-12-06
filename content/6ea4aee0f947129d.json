@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "6ea4aee0f947129d",
   "created_at": "2026-12-04T12:27:19.372749+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/6ea4aee0f947129d.jpg",
     "alt": "Reference image: Money Laundering Cycle.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Money_Laundering_Cycle.jpg",
@@ -46,6 +47,5 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

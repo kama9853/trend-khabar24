@@ -62,7 +62,8 @@
   "date": "2026-12-04",
   "slug": "29b1c752c3373719",
   "created_at": "2026-12-04T12:26:00.389340+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/29b1c752c3373719.jpg",
     "alt": "Reference image: Profanation du cimetière juif de Westhoffen 4 décembre 2019.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Profanation_du_cimeti%C3%A8re_juif_de_Westhoffen_4_d%C3%A9cembre_2019.jpg",
@@ -71,6 +72,5 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

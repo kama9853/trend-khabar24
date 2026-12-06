@@ -1,0 +1,45 @@
+{
+  "title": "Tensions internationales et situation économique : le point sur l'Iran",
+  "description": "L'Iran fait face à une pression économique accrue selon la CIA, tandis que des discussions sécuritaires avec les pays du Golfe sont évoquées par Téhéran.",
+  "category": "International",
+  "image_query": "Iran flag, Tehran city, oil industry, Middle East geopolitics",
+  "paragraphs": [
+    "Selon des informations rapportées par CBS News et BFM, le patron de la CIA a estimé que l'Iran pourrait ne plus disposer de revenus pétroliers exportables d'ici la fin de l'année, en raison du renforcement du blocus américain. Cette perspective d'asphyxie économique s'inscrit dans un contexte de tensions persistantes dans la région.",
+    "Parallèlement, sur le plan diplomatique, le ministre iranien des Affaires étrangères, Abbas Araghchi, a affirmé que des discussions avaient été entamées avec les pays du Golfe afin d'établir un nouvel accord de sécurité, comme le rapporte i24NEWS. Ces développements interviennent alors que le climat reste instable, marqué par des accusations croisées concernant des incidents militaires et des menaces persistantes sur le système politique iranien."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Ynetnews - CIA chief says Iran will run out of oil to export by year's end as US blockade tightens grip",
+      "url": "https://www.ynetnews.com/article/rkutekge7l"
+    },
+    {
+      "title": "CBS News - Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    },
+    {
+      "title": "i24NEWS - Iran : Abbas Araghchi affirme que des discussions ont débuté avec les pays du Golfe sur un nouvel accord de sécurité - i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQWTJEYmlCcTEwRDhYQW9CWnN0Ukp5RXltNTlTRV9JTGpoR1dtRE1sMllzRW8yeU1sdGRsY055ZU41WnM1MlFyQ3IxSFhnc3hTenJzVEVoVXQtRC1kYWpqMl9JT3FjM18tUm0yS3FUaUh1UFFleWE5N201bDZCOUhwUlNudjIzVlNkcHc3cmNMN3NhWGtLcXBXNm9peFdaVWZqUVJrTTlIVjVFS0NPMy04eUxLZkJOTjNPQ1A1UGgybFV1Qzh4Qno5cUFKUnphNzgwOUtmUHM2VlFwTVFSTmFCREF4cmo0aElwRGNiaGtrelZFbjZSTEpMbTk0LUo4UXNxQkhlM1B5Zkk?oc=5"
+    },
+    {
+      "title": "BFM - \"Ils n'auront plus aucun revenu pétrolier fin décembre\": comme Donald Trump, le patron de la CIA parie sur l'asphyxie économique de l'Iran - BFM",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOM2YyZGlJVGlBeGJ2VERSN24zNFVSeUowX1B5em93MWtGWEJXTWdERHpDZXVPUjV2QlpfMG5LM05OaDBNN3ZERHo0d2lVR0RNZHhjczlpemhUcW9INjJSM19iWmxBWmxNRmZTSk1qM2IyeFVKTTdDcXVlRDBSNmliOU4tZWJtR3NoQWUwYWZsVWc1WVdpYzFyWElWYTFReVBsbVBZQnk2S1dMbTlxQ0JrMUVVcTl6LTdVc1J6QTNZVGFrT1pibFNIakJOWU5pQ1h1RG12WFdKd2VEeFNGeUVoR0dyZ3lMd3FDMzdZMFlmZVNHOEw5UkpqVXF3YndCczVxcWkzWlh0dHB1OVFLRkFCX1Fabng2REFWYjdid0o1djcwd0k0TldBZEpTUFZlTVU?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iran",
+  "date": "2026-12-06",
+  "slug": "015ad6f36224770a",
+  "created_at": "2026-12-06T19:50:38.241386+05:30"
+}

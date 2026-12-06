@@ -31,7 +31,8 @@
   "topic": "రాశి",
   "date": "2026-12-03",
   "slug": "4b59cef4b17337fd",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/4b59cef4b17337fd.svg",
     "alt": "Trend Khabar 24 - ज्योतिष",
     "source": "",
@@ -39,6 +40,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

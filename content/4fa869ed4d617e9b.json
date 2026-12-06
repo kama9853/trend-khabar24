@@ -26,7 +26,8 @@
   "topic": "దుల్కర్ సల్మాన్",
   "date": "2026-12-03",
   "slug": "4fa869ed4d617e9b",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/4fa869ed4d617e9b.svg",
     "alt": "Trend Khabar 24 - मनोरंजन",
     "source": "",
@@ -35,5 +36,5 @@
     "license_url": "",
     "fallback": true
   },
-  "image_retry_at": 1796385710.424993
+  "image_retry_after": 1796653858
 }

@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "91097601cd11b797",
   "created_at": "2026-12-04T17:21:59.716554+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/91097601cd11b797.jpg",
     "alt": "Reference image: Endrick seleção vs inglaterra.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Endrick_sele%C3%A7%C3%A3o_vs_inglaterra.jpg",
@@ -61,6 +62,5 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

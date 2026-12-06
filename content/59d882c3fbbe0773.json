@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "59d882c3fbbe0773",
   "created_at": "2026-12-04T12:18:15.389404+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/59d882c3fbbe0773.jpg",
     "alt": "Reference image: صورة واتساب بتاريخ 1445-07-12 في 18.39.48 bd38a329.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8_%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_1445-07-12_%D9%81%D9%8A_18.39.48_bd38a329.jpg",
@@ -66,6 +67,5 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "45846a4f8a38c9ad",
   "created_at": "2026-12-04T12:24:18.137142+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/45846a4f8a38c9ad.svg",
     "alt": "Trend Khabar 24 - Unterhaltung",
     "source": "",
@@ -65,6 +66,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

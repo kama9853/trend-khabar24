@@ -31,7 +31,8 @@
   "topic": "गोचर",
   "date": "2026-12-03",
   "slug": "427f9d6e8f72a712",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/427f9d6e8f72a712.svg",
     "alt": "Trend Khabar 24 - ज्योतिष",
     "source": "",
@@ -39,6 +40,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

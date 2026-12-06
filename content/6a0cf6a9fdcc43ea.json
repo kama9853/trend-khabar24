@@ -1,0 +1,50 @@
+{
+  "title": "東九州自動車道で10台が絡む多重事故が発生、一時通行止めに",
+  "description": "鹿児島県の東九州自動車道で、大型トラックなど10台が絡む追突事故が発生しました。この影響で末吉財部インターチェンジを含む区間で一時通行止めとなりました。",
+  "category": "社会",
+  "image_query": "Higashikyushu Expressway, traffic accident, police car, road closure",
+  "paragraphs": [
+    "鹿児島県内の東九州自動車道において、大型トラックを含む車両10台が絡む追突事故が発生しました。TBS NEWS DIGやTVerなどの報道によると、この事故により乗用車の運転手2人が病院へ搬送されました。",
+    "事故の影響で、末吉財部インターチェンジから国分インターチェンジ（または曽於弥五郎インターチェンジ）にかけての上下線で一時通行止めとなりましたが、南日本新聞やdメニューニュースによると、現在は通行止めが解除されています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 東九州道 末吉財部―国分ＩＣの上下線通行止め（南日本新聞）",
+      "url": "https://news.yahoo.co.jp/articles/343b9964c4d098e1219b955953903166e4387c14"
+    },
+    {
+      "title": "TVer - 東九州道で10台絡む追突事故 大型トラックなど衝突2人搬送 一部区間が約5時間通行止め",
+      "url": "https://tver.jp/episodes/ep5boh5kxg"
+    },
+    {
+      "title": "TBS NEWS DIG - 東九州自動車道で10台絡む事故 乗用車の運転手2人が救急搬送 末吉財部―曽於弥五郎の上下線で一時通行止め 鹿児島",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3135050"
+    },
+    {
+      "title": "南日本新聞 - 東九州道 末吉財部―国分ＩＣの上下線通行止め - 南日本新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00dmlXN0VTSXlaUDJvcU5fa1Zjd0RHUDZ1d3ZfbFlNbWg0VGdCbTIya0VVVENFWEQzWGhWQkRfX2x5bi1RUjBpejRCNkZ2YlZCN1p3NU1kMA?oc=5"
+    },
+    {
+      "title": "ｄメニューニュース - 東九州道 末吉財部―国分ＩＣの通行止め解除 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMWdpendCYTRsSU9FOWtUQkZqV3FTdFNWVUo3R3VfQTFwc1ZKMDhUZUtmdDNUSlM0M3oteXVIUElhX2lWaHBRQ24zY05Fa2tuU1ZiSEJmWnJSUF9Zem9kR3c2NjJQUHg0Q0xTNXRIMmc3UmhyQTBMSkJ2Wl9yb0x0X3ZVSmtDaWdHX3YtalE4YnrSAZYBQVVfeXFMTjdub1pZYk91LUV6blBXQldRblJ3ekdQRjN0Y25JRnB1ZWtXZHdsYXIxTWNiOThrVWlzQTN3d1lDeHV2MW42ZVdqR3JuMmJYWlBuQ1VsaU1mVzAtNThzQ0FDRlctWDd4RmRkUTA2WjNtZG1YLXJjdmdsdDVVQXAxVW9jZUxEV0hlbVBLcUxxT2JUYVZpeE93?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "末吉財部インターチェンジ",
+  "date": "2026-12-06",
+  "slug": "6a0cf6a9fdcc43ea",
+  "created_at": "2026-12-06T19:49:12.693980+05:30"
+}

@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "289807cd1e6ba327",
   "created_at": "2026-12-04T17:29:25.065323+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/289807cd1e6ba327.jpg",
     "alt": "Reference image: Gold nugget (placer gold) 1 (17001285916).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(placer_gold)_1_(17001285916).jpg",
@@ -66,6 +67,5 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "010590a16ea70b80",
   "created_at": "2026-12-04T23:17:05.739104+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/010590a16ea70b80.svg",
     "alt": "Trend Khabar 24 - Rugby",
     "source": "",
@@ -60,6 +61,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

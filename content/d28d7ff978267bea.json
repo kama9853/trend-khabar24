@@ -42,7 +42,8 @@
   "date": "2026-12-04",
   "slug": "d28d7ff978267bea",
   "created_at": "2026-12-04T17:20:55.360969+05:30",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/d28d7ff978267bea.jpg",
     "alt": "Reference image: RIAN archive 500897 Control panel of the first Russian nuclear reactor.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_500897_Control_panel_of_the_first_Russian_nuclear_reactor.jpg",
@@ -54,6 +55,5 @@
     "search_query": "Russian nuclear",
     "file_title": "File:RIAN archive 500897 Control panel of the first Russian nuclear reactor.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

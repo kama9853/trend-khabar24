@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "334f8e3395ad16c8",
   "created_at": "2026-12-04T17:22:35.248783+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/334f8e3395ad16c8.jpg",
     "alt": "Reference image: Affiche du journal Le Devoir, Rue Saint-Vincent, Montréal, QC, vers 1924.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Affiche_du_journal_Le_Devoir,_Rue_Saint-Vincent,_Montr%C3%A9al,_QC,_vers_1924.jpg",
@@ -46,6 +47,5 @@
     "license_url": "",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

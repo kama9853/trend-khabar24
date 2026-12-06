@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "07fd1d4ec118f9cd",
   "created_at": "2026-12-04T12:26:19.710348+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/07fd1d4ec118f9cd.svg",
     "alt": "Trend Khabar 24 - エンターテインメント",
     "source": "",
@@ -55,6 +56,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

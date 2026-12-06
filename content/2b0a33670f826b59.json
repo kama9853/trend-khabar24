@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "2b0a33670f826b59",
   "created_at": "2026-12-04T19:34:10.673989+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/2b0a33670f826b59.jpg",
     "alt": "Reference image: Met Office, Exeter - geograph.org.uk - 3215680.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Met_Office,_Exeter_-_geograph.org.uk_-_3215680.jpg",
@@ -69,6 +70,5 @@
     "search_query": "Met Office",
     "file_title": "File:Met Office, Exeter - geograph.org.uk - 3215680.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

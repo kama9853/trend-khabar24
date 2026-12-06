@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "b8077e5c7de1ae48",
   "created_at": "2026-12-04T20:07:57.448278+05:30",
-  "image": {
+  "image_retry_at": 1796423009.5738618,
+  "quarantined_image": {
     "path": "images/b8077e5c7de1ae48.jpg",
     "alt": "Reference image: Traditional Ethiopian Coffee Roasting.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Traditional_Ethiopian_Coffee_Roasting.jpg",
@@ -59,6 +60,5 @@
     "search_query": "coffee roasting",
     "file_title": "File:Traditional Ethiopian Coffee Roasting.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796423009.5738618
+  }
 }

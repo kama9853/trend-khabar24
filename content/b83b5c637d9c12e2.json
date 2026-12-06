@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "b83b5c637d9c12e2",
   "created_at": "2026-12-04T12:28:53.584980+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/b83b5c637d9c12e2.svg",
     "alt": "Trend Khabar 24 - Nachrichten",
     "source": "",
@@ -55,6 +56,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

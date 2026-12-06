@@ -61,7 +61,8 @@
   "date": "2026-12-04",
   "slug": "3960fc7b7780bd1d",
   "created_at": "2026-12-04T09:42:41.860168+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/3960fc7b7780bd1d.svg",
     "alt": "Trend Khabar 24 - 政治",
     "source": "",
@@ -69,6 +70,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

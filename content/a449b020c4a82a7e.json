@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "a449b020c4a82a7e",
   "created_at": "2026-12-04T17:15:23.251302+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/a449b020c4a82a7e.jpg",
     "alt": "Reference image: Avenida Casanova, Sabana Grande, Caracas - Turkey-Venezuela flags.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Avenida_Casanova,_Sabana_Grande,_Caracas_-_Turkey-Venezuela_flags.jpg",
@@ -62,5 +63,5 @@
     "fallback": false,
     "modified": false
   },
-  "image_retry_at": 1796385710.424993
+  "image_retry_after": 1796653862
 }

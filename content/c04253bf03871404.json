@@ -32,7 +32,8 @@
   "date": "2026-12-04",
   "slug": "c04253bf03871404",
   "created_at": "2026-12-04T12:26:37.878136+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/c04253bf03871404.svg",
     "alt": "Trend Khabar 24 - Business",
     "source": "",
@@ -40,6 +41,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

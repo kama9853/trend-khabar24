@@ -37,7 +37,8 @@
   "date": "2026-12-04",
   "slug": "33793cf8fd21688c",
   "created_at": "2026-12-04T23:14:08.377692+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/33793cf8fd21688c.jpg",
     "alt": "Reference image: Harsh Mayar at ccsa critics choice awards.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Harsh_Mayar_at_ccsa_critics_choice_awards.jpg",
@@ -49,6 +50,5 @@
     "search_query": "Critics Choice",
     "file_title": "File:Harsh Mayar at ccsa critics choice awards.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

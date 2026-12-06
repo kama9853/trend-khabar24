@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "488744b8e1c2e374",
   "created_at": "2026-12-04T17:21:13.319255+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/488744b8e1c2e374.jpg",
     "alt": "Reference image: Etihad (Abu Dhabi Grand Prix Livery), A6-BLV, Boeing 787-9 Dreamliner (49570156078).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Etihad_(Abu_Dhabi_Grand_Prix_Livery),_A6-BLV,_Boeing_787-9_Dreamliner_(49570156078).jpg",
@@ -56,6 +57,5 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "fallback": false,
     "modified": false
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "29afdf3d4abc99fa",
   "created_at": "2026-12-04T23:13:24.693018+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/29afdf3d4abc99fa.jpg",
     "alt": "Reference image: After heavy rain. - geograph.org.uk - 477219.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:After_heavy_rain._-_geograph.org.uk_-_477219.jpg",
@@ -69,6 +70,5 @@
     "search_query": "heavy rain",
     "file_title": "File:After heavy rain. - geograph.org.uk - 477219.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

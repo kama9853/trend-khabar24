@@ -47,7 +47,8 @@
   "date": "2026-12-04",
   "slug": "c516997938e52f3f",
   "created_at": "2026-12-04T23:16:47.623112+05:30",
-  "image": {
+  "image_retry_at": 1796451672.0876672,
+  "quarantined_image": {
     "path": "images/c516997938e52f3f.svg",
     "alt": "Trend Khabar 24 - Gaming",
     "source": "",
@@ -55,6 +56,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796451672.0876672
+  }
 }

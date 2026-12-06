@@ -62,7 +62,8 @@
   "date": "2026-12-04",
   "slug": "7927d549a2ec0f33",
   "created_at": "2026-12-04T23:12:12.109489+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/7927d549a2ec0f33.png",
     "alt": "Reference image: Flash flood in Kegworth.png",
     "source": "https://commons.wikimedia.org/wiki/File:Flash_flood_in_Kegworth.png",
@@ -74,6 +75,5 @@
     "search_query": "flash flood",
     "file_title": "File:Flash flood in Kegworth.png",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

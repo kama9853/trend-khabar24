@@ -82,7 +82,8 @@
   "date": "2026-12-04",
   "slug": "705de23c79e0876b",
   "created_at": "2026-12-04T17:26:17.979110+05:30",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/705de23c79e0876b.svg",
     "alt": "Trend Khabar 24 - Education",
     "source": "",
@@ -90,6 +91,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

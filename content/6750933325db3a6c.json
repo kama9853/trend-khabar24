@@ -62,7 +62,8 @@
   "date": "2026-12-04",
   "slug": "6750933325db3a6c",
   "created_at": "2026-12-04T12:21:28.366486+05:30",
-  "image": {
+  "image_retry_at": 1796367702.8340354,
+  "quarantined_image": {
     "path": "images/6750933325db3a6c.svg",
     "alt": "Trend Khabar 24 - International",
     "source": "",
@@ -70,6 +71,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796367702.8340354
+  }
 }

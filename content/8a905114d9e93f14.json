@@ -57,7 +57,8 @@
   "date": "2026-12-04",
   "slug": "8a905114d9e93f14",
   "created_at": "2026-12-04T19:38:22.574635+05:30",
-  "image": {
+  "image_retry_at": 1796406485.714904,
+  "quarantined_image": {
     "path": "images/8a905114d9e93f14.jpg",
     "alt": "Reference image: Cortis Keonho at TikTok Awards Korea.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Cortis_Keonho_at_TikTok_Awards_Korea.jpg",
@@ -69,6 +70,5 @@
     "search_query": "TikTok Awards",
     "file_title": "File:Cortis Keonho at TikTok Awards Korea.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796406485.714904
+  }
 }

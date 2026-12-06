@@ -31,7 +31,8 @@
   "topic": "noah codjo-evora",
   "date": "2026-12-02",
   "slug": "257845cfe2ea2282",
-  "image": {
+  "image_retry_at": 1796385710.424993,
+  "quarantined_image": {
     "path": "images/257845cfe2ea2282.svg",
     "alt": "Trend Khabar 24 - खेल",
     "source": "",
@@ -39,6 +40,5 @@
     "license": "",
     "license_url": "",
     "fallback": true
-  },
-  "image_retry_at": 1796385710.424993
+  }
 }

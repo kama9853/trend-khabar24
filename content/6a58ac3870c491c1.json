@@ -52,7 +52,8 @@
   "date": "2026-12-04",
   "slug": "6a58ac3870c491c1",
   "created_at": "2026-12-04T19:39:24.729031+05:30",
-  "image": {
+  "image_retry_at": 1796395308.5730917,
+  "quarantined_image": {
     "path": "images/6a58ac3870c491c1.jpg",
     "alt": "Reference image: Biggest Rockstar Games fan ever - Flickr - Sergey Galyonkin.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Biggest_Rockstar_Games_fan_ever_-_Flickr_-_Sergey_Galyonkin.jpg",
@@ -64,6 +65,5 @@
     "search_query": "Rockstar Games",
     "file_title": "File:Biggest Rockstar Games fan ever - Flickr - Sergey Galyonkin.jpg",
     "image_version": 6
-  },
-  "image_retry_at": 1796395308.5730917
+  }
 }

@@ -31,7 +31,7 @@
   "topic": "numancia vs athletic",
   "date": "2026-12-02",
   "slug": "46ebb8ccdaac33a2",
-  "image": {
+  "quarantined_image": {
     "path": "images/46ebb8ccdaac33a2.jpg",
     "alt": "विषय से संबंधित संदर्भ चित्र: Numancia, Aklan.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Numancia,_Aklan.JPG",
@@ -40,5 +40,6 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "fallback": false,
     "modified": false
-  }
+  },
+  "image_retry_after": 1796653841
 }

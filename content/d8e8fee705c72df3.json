@@ -1,0 +1,35 @@
+{
+  "title": "Tracking the Paths of Victoria's Top VCE Achievers",
+  "description": "An investigation into the career trajectories of former top VCE scorers over the past four decades, including notable figures like Helmut Butzkueven.",
+  "category": "Education",
+  "image_query": "VCE exam paper, Victorian school classroom, academic success",
+  "paragraphs": [
+    "Recent reporting from The Age and The Sydney Morning Herald has examined the long-term career paths of students who achieved top VCE scores over the last 40 years. The investigation highlights how many high-achieving individuals have transitioned into significant roles within the fields of medicine and science.",
+    "Among those featured in the retrospective is Helmut Butzkueven, whose academic success in the VCE program is noted as part of the broader look at where top-performing students have established their professional lives since graduation."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Age - They topped the VCE over the past 40 years. Where are they now?",
+      "url": "https://www.theage.com.au/national/victoria/they-topped-the-vce-over-the-past-40-years-where-are-they-now-20261206-p61blw.html"
+    },
+    {
+      "title": "SMH.com.au - They topped the VCE over the past 40 years. Where are they now?",
+      "url": "https://www.smh.com.au/national/victoria/they-topped-the-vce-over-the-past-40-years-where-are-they-now-20261206-p61blw.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "helmut butzkueven vce results story",
+  "date": "2026-12-06",
+  "slug": "d8e8fee705c72df3",
+  "created_at": "2026-12-06T19:50:14.571711+05:30"
+}
