@@ -59,19 +59,6 @@
   "created_at": "2026-12-04T23:13:24.693018+05:30",
   "image_retry_at": 1796406485.714904,
   "quarantined_image": {
-    "path": "images/29afdf3d4abc99fa.jpg",
-    "alt": "Reference image: After heavy rain. - geograph.org.uk - 477219.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:After_heavy_rain._-_geograph.org.uk_-_477219.jpg",
-    "author": "John Upton",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "fallback": false,
-    "modified": false,
-    "search_query": "heavy rain",
-    "file_title": "File:After heavy rain. - geograph.org.uk - 477219.jpg",
-    "image_version": 6
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg/1280px-Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don,_Laos.jpg",
     "author": "Basile Morin",
@@ -87,5 +74,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

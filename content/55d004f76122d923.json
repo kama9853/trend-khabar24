@@ -39,19 +39,6 @@
   "created_at": "2026-12-04T19:38:41.947565+05:30",
   "image_retry_at": 1796395308.5730917,
   "quarantined_image": {
-    "path": "images/55d004f76122d923.jpg",
-    "alt": "Reference image: Road Junction - geograph.org.uk - 171215.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Road_Junction_-_geograph.org.uk_-_171215.jpg",
-    "author": "Dave Fergusson",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "fallback": false,
-    "modified": false,
-    "search_query": "road junction",
-    "file_title": "File:Road Junction - geograph.org.uk - 171215.jpg",
-    "image_version": 6
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG/1280px-Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG",
     "author": "Editor5807",
@@ -67,5 +54,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

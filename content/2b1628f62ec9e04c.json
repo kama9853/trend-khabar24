@@ -59,19 +59,6 @@
   "created_at": "2026-12-04T19:39:33.584801+05:30",
   "image_retry_at": 1796395308.5730917,
   "quarantined_image": {
-    "path": "images/2b1628f62ec9e04c.png",
-    "alt": "Reference image: U.S. in global economy.png",
-    "source": "https://commons.wikimedia.org/wiki/File:U.S._in_global_economy.png",
-    "author": "James 4",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "fallback": false,
-    "modified": false,
-    "search_query": "global economy",
-    "file_title": "File:U.S. in global economy.png",
-    "image_version": 6
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2017-10-05_06_20_26_Upper_air_computer_workstation_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:2017-10-05_06_20_26_Upper_air_computer_workstation_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
     "author": "Famartin",
@@ -87,5 +74,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

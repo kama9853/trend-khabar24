@@ -79,19 +79,6 @@
   "created_at": "2026-12-05T03:51:38.920580+05:30",
   "image_retry_at": 1796423009.5738618,
   "quarantined_image": {
-    "path": "images/af7a3ae01c591a67.jpg",
-    "alt": "Reference image: Heavy snowfall in 1961 - Nagaoka 02.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Heavy_snowfall_in_1961_-_Nagaoka_02.jpg",
-    "author": "Nagaoka City Office",
-    "license": "Public domain",
-    "license_url": "",
-    "fallback": false,
-    "modified": false,
-    "search_query": "heavy snowfall",
-    "file_title": "File:Heavy snowfall in 1961 - Nagaoka 02.jpg",
-    "image_version": 6
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg/1280px-Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don,_Laos.jpg",
     "author": "Basile Morin",
@@ -107,5 +94,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

@@ -44,19 +44,6 @@
   "created_at": "2026-12-04T19:58:22.910453+05:30",
   "image_retry_at": 1796395308.5730917,
   "quarantined_image": {
-    "path": "images/5fe3bda5e2e2a059.jpg",
-    "alt": "Reference image: John Bolton in 1966 Legacy.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:John_Bolton_in_1966_Legacy.jpg",
-    "author": "Guill Photo[1]",
-    "license": "Public domain",
-    "license_url": "",
-    "fallback": false,
-    "modified": false,
-    "search_query": "John Bolton",
-    "file_title": "File:John Bolton in 1966 Legacy.jpg",
-    "image_version": 6
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg",
     "author": "Richie Diesterheft",
@@ -72,5 +59,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

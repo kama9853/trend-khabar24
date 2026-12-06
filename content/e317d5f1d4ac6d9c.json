@@ -42,16 +42,6 @@
   "slug": "e317d5f1d4ac6d9c",
   "created_at": "2026-12-04T09:47:44.270547+05:30",
   "quarantined_image": {
-    "path": "images/e317d5f1d4ac6d9c.jpg",
-    "alt": "विषय से संबंधित संदर्भ चित्र: Ja Morant (51664923611).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Ja_Morant_(51664923611).jpg",
-    "author": "All-Pro Reels",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "fallback": false,
-    "modified": false
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg",
     "author": "Richie Diesterheft",
@@ -67,5 +57,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

@@ -27,15 +27,6 @@
   "date": "2026-12-02",
   "slug": "2fa1a9f20e6721f9",
   "quarantined_image": {
-    "path": "images/2fa1a9f20e6721f9.jpg",
-    "alt": "विषय से संबंधित संदर्भ चित्र",
-    "source": "https://commons.wikimedia.org/wiki/File:Lal_Mandir,_Sovabazar,_Kolkata,_MA73.jpg",
-    "author": "Marajozkee",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "fallback": false
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG/1280px-Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG",
     "author": "Editor5807",
@@ -51,5 +42,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

@@ -27,16 +27,6 @@
   "date": "2026-12-02",
   "slug": "28692bb3f90fc8ab",
   "quarantined_image": {
-    "path": "images/28692bb3f90fc8ab.png",
-    "alt": "विषय से संबंधित संदर्भ चित्र: Labeled group photo of the Australian cricket team in 1902.png",
-    "source": "https://commons.wikimedia.org/wiki/File:Labeled_group_photo_of_the_Australian_cricket_team_in_1902.png",
-    "author": "",
-    "license": "Public domain",
-    "license_url": "",
-    "fallback": false,
-    "modified": false
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cricket_pitch_and_Korman_Stadium_%28March_14%2C_2015%29.jpg/1280px-Cricket_pitch_and_Korman_Stadium_%28March_14%2C_2015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Cricket_pitch_and_Korman_Stadium_(March_14,_2015).jpg",
     "author": "Julie Lyn from Washington, DC, USA",
@@ -52,5 +42,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

@@ -32,7 +32,7 @@
   "date": "2026-12-06",
   "slug": "1791f9cd64af53f3",
   "created_at": "2026-12-06T19:21:22.120504+05:30",
-  "image": {
+  "quarantined_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG/1280px-Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG",
     "author": "Editor5807",
@@ -48,5 +48,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }

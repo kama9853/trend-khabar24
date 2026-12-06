@@ -394,3 +394,5 @@ html.dark .notice {
     padding:8px 15px;
     border-radius:6px;
 }
+
+html.dark .image-credit{color:#cbd5e1}html.dark .image-credit a{color:#93c5fd}html.dark .read-more{color:#fca5a5}.card[dir=rtl] .card-body{text-align:right}

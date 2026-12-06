@@ -53,15 +53,6 @@
   "created_at": "2026-12-04T09:57:07.254104+05:30",
   "image_retry_at": 1796385710.424993,
   "quarantined_image": {
-    "path": "images/1ab36b5f9a2c1a4a.svg",
-    "alt": "Trend Khabar 24 - Sports",
-    "source": "",
-    "author": "Trend Khabar 24",
-    "license": "",
-    "license_url": "",
-    "fallback": true
-  },
-  "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg",
     "author": "Richie Diesterheft",
@@ -77,5 +68,7 @@
     "modified": true,
     "contextual": true,
     "verification": "metadata only; not event verified"
-  }
+  },
+  "image_retry_after": 1796607419,
+  "image_retry_version": 18
 }
