@@ -246,15 +246,17 @@ def main():
     generation_blocked=False
     cf_blocked=False
     cf_attempts=0
+    deadline=time.monotonic()+40*60
     processed=0
     for p in sorted(files,key=lambda p:p.stat().st_mtime):
+        if time.monotonic()>=deadline:
+            print("TIME BUDGET REACHED; remaining articles next run",flush=True); break
         try:
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
             if old.get('image_version') in (13,14,15,16,VERSION) and not old.get('graphic') and not old.get('fallback'): continue
             if a.get('image_retry_version')==VERSION and float(a.get('image_retry_after') or 0)>time.time(): continue
-            if processed>=12: break
             processed+=1
             new=None
             if not vision_blocked:
@@ -265,7 +267,7 @@ def main():
                     vision_blocked=True
             if not new:
                 new=reference(a)
-            if not new and not cf_blocked and cf_attempts<1:
+            if not new and not cf_blocked:
                 cf_attempts+=1
                 try: new=cloudflare_image(a)
                 except Exception as e:
