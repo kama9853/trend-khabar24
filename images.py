@@ -5,7 +5,7 @@ import requests
 from PIL import Image, ImageOps, ImageStat, ImageDraw
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'public'/'images'
-VERSION=15
+VERSION=16
 KEYS=[os.getenv('GEMINI_API_KEY'+('_'+str(i) if i>1 else ''),'').strip() for i in range(1,5)]
 KEYS=[k for k in KEYS if k]
 S=requests.Session(); S.headers['User-Agent']='TrendKhabar24/14 (news image attribution; github.com/kama9853/trend-khabar24)'
@@ -109,6 +109,48 @@ def create(a):
             except Deferred: raise
             except Exception as e: print('Provider unavailable',provider.__name__,getattr(getattr(e,'response',None),'status_code',None),type(e).__name__,flush=True)
     return None
+# Conservative metadata-only reference search, independent of Gemini.
+CONTEXTS = [
+ (r'football|soccer|फुटबॉल', 'association football stadium pitch'),
+ (r'cricket|क्रिकेट', 'cricket stadium pitch'),
+ (r'traffic|यातायात|ट्रैफिक', 'road traffic congestion cars'),
+ (r'artificial intelligence|\bai\b|कृत्रिम बुद्धिमत्ता', 'computer workstation office'),
+ (r'gold price|सोने की कीमत|gold rate', 'gold bullion bars'),
+ (r'silver price|चांदी की कीमत', 'silver bullion bars'),
+ (r'weather|मौसम|rainfall|बारिश', 'rain clouds sky'),
+ (r'court|अदालत|न्यायालय|death sentence|मृत्युदंड', 'courthouse exterior'),
+]
+BAD = r'\b(map|signature|logo|flag|diagram|chart|poster|screenshot|coat of arms|icon|drawing|aircraft|airplane)\b'
+def tokens(t):
+    return re.findall(r'[a-z0-9]+', str(t).lower())
+def reference(a):
+    text=' '.join(str(a.get(k) or '') for k in ('image_query','topic','title','description'))
+    queries=[]
+    for pattern,q in CONTEXTS:
+        if re.search(pattern,text,re.I): queries.append(q)
+    # Generic contextual subjects only: never infer a person's identity or an event from metadata.
+    for q in queries[:2]:
+        for provider in (commons,openverse):
+            try:
+                for m in provider(q):
+                    title=str(m.get('title') or '')
+                    desc=str(m.get('description') or '')
+                    if re.search(BAD,title+' '+desc,re.I): continue
+                    if not m.get('source') or not m.get('url'): continue
+                    if not set(tokens(q)).issubset(set(tokens(title+' '+desc))): continue
+                    try:
+                        im=picture(download(m['url']))
+                    except Exception: continue
+                    # Burn in a clear label so it cannot be mistaken for a current event photo.
+                    d=ImageDraw.Draw(im); d.rectangle((0,im.height-28,im.width,im.height),fill='black')
+                    d.text((8,im.height-20),'CONTEXT PHOTO - NOT THE REPORTED EVENT',fill='white')
+                    result=save(im,a,m)
+                    result.update(contextual=True,alt='Context photo: '+q,verification='metadata only; not event verified')
+                    return result
+            except Deferred: raise
+            except Exception as e: print('REFERENCE PROVIDER',provider.__name__,type(e).__name__,flush=True)
+    return None
+
 def upload_imgbb(data):
     key=os.getenv('IMGBB_API_KEY','').strip()
     if not key: raise Deferred('ImgBB key missing')
@@ -173,19 +215,21 @@ def main():
     for p in files:
         try:
             a=json.loads(p.read_text(encoding='utf-8')); old=a.get('image') or {}
-            if old and old.get('image_version') not in (13,14,VERSION):
+            if old and old.get('image_version') not in (13,14,15,VERSION):
                 a['quarantined_image']=old; a.pop('image',None); write_article(p,a)
         except Exception as e: print('Quarantine error',p.name,type(e).__name__,flush=True)
     vision_blocked=False
     generation_blocked=False
-    for p in sorted(files,key=lambda p:p.stat().st_mtime,reverse=True):
+    processed=0
+    for p in sorted(files,key=lambda p:p.stat().st_mtime):
         try:
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
-            if old.get('image_version') in (13,14,VERSION) and not old.get('graphic') and not old.get('fallback'): continue
-            if float(a.get('image_retry_after') or 0)>time.time(): continue
-            if vision_blocked and generation_blocked: break
+            if old.get('image_version') in (13,14,15,VERSION) and not old.get('graphic') and not old.get('fallback'): continue
+            if a.get('image_retry_version')==VERSION and float(a.get('image_retry_after') or 0)>time.time(): continue
+            if processed>=12: break
+            processed+=1
             new=None
             if not vision_blocked:
                 try: new=create(a)
@@ -193,6 +237,8 @@ def main():
                     print('VISION DEFERRED',str(e),flush=True)
                     if 'ImgBB' in str(e): raise
                     vision_blocked=True
+            if not new:
+                new=reference(a)
             if not new and not generation_blocked:
                 try:
                     context=json.dumps({k:a.get(k) for k in ('title','description','category')},ensure_ascii=False)
@@ -204,6 +250,7 @@ def main():
                     generation_blocked=True
             if not new:
                 a['image_retry_after']=int(time.time())+21600
+                a['image_retry_version']=VERSION
                 write_article(p,a)
                 print('RETRY LATER',slug,flush=True)
                 continue
