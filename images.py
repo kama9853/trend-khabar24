@@ -5,10 +5,10 @@ import requests
 from PIL import Image, ImageOps, ImageStat, ImageDraw
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'public'/'images'
-VERSION=13
+VERSION=14
 KEYS=[os.getenv('GEMINI_API_KEY'+('_'+str(i) if i>1 else ''),'').strip() for i in range(1,5)]
 KEYS=[k for k in KEYS if k]
-S=requests.Session(); S.headers['User-Agent']='TrendKhabar24/13 (news image attribution; github.com/kama9853/trend-khabar24)'
+S=requests.Session(); S.headers['User-Agent']='TrendKhabar24/14 (news image attribution; github.com/kama9853/trend-khabar24)'
 VISION=os.getenv('GEMINI_VISION_MODEL','gemini-2.5-flash')
 GEN=os.getenv('GEMINI_IMAGE_MODEL','gemini-2.5-flash-image')
 class Deferred(Exception): pass
@@ -23,6 +23,16 @@ def gemini(model,parts,image=False):
         if not r.ok: raise Deferred('Model discovery HTTP '+str(r.status_code))
         MODELS[key]=[m['name'].removeprefix('models/') for m in r.json().get('models',[]) if 'generateContent' in m.get('supportedGenerationMethods',[])]
     available=MODELS[key]
+    if image:
+        choices=list(dict.fromkeys(m for m in [model]+[x for x in available if x.startswith('gemini-') and 'image' in x and 'flash' in x] if m in available))
+        for chosen in choices:
+            r=S.post('https://generativelanguage.googleapis.com/v1beta/models/'+chosen+':generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':parts}],'generationConfig':{'responseModalities':['TEXT','IMAGE']}},timeout=90)
+            if r.status_code==404: continue
+            if not r.ok: raise Deferred('Image generation HTTP '+str(r.status_code))
+            for part in r.json().get('candidates',[{}])[0].get('content',{}).get('parts',[]):
+                d=part.get('inlineData') or part.get('inline_data')
+                if d: return base64.b64decode(d['data'])
+        raise Deferred('No image generation model available')
     candidates=[m for m in available if m.startswith('gemini-') and 'flash' in m and 'image' not in m and not any(x in m for x in ('tts','audio','live','embedding','robotics','preview'))]
     preferred=[model,'gemini-3.1-flash-lite','gemini-3-flash','gemini-2.5-flash','gemini-2.5-flash-lite']
     choices=list(dict.fromkeys(m for m in preferred+sorted(candidates,reverse=True) if m in candidates))
@@ -83,7 +93,7 @@ def create(a):
                 for m in provider(str(q)):
                     if m['url'] in seen: continue
                     seen.add(m['url'])
-                    if checked>=12: return None
+                    if checked>=4: return None
                     try:
                         im=picture(download(m['url'])); b=io.BytesIO(); im.save(b,'JPEG',quality=80)
                         checked+=1
@@ -96,7 +106,7 @@ def create(a):
                     except Deferred: raise
                     except Exception as e: print('Candidate rejected',type(e).__name__,flush=True)
             except Deferred: raise
-            except Exception as e: print('Provider unavailable',type(e).__name__,flush=True)
+            except Exception as e: print('Provider unavailable',provider.__name__,getattr(getattr(e,'response',None),'status_code',None),type(e).__name__,flush=True)
     return None
 def upload_imgbb(data):
     key=os.getenv('IMGBB_API_KEY','').strip()
@@ -124,27 +134,73 @@ def write_article(p,a):
     tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8')
     tmp.replace(p)
 
+def graphic(a):
+    # Original editorial graphic, not a photograph or depiction of an event.
+    from PIL import ImageFont
+    im=Image.new('RGB',(1200,675),'#13243c'); d=ImageDraw.Draw(im)
+    category=str(a.get('category','News')).lower()
+    text='NEWS'; icon='news'
+    for terms,label,kind in [(('sport','खेल','cricket'),'SPORTS','sport'),(('business','finance','व्यापार','अर्थ'),'BUSINESS','business'),(('tech','तकनीक'),'TECHNOLOGY','tech'),(('entertain','मनोरंजन'),'ENTERTAINMENT','film')]:
+        if any(t in category for t in terms): text,icon=label,kind; break
+    for y in range(675):
+        d.line((0,y,1200,y),fill=(19+y//35,36+y//24,60+y//15))
+    c='#79c8ff'; w=12
+    if icon=='sport':
+        d.ellipse((470,100,730,360),outline=c,width=w); d.arc((510,100,690,360),90,270,fill=c,width=w); d.line((470,230,730,230),fill=c,width=w)
+    elif icon=='business':
+        for x,h in [(450,80),(530,130),(610,190),(690,250)]: d.rectangle((x,365-h,x+50,365),fill=c)
+    elif icon=='tech':
+        d.rounded_rectangle((490,110,710,330),20,outline=c,width=w); d.rectangle((550,170,650,270),outline=c,width=w)
+        for x in range(510,710,45): d.line((x,80,x,110),fill=c,width=w); d.line((x,330,x,360),fill=c,width=w)
+    elif icon=='film':
+        d.rounded_rectangle((450,150,750,350),15,outline=c,width=w); d.polygon([(570,190),(570,310),(670,250)],fill=c)
+    else:
+        d.rounded_rectangle((450,110,750,360),15,outline=c,width=w)
+        for y in range(160,330,45): d.line((490,y,710,y),fill=c,width=8)
+    def font(size):
+        try: return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',size)
+        except OSError: return ImageFont.load_default()
+    d.text((600,440),text,font=font(52),anchor='mm',fill='white')
+    d.text((600,515),'TREND KHABAR 24',font=font(30),anchor='mm',fill=c)
+    d.text((600,610),'EDITORIAL GRAPHIC - NOT A NEWS PHOTO',font=font(24),anchor='mm',fill='white')
+    b=io.BytesIO(); im.save(b,'JPEG',quality=85)
+    return dict(remote_url=upload_imgbb(b.getvalue()),alt=text+' editorial graphic',fallback=False,image_version=VERSION,generated=True,graphic=True,author='Trend Khabar 24',license='Original editorial graphic')
+
 def main():
     files=list((ROOT/'content').glob('*.json'))
     # Quarantine every legacy image before any network request. Keep local files.
     for p in files:
         try:
             a=json.loads(p.read_text(encoding='utf-8')); old=a.get('image') or {}
-            if old and old.get('image_version')!=VERSION:
+            if old and old.get('image_version') not in (13,VERSION):
                 a['quarantined_image']=old; a.pop('image',None); write_article(p,a)
         except Exception as e: print('Quarantine error',p.name,type(e).__name__,flush=True)
+    vision_blocked=False
+    generation_blocked=False
     for p in sorted(files,key=lambda p:p.stat().st_mtime,reverse=True):
         try:
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
-            if (a.get('image') or {}).get('image_version')==VERSION: continue
-            if a.get('image_retry_after',0)>time.time(): continue
-            new=create(a)
-            if new:
-                a['image']=new; a.pop('image_retry_after',None); print('IMAGE OK',slug,flush=True)
-            else:
-                a['image_retry_after']=int(time.time()+86400); print('NO VERIFIED PHOTO',slug,flush=True)
-            write_article(p,a)
+            if (a.get('image') or {}).get('image_version') in (13,VERSION): continue
+            new=None
+            if not vision_blocked:
+                try: new=create(a)
+                except Deferred as e:
+                    print('VISION DEFERRED',str(e),flush=True)
+                    if 'ImgBB' in str(e): raise
+                    vision_blocked=True
+            if not new and not generation_blocked:
+                try:
+                    context=json.dumps({k:a.get(k) for k in ('title','description','category')},ensure_ascii=False)
+                    data=gemini(GEN,[{'text':'Create a non-photorealistic conceptual editorial illustration about this article data. No real people, no actual incident depiction, no fabricated evidence, no text. '+context}],True)
+                    new=save(picture(data),a,dict(author='Trend Khabar 24 / Gemini',license='AI-generated illustration'),True)
+                except Exception as e:
+                    if 'ImgBB' in str(e): raise
+                    print('ILLUSTRATION DEFERRED',str(e) if isinstance(e,Deferred) else type(e).__name__,flush=True)
+                    generation_blocked=True
+            if not new: new=graphic(a)
+            a['image']=new; a.pop('image_retry_after',None); write_article(p,a)
+            print('IMAGE OK',slug,'GRAPHIC' if new.get('graphic') else 'ILLUSTRATION' if new.get('generated') else 'PHOTO',flush=True)
         except Deferred as e:
             print('PENDING',p.name,str(e),flush=True); break
         except Exception as e: print('PENDING',p.name,type(e).__name__,flush=True)
