@@ -131,7 +131,7 @@ def existing_posts():
 
             for label in post.get("labels", []):
 
-                if label.startswith("TK24-"):
+                if label.startswith("TK24-") and not label.startswith("TK24-SYNC-"):
                     slug = label[5:]
                     posts[slug] = post
 
@@ -146,23 +146,19 @@ def existing_posts():
 def image_html(article):
 
     image = article.get("image") or {}
-    path = str(image.get("path") or "")
-
-    if not path.startswith("images/"):
-        return ""
-
-    file = (PUBLIC / path).resolve()
-
-    if not file.is_relative_to(PUBLIC.resolve()):
-        return ""
-
-    if not file.is_file():
-        return ""
-
-    if image.get("image_version") != 11:
-        return ""
-
-    url = SITE_URL + "/" + quote(path, safe="/")
+    remote = str(image.get("remote_url") or "")
+    if urlparse(remote).scheme == "https" and urlparse(remote).netloc == "i.ibb.co":
+        url = remote
+    else:
+        path = str(image.get("path") or "")
+        if not path.startswith("images/"):
+            return ""
+        file = (PUBLIC / path).resolve()
+        if not file.is_relative_to(PUBLIC.resolve()) or not file.is_file():
+            return ""
+        if image.get("image_version") not in (11, 12):
+            return ""
+        url = SITE_URL + "/" + quote(path, safe="/")
 
     alt = escape(
         image.get("alt") or article.get("title")
