@@ -51,5 +51,15 @@
   "topic": "la séptima",
   "date": "2026-12-06",
   "slug": "d4d25b797e115659",
-  "created_at": "2026-12-06T14:45:46.730489+05:30"
+  "created_at": "2026-12-06T14:45:46.730489+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
 }

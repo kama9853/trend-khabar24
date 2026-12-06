@@ -1,0 +1,50 @@
+{
+  "title": "مواجهة مرتقبة بين لاتسيو وأتالانتا في الدوري الإيطالي",
+  "description": "تستعد جماهير كرة القدم لمتابعة لقاء لاتسيو وأتالانتا ضمن منافسات الدوري الإيطالي، وسط ترقب للأداء الفني للاعبين زاكاني ودي كيتيلاري.",
+  "category": "الرياضة",
+  "image_query": "Lazio vs Atalanta Serie A football match",
+  "paragraphs": [
+    "يستضيف نادي لاتسيو نظيره أتالانتا في مواجهة هامة ضمن منافسات الدوري الإيطالي، حيث تسلط التقارير الضوء على التحديات التكتيكية واللاعبين المؤثرين في صفوف الفريقين.",
+    "ووفقاً لما أوردته شبكة 'دونغ تشيودي'، يترقب المتابعون أداء اللاعبين زاكاني ودي كيتيلاري في هذه المباراة، في حين توفر هيئة الإذاعة البريطانية (BBC) تغطية إحصائية شاملة وتاريخ المواجهات المباشرة بين الفريقين."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "BBC - Lazio vs Atalanta: Italian Serie A stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/ckjwjynnlx83t"
+    },
+    {
+      "title": "懂球帝 - Zaccagni and De Ketelaere, both shaped by Sarri, meet as Lazio host Atalanta",
+      "url": "https://m.dongqiudi.com/en/news/348056"
+    },
+    {
+      "title": "شبكة تواصل الإخبارية - مشاهدة مباراة لاتسيو وأتالانتا اليوم بث مباشر في الدوري الإيطالي - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ZEsxRkM5T1JmUDJoVzhLVUlmVGpXekFlejRtbmV6X0cycDdvUUVWNXVqOW1fY0FYUV9SMDRPTUNQS2ZfZmxxNUxwN0FFLVlOZW80?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lazio vs atalanta",
+  "date": "2026-12-06",
+  "slug": "9e157d8f6b1039bc",
+  "created_at": "2026-12-06T20:22:18.539250+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

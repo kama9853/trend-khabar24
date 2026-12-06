@@ -1,0 +1,50 @@
+{
+  "title": "Intel Confirms Unresolved Hyper-Threading Flaw in Multiple CPU Generations",
+  "description": "Intel has acknowledged a hyper-threading bug affecting its 12th, 13th, and 14th Gen Core processors, as well as Core Ultra CPUs, and stated that no fix is planned.",
+  "category": "Technology",
+  "image_query": "Intel processor chip, computer hardware, CPU technology",
+  "paragraphs": [
+    "Intel has officially confirmed the existence of a hyper-threading flaw impacting several generations of its processors, including 12th, 13th, and 14th Gen Core chips and Core Ultra CPUs. According to reports from TechPowerUp, VideoCardz, and gHacks, the company has indicated that it does not intend to release a fix for the issue.",
+    "The technical defect, which affects the efficiency of multi-threaded processing, has been documented across multiple sources. While Intel continues to navigate various operational challenges, including recent equity shifts and fluctuating data center performance, this specific hardware limitation remains a point of concern for users of the affected processor generations."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    6,
+    9
+  ],
+  "sources": [
+    {
+      "title": "TechPowerUp - Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+    },
+    {
+      "title": "VideoCardz.com - Intel confirms Hyper-Threading bug affecting 12th, 13th, 14th Gen Core and Core Ultra CPUs, no fix planned - VideoCardz.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXQzblFiZUpNTUo5MWxBb20xWHh2OFNPaUN1ZnlvSDFGRjdvdnR6Q2tESHZqQmM5YXhhdGxtbEROWi1JUzZSeEpiSGF0NTM1OS1TSGRXOGRLWnJsVkJiVUNSNGlKcVBZYWxKZTVZOXRzRWswQlBhemVIRE05UFFnVi1YS0xsQkZfdjRNTGpzUWlocExkX1hKZUdOOWVNVTl0Q21uWjU1YkRZWWVHSWNHQWZPVXM1UDdHckVuZFVKS3o1TXBkam8xUWwtSQ?oc=5"
+    },
+    {
+      "title": "gHacks - Intel Lists a Hyper-Threading Bug in 12th to 14th Gen CPUs and Says It Will Not Fix It - gHacks",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORF9uLVNKQXowTGRocHJ0OHJGM1dzS0F4cUswOF8yNmFQcnpQSEt6VlN5VHo4c2dkdXZYMGZMcVhPdGV2Rk5RUHZGNG5wOHNaU0d5NXVXdGxhUzczMUxEX0xHRnNLbFFZMU1YcVBGMTdjTjhkSnZLS3pyNmF2dk9sSXhYaWprek1OdVZVS0ZnUmpFczk3WFk2SVcxdGU1YzBuTksxbU5COGF0WGI1cGVWZ1pxTlZmOHRYbm51MkVB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "intel",
+  "date": "2026-12-06",
+  "slug": "c46c296d5be47522",
+  "created_at": "2026-12-06T20:33:18.218471+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/fYHG4jPh/e60a7860de6e.jpg",
+    "alt": "TECHNOLOGY editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

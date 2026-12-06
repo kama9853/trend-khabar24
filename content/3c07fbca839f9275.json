@@ -1,0 +1,35 @@
+{
+  "title": "Vermont State Police Seize Eight Horses from Cambridge Farm",
+  "description": "Authorities in Cambridge, Vermont, have executed a search warrant and removed eight horses from a local property following an investigation.",
+  "category": "Local News",
+  "image_query": "Vermont State Police, horse farm, animal welfare, Cambridge Vermont",
+  "paragraphs": [
+    "Vermont State Police have seized eight horses from a farm located in Cambridge, Vermont, following the execution of a search warrant. The operation was confirmed by local authorities, though specific details regarding the investigation remain limited.",
+    "Reports from WCAX and El-Balad.com indicate that the animals were removed from the property as part of an ongoing law enforcement action. The investigation into the circumstances surrounding the seizure is currently active."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "WCAX - 8 horses seized from Cambridge farm after search warrant, state police say",
+      "url": "https://www.wcax.com/2026/12/05/8-horses-seized-cambridge-farm-after-search-warrant-state-police-say/"
+    },
+    {
+      "title": "El-Balad.com - Cambridge Vt Police Horse Case: 8 horses seized from farm - El-Balad.com",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BTHF0RlVnbGMtcHNiOVZHLUlFTkh5OVpHZUEwV3U5RTNHMWpoajVYS3ZBdVBmZ2p3bVVNVDR3Q1RyUUFCWTlDWg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cambridge vt police horse case",
+  "date": "2026-12-06",
+  "slug": "3c07fbca839f9275",
+  "created_at": "2026-12-06T20:34:03.683924+05:30"
+}

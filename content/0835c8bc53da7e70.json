@@ -1,0 +1,51 @@
+{
+  "title": "EU-Asylreform: Neue Regeln in Kraft und Debatte über Verteilung",
+  "description": "Mit dem Inkrafttreten neuer EU-Asylregeln intensiviert sich die politische Debatte über Grenzverfahren und die Verteilung von Schutzsuchenden in Deutschland.",
+  "category": "Politik",
+  "image_query": "European Union flag, migration policy, border control, European Parliament",
+  "paragraphs": [
+    "Mit dem Inkrafttreten neuer EU-Asylregeln steht die europäische Migrationspolitik vor einer Phase der Umsetzung. Wie unter anderem der NDR berichtet, zielen die neuen Regelungen auf veränderte Grenzverfahren ab, während gleichzeitig auf EU-Ebene über die Verteilung von Asylbewerbern diskutiert wird.",
+    "Die Bundesregierung zeigt sich dabei zurückhaltend bei der Aufnahme weiterer Asylbewerber über EU-Verteilmechanismen. Während auf europäischer Ebene über die Ausgestaltung der Migrationswende debattiert wird, gibt es innerhalb Deutschlands weiterhin lokale Herausforderungen bei der Unterbringung von Geflüchteten, wie Berichte aus verschiedenen Kommunen verdeutlichen.",
+    "Kritik an den verschärften Maßnahmen kommt unter anderem von den Grünen, die geplante Abschiebezentren in Drittstaaten wie Ruanda als menschenverachtend ablehnen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "swp.de - Asyl in der EU: Grenzverfahren und Return-Hubs – ist die Migrationswende da?",
+      "url": "https://www.swp.de/politik/asyl-in-der-eu-grenzverfahren-und-return-hubs-ist-die-migrationswende-da-79798936.html"
+    },
+    {
+      "title": "DIE ZEIT - EU-Migrationspolitik: Deutschland will erneut kaum Asylbewerber über EU-Verteilung aufnehmen",
+      "url": "https://www.zeit.de/politik/2026-12/eu-asylverteilung-deutschland-2027-bundesregierung"
+    },
+    {
+      "title": "NDR.de - Migrationspolitik der EU - Neue Asylregeln treten in Kraft - NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMkhUOGs5b2pkNk9OQWVlUVgyN3BuN0JEVlZpSmk2TUZkSUowS1RoMFdiUmZ6ZDItN0J0Q1dhc096dU90UzVPOTZsLU9RVjRvM0J2dG1wYjJ0NWVmNkRScTBpUzVYQUo2bGdSTjB6UFdYRDF2dnFNZDlRRFoxbUVTMGFMZW9QMEp3eUpwdnhDSkRZVDhnNExfYXcxYXdJVDJ0cFRWYXhIalVsRmFxdW1jUTdnV05xeHI2bzQ1dg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "asyl",
+  "date": "2026-12-06",
+  "slug": "0835c8bc53da7e70",
+  "created_at": "2026-12-06T20:28:02.226286+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

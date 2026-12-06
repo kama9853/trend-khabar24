@@ -1,0 +1,55 @@
+{
+  "title": "Formula 1 Weekend Continues in Abu Dhabi",
+  "description": "The Formula 1 season continues at the Yas Marina Circuit in Abu Dhabi, with teams focusing on tyre strategy and qualifying results.",
+  "category": "Sports",
+  "image_query": "Formula 1 Yas Marina Circuit race car",
+  "paragraphs": [
+    "The Formula 1 season is currently underway at the Yas Marina Circuit for the Abu Dhabi Grand Prix. As teams navigate the final stages of the event, focus has shifted toward tactical tyre strategy options to manage performance on the track.",
+    "In the lead-up to the race, Hadjar secured pole position on the Soft tyre compound, according to reports from Pirelli. The Abu Dhabi Grand Prix is set to remain a fixture on the Formula 1 calendar until 2040 following a long-term agreement, as reported by ESPN."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Abu Dhabi Grand Prix: Formula One 2026 – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/06/abu-dhabi-grand-prix-formula-one-2026-live"
+    },
+    {
+      "title": "Formula 1 - What are the tyre strategy options for the Abu Dhabi GP?",
+      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6"
+    },
+    {
+      "title": "ESPN - Abu Dhabi to remain on F1 calendar until 2040 with new deal",
+      "url": "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1"
+    },
+    {
+      "title": "Pirelli - Hadjar claims maiden Yas Marina pole on Soft - Pirelli",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VcWxIWldxcTdldV80dDFnT0lrckloeTFMZWVZbWU1MEdFazkwUUg3T2xOc2RhTVRsYXVsX0Z2OVkxcVpWOXRrUFdKcTZETjZ0UmZNMGwzeUVBQ0lQMmd2czdfQkVhV3ZVN0tiY0dtbGJhTlA5UGUza1F6UQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "driver of the day",
+  "date": "2026-12-06",
+  "slug": "fcffae9e48f2934b",
+  "created_at": "2026-12-06T20:21:34.299566+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/DfdqPXMK/9c66f7554604.jpg",
+    "alt": "SPORTS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

@@ -46,5 +46,15 @@
   "topic": "vivant 映画 感想",
   "date": "2026-12-06",
   "slug": "2b36b65ac3a9eb3b",
-  "created_at": "2026-12-06T19:54:59.033562+05:30"
+  "created_at": "2026-12-06T19:54:59.033562+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
 }

@@ -1,0 +1,40 @@
+{
+  "title": "Revierderby zwischen Schalke 04 und Borussia Dortmund: Vorberichte und Personalsorgen",
+  "description": "Vor dem anstehenden Revierderby zwischen Schalke 04 und Borussia Dortmund gibt es Berichte über personelle Engpässe bei der Borussia.",
+  "category": "Sport",
+  "image_query": "Schalke 04 vs Borussia Dortmund football match stadium",
+  "paragraphs": [
+    "Im Vorfeld des Revierderbys zwischen dem FC Schalke 04 und Borussia Dortmund berichten verschiedene Medien über die Ausgangslage der Partie. Laut Informationen von 'Terrikon' muss Borussia Dortmund dabei auf einen wichtigen Verteidiger verzichten.",
+    "Zudem melden 'Stavka TV' und 'Tribuna.uz', dass Prognosen und erste Informationen zu den Mannschaftsaufstellungen für das Duell kursieren. Da die Berichterstattung über die genaue personelle Situation und die offiziellen Kaderlisten variiert, bleibt die finale Aufstellung abzuwarten."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Ставка ТВ - Шальке — Боруссия: прогноз (кэф 2.3) на 6 декабря 2026",
+      "url": "https://stavka.tv/matches/soccer/06-12-2026-schalke-04-borussia-dortmund"
+    },
+    {
+      "title": "Tribuna.uz - Бундеслига. Стали известны составы на матч «Шальке» — «Боруссия Д»",
+      "url": "https://tribuna.uz/ru/news/bundesliga-stali-izvestni-sostavi-na-match-shalke-borussiya-d-1441784/"
+    },
+    {
+      "title": "Террикон - Боруссия потеряла ключевого защитника перед дерби с Шальке",
+      "url": "https://terrikon.com/posts/594499"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "шальке 04 – боруссия",
+  "date": "2026-12-06",
+  "slug": "e6832086b5fd6e2a",
+  "created_at": "2026-12-06T20:21:43.020182+05:30"
+}

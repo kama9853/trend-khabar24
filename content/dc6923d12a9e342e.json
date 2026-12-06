@@ -51,5 +51,15 @@
   "topic": "josephine movie",
   "date": "2026-12-06",
   "slug": "dc6923d12a9e342e",
-  "created_at": "2026-12-06T19:11:45.385406+05:30"
+  "created_at": "2026-12-06T19:11:45.385406+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/C3sTZtks/5aad6a45389d.jpg",
+    "alt": "ENTERTAINMENT editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
 }

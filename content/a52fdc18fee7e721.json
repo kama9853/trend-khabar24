@@ -1,0 +1,35 @@
+{
+  "title": "ラ・リーガ：アスレティック・ビルバオ対レアル・マドリード戦の展望と選手状況",
+  "description": "ラ・リーガのアスレティック・ビルバオ対レアル・マドリード戦に向け、両チームの選手状況や試合の見どころを各メディアの報道に基づき紹介します。",
+  "category": "スポーツ",
+  "image_query": "Athletic Bilbao vs Real Madrid, La Liga, football match",
+  "paragraphs": [
+    "ラ・リーガのアスレティック・ビルバオ対レアル・マドリード戦を控え、各メディアがチーム状況を報じている。MARCAによると、レアル・マドリードのキリアン・エムバペ選手が体調不良により先発から外れる可能性があると伝えられており、チームは新たな攻撃のオプションを検討している模様だ。",
+    "一方で、Qué Pasa Noticiasは、ジュード・ベリンガム選手とエンドリッキ選手が同試合に出場可能であることを報じている。試合に向けた各メディアの分析や予測が報じられているが、最新の先発メンバーや試合結果については、公式発表や各報道機関の情報を確認する必要がある。"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MARCA - Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html"
+    },
+    {
+      "title": "Qué Pasa Noticias - Raleigh - Jude Bellingham y Endrick, disponibles para jugar contra el Athletic",
+      "url": "https://quepasamedia.com/deportes/jude-bellingham-y-endrick-disponibles-para-jugar-contra-el-athletic/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "athletic vs real madrid",
+  "date": "2026-12-06",
+  "slug": "a52fdc18fee7e721",
+  "created_at": "2026-12-06T20:18:48.556380+05:30"
+}

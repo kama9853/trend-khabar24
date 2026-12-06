@@ -41,5 +41,15 @@
   "topic": "অস্ট্রেলিয়া জাতীয় ক্রিকেট দল",
   "date": "2026-12-06",
   "slug": "4ee5fb36c47f89ef",
-  "created_at": "2026-12-06T19:29:20.574409+05:30"
+  "created_at": "2026-12-06T19:29:20.574409+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
 }

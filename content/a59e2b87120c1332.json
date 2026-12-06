@@ -41,5 +41,15 @@
   "topic": "once upon a time... in hollywood",
   "date": "2026-12-06",
   "slug": "a59e2b87120c1332",
-  "created_at": "2026-12-06T19:52:34.705419+05:30"
+  "created_at": "2026-12-06T19:52:34.705419+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
 }

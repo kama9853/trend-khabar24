@@ -1,0 +1,45 @@
+{
+  "title": "Norovirus : des cas signalés sur des navires de croisière et des vols",
+  "description": "Plusieurs cas de norovirus ont été identifiés sur le navire AIDAbella et des vols de la compagnie Condor, entraînant des mesures sanitaires.",
+  "category": "Santé",
+  "image_query": "cruise ship AIDAbella, norovirus prevention, medical health warning",
+  "paragraphs": [
+    "Des cas de norovirus ont été confirmés à bord du navire de croisière AIDAbella, selon des informations relayées par les sites spécialisés Kreuzfahrttester et Schiffe und Kreuzfahrten. La situation a conduit les autorités locales en République dominicaine à imposer une interdiction de débarquement pour les passagers.",
+    "Parallèlement, la publication Touristik Aktuell rapporte que le norovirus a également été identifié comme la cause de problèmes de santé survenus lors de vols opérés par la compagnie aérienne Condor. De son côté, France 3 Régions rappelle les risques sanitaires liés aux contaminations croisées et aux bactéries dans le cadre de la restauration collective."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "touristik aktuell - Kranke Urlauber auf Condor-Flügen: Norovirus war die Ursache",
+      "url": "https://www.touristik-aktuell.de/verkehr/kranke-urlauber-auf-condor-fluegen-norovirus-war-die-ursache/"
+    },
+    {
+      "title": "Der Kreuzfahrttester - AIDAbella: Gesundheitsamt bestätigt Norovirus-Fälle – Spur führt zur Kreuzfahrt",
+      "url": "https://kreuzfahrttester.com/2026/12/04/aidabella-norovirus-gesundheitsamt-condor-kreuzfahrt/"
+    },
+    {
+      "title": "Schiffe und Kreuzfahrten - Magen-Darm auf AIDAbella: Landgangsverbot in der Dominikanischen Republik",
+      "url": "https://www.schiffe-und-kreuzfahrten.de/news/norovirus-auf-aidabella-landgangsverbot-in-der-dominikanischen-republik/24303/"
+    },
+    {
+      "title": "France 3 Régions - Buffet à volonté : norovirus, bactéries et contamination croisée, les vrais risques pour votre santé - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0p4WHZ1czZKMkw0X0tjMnFpdW05WG1XenNQaWQ5WHI0OHFvQ2RSRzdmLUdTNGpRdGFqTmdpYThLZzN6cHJpRng3MXZPXzA5TGxwZzh1OTUySk1UVUhJaExzYlVBX2JzazdCNkd6U2Q3cm5RdEJPdElmVFFzYTRuT1ozTkoxY2R5U0xTV240a2FfS2x0RkZOZkk4WVdCSklyYVVuWnBCUlRDRVZwaE1ic3I4VXZTMWxMWEVhV3ctbEJSZEpDZlc0V0RENjRLdmNXd1dOcU9NX1UyMlNzdURSWmJMU040SDhtWUdUQ2RVbWhkdUZQWnA1bXBR?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "norovirus",
+  "date": "2026-12-06",
+  "slug": "1b5212e013b10851",
+  "created_at": "2026-12-06T20:34:41.958145+05:30"
+}

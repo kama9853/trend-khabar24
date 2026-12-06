@@ -1,0 +1,50 @@
+{
+  "title": "تغطية مباراة بشكتاش وسامسون سبور في الدوري التركي",
+  "description": "ملخص لأبرز أحداث مواجهة بشكتاش وسامسون سبور ضمن منافسات الدوري التركي الممتاز لكرة القدم.",
+  "category": "الرياضة",
+  "image_query": "Besiktas vs Samsunspor football match",
+  "paragraphs": [
+    "شهدت مواجهة بشكتاش وسامسون سبور ضمن منافسات الدوري التركي الممتاز أحداثاً مثيرة، حيث تضمنت المباراة تسجيل أهداف وحالات طرد، مما أضفى طابعاً من الحماس على اللقاء وفقاً لما نقلته تقارير إعلامية.",
+    "وتأتي هذه المباراة في إطار الجولات التنافسية للدوري التركي، حيث تتابع الجماهير الرياضية أداء الفريقين وتشكيلاتهم الفنية التي تم الإعلان عنها قبل انطلاق المواجهة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Haber Global - Beşiktaş-Samsunspor maçından nefes kesen kareler! Gol, kırmızı kart ve heyecan",
+      "url": "https://haberglobal.com/spor/besiktas-samsunspor-macindan-nefes-kesen-kareler-gol-kirmizi-kart-ve-heyecan-556806"
+    },
+    {
+      "title": "TOD - تابع بشكتاش ضد سامسون سبور - TOD",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMU1DOU5ZbjhqcWJJd09QY01ycHpMOXBuQjdUMEpkbGpxeEp6UVVLM3FHanFzZW5VeS1QUFZjNWlFeUtDd1BaMWVsSmMtZ0NXVXNxcGNua1JicVU0TXJFelF6U0VGa3BRd3F4d2NNeUtXX0x2b2tfdG1xYjdZdjIzZjNNUndpaURXSUVxalFNa0p2MFd2SzhhaQ?oc=5"
+    },
+    {
+      "title": "YSscores - تشكيلة مباراة بشكتاش وسامسون سبور في الدوري التركي الممتاز يوم الأحد - YSscores",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDNpLTFYanEzYkEyWlVydVN3a3Q2ZWl3cWNmSHFjaXpVbUx4NTRMN25FckZIRmN1clpjSERzSU84YnFKd0Jmemp5czZEUEVqSHkxSV9NUmhseGZiTnEta28wSkw1WC1wbklkV1FLU19GcFBxY0ItVHlDTF9GdkV3SXdfQjk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "beşiktaş - samsunspor",
+  "date": "2026-12-06",
+  "slug": "512e1f54629b477b",
+  "created_at": "2026-12-06T20:25:54.868210+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

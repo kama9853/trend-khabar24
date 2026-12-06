@@ -1,0 +1,50 @@
+{
+  "title": "Miss France 2027 : les préparatifs et le parcours des candidates",
+  "description": "Alors que l'élection de Miss France 2027 approche, Laëtitia Roguet, élue Miss Réunion 2026, se prépare pour le concours national après avoir passé les épreuves de culture générale.",
+  "category": "Société",
+  "image_query": "Miss France pageant stage, beauty queen contestant",
+  "paragraphs": [
+    "La course à la couronne de Miss France 2027 est lancée. Parmi les prétendantes au titre, Laëtitia Roguet, sacrée Miss Réunion 2026, a officiellement rejoint les rangs des candidates en lice pour la grande finale nationale.",
+    "Dans le cadre de leur préparation, les candidates ont été soumises au traditionnel test de culture générale, une étape incontournable du concours. Parallèlement, TF1 Info revient sur l'histoire de l'émission, rappelant les défis logistiques et les tensions qui ont pu marquer les premières retransmissions télévisées de cet événement emblématique."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "TF1 Info - Le jour où… la première élection de Miss France à la télé a viré au chaos : \"J'ai cru que nous allions avoir une émeute\"",
+      "url": "https://www.tf1info.fr/culture/miss-france-2027-le-jour-ou-la-premiere-election-de-miss-france-a-la-tele-a-vire-au-chaos-j-ai-cru-que-nous-allions-avoir-une-emeute-2480121.html"
+    },
+    {
+      "title": "TF1+ - Miss Réunion 2026 est Laëtitia ROGUET (Candidate à Miss France 2027)",
+      "url": "https://www.tf1.fr/tf1/miss-france/videos/miss-reunion-2026-est-laetitia-roguet-candidate-a-miss-france-2027_xt-20261203-4626.html"
+    },
+    {
+      "title": "La République des Pyrénées - Miss France 2027 : faites-vous mieux que les candidates au test de culture générale ? Découvrez les questions et les réponses",
+      "url": "https://www.larepubliquedespyrenees.fr/societe/mode/miss-france-2027-faites-vous-mieux-que-les-candidates-au-test-de-culture-generale-decouvrez-les-questions-et-les-reponses-31799666.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "election de miss france",
+  "date": "2026-12-06",
+  "slug": "76520c1ca31970cc",
+  "created_at": "2026-12-06T20:31:59.284478+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}

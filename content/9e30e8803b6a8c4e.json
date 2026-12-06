@@ -1,0 +1,60 @@
+{
+  "title": "Destaques de Lyon: Esporte e Cultura em Foco",
+  "description": "Confira as últimas notícias sobre o Olympique Lyonnais, o falecimento de Robert Nouzaret e as celebrações da Fête des Lumières na França.",
+  "category": "Notícias",
+  "image_query": "Olympique Lyonnais stadium, Fête des Lumières Lyon, French football",
+  "paragraphs": [
+    "O cenário esportivo em Lyon está movimentado com a cobertura da partida entre Troyes e Lyon pelo Campeonato Francês, realizada neste domingo, 6 de dezembro de 2026. Além das competições em campo, o clube lamentou o falecimento de Robert Nouzaret, ex-jogador da equipe, aos 83 anos, conforme reportado por veículos especializados.",
+    "Paralelamente às atividades esportivas, a cidade de Lyon celebra a tradicional Fête des Lumières. O evento, conhecido por suas exibições luminosas, atrai visitantes e moradores, com orientações locais sugerindo estratégias para aproveitar as festividades evitando grandes aglomerações e o frio intenso da estação."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    8,
+    10
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - \"C'est beau, c'est féerique\" : la magie de la Fête des Lumières opère à Lyon",
+      "url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/c-est-beau-c-est-feerique-la-magie-de-la-fete-des-lumieres-opere-a-lyon_8317140.html"
+    },
+    {
+      "title": "Actu.fr - Fête des Lumières 2026 à Lyon : cette astuce pour en profiter loin de la foule et à l'abri du froid",
+      "url": "https://actu.fr/auvergne-rhone-alpes/villeurbanne_69266/fete-des-lumieres-2026-a-lyon-cette-astuce-pour-en-profiter-loin-de-la-foule-et-a-l-abri-du-froid_65144367.html"
+    },
+    {
+      "title": "LANCE! - Tempo Real | Troyes x Lyon - LANCE!",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPby1WM0R1d2FCRjNVRGNub2dIc0Q2eDhLS1A4MGw3V014NmtpclVYdXhlZUQzWi1WR3RvbkNxLXRLbmt5bVVyMjZkeXNvUnh5aGJqR2g1SWhXMDU3WlhYY0o3UGEzcXpQbTlwdzRpSmFjMm95SFdPWlkyQzBYU2JCLW1ycjl5Qy1LdHc?oc=5"
+    },
+    {
+      "title": "Tu Futbolero - Robert Nouzaret, ex-jogador do Lyon, morre aos 83 anos - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXUxbjZQS0xWRzFKRnQ4OVN1aVBaTWV3VUdLc0QwUjhJYVdndmpmUkxmQmROTThOcUpRR2VncmJpeGdlMmgyanJJSjRQZ0Q4WC0zZ2QzZDJhRVFCSk5RMHBOb01hMzlPanliMDdhVHBINjlCOVh4VGNiM09wbVVGU3BGR0pRS21rY2xRaUszZ1B6YWRBSHpyM25Ta0lZMUZz?oc=5"
+    },
+    {
+      "title": "Flashscore.pt - Troyes vs Lyon 06/12/2026 AO VIVO | Futebol - Flashscore.pt",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWJkcXZ1Y3ZfeEE4VlVONmphdzI0U3hWTV81YjR6c3ppaHhidTd1cTFUMXhwV1liSVl4ZVFWTFVPS2hQdk9TUGVmLVJYOGxXZmh2MzdzaC1tUkR1MEl4TVBYVFNaa3NBcThpQ0lPZTBCUEpaQzlLYVpjVXVJc2xXODhnMmgtNnIxUS1KR0lQYm1nUXRoQktuNjNvaHZ3dnBTN1pESXZrQUJxbjNWVGpUMWRPbC1JZUd0NlE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lyon",
+  "date": "2026-12-06",
+  "slug": "9e30e8803b6a8c4e",
+  "created_at": "2026-12-06T20:20:21.770667+05:30",
+  "image": {
+    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
+    "alt": "NEWS editorial graphic",
+    "fallback": false,
+    "image_version": 14,
+    "generated": true,
+    "graphic": true,
+    "author": "Trend Khabar 24",
+    "license": "Original editorial graphic"
+  }
+}
