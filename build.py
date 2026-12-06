@@ -104,7 +104,7 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("image_version") != 13:
+    if image.get("image_version") not in (13, 14):
         return ""
 
     remote = str(image.get("remote_url", ""))
@@ -209,7 +209,7 @@ def image_credit(a):
         "license_url", ""
     )
 
-    parts = ["AI-generated illustration — not an actual news photo" if image.get("generated") else "संदर्भ चित्र"]
+    parts = ["Editorial graphic — not a news photo" if image.get("graphic") else "AI-generated illustration — not an actual news photo" if image.get("generated") else "संदर्भ चित्र"]
     if image.get("modified"):
         parts.append("Resized or modified")
 
