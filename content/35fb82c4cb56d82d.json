@@ -52,13 +52,13 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/C3sTZtks/5aad6a45389d.jpg",
-    "alt": "ENTERTAINMENT editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/fddk1cYx/c1bbb4fceb79.jpg",
+    "alt": "AI-generated illustration: Bad Bunny Named Spotify's Global Top Artist for Record Fifth Time",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

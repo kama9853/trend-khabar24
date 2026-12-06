@@ -38,13 +38,20 @@
   "slug": "586481277054b4d2",
   "created_at": "2026-12-06T19:53:33.260754+05:30",
   "image": {
-    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
-    "alt": "NEWS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg/1280px-Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Birch_Bayh_Federal_Building_%26_U.S._Courthouse_-_Jan_2012.jpg",
+    "author": "Richie Diesterheft",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "File:Exterior of the Birch Bayh Federal Building & U.S. Courthouse - Jan 2012.jpg",
+    "description": "Exterior of the Birch Bayh Federal Building & U.S. Courthouse",
+    "remote_url": "https://i.ibb.co/hSkhL2q/bd1b026b19f3.jpg",
+    "alt": "Context photo: courthouse exterior",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }

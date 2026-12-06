@@ -43,13 +43,20 @@
   "slug": "aaf206fe9a905cec",
   "created_at": "2026-12-06T19:47:52.655602+05:30",
   "image": {
-    "remote_url": "https://i.ibb.co/DfdqPXMK/9c66f7554604.jpg",
-    "alt": "SPORTS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG/1280px-Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Hampshire_Police_cars_in_Newport_Staplers_Road_during_Isle_of_Wight_Festival_2012_traffic_congestion.JPG",
+    "author": "Editor5807",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Hampshire Police cars in Newport Staplers Road during Isle of Wight Festival 2012 traffic congestion.JPG",
+    "description": "Hampshire Police cars, in Staplers Road, Newport, Isle of Wight. They were there to help deal with traffic congestion during the Isle of Wight Festival 2012, where waterlogged grounds were causing a nightmare in getting vehicles on site.",
+    "remote_url": "https://i.ibb.co/JWD2T9F2/b3921a8ff7c3.jpg",
+    "alt": "Context photo: road traffic congestion cars",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }

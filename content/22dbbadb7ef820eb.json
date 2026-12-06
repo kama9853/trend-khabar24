@@ -62,13 +62,13 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
-    "alt": "NEWS editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/Mk0zJmbW/a8c0d6dcf503.jpg",
+    "alt": "AI-generated illustration: Valencia da la bienvenida a la Navidad con el encendido de luces y un espectáculo piromusical",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

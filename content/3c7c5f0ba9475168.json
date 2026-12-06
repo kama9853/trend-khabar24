@@ -62,13 +62,13 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/fYHG4jPh/e60a7860de6e.jpg",
-    "alt": "TECHNOLOGY editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/kgmbdHgR/ae5e314eca7f.jpg",
+    "alt": "AI-generated illustration: UK Government Announces Ransomware Payment Ban for Public Sector",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

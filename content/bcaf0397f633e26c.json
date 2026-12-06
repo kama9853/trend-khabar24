@@ -62,13 +62,20 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
-    "alt": "NEWS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg/1280px-Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don%2C_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_clouds_and_blue_sky_with_water_reflection_of_an_island_hosting_trees_at_sunrise_in_Si_Phan_Don,_Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Colorful clouds and blue sky with water reflection of an island hosting trees at sunrise in Si Phan Don, Laos.jpg",
+    "description": "Colorful clouds and blue sky with water reflection of an island hosting a Samanea saman (rain tree) and other trees, at sunrise, in Don Det, Si Phan Don, Laos.",
+    "remote_url": "https://i.ibb.co/TDh8zx7Q/df680c29acec.jpg",
+    "alt": "Context photo: rain clouds sky",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }

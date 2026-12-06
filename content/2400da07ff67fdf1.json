@@ -83,13 +83,13 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
-    "alt": "NEWS editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/LzTYVzkP/79d68e380a7e.jpg",
+    "alt": "AI-generated illustration: Tunisie : actualités économiques et enjeux environnementaux",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

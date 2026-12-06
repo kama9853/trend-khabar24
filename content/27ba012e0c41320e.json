@@ -47,13 +47,13 @@
     "fallback": true
   },
   "image": {
-    "remote_url": "https://i.ibb.co/nMW9Z1Y3/102621a19261.jpg",
-    "alt": "NEWS editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/RkSFTqHp/a03ceb3d1fc5.jpg",
+    "alt": "AI-generated illustration: Justiça autoriza retomada de transmissões ao vivo no Discord para maiores de 18 anos",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

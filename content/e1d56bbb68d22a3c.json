@@ -43,13 +43,20 @@
   "slug": "e1d56bbb68d22a3c",
   "created_at": "2026-12-06T19:29:29.991756+05:30",
   "image": {
-    "remote_url": "https://i.ibb.co/j9Nxz5J5/27e58aa07cd6.jpg",
-    "alt": "BUSINESS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gold_bullion_1.jpg/1280px-Gold_bullion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold_bullion_1.jpg",
+    "author": "Szaaman",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Gold bullion 1.jpg",
+    "description": "Gold bar with a weight of 400 troy-ounces (12.441 kg). Gold bars of this size are usually used only for banking purposes",
+    "remote_url": "https://i.ibb.co/qXt887D/01948da5a5df.jpg",
+    "alt": "Context photo: gold bullion bars",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }

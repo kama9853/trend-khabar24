@@ -53,13 +53,13 @@
     "fallback": true
   },
   "image": {
-    "remote_url": "https://i.ibb.co/C3sTZtks/5aad6a45389d.jpg",
-    "alt": "ENTERTAINMENT editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/B5QSwTyB/ca742b5a9adb.jpg",
+    "alt": "AI-generated illustration: Don Toliver Releases New Album 'NITROUS'",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

@@ -47,13 +47,13 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/DfdqPXMK/9c66f7554604.jpg",
-    "alt": "SPORTS editorial graphic",
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "remote_url": "https://i.ibb.co/8nH8VRr1/2e75bd0d62d6.jpg",
+    "alt": "AI-generated illustration: Darts-WM 2027: Luke Humphries gibt Kampfansage ab",
     "fallback": false,
-    "image_version": 14,
+    "image_version": 17,
     "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "modified": true
   }
 }

@@ -33,13 +33,20 @@
   "slug": "29489098c02abcad",
   "created_at": "2026-12-06T19:32:25.661201+05:30",
   "image": {
-    "remote_url": "https://i.ibb.co/j9Nxz5J5/27e58aa07cd6.jpg",
-    "alt": "BUSINESS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2017-10-05_06_20_26_Upper_air_computer_workstation_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-10-05_06_20_26_Upper_air_computer_workstation_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:2017-10-05 06 20 26 Upper air computer workstation at the National Weather Service's Baltimore-Washington Weather Forecast Office in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
+    "description": "Upper air computer workstation at the National Weather Service's Baltimore/Washington Weather Forecast Office in the Dulles section of Sterling, Loudoun County, Virginia",
+    "remote_url": "https://i.ibb.co/xS34dcWV/af731ab0b31a.jpg",
+    "alt": "Context photo: computer workstation office",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }

@@ -47,13 +47,20 @@
     "image_version": 6
   },
   "image": {
-    "remote_url": "https://i.ibb.co/DfdqPXMK/9c66f7554604.jpg",
-    "alt": "SPORTS editorial graphic",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cricket_pitch_and_Korman_Stadium_%28March_14%2C_2015%29.jpg/1280px-Cricket_pitch_and_Korman_Stadium_%28March_14%2C_2015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Cricket_pitch_and_Korman_Stadium_(March_14,_2015).jpg",
+    "author": "Julie Lyn from Washington, DC, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Cricket pitch and Korman Stadium (March 14, 2015).jpg",
+    "description": "After Cyclone Pam",
+    "remote_url": "https://i.ibb.co/yBmD7KWX/240f0b72d10e.jpg",
+    "alt": "Context photo: cricket stadium pitch",
     "fallback": false,
-    "image_version": 14,
-    "generated": true,
-    "graphic": true,
-    "author": "Trend Khabar 24",
-    "license": "Original editorial graphic"
+    "image_version": 17,
+    "generated": false,
+    "modified": true,
+    "contextual": true,
+    "verification": "metadata only; not event verified"
   }
 }
