@@ -369,6 +369,7 @@ RULES:
 - Use natural language for the target country.
 - Write an accurate SEO-friendly title.
 - Write an accurate SEO description.
+- Return 3 to 6 natural search phrases in the target language, grounded in the supplied headlines. No invented search volume, no keyword stuffing.
 - Do not use misleading clickbait.
 - Do not add unsupported details.
 - Do not publish rumors as confirmed facts.
@@ -387,6 +388,7 @@ Required JSON format:
   "description": "SEO description",
   "category": "News category",
   "image_query": "English image search keywords",
+  "keywords": ["Relevant search phrase"],
   "paragraphs": ["Paragraph 1", "Paragraph 2"],
   "verified": false,
   "requires_review": true,
@@ -497,6 +499,8 @@ uncertain or potentially harmful claims.
             )
 
         article[key] = value.strip()
+    keywords = article.get("keywords", [])
+    article["keywords"] = list(dict.fromkeys(k.strip()[:100] for k in keywords if isinstance(k,str) and k.strip()))[:6] if isinstance(keywords,list) else []
     image_query = article.get("image_query", "")
     article["image_query"] = image_query.strip()[:200] if isinstance(image_query, str) else ""
     paragraphs = article.get(
