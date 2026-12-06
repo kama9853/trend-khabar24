@@ -146,7 +146,7 @@ def existing_posts():
 def image_html(article):
 
     image = article.get("image") or {}
-    if image.get("image_version") not in (13, 14, 15, 16, 17):
+    if image.get("image_version") not in (13, 14, 15, 16, 17, 18):
         return ""
 
     remote = str(image.get("remote_url") or "")
@@ -159,7 +159,7 @@ def image_html(article):
         file = (PUBLIC / path).resolve()
         if not file.is_relative_to(PUBLIC.resolve()) or not file.is_file():
             return ""
-        if image.get("image_version") not in (13, 14, 15, 16, 17):
+        if image.get("image_version") not in (13, 14, 15, 16, 17, 18):
             return ""
         url = SITE_URL + "/" + quote(path, safe="/")
 
