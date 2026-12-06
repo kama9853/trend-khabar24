@@ -104,7 +104,7 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("image_version") not in (13, 14):
+    if image.get("image_version") not in (13, 14, 15):
         return ""
 
     remote = str(image.get("remote_url", ""))
@@ -2317,3 +2317,21 @@ print("Google News articles:", news_count)
 print("=" * 50)
 
 # END OF GLOBAL SEO 3.0
+
+# V15: article discovery and sharing; preserve existing URLs and layouts.
+for a in A:
+    target = O / (a["slug"] + ".html")
+    if not target.is_file(): continue
+    content = target.read_text(encoding="utf-8")
+    keys = a.get("keywords") or [a.get("topic"), a.get("category")]
+    keys = list(dict.fromkeys(k.strip()[:100] for k in keys if isinstance(k,str) and k.strip()))[:6]
+    tags = "".join(f'<span class="tk-tag">{E(k)}</span>' for k in keys)
+    url = BASE + "/" + a["slug"] + ".html"
+    x = "https://twitter.com/intent/tweet?url=" + quote(url,safe="") + "&text=" + quote(a.get("title", ""),safe="")
+    extra = f'<section class="tk-discovery"><div>{tags}</div><div class="share-buttons"><a href="{E(x)}" target="_blank" rel="noopener noreferrer">X</a><button type="button" data-tk-share>Share / Copy link</button></div></section>'
+    content = content.replace("</article>", extra+"</article>",1)
+    content = content.replace("</body>", '<script src="/reach.js" defer></script></body>',1)
+    content = content.replace("</head>", '<link rel="stylesheet" href="/reach.css"></head>',1)
+    target.write_text(content,encoding="utf-8")
+write("reach.css", """.tk-discovery{margin:1.5rem 0}.tk-tag{display:inline-block;padding:.35rem .7rem;margin:.2rem;border:1px solid #94a3b8;border-radius:1rem;font-size:.85rem}.tk-discovery button{font:inherit;padding:.6rem 1rem;border:0;border-radius:.5rem;background:#164e87;color:white;cursor:pointer}img{max-width:100%;height:auto}""")
+write("reach.js", """document.addEventListener('click',async e=>{const b=e.target.closest('[data-tk-share]');if(!b)return;const url=document.querySelector('link[rel=canonical]')?.href||location.href;try{if(navigator.share){await navigator.share({title:document.title,url});}else if(navigator.clipboard){await navigator.clipboard.writeText(url);b.textContent='Copied';}else{prompt('Copy link',url);}}catch(e){if(e.name!=='AbortError')prompt('Copy link',url);}});""")
