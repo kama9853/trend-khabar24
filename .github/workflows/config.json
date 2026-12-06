@@ -1,0 +1,27 @@
+{
+  "name": "Trend Khabar 24",
+  "site_url": "https://trend-khabar24.pages.dev",
+  "daily_limit": 0,
+  "topics_per_country": 0,
+  "auto_publish": true,
+  "model": "gemini-3.1-flash-lite",
+  "contact": "",
+  "global_news": true,
+  "default_language": "hi",
+  "countries": [
+    {"geo": "IN", "language": "hi", "name": "India"},
+    {"geo": "US", "language": "en", "name": "United States"},
+    {"geo": "GB", "language": "en", "name": "United Kingdom"},
+    {"geo": "CA", "language": "en", "name": "Canada"},
+    {"geo": "AU", "language": "en", "name": "Australia"},
+    {"geo": "DE", "language": "de", "name": "Germany"},
+    {"geo": "FR", "language": "fr", "name": "France"},
+    {"geo": "ES", "language": "es", "name": "Spain"},
+    {"geo": "BR", "language": "pt", "name": "Brazil"},
+    {"geo": "SA", "language": "ar", "name": "Saudi Arabia"},
+    {"geo": "JP", "language": "ja", "name": "Japan"},
+    {"geo": "BD", "language": "bn", "name": "Bangladesh"}
+  ],
+  "minimum_sources": 2,
+  "multilingual_seo": true
+}
