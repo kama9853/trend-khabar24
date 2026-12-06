@@ -5,7 +5,7 @@ import requests
 from PIL import Image, ImageOps, ImageStat, ImageDraw
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'public'/'images'
-VERSION=16
+VERSION=17
 KEYS=[os.getenv('GEMINI_API_KEY'+('_'+str(i) if i>1 else ''),'').strip() for i in range(1,5)]
 KEYS=[k for k in KEYS if k]
 S=requests.Session(); S.headers['User-Agent']='TrendKhabar24/14 (news image attribution; github.com/kama9853/trend-khabar24)'
@@ -209,24 +209,50 @@ def graphic(a):
     b=io.BytesIO(); im.save(b,'JPEG',quality=85)
     return dict(remote_url=upload_imgbb(b.getvalue()),alt=text+' editorial graphic',fallback=False,image_version=VERSION,generated=True,graphic=True,author='Trend Khabar 24',license='Original editorial graphic')
 
+def cloudflare_image(a):
+    account=os.getenv('CLOUDFLARE_ACCOUNT_ID','').strip()
+    token=os.getenv('CLOUDFLARE_API_TOKEN','').strip()
+    if not re.fullmatch(r'[a-fA-F0-9]{32}',account) or not token:
+        raise Deferred('Cloudflare credentials missing or invalid')
+    context=' | '.join(str(a.get(k) or '')[:300] for k in ('image_query','topic','title','description'))
+    prompt=('Create a clearly stylized editorial illustration, not a documentary photograph. '
+            'Depict only generic objects and environments relevant to the topic. No identifiable people, '
+            'no violence, no actual event reconstruction, no logos, no lettering. '
+            'Landscape composition, central subject, professional news magazine art. Topic data: '+context)[:2048]
+    r=S.post('https://api.cloudflare.com/client/v4/accounts/'+account+'/ai/run/@cf/black-forest-labs/flux-1-schnell',headers={'Authorization':'Bearer '+token},json={'prompt':prompt,'steps':4},timeout=120)
+    if not r.ok: raise Deferred('Cloudflare HTTP '+str(r.status_code))
+    if r.headers.get('Content-Type','').startswith('image/'): data=r.content
+    else:
+        j=r.json()
+        if j.get('success') is False: raise Deferred('Cloudflare API rejected request')
+        result=j.get('result',j)
+        encoded=result.get('image') if isinstance(result,dict) else result
+        if not isinstance(encoded,str): raise Deferred('Cloudflare image missing')
+        data=base64.b64decode(encoded,validate=True)
+    im=picture(data)
+    print('CLOUDFLARE IMAGE OK',flush=True)
+    return save(im,a,dict(author='Trend Khabar 24 / Cloudflare FLUX',license='AI-generated illustration'),True)
+
 def main():
     files=list((ROOT/'content').glob('*.json'))
     # Quarantine every legacy image before any network request. Keep local files.
     for p in files:
         try:
             a=json.loads(p.read_text(encoding='utf-8')); old=a.get('image') or {}
-            if old and old.get('image_version') not in (13,14,15,VERSION):
+            if old and old.get('image_version') not in (13,14,15,16,VERSION):
                 a['quarantined_image']=old; a.pop('image',None); write_article(p,a)
         except Exception as e: print('Quarantine error',p.name,type(e).__name__,flush=True)
     vision_blocked=False
     generation_blocked=False
+    cf_blocked=False
+    cf_attempts=0
     processed=0
     for p in sorted(files,key=lambda p:p.stat().st_mtime):
         try:
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
-            if old.get('image_version') in (13,14,15,VERSION) and not old.get('graphic') and not old.get('fallback'): continue
+            if old.get('image_version') in (13,14,15,16,VERSION) and not old.get('graphic') and not old.get('fallback'): continue
             if a.get('image_retry_version')==VERSION and float(a.get('image_retry_after') or 0)>time.time(): continue
             if processed>=12: break
             processed+=1
@@ -239,6 +265,13 @@ def main():
                     vision_blocked=True
             if not new:
                 new=reference(a)
+            if not new and not cf_blocked and cf_attempts<1:
+                cf_attempts+=1
+                try: new=cloudflare_image(a)
+                except Exception as e:
+                    if 'ImgBB' in str(e): raise
+                    print('CLOUDFLARE DEFERRED',str(e) if isinstance(e,Deferred) else type(e).__name__,flush=True)
+                    cf_blocked=True
             if not new and not generation_blocked:
                 try:
                     context=json.dumps({k:a.get(k) for k in ('title','description','category')},ensure_ascii=False)
@@ -249,7 +282,7 @@ def main():
                     print('ILLUSTRATION DEFERRED',str(e) if isinstance(e,Deferred) else type(e).__name__,flush=True)
                     generation_blocked=True
             if not new:
-                a['image_retry_after']=int(time.time())+21600
+                a['image_retry_after']=int(time.time())+(900 if cf_attempts and not cf_blocked else 21600)
                 a['image_retry_version']=VERSION
                 write_article(p,a)
                 print('RETRY LATER',slug,flush=True)
