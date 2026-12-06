@@ -146,6 +146,9 @@ def existing_posts():
 def image_html(article):
 
     image = article.get("image") or {}
+    if image.get("image_version") != 13:
+        return ""
+
     remote = str(image.get("remote_url") or "")
     if urlparse(remote).scheme == "https" and urlparse(remote).netloc == "i.ibb.co":
         url = remote
@@ -156,7 +159,7 @@ def image_html(article):
         file = (PUBLIC / path).resolve()
         if not file.is_relative_to(PUBLIC.resolve()) or not file.is_file():
             return ""
-        if image.get("image_version") not in (11, 12):
+        if image.get("image_version") != 13:
             return ""
         url = SITE_URL + "/" + quote(path, safe="/")
 
