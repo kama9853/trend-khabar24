@@ -104,6 +104,9 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
+    if image.get("image_version") != 13:
+        return ""
+
     remote = str(image.get("remote_url", ""))
     if urlsplit(remote).scheme == "https" and urlsplit(remote).netloc == "i.ibb.co":
         return remote
