@@ -57,7 +57,7 @@ for file in (P / "content").glob("*.json"):
         print("Skipped:", file.name, str(error))
 
 A.sort(
-    key=lambda a: str(a.get("date", "")),
+    key=lambda a: (str(a.get("date", "")), str(a.get("created_at", ""))),
     reverse=True
 )
 
@@ -768,6 +768,12 @@ TREND <b>KHABAR 24</b>
 
 CARD_LABELS = {'hi': 'पूरी खबर पढ़ें', 'en': 'Read more', 'de': 'Weiterlesen', 'fr': 'Lire la suite', 'es': 'Leer más', 'pt': 'Leia mais', 'ar': 'اقرأ المزيد', 'ja': '続きを読む', 'bn': 'আরও পড়ুন'}
 
+def display_category(a):
+    value=str(a.get('category','खबरें'))
+    if a.get('language','hi')=='hi':
+        return {'sports':'खेल','news':'खबरें','business':'व्यापार','technology':'तकनीक','entertainment':'मनोरंजन','politics':'राजनीति','health':'स्वास्थ्य','world':'विश्व','education':'शिक्षा','finance':'वित्त','weather':'मौसम'}.get(value.lower(),value)
+    return value
+
 def card(a):
 
     slug = E(a["slug"])
@@ -776,9 +782,7 @@ def card(a):
 
     desc = E(a.get("description", ""))
 
-    category = E(
-        a.get("category", "खबरें")
-    )
+    category = E(display_category(a))
 
     date = E(a.get("date", ""))
 
@@ -899,7 +903,7 @@ for a in A:
     body = f"""
 <article>
 
-<span class="tag">{E(category)}</span>
+<span class="tag">{E(display_category(a))}</span>
 
 <h1>{E(title)}</h1>
 
