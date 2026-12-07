@@ -1,0 +1,71 @@
+{
+  "title": "Wettervorhersage für NFL-Spiele: Regen und Wind beeinflussen Spielplan",
+  "description": "Aktuelle Wetterprognosen für NFL-Spiele am Sonntag deuten auf schwierige Bedingungen durch Regen und Wind hin, die den Spielverlauf beeinflussen könnten.",
+  "category": "Sport",
+  "image_query": "NFL football game rainy weather, stadium in rain, American football players in bad weather",
+  "keywords": [
+    "NFL Wettervorhersage",
+    "Commanders Titans Wetter",
+    "NFL Spiele Sonntag Wetter",
+    "Regen und Wind NFL"
+  ],
+  "paragraphs": [
+    "Für die NFL-Spiele am kommenden Sonntag zeichnen sich laut Berichten von Yahoo Sports und WTOP News wetterbedingte Herausforderungen ab. Insbesondere für die Begegnung zwischen den Washington Commanders und den Tennessee Titans wird mit Regen und Wind gerechnet.",
+    "Wie WTOP News berichtet, könnten die meteorologischen Bedingungen den Spielplan und die taktische Ausrichtung der Teams maßgeblich beeinflussen. Die Washington Commanders thematisieren die Wetterlage ebenfalls in ihrem offiziellen Gameday-Blog zur Vorbereitung auf die Partie der Woche 13."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Sports - Two NFL games could get hit by nasty weather on Sunday",
+      "url": "https://sports.yahoo.com/nfl/articles/two-nfl-games-could-hit-033129530.html"
+    },
+    {
+      "title": "Washington Commanders - Gameday blog | Commanders vs. Titans, Week 13",
+      "url": "https://www.commanders.com/news/gameday-blog-commanders-vs-titans-week-13"
+    },
+    {
+      "title": "WTOP News - Commanders-Titans preview: Rain, wind may dictate game plan",
+      "url": "https://wtop.com/washington-commanders/2026/12/commanders-titans-preview-rain-wind-may-dictate-game-plan/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather tomorrow",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Mon, 7 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_D3_Ofc3jrsVdB1mMgbj4Zd-B-IGyKeY3nRfGDs3klF3BwM6n-0Nph9QgcHw",
+    "source": "Yahoo Sports",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Two NFL games could get hit by nasty weather on Sunday",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_D3_Ofc3jrsVdB1mMgbj4Zd-B-IGyKeY3nRfGDs3klF3BwM6n-0Nph9QgcHw"
+      },
+      {
+        "title": "Gameday blog | Commanders vs. Titans, Week 13",
+        "source": "Washington Commanders",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnZyGKFjFX68jLU7aAGH-QwZE0VwlypOqGRiwcd8R_AEAs9DkgWQR23FBhLD8"
+      },
+      {
+        "title": "Commanders-Titans preview: Rain, wind may dictate game plan",
+        "source": "WTOP News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZu6wePu8y8xir5FnY_InO8lDEDM4aGsHy19_U26J4pWAsAMWodn2su2tnusk"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "0b3a40c2bf0aca48",
+  "created_at": "2026-12-08T01:15:50.968438+05:30"
+}
