@@ -1,0 +1,83 @@
+{
+  "title": "تفاصيل تشكيلة مباراة إشبيلية ومالقة في الدوري الإسباني",
+  "description": "استعراض لأبرز التطورات والتشكيلات المعلنة لمواجهة إشبيلية ومالقة ضمن منافسات الدوري الإسباني لكرة القدم.",
+  "category": "رياضة",
+  "image_query": "Sevilla FC vs Malaga CF match stadium",
+  "keywords": [
+    "مباراة إشبيلية ومالقة",
+    "تشكيلة إشبيلية ومالقة",
+    "الدوري الإسباني",
+    "أخبار إشبيلية",
+    "مواجهات الدوري الإسباني"
+  ],
+  "paragraphs": [
+    "شهدت مواجهة الدوري الإسباني بين فريقي إشبيلية ومالقة إعلان التشكيلات الرسمية، حيث أفادت تقارير صحفية إسبانية بدخول كوتشوراشفيلي في التشكيلة الأساسية للمدرب غارسيا بلازا، مع استبعاد غوريدي من القائمة.",
+    "من جانب آخر، أشارت مصادر إعلامية إلى اعتماد المدرب فونيس على خطة تكتيكية جريئة في المباراة، مع إشراك لاروبيا وخواكين كظهيرين، بينما ضمت قائمة إشبيلية اللاعبين سكوري وأدريان للمشاركة في اللقاء."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Correo de Andalucía - Alineaciones confirmadas en el Sevilla-Málaga: Kochorashvili entra en el once de García Plaza por Guridi, que se queda fuera de la lista",
+      "url": "https://www.elcorreoweb.es/sevilla-fc/2026/12/07/alineaciones-confirmadas-sevilla-malaga-liga-137270476.html"
+    },
+    {
+      "title": "EL SEVILLISTA - Scuri y Adrián dentro de la convocatoria de 25 para enfrentarse al Málaga",
+      "url": "https://www.elsevillista.es/2026/12/scuri-y-adrian-dentro-de-la.html"
+    },
+    {
+      "title": "Diario Sur - Directo | Sevilla-Málaga: Atrevida apuesta de Funes, con Larrubia y Joaquín como 'carrileros'",
+      "url": "https://www.diariosur.es/malagacf/directo-sigue-sevillamalaga-20261207175958-di.html"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sevilla vs málaga",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA2pGPMo_f_geOOmzquBO7DFWMvEaD7ZRv3w4qW6IVdVYqSeAEVV0hoD0p0PY",
+    "source": "El Correo de Andalucía",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Alineaciones confirmadas en el Sevilla-Málaga: Kochorashvili entra en el once de García Plaza por Guridi, que se queda fuera de la lista",
+        "source": "El Correo de Andalucía",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA2pGPMo_f_geOOmzquBO7DFWMvEaD7ZRv3w4qW6IVdVYqSeAEVV0hoD0p0PY"
+      },
+      {
+        "title": "Scuri y Adrián dentro de la convocatoria de 25 para enfrentarse al Málaga",
+        "source": "EL SEVILLISTA",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhq1W21JAsGhWXv3PQwwakK4kCSwtl4A_8sAg7EBwrWN43Kx7UI5UDuLCAxMk"
+      },
+      {
+        "title": "Directo | Sevilla-Málaga: Atrevida apuesta de Funes, con Larrubia y Joaquín como 'carrileros'",
+        "source": "Diario Sur",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTypR4agz3rzYi9k4c9n1gghaD3aLoaYarPop8V8ah5IH10fPDu1YpjCkjQxQI"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "8a31cad3974a7897",
+  "created_at": "2026-12-08T01:44:33.156284+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/8a31cad3974a7897-0dd93fb2689c.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: تفاصيل تشكيلة مباراة إشبيلية ومالقة في الدوري الإسباني",
+    "fallback": false,
+    "image_version": 18,
+    "generated": true,
+    "modified": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Le Ghana réduit ses exportations d'électricité vers ses voisins",
+  "description": "Face à des tensions sur son réseau électrique national, le Ghana a suspendu ses livraisons d'électricité à trois pays voisins et réduit ses exportations vers la Côte d'Ivoire.",
+  "category": "Économie",
+  "image_query": "Ghana power grid electricity transmission lines",
+  "keywords": [
+    "Ghana électricité",
+    "exportations électricité Ghana",
+    "crise énergétique Ghana",
+    "coupures électricité Ghana"
+  ],
+  "paragraphs": [
+    "Le Ghana a pris des mesures drastiques pour stabiliser son approvisionnement énergétique intérieur. Selon Business Insider Africa et Sika Finance, le pays a suspendu ses exportations d'électricité vers trois pays voisins et a réduit de plus de 50 % ses livraisons destinées à la Côte d'Ivoire.",
+    "Parallèlement à ces restrictions régionales, le Ghana fait face à des difficultés sur son propre réseau. La compagnie d'électricité ghanéenne (ECG) a annoncé des coupures de courant programmées, notamment dans la capitale Accra ainsi que dans les régions de l'Est et de la Volta, afin de gérer les tensions actuelles sur le système électrique national."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Business Insider Africa - Ghana suspends scheduled electricity supplies to three West African countries and cuts exports to Côte d’Ivoire by more than half",
+      "url": "https://africa.businessinsider.com/local/markets/ghana-suspends-scheduled-electricity-supplies-to-three-west-african-countries-and/jllh42w"
+    },
+    {
+      "title": "Sika Finance - Électricité : Le Ghana réduit de 56% ses livraisons à la Côte d’Ivoire et suspend ses exportations vers 3 pays voisins - Sika Finance",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVnFWTWJlUThRM3RkXzRKa0pUbDFEWlZ1VWhjMzZrRW9vR1puTEx4R2t3TjNfRDNaWXRvNl95bHdIRE1wTmpyVFdGVmZXMS1NVVNJalV2TW5lYS1sVm1OU1prYXk0R1dITDNtVjVvN0VINmZKOUpSS1hrenBYRkEwVHk2SjNDcnhkWmI4V21fZlhoRlJzU0FmSW9GTkpsV3JuRk05OTJid0tKaFVPcVI5RkV6RTQwazE4cDdrd19tWlVwNzF2WEFPc2dYZHU5NDJELVc4THBEQTVWaGc3cU9VbUNpc2I1X1pKVDZ3Zg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ghana",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFy8YnHhrdgLDabnuD6_4Dk7Y-BkmuZdqBUKlhKcnpvgtNX-yi0iNDmONhz5k",
+    "source": "Business Insider Africa",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ghana suspends scheduled electricity supplies to three West African countries and cuts exports to Côte d’Ivoire by more than half",
+        "source": "Business Insider Africa",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFy8YnHhrdgLDabnuD6_4Dk7Y-BkmuZdqBUKlhKcnpvgtNX-yi0iNDmONhz5k"
+      },
+      {
+        "title": "ECG announces 4-day power outages in parts of Accra, Eastern and Volta Region: See affected areas",
+        "source": "Pulse Ghana",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhhXvFFDLF8zpD5NK_OIMLub529iYPJFYTmqwjpEM1u2TKdVwAlE8OmiXpOzw"
+      },
+      {
+        "title": "ECG announces eight-hour power outage in parts of Dodowa, Oyibi and Ashaley Botwe",
+        "source": "Asaase Radio",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT4D1rLNEl4Z60GhY0XdoGVlhmQLL596unRCgjwMsgUOwiZv3eiOwc8EMYL-4"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "ff31a24498f33950",
+  "created_at": "2026-12-08T01:48:10.968155+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/ff31a24498f33950-562663b55aa6.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Le Ghana réduit ses exportations d'électricité vers ses voisins",
+    "fallback": false,
+    "image_version": 18,
+    "generated": true,
+    "modified": true
+  }
+}

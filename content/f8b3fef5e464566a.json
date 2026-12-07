@@ -1,0 +1,66 @@
+{
+  "title": "Bank of Canada Expected to Raise Interest Rate Again",
+  "description": "Financial analysts anticipate a potential interest rate hike by the Bank of Canada as the central bank continues its efforts to manage inflation.",
+  "category": "Economy",
+  "image_query": "Bank of Canada building, Canadian currency, interest rate graph",
+  "keywords": [
+    "Bank of Canada interest rate",
+    "taux directeur Banque du Canada",
+    "Canada inflation outlook",
+    "Bank of Canada monetary policy"
+  ],
+  "paragraphs": [
+    "The Bank of Canada is widely expected to increase its key interest rate for the second consecutive time, according to reports from La Presse and Les Affaires. Financial observers are closely monitoring the central bank's upcoming decisions as it continues to navigate current economic conditions.",
+    "While the central bank maintains its focus on inflation targets, Conseiller.ca notes that the institution has been adjusting its policy tools. These anticipated rate hikes reflect ongoing efforts to stabilize the Canadian economy amidst persistent inflationary pressures."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "La Presse - Pour la deuxième fois de suite | La Banque du Canada devrait relever son taux directeur",
+      "url": "https://www.lapresse.ca/affaires/economie/2026-12-07/pour-la-deuxieme-fois-de-suite/la-banque-du-canada-devrait-relever-son-taux-directeur.php"
+    },
+    {
+      "title": "Les Affaires - Encore une hausse de taux en vue pour la Banque du Canada?",
+      "url": "https://www.lesaffaires.com/bourse/economie/encore-une-hausse-de-taux-en-vue-au-canada/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "taux directeur",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 7 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY_qhxsLBKW_bhstiTVfPNEmNvsEJgWdKvtF_5wfRkRQh5l2SmbX4Btr_O1J4",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pour la deuxième fois de suite | La Banque du Canada devrait relever son taux directeur",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY_qhxsLBKW_bhstiTVfPNEmNvsEJgWdKvtF_5wfRkRQh5l2SmbX4Btr_O1J4"
+      },
+      {
+        "title": "Encore une hausse de taux en vue pour la Banque du Canada?",
+        "source": "Les Affaires",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiqiR6oimQbDdOnLB4Y6Ab6N8h7pp0AYcSSUotmK0_APVPqHZGIgzvX9OVdC4"
+      },
+      {
+        "title": "Inflation : la Banque du Canada change ses outils, mais pas sa cible",
+        "source": "Conseiller.ca",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJdw_leNxm6jJTVnYKkgzf4s7VJ84ZI3YFA6WNZo-bSmzl24bHnqEVtxjJqn0"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "f8b3fef5e464566a",
+  "created_at": "2026-12-08T01:59:49.181112+05:30"
+}

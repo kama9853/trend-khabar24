@@ -1,0 +1,82 @@
+{
+  "title": "Severe thunderstorms and heatwaves impact Australia",
+  "description": "Severe weather warnings have been issued across Australia as parts of the country face intense heatwaves and damaging thunderstorms.",
+  "category": "Weather",
+  "image_query": "Australian severe thunderstorm lightning storm clouds",
+  "keywords": [
+    "severe thunderstorm warning Australia",
+    "Queensland storm damage",
+    "Western Australia heatwave and storms",
+    "weather warnings Australia",
+    "damaging winds and hail"
+  ],
+  "paragraphs": [
+    "Parts of Australia are currently experiencing severe weather conditions, with the Bureau of Meteorology issuing warnings for severe thunderstorms across both Queensland and Western Australia. In Queensland, storms have caused significant disruption, with The Courier Mail reporting that tens of thousands of residents were left without power following the severe weather events.",
+    "Western Australia is simultaneously grappling with an intensifying heatwave, which is expected to be accompanied by further storm activity in Perth and surrounding south-west communities. Additionally, Weatherzone has noted that a 'southerly buster' is contributing to damaging winds, hazardous surf, and thunderstorms across eastern parts of the country."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Courier Mail - Tens of thousands without power after storms smash southeast",
+      "url": "https://www.couriermail.com.au/news/queensland/weather/queensland-towns-to-swelter-in-46c-heat-as-extreme-heatwave-grips-state/news-story/874b4410406953395faeb4dfa1f94f74"
+    },
+    {
+      "title": "Brisbane Times - Storm batters south-east Queensland",
+      "url": "https://www.brisbanetimes.com.au/national/storm-batters-south-east-queensland-20261208-p61kke.html"
+    },
+    {
+      "title": "The Bureau of Meteorology - National weather forecast: Severe thunderstorms in WA and Qld - The Bureau of Meteorology",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc3N2WW02NnREb1RKdmNWRmtzc0NxRTkySHVBbVNidlI3ZHNmWWdFanhyajdycFFrajhiVDRxM3V2UFZVdVlHVDFIXzZkZlVLekQxcGhyRkRLX01jbXI4NnBxMkVHdk9waWppWXdyREhXMlZHcUh4V0xZR1RyQmJ1QWsycWJZQi1BS203bkFRNFBEOHc?oc=5"
+    },
+    {
+      "title": "News24 - WA heatwave intensifies as severe storms threaten Perth and south-west communities - News24",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbTBfZWVMaGpPLXIwdUdnOEpxRnNNa0kxa2hDOTFfMlRIYzR1TlVVNWFvZHVUaDRVZlpjWk4wZVpacllrbmh2cklDeHpPZ1MzRWJDQ3ZOVkpCLW1XS0daWXVJWGJZODIzdDVRVmVNNW1oaXNwdGN2TXE5QWVoaDFqS2JjOEJBOWlJZHFjQWtrQXpNbW9fMDNQclNNWEpEVTA5TEVIWXMyRTNhSThKVWIxZ0NaenZZWEJHejNuTXVHRjJCcjNkY0daWS1jczZ5V0JycFVDWUthQkI3SWExbVF0MkY3M0IzSk0zRVBoR1NvckJlYVRkWHlj0gH8AUFVX3lxTE5VQloyLXJ5R1ZfRjgxNW1sUUJqMkZQbk9yV2d6d3NHVWEyejRpM0NoWElNRXlkM001Tkh2d3lJODZabE1WNzZYYlR1ZTFVRnVYS05GZ0stZzRKZU1UZ1NmSWxYR1FMYjBQaUYtcFhYTzZNZ2Qya3lXNjNZMzBwdjkxM1FyNWFYcEZiLW41T09ROGFxbWR5LXhxOTRjSFBqNm5Ydi0xc204OXgzTFI0alJIRjdjWDVaN193X3pkd3ZxbjFDbHRzbUJXZnhJY0E1cTJwaEp5U29XRTlyNUVLZThJYXk0V0JGY1NQUzZ6Q3NMeDQzcGFtbGdFRzRjWQ?oc=5"
+    },
+    {
+      "title": "Weatherzone - Southerly buster causing damaging winds, hazardous surf and thunderstorms in eastern Australia - Weatherzone",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejhraGdESHBTekt5TGpYRUlKWWJCSEt5R1ZvenU0Z3kyMExZY1pIc2FJeEJ6ZWlqYWs1UHVPWWRKeHBpR0tzdzFSVmlaX2ZGa0VLeEFnTFFjd0t3ME9FRTk4NTFZVWNlYjQ4Yjk4dUVmWV9obDJKVU53dHFrUXY4NG03OHRnaUJESlZMTWV2X0o1WUlDeUdLTkloaVlfNmlvUEhwM18yMTVEZklRdkJHSGRaak0tM0lYVS1DRTlITHpTV0ltcEhjVy1xYkxOc0dhSENV?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "severe thunderstorms",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Mon, 7 Dec 2026 06:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs3kA3deGFN_Ysx5bX9ICNyDFThyD72rZ7d3q0OPSZM2foW93WZJPeqpYEkK4",
+    "source": "The Courier Mail",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tens of thousands without power after storms smash southeast",
+        "source": "The Courier Mail",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs3kA3deGFN_Ysx5bX9ICNyDFThyD72rZ7d3q0OPSZM2foW93WZJPeqpYEkK4"
+      },
+      {
+        "title": "Storm batters south-east Queensland",
+        "source": "Brisbane Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqTHx2cfW_KxWme9TbwJ6ZK0GgGHPTJZLKBQxeUsztvTbCC0G5FZC6zpJwZZc"
+      },
+      {
+        "title": "QLD Severe Thunderstorm Warning: Heavy Rain",
+        "source": "Early Warning Network",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE5jEgYlfAFRB_70p64YY2WVC-uIdlQ_vGXxz3vnTAbk7MG-UlJW2EAwM_op8"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "e69fe18143b784c5",
+  "created_at": "2026-12-08T01:34:16.030992+05:30"
+}

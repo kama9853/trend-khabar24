@@ -1,0 +1,77 @@
+{
+  "title": "Wettervorhersage für den 8. Dezember in Apulien",
+  "description": "Erfahren Sie die Wettervorhersage für den 8. Dezember in der Region Apulien, wo sonniges, aber kaltes Wetter mit Temperaturen bis zu 5 Grad erwartet wird.",
+  "category": "Wetter",
+  "image_query": "Apulia region landscape, winter sun, cold weather, Italy",
+  "keywords": [
+    "Wetter Apulien 8. Dezember",
+    "Wettervorhersage Italien",
+    "meteo di domani",
+    "Temperaturen Apulien Dezember"
+  ],
+  "paragraphs": [
+    "Für den 8. Dezember wird in der italienischen Region Apulien sonniges, aber deutlich kühleres Wetter erwartet. Laut Berichten von 'La Gazzetta del Mezzogiorno' und dem 'Corriere Salentino' müssen sich Bewohner und Besucher auf niedrige Temperaturen einstellen, die bis auf 5 Grad sinken können.",
+    "Während die Region am Feiertag Mariä Empfängnis von sonnigen Abschnitten profitiert, bleibt die allgemeine Wetterlage durch die Kälte geprägt. Reisende in der Region Salento sollten sich auf diese winterlichen Bedingungen einstellen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "La Gazzetta del Mezzogiorno - Puglia, l’Immacolata si festeggia al sole ma con il freddo: l’8 dicembre temperature fino a 5 gradi",
+      "url": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2240942/puglia-limmacolata-si-festeggia-al-sole-ma-con-il-freddo-l8-dicembre-temperature-fino-a-5-gradi.html"
+    },
+    {
+      "title": "Corriere Salentino - Meteo di domani 8 dicembre nel Salento: previsioni, temperature e cosa aspettarsi",
+      "url": "https://www.corrieresalentino.it/2026/12/meteo-di-domani-8-dicembre-nel-salento-previsioni-temperature-e-cosa-aspettarsi/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "meteo di domani",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 7 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTQp6PHdicJaOsIYJ8F2BtO02VgAp6yLV9NPJ16egLD3xuqjxAGVCE3gZbaf4",
+    "source": "La Gazzetta del Mezzogiorno",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Puglia, l’Immacolata si festeggia al sole ma con il freddo: l’8 dicembre temperature fino a 5 gradi",
+        "source": "La Gazzetta del Mezzogiorno",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTQp6PHdicJaOsIYJ8F2BtO02VgAp6yLV9NPJ16egLD3xuqjxAGVCE3gZbaf4"
+      },
+      {
+        "title": "Meteo di domani 8 dicembre nel Salento: previsioni, temperature e cosa aspettarsi",
+        "source": "Corriere Salentino",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm1kXxQsh06fUd3MhO8YWd5qpz00YUSIwPL1fKbKRkuODJgbxNGggCwDr0SUc"
+      },
+      {
+        "title": "Allerta freddo nel Foggiano: possibile neve a Cerignola intorno al 13 dicembre",
+        "source": "Foggia Reporter",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGlaq0_e5Y33LaWXU8Qri48iJtKlmUv4by6kSXhvZdC0ECinJ8gF_guEfTboE"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "58b85db1c5bdedc6",
+  "created_at": "2026-12-08T01:43:35.177869+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/58b85db1c5bdedc6-dd7828cee067.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Wettervorhersage für den 8. Dezember in Apulien",
+    "fallback": false,
+    "image_version": 18,
+    "generated": true,
+    "modified": true
+  }
+}

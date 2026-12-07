@@ -1,0 +1,87 @@
+{
+  "title": "FA Cup Third Round Draw Pairs Manchester United with Chelsea",
+  "description": "The Emirates FA Cup third round draw has been confirmed, featuring a high-profile clash between Manchester United and Chelsea, while Liverpool prepares to face Nottingham Forest.",
+  "category": "Sports",
+  "image_query": "FA Cup trophy, Manchester United vs Chelsea football match, Emirates FA Cup logo",
+  "keywords": [
+    "FA Cup third round draw",
+    "Manchester United vs Chelsea FA Cup",
+    "Liverpool vs Nottingham Forest FA Cup",
+    "Emirates FA Cup 2026"
+  ],
+  "paragraphs": [
+    "The draw for the third round of the Emirates FA Cup has been finalized, setting up a major encounter between Manchester United and Chelsea. According to reports from ESPN and The New York Times, the two clubs are set to face off in the upcoming stage of the competition.",
+    "Other notable fixtures include Liverpool traveling to play Nottingham Forest, as confirmed by both the club's official site and The New York Times. The draw also determined opponents for several other clubs, with The Canberra Times noting that Manchester City will face Exeter, while various other teams have confirmed their respective third-round matchups."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    8,
+    10
+  ],
+  "sources": [
+    {
+      "title": "ESPN - FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
+      "url": "https://www.espn.com.au/football/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea"
+    },
+    {
+      "title": "The New York Times - FA Cup third round draw: Chelsea to play Manchester United, Nottingham Forest host Liverpool",
+      "url": "https://www.nytimes.com/athletic/7845593/2026/12/07/fa-cup-third-round-draw-manchester-united-chelsea-liverpool-arsenal/"
+    },
+    {
+      "title": "Liverpool FC - Liverpool to face Nottingham Forest in FA Cup third round - Liverpool FC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVE5BaVFXRHVxVVZFSXdXblphVFJvTDVhMFhoVm1CbF9nV1NsUzBUS1JOekZHd0FmQVN0Q3VSbko4Mno3TUc5Z19yN0JOVFp1Q2pEYlNVWmk3eXhSSEl1UzJaZDJqeXI0Tk92eXJmRTZtTkMtTUNwR2dIVFRRUXpZMTNyN3UtZEZ0Tl91YkpEYTZXOXhRSi1CeW1JQQ?oc=5"
+    },
+    {
+      "title": "The Canberra Times - FA Cup sends Man United to Chelsea, Man City to Exeter - The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmw5TnpDZjZlcU9XZTYtMGhjWTBtbTRrdngwT054U3VnbmlsZ05CTEUtcm55dUxkTHR0SzZMQWxqVFpqZ3FNOUpGLUloU3hJWUZCVTBRYnZRekRQNXVibGZ2TGxwYldTbUV3Zl9PdHlaa0piZUR4b1MtYncyMTVYTkR1RnlpQm5xYTZBOTNNWkloYVZPUmk4dzFMbkxHWVo1WDJZ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fa cup",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 11:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZtDaj1KzWNvvrowwX6VcpAxnL0M_4FEgV5xEqnmbcGpZ9gomCS8BVa5DXgFY",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZtDaj1KzWNvvrowwX6VcpAxnL0M_4FEgV5xEqnmbcGpZ9gomCS8BVa5DXgFY"
+      },
+      {
+        "title": "FA Cup third round draw: Chelsea to play Manchester United, Nottingham Forest host Liverpool",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLVHKeqzXHMEzPqCmdbnmDni19v6o8FGbBmeAOVc-XOvw90h1hkXsQEoyglc"
+      },
+      {
+        "title": "Latest. Magpies drawn away to Blackburn Rovers in Emirates FA Cup third round",
+        "source": "Newcastle United",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS_QQCtwXXzBjEAcBVhJc7OmuBruv450h5KfXqywde4JlFlOmyulAFzdCwwKM"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "6b9bdd2f8e32a1eb",
+  "created_at": "2026-12-08T01:52:42.121371+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/6b9bdd2f8e32a1eb-771ebcb2256e.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: FA Cup Third Round Draw Pairs Manchester United with Chelsea",
+    "fallback": false,
+    "image_version": 18,
+    "generated": true,
+    "modified": true
+  }
+}

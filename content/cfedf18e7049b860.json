@@ -1,0 +1,88 @@
+{
+  "title": "Tesla Begins Rollout of FSD 15.0.3 Software Update",
+  "description": "Tesla has initiated the distribution of its FSD 15.0.3 software update, identified as version 2026.38.6.13, to vehicles equipped with AI4 hardware.",
+  "category": "Technology",
+  "image_query": "Tesla vehicle dashboard, Tesla FSD screen, Tesla software update",
+  "keywords": [
+    "Tesla FSD 15.0.3",
+    "Tesla software update 2026.38.6.13",
+    "Tesla FSD release notes",
+    "AI4 vehicle update",
+    "Tesla autonomous driving"
+  ],
+  "paragraphs": [
+    "Tesla has officially begun rolling out its FSD v15.0.3 software update, designated as version 2026.38.6.13, to vehicles equipped with AI4 hardware. According to reports, the update maintains the changes previously introduced in version 15.0.2.",
+    "The release of the new software version has been noted by multiple outlets, with some sources highlighting the inclusion of new 'Reality View' features as part of the broader FSD 15 upgrade cycle."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Not a Tesla App - 2026.38.6.13 (FSD 15.0.3) Official Tesla Release Notes - Software Updates",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "title": "BASENOR - Tesla Begins Rolling Out FSD v15.0.3 to AI4 Vehicles - BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSFhaUnB3aGJMRUUxUnE2SDZvdFZBYkUtU2EzWFVwanpTdzFYS080S1o0WFFEcW5GTlVRVkU0VzU3cnJZSmtZSEJIaWI3bVJwb3ZKOHAzRXdpbVYzN0N1dVJHYkZuT0lmZTYxMTN4RUR4aENpVk4wV1lFV3owc0drN3lyOE9oR1NzTFRmZU5UZ1o?oc=5"
+    },
+    {
+      "title": "El-Balad.com - Tesla FSD 15.0.3 Release Notes: 2026.38.6.13 keeps v15.0.2 changes - El-Balad.com",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52RGlxU0ZRdTZMMTI0QmE0MEJBYzk2Qm9kaVZTSjd0bGNpNGQyNUx3WTBGdXhMV1pSWTkzZ3F5eWlOSUFiQ05ocw?oc=5"
+    },
+    {
+      "title": "bsinews.id - Tesla Upgrades FSD 15 With New Reality View Features - bsinews.id",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56TGZDTXVoVmttTVl1U2tpUGlnOEJBdTlJeWhQUzlCSTN2blN6b2lLLVd1MDBtTWFhMzk1UEhnd3VSeUFtMWYyMERGMkhwb2Z0R0o2d1JaVmtJMm5RREJYSi1qd0lVQQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tesla fsd 15.0.3 release notes",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 7 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ3jCwSAR7mK-xPMIXd8MomPt3NCKjD-csjZ9nKH0Eg5F2fZENBgK_Nh9JQko",
+    "source": "Not a Tesla App",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "2026.38.6.13 (FSD 15.0.3) Official Tesla Release Notes - Software Updates",
+        "source": "Not a Tesla App",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ3jCwSAR7mK-xPMIXd8MomPt3NCKjD-csjZ9nKH0Eg5F2fZENBgK_Nh9JQko"
+      },
+      {
+        "title": "Tesla's Autonomous Driving Shocks the World: Hyundai Motor's Strategy for a Real Turnaround Amid Fears of Falling 10 Years Behind",
+        "source": "news.sbs.co.kr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZSp6LDypOWhSnIBxT6EvvHZPtFqjO85U8SEJ9gFckBhfpxdPtAzuOXIntVSQ"
+      },
+      {
+        "title": "Tesla FSD vs Rivian Autonomy+ Ahead of Autonomy & AI Day",
+        "source": "RivianTrackr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRauuCnUWyhNdw7d_UDIy1rKLTNP-Po5gbHYFT3YXqDZE5g9mlqGD6uUZO1qzA"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "cfedf18e7049b860",
+  "created_at": "2026-12-08T01:55:31.250800+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/cfedf18e7049b860-26c1fced9e7a.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Tesla Begins Rollout of FSD 15.0.3 Software Update",
+    "fallback": false,
+    "image_version": 18,
+    "generated": true,
+    "modified": true
+  }
+}
