@@ -346,6 +346,48 @@ def collect_sources(topic_data):
 # AI NEWS GENERATOR
 # =====================================
 
+class ProvidersUnavailable(QuotaError):
+    pass
+
+BLOCKED_MODELS = set()
+BLOCKED_PAIRS = set()
+CF_BLOCKED = False
+
+def generate_text(body, prompt):
+    global CF_BLOCKED
+    models = list(dict.fromkeys([MODEL, 'gemini-2.5-flash', 'gemini-2.5-flash-lite']))
+    for model in models:
+        if model in BLOCKED_MODELS: continue
+        for idx, key in enumerate(API_KEYS):
+            if (model, idx) in BLOCKED_PAIRS: continue
+            url = 'https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent'
+            try:
+                result = json.loads(fetch(url, json.dumps(body).encode(), {'Content-Type':'application/json','x-goog-api-key':key}))
+                parts = result['candidates'][0]['content']['parts']
+                raw = ''.join(x.get('text','') for x in parts if not x.get('thought')).strip()
+                if not raw: raise ValueError('Empty model response')
+                print('TEXT MODEL OK:', model)
+                return raw
+            except QuotaError:
+                BLOCKED_PAIRS.add((model,idx))
+            except Exception as e:
+                print('TEXT MODEL DEFERRED:',model,type(e).__name__)
+                if any('HTTP '+str(code) in str(e) for code in (404,500,502,503,504)):
+                    BLOCKED_MODELS.add(model); break
+                BLOCKED_PAIRS.add((model,idx))
+    account=os.getenv('CLOUDFLARE_ACCOUNT_ID',''); token=os.getenv('CLOUDFLARE_API_TOKEN','')
+    if account and token and not CF_BLOCKED:
+        model='@cf/meta/llama-3.3-70b-instruct-fp8-fast'
+        try:
+            result=json.loads(fetch('https://api.cloudflare.com/client/v4/accounts/'+account+'/ai/run/'+model, json.dumps({'messages':[{'role':'system','content':'Return only valid JSON. Follow editorial verification rules.'},{'role':'user','content':prompt}], 'max_tokens':4096,'temperature':0.2}).encode(), {'Authorization':'Bearer '+token,'Content-Type':'application/json'}))
+            raw=result['result']['response']
+            if not isinstance(raw,str) or not raw.strip(): raise ValueError('Empty Cloudflare response')
+            print('TEXT MODEL OK:',model)
+            return raw
+        except Exception as e:
+            CF_BLOCKED=True; print('CLOUDFLARE TEXT DEFERRED:',type(e).__name__)
+    raise ProvidersUnavailable('All available text providers deferred; retry next scheduled run')
+
 def generate(topic, sources, country):
 
     lang = country.get(
@@ -447,43 +489,7 @@ uncertain or potentially harmful claims.
         }
     }
 
-    url = (
-        "https://generativelanguage.googleapis.com"
-        "/v1beta/models/"
-        + MODEL
-        + ":generateContent"
-    )
-
-    for api_key in API_KEYS:
-        if api_key in EXHAUSTED:
-            continue
-        try:
-            result = json.loads(fetch(url, json.dumps(body).encode('utf-8'), {'Content-Type':'application/json','x-goog-api-key':api_key}))
-            break
-        except QuotaError:
-            EXHAUSTED.add(api_key)
-    else:
-        raise QuotaError('All configured Gemini keys rate limited')
-
-    candidates = result.get(
-        "candidates", []
-    )
-
-    if not candidates:
-
-        raise RuntimeError(
-            "Gemini returned no candidates"
-        )
-
-    parts = candidates[0].get(
-        "content", {}
-    ).get("parts", [])
-
-    raw = "".join(
-        part.get("text", "")
-        for part in parts
-        if not part.get("thought", False)
-    ).strip()
+    raw = generate_text(body, prompt)
 
     raw = re.sub(
         r"^```(?:json)?\s*", "", raw
@@ -676,7 +682,7 @@ def article_key(article):
 
 def main():
 
-    if not API_KEY:
+    if not API_KEY and not os.getenv('CLOUDFLARE_API_TOKEN'):
 
         raise RuntimeError(
             "GEMINI_API_KEY is missing"
@@ -895,7 +901,8 @@ def main():
 
         except QuotaError as e:
 
-            print("Stopped:", str(e))
+            errors += 1
+            print("::warning::Text generation deferred:", str(e))
 
             break
 
@@ -911,7 +918,7 @@ def main():
                 str(e)[:300]
             )
 
-            if consecutive_errors >= 3:
+            if consecutive_errors >= 12:
 
                 print(
                     "Stopped after repeated errors"
@@ -934,6 +941,8 @@ def main():
     print("Errors:", errors)
 
     print("Total today:", count)
+    if errors and not generated:
+        print("::warning::No new articles generated; provider or validation failures")
 
     print("=" * 50)
 
