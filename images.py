@@ -81,8 +81,8 @@ def save(im,a,meta,generated=False):
     if generated:
         d=ImageDraw.Draw(im); d.rectangle((0,im.height-34,im.width,im.height),fill='black'); d.text((12,im.height-25),'AI-GENERATED ILLUSTRATION - NOT A NEWS PHOTO',fill='white')
     b=io.BytesIO(); im.save(b,'JPEG',quality=85)
-    url=upload_imgbb(b.getvalue())
-    return dict(meta,remote_url=url,alt=('AI-generated illustration: ' if generated else 'Reference photo: ')+str(a['title']),fallback=False,image_version=VERSION,generated=generated,modified=True)
+    storage=store_image(b.getvalue(),a)
+    return dict(meta,**storage,alt=('AI-generated illustration: ' if generated else 'Reference photo: ')+str(a['title']),fallback=False,image_version=VERSION,generated=generated,modified=True)
 
 def create(a):
     context=json.dumps({k:a.get(k) for k in ('title','topic','description','image_query','country','date','category','trend_image_reference')},ensure_ascii=False)
@@ -167,6 +167,27 @@ def upload_imgbb(data):
     except Deferred: raise
     except Exception as e: raise Deferred('ImgBB verification failed: '+type(e).__name__) from None
 
+# Keep a durable local copy if the external host rejects an upload.
+HOST_BLOCKED=False
+
+def store_image(data,a):
+    global HOST_BLOCKED
+    slug=str(a.get('slug',''))
+    if not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): raise ValueError('Invalid slug')
+    if not HOST_BLOCKED:
+        try: return {'remote_url':upload_imgbb(data)}
+        except Deferred as e:
+            HOST_BLOCKED=True
+            print('::warning::'+str(e)+'; using local image storage',flush=True)
+    OUT.mkdir(parents=True,exist_ok=True)
+    name=slug+'-'+hashlib.sha256(data).hexdigest()[:12]+'.jpg'
+    target=OUT/name
+    tmp=target.with_suffix('.tmp')
+    tmp.write_bytes(data); tmp.replace(target)
+    print('LOCAL IMAGE OK',name,flush=True)
+    return {'path':'images/'+name,'upload_pending':True}
+
+
 def local_path(meta):
     path=str(meta.get('path') or '')
     if not path.startswith('images/'): return None
@@ -208,7 +229,7 @@ def graphic(a):
     d.text((600,515),'TREND KHABAR 24',font=font(30),anchor='mm',fill=c)
     d.text((600,610),'EDITORIAL GRAPHIC - NOT A NEWS PHOTO',font=font(24),anchor='mm',fill='white')
     b=io.BytesIO(); im.save(b,'JPEG',quality=85)
-    return dict(remote_url=upload_imgbb(b.getvalue()),alt=text+' editorial graphic',fallback=False,image_version=VERSION,generated=True,graphic=True,author='Trend Khabar 24',license='Original editorial graphic')
+    return dict(**store_image(b.getvalue(),a),alt=text+' editorial graphic',fallback=False,image_version=VERSION,generated=True,graphic=True,author='Trend Khabar 24',license='Original editorial graphic')
 
 def cloudflare_image(a):
     account=os.getenv('CLOUDFLARE_ACCOUNT_ID','').strip()
@@ -261,7 +282,7 @@ def main():
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
-            if old.get('image_version') == VERSION and not old.get('graphic') and not old.get('fallback'): continue
+            if old.get('image_version') == VERSION and not old.get('graphic') and not old.get('fallback') and (old.get('remote_url') or local_path(old)): continue
             # Preserve existing approved images until a replacement succeeds.
             if a.get('image_retry_version')==VERSION and float(a.get('image_retry_after') or 0)>time.time(): continue
             if vision_blocked and cf_blocked and generation_blocked:
@@ -303,5 +324,18 @@ def main():
         except Deferred as e:
             print('PENDING',p.name,str(e),flush=True); break
         except Exception as e: print('PENDING',p.name,type(e).__name__,flush=True)
+    # Retry hosting only after fresh images have been processed; never delete local copies.
+    if not HOST_BLOCKED:
+        for p in sorted(files,key=priority,reverse=True):
+            if time.monotonic()>=deadline: break
+            try:
+                a=json.loads(p.read_text(encoding='utf-8')); m=a.get('image') or {}
+                f=local_path(m)
+                if not m.get('upload_pending') or not f: continue
+                m['remote_url']=upload_imgbb(f.read_bytes()); m.pop('upload_pending',None)
+                write_article(p,a); print('HOST SYNC OK',p.name,flush=True)
+            except Deferred as e:
+                print('HOST SYNC DEFERRED',str(e),flush=True); break
+            except Exception as e: print('HOST SYNC ERROR',type(e).__name__,flush=True)
     print('Local cleanup disabled; original files retained',flush=True)
 if __name__=='__main__': main()
