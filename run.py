@@ -30,7 +30,9 @@ D.mkdir(exist_ok=True)
 
 MODEL = C.get("model", "gemini-3.1-flash-lite")
 
-API_KEY = os.environ.get("GEMINI_API_KEY", "")
+API_KEYS = list(dict.fromkeys(os.environ.get(k, "") for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3", "GEMINI_API_KEY_4") if os.environ.get(k)))
+API_KEY = API_KEYS[0] if API_KEYS else ""
+EXHAUSTED = set()
 
 IST = ZoneInfo("Asia/Kolkata")
 
@@ -165,9 +167,10 @@ def trends(country):
 
     root = ET.fromstring(fetch(url))
 
-    ns = {
-        "h": "https://trends.google.com/trending/rss"
-    }
+    ns = {"h": "https://trends.google.com/trending/rss"}
+    # Match local names even if Google changes the namespace.
+    for element in root.iter():
+        element.tag = element.tag.rsplit("}", 1)[-1]
 
     items = []
 
@@ -183,27 +186,40 @@ def trends(country):
         news = []
 
         for n in item.findall(
-            "h:news_item", ns
+            "news_item"
         ):
 
             news.append({
                 "title": n.findtext(
-                    "h:news_item_title", "", ns
+                    "news_item_title", ""
                 ),
                 "url": n.findtext(
-                    "h:news_item_url", "", ns
+                    "news_item_url", ""
                 ),
-                "source": n.findtext(
-                    "h:news_item_source", "", ns
-                )
+                "source": n.findtext("news_item_source", ""),
+                "picture": n.findtext("news_item_picture", "")
             })
 
         items.append({
             "topic": topic,
             "news": news,
-            "country": country
+            "country": country,
+            "traffic": item.findtext("approx_traffic", ""),
+            "trend_date": item.findtext("pubDate", ""),
+            "trend_picture": item.findtext("picture", ""),
+            "trend_picture_source": item.findtext("picture_source", "")
         })
 
+    def priority(t):
+        raw = t['traffic'].upper().replace(',', '')
+        m = re.search(r'(\d+(?:\.\d+)?)\s*([KMB]?)', raw)
+        volume = int(float(m[1]) * {'':1,'K':1000,'M':1000000,'B':1000000000}[m[2]]) if m else 0
+        t['traffic_min'] = volume
+        from email.utils import parsedate_to_datetime
+        try: stamp = parsedate_to_datetime(t['trend_date']).timestamp()
+        except Exception: stamp = 0
+        return (stamp > time.time()-6*3600, volume, stamp)
+    items.sort(key=priority, reverse=True)
     if TOPICS_LIMIT > 0:
         return items[:TOPICS_LIMIT]
 
@@ -367,7 +383,8 @@ RULES:
 - If information is insufficient, set verified false.
 - A trending keyword is not proof of an event.
 - Use natural language for the target country.
-- Write an accurate SEO-friendly title.
+- Write an accurate SEO-friendly title focused exclusively on the supplied Topic. Include its original search phrase naturally when appropriate, otherwise a faithful local-language equivalent. Never combine unrelated stories or write a general roundup. If the headlines do not establish what the exact topic refers to, set verified false.
+- Use only claims directly supported by the supplied headlines about that exact topic.
 - Write an accurate SEO description.
 - Return 3 to 6 natural search phrases in the target language, grounded in the supplied headlines. No invented search volume, no keyword stuffing.
 - Do not use misleading clickbait.
@@ -437,16 +454,16 @@ uncertain or potentially harmful claims.
         + ":generateContent"
     )
 
-    result = json.loads(
-        fetch(
-            url,
-            json.dumps(body).encode("utf-8"),
-            {
-                "Content-Type": "application/json",
-                "x-goog-api-key": API_KEY
-            }
-        )
-    )
+    for api_key in API_KEYS:
+        if api_key in EXHAUSTED:
+            continue
+        try:
+            result = json.loads(fetch(url, json.dumps(body).encode('utf-8'), {'Content-Type':'application/json','x-goog-api-key':api_key}))
+            break
+        except QuotaError:
+            EXHAUSTED.add(api_key)
+    else:
+        raise QuotaError('All configured Gemini keys rate limited')
 
     candidates = result.get(
         "candidates", []
@@ -803,7 +820,7 @@ def main():
 
         print("Language:", lang)
 
-        print("Generating:", topic)
+        print("Generating:", topic, "Searches:", t.get("traffic", "unknown"))
 
         sources = collect_sources(t)
 
@@ -834,6 +851,10 @@ def main():
 
             article.update({
                 "topic": topic,
+                "trend_search_volume": t.get("traffic", ""),
+                "trend_search_min": t.get("traffic_min", 0),
+                "trend_date": t.get("trend_date", ""),
+                "trend_image_reference": {"url": t.get("trend_picture", ""), "source": t.get("trend_picture_source", ""), "publish_allowed": False, "related": [{"title": n.get("title", ""), "source": n.get("source", ""), "url": n.get("picture", "")} for n in t.get("news", []) if n.get("picture")]},
                 "date": today,
                 "slug": slug,
                 "language": lang,
