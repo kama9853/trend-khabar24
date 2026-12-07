@@ -27,7 +27,7 @@ def gemini(model,parts,image=False):
         choices=list(dict.fromkeys(m for m in [model]+[x for x in available if x.startswith('gemini-') and 'image' in x and 'flash' in x] if m in available))
         for chosen in choices:
             r=S.post('https://generativelanguage.googleapis.com/v1beta/models/'+chosen+':generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':parts}],'generationConfig':{'responseModalities':['TEXT','IMAGE']}},timeout=90)
-            if r.status_code==404: continue
+            if r.status_code in (404,429,500,502,503,504): continue
             if not r.ok: raise Deferred('Image generation HTTP '+str(r.status_code))
             for part in r.json().get('candidates',[{}])[0].get('content',{}).get('parts',[]):
                 d=part.get('inlineData') or part.get('inline_data')
@@ -39,6 +39,7 @@ def gemini(model,parts,image=False):
     for chosen in choices:
         r=S.post('https://generativelanguage.googleapis.com/v1beta/models/'+chosen+':generateContent',headers={'x-goog-api-key':key},json={'contents':[{'parts':parts}],'generationConfig':{'responseMimeType':'application/json','temperature':0}},timeout=90)
         if r.status_code==404: continue
+        if r.status_code in (429,500,502,503,504): continue
         if not r.ok: raise Deferred('Gemini '+chosen+' HTTP '+str(r.status_code))
         print('MODEL',chosen,flush=True)
         p=r.json().get('candidates',[{}])[0].get('content',{}).get('parts',[])
@@ -248,7 +249,12 @@ def main():
     cf_attempts=0
     deadline=time.monotonic()+40*60
     processed=0
-    for p in sorted(files,key=lambda p:p.stat().st_mtime):
+    def priority(p):
+        try:
+            a=json.loads(p.read_text(encoding='utf-8'))
+            return (str(a.get('date','')), str(a.get('created_at','')), p.stat().st_mtime)
+        except Exception: return ('','',0)
+    for p in sorted(files,key=priority,reverse=True):
         if time.monotonic()>=deadline:
             print("TIME BUDGET REACHED; remaining articles next run",flush=True); break
         try:
@@ -256,9 +262,10 @@ def main():
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
             if old.get('image_version') == VERSION and not old.get('graphic') and not old.get('fallback'): continue
-            if old and not old.get("generated") and old.get("image_version") != VERSION:
-                a["quarantined_image"]=old; a.pop("image",None); write_article(p,a)
+            # Preserve existing approved images until a replacement succeeds.
             if a.get('image_retry_version')==VERSION and float(a.get('image_retry_after') or 0)>time.time(): continue
+            if vision_blocked and cf_blocked and generation_blocked:
+                print('::warning::All image providers deferred; remaining queue preserved',flush=True); break
             processed+=1
             new=None
             if not vision_blocked:
