@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "353784ddfa880183",
   "created_at": "2026-12-08T13:31:23.224786+05:30",
-  "image_retry_after": 1796740510,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://live.staticflickr.com/4666/39468089355_478feb574f_b.jpg",
+    "source": "https://www.flickr.com/photos/87690240@N03/39468089355",
+    "author": "Giuseppe Milo (www.pixael.com)",
+    "license": "BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Northern Lights - Hofn, Iceland - Seascape photography",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/353784ddfa880183-440d2582a8bd.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: নর্দার্ন লাইটস দেখার সেরা গন্তব্য ও ভ্রমণ পরিকল্পনা",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }
