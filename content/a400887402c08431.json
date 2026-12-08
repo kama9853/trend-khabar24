@@ -1,0 +1,66 @@
+{
+  "title": "US Navy Reports 14 Suicides Among Personnel During Iran Conflict",
+  "description": "The U.S. Navy has disclosed that 14 service members deployed with aircraft carrier strike groups have died by suicide since the start of the conflict with Iran.",
+  "category": "World News",
+  "image_query": "US Navy aircraft carrier, US military personnel, naval operations",
+  "keywords": [
+    "US Navy suicides",
+    "Iran war news",
+    "aircraft carrier strike groups",
+    "US military mental health"
+  ],
+  "paragraphs": [
+    "The U.S. Navy has reported that 14 service members deployed with aircraft carrier strike groups have died by suicide since the beginning of the war with Iran. The disclosure comes as military officials and observers continue to monitor the ongoing regional tensions.",
+    "Multiple news outlets, including CNBC and CBS News, have confirmed the figure, noting that these deaths occurred among personnel serving on aircraft carriers during the current conflict. The military has not provided further details regarding the specific circumstances of these incidents."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CNBC - U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
+    },
+    {
+      "title": "CBS News - Navy discloses 14 suicides across carrier strike groups since Iran war began",
+      "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iran news",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 7 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4"
+      },
+      {
+        "title": "Navy reports 14 suicide deaths on board aircraft carriers in 2026",
+        "source": "MS NOW",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX20_dY7Rsl-aAw8gDo4gRT16R3ipcSphF3dFfNdpmm-W_HBI7DSYjy-awhRI"
+      },
+      {
+        "title": "Navy discloses 14 suicides across carrier strike groups since Iran war began",
+        "source": "CBS News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWObSCDq9zg1WRw58vJw2meFDDXwfaM0q2Fd8EBAcbG9A88O81kRlqCEU4do0"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "a400887402c08431",
+  "created_at": "2026-12-08T13:29:45.700587+05:30"
+}

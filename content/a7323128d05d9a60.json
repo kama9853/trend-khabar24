@@ -1,0 +1,77 @@
+{
+  "title": "US-Haushaltsstreit: Trump droht mit Truppenabzug aus Europa bei Shutdown",
+  "description": "Im Zuge eines drohenden US-Shutdowns hat Donald Trump mit einem Abzug der US-Truppen aus Europa sowie einem Stopp der Ukraine-Hilfen gedroht.",
+  "category": "Politik",
+  "image_query": "Donald Trump US military Europe flag",
+  "keywords": [
+    "US-Shutdown",
+    "Donald Trump",
+    "Truppenabzug Europa",
+    "Ukraine-Hilfen",
+    "Haushaltsstreit USA"
+  ],
+  "paragraphs": [
+    "Angesichts eines drohenden Shutdowns in den USA hat der designierte US-Präsident Donald Trump den Demokraten im Haushaltsstreit mit weitreichenden Konsequenzen gedroht. Wie unter anderem die Tagesschau und der Spiegel berichten, stellte Trump einen Abzug der US-Truppen aus Europa in Aussicht, sollte es zu einer Stilllegung der Regierungsgeschäfte kommen.",
+    "Zusätzlich zu den Drohungen bezüglich der Truppenpräsenz in Europa bereitet das Pentagon laut Berichten der Berliner Zeitung und des Standard auch ein Ende der Unterstützung für die Ukraine vor. Die wirtschaftlichen Folgen eines möglichen Shutdowns werden derweil als unklar eingestuft, da die konjunkturelle Lage der US-Wirtschaft derzeit schwer einzuschätzen ist."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+    },
+    {
+      "title": "Spiegel - Drohendes Finanzloch: Donald Trump droht Demokraten im Haushaltsstreit mit Truppenabzug aus Europa",
+      "url": "https://www.spiegel.de/ausland/donald-trump-droht-demokraten-im-haushaltsstreit-mit-truppenabzug-aus-europa-a-9fcce520-1220-4b6c-b74b-c2b87bb7ec0e"
+    },
+    {
+      "title": "Berliner Zeitung - Drohender Shutdown: Pentagon plant Truppenabzug aus Europa und Ende der Ukraine-Hilfen - Berliner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkc5QnU1SnRNMG5nanlTTU5nTWZwVHdSdzR3M3VqRGVFWW5jUDhtWjJyMTNCOGItTXBxd0phQTlPVFU0bzlNTHRwUDM3ZnNGeWhhNFc4SmVJZ04zSXhUMUt5VjBEdldwRTRhdjcxM3BLb2RnYlFVZTFhX3Q3MU1lVklDM3N2TFgxRWZNM3E0R0FfcmRBRl9hdTdNZk5ZVEVOSHVXeUlGdk1lYU0?oc=5"
+    },
+    {
+      "title": "derStandard.de - Streit um US-Shutdown: Verteidigungsminister Hegseth bereitet Ukraine-Hilfsstopp vor - derStandard.de",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQck43enc0ck9xc1ZoaWx5OFRxYVh3WW00aXg5SW9VOGgtVDV0QzNycko1clZOZExrOHIwcUsyc2YwQWhxT3ltTnpFX1czbjBxRmRDM0o2cThTMFNCSTcyQl8yMmxoazlBZk1oWkZjR2N1QnZyVklBY1plS0hycmw4dVl1UjlHQ2hkcVJwOEpkc3VMa0hwckNQbE1zNUJ6OVp1WE1DZUhSMzB3Rk9KM294RTNPcUNmY1lmWmN0U29HQUcxbGo2R2ZGaHZR?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "shutdown",
+  "trend_search_volume": "100000+",
+  "trend_search_min": 100000,
+  "trend_date": "Mon, 7 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9tuk-YPolunenAgHMSaSU2P2RkEQprLwUd7WKYjnOxqCutBEn1HCe1FuN1WA",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "USA: Trumps neueste Drohung – Welche Folgen ein Shutdown für Europa hätte",
+        "source": "WELT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9tuk-YPolunenAgHMSaSU2P2RkEQprLwUd7WKYjnOxqCutBEn1HCe1FuN1WA"
+      },
+      {
+        "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtkKucqgsEBhMkBmKGqv52M7hCE2Qiqh7qnQYoBTdLBDA1By_laX5WKMtaGK8"
+      },
+      {
+        "title": "Drohendes Finanzloch: Donald Trump droht Demokraten im Haushaltsstreit mit Truppenabzug aus Europa",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK-tHqUeicoLrKr9v1kuMfhTqA_IBr6ad7NXCEBnlH7hhrzNx0aJhthPRNxuA"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "a7323128d05d9a60",
+  "created_at": "2026-12-08T13:17:05.130168+05:30"
+}

@@ -1,0 +1,104 @@
+{
+  "title": "انخفاض درجات الحرارة وموجات برد في عدة دول",
+  "description": "تقارير حول انخفاض درجات الحرارة في عدة مناطق، بما في ذلك تحذيرات الأرصاد الجوية من موجات برد وعواصف ثلجية في الصين ومصر والعراق.",
+  "category": "أخبار الطقس",
+  "image_query": "winter weather snow storm temperature drop",
+  "keywords": [
+    "درجات الحرارة",
+    "حالة الطقس",
+    "انخفاض الحرارة",
+    "موجة برد",
+    "عواصف ثلجية"
+  ],
+  "paragraphs": [
+    "تشهد عدة دول تقلبات جوية ملحوظة، حيث أصدرت السلطات الصينية إنذارات لمواجهة العواصف الثلجية، مع تسجيل شنغهاي درجات حرارة قياسية في ديسمبر، بينما اكتست بكين بالثلوج وسط تأثيرات ظاهرة إل نينيو، وفقاً لما نقلته صحيفة عاجل وصحيفة اليوم.",
+    "وفي سياق متصل، حذرت هيئات الأرصاد الجوية في دول أخرى من موجات برد وانخفاض ملموس في درجات الحرارة، حيث أشارت تقارير من \"المصري اليوم\" و\"اليوم السابع\" و\"الترا العراق\" إلى توقعات بوصول درجات الحرارة إلى مستويات منخفضة، مع تحذيرات من موجات قطبية في بعض المناطق."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "صحيفة عاجل - بـ «اللون الأزرق».. الصين تصدر إنذارًا لمواجهة العواصف الثلجية",
+      "url": "https://ajel.sa/misc/577vcufx8"
+    },
+    {
+      "title": "alyaum - ظاهرة إل نينيو.. شنغهاي تسجل أعلى حرارة في ديسمبر وبكين تكتسي بالثلوج",
+      "url": "https://www.alyaum.com/articles/6693435/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%A5%D9%84-%D9%86%D9%8A%D9%86%D9%8A%D9%88-%D8%B4%D9%86%D8%BA%D9%87%D8%A7%D9%8A-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A3%D8%B9%D9%84%D9%89-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%88%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D9%83%D8%AA%D8%B3%D9%8A-%D8%A8%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC"
+    },
+    {
+      "title": "Attasiaa - درجات الحرارة بشنغهاي تحطم رقما قياسيا صمد لأكثر من قرن وسط عاصفة ثلجية ببكين",
+      "url": "https://www.attasiaa.com/%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B4%D9%86%D8%BA%D9%87%D8%A7%D9%8A/"
+    },
+    {
+      "title": "الترا العراق - دخول الموجة القطبية: درجات حرارة دون الصفر وثلوج في الشمال - الترا العراق",
+      "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOOUVtUmJPRXRBMWR4MlpLZmFGMmJvWG9jdTJsRzZyMFNHeWhhRUVtMTc3OHVEVkZTYnRGNjU3bmE2dG1XZWRNajh2dkJZT0dSNHJKeWdpc0R6WXlLanBxdHhIdUNFRWxleFRSQWFPUVdpZzg4bl9mZ01BNTlPZG9FVFdRWHJOb0JsWW5MdUhOU0JISFVhYmhXLWgya2xRY1RlNl9NOGo2LTdKSlFqb3c2WldpM0J4c2RmTmtvUWl2X3lRUzFESUwzdEJJcG5zdWx4T0tGSzBKd2puRTJ6M25FN2FLMWNiLUpPaDYtYXgwYlIzb0VRcXlVazZldW43b1c0Y1hyLTMxb0pZMW84b3BwZ1g4SjduNGl5ZVBDUUtscXFEMVNLTVJjQWJrLWpmc0FGNS0tdjdSYlRnQkNyb1pvdUNqazgyRlBRakdqeVRUOUFKS1NaVmtLamFHZVhfQTlwcUFVOU1yMEJGcnd0YUNtSGFrVWp0Zk1LRE1DdmxHbUlkRWVhR3dWSG9WbXE1eW9wZzRZQVNnakduWnZKUjh5MnNtbUczRmpKQUNkLVFtamFhQUNRYUM0TFEycFdhcGNKU3BuUTBySXFPZUVwY2w0bFN5bkhIZlFrWVJaekpKM21DRHd4OXdZcGtnb2R0UjZxeFlwa2ZHVmRFMjNRUXBFcDRCOU9SWmFaMkdOU2lEbHZnMERXUUktbnk3aUt4c2FWcHNuTXN5VnBCampUNmYwbXNJTVk4eS10dWk2enNkZlRtNlpYTWt4SE1OUXVFS0RRS2xYNHJlbFgzU294LWtF?oc=5"
+    },
+    {
+      "title": "المصري اليوم - تحذير من الأرصاد بشأن حالة الطقس.. انخفاض جديد في درجات الحرارة وذروة البرد خلال ساعات - المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10alBRRDJjN2pmYXhvZE1WSlAwY3pnZ2Fjam9FaHZPS21pX21QV1pBZGJ3X1VsQzNIS0xaNFQzWjFHSmRxTHhXNDFXNkZ6Yk1ld1FhQWE2WnNHLVBoaXpj?oc=5"
+    },
+    {
+      "title": "Masrawy - الأرصاد: انخفاض الحرارة 5 أيام.. والصغرى تصل 5 درجات في هذه المناطق - Masrawy",
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxNNWZMX2c5V09PbEg3YUhBU0NkX1l3S1R4RUdaeWpXUE9Wdkpjd0d1ek1VNU1WSVdsdDdIUlNEdjVjWUJyV1hNOHpGazRoNlBYYmQ4R3hRNWg2dTBvUm9WRG9jVE1LR0xLZ1ZjR2hzdXpleEk2Uy0tNkdRU1MxUUhCTnVFOEwtRWJTYTRKZGdJSm1MNk8xMVpjaTAxOHZxR2tpWUt5Mi1PU3dTcFhKMzZUbEZMTV95a3d6dTlGZDRCWjlJV1Z1Z0VUandZcVlRMzZreDN1MTNCdFVNYnBmRWphcjU3SmNsaHhvUlFsLW1WZmV1OWJPblNoYXZRODE4WWJYTGNPQ3lrVktCUGJpaUgta0pTUkRHdGhtSTZHNlM2RFFWTGpuRnhNWGlvVTZaLW4xVmJlTmJvbHVWX2QxM0xCSENoMFFkVHlxbm1UNkUzb1BJMFQ4eEdhckduRlJTZ0ZiTjF1TG9hS0c3Nk5ONmtmRWdaNEF6YUtNNDEweHJ2eXEwbWxzYlhuS2liTWhoV0RCVGw4OGxKS2Q5NmZuYXRyR1hKZFM5WjNDSjVaS1dRblhJX21ZbmFVaXdRclNUZzFaQmx6VzR5Q3p0aVRQLVY3RHRlNXRuSEJpeFFqQ055R3QwQWdBbThFcHFLTS04TTljOFY2RWNIZ01DZktEN3l2X3h5V3N4QURnMFU1MS1HNGg3b0tXeXozUm5nQTZUQdIBowRBVV95cUxQc283aDFpUnZIa2RBYXZVVEJsQ24zZ3RhaHoxbEhUUkUxaWNwYnVGZzdNUkNtakd2ZlRoLXNnQ3NKQXdDYXBTa0lDY2JMSFdUOTFadVQ3NWZlMUM4d05IVXdIZUEyXzVTcXBtSlVhZmJnNEpYWG5iX25wUlpfSlM0QWtIMTZOWW9jN3FZMDFwaFI2MEQwSFZ0a05CNVBDS20wTTNBcS1LQnBvTW5YbmtXdTMzWEo1aEd4WGpyTmN4eFY1Tjh6WTE0RXVsbUptRVdsS3pKXzdjY215Sk1ybHU3QVFtLWJGTmFobUlLT0s3TWRUczRrQmlxZmRBNkxHWEZtZHVsYk1IQmp4Qy05cm1DU2VFT1Ytd0VjbDJLb0lSd0NNc1A5Y3ZBNnNvUGtjTllhcDdhVk5EOEhrejZndUlJeVJ2WTZPendqSmxEREdKdHNraHVXMnVIZ0xEQmlXR2xPcnRNRl9rRnJkX2FtTUhYOUxtc19rZFFtVE40a0ktMjZUV3hBQTZJSDZGYm9kbC1HSEJXUzF5OEpyb1prMUNTOS14RTZXaXdydnV1dzRzcE9HYWVpZWs3VmdCeXRaa3FWYjJaaVRXMU5QVnJvOGUyMGdNWS1sVjdZWDBKZWZGVXhPV2t1Tk9jMEtCVHA2OS1fSHJLZDVha202VDJDZ2tyRlhfMlVYcFVLaXRLVEwtM3lJa2Z4Q2xBbmNadEduanB4YXpB?oc=5"
+    },
+    {
+      "title": "بوابة الأهرام - حالة الطقس في البحيرة اليوم الثلاثاء.. انخفاض درجات الحرارة - بوابة الأهرام",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95VG9tRDVzaGFZakpoaFBfY1NzeVhFLTFERlMtNzllRURzTHhqRGg5QWNoMjR6YTUyTFVCelJ3R3VzSEZjd21jd3I2UXp0WlIyVk52XzV3?oc=5"
+    },
+    {
+      "title": "Al Daee News - توقعات الطقس للايام المقبلة.. انخفاض في درجات الحرارة ومحافظتان دون الصفر المئوي - Al Daee News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wU0MzT0FnZk1JMFVQaVVXYk5SZ3FFLUx5dHZlSnhsRy15NGpIb216U0RiS25VN2FseU9SeUE4QVR1dVlXQWFELWNxSEJpWV9KUThCYWpB?oc=5"
+    },
+    {
+      "title": "اليوم السابع - الأرصاد تحذر من انخفاض درجات الحرارة.. والصغرى بالقاهرة تصل لـ 9 درجات - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNblpmY2ZZSW9icDRxVHlWOVhpMFU5UDcwUWNwV2tkazEwNGhCal9DdFlJSEZjT3FKdkEwc2tFQ0Y0YnpfcGd3Z1Q4TnliRm5la3RWd2VGQ21FeElqMjVmcFotemtjOUlDQzNQRDFFaHR4TFhmSUVxeVhjN0tMQVRWMlFGZmFkRWhWbTB0WUJuNmtvS2pUM0I0TFpNUUNDWEU4bE5mLWs2WHBrT01MZm9YZ3ZBZkVKc2tvNHc4c1hsVEhmMVF3aEpvZmdhLTQtQXJSSUdqMlVvU3c5Q2VVbWNRVENBakxXY2d6U0ZMeFJaS1E3cUZjY3U3aWlYaXlEUmZLT3JKeE5PLVN3Q2dKakhxZXJrakJFbGtRZE0yRlRPaDEtWHlrakh4WF9LbHgycG9BOVNvQ1JjaTZvZG1lUDJCenF5cE5wSGhXcHdyRWN2SFQ0WjNtaVdBN0tWVVRVVXZzdW8wVlhoeG11MDk2c3pWWFc0cjNmNGNsbkJuaXRfV2Rxel84enVKcEFBb29tVG5qRm52T3l1aHVYX0JqekdJSWplam1rYlBxWXZSNC05RWNOM3h2amFIVmpxblBOLXI5LUVDNzl6WGJwamJmcl9adElXdnRvRTV5czdvTFlkbFJIblFKNU9nWE5OOTI1MGNmTVV2OVUxV3ZYS3JUMWfSAfgDQVVfeXFMUG9QeDdyYXZVMUdrRU91Zm11YWJ4bXBtc1NWa3lpRVNlT1dhOUx5eTg4eldtcUNNUFJqZ3Y3cmJRMk5wVHV5VmlUZWZIWFBncVVHOHg5c0hnTEZ2aEpzdDJaZEMtY3JKOUdCYmU5REVIT0JTQm5PemxrdXdOQkwwNVpxRmM5YkxvWTQ5ejVYUVZYWU85TkZHMXY5S3NUWWlzVWZPYmJOX2Fodk9YLVctRnd0MWlFTFg5b0xQYWJEMV9GNGpJRndnci1RLTQ5LVBJYy1CMWEwazR4dXpGUDJCbWxVbWVINFhBempUa2lmRm43Z2xVcVdQaTM0UGREbGhGSUgtaFdsR0ZIbEQ5QlFnOUMwa0ZuNmp4WTYwQ1A1eGRucHNGM1Q4Y2xUUUM5b0NjY3FsbnFvekFETnY5SXpLZ0hVdEhnWVplcjhZRlNjcDFiX3RQQzZ2c0J4MFEtdEZpeFQxSG1pMVlsMlhZVTVnY3E2WWpQd2hBR2E3bTdLdWVCSjBfNEt5STZMd1d2aXNMU3Z2OXFNck9jakdWSGhZenhTdXctQkhGLU56RHFmOWF6SkQyVGRTWkNUV1FIWDZRNlBSem5UVUNzUXRHTm5YRHFTZVVVZkF6OW11WHkycDhrY05tYmlCWW1YYzJ4VXNCX0NUdkp1VG5W?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "درجة الحرارة",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 19:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ2HaF4QBGkQLear19QhvHm90nE_8bdQyG4V_nateWB6P_QLWWk_IQYcCojNg",
+    "source": "صحيفة عاجل",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "بـ «اللون الأزرق».. الصين تصدر إنذارًا لمواجهة العواصف الثلجية",
+        "source": "صحيفة عاجل",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ2HaF4QBGkQLear19QhvHm90nE_8bdQyG4V_nateWB6P_QLWWk_IQYcCojNg"
+      },
+      {
+        "title": "ظاهرة إل نينيو.. شنغهاي تسجل أعلى حرارة في ديسمبر وبكين تكتسي بالثلوج",
+        "source": "alyaum",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoXhcO3n8jH-8gEoubNufW04Mv3YEz_2-sn4gavbPQmTc8Pkaaob7NxhtFV-g"
+      },
+      {
+        "title": "درجات الحرارة بشنغهاي تحطم رقما قياسيا صمد لأكثر من قرن وسط عاصفة ثلجية ببكين",
+        "source": "Attasiaa",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3CdbeonHoeKTw8U62XGSbWWdmG3nkBpW5Ps2pxiNcs0dxQZj6na7bQV8d3Lo"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "081fde2668f100e9",
+  "created_at": "2026-12-08T13:35:44.989434+05:30",
+  "image_retry_after": 1796740109,
+  "image_retry_version": 22
+}

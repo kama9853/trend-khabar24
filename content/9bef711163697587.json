@@ -1,0 +1,68 @@
+{
+  "title": "Derrumbe parcial de una vivienda abandonada en Telde obliga a cortar el tráfico",
+  "description": "El derrumbe parcial de una vivienda abandonada en el casco de Telde ha provocado el corte de una calle tras caer parte de su fachada.",
+  "category": "Sucesos",
+  "image_query": "Telde street, building collapse, emergency services, Gran Canaria",
+  "keywords": [
+    "derrumbe en Telde",
+    "vivienda abandonada Telde",
+    "calle Ruiz Telde",
+    "sucesos Telde"
+  ],
+  "paragraphs": [
+    "El casco urbano de Telde ha registrado el derrumbe parcial de una vivienda abandonada, incidente que ha obligado a las autoridades a proceder al corte de una calle en la zona, según informan Canarias7 y Telde Actualidad.",
+    "De acuerdo con los reportes, el suceso afectó específicamente a parte de la fachada de una casa situada en la calle Ruiz. Hasta el momento, no se han reportado daños personales adicionales derivados de este desprendimiento estructural."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Canarias7 - El derrumbe parcial de una vivienda abandonada obliga a cortar una calle en el casco de Telde",
+      "url": "https://www.canarias7.es/canarias/gran-canaria/telde/derrumbe-parcial-vivienda-abandonada-obliga-cortar-calle-20261207212916-nt.html"
+    },
+    {
+      "title": "Telde Actualidad - Se derrumba parte de la fachada de una casa en la calle Ruiz de Telde",
+      "url": "https://teldeactualidad.com/art/186713/se-derrumba-parte-de-la-fachada-de-una-casa-en-la-calle-ruiz-de-telde"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "derrumbe",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1an4G7WaWCmdHyQ11P8vs02z2PWhah20CgRS3XwD_wagL-vHdXfJO6OtFrTA",
+    "source": "Canarias7",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El derrumbe parcial de una vivienda abandonada obliga a cortar una calle en el casco de Telde",
+        "source": "Canarias7",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1an4G7WaWCmdHyQ11P8vs02z2PWhah20CgRS3XwD_wagL-vHdXfJO6OtFrTA"
+      },
+      {
+        "title": "Se derrumba parte de la fachada de una casa en la calle Ruiz de Telde",
+        "source": "Telde Actualidad",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5n75rnI5xH9sPZfRgqaqVGs1DfZwKBCA32HkWNy5h5xT3B9mb_Gb_8m9-6ec"
+      },
+      {
+        "title": "Los bomberos acotan una vivienda tras la caída de cascotes en Telde",
+        "source": "Telde Actualidad",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRAdjKeAbTUsYmXE2Mhp8XUnKPHAzV3fl0xJ-QvM0JxWJh4OY9bxaEM--BJ0E"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "9bef711163697587",
+  "created_at": "2026-12-08T13:30:30.757934+05:30",
+  "image_retry_after": 1796740608,
+  "image_retry_version": 22
+}

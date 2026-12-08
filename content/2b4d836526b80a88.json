@@ -1,0 +1,102 @@
+{
+  "title": "パルグループの「PAL CLOSET」で不正アクセス、約960万件の会員情報が流出",
+  "description": "「3COINS」などを運営するパルグループの公式通販サイト「PAL CLOSET」において、不正アクセスによる約960万件の会員情報流出が確認されました。",
+  "category": "Technology",
+  "image_query": "cyber security data breach server",
+  "keywords": [
+    "PAL CLOSET",
+    "パルグループ",
+    "情報漏洩",
+    "不正アクセス",
+    "3COINS"
+  ],
+  "paragraphs": [
+    "パルグループホールディングスは、同社が運営する公式通販サイト「PAL CLOSET（パルクローゼット）」において、第三者による不正アクセスが発生し、約960万件の会員情報が流出したことを発表しました。この流出には、退会済みの会員情報も含まれています。",
+    "複数の報道機関によると、今回の事案ではクレジットカード情報は含まれていないものの、パスワードや会員トークンなどが流出した可能性があるとされています。同社は被害の拡大を防ぐため、ユーザーに対してパスワードの変更を呼びかけています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "合同会社ロケットボーイズ - 3COINSなどの公式通販サイト「PAL CLOSET」にサイバー攻撃、約960万件の会員情報が漏洩 脆弱性の悪用でパスワードや会員トークンも流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2VaRXBMUXRwWW1FemI3NE1lWHUtYnpNbGR6U3Iyb3lId3ZTUmVIcGs2d0NEdzhWeXkxUzNJQmJ5SEVEdVJSUUk2cG5zU2NTRXZKVUtnY1RtSzNOZnZtMEJiODh6S1NfdVNQMVFXbzZRY2hvbzdMMm9XNTk1WFNfZGVMcXpFUDUtQmlyZ2dUVVFoQmI2Q25n?oc=5"
+    },
+    {
+      "title": "テクノエッジ TechnoEdge - 3COINSなどの公式通販「PAL CLOSET」会員情報約960万件が流出、退会者も対象 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iOE9JVGRqdUY1NXpZRmtYV0pFTDlXZ1ZTd2o3THl3S1BsZVNsTWdLb0xXV05DUGp2RS1RaWZPM3lpbkNhYWdfdHVZcHI5MGExUkRGUGVJc19tRlVlN0hYWV9HWHcyNzg?oc=5"
+    },
+    {
+      "title": "Yahoo!ニュース - パルグループの通販「パルクローゼット」に不正アクセス 会員情報約960万件が流出（WWDJAPAN.com） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QMEpzek9EeEgtLV9hWFJUT05mR1BLbkplYUlwWFhpRTNKdi1vTDI3YWwyb282eDRhYUVFeHg3NGJLWS1ydjE0c09fcmZYV0NIQUp2S0RlLWgyOS1BQTlWTkRCQUw0TW1jWVZmckFrN0RaRGdYOUNET2R2cUw0SW8?oc=5"
+    },
+    {
+      "title": "INTERNET Watch - 3COINSなどの運営元の通販サイト「PAL CLOSET」に不正アクセス、会員情報約960万件が流出 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tVDFZem9TbWxibmx3WXRZR3BBU3daLTFOUU5TTXVjQjRWYUFBQUVQLXBwRFpOSUc3TVdjM3B0dFdVU1dVM091SzBGV3F2SmY5Y29HVnkwU0s0LTVJTHlRZFVLOTNIallvYlFn?oc=5"
+    },
+    {
+      "title": "ITmedia - 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1wT1RDd0JMQ3NzdjZHWFNFa3REMzJ1NWt3eEUxZ0ZQdU42MUM0VFpUeG1tWVdWLXVNYkpyZXdodTlhS0tZal9ibFg1dW03LWZKdmo0MTZuQ0Y1TFZKUXBDdXpDTVlGOGRLMXc?oc=5"
+    },
+    {
+      "title": "ビジネス+IT - パル、PAL CLOSETで会員情報約960万件が流出 退会者も対象、カード情報は含まず - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVlZ6NkVxcjMxMGRnMFVUS0RVSVFOVkM5UW5DdTdRUXRxbzkxODFpRGQwNUxUeTZ3SmdZc1VjNzdSb3lNOENNWVRieUV2WkJ2UVVr?oc=5"
+    },
+    {
+      "title": "ASCII.jp - 3COINSなどの通販サイトで約960万件の個人情報流出 パスワード変更を呼びかけ - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hZUg0dlo4SnRXYmh3WVRwR056ZnZ2aXhBMjZrcWtCVDB0RWZiVWhfRjFXTklUcWpLbW5VWlM3X0t2ZTgyT29rcS1xTHh1STdNTUxDaA?oc=5"
+    },
+    {
+      "title": "BigGo ファイナンス - パルクローゼットに不正アクセス、退会者含む会員情報960万件が流出 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwbndSRDVxTXRaTWRBRG5BQ21TMnUyckhjU1lLNU1qSW5wS0dqVEdndFh4dl95TDhONVFDZHJRaTdnR0U5eW53V3EwRXVXRTVDSDFOcmlnZmM5bmtVaGFBa240N3Zzck5NUVJCMGdTRXJOUWdQ?oc=5"
+    },
+    {
+      "title": "Fashionsnap.com - パルグループが約960万件の会員情報漏洩を発表、クレジットカード情報は含まず - Fashionsnap.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2ZIQVdCRnM2UmJVdktUQjNhMW9pWm1YaGpvOHFYcDZLV0E3TTFWUGxId1BSSXR1aGtSeHFMRERadkszOE5rZjE0WHQwNV9UTTBSWGgydkdFS2xGZUVzWEVUWmNfX0ZHdjZKMjRxLUhEb25FeG84eTNEM2RudWh6RHB1RQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pal",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 7 Dec 2026 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTizLmCWQ9eU5kDad5ud4Z54heih60B-oEUYPTWD4jDVRnjc4KzhrC8hKdUR54",
+    "source": "Dealroom",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SOFAZ puts $30M into UAE district cooling firm PAL, banks dividends",
+        "source": "Dealroom",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTizLmCWQ9eU5kDad5ud4Z54heih60B-oEUYPTWD4jDVRnjc4KzhrC8hKdUR54"
+      },
+      {
+        "title": "SOFAZ invests $30M in UAE's PAL Cooling, already receives dividends (Exclusive)",
+        "source": "Trend News Agency",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgK6eiJxbDxvZumex_FHgIQ2PA_iUQJDHJinJmYaweq8cL84OsMo9mz-Wdb5k"
+      },
+      {
+        "title": "Pal Group Holdings Co Ltd - Notice And Apology Regarding Leakage Of Personal Information Due To Unauthorized Access To Consolidated Subsidiary's System",
+        "source": "TradingView",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "2b4d836526b80a88",
+  "created_at": "2026-12-08T13:44:28.645222+05:30"
+}

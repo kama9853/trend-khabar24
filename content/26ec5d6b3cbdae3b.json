@@ -1,0 +1,69 @@
+{
+  "title": "বঙ্গোপসাগরে গভীর নিম্নচাপ: ঘূর্ণিঝড়ে রূপ নেওয়ার আশঙ্কা ও বৃষ্টির পূর্বাভাস",
+  "description": "বঙ্গোপসাগরে সৃষ্ট গভীর নিম্নচাপের প্রভাবে দেশের তিন বিভাগে বৃষ্টির সম্ভাবনা রয়েছে। আবহাওয়া অধিদপ্তর সতর্কবার্তা জারি করেছে এবং এটি ঘূর্ণিঝড়ে রূপ নিতে পারে বলে আশঙ্কা করা হচ্ছে।",
+  "category": "আবহাওয়া",
+  "image_query": "Bay of Bengal deep depression satellite view, stormy sea, weather forecast map Bangladesh",
+  "keywords": [
+    "বঙ্গোপসাগরে নিম্নচাপ",
+    "গভীর নিম্নচাপ",
+    "ঘূর্ণিঝড়ের আশঙ্কা",
+    "বৃষ্টির পূর্বাভাস",
+    "আবহাওয়া অধিদপ্তর"
+  ],
+  "paragraphs": [
+    "বঙ্গোপসাগরে একটি গভীর নিম্নচাপ সৃষ্টি হয়েছে, যা পরবর্তীতে ঘূর্ণিঝড়ে রূপ নিতে পারে বলে বিভিন্ন সংবাদমাধ্যম ও আবহাওয়া সংশ্লিষ্ট সূত্রগুলো জানিয়েছে। এই পরিস্থিতির কারণে সমুদ্র উত্তাল রয়েছে এবং আবহাওয়া অধিদপ্তর এ বিষয়ে সতর্কবার্তা জারি করেছে।",
+    "নিম্নচাপের প্রভাবে দেশের তিনটি বিভাগে বৃষ্টির পূর্বাভাস দেওয়া হয়েছে। বুধবার নাগাদ এটি আরও শক্তিশালী হয়ে ঘূর্ণিঝড়ে পরিণত হওয়ার সম্ভাবনা রয়েছে বলে বিডিনিউজ টোয়েন্টিফোর ডটকম ও বাংলাদেশ প্রতিদিনের প্রতিবেদনে উল্লেখ করা হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "bdnews24.com - সাগরে গভীর নিম্নচাপ, রূপ নিতে পারে ঘূর্ণিঝড়ে",
+      "url": "https://bangla.bdnews24.com/bangladesh/4x6ms0bow0"
+    },
+    {
+      "title": "bd-pratidin.com - গভীর নিম্নচাপে উত্তাল সাগর, ঘূর্ণিঝড়ে রূপ নিতে পারে বুধবার",
+      "url": "https://www.bd-pratidin.com/national/2026/12/08/1336240"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "নিম্নচাপ এলাকা",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 22:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTye8iazU9x8RQcW0IBZh8un1JAiKRkEUePIS7whrPT3A4QTgNYcMQB4cUoXXk",
+    "source": "Dainik Shiksha",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "সাগরে নিম্নচাপ, তিন বিভাগে বৃষ্টির আভাস",
+        "source": "Dainik Shiksha",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTye8iazU9x8RQcW0IBZh8un1JAiKRkEUePIS7whrPT3A4QTgNYcMQB4cUoXXk"
+      },
+      {
+        "title": "সাগরে গভীর নিম্নচাপ, রূপ নিতে পারে ঘূর্ণিঝড়ে",
+        "source": "bdnews24.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpL-MktqD0cye_4K3n1sRHLQvpsfV0si1D4oOIVFZ_EIITcnNkwLcyJzi13ts"
+      },
+      {
+        "title": "গভীর নিম্নচাপে উত্তাল সাগর, ঘূর্ণিঝড়ে রূপ নিতে পারে বুধবার",
+        "source": "bd-pratidin.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8Ir6vhHIq7TupHzR7GYWo2Pk6x184IlhvEdQ3_DrXEKi1fDIiNTM7I7yFp2k"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "26ec5d6b3cbdae3b",
+  "created_at": "2026-12-08T13:28:49.530434+05:30",
+  "image_retry_after": 1796740728,
+  "image_retry_version": 22
+}

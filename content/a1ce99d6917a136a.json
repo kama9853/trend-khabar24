@@ -1,0 +1,68 @@
+{
+  "title": "JR東日本の新たな夜行列車「ルナ・アズール」2027年4月にデビュー",
+  "description": "JR東日本が発表した新たな夜行特急列車「ルナ・アズール」が、2027年4月16日に運行を開始する予定です。品川と青森を結ぶ路線として注目されています。",
+  "category": "鉄道",
+  "image_query": "JR East night train Luna Azul",
+  "keywords": [
+    "ルナ・アズール",
+    "JR東日本",
+    "夜行列車",
+    "鉄道ニュース"
+  ],
+  "paragraphs": [
+    "JR東日本は、新たな夜行特急列車「ルナ・アズール」を2027年4月16日にデビューさせると発表しました。運行区間は品川～青森間を予定しており、運賃は3万1000円からとなる見込みです。",
+    "本件については、鉄道コムおよびTVerの報道により、秋田を経由する夜行列車として来年度から運行に向けた準備が進められていることが報じられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - JR東の新たな夜行列車「ルナ・アズール」、2027年4月16日デビュー！ 品川～青森間3万1000円から（鉄道コム）",
+      "url": "https://news.yahoo.co.jp/articles/92b13574fadbdb20ccadf57c2e32fe624399d506"
+    },
+    {
+      "title": "TVer - 秋田経由の夜行特急列車「ルナ・アズール」 新たに来年度から運行へ JR東日本が発表",
+      "url": "https://tver.jp/episodes/ep9o4pkxyj"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "列車",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 7 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrI2gogCPWK0Hwt6TtYU7NWBxN0o029HdJbOBAodbqKZVldNYO4uE7QFrIlsk",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "JR東の新たな夜行列車「ルナ・アズール」、2027年4月16日デビュー！ 品川～青森間3万1000円から（鉄道コム）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrI2gogCPWK0Hwt6TtYU7NWBxN0o029HdJbOBAodbqKZVldNYO4uE7QFrIlsk"
+      },
+      {
+        "title": "秋田経由の夜行特急列車「ルナ・アズール」 新たに来年度から運行へ JR東日本が発表",
+        "source": "TVer",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvJI_u-BG77yxJOIoXK1IMCd4hAzRGLBHdamIoebh-oWyZVgxQMqQ8RsEO1D8"
+      },
+      {
+        "title": "「日本最大級のイオン計画」が白紙に 国道6号と常磐線沿いの「巨大開発計画」に動き 新たな事業者が選定",
+        "source": "乗りものニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Uf409QkpdI3Pte77zK6--xz422BcYlRXfNn6tJxUS96vEWEp3_g1P_fcoIs"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "a1ce99d6917a136a",
+  "created_at": "2026-12-08T13:21:16.425159+05:30",
+  "image_retry_after": 1796741074,
+  "image_retry_version": 22
+}

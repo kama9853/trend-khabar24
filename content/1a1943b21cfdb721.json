@@ -1,0 +1,81 @@
+{
+  "title": "N-tv Programmhinweise und aktuelle Nachrichten",
+  "description": "Informationen zum Programm von n-tv sowie aktuelle Berichte zur Lage im Ukraine-Krieg und politischen Entwicklungen.",
+  "category": "Medien",
+  "image_query": "n-tv logo, television studio, news broadcast",
+  "keywords": [
+    "ntv live",
+    "n-tv Programm",
+    "Ukraine-Krieg Nachrichten",
+    "Ulrich Siegmund n-tv"
+  ],
+  "paragraphs": [
+    "Der Nachrichtensender n-tv bietet neben aktuellen Nachrichten aus dem Ukraine-Krieg auch politische Berichterstattung und Dokumentationen. Aktuelle Programmhinweise beziehen sich unter anderem auf Beiträge über den Politiker Ulrich Siegmund.",
+    "In der Berichterstattung zum Ukraine-Krieg berichten verschiedene Medien über die hohen Verluste auf russischer Seite. Während der Spiegel unter Berufung auf Nato-Generalsekretär Mark Rutte von 700.000 toten russischen Soldaten spricht, nennt die Chefin des MI6 laut RND eine Zahl von mehr als 600.000 Toten. Die Frankfurter Rundschau thematisiert zudem die Schwierigkeiten des Kremls bei der Rekrutierung neuer Soldaten."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Nato: Mark Rutte spricht von 700.000 toten russischen Soldaten",
+      "url": "https://www.spiegel.de/ausland/nato-mark-rutte-spricht-von-700-000-toten-russischen-soldaten-a-d15b3b81-a13a-4565-a1d6-1152c6d42893"
+    },
+    {
+      "title": "Frankfurter Rundschau - Kreml-Chef Putin kann Russlands Verluste an der Front im Ukraine-Krieg kaum noch ausgleichen",
+      "url": "https://www.fr.de/politik/putins-rekrutierung-von-soldaten-sinkt-trotz-rekordpraemien-zr-94627889.html"
+    },
+    {
+      "title": "RND.de - Zwei Tote bei russischem Angriff auf Kiew +++ MI6-Chefin: Mehr als 600.000 tote russische Soldaten im Ukraine-Krieg",
+      "url": "https://www.rnd.de/politik/ukraine-news-im-ticker-zwei-tote-bei-russischem-angriff-auf-kiew-HE2HCGE6JQFTFWLUN43NO5POI4.html"
+    },
+    {
+      "title": "n-tv.de - Wahl in Magdeburg im Liveticker: +++ 08:08 Siegmund im Landtag +++ - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iN1RaR0pkYTczblZVcEYycVVNQ1k3MUZ2WFpVV202LTFpdHlCYlU0aXg5MlJEUjA4Ni1tS3JxcjJyTXhDSnY3aUxqbGhseEFzMWJyaGthUUN2VjU2SG9Od1RCS0haVzFVRFVQRElpVVpkT2hKd3ZXbA?oc=5"
+    },
+    {
+      "title": "tele.at - Rechts. Extrem. Gewählt. Ulrich Siegmund. Der Verführer. (Politik): Dienstag, 08.12., 22:30, n-tv - tele.at",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVBvWW5rNFc1cHRFMlVSbmxIZUhoM193ckt1N2E2eTgzMHA2b2tjclhQWUNEUHpNRW5OMmJsSTV6TlY4RjJqWnI0Q2dNUzZncnNuVEsteS1vcWNBT2VNcjIwU0RhWjlXSGtaZW1VS1Y4c09TR05PTWxCZGtlNFhWZ0Z6eUFiUEFiR1BQU09Rb2c3OThtWVM2amdfS2t1ck5WekE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ntv live",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 7 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-1GF5jB6l01qNjQlXXbVdPIxQrceaByKrD94ERFHJA6Ty-ovn4Tsgq0uVdEw",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nato: Mark Rutte spricht von 700.000 toten russischen Soldaten",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-1GF5jB6l01qNjQlXXbVdPIxQrceaByKrD94ERFHJA6Ty-ovn4Tsgq0uVdEw"
+      },
+      {
+        "title": "Kreml-Chef Putin kann Russlands Verluste an der Front im Ukraine-Krieg kaum noch ausgleichen",
+        "source": "Frankfurter Rundschau",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMqZH_1Q6am9mW7LHs3IEu51fKpo7vhhoc4VPAmR0j_G-0_QbJvrOdNiOjzEk"
+      },
+      {
+        "title": "Zwei Tote bei russischem Angriff auf Kiew +++ MI6-Chefin: Mehr als 600.000 tote russische Soldaten im Ukraine-Krieg",
+        "source": "RND.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDth5S8S2RIfNQVyCrhxr3IhVfb2Nv0JdkniL9A-s_fywx0ZMXcXjPer4yPBU"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "1a1943b21cfdb721",
+  "created_at": "2026-12-08T13:38:10.192308+05:30"
+}

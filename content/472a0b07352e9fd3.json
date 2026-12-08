@@ -1,0 +1,76 @@
+{
+  "title": "New York Governor Proposes Tax Hikes to Fund Universal Child Care",
+  "description": "New York Governor Kathy Hochul has proposed increasing taxes on corporations and wealthy residents to finance a new universal child care initiative, drawing criticism from business leaders.",
+  "category": "Politics",
+  "image_query": "Kathy Hochul, New York State Capitol, child care center",
+  "keywords": [
+    "Kathy Hochul child care plan",
+    "New York corporate tax hike",
+    "universal child care funding",
+    "New York state tax policy"
+  ],
+  "paragraphs": [
+    "New York Governor Kathy Hochul has introduced a proposal to raise taxes on large corporations and wealthy individuals to generate funding for universal child care in the state. The initiative aims to expand access to child care services, a move that has been reported by multiple outlets including The New York Times, AP News, and ABC7 New York.",
+    "The proposal has faced immediate pushback from the business community. According to Bloomberg, CEOs in New York have expressed significant frustration, stating they were blindsided by the administration's plan to increase tax burdens on businesses to support the state's child care agenda."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+      "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html"
+    },
+    {
+      "title": "Bloomberg.com - New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/new-york-s-blindsided-ceos-fume-over-hochul-s-tax-hike-plan"
+    },
+    {
+      "title": "AP News - New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
+      "url": "https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801"
+    },
+    {
+      "title": "ABC7 New York - Gov. Hochul pitches tax plan to fund child care - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVUmxyWG5mYmg5SmVzc21ETlVuVjdHVV9sU2tqUkVqbjQ3Y20yckZtb1N0QV9FWWlEdXRyUFI0dC1RdnFuS043SkRadzdfNTg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "daycare center",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Mon, 7 Dec 2026 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hochul Seeks to Raise Taxes on Corporations and the Rich to Help Fund Free Child Care",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc"
+      },
+      {
+        "title": "New York’s ‘Blindsided’ CEOs Fume Over Hochul’s Tax-Hike Plan",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw-nBGxu8Tk-_cp_GWky48wRIW7JOvoJPSYWU8UjUIV4hquPDYxPFGbeZ6uSI"
+      },
+      {
+        "title": "New York governor wants to raise taxes on big businesses and the wealthy to pay for free childcare",
+        "source": "AP News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRolvKVys-Z-5ZrldPBQeRzKHuP1_8ibpCFp4o_1paq6FyUhjWXohtFazZw14"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "472a0b07352e9fd3",
+  "created_at": "2026-12-08T13:14:53.885681+05:30"
+}

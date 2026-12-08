@@ -1,0 +1,79 @@
+{
+  "title": "Edmonton Oilers Face Minnesota Wild in Division-Leading NHL Showdown",
+  "description": "The Edmonton Oilers prepare for a marquee matchup against the Minnesota Wild following a recent victory over the Chicago Blackhawks.",
+  "category": "Sports",
+  "image_query": "Edmonton Oilers hockey game action, Leon Draisaitl NHL, NHL hockey arena",
+  "keywords": [
+    "Edmonton Oilers",
+    "NHL standings",
+    "Leon Draisaitl",
+    "Oilers vs Wild",
+    "NHL hockey news"
+  ],
+  "paragraphs": [
+    "The Edmonton Oilers are heading into a high-profile matchup against the Minnesota Wild, with both teams currently leading their respective divisions. The game, described by the Edmonton Journal and CTV News as a marquee showdown between two of the league's top teams, is scheduled for Tuesday.",
+    "The Oilers enter the contest following a recent win against the Chicago Blackhawks. During that game, Leon Draisaitl recorded his NHL-leading 28th goal and added two assists, while the team rallied with four unanswered goals to secure the victory, according to NHL.com and TSN."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "title": "NHL.com - Oilers score four unanswered goals, stay hot against Blackhawks",
+      "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026"
+    },
+    {
+      "title": "TSN - Leon Draisaitl scores NHL-leading 28th goal and has 2 assists in Oilers' victory over Blackhawks",
+      "url": "https://www.tsn.ca/nhl/article/draisaitl-scores-nhl-leading-28th-goal-and-has-2-assists-in-oilers-victory-over-blackhawks/"
+    },
+    {
+      "title": "Edmonton Journal - Oilers notebook: Edmonton and Minnesota, NHL’s big boys, in marquee showdown - Edmonton Journal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEV5STQ3VWlQODNGQ2xTanRLcHJDRUtzMi1NdGUwRzZodk02R0JodVJVQlhBZlZEbkV0Yks2OUpIT0U5T2xYaEJtWXBIcDBNdkxNOVNBZVZsRkNqT2l5R2NQaFhWc1d3TkFBYzJpbGZpOURxZVNyNjM1a3Q0Q0hEcHNSQWdxY1VTTmJrSnRHeWFZc3UwX3p1b0NNNGZuOG1MQ0ExdnBVaGpoeGZ3?oc=5"
+    },
+    {
+      "title": "CTV News - Colossal clash ahead: Division-leaders Oilers, Wild face off Tuesday - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM0s3a3pEMjMwQURkc2ZmNmhJODhZUDd0ZkVSWFZlbTJxTGV2WHdRaUNuMUJ1eG55QjNJc0lyX2xlcXN5dUZ4NWh3QlZEOG80LW9ZRGpKd0g3a1lhTmtiUzdEbnVKSTZLVkFXOWRsSUVZQWlNbkh6RTJHZnAwQm5RWTlLaHdEREpXdU83R1I2WFhNT3dkRXc5clBiSjJIV3Q1ckd5MkxMdnBDQjFQeEx6RFprZnY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nhl oilers",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRIYNYPr2Ple3Pj8aZlPpWWKBDvzdISCRyHlqex1iLc1gHmxKtUCLhINP7LSo",
+    "source": "NHL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Oilers score four unanswered goals, stay hot against Blackhawks",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRIYNYPr2Ple3Pj8aZlPpWWKBDvzdISCRyHlqex1iLc1gHmxKtUCLhINP7LSo"
+      },
+      {
+        "title": "Leon Draisaitl scores NHL-leading 28th goal and has 2 assists in Oilers' victory over Blackhawks",
+        "source": "TSN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxrpRM6lbwPzWPQt7iMyc6skEvNDi6PSJ05e3-ur8qQBWAAa8bxn-h3lP8SmM"
+      },
+      {
+        "title": "Blackhawks’ Nazar, Frondell strike for two goals in 29 seconds vs. Oilers",
+        "source": "Sportsnet.ca",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ0fj80Dfth-OFOgEbtc5xvAuv6oVR7WZpSi1R_0hCEvzLdD28h-udouVym38"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "67197361689287a4",
+  "created_at": "2026-12-08T13:37:40.933477+05:30",
+  "image_retry_after": 1796739938,
+  "image_retry_version": 22
+}

@@ -1,0 +1,84 @@
+{
+  "title": "La DANA provoca fuertes lluvias y granizo en Málaga",
+  "description": "El paso de una DANA por Málaga ha dejado intensas precipitaciones, granizo y desvíos de vuelos, manteniendo activos avisos meteorológicos en la provincia.",
+  "category": "Noticias",
+  "image_query": "heavy rain storm Malaga streets, hail storm Spain, weather alert clouds",
+  "keywords": [
+    "DANA Málaga",
+    "lluvias Málaga",
+    "granizo Málaga",
+    "tiempo Málaga",
+    "avisos AEMET Málaga"
+  ],
+  "paragraphs": [
+    "La provincia de Málaga ha sufrido los efectos de una DANA que ha dejado intensas precipitaciones, granizo y una notable actividad eléctrica. Según informan medios locales como Diario Sur y Málaga Hoy, se han registrado hasta 90 litros por metro cuadrado en el municipio de Mijas, provocando el anegamiento de calles y daños en infraestructuras como arquetas.",
+    "El fenómeno meteorológico ha impactado en la operativa aeroportuaria, obligando al desvío de varios vuelos, tal como recogen ABC y Diario Sur. Aunque la AEMET ha mantenido diversos avisos amarillos en la zona, las previsiones meteorológicas apuntan a una retirada gradual de la DANA, dando paso a un final de puente marcado por la presencia de nieblas en lugar de lluvias intensas, según declaraciones recogidas por Antena 3 Noticias."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    6,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Diario Sur - La dana deja huella en Málaga: 90 litros en Mijas, granizo en varios municipios y vuelos desviados",
+      "url": "https://www.diariosur.es/malaga/dana-deja-huella-malaga-granizo-vuelos-20261207080923-nt.html"
+    },
+    {
+      "title": "Antena 3 Noticias - Roberto Brasero anuncia \"la Dana en retirada\": \"El final del puente sin lluvias pero con nieblas\"",
+      "url": "https://www.antena3.com/noticias/el-tiempo/la-prevision/roberto-brasero-anuncia-dana-retirada-final-puente-lluvias-pero-nieblas_202612076b16f4317de908406e53e2c8.html"
+    },
+    {
+      "title": "Málaga Hoy - El paso de la dana por Málaga: 90 litros en Mijas, casi 6.000 rayos, granizo y vuelos desviados - Málaga Hoy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTNLSVV2WHF6TkFiQmtFdGpseU9waERuOE9fb0VHTVoyRTJtUzVOdFpYeW5yWnNYaE85Y2JXdE9iRGw4N0M1bm1TTEEyZFJXT2ZiOUJIY0w4WGx1azRtU3JENWlnV3p6NWdBQXRWc0RLa1F5RGh1Tl9XUmQ2a3BJMEg5SUtHaG1tenfSAY8BQVVfeXFMTnN5TzRsQkVmbW9Wc0ZHSFBvTkFIcl8tUGotSjVUZGxQNFZpRk1ESERhQTNJamtqd2lpdGgxYTN0WGYwUS16dHBGcTN5aENwblFRMGQ2RHR5NHg5VjRxUkxSV2xPWm1qLWdVSk9vYmVGTkRXR3VOS3M4LW5XOWxoNFR5a3RBdllkZ281UC1BTkE?oc=5"
+    },
+    {
+      "title": "ABC - Aviso amarillo en Málaga y el Estrecho por la dana que obliga a desviar vuelos - ABC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3lNV01ZRm5lV1JzbW5KRUctdTdvbGt6SUM2ZmRnZjBoclcxUjVQMEFielFaMlpoeVpxdnJiVW5LZXEwdmFWUmRMQkFGRjVXQ0pzMFFrdWhaMHhWSmlobERrOWh3eU5ZZE1UWmF5VjZWb1B1TmhfcFotSkYxUjRFcHR3X3JwRTZRdUdyNk5PalZtU0dwV0FERXowVmswWDBhTGZ0Q0ZqSVl3YXlCSEJzbXpxVjhuMHRS0gG-AUFVX3lxTE00ckNEQ3NJNkdGUkxhU0VNVjZ4TVZ6M0RsdFM4THNUa0p4ckNmMHJsM0hoekhtN2xhM1F1VmFia1VuTjh6WThzWEFnUjNFdlp3RWVhcXZuMEk3NUZscFVFckR1NVFOV1BjTlYxWkNYWVFuVXVRM0dfd3hkQVlidDlwc2ROZmd0NWZ5MmpmSGdKWlBfVXFJZEFLSU5VYS1reFlCRTB0cFFYeldSSFJzY201OTNQN2I0bnQ3dzIzMmc?oc=5"
+    },
+    {
+      "title": "La Opinión de Málaga - Una fuerte tormenta eléctrica deja 90 litros por metro cuadrado en la Sierra de Mijas: la lluvia reventó arquetas y anegó calles - La Opinión de Málaga",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTJlLU8xd1dVM1lvYkgzOEExLThJNHBxWGpCM1VQWVp6WjZRSUF3cDlYcVZ5WTRVLXhSVUpBamJhM2tPMkZpQ2dkQmMxdDhwSThQVXNDdzkycnprX1J0OWk3YWhoWlZBQ280alotdUxwbVpsNFNXbDVFWVg1UkVWSy10d3BVNjhSUDhVMlRRa1ZRVFpHRzZ4OGk3VjFOVmNJ0gGmAUFVX3lxTE1RWkFoMjFoakNpTVh4T3F0bG1iY1J1TjlBbHlvcUF5d1VDSFNjMTBMbkJuWmFqSXRXX2NTYVhqQlJsQ2hlRW11V19oZ3pvWVdDUGk2WVA3SU5hemlpSkdDcjFNaEtzSWctYVI3SVhvNkdXVE1BVFZHR3hIRHMzMG8wQ1dvdXF3V0xuMW9XR3RBWF9FYkFnemN3MU45X3RaU09BU3FVamc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dana málaga",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 7 Dec 2026 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiw2D1wy5XCPns7_TRYurlXQFkfes_xnapxhkO_Av-B-7-N92pYivHNA8qr6Y",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Una dana activa este lunes avisos por lluvias en Andalucía, Valencia y Ceuta y niebla en Castilla La-Mancha y Galicia",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiw2D1wy5XCPns7_TRYurlXQFkfes_xnapxhkO_Av-B-7-N92pYivHNA8qr6Y"
+      },
+      {
+        "title": "La dana deja huella en Málaga: 90 litros en Mijas, granizo en varios municipios y vuelos desviados",
+        "source": "Diario Sur",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMMFaBpooDpaRH5kci0ngtPLxAZTVYHqSKyE5VY5uXXv4hjgrm1kMFSfSknh0"
+      },
+      {
+        "title": "Roberto Brasero anuncia \"la Dana en retirada\": \"El final del puente sin lluvias pero con nieblas\"",
+        "source": "Antena 3 Noticias",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDMNADGoiV7VVKjfcGpDnJ4hn7B6DlTnJirTxLs8Hvt6onz08Z1OGJPwKN680"
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "slug": "e5c7fb1eea7199d3",
+  "created_at": "2026-12-08T13:32:56.120484+05:30",
+  "image_retry_after": 1796740375,
+  "image_retry_version": 22
+}
