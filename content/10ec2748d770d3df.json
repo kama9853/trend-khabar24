@@ -1,0 +1,78 @@
+{
+  "title": "Major Fire Destroys Aquatic Center in Rosny-sous-Bois",
+  "description": "A significant fire has caused extensive damage to a sports and aquatic complex in Rosny-sous-Bois, near Paris, leading to the collapse of its roof.",
+  "category": "World News",
+  "image_query": "fire damage aquatic center Rosny-sous-Bois, firefighters at sports complex fire",
+  "keywords": [
+    "Rosny-sous-Bois fire",
+    "incendie centre sportif Rosny-sous-Bois",
+    "aquatic center fire Paris",
+    "Rosny-sous-Bois swimming pool fire"
+  ],
+  "paragraphs": [
+    "A major fire broke out at a sports and aquatic center in Rosny-sous-Bois, located near Paris, causing significant destruction to the facility. According to reports from TF1 Info and ici.fr, the blaze severely damaged the swimming pool complex, with images showing flames rising high above the structure.",
+    "Euronews and other sources confirmed the incident, noting that the intensity of the fire resulted in the collapse of the complex's roof. Local authorities and emergency services responded to the scene to manage the situation."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "TF1 Info - \"Le feu était déjà assez haut\" : les images de l'incendie qui a ravagé un centre sportif à Rosny-sous-Bois",
+      "url": "https://www.tf1info.fr/justice-faits-divers/reportage-le-feu-etait-deja-assez-haut-les-images-de-l-incendie-qui-a-ravage-un-centre-sportif-a-rosny-sous-bois-2480875.html"
+    },
+    {
+      "title": "ici.fr - Seine-Saint-Denis : un incendie ravage la piscine de Rosny-sous-Bois",
+      "url": "https://www.ici.fr/ile-de-france/seine-saint-denis-93/rosny-sous-bois/seine-saint-denis-un-incendie-ravage-la-piscine-de-rosny-sous-bois-7946121"
+    },
+    {
+      "title": "Euronews.com - Vidéo. Un incendie ravage un centre aquatique près de Paris",
+      "url": "https://fr.euronews.com/2026/12/09/un-incendie-ravage-un-centre-aquatique-pres-de-paris"
+    },
+    {
+      "title": "SSBCrack - La toiture d’un complexe sportif s’effondre après un incendie à Rosny-sous-Bois - SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3pnb0lxamRVNkpUREF6cHI1bnJaUExYeFpOREhicUxXWXFaMVFheTNnekhxblBiaWtEdnhCR2NvUnltcmo1ZHF0YWpTcHY0bDEtYVpyb3FJUnhIdlhEWXBZYUZHbnVZa09LaElaZ2tnTnotN3ctMmZRUzd0U1UwS2VLTWZ6XzJvQVA0MWI3b00xNU1EYWNvOEhBWUNEZjA3cGs5c0V1MA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "incendie",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBVdGhq2moMxR14fLFahevIT1o3dDy-_7K2HjH8d4rQ3TKPWDIa3E3xPfMW8",
+    "source": "TF1 Info",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "\"Le feu était déjà assez haut\" : les images de l'incendie qui a ravagé un centre sportif à Rosny-sous-Bois",
+        "source": "TF1 Info",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBVdGhq2moMxR14fLFahevIT1o3dDy-_7K2HjH8d4rQ3TKPWDIa3E3xPfMW8"
+      },
+      {
+        "title": "Seine-Saint-Denis : un incendie ravage la piscine de Rosny-sous-Bois",
+        "source": "ici.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeRuME2PrO6HRbc8Kgf00AP-1mC5rBHNb5sppPPZjrdksMNmjS51un-yIstaQ"
+      },
+      {
+        "title": "Vidéo. Un incendie ravage un centre aquatique près de Paris",
+        "source": "Euronews.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvTqXaSw0dlOf2ZODlBET9d7axGZQhqwWIIXoHytB4zyI4KFMqGKQIwbf_kI"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "10ec2748d770d3df",
+  "created_at": "2026-12-09T21:09:27.202033+05:30",
+  "image_retry_after": 1796853648,
+  "image_retry_version": 22
+}

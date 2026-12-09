@@ -1,26 +1,38 @@
 {
-  "title": "বাংলাদেশ-ভারত সীমান্ত পরিস্থিতি ও বেড়া অপসারণ নিয়ে ঢাকার তৎপরতা",
-  "description": "বাংলাদেশ-ভারত সীমান্ত পরিস্থিতি, বেড়া অপসারণের সময়সীমা এবং সীমান্ত নিরাপত্তা নিয়ে সাম্প্রতিক ঘটনাবলি ও কূটনৈতিক আলোচনার সারসংক্ষেপ।",
+  "title": "পার্বত্য অঞ্চলে সীমান্ত সড়ক নির্মাণ ও নিরাপত্তা পরিস্থিতি",
+  "description": "পার্বত্য চট্টগ্রামে সীমান্ত সড়ক নির্মাণ এবং এর মাধ্যমে পাহাড়ি অঞ্চলের নিরাপত্তা পরিস্থিতি ও সন্ত্রাসীদের তৎপরতা নিয়ন্ত্রণের বিষয়ে বিভিন্ন গণমাধ্যমের তথ্য।",
   "category": "জাতীয়",
-  "image_query": "Bangladesh India border fence, border security, diplomatic meeting",
+  "image_query": "Bangladesh border road construction hill tracts",
+  "keywords": [
+    "সীমান্ত সড়ক",
+    "পার্বত্য চট্টগ্রাম",
+    "কেএনএফ",
+    "সীমান্ত নিরাপত্তা",
+    "পাহাড়ি সংঘাত"
+  ],
   "paragraphs": [
-    "বাংলাদেশ-ভারত সীমান্তের বিভিন্ন বিষয় নিয়ে কূটনৈতিক পর্যায়ে আলোচনা অব্যাহত রয়েছে। দ্য বিজনেস স্ট্যান্ডার্ড এবং দৈনিক ইত্তেফাকের প্রতিবেদন অনুযায়ী, বাংলাদেশের ভূখণ্ডের ভেতরে নির্মিত সীমান্ত বেড়া অপসারণের জন্য ভারত সরকারের কাছে সুনির্দিষ্ট সময়সীমা চেয়েছে ঢাকা। এছাড়া, সীমান্ত জরিপের বিষয়ে ভারতের প্রস্তাবের বিষয়েও বাংলাদেশের পক্ষ থেকে আপত্তি জানানো হয়েছে।",
-    "এদিকে, সীমান্ত পরিস্থিতি নিয়ে রাজনৈতিক অঙ্গনেও আলোচনা চলছে। বিভিন্ন গণমাধ্যমের তথ্যমতে, সীমান্ত হত্যা ও নিরাপত্তা নিয়ে উদ্বেগ প্রকাশ করেছেন রাজনৈতিক নেতারা। একইসঙ্গে পার্বত্য অঞ্চলে সীমান্ত সড়ক নির্মাণে সশস্ত্র গোষ্ঠীর বাধার খবর পাওয়া গেছে এবং আসামে অনুপ্রবেশ রোধে কঠোর পদক্ষেপ গ্রহণের সুপারিশের বিষয়টিও আলোচনায় এসেছে।"
+    "পার্বত্য চট্টগ্রামে নির্মাণাধীন সীমান্ত সড়ক পাহাড়ি অঞ্চলের নিরাপত্তা পরিস্থিতি বদলে দেবে বলে বিভিন্ন গণমাধ্যমে উঠে এসেছে। বিশ্লেষকদের মতে, এই সড়ক নির্মাণের ফলে ওই এলাকায় সন্ত্রাসীদের তৎপরতা সংকুচিত হবে। তবে এই সড়ক নির্মাণ নিয়ে কেএনএফের (কুকি-চিন ন্যাশনাল ফ্রন্ট) আপত্তি রয়েছে বলে বিভিন্ন প্রতিবেদনে উল্লেখ করা হয়েছে।",
+    "পার্বত্য প্রতিমন্ত্রী জানিয়েছেন, দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় সীমান্ত নিরাপত্তা জোরদার করা হয়েছে। এছাড়া পাহাড়ি সংঘাতকে এখন আর কেবল বাংলাদেশের অভ্যন্তরীণ সমস্যা হিসেবে দেখছেন না বিশ্লেষকরা।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    2,
-    11
+    4,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "The Daily Ittefaq - বাংলাদেশের ভূখণ্ডে নির্মিত সীমান্তের বেড়া কবে সরাবে ভারত, দিল্লির কাছে ঢাকার প্রশ্ন",
-      "url": "https://www.ittefaq.com.bd/824551/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A7%82%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A7%9C%E0%A6%BE-%E0%A6%95%E0%A6%AC%E0%A7%87"
+      "title": "SAMAKAL - দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় সীমান্ত নিরাপত্তা জোরদার করা হয়েছে: পার্বত্য প্রতিমন্ত্রী - SAMAKAL",
+      "url": "https://news.google.com/rss/articles/CBMiwghBVV95cUxOVC1qZlFvQUZ0a2FQWUplTXNzWUNDd2JJMXhFLVBlYlVqZC1UOGQxM3Znc0FiX2RUZ0JtczhnNmFQVzd1b1JuaVdWcTEtZHNJYkF5d3Z3SzJVejNobVBVWVZoZjhzaUxtM0JsU3F4Yjc2VGZaWVdMbXRqeEY1U0hSVVNuRWxwRkw3eTVjQ3g5Q1BabmtIX2dyZFh2ZUYzTW9BSFdQSlhvVDBMV211RlZfQ0djeURfcjZjemplR1dndGJFTHQtTDdGTVhGTHZKREVVdUxnRmRXamV0UUE2NDViUFd0Qy1hd292a1ppMllEWmNvVWNjc2dWa2c5Ull1WWdBLVZSUWFodEc4TFZVc0ZuTkpXODBMbDB1UVhqVjJZUEZxWk05RDF3bzhGTkFiME5sTC1FUl9GcHFfbl9lZTlObng4YUlzMzdkelJRTmFscGdzcmlZVlRadFZXUnlYMjcteG1yak9xeGpZMV9CWWdIcVBrbW9QbGVtaFVXdWo5VGFxWTF2bTEzbF9yTUF4U0RWbzlUd29MOWswbEt2N05Ga1I5cE9MeUdnTnRPb2ZBM0s4T2RXR0RtdWxVbk1qdHBCTTJPd1FrT2lBaUF6ZjNkWHlnUVYwbFp4dGxlZHFPNGoxY1VKS0gxR1Y4Rk8xOGs4ZGR0dV84OWI3UG1PcUxqWHZFYmpINE5mYVBBd1Rnd0NHWFBuUkctY1B6WHZtNlRNYmcwTmZQLWZxd201b1BhM3FzYTJBZlJBV1RndDFtQmRMbklsUWVuUDhfaTRtQkVYNHNoWWtDVDQwallBclNpMjJfZ3hkWjBEZzZHVFdYbWVkY01Va0VudlI3al9vVnZiWUc5bVlhaktHMWNVRnFvU2hWUGJoQlNiX0xhSF9SM2xGYkhtN283R296djA2YWR4LWlramN0Wk1ONmV0RmtXQ1NoUjQzREpQOHd4dnFRUF9DTVM2akFzZlNLaWNhc1ZYazl5dFNzTEhZZHh2T2V5R0RJZWMwM2lJT0V0YmxFTVZCTXgxRlZZX0w3aWV0b1JMYWQwV1IyV2Q0MVVYZTlBSkF2aHE3cl9SaUJxQ1BvdnZGdU0zYmRxa1pmWVVzS3RHa3dNY3ZkUlkxVkNoOVRmNnZDaUFmMWVERk5fUGNZd19DSkRrOUJYazBYVEdEMVViMEJQOXFBSXNseHdxalBGVl9ONmFvUUV1dkNrNUFWRG1PZWttNXJPRmtXV2NORWxLQy1Nc2ZLRkZiZF9zb0tBV0lqQlVIMW1pWFFWai14bjNBb3lIWlN3Z3h0Z2NJXzJiajBHS0pndnhPRE9HNlJMNVBkSW9wRjVJU29GeTZGeVF0cFRIYzlwUXp5bHhrcDU3SmNFTXJ1NUwyWm5lbzE0YjRFZXVuY0dwUC1ESkJXY3V2RUpTbmw1ZXJvdC1xa2VNb0djTlpPN2NoQnFxS0lUTHlB?oc=5"
     },
     {
-      "title": "The Business Standard - বাংলাদেশের ভূখণ্ডের ভেতরে নির্মিত সীমান্ত বেড়া সরাতে দিল্লির কাছে সুনির্দিষ্ট সময়সীমা চাইল ঢাকা - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IQWxnLXlCM2tPZUdiZFNHVXpfamp0Y3lYRmhfa3dYc1dkYW1EMFN3TUFhdWtrX2d5b1ZKalZTLW5iQ2pER0ZmY3g1M0RTa21nU2t6ckUtZkxMWDA3UjhYc2VITWVEbkkwNkNQcW5B?oc=5"
+      "title": "Janobani - পাহাড়ের সীমান্ত সড়ক নির্মাণে কেএনএফের এত আপত্তি কেন? - Janobani",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wWUJPSWg2aXdjZHVjNGRCSTFUMTJOOG5TUW9QZVA4TXN1UDVRaURHdDU4ZV9rUERRQllJUUx5U2ZiMDRsNnNrZEVEakFrM0xFSGFR?oc=5"
+    },
+    {
+      "title": "Somoy News - সীমান্ত সড়কে বদলাবে পাহাড়ের নিরাপত্তা পরিস্থিতি, সংকুচিত হবে সন্ত্রাসীদের তৎপরতা - Somoy News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5QkpUcDJmZnBKb09iUTF6Z2lrRjFKWUFhdXc4ZUxfbjFoSHFMVG9uNU1mUkttVC1RZkgzczlTcWJrSmZTNjJfbkU5ak5LRTdCRnBlNTNHcG55VzdaMEtpNXlpSQ?oc=5"
     }
   ],
   "published": false,
@@ -29,7 +41,32 @@
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "সীমান্ত",
-  "date": "2026-12-06",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 9 Dec 2026 05:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeFBbQvyunG0L2t6eKkeoUdnhtSx3DwkmmzVyuN0u0XiX5eG4R1tQp20exR0Y",
+    "source": "প্রথম আলো",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "কেএনএফের সহিংসতার ভূরাজনৈতিক ঝুঁকি কতটা",
+        "source": "প্রথম আলো",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeFBbQvyunG0L2t6eKkeoUdnhtSx3DwkmmzVyuN0u0XiX5eG4R1tQp20exR0Y"
+      },
+      {
+        "title": "পাহাড়ের সংঘাত এখন আর কেবল বাংলাদেশের অভ্যন্তরীণ সমস্যা নয় বলছেন বিশ্লেষকরা",
+        "source": "Channel i Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFxKEVkPy8tCJAEmyyTZ9HX0PYjXRyIAx7IhUc_tyw7lkqATEGfzsxmTNHkZE"
+      },
+      {
+        "title": "কেএনএফের অর্থের উৎস চাঁদাবাজি, অস্ত্র-প্রশিক্ষণে আরাকান আর্মি ছাড়াও সহায়তা করছে যারা",
+        "source": "Bangla Tribune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVmgibXPnvuDe0SSYJUoMSg7YBV5B7e_7uz9o_435bUbUUNBdVIhYUN5fgrAU"
+      }
+    ]
+  },
+  "date": "2026-12-09",
   "slug": "085d98dc14891a84",
-  "created_at": "2026-12-06T14:38:44.154216+05:30"
+  "created_at": "2026-12-09T21:04:26.589991+05:30"
 }

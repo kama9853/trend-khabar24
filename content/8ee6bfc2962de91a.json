@@ -1,0 +1,72 @@
+{
+  "title": "東京電力エナジーパートナーの「くらしサポート」で不正アクセス、最大91万人分の個人情報漏えいの可能性",
+  "description": "東京電力エナジーパートナーが運営する生活支援サービス「くらしサポート」において不正アクセスが確認され、最大91万人分の個人情報が漏えいした可能性があることが判明しました。",
+  "category": "社会",
+  "image_query": "Tokyo Electric Power Company office building, data security breach, cyber security",
+  "keywords": [
+    "東京電力",
+    "個人情報漏えい",
+    "くらしサポート",
+    "不正アクセス",
+    "東京電力エナジーパートナー"
+  ],
+  "paragraphs": [
+    "東京電力エナジーパートナーは、同社が提供する生活支援サービス「くらしサポート」のウェブサイトが不正アクセスを受け、最大91万人分の個人情報が漏えいした可能性があると発表しました。漏えいした可能性がある情報には、登録者の氏名や電話番号などが含まれています。",
+    "この事態を受け、同社は当該ウェブサイトの運用を停止し、詳細な調査を進めています。NHK、日本経済新聞、読売新聞などの報道により、被害の規模とサービス停止の事実が報じられています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 東京電力エナジーパートナー 最大91万人分漏えいの可能性",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89256"
+    },
+    {
+      "title": "日本経済新聞 - 東電EP、生活支援サービスのウェブサイトを停止 不正アクセス受け",
+      "url": "https://www.nikkei.com/article/DGXZQOUC099M40Z01C26A2000000/"
+    },
+    {
+      "title": "読売新聞 - 東京電力「くらしサポート」に不正アクセス、９１万件超の個人情報が漏れた可能性…登録者氏名や電話など",
+      "url": "https://www.yomiuri.co.jp/economy/20261209-GYT1T00308/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "東京電力",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 07:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlBEvWuDp9iddbtBb5cH_qApXJjxpZ0EkFZu4Shl_jYqXPKjjVsj6yfcCCLvU",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "東京電力エナジーパートナー 最大91万人分漏えいの可能性",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlBEvWuDp9iddbtBb5cH_qApXJjxpZ0EkFZu4Shl_jYqXPKjjVsj6yfcCCLvU"
+      },
+      {
+        "title": "東電EP、生活支援サービスのウェブサイトを停止 不正アクセス受け",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWtao7MkTGhs28p48qHDGpuN-LrXBZuJ_alyfhw400CaCr-yEcyeR0MtJEVhw"
+      },
+      {
+        "title": "東京電力「くらしサポート」に不正アクセス、９１万件超の個人情報が漏れた可能性…登録者氏名や電話など",
+        "source": "読売新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1eCNmwJfeqdolP1XJx5W-BUN9KBEQDLLHJ4agzVTw_2fFQ8UQv-GEyWbOc4Q"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "8ee6bfc2962de91a",
+  "created_at": "2026-12-09T21:10:36.583151+05:30"
+}

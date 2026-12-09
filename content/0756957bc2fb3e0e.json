@@ -1,0 +1,71 @@
+{
+  "title": "Detenido en Ceuta un viajero con 452.000 euros en efectivo",
+  "description": "La Guardia Civil ha detenido en el puerto de Ceuta a un hombre que transportaba más de 450.000 euros en metálico en sus maletas tras llegar desde Algeciras.",
+  "category": "Sucesos",
+  "image_query": "Guardia Civil, Ceuta port, money seizure, police investigation",
+  "keywords": [
+    "detenido Ceuta dinero",
+    "Guardia Civil Ceuta",
+    "incautación dinero puerto Ceuta",
+    "suceso Ceuta 452000 euros"
+  ],
+  "paragraphs": [
+    "La Guardia Civil ha intervenido cerca de medio millón de euros en efectivo a un viajero que llegó al puerto de Ceuta procedente de Algeciras. Según informan diversos medios, la cantidad exacta incautada asciende a 452.000 euros, los cuales eran transportados en el interior de maletas.",
+    "El detenido, identificado por La Voz de Galicia como un vecino de O Porriño, ha sido puesto a disposición de las autoridades tras el hallazgo del dinero. La operación ha sido confirmada por fuentes periodísticas como Europa Sur y El Confidencial, que detallan la intervención del efectivo en el control portuario."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Voz de Galicia - Detenido en Ceuta un vecino de O Porriño que llevaba 452.000 euros en sus maletas",
+      "url": "https://www.lavozdegalicia.es/noticia/vigo/o-porrino/2026/12/09/detenido-ceuta-vecino-porrino-llevaba-452000-euros-maletas/00031796824156603837604.htm"
+    },
+    {
+      "title": "El Confidencial - La Guardia Civil interviene cerca de medio millón de euros en el puerto de Ceuta",
+      "url": "https://www.elconfidencial.com/espana/2026-12-09/guardia-civil-incauta-dinero-ceuta-1tna-1tps_4480638/"
+    },
+    {
+      "title": "Europa Sur - La Guardia Civil interviene casi medio millón de euros en metálico a un viajero que llegó a Ceuta desde Algeciras",
+      "url": "https://www.europasur.es/algeciras/guardia-civil-interviene-medio-millon-euros-viajero-ceuta_0_2008693796.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "europa sur",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ27EXdPXv8OG-FVyhjaDL0vzg58X9c6CsBO8S1s5KxlmamKOhzkIouRvksm8k",
+    "source": "La Voz de Galicia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Detenido en Ceuta un vecino de O Porriño que llevaba 452.000 euros en sus maletas",
+        "source": "La Voz de Galicia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ27EXdPXv8OG-FVyhjaDL0vzg58X9c6CsBO8S1s5KxlmamKOhzkIouRvksm8k"
+      },
+      {
+        "title": "La Guardia Civil interviene cerca de medio millón de euros en el puerto de Ceuta",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHiQX1wlzpInaa7crK32eO8205v4wiugtolV-QjHa27Pi1JBSHdPCfrrVf-A"
+      },
+      {
+        "title": "La Guardia Civil interviene casi medio millón de euros en metálico a un viajero que llegó a Ceuta desde Algeciras",
+        "source": "Europa Sur",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBKZCBQHP68fyHymPpN0VsX9M7JDMCJAoI862_liJHaNendW7g-eiI9sMDIFc"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "0756957bc2fb3e0e",
+  "created_at": "2026-12-09T21:07:39.886900+05:30"
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Schulbusunfall bei Obernzell: 19 Kinder verletzt",
+  "description": "Bei einem schweren Schulbusunfall nahe Obernzell in Niederbayern wurden 19 Kinder verletzt, einige davon schwer. Rettungskräfte waren im Großeinsatz.",
+  "category": "Nachrichten",
+  "image_query": "school bus accident, emergency services, police, ambulance, Bavaria",
+  "keywords": [
+    "Obernzell Schulbusunfall",
+    "Schulbusunfall Niederbayern",
+    "Unfall Obernzell Kinder",
+    "Schulbus Erlau Unfall"
+  ],
+  "paragraphs": [
+    "Bei einem schweren Verkehrsunfall in der Nähe von Obernzell in Niederbayern ist am Mittwoch ein Schulbus von der Fahrbahn abgekommen und in einen Straßengraben gekippt. Wie unter anderem die Süddeutsche Zeitung und Innsalzach24 berichten, wurden bei dem Unglück insgesamt 19 Kinder verletzt.",
+    "Nach Angaben der Medienberichte erlitten einige der Kinder schwere Verletzungen. Aufgrund des Unfalls wurde ein Großeinsatz der Rettungskräfte ausgelöst, um die medizinische Versorgung der Betroffenen sicherzustellen. Der Unfall ereignete sich im Bereich Erlau."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "SZ.de - Obernzell: 19 Kinder bei Schulbusunfall verletzt – einige schwer - Bayern - SZ.de - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS25JTENQcEFuNmR2Wm1sa3JlSm9ibzNRUWhzTThGWE5peW84V3pxUEVuQTB2alpsaFZoZElOMGZvZ1NYc3pEWExTSXN6ZUw2d1hvVjIzbC1aMm1SSng0N3ZFelpISlA5MmJONkpJZmlScnV4dWxUQ2l6YnBSV1cyUV8zbTZPanBRb3hOZlF0WUhmUmhBTElJaVpMNTgtRFk?oc=5"
+    },
+    {
+      "title": "Innsalzach24 - 19 Kinder bei Schulbusunfall in Niederbayern verletzt – drei davon schwer - Innsalzach24",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU5OTlNYUENFZXpjVUNXLUZVTnZ2NHh0TEJ3Q09sRi1pVVZTdl96SWttLU1mWDVrRTlOSGdoNFNDV2dpVks3SllwdmtQSUltZllsVDhQTVVxY0VOSTR1SG5ydU40X2hoLUNmVnd0TF9Ra2tQcnhNYVdfc1A1TUxMS3pmd3dKa1JIZUVBVTNZWWtneno0VG9PRHdvTQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "obernzell",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTALjC7CtRWdrQ-1CDN--nzqdBp-2tpfy_7XVLyVRKAR2_IWmLsAKajhcBmh7Q",
+    "source": "T-Online",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Schulbus kippt in Niederbayern: Retter rücken mit Großaufgebot an",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTALjC7CtRWdrQ-1CDN--nzqdBp-2tpfy_7XVLyVRKAR2_IWmLsAKajhcBmh7Q"
+      },
+      {
+        "title": "Bayern: Mehrere Kinder bei Schulbusunfall verletzt",
+        "source": "BILD",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdeLqNlZiyVi3bGoGak9U4_oMVKvi8y_1fm7TWmRpMSqC3X_QKRXHJsx9d1iI"
+      },
+      {
+        "title": "Großeinsatz nach Schulbus-Unfall – mehrere Kinder verletzt",
+        "source": "BR",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmmibnqg2BRvDmLgyJyt6Djgnjt906kFTyVYYUWcXUzHomKI3azTKBPHpNK9I"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "7a3dfc689ef7e344",
+  "created_at": "2026-12-09T21:09:50.057708+05:30"
+}

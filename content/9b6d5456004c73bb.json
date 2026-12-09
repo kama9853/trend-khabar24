@@ -1,0 +1,79 @@
+{
+  "title": "Energiewende: Koalition plant neue Regeln für Ökostrom-Förderung",
+  "description": "Die Bundesregierung plant eine Reform der EEG-Regeln, um die Energiewende kosteneffizienter zu gestalten. Gleichzeitig gibt es Debatten über Netzentgelte und Stromkosten.",
+  "category": "Politik",
+  "image_query": "wind turbines solar panels germany energy transition",
+  "keywords": [
+    "Energiewende",
+    "EEG-Reform",
+    "Ökostrom-Förderung",
+    "Netzentgelt-Reform",
+    "Stromkosten"
+  ],
+  "paragraphs": [
+    "Die Bundesregierung arbeitet an einer Reform des Erneuerbare-Energien-Gesetzes (EEG), um die Energiewende effizienter und kostengünstiger zu gestalten. Wie unter anderem die Süddeutsche Zeitung berichtet, plant die Koalition neue Regeln für die Förderung von Ökostrom, um den Prozess insgesamt wirtschaftlicher auszurichten.",
+    "Parallel dazu gibt es Diskussionen über die Finanzierung der Netzinfrastruktur. Die Bundesnetzagentur arbeitet an einer Reform der Netzentgelte, während Wirtschaftsvertreter vor steigenden Stromkosten warnen. Kritiker wie der Mittelstand äußern Bedenken hinsichtlich der finanziellen Belastungen durch aktuelle Planungen der Behörde."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "sources": [
+    {
+      "title": "WELT - Energiewende: Klaus Müllers umstrittener Plan – Warum der Mittelstand höhere Stromkosten fürchtet",
+      "url": "https://www.welt.de/debatte/plus6b18458eb5206dfde86163a4/energiewende-klaus-muellers-umstrittener-plan-warum-der-mittelstand-hoehere-stromkosten-fuerchtet.html"
+    },
+    {
+      "title": "ZFK – Zeitung für kommunale Wirtschaft - Netzentgelt-Reform Agnes: Wo sich die BNetzA noch einmal bewegt",
+      "url": "https://www.zfk.de/politik/netzentgelt-reform-agnes-bundesnetzagentur-bewegt-sich"
+    },
+    {
+      "title": "SZ.de - EEG-Reform: Koalition plant neue Regeln für Energiewende – was sich ändern würde - Wirtschaft - SZ.de - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV1hwSXY4RXhiQzNpT19hN21tVFpteEMyeUJ2SVI5cm9xRXh1RU1rSW03clRtTEtrTzZFd2t0UzlZOGF4UEtaaDBxVGhfU0xvTlhRWm5rZVJjZVhfcVdBcEVuZTFuVlowb2pfYVpTVnRoaWdjcnlDazU3SVpXUWxMWHdkMVhIRWlnT1VMdFBoUC1URFR1dzEzdjUwb0Fza0NDNGhTcV9ab0x5WjQ?oc=5"
+    },
+    {
+      "title": "RND.de - Neue Regeln für Ökostrom-Förderung: Wie die Energiewende billiger werden soll - RND.de",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY09DMEtMTzVKaWtxY25pM3FEaFNOZ2FuY0tRVUZsd2plamxoSlhURXYydnVlXzY1Mjh1Qk9aNVRweXU3S2dtSmlxbWl4dmE2ZmJwejFNdlg2VGpfM3lnUUkyQzBaYVVmUlpMMktmeThtV3l4dVFQUDg4dG85X1d3WHg0RENaWTNyVTdpaXdlR1otU2p5QWxXenFaeXJ3S2JOcmVlbDZLbkt3d0xEdTF2WUhPbGpNb2FCa1VNTVRYUDd3N0RrQlpBc3htYnh5TVNlY0tzTU1heXc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "energiewende",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBiJEIihuJp6743MMrIa1BBNU-o-pbag6042-4hsEWoGrgJ7pICVjflF2siJU",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Energiewende: Klaus Müllers umstrittener Plan – Warum der Mittelstand höhere Stromkosten fürchtet",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBiJEIihuJp6743MMrIa1BBNU-o-pbag6042-4hsEWoGrgJ7pICVjflF2siJU"
+      },
+      {
+        "title": "Netzentgelt-Reform Agnes: Wo sich die BNetzA noch einmal bewegt",
+        "source": "ZFK – Zeitung für kommunale Wirtschaft",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYTzSSkoDW9fDrkJ-MwTn2iMsxLG-mmY_YBdtkhOMofagGdcR02Ju7VCamQn8"
+      },
+      {
+        "title": "Solarbesitzer zahlen mehr Geld für Strom: Höhere Strompreise für private PV-Anlagen",
+        "source": "agrarheute.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLgHOZKmlV1DnkX0hdc3e_NXU8C0T-7FjhG8KBTrXk5a4aj_--mMkuaO3P-74"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "9b6d5456004c73bb",
+  "created_at": "2026-12-09T21:11:38.285722+05:30",
+  "image_retry_after": 1796853544,
+  "image_retry_version": 22
+}

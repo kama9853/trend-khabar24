@@ -1,0 +1,78 @@
+{
+  "title": "Perth power outages reported amid record-breaking heatwave",
+  "description": "Perth residents face power outages and spot fires as the city experiences its hottest day since February, placing significant strain on the local energy grid.",
+  "category": "News",
+  "image_query": "Perth city skyline, heatwave, power grid, electrical infrastructure",
+  "keywords": [
+    "power outage Perth",
+    "Perth heatwave",
+    "WA power grid",
+    "Perth weather"
+  ],
+  "paragraphs": [
+    "Perth has experienced widespread power outages and spot fires as the city recorded its hottest day since February. The extreme temperatures have placed significant pressure on the region's energy infrastructure, with reports indicating that the power grid has been pushed to its limit.",
+    "According to ABC News and The West Australian, the heatwave conditions have contributed to the instability of the local power supply. Additionally, emergency services were called to address a blaze at a Perth substation, further complicating the situation for residents during the high-temperature event."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    10
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Fires and power outages across Perth as city records hottest day since February",
+      "url": "https://www.abc.net.au/news/2026-12-07/perth-hot-weather-leads-to-power-outages-across-city/107471968"
+    },
+    {
+      "title": "The West Australian - Soaring Perth temperatures push power grid to limit",
+      "url": "https://thewest.com.au/business/energy/wa-energy-transition-hot-weather-and-coal-plant-trip-push-power-grid-to-limit-c-23276633"
+    },
+    {
+      "title": "Nature World News - Perth Hits 41C in First Heatwave, Power Cuts and Spot Fires - Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZk16LXF4NU9OTm8wZ1RhU1FranVpLWNFQ2VSeE0zRkFMd29FTTA2VDFCbXNfc2I3bDNNeER3WDNUVndqY1dLQmoySm0wVlVVUlhQOUZFNW14dU01MkNMbkhsWTgxXzhCZ0pEVXRITUNTVWVqWkJFSVA4VGtsUm5LYU9jUlpsU0FxSVdSM19FamJXWjZjQVE2dlRaT1pnbUQtRk9weUFTNDRtMUUwTkN3RlNHZElpTDRTenpTYjdlWTM2UWdBR3RGNUNnaUtoMldnNF9tdlM5TQ?oc=5"
+    },
+    {
+      "title": "STV News - Fire crews called to blaze at Perth substation - STV News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oclJjUHhRXzdIME0tMXduUmZYZVRCOERvWWFiN1ZsVmRxM1ZFcEJRQ0NiVmswM3ZqYnJOMWtLV2ZuNXQxQ21vZVIyLTNkUzQ1aDAxamRvbjBtcEVMck44bW90STA3UFNOTHY5Y21GVnFKOGJZQkkzRUJkYmc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "power outage perth",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 06:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQztUjlcELcxFoCsF6NV7ZC9tsSlMb8mN6dTBKBrVqr0G6nyok0GVMUbz_Ctx8",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fires and power outages across Perth as city records hottest day since February",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQztUjlcELcxFoCsF6NV7ZC9tsSlMb8mN6dTBKBrVqr0G6nyok0GVMUbz_Ctx8"
+      },
+      {
+        "title": "Soaring Perth temperatures push power grid to limit",
+        "source": "The West Australian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUXqUkgw5aA8xdDKDmahxTjsov7KVp8bO9TOQEoBJArA1FP7WHg84uLpl5idw"
+      },
+      {
+        "title": "47.3°C in the morning as northwest WA sizzles",
+        "source": "Weatherzone",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xKLynXHWNM619Mxgfldk-e8OCnHA9Qy5S53MbW2M260i9sF794F7b3dYAfQ"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "2f379f3a3d6a31ce",
+  "created_at": "2026-12-09T21:09:41.386246+05:30",
+  "image_retry_after": 1796853644,
+  "image_retry_version": 22
+}

@@ -1,0 +1,73 @@
+{
+  "title": "NTSB Report Identifies Maintenance Error in Vince Neil Jet Crash",
+  "description": "A federal investigation into the fatal crash of a jet owned by Mötley Crüe singer Vince Neil has determined that an unsecured landing gear pin went undetected.",
+  "category": "Aviation News",
+  "image_query": "Vince Neil, private jet, NTSB investigation, Scottsdale airport",
+  "keywords": [
+    "Vince Neil jet crash",
+    "NTSB report Vince Neil",
+    "Mötley Crüe singer plane crash",
+    "Scottsdale jet crash investigation"
+  ],
+  "paragraphs": [
+    "A report from the National Transportation Safety Board (NTSB) has concluded that a fatal jet crash involving Mötley Crüe singer Vince Neil was caused by a maintenance error. According to the investigation, an unsecured landing gear pin was not detected prior to the flight, leading to the incident in Scottsdale.",
+    "Multiple reports, including those from the Associated Press and The Independent, confirm that the mechanical oversight remained unnoticed before the aircraft crashed. While recent media coverage has addressed the findings, some outlets have noted that the report has also sparked inaccurate speculation regarding the singer's status."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AP News - Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+      "url": "https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d"
+    },
+    {
+      "title": "The Independent - Report finds issues in Mötley Crüe singer’s jet went undetected before death crash",
+      "url": "https://www.independent.co.uk/news/world/americas/vince-neil-motley-crue-plane-crash-b3099295.html"
+    },
+    {
+      "title": "FOX 10 Phoenix - NTSB reveals what caused fatal crash of Mötley Crüe singer Vince Neil’s jet in Scottsdale",
+      "url": "https://www.fox10phoenix.com/news/ntsb-reveals-what-caused-fatal-crash-motley-crue-singer-vince-neils-jet-scottsdale"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vince neil",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShaCRNA6sq-RWz3abhlfkVjjBBlyUM4i-ysNiCSad8lIPOsV6MtpGlsVJJFUw",
+    "source": "AP News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says",
+        "source": "AP News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShaCRNA6sq-RWz3abhlfkVjjBBlyUM4i-ysNiCSad8lIPOsV6MtpGlsVJJFUw"
+      },
+      {
+        "title": "Report finds issues in Mötley Crüe singer’s jet went undetected before death crash",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXAmwW9B4T13ZpLOBNdzJCfJ6QWNCM5uueeBDaWgHGOuZ-n3JTHtiAHtrxOto"
+      },
+      {
+        "title": "NTSB reveals what caused fatal crash of Mötley Crüe singer Vince Neil’s jet in Scottsdale",
+        "source": "FOX 10 Phoenix",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9YKWtqJiQ2D5zEVKwjaopRVDEIM0b-wwrnNTMBzaw1FDdmjIDhAohar_ckSg"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "def42c11c489e009",
+  "created_at": "2026-12-09T21:18:29.028565+05:30",
+  "image_retry_after": 1796853453,
+  "image_retry_version": 22
+}

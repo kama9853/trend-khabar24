@@ -1,0 +1,83 @@
+{
+  "title": "Windy weather conditions reported across multiple regions",
+  "description": "Multiple weather reports indicate windy conditions affecting various regions on Wednesday, December 9, 2026.",
+  "category": "Weather",
+  "image_query": "windy weather landscape, wind gusts, meteorological weather map",
+  "keywords": [
+    "windy weather",
+    "weather forecast",
+    "wind gusts",
+    "December 9 weather"
+  ],
+  "paragraphs": [
+    "Various news outlets have reported windy conditions occurring on Wednesday, December 9, 2026. Reports from sources including KDVR, KKTV, and Heart of the Rockies Radio highlight that windy weather is impacting several areas.",
+    "Additionally, CBS News noted that the windy conditions are associated with a fast-moving cold front. While weather patterns vary by location, multiple independent sources have confirmed the presence of gusty or windy conditions across their respective regions for the day."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5,
+    7,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "KDVR - Denver weather: Windy Wednesday - KDVR",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41MElvMjEzUHBaWm9UUE9ISkZ3dXVpRURMUC1RVEZ4RXhyZ28zNjlrU2xpaWotdlBJYzBHa3lhWTdEMmNta3BCUHNuTE5CVTBodnpEX0NMVkhFRzl1MFh2SkVrVmJjTmdENURKelIxclJHanpjT2xFS1ROaFhjQdIBgwFBVV95cUxPNVhFR1pjYlRvcmhvSmJtY25QbW1zd3dYUmJlUUg0anlCaDJKVjRxdzJ4d0xIUTBlODB0QTVKVGRqOXFJeFJkQXhSYmlzV0tZNGdGZzhnNEQ1NV8wTmw0NGszRmJ6QkpkNGFSVk1uWl9MVktVdi1XQlJuQ0VLTWtNVkdjaw?oc=5"
+    },
+    {
+      "title": "KKTV - Windy and seasonal Wednesday ahead with more sun - KKTV",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ0V4MHp4cVc4YzVaenJhc1RCT19LdzIyVjNUNmQ4czhhV1lPWDdVTWtXY2U0djRENTdmQ28wckpoTWFtWkE0c0FMNlAtNS1Kd3B4WmFhendGcndQOVlXYnJEcElUUTBUc1U5T3N3U3hzanplYjJHdGZDNEVic043R09ISQ?oc=5"
+    },
+    {
+      "title": "AOL.com - Windy for Wednesday - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkYkZnNTZCZURENjdVcHE4VDBZQ1h0bUFSZkNBOG5tYk9DV1ZISnlvaWFxbXEwVmMtcC1xdU1rWktaazFYUjF1OUU5RWw1djJkTTg4dnpDRjkyWU1JZVcxekVuT3lTOUg1eUc0?oc=5"
+    },
+    {
+      "title": "CBS News - Windy Wednesday on the way with fast-moving cold front - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjAzY0FweDZxRmpER1VpLVE4bjVhelloTXhPcFhYZktHUTNfLWMwTmtlcjJtSUFVQnFxZ1ozd0lzVG5KZnhQR1NNOVNRU0VzeGFqWDRwbGdjcmVSeHRKS3otdkpyaEdDVXFKM1UtQ1Z1OHpPM2RlNEEzSEdFbjVhZVlUTEpPcEJvTmVCWTluZ0U0UzRKdXdLc21n?oc=5"
+    },
+    {
+      "title": "Heart of the Rockies Radio - Windy Forecast for Dec. 9th - Heart of the Rockies Radio",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqS19nUkRKVUVKRUlmdzhVVnZtSEhsN2FjNHQ4VXBEanFibzdnbVJ3U3Y3b1Z3N2FZSVA0UE5qME1QX0ktaWhRY0JpLVg4NmNlZDZLYXMzOHZROVd0R2JvQWJfbU9DaXl6UWlhVTZFdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "windy",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 06:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhN1FfsLB1coplC3obuLoWKKiKyf3dVAbjCaz6hTm4z-uSmQp4GsYAUcQD5A",
+    "source": "KELOLAND.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Windy today west; Snow chances increase East River this weekend",
+        "source": "KELOLAND.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhN1FfsLB1coplC3obuLoWKKiKyf3dVAbjCaz6hTm4z-uSmQp4GsYAUcQD5A"
+      },
+      {
+        "title": "Gusty Northwest Flow",
+        "source": "KOTA Territory News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIvhqtzdFKgnJ4jn-rGZtRxhC06bBN4azRU6ObisraQ7WATvhbMM7CDcxE8GM"
+      },
+      {
+        "title": "A warm day tomorrow, more warm weather later this week",
+        "source": "InForum",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjc6INTSOzG8BsSP0pOTAGnK3b-f9iUKECVN4lNkjeNVpK3-nE1j6VuG3WjYY"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "03064e9479e987e2",
+  "created_at": "2026-12-09T21:19:47.075231+05:30",
+  "image_retry_after": 1796853430,
+  "image_retry_version": 22
+}

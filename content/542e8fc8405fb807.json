@@ -1,0 +1,81 @@
+{
+  "title": "Ministério Público investiga denúncias de condições de trabalho no MorumBIS",
+  "description": "O São Paulo Futebol Clube é alvo de inquérito do Ministério Público e do Ministério do Trabalho para apurar denúncias sobre condições insalubres de trabalho no estádio MorumBIS.",
+  "category": "Esportes",
+  "image_query": "Morumbis stadium Sao Paulo FC",
+  "keywords": [
+    "MorumBIS",
+    "São Paulo Futebol Clube",
+    "investigação trabalhista",
+    "Ministério Público do Trabalho"
+  ],
+  "paragraphs": [
+    "O São Paulo Futebol Clube está sendo investigado pelo Ministério Público e pelo Ministério do Trabalho devido a denúncias de más condições de trabalho no estádio MorumBIS. Segundo relatos, as queixas envolvem questões como rotina exaustiva e fornecimento de alimentação inadequada aos funcionários.",
+    "Em resposta às acusações, o clube negou a existência de qualquer irregularidade trabalhista nas dependências do estádio. O caso segue sob apuração das autoridades competentes para verificar a veracidade das denúncias apresentadas pelos trabalhadores."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ge - Ministério Público investiga denúncia de más condições de trabalho no São Paulo",
+      "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/07/ministerio-publico-investiga-denuncia-de-mas-condicoes-de-trabalho-no-sao-paulo.ghtml"
+    },
+    {
+      "title": "Gazeta Esportiva - Ministério do Trabalho abre inquérito para investigar más condições de trabalho no São Paulo",
+      "url": "https://www.gazetaesportiva.com/times/sao-paulo/ministerio-do-trabalho-inquerito-denuncia-mas-condicoes-de-trabalho-sao-paulo/"
+    },
+    {
+      "title": "Metrópoles - Comida podre e rotina exaustiva: MPT apura denúncia de funcionários do SPFC",
+      "url": "https://www.metropoles.com/sao-paulo/comida-podre-e-rotina-exaustiva-mpt-apura-denuncia-de-funcionarios-do-spfc"
+    },
+    {
+      "title": "Diário do Centro do Mundo - São Paulo é investigado por condição de trabalho insalubre no MorumBIS - Diário do Centro do Mundo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckZ5SkUwUjhyMHBvS2E5ZU5NYUJjLWlNOEJVbTVsNmNDcE5FVDRMSzRIc3A0d085eV9zSzFOblViam95X01qaldrcjZ5amh0UzB6Y3J2TGRkUzdVc1RJUkhSWFhCOWtfVTFPWWxqVHlxV2gteW9fMEM5U3pXX2RGeEFrNDZESkJ4aTJRb3hxMGZVd2xmbjcwcDNLMG0xS2RPa0pWNlZB?oc=5"
+    },
+    {
+      "title": "Portal ABC do ABC - São Paulo nega irregularidades trabalhistas no MorumBIS - Portal ABC do ABC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFBkaWVmcENuMDJLYVhweThEMUxxRVRJVC1neWc0Q2VDRW1CdEdDbEc3dmhqazhISEphaTJJTHhidURIN0FLZ2ZQaExVRWE2NlhDS0lNZEtoTUVyZndZT2NlTUQ2enpTSUJDM0hKSHhqSS00Rl9IVHhBekpLUVh5bGJrWVNWaGs?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "morumbis",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzPcjMpky9BLlFUW7yrNDfcxfrFtqZgRwC0xk2kYJrzaWhYBRJNDRgZC-Z9lo",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ministério Público investiga denúncia de más condições de trabalho no São Paulo",
+        "source": "ge",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzPcjMpky9BLlFUW7yrNDfcxfrFtqZgRwC0xk2kYJrzaWhYBRJNDRgZC-Z9lo"
+      },
+      {
+        "title": "Ministério do Trabalho abre inquérito para investigar más condições de trabalho no São Paulo",
+        "source": "Gazeta Esportiva",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSbMsX7L0Tlzw0Yw1zr33SIW7xr_iWrcideuLAmKpxs77JZU1mEL8_qJd0b0w"
+      },
+      {
+        "title": "Comida podre e rotina exaustiva: MPT apura denúncia de funcionários do SPFC",
+        "source": "Metrópoles",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-uKI6bQMjVhjW2uW6KxACdjPrNFREBuEm1nNU8h8W-121i-QtZAQU7-lDZ7A"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "542e8fc8405fb807",
+  "created_at": "2026-12-09T21:11:55.736963+05:30"
+}
