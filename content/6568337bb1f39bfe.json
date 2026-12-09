@@ -74,6 +74,23 @@
   "date": "2026-12-08",
   "slug": "6568337bb1f39bfe",
   "created_at": "2026-12-08T13:35:59.250114+05:30",
-  "image_retry_after": 1796740047,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Fighters_Tatsuki_Mizuno_20220403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Fighters_Tatsuki_Mizuno_20220403.jpg",
+    "author": "Orixbaseballclub",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Fighters Tatsuki Mizuno 20220403.jpg",
+    "description": "水野達稀_北海道日本ハムファイターズ",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/6568337bb1f39bfe-b22dff463c2e.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: 日本ハム・水野達稀が契約更改で大幅アップ　来季は二塁転向でさらなる飛躍へ",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

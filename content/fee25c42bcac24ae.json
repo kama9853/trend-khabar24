@@ -1,0 +1,79 @@
+{
+  "title": "Bayern München in der Champions League: Niederlage gegen Slavia Prag",
+  "description": "Der FC Bayern München verzeichnete in der Champions League eine überraschende Niederlage gegen Slavia Prag, bei der Jurasek maßgeblich beteiligt war.",
+  "category": "Sport",
+  "image_query": "Bayern Munich football match Champions League",
+  "keywords": [
+    "Bayern München",
+    "Champions League",
+    "Slavia Prag",
+    "FC Bayern",
+    "Jurasek"
+  ],
+  "paragraphs": [
+    "Der FC Bayern München musste in der Champions-League-Ligaphase eine unerwartete Niederlage gegen Slavia Prag hinnehmen. Laut Berichten von Sözcü Gazetesi und Yeniçağ Gazetesi spielte dabei der ehemalige Beşiktaş-Spieler Jurasek eine entscheidende Rolle, indem er zwei Tore erzielte und zwei weitere Treffer vorbereitete.",
+    "Vor der Begegnung hatte es laut Goal.com bereits Spekulationen über die Aufstellung von Trainer Vincent Kompany gegeben, da dieser kurzfristige Änderungen an der Startelf vorgenommen hatte, was im Vorfeld des Spiels für Diskussionen sorgte."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Sözcü Gazetesi - Beşiktaş kovmuştu, Bayern Münih’i parçaladı! Şampiyonlar Ligi’nde sezonun en büyük sürprizi",
+      "url": "https://www.sozcu.com.tr/besiktas-kovmustu-bayern-munih-i-parcaladi-sampiyonlar-ligi-nde-sezonun-en-buyuk-surprizi-p387952"
+    },
+    {
+      "title": "Yeniçağ Gazetesi - Beşiktaş'ta saç baş yoldurmuştu: Jurasek 2 gol, 2 asistle Bayern Münih'e darbe vurdu",
+      "url": "https://www.yenicaggazetesi.com/besiktasta-sac-bas-yoldurmustu-jurasek-2-gol-2-asistle-bayern-munihe-darbe-vurdu-1097031h.htm"
+    },
+    {
+      "title": "Goal.com - Forvette kim başlayacak? Vincent Kompany, Bayern Münih'in ilk 11'ini değiştirdi, maç öncesi soru işaretleri yarattı",
+      "url": "https://www.goal.com/tr/haber/forvette-kim-baslayacak-vincent-kompany-bayern-munih-in-ilk-11-ini-degistirdi-mac-oncesi-soru-isaretleri-yaratti/blt81cc1a4744951f2d"
+    },
+    {
+      "title": "شبكة تواصل الإخبارية - Bayern München gegen Slavia Prag: Alle Infos zum Champions-League-Spiel - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Qa2ZDSGZabnZ0dWd1WmhETHdlVHllR0ZWZW5fMDhHajJDNHBGbzVFWlJvR19Vb0NJUDh2UkVKczE2S3VTTFNRaHotRWk0LXBsNTRN?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bayern münih",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBEQZXvQJltfocXvQexEsBJUO1qo4MrVJfioKjd7kSsjTnE2-VNnuoZin8q14",
+    "source": "Sözcü Gazetesi",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Beşiktaş kovmuştu, Bayern Münih’i parçaladı! Şampiyonlar Ligi’nde sezonun en büyük sürprizi",
+        "source": "Sözcü Gazetesi",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBEQZXvQJltfocXvQexEsBJUO1qo4MrVJfioKjd7kSsjTnE2-VNnuoZin8q14"
+      },
+      {
+        "title": "Beşiktaş'ta saç baş yoldurmuştu: Jurasek 2 gol, 2 asistle Bayern Münih'e darbe vurdu",
+        "source": "Yeniçağ Gazetesi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe3vVNnI2L6f_xg8vrYOkbUrDE1pj3a__Auvh-39hlUscZLRI3eWa5fqTgnu8"
+      },
+      {
+        "title": "Forvette kim başlayacak? Vincent Kompany, Bayern Münih'in ilk 11'ini değiştirdi, maç öncesi soru işaretleri yarattı",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn3Ljjg9vSPS_Wp0hzHJqcYK6mmCzxwBAZl71spaUctboiQbSvRs48jlYUVKY"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "fee25c42bcac24ae",
+  "created_at": "2026-12-09T08:33:49.112981+05:30",
+  "image_retry_after": 1796807430,
+  "image_retry_version": 22
+}

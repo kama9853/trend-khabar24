@@ -1,0 +1,73 @@
+{
+  "title": "تحذيرات من رياح قوية في منطقة سيمكو هايلاندز",
+  "description": "أصدرت السلطات تحذيرات من رياح قوية في منطقة سيمكو هايلاندز، مع توقعات بظروف جوية متقلبة تشمل الأمطار وزخات الثلوج.",
+  "category": "أخبار الطقس",
+  "image_query": "strong wind storm weather warning",
+  "keywords": [
+    "تحذير رياح سيمكو هايلاندز",
+    "حالة الطقس سيمكو هايلاندز",
+    "توقعات الطقس رياح قوية",
+    "تحذيرات جوية"
+  ],
+  "paragraphs": [
+    "أصدرت الجهات المعنية تحذيراً من رياح قوية في منطقة سيمكو هايلاندز، ومن المتوقع أن تستمر هذه الظروف الجوية حتى ليلة الثلاثاء، وفقاً لما نقلته صحيفة تاكوما نيوز تريبيون.",
+    "بالتزامن مع ذلك، أشارت تقارير إخبارية من KTVH إلى توقعات بليلة عاصفة تشمل رياحاً قوية مصحوبة بأمطار وزخات من الثلوج، بينما دعت شركة نورث ويسترن إنرجي العملاء إلى الاستعداد للتغيرات الجوية المرتقبة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Tacoma News Tribune - UPDATE: Wind advisory issued for Simcoe Highlands until Tuesday night",
+      "url": "https://www.thenewstribune.com/news/weather-news/article318440125.html"
+    },
+    {
+      "title": "KTVH - Stormy Night - Powerful Wind & Rain/Snow Squalls",
+      "url": "https://www.ktvh.com/weather/stormy-night-powerful-wind-rain-snow-squalls"
+    },
+    {
+      "title": "NBC Montana - NorthWestern Energy urges customers to prepare for changing weather conditions",
+      "url": "https://nbcmontana.com/news/local/northwestern-energy-urges-customers-to-prepare-for-changing-weather-conditions"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wind warning",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSSj0DAAXfwAL__P3TZU8XCqTuUHAU4VTNYSiTCzMV-mtBYmdwX6tfoC8kT4E",
+    "source": "Tacoma News Tribune",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UPDATE: Wind advisory issued for Simcoe Highlands until Tuesday night",
+        "source": "Tacoma News Tribune",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSSj0DAAXfwAL__P3TZU8XCqTuUHAU4VTNYSiTCzMV-mtBYmdwX6tfoC8kT4E"
+      },
+      {
+        "title": "Stormy Night - Powerful Wind & Rain/Snow Squalls",
+        "source": "KTVH",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrqszyGuf2jd8lTLUk84IORbfQrD3PPvo0skBCkbfGCMqLFgYDslWQKNs0Kd8"
+      },
+      {
+        "title": "NorthWestern Energy urges customers to prepare for changing weather conditions",
+        "source": "NBC Montana",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaa-RujW9xJXBonrHCt9NykFz80ACuVistKRwXSZKUuLSZStSJi4r8Pura1Hw"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "404dd49dc0813f31",
+  "created_at": "2026-12-09T08:32:01.943977+05:30",
+  "image_retry_after": 1796807505,
+  "image_retry_version": 22
+}

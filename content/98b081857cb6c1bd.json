@@ -1,0 +1,71 @@
+{
+  "title": "Cyberangriff auf Woolworths: Kunden erhalten Rückerstattungen",
+  "description": "Nach einer zweiten Cyberattacke innerhalb einer Woche erstattet Woolworths Kunden ihre Online-Bestellungen. Die australische Regierung reagiert mit Krisensitzungen.",
+  "category": "Wirtschaft",
+  "image_query": "Woolworths supermarket store, cyber security, data breach, digital safety",
+  "keywords": [
+    "Woolworths Cyberangriff",
+    "Woolworths Datenleck",
+    "Cyberattacke Australien",
+    "Woolworths Rückerstattung"
+  ],
+  "paragraphs": [
+    "Der australische Einzelhändler Woolworths ist laut Berichten von The Guardian von einer zweiten Cyberattacke innerhalb einer Woche betroffen. Infolge der Sicherheitsvorfälle hat das Unternehmen begonnen, Kunden für ihre Online-Bestellungen Rückerstattungen anzubieten.",
+    "Die Vorfälle ereignen sich in einer Zeit, in der Australien laut Reuters von einer globalen Welle KI-gestützter Cyberangriffe betroffen ist. Wie ABC News berichtet, hat die australische Regierung aufgrund der aktuellen Bedrohungslage bereits zu Notfalltreffen mit Vertretern der Supermarktbranche aufgerufen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Reuters - Australia becomes latest victim in global wave of AI cyberattacks",
+      "url": "https://www.reuters.com/legal/government/australia-becomes-latest-victim-global-wave-ai-cyberattacks-2026-12-09/"
+    },
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Federal politics live: Government holds emergency meeting with supermarkets after cyber attacks",
+      "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+    },
+    {
+      "title": "The Guardian - Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "woolworth",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI4R4VJuy-BkcwKTAESkCX9-CPBCju4Q1PCfU93I4QKc30erz_Bw-TSFSEcx4",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Australia becomes latest victim in global wave of AI cyberattacks",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI4R4VJuy-BkcwKTAESkCX9-CPBCju4Q1PCfU93I4QKc30erz_Bw-TSFSEcx4"
+      },
+      {
+        "title": "Federal politics live: Government holds emergency meeting with supermarkets after cyber attacks",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHqqqHWhWk76H7Z_tDUXCt_3YKFq5Dwmp3YAabI-dq8CLTbxqQEgOCItHu3sM"
+      },
+      {
+        "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlrIG7b3OMNspGNneD8i5IqQ815_NTL96_0F1yu0VNp9NQoLspSdDf6qg5cJw"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "98b081857cb6c1bd",
+  "created_at": "2026-12-09T08:31:23.074631+05:30"
+}

@@ -1,0 +1,92 @@
+{
+  "title": "日刊スポーツへのサイバー攻撃、新聞各紙のテレビ欄掲載に影響",
+  "description": "日刊スポーツに対する不正アクセスやランサムウェア攻撃の疑いにより、朝日新聞や静岡新聞など全国の新聞各紙でテレビ番組表の掲載に影響が出ています。",
+  "category": "社会",
+  "image_query": "newspaper printing press, cyber security, digital newsroom",
+  "keywords": [
+    "日刊スポーツ",
+    "新聞",
+    "不正アクセス",
+    "ランサムウェア",
+    "テレビ欄"
+  ],
+  "paragraphs": [
+    "日刊スポーツに対して不正アクセスやランサムウェア攻撃の疑いがあることが報じられました。この影響により、同社から配信を受けている全国の新聞各紙において、テレビ番組表の掲載に支障が出ています。",
+    "朝日新聞や静岡新聞など複数の新聞社が、紙面のテレビ欄・ラジオ欄に関する影響を公表し、お詫びを掲載する事態となっています。日本経済新聞やTBS NEWS DIGなどの報道によると、新聞制作システムに関連する障害が発生しており、各社で対応が続いています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88750"
+    },
+    {
+      "title": "TBS NEWS DIG - 日刊スポーツにランサムウェア攻撃か 新聞各紙の番組表掲載に影響 河北新報や朝日新聞でも",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3143668"
+    },
+    {
+      "title": "テレ朝NEWS - 日刊スポーツにサイバー攻撃か 他の新聞社の「番組表」にも影響 - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14RG1hdkhkZHNsNDY5anI4OG1lQ29ERDJmT3lvSUtiTTRoOVpvYnRnYzlkLWtzcnVZb0dleGR2eGVvNGRQMWhvRTdvaUdCZGFudzJscHpPdE1jMzJxc1VvSlE4dGlZRTRETk5VVUJPc2pldw?oc=5"
+    },
+    {
+      "title": "朝日新聞 - テレビ面・ラジオ面についてのおわび - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JZ2FzZTAxWi1JaDF6bzlzYzA5MnU4NlA2WE94QUJfYnl5RFE0MmxOaG5qTVVsR3BXbHN3b1pITFpoRE8tQU5uaFlzYTA3OXFPdG5EaHQ4S20?oc=5"
+    },
+    {
+      "title": "合同会社ロケットボーイズ - 日刊スポーツにランサムウェア攻撃の疑い、新聞制作システムに障害 朝日新聞・琉球新報など全国の新聞社にも影響 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTzQ5bnp4YTJhS1Z0ZXlaVkdHdzRkbVowVnpFMlp3OFRZb2ZSMjQ0XzRSMThHT2NVV0p3V3ZrRU9KOTNpVEUxZFJlalhBNm1PN3JkWVFfUDJaR2NVVlhYV1JqZDZEZjVHSGxwLTAzQnRtYkF1Z2l1LU03aFdwQU1feXhucWtWZENjRGRjU1k0SS1BRTN0LTZqTDYwMjZHTUhXV19DRzlnOFpEMmRPVWp6WFBlckMycFRFQ3Y2TA?oc=5"
+    },
+    {
+      "title": "日本経済新聞 - 新聞のテレビ欄配信が困難に システム障害、ランサム攻撃の可能性 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d0ZpbHBpOEYxNG1GM2MxOENoT0VOTTFhOWFfWlJiUTFncEplS3Fkd2paSjdKQW5admt4RHdoRHdpZFlQUUp3cTg0SWo3Sk9xS3NHZ2tObzVhS2lYY1h4Q3IxQUFsYmpkNE1qcQ?oc=5"
+    },
+    {
+      "title": "静岡新聞DIGITAL - 【お知らせ】静岡新聞紙面のテレビ欄が特別紙面になっています｜静岡新聞DIGITAL 静岡県のニュース - 静岡新聞DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FeDVIa1Ntb3UzRks3cFlGeHVIZHIzdFgzdTlVcjYwUjd6cjM3Tkt3anRVekRpT1F3Qm1Ib256TFJ3YXgzVS1XYjlwNTN3QQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "新聞",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 18:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHV7slnDJyyk6_lOYy0nBRxVIStpMJpbyGwsJ0xWFfo9QMLABKh7t9TADGKM4",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHV7slnDJyyk6_lOYy0nBRxVIStpMJpbyGwsJ0xWFfo9QMLABKh7t9TADGKM4"
+      },
+      {
+        "title": "ＴＢＳ安住アナ「怖い時代になったなと…」 一部新聞紙面での不正アクセスの影響伝える「時代だなあという悠長な感想抱いてしまいますが」（デイリースポーツ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9VVcEVeaNS9XnUVo4h5jO1U8MAJ1HGiP9CUKuZQ7h5Ct1-Po7xIIB3u7wbYs"
+      },
+      {
+        "title": "日刊スポーツにランサムウェア攻撃か 新聞各紙の番組表掲載に影響 河北新報や朝日新聞でも",
+        "source": "TBS NEWS DIG",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRvo-9I6AkSJOb3VtO17M45cyyOO0kWoVeHUjXEmP8hvTQTWWocYrGTJxBCc"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "6c014dd963fee61c",
+  "created_at": "2026-12-09T08:36:08.118208+05:30"
+}

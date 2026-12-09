@@ -1,0 +1,61 @@
+{
+  "title": "حالة الطقس اليوم في المملكة وتوقعات الأرصاد",
+  "description": "تعرف على آخر مستجدات حالة الطقس اليوم في المملكة العربية السعودية وفقاً للتقارير المتاحة وتوقعات الأرصاد الجوية.",
+  "category": "أخبار الطقس",
+  "image_query": "Saudi Arabia weather forecast, clouds over Saudi landscape, meteorological report",
+  "keywords": [
+    "حالة الطقس اليوم",
+    "توقعات الطقس في المملكة",
+    "أخبار الطقس السعودية",
+    "الأرصاد الجوية السعودية"
+  ],
+  "paragraphs": [
+    "أشارت تقارير صحفية صادرة عن صحيفة صدى الإلكترونية إلى متابعة حالة الطقس المتوقعة اليوم في المملكة العربية السعودية، حيث تواصل الجهات المعنية رصد التغيرات الجوية لتقديم التحديثات اللازمة للمواطنين والمقيمين.",
+    "وفي سياق متصل، تشهد عدة مناطق إقليمية تقلبات جوية تشمل استمرار فرص سقوط الأمطار وانخفاض درجات الحرارة، مع رفع درجات الاستعداد في بعض القطاعات لمواجهة تداعيات الطقس، وفقاً لما نقلته مصادر إخبارية متنوعة حول الأحوال الجوية في المنطقة."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    10
+  ],
+  "sources": [
+    {
+      "title": "صحيفة صدى الالكترونية - حالة الطقس المتوقعة اليوم في المملكة - صحيفة صدى الالكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNEdBbXFKTlRvU0d3NlkyZmJnb2ZGd05KaWhXM1ZyakFyTjVzUUFiMGxlN29pS2hydThoLWRjNDRzUGZ5YzVnNTVaX19PTlVqbWtjNUx3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "الطقس الان",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScFYqj2ZD1_CScBE4_PhgiReF0f-slORu8Pfq0E48Qbc7VeOLQg6vVL7irXKU",
+    "source": "بوابة الشروق",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "محافظ الغربية يوجه بسرعة الدفع بالمعدات إلى أماكن تجمعات مياه الأمطار بالمراكز والمدن",
+        "source": "بوابة الشروق",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScFYqj2ZD1_CScBE4_PhgiReF0f-slORu8Pfq0E48Qbc7VeOLQg6vVL7irXKU"
+      },
+      {
+        "title": "تعرف على حالة الطقس اليوم الثلاثاء في الغربية",
+        "source": "بوابة الأهرام",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx9Dnh3Hi2NeyWHCsAUPel2KIw7n9WE4-LLzHDvuW2qhb2wpa1MMp7lkFNrA"
+      },
+      {
+        "title": "محافظ الغربية يرفع درجة الاستعداد بجميع القطاعات لمواجهة حالة الطقس",
+        "source": "بوابة دار الهلال",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR006Uu6bG3GJvlOMXg4cUAgLtY3mr-A3wf1CP1ZdIe907TsH98TvU3rbH9jts"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "71f35c87cade8ed0",
+  "created_at": "2026-12-09T08:30:10.780226+05:30"
+}

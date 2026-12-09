@@ -1,0 +1,68 @@
+{
+  "title": "Défense : la France reçoit 2,3 milliards d'euros de l'Union européenne",
+  "description": "La France a bénéficié d'un versement de 2,3 milliards d'euros de la Commission européenne dans le cadre du dispositif SAFE pour renforcer la sécurité européenne.",
+  "category": "Défense",
+  "image_query": "European Commission flag, French military equipment, European defense funding",
+  "keywords": [
+    "financement défense européenne",
+    "dispositif SAFE France",
+    "Commission européenne défense",
+    "budget défense France"
+  ],
+  "paragraphs": [
+    "La France a reçu un versement de 2,3 milliards d'euros de la part de la Commission européenne. Ce financement s'inscrit dans le cadre du dispositif « Agir pour la sécurité de l'Europe » (SAFE), visant à soutenir l'effort de défense au sein de l'Union européenne.",
+    "Selon les informations rapportées par Zone Militaire et WanSquare, ces fonds constituent une première allocation pour la France au titre de ce mécanisme européen dédié à la sécurité et au renforcement des capacités de défense."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Zone Militaire - La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe",
+      "url": "https://www.opex360.com/2026/12/08/la-commission-europeenne-a-verse-23-milliards-deuros-a-la-france-au-titre-du-dispositif-agir-pour-la-securite-de-leurope/"
+    },
+    {
+      "title": "WanSquare - Défense : la France reçoit ses premiers fonds liés à SAFE / 2,3 milliards d’euros dans l’escarcelle",
+      "url": "https://www.wansquare.com/article/46353/defense-la-france-recoit-ses-premiers-fonds-lies-a-safe"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "opex360",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 8 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthKJaL74xmvrVb0yJvfzrWGzZQPA067H-VzK05B_R5n6FtPj-rFZ_jtw8i8g",
+    "source": "Zone Militaire",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Commission européenne a versé 2,3 milliards d’euros à la France au titre du dispositif «Agir pour la sécurité de l’Europe",
+        "source": "Zone Militaire",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthKJaL74xmvrVb0yJvfzrWGzZQPA067H-VzK05B_R5n6FtPj-rFZ_jtw8i8g"
+      },
+      {
+        "title": "Financement de l'effort de défense européen",
+        "source": "Fondation Robert Schuman",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvUuaMM_171aAzhZBuPIYDIuNGr2u1qecWxSZwhTUyDCeR22bh1-4UMTk3zAQ"
+      },
+      {
+        "title": "Défense : la France reçoit ses premiers fonds liés à SAFE / 2,3 milliards d’euros dans l’escarcelle",
+        "source": "WanSquare",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLtl4IZAy9zjOSENoH4sCigv0uSeEB-H3y4-I6tn5FufjsP15_YS_PvIx4ghk"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "4f762a92f2b6ad5b",
+  "created_at": "2026-12-09T08:24:35.046307+05:30",
+  "image_retry_after": 1796807641,
+  "image_retry_version": 22
+}

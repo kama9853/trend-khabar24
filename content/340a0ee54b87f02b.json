@@ -1,0 +1,73 @@
+{
+  "title": "クリケット豪州対NZテストシリーズ：パースで開幕、豪代表メンバー発表",
+  "description": "12月9日にパースで開幕するクリケットのオーストラリア対ニュージーランドのテストシリーズに向け、豪州代表のメンバー構成や試合日程が明らかになりました。",
+  "category": "スポーツ",
+  "image_query": "cricket match Australia vs New Zealand, Perth Stadium",
+  "keywords": [
+    "クリケット 豪州対NZ",
+    "オーストラリア代表 クリケット",
+    "パース テストマッチ",
+    "クリケット 試合日程"
+  ],
+  "paragraphs": [
+    "クリケットのオーストラリア対ニュージーランドによるテストシリーズが、12月9日にパースで開幕する。全4試合が予定されており、注目が集まっている。",
+    "CricinfoおよびABCニュースによると、オーストラリア代表チームには新人スピナーのコリー・ロッキッチョーリが初選出されたほか、スコット・ボランドがジョシュ・ヘイズルウッドに代わって選出されるなど、メンバーの入れ替えが行われた。また、ジャック・クレイトンが3番打者を務める予定である。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
+      "url": "https://www.cricinfo.com/story/aus-vs-nz-1st-test-2026-27-corey-rocchiccioli-debuts-scott-boland-picked-over-hazlewood-jack-clayton-to-bat-no-3-1566025"
+    },
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Veteran omitted as rookie spinner named for first Test",
+      "url": "https://www.abc.net.au/news/2026-12-08/australia-first-test-team-news-hazlewood-rocchiccioli/107477262"
+    },
+    {
+      "title": "Howl.Link - クリケット豪州対NZテストシリーズが12月9日パースで開幕 全4試合の日程・開始時刻・中継まとめ – オーストラリアニュース - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UUVRLT1gyR2lWM2FtdjMzNVNZSzY2TmRVZjV1MGhSQ1RWNldwQ3A5YTg4MkF1YWk5OVhB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aus vs nz",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 8 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXWtNnvApVNCy0kRMKQQyBRyy4vne3rMxrEaDKlcBZqPTun7BKaucHuyw8z8I",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXWtNnvApVNCy0kRMKQQyBRyy4vne3rMxrEaDKlcBZqPTun7BKaucHuyw8z8I"
+      },
+      {
+        "title": "Veteran omitted as rookie spinner named for first Test",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBGI7rQhVZwC92C4wYhX3Z3GmnGY9u-puxzkrZGUqCI7euOFOqyr3n-e5YHjs"
+      },
+      {
+        "title": "Sandpapergate: Australia prepare for New Zealand series",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoyZumND2BX-npdzOFU4WcBZFpLYFVa3TYDv1KVA4Fc_p2IbL1bVfaXeAwlLQ"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "340a0ee54b87f02b",
+  "created_at": "2026-12-09T08:27:00.383471+05:30",
+  "image_retry_after": 1796807604,
+  "image_retry_version": 22
+}

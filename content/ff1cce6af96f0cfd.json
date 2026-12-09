@@ -1,0 +1,73 @@
+{
+  "title": "মিশিগান ফুটবল দলের নতুন কোচ খোঁজার প্রক্রিয়া অব্যাহত",
+  "description": "মিশিগান ফুটবল দলের নতুন প্রধান কোচ নিয়োগের প্রক্রিয়া চলছে, যেখানে জেক ডিকার্টের নাম আলোচনায় উঠে এসেছে এবং অন্যান্য কোচদের নিয়ে গুঞ্জন তৈরি হয়েছে।",
+  "category": "Sports",
+  "image_query": "Michigan Wolverines football coach search, Jake Dickert, college football stadium",
+  "keywords": [
+    "মিশিগান ফুটবল কোচ",
+    "জেক ডিকার্ট",
+    "মিশিগান উলভারিনস",
+    "কলেজ ফুটবল কোচ নিয়োগ"
+  ],
+  "paragraphs": [
+    "মিশিগান ফুটবল দলের নতুন প্রধান কোচ নিয়োগের অনুসন্ধান অব্যাহত রয়েছে। ইএসপিএন এবং সিবিএস স্পোর্টসের প্রতিবেদন অনুযায়ী, ওয়েইক ফরেস্টের জেক ডিকার্টের সাথে মিশিগান কর্তৃপক্ষ প্রাথমিক আলোচনা করেছে এবং তিনি দলের কোচ হওয়ার দৌড়ে অন্যতম শীর্ষ প্রার্থী হিসেবে উঠে এসেছেন।",
+    "এদিকে ডেট্রয়েট ফ্রি প্রেসের তথ্যমতে, মিশিগানের কোচ নিয়োগ নিয়ে বিভিন্ন গুঞ্জন শোনা গেলেও কেনি ডিলিংহাম এবং উইল স্টেইনের মতো অন্যান্য কোচরা এই প্রক্রিয়ায় যুক্ত হওয়ার সম্ভাবনা নাকচ করে দিয়েছেন।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Sources -- Michigan has initial conversation with Wake's Dickert",
+      "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert"
+    },
+    {
+      "title": "Detroit Free Press - Two more coaches appear to nix Michigan football rumors",
+      "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/08/michigan-football-coach-kenny-dillingham-will-stein/93153060007/"
+    },
+    {
+      "title": "CBS Sports - Jake Dickert emerging among top options for Michigan as Wolverines' continue search for new head coach",
+      "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-coaching-search-wake-forest-cfp/"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "search",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sources -- Michigan has initial conversation with Wake's Dickert",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
+      },
+      {
+        "title": "Two more coaches appear to nix Michigan football rumors",
+        "source": "Detroit Free Press",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyQTWttCptcEXJ7pjHrwGtpkZYpDR01jr-ND8JEFjIJoT4wTrZ_I0xxFXBxLY"
+      },
+      {
+        "title": "Jake Dickert emerging among top options for Michigan as Wolverines' continue search for new head coach",
+        "source": "CBS Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1FjRcYBMRIHHiQ40HxK-dKuXT3dvrDgW_8Nt0eGduvTjBvRIdgU_VUHQSYU0"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "ff1cce6af96f0cfd",
+  "created_at": "2026-12-09T08:36:19.081962+05:30",
+  "image_retry_after": 1796807190,
+  "image_retry_version": 22
+}

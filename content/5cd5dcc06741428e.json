@@ -1,0 +1,69 @@
+{
+  "title": "توقعات طقس الرياض: أمطار خفيفة وضباب في المنطقة",
+  "description": "توقعات حالة الطقس في الرياض وفقاً لتنبيهات المركز الوطني للأرصاد، مع رصد فرص هطول الأمطار الخفيفة والضباب في المنطقة.",
+  "category": "أحوال الطقس",
+  "image_query": "Riyadh weather, Saudi Arabia weather, fog in Riyadh, rain in Saudi Arabia",
+  "keywords": [
+    "طقس الرياض",
+    "حالة الطقس في الرياض",
+    "توقعات الأرصاد الرياض",
+    "أمطار الرياض",
+    "ضباب الرياض"
+  ],
+  "paragraphs": [
+    "أصدر المركز الوطني للأرصاد تنبيهات بشأن حالة الطقس في منطقة الرياض، مشيراً إلى احتمالية هطول أمطار خفيفة وتكون الضباب في أجزاء من المنطقة.",
+    "وتشير تقارير صحيفة أحوال الإلكترونية وصحيفة اخبارنا إلى أن هذه الظروف الجوية، التي تشمل أيضاً رياحاً شديدة، كانت متوقعة خلال الفترة الأخيرة، حيث يواصل المركز متابعة التغيرات الجوية في مختلف مناطق المملكة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    12
+  ],
+  "sources": [
+    {
+      "title": "صحيفة أحوال الإلكترونية - الأرصاد: أمطار خفيفة ورياح شديدة وضباب على أجزاء من منطقة الرياض حتى الواحدة ظهرًا - صحيفة أحوال الإلكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01SnZxWTIzU2pSN1VOZ0NjbHFkOFNhV0FHSnZuQ3N4Q28td055VXU3ZDFyYnBjRDYxbDhOck44V2hqSndiOU5n?oc=5"
+    },
+    {
+      "title": "صحيفة اخبارنا - طقس السعودية الأن.. الأرصاد ينبه إلى أمطار خفيفة على أجزاء من منطقة الرياض - صحيفة اخبارنا",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SNFhYbWRMSHluN2c1ME1ITjZhcnEtcmJhckJDd3hhOENmY29qX3JVWFI4aUFsTHNQcldKMWlKYW9ib1VYY2tCXzJSUXl3Q2JmWEVjTW93d1JFWHQtTUt2d2tiRGlHR3VjV2p3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "طقس الرياض",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXeHkTnq6TNYe3r14-7hM0V9XBOoxItqZDgelt7FnaPDXapxkwoD7KyfcCLiw",
+    "source": "عكاظ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "«الأرصاد»: موجة برد جديدة تضرب 3 مناطق بالمملكة والحرارة تلامس الصفر وما دونه",
+        "source": "عكاظ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXeHkTnq6TNYe3r14-7hM0V9XBOoxItqZDgelt7FnaPDXapxkwoD7KyfcCLiw"
+      },
+      {
+        "title": "\"الأرصاد\": صقيع وضباب في الشمال ورياح مثيرة للأتربة على عدة مناطق اليوم",
+        "source": "صحيفة سبق الإلكترونية",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRte8e1Zch_m9OEU7r4y4cYTBN5-jQ6g8jS2S0IhP3jgxcb-pkRygZnHqDn82c"
+      },
+      {
+        "title": "\"الأرصاد\" ينبه من موجة باردة على منطقة الحدود الشمالية",
+        "source": "صحيفة عاجل",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTq5Q9Tk9Bv6FBCZ1MVVforFPKcLvcveGrMI_bOAvYOO6Yq71wubLZroZpJjI"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "5cd5dcc06741428e",
+  "created_at": "2026-12-09T08:26:51.546851+05:30",
+  "image_retry_after": 1796807607,
+  "image_retry_version": 22
+}

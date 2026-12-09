@@ -1,0 +1,72 @@
+{
+  "title": "Sam Altman y el futuro de la inteligencia artificial: ¿al borde de la singularidad?",
+  "description": "El CEO de OpenAI, Sam Altman, reflexiona sobre el control humano frente al avance de la IA y la posibilidad de estar cerca de la singularidad tecnológica.",
+  "category": "Tecnología",
+  "image_query": "Sam Altman OpenAI portrait, artificial intelligence technology, futuristic digital concept",
+  "keywords": [
+    "Sam Altman",
+    "OpenAI",
+    "singularidad tecnológica",
+    "inteligencia artificial",
+    "futuro de la IA"
+  ],
+  "paragraphs": [
+    "El CEO de OpenAI, Sam Altman, ha señalado recientemente que la humanidad podría encontrarse en la antesala de la singularidad tecnológica, un punto de inflexión en el desarrollo de la inteligencia artificial. Según reporta Al Jazeera, estas declaraciones ponen de relieve el rápido avance de las capacidades computacionales actuales.",
+    "Por su parte, OpenAI ha enfatizado a través de sus canales oficiales que es imperativo que las personas mantengan el control sobre el futuro de estas tecnologías. Esta postura de cautela es compartida por otros sectores de la organización, donde figuras clave han sugerido la necesidad de establecer límites claros en el desarrollo de sistemas avanzados para garantizar la seguridad humana."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "OpenAI - People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    {
+      "title": "Al Jazeera - OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+      "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+    },
+    {
+      "title": "MIT Technology Review - OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sam altman",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 8 Dec 2026 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjGH41kUgTZ8DYlhUx5Y3Vw4N9C15xJ9x2wkwQF-o6IWEx75P023OAF5s68vs",
+    "source": "OpenAI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "People must remain in control of the future",
+        "source": "OpenAI",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjGH41kUgTZ8DYlhUx5Y3Vw4N9C15xJ9x2wkwQF-o6IWEx75P023OAF5s68vs"
+      },
+      {
+        "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w"
+      },
+      {
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "source": "MIT Technology Review",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOKi5K_kYjn48OkiVNpjSkM_KJtXFhY3medA2wGoP3elwRi8X1rToYYu8oV-c"
+      }
+    ]
+  },
+  "date": "2026-12-09",
+  "slug": "ad271c529b8fb113",
+  "created_at": "2026-12-09T08:31:42.844190+05:30"
+}
