@@ -1,27 +1,82 @@
 {
-  "title": "حالة الطقس اليوم في المملكة وتوقعات الأرصاد",
-  "description": "تعرف على آخر مستجدات حالة الطقس اليوم في المملكة العربية السعودية وفقاً للتقارير المتاحة وتوقعات الأرصاد الجوية.",
+  "title": "حالة الطقس اليوم: متابعة مستجدات الأحوال الجوية",
+  "description": "تقرير حول حالة الطقس اليوم بناءً على المصادر المتاحة، مع استعراض التوقعات الجوية والتحذيرات المرتبطة بها.",
   "category": "أخبار الطقس",
-  "image_query": "Saudi Arabia weather forecast, clouds over Saudi landscape, meteorological report",
+  "image_query": "weather forecast clouds rain",
   "keywords": [
+    "الطقس الان",
     "حالة الطقس اليوم",
-    "توقعات الطقس في المملكة",
-    "أخبار الطقس السعودية",
-    "الأرصاد الجوية السعودية"
+    "توقعات الطقس",
+    "أحوال الجو"
   ],
   "paragraphs": [
-    "أشارت تقارير صحفية صادرة عن صحيفة صدى الإلكترونية إلى متابعة حالة الطقس المتوقعة اليوم في المملكة العربية السعودية، حيث تواصل الجهات المعنية رصد التغيرات الجوية لتقديم التحديثات اللازمة للمواطنين والمقيمين.",
-    "وفي سياق متصل، تشهد عدة مناطق إقليمية تقلبات جوية تشمل استمرار فرص سقوط الأمطار وانخفاض درجات الحرارة، مع رفع درجات الاستعداد في بعض القطاعات لمواجهة تداعيات الطقس، وفقاً لما نقلته مصادر إخبارية متنوعة حول الأحوال الجوية في المنطقة."
+    "تشير التقارير الإخبارية المتاحة إلى وجود تباين في أحوال الطقس في المناطق التي تناولتها المصادر، حيث تم رصد أمطار خفيفة في بعض المناطق مع تحذيرات من نشاط الرياح التي تزيد من الإحساس ببرودة الطقس.",
+    "كما أشارت المصادر إلى جهود ميدانية للتعامل مع تجمعات مياه الأمطار في بعض المدن، مع استمرار متابعة التوقعات الجوية لضمان السلامة العامة، بينما لم تقدم المصادر تفاصيل محددة حول حالة الطقس في المملكة العربية السعودية بشكل مباشر."
   ],
   "verified": false,
   "requires_review": true,
   "source_ids": [
-    10
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
   ],
   "sources": [
     {
+      "title": "بوابة الشروق - محافظ الغربية يتابع رفع تجمعات مياه الأمطار بالمراكز والمدن",
+      "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=09122026&id=853df617-f7e7-4dc4-91ed-8d0a900d7dac"
+    },
+    {
+      "title": "بوابة الأهرام - طقس الغربية اليوم الأربعاء.. أمطار خفيفة والحرارة الصغرى 9 درجات",
+      "url": "https://gate.ahram.org.eg/News/6029621.aspx"
+    },
+    {
+      "title": "مبتدا - حملات مرورية صباحية ومسائية بالغربية.. وخطة عاجلة لمواجهة تداعيات الأمطار",
+      "url": "https://www.mobtada.com/egypt/1676326/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B1%D9%88%D8%B1%D9%8A%D8%A9-%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9-%D9%88%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%AE%D8%B7%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1"
+    },
+    {
+      "title": "اليوم السابع - الطقس اليوم.. أمطار وأجواء شديدة البرودة ليلاً والصغرى بالقاهرة 10 درجات - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPeE82R1Y1STlfSDZFR2JTQ3liUGw0U2xVR290NGVKSy1sS0Y3N1hFSE8tUUNpMjM0WWRpYXpGNWF0TzFCZnlMWHZ5dk91TGRoMFhqQndlZU9OXzFqamNJVGdzYlEtT0Y2eDk5NHNjbkJpUnBXS25OT0ZuX3loNkdWbWtVN1BodWNndDUzTVZoR3ZSQzNzWXUwV0lMS1ZNUHBjZGFvUGlkRFplMy1rN0hoWmNXVnBNdUpOcG1SS0xnU21hRHNkS1ZEOFUzNGQ1ZnByUkZ2UG9SVGota3lvd2N5M0trajkxa2plWlNMOElvanlldnlHcnowWnlOaHlscWtwUl9KM2p1emtwa1hFT0p6aGJlRW5RZ0tvMGVVMjhub2RRU3ZmTVZzMUxYQzJSWERlSmFEZ3NXSDBkclNNLUppMmdDeTBsVlkyTm50TURjTUZlcG5mempCM19mSkVyVjBiMURuUkJtY0ZZR2w3V19lTHc2anp2bjVmS0owRU5pQWF5VGhUMHUzREZXYTZuVXotMzNvdHVJQzdMbVVoQno3SEd4M0pTd3VhV2c0cDcwTkRCM2lCSURKZE5wNkFCdWZDd2ZLRTd6R3U1alJadTJSQ28tQ2NlSEhQQjBmNnRqa0JxdTVsTmxrY2dabE9ncE5ja2NNdUdQRVhtXy1RbDNJSjFTem4ySjY2Tm5vZmxWVXZIZ9IBjARBVV95cUxQdk1ISjA2SGFnaWZUX3JORUFaOUNPS2JfU0ppaHpjV2ktajJCdndDcFZpYlNqdWxFTGxOaTJKQjktbkVzYTBGOTBtLWlUYXdKU2lPNDJnLTJuX2hvOFVFNDVOZEJvbm1IcUNJSUYweHI5T0VTNWV0eW53X3Bpa0NQWXk0ZGhlMjhTNzhkc0NaTHA5OTZfckg5ZUFfZGtvaHVKT1pOT0pFTHhtVjV0NEFxT052M0h0cVNJWlNTaFB6eEt6TFY5TWs0MkxlTGF5M1dmZjVkWmFYZnJmU3NDYXRNUUpEdjRvdDFSOWpuRkpmdFhrc2hCR05xRUhXUjB4NFZqZVhLN1p2SFlDX3FDT3ZQSllWR3FDM0V0dDBQNEhYTWRkelhVWmZUOXM1X2FYeHJjSlVNaHVka05kbmFrQXpyMk1HZzYybFhOMV9KRkUyNmV1bU9tTGFwLWZUYm1RRExBRGVjdVVKa3lGcDZGcHhSUDk5V21Ic2EtQnpKazN2czlzeVBRVkg4WUNSMmt3ZnNmSktPSW5PMTJkTmtNSVdpRzZKdFIyaUFoUEdMcENwUzE4Ul9Ic2xTVGNLaEtRNjFXbWEteGpKdy1QeDhsaDNBLWlNeHRRZ3R4cmxjX1BDSHkwZWVic0FYU2RHVDUtZnVfOVZRN2pGQW9JeGg5Ul9kU3N5eHRHbUY5SmhVUg?oc=5"
+    },
+    {
       "title": "صحيفة صدى الالكترونية - حالة الطقس المتوقعة اليوم في المملكة - صحيفة صدى الالكترونية",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpNEdBbXFKTlRvU0d3NlkyZmJnb2ZGd05KaWhXM1ZyakFyTjVzUUFiMGxlN29pS2hydThoLWRjNDRzUGZ5YzVnNTVaX19PTlVqbWtjNUx3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BWmpaWnFqaVRJRnliMGtzd2RVdXZWVlBWSFZUTDFCNUNIa0hwakpZSFhiX1FmdHdHVUtiUDVoczNnMjRxX0RoUkRaSldmb3QzVTN6bVRR?oc=5"
+    },
+    {
+      "title": "المصري اليوم - بعد تعطيل الدراسة.. أمطار تصل للسيول وتحذير من ظاهرة جوية تضرب الطرق 6 ساعات - المصري اليوم",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lbW5VSW5LN0NZUTJsSWxxenRKb1FxS1BzUFJjWmdiNkVqTklxamFPNXVyU2lmZXRheU90TFl4ZkFRRUZJbFBmdGJCV0ZsWkZCN2ZiLVdHMUhwT0VYcDln?oc=5"
+    },
+    {
+      "title": "Facebook - 🟦 حالة الطقس المتوقعة في الفترة من \nالخميس 10ديسمبر وحتى يوم الإثنين 14 ديسمبر 2026 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPLWxadl9SeWFLaGo3dGJON1VtTkx6cDBUQmdReEpwNHc1eUFsbjNGYWRUT21tT25uN1pzQ1FUSG9aanFXSnNRTXQ4V1BzcFc0Y1VsRndSYUtuNjM5clk1YkU0b0xVX1hvRzQ4TEM5NlU4eUdwNl9RQzd4eEZyTmdUY2J6Q29kMW9IaHB3cUw5OW5Kd0ZWbEw1YUp4bmFNYkNNUEJYM2ZaLURWTVBFTGMtaTMxZ2RCMlIzVHg4ZTFOQkxxQVhmOHVRSHE4VjJac0lLMmozU0RLenY5SHRlMFNSeENJbG5vWEhSdWIxNHhCYXJFS3NFOEY5NDF2Vy0tbk0yMmZoUllrNXF1TXQ2dkczTzNYUF9sWFNrZUhPQzlTRVFidmNUMVdPQllkUnMtWlphbkdkOG9RdWVQX3hhandFODByeHVwUmVWSTc0LW5SRUxsU3JNSGN4Vkg0bjBkb1hrSTlqUVgxNUNlRUhQS05LM0dHWTdEc3BYZXNIWmZMY3NVR09RbmM2Tm5VQmxmakRSMXZMOUxNZFpVTlMzdWZib1V6d3JkV1QwR084NmMtdkpjUFJvQm9lMmlvWmM0cFZONDhRMHF5bktvc1NCc0pyUnNOMEZxVGpaSE02c01feEs5YWtsLVNoTUg4bUxOcUo3OWdBN2ZoZUN6WDlzWUlpTDY4elFwSEh5N0pFMTN5QVdLTkRaaXBBeEZnLUdGVFdhWHROWUlIZ004WDdiUDhDUDFyWDFMNl85SkFtSXYwWFVDV0IwVzgwZ0s1VmtUUmRHeExyejJ2eng1MTVIQ1dR?oc=5"
+    },
+    {
+      "title": "فلسطين الآن - الطقس: أجواء باردة و أمطار متفرقة على معظم المناطق - فلسطين الآن",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOMEUwR0trblRzd3FPWFhsWnNkeVRSbEo0SDB4Y0NyejJYcnYtd0VjT0xhYkNzYU41N2xXekZxQzJTNHlKT0ljTS05ZnRrb0luLWlJb2JXZFY1MWRVc2Y1V3haYmhhTDF0enlWLURhT1RKSTc1Unlvb1VvZUZTUS13M2FKRkZna3gwOV9ON2UzTHFrdndqU095bW1ETEh2ZktlWkNaUERpUTYzbnhMQVZxRjRVRUVOWVVFeVpmZU0wUl9VemtmQmFxTDVIMVpBYi00WWI5Y3pFdzNCaXZvQkIyQWhmOVRqR0pLUEVlanRJSkRzTTdQY0RHaXJacVVNMHNxR3UxbG5QcHhTYS1wWVVGV1FCT2hpcVJNd2JCQWZxWlZnYVpaWGc0M05nQ1ZnRW5xdWNRZ2V6clZJZUx5Wlhra29SNmgxb3N1ejZnLXZwNGZpNWk2WjlFNTFTNWNzOWlQSHBQa1RLazFMb2JuOUpDOGNTUTBfY3RZeE94S093WWhCXzBDVjE2NFFoOXdNWXdoNkVfRGdEMGxGVjA?oc=5"
+    },
+    {
+      "title": "شبكة تواصل الإخبارية - أخبار خدمية| أسعار الذهب والدولار وحالة الطقس اليوم الأربعاء - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uOXBBeTd2aHMtQXFReFBxMFE0a1E5djJGTUJRcW56dHZQTVRwWnRsUkpYTEdqX0EwVVFqV0EyeE4xQVAwS1dsMm5BTzB3ajdrbl9N?oc=5"
+    },
+    {
+      "title": "الوطن - هل غدا إجازة رسمية للطلاب في القليوبية بسبب الطقس؟ - الوطن",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mT0hfU2t2UGEyUTVYMUxJNVctTVdWVmo1eWR3VFJpU1dhbkRqUmVURzgyOXRCWUJrNWhxX2lwUkdtejhWLWtHMGdHTFM5TVo2NXR2d3N4WVgtb1FD?oc=5"
+    },
+    {
+      "title": "https://inews.ma/ - توقعات أحوال الطقس اليوم الأربعاء 09 دجنبر - https://inews.ma/",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sR1V3RjRXdkdnUk1lUGJ3Mm91aXBMNkllc3c4d01URXRGV0xGWXhrZEFOQ1hsQVdlbXBubDFPVzdpY0k?oc=5"
+    },
+    {
+      "title": "صوت الأمة - تحذيرات الأرصاد: نشاط رياح يزيد الإحساس ببرودة الطقس - صوت الأمة",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNekNNN3BlekJJNjQ5Zm91UlhUZVFWNXl4THV2bWh0RHRkTDJBTXN4NVJ4VHg2bDJGWlp0cWY5TUVDRUo3MWlZcTZkQi1RUjFfd043dzhGWm54T29oa3ZHajRzLThIWWdLb09VRlhub0Y3TWR5ZktWZzVsSGZQakhaRWhoTkVyaVZERGstZEVvcVdnRFFBMDhhLU9IcHFGMzlOR2dfdXg1UGdYc2xzVURlc3ljY2hTaUhVZ25sekgxZ1BpOVItRFRCSHQxOV96OFg1R2lMM2luZnZHQUdkTHZ4QWh4Nk9XS09JelVUeC1yZTN6T3Q5YnJPUGxEZzJ2Sm5YTFZMbVVqemgzZUlVRmlXSW1IaFVoeVJKaXBWaTd5TWRoX0pkdnloSUxzdHlLNnByVU1YbWRfQTVKOXVRblhnOVZjLW95MHlWeWFmTGhlODVlUDNsWEpVUDFibmxxSHY0N1lIWmljQWdVVW9QLXlPOFduTGxBNWp3ME4zWUFMTjJNOWFQd3N2RHdPT1ZSYmF2QjZQWnhieVRoLWM0MFNhcmV2RDE3OURuN1RDelpIREl5ek83ajU5Y0FHOGY1cUk?oc=5"
     }
   ],
   "published": false,
@@ -32,30 +87,30 @@
   "topic": "الطقس الان",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Tue, 8 Dec 2026 15:40:00 -0800",
+  "trend_date": "Wed, 9 Dec 2026 19:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScFYqj2ZD1_CScBE4_PhgiReF0f-slORu8Pfq0E48Qbc7VeOLQg6vVL7irXKU",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2-TjYt_VwSJ-5e5I0zb7stFY1IuPG3DeeyqfIAE7ai2JpvzhNKzEXxuUFD2E",
     "source": "بوابة الشروق",
     "publish_allowed": false,
     "related": [
       {
-        "title": "محافظ الغربية يوجه بسرعة الدفع بالمعدات إلى أماكن تجمعات مياه الأمطار بالمراكز والمدن",
+        "title": "محافظ الغربية يتابع رفع تجمعات مياه الأمطار بالمراكز والمدن",
         "source": "بوابة الشروق",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScFYqj2ZD1_CScBE4_PhgiReF0f-slORu8Pfq0E48Qbc7VeOLQg6vVL7irXKU"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2-TjYt_VwSJ-5e5I0zb7stFY1IuPG3DeeyqfIAE7ai2JpvzhNKzEXxuUFD2E"
       },
       {
-        "title": "تعرف على حالة الطقس اليوم الثلاثاء في الغربية",
+        "title": "طقس الغربية اليوم الأربعاء.. أمطار خفيفة والحرارة الصغرى 9 درجات",
         "source": "بوابة الأهرام",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx9Dnh3Hi2NeyWHCsAUPel2KIw7n9WE4-LLzHDvuW2qhb2wpa1MMp7lkFNrA"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQB2xHmrhrZvblrlco4UAPcu5nlWLqD8fcnzo0McdNtEqWw1FoQ83MwW6XGtc"
       },
       {
-        "title": "محافظ الغربية يرفع درجة الاستعداد بجميع القطاعات لمواجهة حالة الطقس",
-        "source": "بوابة دار الهلال",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR006Uu6bG3GJvlOMXg4cUAgLtY3mr-A3wf1CP1ZdIe907TsH98TvU3rbH9jts"
+        "title": "حملات مرورية صباحية ومسائية بالغربية.. وخطة عاجلة لمواجهة تداعيات الأمطار",
+        "source": "مبتدا",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuDhqc_RNLhdJhJhwx4jAPBC90qrhYPvlHJTHIcnunSbb2HqJrk8YUSZ4KwjI"
       }
     ]
   },
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "slug": "71f35c87cade8ed0",
-  "created_at": "2026-12-09T08:30:10.780226+05:30"
+  "created_at": "2026-12-10T11:53:54.682497+05:30"
 }

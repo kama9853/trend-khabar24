@@ -1,0 +1,89 @@
+{
+  "title": "Anthropic restringe el uso de Claude para evitar ataques a sistemas de cifrado",
+  "description": "La empresa de inteligencia artificial Anthropic ha implementado restricciones en su modelo Claude para prevenir su uso en la vulneración de sistemas de cifrado.",
+  "category": "Tecnología",
+  "image_query": "Claude AI logo, artificial intelligence security, data encryption, technology abstract",
+  "keywords": [
+    "Anthropic",
+    "Claude AI",
+    "cifrado",
+    "seguridad informática",
+    "inteligencia artificial"
+  ],
+  "paragraphs": [
+    "La compañía Anthropic ha anunciado medidas para limitar el uso de su modelo de inteligencia artificial, Claude, con el objetivo de impedir que sea utilizado para vulnerar sistemas de cifrado. Según reportan diversos medios, esta decisión responde a la detección de debilidades en la criptografía actual y al rápido avance de las capacidades de la IA.",
+    "Paralelamente, el sector tecnológico observa con atención otros movimientos relacionados con la empresa, como la pausa temporal en la construcción de un centro de datos por parte de la firma Nscale, un proyecto vinculado a las operaciones de Anthropic que ha generado repercusiones en los mercados financieros."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    5,
+    8,
+    9,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BBC - Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+      "title": "RTVE.es - Anthropic bloquea los ataques de Claude a sistemas de cifrados - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPektoUzRPcGZ6RE1ScmEwZS13UUhoNG1XeUlHR3FqOUM4SjBDTFcwampnUW1OVWpOUzE3NnY2blNMWEFlbGViRGFad3JDZkhJVTZaTkREX1pnMTRvTWdjZzIybTVrMVY4SjJjNVQyOHdZUFlmMWcyeVJsM2lVRkF1aTFIdlE1QjlDUnI3Yl9RRVBIRDl1VEpiZk1POGJGQkVIUmw1NWFUUQ?oc=5"
+    },
+    {
+      "title": "Diario de Sevilla - Anthropic prohíbe usar Claude para romper el cifrado tras detectar debilidades en la criptografía actual - Diario de Sevilla",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODl4YXBkRjBTYVdyVGMzbFNleFVkeDhGM0NNbzBiSTFRVnBxQlRlY3M4a2xtdmNLOGVkOUFyeUNhTnlIX2psR0pkemU0b3lMTDkwTV9vQzZDejMweUFYTTh0SW1naHF3cUh0OG1TTjh0QWVReTJxanhySVZyRFpxWjBuUmFvQzNEWGF5NlNoeV9YTG9IVHRZb0J3bDItcm9K0gGmAUFVX3lxTE5jcVdCNVM5bnBhZnFoQjhuWFItc1lsWms2a3RHeEVhVHdGdmVSemRKOHQ0OUtXaXVLbUVJXzhzSFZOQksza3MyT1pHRXlGNzQ1ZjJ5RlN1YTVzWks5a0JSeENzVmhERUQ3MC1YZzFGaDVMdktXNWVtbFE5bm16cXFPeENlLXlMNmpwM2N5eUhnelJlOTJ1N2h5blFmY200bVQxdkp3aVE?oc=5"
+    },
+    {
+      "title": "CoinDesk - La británica Nscale suspende las obras del centro de datos de 45.000 millones de dólares para Anthropic y provoca caídas en los mercados de riesgo - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2ZFa3hSZl9VcHNaYjFEVldrLTZwa3VSbklPQnJuWWd6dFB0YWxQeVNWd202Ti1aVkVPSmRRWElrWVphSFZBX0JoZzQ4Qk9hX3UyWnhkb3VzdVF4Y3RKWHpJWHI3MFBjMEVwWVlaUEdOeDMyVTNpd2tPV3VFaVJWZVFEbEdodlRub1ZuLVNHN1JsYWcwMS1yNUotYWZUSGw2VkhlUzhaeUxKNk1qQ3g4RU1ab1dzUnJMS3ZTRmlNdmY4XzlMMVFYdDZqd1ByWkh5VVFQakVMMmpYczU3?oc=5"
+    },
+    {
+      "title": "Bolsamania - Anthropic prohíbe utilizar Claude para romper sistemas de cifrado ante el rápido avance de la IA - Bolsamania",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXhEUmdVbldVdFlCSktTd1h4cEVnWEk5akY2WTdGdFZxcXJVYXlMUlJnbXZGM2hvbkJRN3hZb2lXN1BqajRYbW91akpUOTQ0WEYwMlFFOE5jLS0wbFNRNGdyT3QwVE9mdkJkdmVrLTNPUDBEelo2MXZYQ0NyUHVrSS1SYUlhc05fUTZiOGI1VlFSMU5RSTRsUUNJVlhpOElRT29iWF9qTTMxeTJp0gGyAUFVX3lxTE9pa3lpQ2dTNzNaMlNXR21obF8zQkhvMTZfU3JneHUyajlqeDJuQnFBeHVXSThGS3hoeklXZVAzWWJUcXRtNm4taEVVbDVoOUZtS3YxX1Zrc1FBd3R3dWRvd04yZERMNUlsNEhlTDBoV01WWXgyaUc1VmQ5MWNsRC16bW91a3BRVzI2NzhqWHBtZ3ZZaEdhYjJvOThZSlExSWhSQ1lBZjFJV1VBTU5PdXRuM0E?oc=5"
+    },
+    {
+      "title": "Inspenet - Anthropic restringe el uso de Claude para prevenir ataques al cifrado - Inspenet",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUUVURDY4TzF0d0hqaEdJS2tTU1BHSFRvTGtLa2RvYmhpTlI4aXBfZVE3VGVFaURfNlM4bmFKekVuWGJwb2s0b3RyS2ktVGlOTUVDRWZEc0RkWVBOMnFkSy1aYjJuQnJmaWZYSFduOEFpaDI4M0ctSlA0MV8wWFk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "anthropic",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgIZOXJAs-tbCoMKMs4AX3LvN--yQa8linThhQM-dY1M8MGUiG0j6LpEMD6JQ",
+    "source": "Anthropic Alignment Science Blog",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pretraining Data Can Play a Large Role in Misalignment",
+        "source": "Anthropic Alignment Science Blog",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgIZOXJAs-tbCoMKMs4AX3LvN--yQa8linThhQM-dY1M8MGUiG0j6LpEMD6JQ"
+      },
+      {
+        "title": "Anthropic Finds Data Filtering Reduces Rare Model Misalignment",
+        "source": "Unite.AI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr3h04oKpSYQQL27M7UfXqTqLrNf25pf_7dbJrSSO95xm3dCY12k19fB7OWPE"
+      },
+      {
+        "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2k7nXoAc4Bp8vMNTE2Ex3Xt7VJnCm4pu3ruNfF51_Mc3FP2gmXLEQYuUM_LQ"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "6fefebae731a8762",
+  "created_at": "2026-12-10T11:41:39.970308+05:30",
+  "image_retry_after": 1796905692,
+  "image_retry_version": 22
+}

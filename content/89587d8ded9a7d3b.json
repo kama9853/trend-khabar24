@@ -1,0 +1,73 @@
+{
+  "title": "Wetterumschwung in Nordvietnam: Kaltfront beendet Hitzewelle",
+  "description": "Ein plötzlicher Kälteeinbruch in Nordvietnam beendet die sommerlichen Temperaturen und bringt Regen, Wind und raue See mit sich.",
+  "category": "Wetter",
+  "image_query": "weather change Vietnam, cold front, rain, stormy sea",
+  "keywords": [
+    "Wetter Nordvietnam",
+    "Kälteeinbruch Vietnam",
+    "Wetterumschwung Vietnam",
+    "Kaltfront Vietnam"
+  ],
+  "paragraphs": [
+    "In Nordvietnam hat ein Wetterumschwung eingesetzt, der die vorangegangene sommerliche Hitzewelle beendet. Laut Berichten von VnExpress und HTV sorgt eine einströmende Kaltfront für deutlich kühlere Temperaturen sowie Regen.",
+    "Die Wetterlage bringt zudem unruhige Bedingungen mit sich, darunter starke Winde und Wellenhöhen von bis zu fünf Metern. Behörden, wie in Báo Cao Bằng berichtet, mahnen zur Vorsicht vor Begleiterscheinungen wie Gewittern, Hagel und Sturmböen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "VnExpress - Miền Bắc đón không khí lạnh, chấm dứt đợt nóng như mùa hè",
+      "url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html"
+    },
+    {
+      "title": "HTV - Không khí lạnh gây mưa rét, sóng biển cao tới 5 mét",
+      "url": "https://htv.vn/khong-khi-lanh-gay-mua-ret-song-bien-cao-toi-5-met-222261210080251783.htm"
+    },
+    {
+      "title": "Báo Cao Bằng - Chủ động ứng phó với không khí lạnh, lốc, sét, mưa đá và gió giật mạnh",
+      "url": "https://baocaobang.vn/chu-dong-ung-pho-voi-khong-khi-lanh-loc-set-mua-da-va-gio-giat-manh-3195308.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "thời tiết",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQODgUX8GcYnMLIoyBH-Ow_pcXXSeuIf6QbPyWq0tRc4BrF6Zvzgx_5N2pg004",
+    "source": "VnExpress",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Miền Bắc đón không khí lạnh, chấm dứt đợt nóng như mùa hè",
+        "source": "VnExpress",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQODgUX8GcYnMLIoyBH-Ow_pcXXSeuIf6QbPyWq0tRc4BrF6Zvzgx_5N2pg004"
+      },
+      {
+        "title": "Không khí lạnh gây mưa rét, sóng biển cao tới 5 mét",
+        "source": "HTV",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkO_wu-ADE7AYfy0EdrHFYNGfqZJph4UeGb8EqiAURta4udo_tEbFI__2UPEM"
+      },
+      {
+        "title": "Chủ động ứng phó với không khí lạnh, lốc, sét, mưa đá và gió giật mạnh",
+        "source": "Báo Cao Bằng",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPnTBQQnciu6ydnychY-H3DbN3VtnIIm6B_i8TRTs70lUUvLqz31O1nC1rP0E"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "89587d8ded9a7d3b",
+  "created_at": "2026-12-10T11:53:00.054367+05:30",
+  "image_retry_after": 1796905486,
+  "image_retry_version": 22
+}

@@ -1,0 +1,73 @@
+{
+  "title": "South Korea Weather Update: Heavy Snowfall and Upcoming Cold Snap",
+  "description": "Recent heavy snowfall in Gangwon and other regions has caused significant accumulation, with forecasts indicating a shift to sub-zero temperatures across South Korea.",
+  "category": "Weather",
+  "image_query": "South Korea winter heavy snow, snowy landscape, weather forecast",
+  "keywords": [
+    "South Korea weather",
+    "heavy snow in Korea",
+    "Gangwon snow",
+    "Korea cold weather forecast"
+  ],
+  "paragraphs": [
+    "Heavy snowfall has impacted various regions in South Korea, with reports from News1 noting up to 83 centimeters of snow in Gangwon province, affecting areas as far as Gwacheon and Muju. YTN Science reports concerns regarding potential damage to facilities due to the weight of the accumulated wet snow.",
+    "According to SBS News, the country is experiencing winter rain, with a shift toward sub-zero temperatures expected to begin this Saturday. Residents are advised to monitor local weather updates as conditions transition."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "뉴스1 - 강원 83㎝ '눈벼락'에 겨울왕국…경기 과천·전북 무주까지 강설",
+      "url": "https://www.news1.kr/society/environment/6382588"
+    },
+    {
+      "title": "YTN 사이언스 - \"눈 속에 갇힌 강원도\"...무거운 습설에 시설물 피해 우려",
+      "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612101100023372"
+    },
+    {
+      "title": "SBS 뉴스 - [날씨] 오늘도 전국에 '겨울비'…토요일부터 다시 '영하권 추위'",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886704"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "내일 날씨",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 21:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPfeQZKTjofrJ7POU5U6AzZs83K-XjySGIepvlRyqhIqEe7YdB-ZtLor7ts8Q",
+    "source": "뉴스1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "강원 83㎝ '눈벼락'에 겨울왕국…경기 과천·전북 무주까지 강설",
+        "source": "뉴스1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPfeQZKTjofrJ7POU5U6AzZs83K-XjySGIepvlRyqhIqEe7YdB-ZtLor7ts8Q"
+      },
+      {
+        "title": "\"눈 속에 갇힌 강원도\"...무거운 습설에 시설물 피해 우려",
+        "source": "YTN 사이언스",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_VJ5VwZx1UN7aNwbBfwiM7xFVkCL1h6RTpj8VsB9leKd3_Ag1SzRyAp4i80w"
+      },
+      {
+        "title": "[날씨] 오늘도 전국에 '겨울비'…토요일부터 다시 '영하권 추위'",
+        "source": "SBS 뉴스",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUzAHz7S-OnuQ-q1iNYWnEK1ABVo849dwe9IcoexKgIPfeSZ5CZuEYrYN6fwo"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "4825311ba6035727",
+  "created_at": "2026-12-10T11:49:52.077875+05:30",
+  "image_retry_after": 1796905514,
+  "image_retry_version": 22
+}

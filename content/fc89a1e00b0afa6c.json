@@ -1,0 +1,68 @@
+{
+  "title": "National Lottery Lotto results for Wednesday 9 December",
+  "description": "Information regarding the National Lottery Lotto and Thunderball results for the draw held on Wednesday, 9 December.",
+  "category": "News",
+  "image_query": "National Lottery UK logo",
+  "keywords": [
+    "National Lottery results",
+    "Lotto winning numbers",
+    "Thunderball results",
+    "National Lottery draw 9 December"
+  ],
+  "paragraphs": [
+    "The National Lottery conducted its latest Lotto and Thunderball draws on Wednesday, 9 December. Reports from The Independent and Wales Online confirm that the results for these specific draws were scheduled for release on that date.",
+    "While various international lottery results were reported around the same time, including draws in New Zealand and the United States, the UK National Lottery remains a distinct entity. Readers are advised to check official channels for the confirmed winning numbers."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Independent - National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 9 December",
+      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-9-december-b3099921.html"
+    },
+    {
+      "title": "Wales Online - National Lottery Lotto and Thunderball results live for Wednesday, December 9",
+      "url": "https://www.walesonline.co.uk/news/uk-news/lotto-results-thunderball-tonight-numbers-35034172"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "national lottery lotto results",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Wed, 9 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGhgYfSPEJvgraE6htQbHFiBNiHZTP9X1JBQnByzFDqJjRqxiuGjMz972KTMc",
+    "source": "The Independent",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 9 December",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGhgYfSPEJvgraE6htQbHFiBNiHZTP9X1JBQnByzFDqJjRqxiuGjMz972KTMc"
+      },
+      {
+        "title": "National Lottery Lotto results for Wednesday 2 December: did anyone win the £2m jackpot? No, it rolls over",
+        "source": "Nacionale",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuAMv7brsrMUHFrLHqFRSnPkAd9qPl9LSaxF3FFqMh1uhJ314gKGPvStzMtSc"
+      },
+      {
+        "title": "National Lottery Lotto and Thunderball results live for Wednesday, December 9",
+        "source": "Wales Online",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbsVFeopwxTyah7O-aUzLdWOcqeuW1VH9YI0TwCd0_liwFtcJtXBu5KmMB44Y"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "fc89a1e00b0afa6c",
+  "created_at": "2026-12-10T11:28:45.662591+05:30",
+  "image_retry_after": 1796905950,
+  "image_retry_version": 22
+}

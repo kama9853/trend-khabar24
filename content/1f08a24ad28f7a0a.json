@@ -1,0 +1,68 @@
+{
+  "title": "পার্থ টেস্টে হ্যাজলউডের পরিবর্তে দলে স্কট বোল্যান্ড",
+  "description": "অস্ট্রেলিয়ার আসন্ন পার্থ টেস্টের একাদশে জশ হ্যাজলউডের পরিবর্তে স্কট বোল্যান্ডকে অন্তর্ভুক্ত করা হয়েছে।",
+  "category": "Sports",
+  "image_query": "Scott Boland Australian cricket team",
+  "keywords": [
+    "স্কট বোল্যান্ড",
+    "অস্ট্রেলিয়া ক্রিকেট দল",
+    "পার্থ টেস্ট",
+    "জশ হ্যাজলউড"
+  ],
+  "paragraphs": [
+    "ক্রিকবাজ এবং দ্য মার্কারির প্রতিবেদন অনুযায়ী, পার্থ টেস্টের জন্য অস্ট্রেলিয়া তাদের দল ঘোষণা করেছে। এই দলে জশ হ্যাজলউডকে বাদ দিয়ে স্কট বোল্যান্ডকে অন্তর্ভুক্ত করা হয়েছে।",
+    "দলটিতে বোল্যান্ডের অন্তর্ভুক্তি ছাড়াও দুইজন নতুন খেলোয়াড়কে টেস্ট অভিষেকের সুযোগ দেওয়া হয়েছে বলে সংবাদমাধ্যমগুলো জানিয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Cricbuzz - Hazlewood dropped for Boland as Australia name two debutants for Perth Test",
+      "url": "https://www.cricbuzz.com/cricket-news/141197/hazlewood-dropped-for-boland-as-australia-name-two-debutants-for-perth-test"
+    },
+    {
+      "title": "The Mercury - Two Test debutants named as big star axed",
+      "url": "https://www.themercury.com.au/sport/cricket/australian-first-test-team-revealed-as-key-star-axed-two-set-to-debut/news-story/48981f24aad8e118b8af66856cf1c2e6"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "scott boland",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 9 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTisVlDrZRwDI4qHK4a_EOoaZxrjgCzUCFSXVTGU3lgnX-sFAmp28awBS1A8UQ",
+    "source": "Cricbuzz",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hazlewood dropped for Boland as Australia name two debutants for Perth Test",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTisVlDrZRwDI4qHK4a_EOoaZxrjgCzUCFSXVTGU3lgnX-sFAmp28awBS1A8UQ"
+      },
+      {
+        "title": "Two Test debutants named as big star axed",
+        "source": "The Mercury",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-qtmrgMcO4WQsufpK3ZVAaJAJiOsEJWYenTkhOXgT-emq6Xo3cSioM7js6pI"
+      },
+      {
+        "title": "‘Why the hell?’: The day our next Test debutant played on AFL star",
+        "source": "Herald Sun",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnMaB2xMn12CE759ha0eCMIQ2OpBkH_lUmFNzmYmKsI8oZo1qGHk8Br8jhKuY"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "1f08a24ad28f7a0a",
+  "created_at": "2026-12-10T11:51:37.905167+05:30",
+  "image_retry_after": 1796905501,
+  "image_retry_version": 22
+}

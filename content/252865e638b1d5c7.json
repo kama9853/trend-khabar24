@@ -1,0 +1,73 @@
+{
+  "title": "Météo à Eskişehir : chute des températures et prévisions pour le 10 décembre",
+  "description": "Découvrez les prévisions météorologiques à Eskişehir pour le 10 décembre, marquées par une baisse significative des températures.",
+  "category": "Météo",
+  "image_query": "Eskişehir city winter weather, cold temperature, thermometer",
+  "keywords": [
+    "météo Eskişehir",
+    "prévisions météo 10 décembre",
+    "températures Eskişehir",
+    "froid hivernal Eskişehir"
+  ],
+  "paragraphs": [
+    "La ville d'Eskişehir se prépare à une vague de froid importante ce jeudi 10 décembre. Selon les informations rapportées par Bölge Gündemi, les températures devraient chuter pour atteindre -5 degrés.",
+    "Parallèlement à ces conditions météorologiques, des interrogations ont été soulevées concernant le fonctionnement des établissements scolaires, comme le rapporte Haberler, bien qu'aucune confirmation officielle de fermeture n'ait été établie par les autorités locales dans les sources consultées."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Haber 26 - Eskişehir'de 10 Aralık Perşembe hava durumu",
+      "url": "https://www.haber26.com.tr/gundem/eskisehir-de-10-aralik-persembe-hava-durumu"
+    },
+    {
+      "title": "Bölge Gündemi - Eskişehir’de Dondurucu Soğuklar Başlıyor: Sıcaklık -5 Dereceye İnecek",
+      "url": "https://www.bolgegundemi.com/eskisehir/eskisehirde-dondurucu-soguklar-basliyor-sicaklik-5-dereceye-inecek-254170.html"
+    },
+    {
+      "title": "Haberler - Eskişehir okullar tatil mi, 10 Aralık Perşembe yarın Eskişehir'de okullar yok mu (Son dakika Eskişehir Valiliği kar tatili duyuruları)?",
+      "url": "https://www.haberler.com/haber/eskisehir-okullar-tatil-mi-10-aralik-persembe-20508926-haberi/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hava durumu",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 21:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPQSlJMvjD6LCcHYEjLWs1O1aA4tSdN4RatHWiVzE3I081vpyjPzhysi2urk",
+    "source": "Haber 26",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Eskişehir'de 10 Aralık Perşembe hava durumu",
+        "source": "Haber 26",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPQSlJMvjD6LCcHYEjLWs1O1aA4tSdN4RatHWiVzE3I081vpyjPzhysi2urk"
+      },
+      {
+        "title": "Eskişehir’de Dondurucu Soğuklar Başlıyor: Sıcaklık -5 Dereceye İnecek",
+        "source": "Bölge Gündemi",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9KQT8lTFTKjuw4E0uv49-L73vL9bgfBLXiYHxI8imTOH4sVNmNi6-qb3iXPQ"
+      },
+      {
+        "title": "Eskişehir okullar tatil mi, 10 Aralık Perşembe yarın Eskişehir'de okullar yok mu (Son dakika Eskişehir Valiliği kar tatili duyuruları)?",
+        "source": "Haberler",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSUnB-XUGjprXM6jB9NXskiSBFUtlsT1cK0yXyea_4WTEdjwFtiST120kQoY0"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "252865e638b1d5c7",
+  "created_at": "2026-12-10T11:29:37.716790+05:30",
+  "image_retry_after": 1796905946,
+  "image_retry_version": 22
+}

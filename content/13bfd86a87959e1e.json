@@ -1,0 +1,89 @@
+{
+  "title": "Actualités maritimes : divers incidents et découvertes impliquant des navires",
+  "description": "Un tour d'horizon de l'actualité maritime récente, allant de la découverte archéologique d'une épave à Cuba aux incidents sécuritaires et judiciaires en mer.",
+  "category": "Actualités",
+  "image_query": "cargo ship at sea, maritime rescue, underwater archaeology",
+  "keywords": [
+    "navire",
+    "actualité maritime",
+    "épave Cuba",
+    "incident maritime",
+    "sécurité en mer"
+  ],
+  "paragraphs": [
+    "L'actualité maritime est marquée par des événements variés à travers le monde. À Cuba, la découverte potentielle d'une épave enfouie sous une plage suscite l'intérêt des chercheurs, qui s'interrogent sur une possible présence viking avant l'arrivée de Christophe Colomb, une hypothèse que le Danemark souhaite approfondir selon CiberCuba et Midi Libre.",
+    "Parallèlement, la justice française a condamné un marin en Bretagne pour avoir volontairement coulé son propre navire, mobilisant inutilement les secours pendant plusieurs heures, rapportent Ouest-France et maville.com. Dans le même temps, les autorités maritimes restent vigilantes, comme en témoigne l'évacuation médicale d'un passager au large d'Ouessant signalée par Le Télégramme, ou encore le suivi d'une flottille russe en Manche par la Marine nationale, selon Actu.fr."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Midi Libre - Des Vikings aux Caraïbes avant Christophe Colomb ? Un possible navire enfoui sous une plage à Cuba pourrait bouleverser l’histoire",
+      "url": "https://www.midilibre.fr/2026/12/08/des-vikings-aux-caraibes-avant-christophe-colomb-un-possible-navire-enfoui-sous-une-plage-a-cuba-pourrait-bouleverser-lhistoire-13693036.php"
+    },
+    {
+      "title": "CiberCuba - Les Vikings sont-ils arrivés à Cuba avant Colomb ? Le Danemark veut résoudre le mystère",
+      "url": "https://fr.cibercuba.com/noticias/2026-12-09-u1-e74-s27061-nid347737-llegaron-vikingos-cuba-colon-dinamarca-quiere-resolver"
+    },
+    {
+      "title": "Actu.fr - Quel était ce navire de guerre russe à la tête d’une flottille pistée par la Marine en mer de la Manche ?",
+      "url": "https://actu.fr/normandie/cherbourg-en-cotentin_50129/quel-etait-ce-navire-de-guerre-russe-a-la-tete-dune-flottille-piste-par-la-marine-en-mer-de-la-manche_65155709.html"
+    },
+    {
+      "title": "Ouest-France - Il a coulé son propre navire et laissé les secours intervenir en vain pendant des heures : en Bretagne, un marin condamné - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPRUdQcXZpaEtPSnZ4bGlHV29OSVJYZnpIY0hqRUd0dV9kVm1fMUhuX3dmei1EUDVFUTR6ZDNLcGJndl95dEVBa2hHVGdXUkFLVXVDbUJicnhiSTFoR2VGU1ZsSU9BOVhSQ2M5NGlWY25wNks3eDNCNDR1am9KeWFUa0M5RUFLOENWOGpCSVlnN1NqbWt6UnNaMUxfVTR0SkpmZXJCVi1vU2ZrMUM5UUJZbE5BZmRmQnBGYjQ1TExka3ZlZ3dNSWx4STNZZ0s2VFhPYy1oMy02LXJUVUlMc3k3S2VjbXpGVEdHSW9qdHB2T3lSdWRIVGtQakJzZmR0MkVUcE1XdGctSzN3WmxDZVhyd3NEclN1SVEzZV9SQ2plX01KeUl3YUE?oc=5"
+    },
+    {
+      "title": "Le Télégramme - Un passager anglais évacué par hélicoptère au large d’Ouessant après une chute à bord d’un navire - Le Télégramme",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbWJVV0s0Yng4cG5ZajdFYTQ2VHZDcnNaYlNUSEhnSlJ3Q1pJcTJrSlhwMkZGMXFmVUxXZGluVjdtV3MzRmJnUTJncTd6UWdxN29YR3VDLWNMc3V2NE9iUTRUYXdQSlBTbGVGRjRuTUJLSmVBNkp4dU5rNEl2NUFTUkc5RUxUWUZZTnVNY1ZNYnNsdTU5bDhURFZrYUtCV0xZdEh1V1VCUGVldENfbmtua1RkN0NTZHBfLTF6Zl9LalRaeEhCcXFaMVN2NExVM2hrem1tODBZbFlwTU1rRnc?oc=5"
+    },
+    {
+      "title": "maville.com - Il a coulé son propre navire et laissé les secours intervenir en vain pendant des heures : en Bretagne, un marin condamné - maville.com",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOY0xCLWxad2Z0T2FLZmdZZndfRnBscGFLOUxaYTM0b3NrTjN1WjkwM25ISDZKa0pLR3VWcDBXMDV4TGloUkdqbzhPMnlUaHgybFpTeHpuQVhtSVpIY0w1b3dfel9zbDdOdFJqUWp6eWZ6aUVONVItZ21EdFlEb0RQVHU2QU5EQUx2MVp3MnlZcEwzSUZDT1ItY2xIRVNyMFE1NndMMVg5VnhLWFUyQmpyNjVfYkxGNDE1bmxoODhMY2FReWZBWS14MnBvY19RaDU2Nk1yQ2ktMjFFa19aU0xTSjNaLWhaX1NqdlNHaGJxa3Z2bjRocFFFU0FZbVltZWpESS1kVmhfRS1adFpNbGg4?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "navire",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwhFb_xugrtsN_cWLTqUk-Ki60OXqP9xURrNXoBcT4eBPzuBAy-OKnu4di9es",
+    "source": "Midi Libre",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Des Vikings aux Caraïbes avant Christophe Colomb ? Un possible navire enfoui sous une plage à Cuba pourrait bouleverser l’histoire",
+        "source": "Midi Libre",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwhFb_xugrtsN_cWLTqUk-Ki60OXqP9xURrNXoBcT4eBPzuBAy-OKnu4di9es"
+      },
+      {
+        "title": "Les Vikings sont-ils arrivés à Cuba avant Colomb ? Le Danemark veut résoudre le mystère",
+        "source": "CiberCuba",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRagYgYA9iFLz_IwMHhUsKHv3JePekUrPTBmMvu5Jp6h7cel6NbBmFIHMOb6nE"
+      },
+      {
+        "title": "Quel était ce navire de guerre russe à la tête d’une flottille pistée par la Marine en mer de la Manche ?",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8euX0TQjMU5dlUjhjKdwIOHAWHpeHm5PwE3q0fDpdJPCpTEkdxLc7lnRYt2k"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "13bfd86a87959e1e",
+  "created_at": "2026-12-10T11:41:26.479320+05:30",
+  "image_retry_after": 1796905695,
+  "image_retry_version": 22
+}

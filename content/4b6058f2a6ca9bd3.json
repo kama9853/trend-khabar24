@@ -1,50 +1,78 @@
 {
-  "title": "U.S. Economic Landscape and Political Developments",
-  "description": "An overview of recent U.S. economic trends, including Federal Reserve focus and investment, alongside significant political updates.",
-  "category": "World News",
-  "image_query": "Federal Reserve building, US economy, Washington DC",
-  "paragraphs": [
-    "The U.S. economic outlook remains a focal point as the Federal Reserve navigates challenges related to inflation and the rapid growth of the artificial intelligence sector. Market observers are closely monitoring the central bank's upcoming decisions, while financial data indicates that U.S. money market funds have seen their largest weekly inflows since April 2020.",
-    "In the political sphere, recent reports indicate that the Democratic Party has secured 260 seats in the U.S. House of Representatives, marking their strongest showing in over three decades. Meanwhile, other notable developments include the sentencing of former Trump advisor John Bolton to six months in prison and ongoing international attention regarding U.S. military and diplomatic activities in the Middle East."
+  "title": "Marco Rubio Suggests No Canada-U.S. Trade Agreement Expected Before 2027",
+  "description": "Marco Rubio has indicated that a trade agreement between Canada and the United States is unlikely to be reached before 2027, according to multiple reports.",
+  "category": "Economy",
+  "image_query": "Marco Rubio, Canada-US border, trade negotiations, Washington DC",
+  "keywords": [
+    "Canada-US trade agreement",
+    "Marco Rubio trade",
+    "Canada-US relations",
+    "trade negotiations 2027"
   ],
-  "verified": false,
-  "requires_review": true,
+  "paragraphs": [
+    "Marco Rubio has expressed the view that a trade agreement between Canada and the United States is not expected to be finalized before 2027, as reported by La Presse, La Tribune, and Le Journal de Montréal.",
+    "The timeline for potential negotiations remains uncertain, with questions raised regarding whether any formal agreement might be reached during upcoming international summits, such as the G20, according to Radio-Canada."
+  ],
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
     3,
-    6,
     12
   ],
   "sources": [
     {
-      "title": "TVA Nouvelles - Aux États-Unis, la Fed face à l'inflation et l'«exubérance» de l'IA",
-      "url": "https://www.tvanouvelles.ca/2026/12/05/aux-etats-unis-la-fed-face-a-linflation-et-lexuberance-de-lia"
+      "title": "La Presse - Guerre commerciale | Pas d’accord avec le Canada avant 2027, pense Marco Rubio",
+      "url": "https://www.lapresse.ca/affaires/economie/2026-12-09/guerre-commerciale/pas-d-accord-avec-le-canada-avant-2027-pense-marco-rubio.php"
     },
     {
-      "title": "Mezha.net - Les fonds monétaires américains enregistrent leurs plus importantes entrées hebdomadaires depuis avril 2020",
-      "url": "https://mezha.net/fr/news/mezha-3cfe07e2d1bfa8fa9167ca67_les-fonds-monetaires-americains-enregistrent-leurs/"
+      "title": "Radio-Canada - Négociations avec les États-Unis : pas d’accord avec Washington lors du G20 ?",
+      "url": "https://ici.radio-canada.ca/article/culture/segment/2552153/accord-negociations-canada-etats-unis-sommet-g20"
     },
     {
-      "title": "Les Echos - La Réserve fédérale en tête d'affiche d'une semaine dominée par les banques centrales",
-      "url": "https://investir.lesechos.fr/marches-indices/les-points-bourse/la-reserve-federale-en-tete-daffiche-dune-semaine-dominee-par-les-banques-centrales-2266280"
+      "title": "La Tribune - Rubio ne s'attend pas à ce qu'un accord soit conclu avec le Canada avant 2027",
+      "url": "https://www.latribune.ca/affaires/2026/12/09/rubio-ne-s-attend-pas-a-ce-qu-un-accord-soit-conclu-avec-le-canada-avant-2027-WION2X2BK5CY3FQFOHHTA2L46I/"
     },
     {
-      "title": "Le Devoir - John Bolton, ex-conseiller de Trump, condamné à six mois de prison - Le Devoir",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTDVuX2VvSGJwZDlFQ3l1V043RVE3NldlQTV5YUJYa1NqYjFWd2g0bmZIV3RkYXRWX25XTkE0Zl83bUhKeXp0MzhpRmFjZUpYZ3cxcGR0THlxV0lnTzh5OFBCSnp6bERQWDJJVGNNenRHLUJ4UWljZWZTUXdqTGNMeFFfTmk4RWhCbHNRc3VzdXBiNE1Sa3ZLY3c0YkJzVENfQS1oYW9Ed0xfUQ?oc=5"
-    },
-    {
-      "title": "Al Jazeera - Democrats secure 260 seats in US House – the most in more than 30 years - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjUzMW9aS1N5ZmtwZ2lJb0pQRWhVTHNsUjVpbEJSaFFNNy1EZTlteUV0cC1WcXhKeHdHUEhzS1NXc3hOaVUxZ2dXaGMxSmJPemxYeEo2MlVJZjVjZ19KcGtQOFhzQnRvcTBWMmVjX2t3VGR1c1pGVTZkT3NSQjJGVU1aSUNFQ1RMOTRzb2prQjBKTm9pZENRT0hfRjZmQWJEdWFkUjB4UmJ2SjBxV3dN0gG0AUFVX3lxTE55UkF0Z0VDSkxJNF9TUmI0SUhYeGpZdklhbGFOMFcwdFdqQWpEbEM2aDZLZ1BtbkljWkU4T2ZpMFRqZ3NOM1RtdVotZllZc2hzbDkxd0NaZnRQMzVkYVdPZXZPb01CLTlOeE5CdkFqYmpERWp2U25tcEd4YTZ4NmVXTjR1cl9EazNvMnFMX1VUVnJhRHVoOWx4QUdHX185blVVS1p3aFdGNHR6TjJQaVVvRmI4ZQ?oc=5"
+      "title": "Le Journal de Montréal - Aucun accord signé d'ici 2027 entre le Canada et les États-Unis, selon Rubio - Le Journal de Montréal",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTJFOGpOWUQ1ODJlSmtJLWhaMHNuaXNkU25mWGxDOGlpWDcwZ0xiMXJyeHZ4NVlaY1Jad1pONnNYY1pjV19fbWJIRHdFd3l0N09obUZiZ3ZmWDR4NWllV2p2ekxLZU10ZjI0UFhnYmhTd3JWamN3amZfRk9oV1lPYU9mYWs4Tk5fcy1GUW9RSVpDb3ZGNHBaWXE2Z3Jpd09raWNCbHRXbVh0QzZOVFpXUjA1VU1TRE9hVXVr?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Canada",
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "états-unis",
-  "date": "2026-12-06",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 9 Dec 2026 20:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnj1vS-jJIBSaFTdUPisLekWUEkckoq6I64_7tfo2pnn8Nk4G5hqPWSJv3-68",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Guerre commerciale | Pas d’accord avec le Canada avant 2027, pense Marco Rubio",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnj1vS-jJIBSaFTdUPisLekWUEkckoq6I64_7tfo2pnn8Nk4G5hqPWSJv3-68"
+      },
+      {
+        "title": "Négociations avec les États-Unis : pas d’accord avec Washington lors du G20 ?",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIsRxAv6jMrE-Lz9B63rcSLnYf6MeF-hJEVRXwYHKsQ7djGd2EmIXNqLfxoAE"
+      },
+      {
+        "title": "Rubio ne s'attend pas à ce qu'un accord soit conclu avec le Canada avant 2027",
+        "source": "La Tribune",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRD8PYUMQFL9im3azeaQwXX5GJZw147ptRcxqAg53Fa3pkFEjRZZkwDtNd_DI"
+      }
+    ]
+  },
+  "date": "2026-12-10",
   "slug": "4b6058f2a6ca9bd3",
-  "created_at": "2026-12-06T19:14:25.323211+05:30"
+  "created_at": "2026-12-10T11:25:56.960645+05:30",
+  "image_retry_after": 1796906145,
+  "image_retry_version": 22
 }

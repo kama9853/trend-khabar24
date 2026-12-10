@@ -1,32 +1,32 @@
 {
-  "title": "US Navy Reports 14 Suicides Among Personnel During Iran Conflict",
-  "description": "The U.S. Navy has disclosed that 14 service members deployed with aircraft carrier strike groups have died by suicide since the start of the conflict with Iran.",
-  "category": "World News",
-  "image_query": "US Navy aircraft carrier, US military personnel, naval operations",
+  "title": "President Trump Rejects Troop Withdrawal Amid Ongoing Iran Conflict",
+  "description": "President Donald Trump has stated that U.S. troops will remain in the Iran conflict, citing the necessity of preventing the country from acquiring nuclear weapons.",
+  "category": "International News",
+  "image_query": "Donald Trump, US military, Iran conflict, nuclear site",
   "keywords": [
-    "US Navy suicides",
-    "Iran war news",
-    "aircraft carrier strike groups",
-    "US military mental health"
+    "Trump Iran strategy",
+    "US troops in Iran",
+    "Iran nuclear weapons",
+    "Iran conflict update"
   ],
   "paragraphs": [
-    "The U.S. Navy has reported that 14 service members deployed with aircraft carrier strike groups have died by suicide since the beginning of the war with Iran. The disclosure comes as military officials and observers continue to monitor the ongoing regional tensions.",
-    "Multiple news outlets, including CNBC and CBS News, have confirmed the figure, noting that these deaths occurred among personnel serving on aircraft carriers during the current conflict. The military has not provided further details regarding the specific circumstances of these incidents."
+    "President Donald Trump has rejected calls to withdraw U.S. military forces from the ongoing conflict in Iran. According to reports from CNBC and The Hill, the President emphasized that the continued presence of American troops is essential to ensure that Iran does not obtain nuclear weapons.",
+    "The administration's strategy remains a subject of internal and political debate. CNN reports that top U.S. commanders have expressed concerns regarding the lack of a clear definition of 'victory' in the region, while The New York Times notes that military leadership had previously pushed for more comprehensive planning. Meanwhile, lawmakers are navigating the implications of the conflict as it relates to broader defense policy legislation."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
-    3
+    4,
+    5
   ],
   "sources": [
     {
-      "title": "CNBC - U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
+      "title": "The Hill - Trump rejects calls to take troops out of Iran conflict - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHk3bVh0U1k4dVNqa2U4X20tTS1WTElVZXgybHJweVRHM2huX3VndFdhMkstVVhrbGdGMkJ6bHR0SEM3aXk2UFNjM0V1d2FDMmx0RVVhLThZYVdXVHkySTU3YS14a1hZbElwSFQwa095NWo1enhOb1F1U21SWWFiclhmY0d5Uk9MbGhFQzVFRXBTQdIBlwFBVV95cUxOZDQzckducmVJTjVUY3VFRWIzbjNQdFpWRWZOS0EtTElqWloyMFA2X1hjMGVsYnJocHVwTUoybFpyakxrNEpyRmlKVkJIZDNKZm80NkttUDJrYlN4eHZNazM5ZFRFVTl3OG5CUzhNUHB1cUxMblJfU1dlWmF6akhNZFktV3c1cERjZnhvZFE5eG9ualNXVU40?oc=5"
     },
     {
-      "title": "CBS News - Navy discloses 14 suicides across carrier strike groups since Iran war began",
-      "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/"
+      "title": "CNBC - U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5"
     }
   ],
   "published": false,
@@ -35,32 +35,32 @@
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "iran news",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Mon, 7 Dec 2026 19:40:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 20:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4",
-    "source": "CNBC",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAtB7ABlvXH7pvLamMtgkhz3LKvyFy0PBoHPcal3n5DsQ0It7S2z6ODY4f5eY",
+    "source": "The New York Times",
     "publish_allowed": false,
     "related": [
       {
-        "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-        "source": "CNBC",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_tkJB7Bzor9E3xMFdbB7v5B2W19jMjQTBd41tXfY8YGiMFWTaNpF_PQ8Qb4"
+        "title": "Top Commander Pushed for More Planning in Secret Message Before War",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAtB7ABlvXH7pvLamMtgkhz3LKvyFy0PBoHPcal3n5DsQ0It7S2z6ODY4f5eY"
       },
       {
-        "title": "Navy reports 14 suicide deaths on board aircraft carriers in 2026",
-        "source": "MS NOW",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX20_dY7Rsl-aAw8gDo4gRT16R3ipcSphF3dFfNdpmm-W_HBI7DSYjy-awhRI"
+        "title": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
+        "source": "CNN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlNzheUgSl75FbIWgdsjkE_7EDqoXmT0gQVX7dAvO9akEgoaGhY6lgbbL3Aw4"
       },
       {
-        "title": "Navy discloses 14 suicides across carrier strike groups since Iran war began",
-        "source": "CBS News",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWObSCDq9zg1WRw58vJw2meFDDXwfaM0q2Fd8EBAcbG9A88O81kRlqCEU4do0"
+        "title": "Trump teases US attack on Iran’s Pickaxe Mountain nuclear site at White House Hanukkah party",
+        "source": "The Times of Israel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmLDkgnO-fp84tO8TaVPOLXyZKFxLnIzR-AH-u1ov6kKcxzcdMQv4S-bAOXCQ"
       }
     ]
   },
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "slug": "a400887402c08431",
-  "created_at": "2026-12-08T13:29:45.700587+05:30"
+  "created_at": "2026-12-10T11:40:23.454169+05:30"
 }

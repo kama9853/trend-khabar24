@@ -1,0 +1,73 @@
+{
+  "title": "Incertidumbre sobre el precio del diésel en España ante el fin de la rebaja fiscal",
+  "description": "El posible fin de la rebaja fiscal al diésel y la gasolina el 31 de diciembre genera preocupación por un posible incremento en los precios en las gasolineras españolas.",
+  "category": "Economía",
+  "image_query": "gas station fuel prices Spain",
+  "keywords": [
+    "precio diésel",
+    "rebaja fiscal carburantes",
+    "precio gasolina España",
+    "impuestos carburantes 2027"
+  ],
+  "paragraphs": [
+    "Los conductores españoles se enfrentan a una posible subida en el coste de los carburantes a partir del 1 de enero de 2027. Según informan medios como Marca y Motor.es, existe una gran incertidumbre sobre el precio del diésel y la gasolina ante la finalización de la rebaja fiscal de 20 céntimos por litro, que caduca el 31 de diciembre.",
+    "Mientras el sector automotriz explora alternativas como el diésel renovable HVO100 para reducir emisiones, la situación fiscal sigue siendo el foco de atención para los consumidores. Aunque Bruselas ha autorizado a los Estados miembros a mantener ayudas al diésel hasta junio de 2027, según reporta Industrias Pesqueras, el impacto real en el bolsillo de los ciudadanos españoles dependerá de las decisiones que tome el Gobierno en las próximas semanas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "MARCA - Cuenta atrás en las gasolineras: gasolina y diésel pueden subir de golpe 20 céntimos por litro el 1 de enero",
+      "url": "https://www.marca.com/coches-y-motos/consejos/2026/12/09/cuenta-atras-gasolineras-gasolina-diesel-subir-golpe-20-centimos-litro-1-enero.html"
+    },
+    {
+      "title": "Motor.es - La rebaja de 20 céntimos caduca el 31 de diciembre con el Gobierno en funciones. ¿Qué sucederá después?",
+      "url": "https://www.motor.es/noticias/rebaja-20-centimos-diesel-gasoliona-caduca-31-diciembre-gobierno-funciones-2026118029.html"
+    },
+    {
+      "title": "Industrias pesqueras - Bruselas autoriza a los Estados a mantener las ayudas al diésel hasta junio de 2027 - Industrias pesqueras",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWxSY1g2SWhpMl9nQmo2UjVhVVdHYnJtVkNvazdLUDZUb3N6WGRRZDZXT1h6WnY2cDNieVI5d1A3OWRWNXI2LXFqbi0zb1dNaUVWRVBYMm11cS12V1FOMXkzaW5jNWhMVTVPRmFmU01Ubk5OWG1SNGkyTkV0VmE3MFNUSEtINm8?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "diésel",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 9 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzLypDywRkIOh34zmtKBBLpq-Cz6_CUvkqPN-hYe3FZSd6ONTrSfoxHAFM1g8",
+    "source": "MARCA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cuenta atrás en las gasolineras: gasolina y diésel pueden subir de golpe 20 céntimos por litro el 1 de enero",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzLypDywRkIOh34zmtKBBLpq-Cz6_CUvkqPN-hYe3FZSd6ONTrSfoxHAFM1g8"
+      },
+      {
+        "title": "Cuánto puede encarecerse llenar el depósito si termina la rebaja fiscal de la gasolina y el diésel",
+        "source": "Demócrata",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRP1XhfnyONgVnoOek-g1OOaQgoelFjUurt0VlYMN_BYvCAjK7h8FZQWWVkRw"
+      },
+      {
+        "title": "La rebaja de 20 céntimos caduca el 31 de diciembre con el Gobierno en funciones. ¿Qué sucederá después?",
+        "source": "Motor.es",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHRIKt4Up79yqSqmp48T1WcJ9SzEdSrGEMwxRUioBgWZqK4zACUq1gQm6LLBo"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "cb0ab982d2f4b2b9",
+  "created_at": "2026-12-10T11:26:49.004641+05:30",
+  "image_retry_after": 1796906108,
+  "image_retry_version": 22
+}

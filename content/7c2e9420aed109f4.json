@@ -68,6 +68,23 @@
   "date": "2026-12-09",
   "slug": "7c2e9420aed109f4",
   "created_at": "2026-12-09T21:16:53.141622+05:30",
-  "image_retry_after": 1796853471,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Tobias_Wagner_58.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Tobias_Wagner_58.jpg",
+    "author": "Xplvl",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Tobias Wagner 58.jpg",
+    "description": "Tobias Wagner",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/7c2e9420aed109f4-78520a7ce3fe.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Handball-Nationalspieler Tobias Wagner wechselt zu Bärnbach/Köflach",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

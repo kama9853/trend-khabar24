@@ -1,0 +1,73 @@
+{
+  "title": "مواجهة الكريكيت بين نيوزيلندا وبنغلاديش: انطلاق سلسلة T20 للسيدات",
+  "description": "تغطية انطلاق سلسلة مباريات الكريكيت T20 للسيدات بين منتخبي نيوزيلندا وبنغلاديش، مع تفاصيل حول البث والمتابعة المباشرة للمواجهة.",
+  "category": "الرياضة",
+  "image_query": "New Zealand vs Bangladesh women cricket match, White Ferns cricket team",
+  "keywords": [
+    "نيوزيلندا ضد بنغلاديش كريكيت",
+    "مباراة الكريكيت للسيدات",
+    "سلسلة T20 نيوزيلندا وبنغلاديش",
+    "فريق وايت فيرنز"
+  ],
+  "paragraphs": [
+    "انطلقت منافسات سلسلة الكريكيت T20 للسيدات بين منتخبي نيوزيلندا وبنغلاديش، حيث بدأت المواجهة الأولى وسط اهتمام بمتابعة أداء الفريقين في هذه السلسلة الدولية.",
+    "وأشارت تقارير إعلامية إلى توفر خيارات البث المباشر للمشجعين في نيوزيلندا ودول أخرى لمتابعة مجريات اللقاء، بينما يستعد المنتخب البنغلاديشي بقيادة ناهيدا أكتر لخوض هذا التحدي الرياضي."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Stuff - Live: White Ferns v Bangladesh - first T20",
+      "url": "https://www.stuff.co.nz/sport/361068194/live-white-ferns-v-bangladesh-first-t20"
+    },
+    {
+      "title": "WomenCricket.com - NZ-W vs BAN-W T20I Series: Broadcast, Live Streaming – When and where to watch in India, New Zealand & other countries",
+      "url": "https://womencricket.com/2026/12/10/nz-w-vs-ban-w-t20i-series-broadcast-live-streaming-when-and-where-to-watch-in-india-new-zealand-other-countries/"
+    },
+    {
+      "title": "Daily Sun - Nahida and Co’s New Zealand test begins today",
+      "url": "https://www.daily-sun.com/sports/914081/nahida-and-co-s-new-zealand-test-begins-today"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "new zealand vs bangladesh",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 9 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_hQK2Fh0t5DRtvY_fnknnu0eor3LFHmOTBKCbgXjbZYnGdKyJ9iW12_5HX5k",
+    "source": "Stuff",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Live: White Ferns v Bangladesh - first T20",
+        "source": "Stuff",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_hQK2Fh0t5DRtvY_fnknnu0eor3LFHmOTBKCbgXjbZYnGdKyJ9iW12_5HX5k"
+      },
+      {
+        "title": "NZ-W vs BAN-W T20I Series: Broadcast, Live Streaming – When and where to watch in India, New Zealand & other countries",
+        "source": "WomenCricket.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZA-3dNNDKaxkhDx5NFswfQ49oQS0jbG2eBSOJj8Bz9fN6QIBaWe1Tt0UrihU"
+      },
+      {
+        "title": "Nahida and Co’s New Zealand test begins today",
+        "source": "Daily Sun",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTHx39LEVdEs6ZRLU4568FSeD0EGUU6wbHGmQJC-RXa9TPlMal2lAMu2XOve4"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "c8763b1a7e1a84fc",
+  "created_at": "2026-12-10T11:30:28.625105+05:30",
+  "image_retry_after": 1796905939,
+  "image_retry_version": 22
+}

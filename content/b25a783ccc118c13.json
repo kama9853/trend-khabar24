@@ -1,0 +1,68 @@
+{
+  "title": "استقرار أسعار الذهب عالمياً وسط ترقب قرارات الاحتياطي الفيدرالي",
+  "description": "تشهد أسعار الذهب حالة من الاستقرار في الأسواق العالمية مع ترقب المستثمرين لقرارات أسعار الفائدة الصادرة عن الاحتياطي الفيدرالي الأمريكي.",
+  "category": "اقتصاد",
+  "image_query": "gold bars and coins, financial market trading, gold price chart",
+  "keywords": [
+    "سعر الذهب اليوم",
+    "توقعات أسعار الذهب",
+    "الاحتياطي الفيدرالي والذهب",
+    "أسعار الذهب العالمية"
+  ],
+  "paragraphs": [
+    "تتداول أسعار الذهب في الأسواق العالمية بمستويات مستقرة، حيث يترقب المستثمرون والمحللون قرارات الاحتياطي الفيدرالي الأمريكي المتعلقة بأسعار الفائدة، وفقاً لما أوردته \"الشرق الأوسط\".",
+    "وفي سياق متصل، أشارت تقارير من \"رويترز\" إلى أن الذهب سجل ارتفاعاً في وقت سابق مدعوماً بتصريحات تميل إلى التيسير النقدي، بينما تباينت التوقعات حول المسار المستقبلي للأسعار في ظل مراقبة بيانات التضخم الأمريكية وتأثيرها على توجهات السياسة النقدية."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ASHARQ AL-AWSAT English - Gold Trades Steady as Investors Await Fed Rate Decision",
+      "url": "https://english.aawsat.com/business/5350746-gold-trades-steady-investors-await-fed-rate-decision"
+    },
+    {
+      "title": "Reuters - Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+      "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gold rate",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 9 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCPj_pZvjFoKS3DKlWKMhAPRWPUGpB-r37Kelh84BRndp2AbG18Oz4k6dktiU",
+    "source": "ASHARQ AL-AWSAT English",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Gold Trades Steady as Investors Await Fed Rate Decision",
+        "source": "ASHARQ AL-AWSAT English",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCPj_pZvjFoKS3DKlWKMhAPRWPUGpB-r37Kelh84BRndp2AbG18Oz4k6dktiU"
+      },
+      {
+        "title": "Gold price tracker, Dec 10: MCX gold and silver prices fall after weak open; what's next after US Fed rate hike?",
+        "source": "Upstox",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF0EC6QpZhFmhpoKd-YA8ZkV9dxTykyz1SJuIAc1uGRHr1MUWB5cq_jYYBYBI"
+      },
+      {
+        "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfvOuEUhA1IGY-GF5MmTrdp96uVC3oaJfAHKJSQ-goqNacVSg_kYcQrddu_4Q"
+      }
+    ]
+  },
+  "date": "2026-12-10",
+  "slug": "b25a783ccc118c13",
+  "created_at": "2026-12-10T11:39:08.031445+05:30",
+  "image_retry_after": 1796905705,
+  "image_retry_version": 22
+}
