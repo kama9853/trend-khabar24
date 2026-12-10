@@ -1,0 +1,84 @@
+{
+  "title": "Julien Aubert et ses positions sur la rupture constitutionnelle",
+  "description": "Le point sur les prises de position politiques de Julien Aubert concernant la rupture constitutionnelle et ses réflexions sur l'avenir de la droite.",
+  "category": "Politique",
+  "image_query": "Julien Aubert French politician",
+  "keywords": [
+    "Julien Aubert",
+    "rupture constitutionnelle",
+    "politique française",
+    "droite française"
+  ],
+  "paragraphs": [
+    "Julien Aubert s'est récemment distingué par ses prises de position sur l'évolution des institutions. Selon La Tribune, il envisage une rupture constitutionnelle allant plus loin que les propositions portées par Marine Le Pen.",
+    "Par ailleurs, dans une tribune publiée par Le Figaro, Julien Aubert a appelé la droite à la vigilance, soulignant la nécessité de se méfier de la figure de Cincinnatus dans le contexte politique actuel."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "La Tribune - Julien Aubert veut pousser la rupture constitutionnelle encore plus loin que Marine Le Pen",
+      "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/77033791289434/julien-aubert-veut-pousser-la-rupture-constitutionnelle-encore-plus-loin-que-marine-le-pen"
+    },
+    {
+      "title": "Le Figaro - Julien Aubert : « La droite doit se méfier de Cincinnatus »",
+      "url": "https://www.lefigaro.fr/vox/politique/julien-aubert-la-droite-doit-se-mefier-de-cincinnatus-20261209"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "julien aubert",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 10 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR7v7lXfZtRa7uSDYxRM4FdbvgA29hoWJrnLSpbU4Ne20XOebUrzOADscwIaI",
+    "source": "La Tribune",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Julien Aubert veut pousser la rupture constitutionnelle encore plus loin que Marine Le Pen",
+        "source": "La Tribune",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR7v7lXfZtRa7uSDYxRM4FdbvgA29hoWJrnLSpbU4Ne20XOebUrzOADscwIaI"
+      },
+      {
+        "title": "Julien Aubert : « La droite doit se méfier de Cincinnatus »",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQszyu4vx7iUkR7GP1qcordrnkGMG6hHoXlQXurxN1Na8AzhejM2e5xhk-Ywwk"
+      },
+      {
+        "title": "Le Grand Entretien du mercredi 9 décembre 2026 : Bruno Retailleau",
+        "source": "TF1+",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7A0V6sZdGArFBCvucT_EXW1QV0K7Tebxc-gRa-A4717ZSOm8_LnIolIZhXck"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "968dd24fab19728e",
+  "created_at": "2026-12-11T03:19:03.749498+05:30",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Julien_Aubert_d%C3%A9put%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Julien_Aubert_d%C3%A9put%C3%A9.jpg",
+    "author": "Julien.Aubert.vaucluse",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Julien Aubert député.jpg",
+    "description": "Portrait de Julien Aubert",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/968dd24fab19728e-1d49ae7dcbc8.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Julien Aubert et ses positions sur la rupture constitutionnelle",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Anja Reschke: Aktuelle Ausgaben von Reschke Fernsehen",
+  "description": "Informationen zu den aktuellen Sendungen von Anja Reschke und ihrem Format Reschke Fernsehen in der ARD.",
+  "category": "Medien",
+  "image_query": "Anja Reschke journalist television studio",
+  "keywords": [
+    "Anja Reschke",
+    "Reschke Fernsehen",
+    "ARD Mediathek",
+    "Das Erste"
+  ],
+  "paragraphs": [
+    "Die Journalistin Anja Reschke moderiert das Format 'Reschke Fernsehen', das regelmäßig im Ersten ausgestrahlt wird. In den Sendungen werden aktuelle politische und gesellschaftliche Themen aufgegriffen.",
+    "In einer der Ausgaben thematisierte das Format unter anderem die Debatte um ein mögliches Verbot der AfD. Die Sendung ist über die ARD Mediathek abrufbar."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ARD Mediathek - Reschke Fernsehen - Wird die AfD jetzt verboten? - hier anschauen",
+      "url": "https://www.ardmediathek.de/video/reschke-fernsehen/wird-die-afd-jetzt-verboten/ndr/Y3JpZDovL25kci5kZS80ZjJlNmFiMS0yYjA4LTQ5YTUtOTE2YS0xMzI1YzE5YjRiZmM"
+    },
+    {
+      "title": "tele.at - Reschke Fernsehen (Infotainment): Donnerstag, 10.12., 23:35, Das Erste - tele.at",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tbjlYS0FOYzVjTHpFTkdNSmhaS2RnTmc3Y3czaXNIOENiMnVDdWljaG5xNjFVejctYlBKOWtScmh5ZkVfN2k1dS0tWEdmWEhIdzg1c0JZUy01aXA2RjZSUEE2TXJCVkVRdnpTbVcxLUxweTND?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "anja reschke",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 10 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvWjxwkg9y-CCiMkSH8UCOQIrV5gvC3kb635lHbqhmg4KgoUeO0wOJjr19bc4",
+    "source": "ARD Mediathek",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Reschke Fernsehen - Wird die AfD jetzt verboten? - hier anschauen",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvWjxwkg9y-CCiMkSH8UCOQIrV5gvC3kb635lHbqhmg4KgoUeO0wOJjr19bc4"
+      },
+      {
+        "title": "\"Auch die AfD muss das Grundgesetz beachten\": Leser debattieren über Siegmund-Wahl",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpmG1xI7p1ve9T96DbWcWEVsE84FXe8K1kVd_RYenWZsMFe26ulyBs6S6jMes"
+      },
+      {
+        "title": "Sachsen-Anhalt: Warum jetzt der richtige Zeitpunkt ist, mit der AfD ins Gespräch zu kommen",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc2DFjA2yhiwJe-DTk0q7hvsxRhV7_jFYON0ZUvUBO1hye0kTiTHfpk73R_zI"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "119fda3e79bafa4f",
+  "created_at": "2026-12-11T03:25:18.277045+05:30",
+  "image_retry_after": 1796962455,
+  "image_retry_version": 22
+}

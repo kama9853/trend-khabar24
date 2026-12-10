@@ -1,0 +1,61 @@
+{
+  "title": "今日の天気：季節外れの大雨と気温の変化に注意",
+  "description": "気象予報士の解説によると、数日おきに雨が降り、季節外れの大雨となる可能性があるため注意が必要です。",
+  "category": "社会",
+  "image_query": "heavy rain, weather forecast, rainy day Japan",
+  "keywords": [
+    "今日の天気",
+    "季節外れの大雨",
+    "天気予報",
+    "気象情報"
+  ],
+  "paragraphs": [
+    "Howl.Linkの報道によると、気象予報士の三宅惇子氏は、数日おきに雨が降る天候が続いており、再び季節外れの大雨となる可能性があると解説しています。",
+    "春先のような天候の変化が予想されるため、今後の気象情報に注意が必要です。"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    4
+  ],
+  "sources": [
+    {
+      "title": "Howl.Link - 【まるで春先の天気】数日おきに雨、再び季節外れの大雨に（解説：気象予報士 三宅惇子） - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DSjVqOHk1RzdRc0RGUDZIUkZuZFJLaGNsY18yVE5FQmtBcGY4MXJqWGR3RlhkU01xTGgw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather today",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 10 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-ha6xlBnM8SAju-v8_pEpfsR158q7XlOPYsnQYgUqsZF5XMMCDssrWsuGPew",
+    "source": "NFL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Vikings vs. Patriots: Three must-know storylines for Thursday's Week 14 prime-time game",
+        "source": "NFL.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-ha6xlBnM8SAju-v8_pEpfsR158q7XlOPYsnQYgUqsZF5XMMCDssrWsuGPew"
+      },
+      {
+        "title": "Patriots-Vikings Week 14 preview: Keys to victory, prediction and more",
+        "source": "NBC Sports Boston",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuzqp3PylJORUjnqjfQMs1JWKnWHoqAfYMTPDeX1fhw-YNzE-RVjdOcRSvrFY"
+      },
+      {
+        "title": "Fanatics Sportsbook Promo Code YAHOO26: Get Up to $1,000 Matched in FanCash for Vikings vs. Patriots",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3_rakI5ldrfWbI3oFvE1S3UkFHuvMs5cug0wPUoST8FUk6crsH4IEVIVcBzY"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "857a26239c4dd6eb",
+  "created_at": "2026-12-11T03:29:24.679927+05:30"
+}

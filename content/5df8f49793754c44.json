@@ -1,0 +1,68 @@
+{
+  "title": "日経平均先物の動向：12月11日早朝は5万9250円で推移",
+  "description": "12月11日早朝の日経225先物は、前日比780円安の5万9250円で推移しています。直近の市場動向と関連情報をまとめました。",
+  "category": "経済",
+  "image_query": "Tokyo Stock Exchange trading floor, Nikkei 225 stock market chart",
+  "keywords": [
+    "日経先物",
+    "日経225先物",
+    "日経平均先物",
+    "株価"
+  ],
+  "paragraphs": [
+    "12月11日早朝の市場において、日経225先物は前日比780円安の5万9250円で推移していることが株探の報道により明らかになりました。また、Yahoo!ファイナンス（フィスコ）によると、大証ナイト取引の終値は通常取引終値比で1730円安の5万8300円となっています。",
+    "直近の市場では、10日に米株先物の軟調さなどが東京市場の重しとなった一方、FOMC通過による安心感から日経平均が一時反発する場面も見られました。今後の市場動向については、引き続き国内外の経済指標や米株市場の動きが注目されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "株探 - 日経225先物：11日2時＝780円安、5万9250円",
+      "url": "https://kabutan.jp/news/marketnews/?&b=n202612110048"
+    },
+    {
+      "title": "Yahoo!ファイナンス - 大証ナイト終値58300円、通常取引終値比1730円安(フィスコ)",
+      "url": "https://finance.yahoo.co.jp/news/detail/5a1960939b971d3043ee02e245be46f7c06863ad"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "日経先物",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 10 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAYXzSxV2AjQHX1qNXrtJWIcgPDTB7bCTuMrg1B5xTiTDun2cB1idergk2Fo0",
+    "source": "株探",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "日経225先物：11日2時＝780円安、5万9250円",
+        "source": "株探",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAYXzSxV2AjQHX1qNXrtJWIcgPDTB7bCTuMrg1B5xTiTDun2cB1idergk2Fo0"
+      },
+      {
+        "title": "大証ナイト終値58300円、通常取引終値比1730円安(フィスコ)",
+        "source": "Yahoo!ファイナンス",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaulpFQdzAJzbT9WhYawteoFs3cNAa43FSZ1E1wDGGU1nNqSdwagdvjFlWufs"
+      },
+      {
+        "title": "日経225先物：11日夜間取引終値＝1730円安、5万8300円",
+        "source": "株探",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwN0nYb75apfebHlxbXb194lHXHJf29X4mqmb0yXGY1mLpqDCjoQAmodu8IQ8"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "5df8f49793754c44",
+  "created_at": "2026-12-11T03:24:16.792518+05:30",
+  "image_retry_after": 1796962598,
+  "image_retry_version": 22
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Börse aktuell: US-Zinsangst belastet internationale Märkte",
+  "description": "Die US-Börsen verzeichnen nach Signalen für weitere Zinserhöhungen durch die Federal Reserve deutliche Kursverluste. Auch der DAX steht unter Druck.",
+  "category": "Finanzen",
+  "image_query": "stock market trading floor, financial chart, wall street",
+  "keywords": [
+    "Börse aktuell",
+    "DAX heute",
+    "US-Zinspolitik",
+    "Aktienmarkt Nachrichten",
+    "Fed Zinserhöhung"
+  ],
+  "paragraphs": [
+    "Die US-Börsen haben nach Signalen der Federal Reserve (Fed) für weitere Zinserhöhungen deutlich an Wert verloren. Wie unter anderem das Handelsblatt und Finanzen.net berichten, führten die Zinsängste zu einer steilen Talfahrt an den Märkten, wobei Indizes wie der Dow Jones, der S&P 500 und der Nasdaq unter Druck gerieten.",
+    "Auch in Deutschland reagierten die Anleger verhalten auf die geldpolitischen Signale aus den USA. Die Sorgen vor einer restriktiven Zinspolitik sowie allgemeine Marktunsicherheiten belasten den DAX, wie aus verschiedenen Marktberichten hervorgeht."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Handelsblatt - Dow, S&P 500, Nasdaq: US-Börsen nach Leitzins-Erhöhung stark im Minus",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-nach-leitzins-erhoehung-stark-im-minus/100276733.html"
+    },
+    {
+      "title": "Finanzen.net - Aktien New York Schluss: Zinsangst schickt US-Börsen auf steile Talfahrt",
+      "url": "https://www.finanzen.net/nachricht/aktien/aktien-new-york-schluss-zinsangst-schickt-us-boersen-auf-steile-talfahrt-16112867"
+    },
+    {
+      "title": "Investing.com - Börse heute: DAX – Fed signalisiert weitere Zinserhöhungen - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONTdvUDg0TzY5MFlBMC1Ma1ZRUE5ZbWRSTExib1dod29QOEZ3OVZTNnlJZ1RKT2lyd251UHN6YU42WlY5OVN3TzQ1Nmx2TzY1U3oxb2JjbGdabS1jZ1JZZ2l4R2U0Y2NoWVVyYkp2SklrNHoxQzNCdnI2NG5SbUs5elV2QnVtU085dUk4VlFWWF9wMUFrZmRacFNoOUx4NFhZcV96ODRiWUwxWkozdTZ4SEpB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "börse aktuell",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 10 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR97SK-ev50CkkThlMUR7ZVJ3740TD7ThH-kvsvlF8z0beLvnOP7RRwxSmjDJ8",
+    "source": "Handelsblatt",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dow, S&P 500, Nasdaq: US-Börsen nach Leitzins-Erhöhung stark im Minus",
+        "source": "Handelsblatt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR97SK-ev50CkkThlMUR7ZVJ3740TD7ThH-kvsvlF8z0beLvnOP7RRwxSmjDJ8"
+      },
+      {
+        "title": "Aktien New York Schluss: Zinsangst schickt US-Börsen auf steile Talfahrt",
+        "source": "Finanzen.net",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgVT9uwqlHTvPOaXWbx_y5a1T4Y95SGkkJXnCyzxzp9efnpmCVICVjsAYvKc8"
+      },
+      {
+        "title": "Was jetzt auf Tech-Aktien zukommt",
+        "source": "wallstreetONLINE",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmZ1BkELFR2x_r5CHd10dQPh2YyQqNCqTqCato_VSsotYR6P_DwKDMCY1Hcyg"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "f5727c1d1f2b9a21",
+  "created_at": "2026-12-11T03:26:54.154760+05:30",
+  "image_retry_after": 1796962221,
+  "image_retry_version": 22
+}

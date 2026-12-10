@@ -1,0 +1,68 @@
+{
+  "title": "Lottery winner claims £12m prize after ticket was binned",
+  "description": "A mother-of-two has successfully claimed a £12 million lottery jackpot six months after the winning ticket was mistakenly thrown in the bin.",
+  "category": "News",
+  "image_query": "lottery ticket, winning lottery ticket, UK National Lottery",
+  "keywords": [
+    "£12m lottery winner",
+    "binned lottery ticket",
+    "National Lottery winner",
+    "Kath Main lottery"
+  ],
+  "paragraphs": [
+    "A mother-of-two has secured a £12 million lottery prize following a six-month investigation into her claim. The winner, identified by reports as Kath Main, had initially discarded the winning ticket, believing it to be worthless.",
+    "According to the BBC and ITV News, the ticket was recovered after a period of uncertainty. The prize was officially awarded following a verification process that lasted half a year, confirming the validity of the ticket despite its time spent in the bin."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - £12m lottery winner's anger then joy after throwing ticket in bin",
+      "url": "https://www.bbc.co.uk/news/articles/c6205yxw8n45o"
+    },
+    {
+      "title": "ITVX - Mother-of-two celebrates £12m win six months after Lotto ticket binned | ITV News Wales",
+      "url": "https://www.itv.com/news/wales/2026-12-05/mother-of-two-celebrates-12m-win-six-months-after-lotto-ticket-binned"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "winner claims binned lottery ticket",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 10 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF8xUITQHkh6agfrzE_DBEU10gTP5G7Dc6dfulHQJzM2BmoeoMYdGxZqxRh2s",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "£12m lottery winner's anger then joy after throwing ticket in bin",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF8xUITQHkh6agfrzE_DBEU10gTP5G7Dc6dfulHQJzM2BmoeoMYdGxZqxRh2s"
+      },
+      {
+        "title": "Mother-of-two celebrates £12m win six months after Lotto ticket binned | ITV News Wales",
+        "source": "ITVX",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9HCwpUTMnIitcsSrB7wqwz84H-e_6PiJfJThiG7qa9FzA7bKpbZnfzJ8Was8"
+      },
+      {
+        "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSenLOrwYcqfuUs0tVeZfBiBxszTzJBb9O6YDmPh1wVpwV_2LfQlb7DP-mtctc"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "08bc57cf02ccb573",
+  "created_at": "2026-12-11T03:28:13.479270+05:30",
+  "image_retry_after": 1796962026,
+  "image_retry_version": 22
+}

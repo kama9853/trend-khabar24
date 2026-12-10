@@ -1,0 +1,87 @@
+{
+  "title": "Warnung vor Sturmböen und Unwetter in Deutschland",
+  "description": "Der Deutsche Wetterdienst warnt vor Sturmböen, Dauerregen und Glatteis. In Teilen Bayerns und Baden-Württembergs drohen zudem starke Schneefälle.",
+  "category": "Wetter",
+  "image_query": "stormy weather Germany, snow covered landscape, winter storm warning",
+  "keywords": [
+    "Warnung vor Sturmböen",
+    "Unwetterwarnung Deutschland",
+    "Wetter Bayern Schnee",
+    "DWD Wetterwarnung",
+    "Glatteisgefahr Deutschland"
+  ],
+  "paragraphs": [
+    "Der Deutsche Wetterdienst (DWD) hat für weite Teile Deutschlands vor einer gefährlichen Wetterlage gewarnt. Neben Sturmböen, die laut Berichten der Augsburger Allgemeinen Geschwindigkeiten von bis zu 95 km/h erreichen können, sorgen Dauerregen und Glatteis für erhebliche Beeinträchtigungen.",
+    "Besonders in Bayern und Baden-Württemberg ist die Lage angespannt. Während in den Alpen mit teils massiven Neuschneemengen gerechnet wird, warnt der DWD in anderen Regionen vor Glatteisbildung und rät dazu, unnötige Fahrten zu vermeiden. Die Wetterlage bleibt laut den vorliegenden Berichten turbulent."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "BR - Wetter in Bayern: Dauerregen, Neuschnee in den Alpen, Windböen",
+      "url": "https://www.br.de/nachrichten/bayern/wetter-in-bayern-dauerregen-neuschnee-in-den-alpen-windboeen,VdO9cPH"
+    },
+    {
+      "title": "https://www.diebayern.de/ - Bayern steht ein turbulenter Wettertag mit Sturm und Neuschnee bevor",
+      "url": "https://www.diebayern.de/wetter/bayern-sturm-und-teils-bis-zu-einem-meter-neuschnee-in-den-alpen-3210567"
+    },
+    {
+      "title": "T-Online - Glatteis-Alarm in Deutschland: DWD nennt Gefahrengebiete – \"Fahrten vermeiden\" - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV21vdFRPNmhQa3IwcEJiSlhaODhyUy1WeXNGYkM3WjdzZE9na0RFS2UyR09JR3ZaYV84WDN4dWZWZzRIMWUzSTZGQzJzY3JUQTdiTWNjRGttRFRGMFM2ZjNPcjNrRndxTVFsclE4WFZzNm5manV3UTJFdmxDSjBDa2o1UVFFVHBQa016QXlQS3FMT0w0X0pVVU5fRDNlTzRUQ0dwTk9HbzdZRkVUVmJXRkVPWVdjODQ4WThoV2pMYlFZX1dMRnNIdi1ETUtyaXBSRU55Tw?oc=5"
+    },
+    {
+      "title": "Augsburger Allgemeine - Wind- und Sturmböen bis 95 km/h: In diesen Regionen wird es in Bayern besonders stürmisch - Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1plSVJ4XzkyTGMxSlFLS0VhQmYyQ2dLZHVqT3R2QW9vUVhKVDl5LVVyR1Y4c2pLdUJtelMtZk9DOWEzY05pSVVJYk5qX2FrMXVQaGEzQUxLdmlUeGlnV2FCSDV0VTNxYlpwOExySng4VV9WQjV2N0N1V1FpU1BRakRfSkN6M05YUjNXdmFSLW40LU1rZko2aWZIc2pFNzZfWVM1UEpKTFFIX01YTjhSZDB3cW9nTV9BbEhPcU10RjdPOWlXT1E?oc=5"
+    },
+    {
+      "title": "ka-news - Sturmböen und Dauerregen: DWD verschärft Wetterwarnung für große Teile von BW - ka-news",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZmExTFlDakJrTnZGTEM1NkxDR0t3MXlwdi1OUm96WWJrWHBSNzZ6RDRLNG94dWJ6OEJkOXg2ZS1XaE9oUUM4RXlOTGUwUGI3UV8xODdOYWRnLU5UTjZNYnRHWE1Ha0x4Q0lxdXJTQ0FVdWItbUZKeGZEMWZEYmkza2pNUmRPQW5QUndvSXQtRG1fMU03ZEo2SGZ5VUx5ZVdWZVhnOVcyWXNlVzhMbVpyR1dGanFXd2NVYUs2YnZaQndxMVJYNDZiSnF5X2Y4Ungzbk9QUHd4R0xKcUxzcUNN?oc=5"
+    },
+    {
+      "title": "Merkur - Glättewarnung im gesamten Freistaat – wo nun starker Schneefall droht - Merkur",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMGtxUE11UjBGSVdPU2FEdDBDek13M1lmYUdpWVBnWUNxdHlQdWxNeHhQX0RtZkpXLWs5dFZILVhDdFpzUUVPV0pXbzdsamdDN3pUMk4xWnVTeGQ2VnV4ekZjUi1Wb19WVTVhdFlXLXMyV2hadnQ0SUhudFowRUlpTTZYTmZEbWJ0QVNJR2ZtREVnTktteGdzTzFyNHFVOXI5UUkwUGpNenlwT25mYVlB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "warnung vor sturmböen",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 10 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStT0VfD2GvXPOBtgz_bYu3TNZcioiHIBA3I9JIQKkeokPTaDZZXb1XByHdP2A",
+    "source": "BR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wetter in Bayern: Dauerregen, Neuschnee in den Alpen, Windböen",
+        "source": "BR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStT0VfD2GvXPOBtgz_bYu3TNZcioiHIBA3I9JIQKkeokPTaDZZXb1XByHdP2A"
+      },
+      {
+        "title": "Bayern steht ein turbulenter Wettertag mit Sturm und Neuschnee bevor",
+        "source": "https://www.diebayern.de/",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvH0z32xAtZRsTKfxKJT2pkBXLOwCEO19o9AdmYmUClTNDm96ICWsnnZg8Zbg"
+      },
+      {
+        "title": "Nach dem Eisregen erreicht Nürnberg der nächste Wetterwechsel",
+        "source": "t-online – Nürnberg",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o-UeQwaIrQDhVTntjpxqNKHaeQ5OrI-CACZsdpe2yiTg9234_EMHDUUz2Kg"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "5e88602de8f51b46",
+  "created_at": "2026-12-11T03:18:52.649265+05:30"
+}

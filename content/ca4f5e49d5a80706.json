@@ -1,0 +1,78 @@
+{
+  "title": "استعدادات بنفيكا لمواجهة أوفي كريت في الدوري الأوروبي",
+  "description": "تغطية لمباراة بنفيكا ضد أوفي كريت في الدوري الأوروبي، مع استعراض الغيابات في صفوف الفريق البرتغالي وتوقعات اللقاء.",
+  "category": "الرياضة",
+  "image_query": "Benfica football match stadium",
+  "keywords": [
+    "بنفيكا ضد أوفي كريت",
+    "الدوري الأوروبي",
+    "مباراة بنفيكا اليوم",
+    "تشكيلة بنفيكا"
+  ],
+  "paragraphs": [
+    "يستعد نادي بنفيكا لخوض مواجهة مرتقبة أمام فريق أوفي كريت ضمن منافسات الدوري الأوروبي. وتأتي هذه المباراة في ظل اهتمام واسع حول التشكيلة التي سيعتمد عليها الفريق، خاصة في ظل التقارير التي أشارت إلى غياب عدد من اللاعبين عن صفوف بنفيكا، بمن فيهم لينجليه وباريرو ودوران.",
+    "وتشير التوقعات إلى أن اللقاء يمثل نقطة محورية في سباق الصدارة، حيث يسعى الفريق البرتغالي لتحقيق نتيجة إيجابية. وقد سلطت تقارير إعلامية الضوء على الجوانب التكتيكية واختيارات المدرب ماركو سيلفا لهذه المواجهة الحاسمة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "BBC - Benfica vs OFI Crete: UEFA Europa League stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/crp3e2pw1z8et"
+    },
+    {
+      "title": "Tu Futbolero - Benfica without Lenglet, Barreiro and Durán for OFI clash",
+      "url": "https://www.tufutbolero.com/en/news/benfica-without-lenglet-barreiro-and-duran-for-ofi-clash-92f1da"
+    },
+    {
+      "title": "懂球帝 - بنفيكا ضد أوفي كريت الموعد والقناة الناقلة والمستوى والمواجهات والإصابات | الدوري الأوروبي | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XTGctWWQ1WllTa0xJMVJLbUMtUjl1OFY5RkhFeVpsWDB6YlJXQndpSVF3Ym5GZjNqcUF5TzV0RW5iSy1PUkRjN2JWcTRrUVRBR2J0T213NA?oc=5"
+    },
+    {
+      "title": "YSscores - تشكيلة مباراة بنفيكا وأوفي كريت | الدوري الأوروبي · 10 ديسمبر 2026 - YSscores",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqbWgzMGZrQmNNbUJPUkh2M3FSeU9LdU81WmthUWdEUmg0TThaR3JyQndORy1yZzl6ckw5SkVsT2VyZGFWOGt1aFRpa1NKRG9zT3NLU01kR3VITlhFQ09IY0xRWjctNHozSVFMQjg5WkdnWVJJ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "benfica vs ofi",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 10 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Benfica vs OFI Crete: UEFA Europa League stats & head-to-head",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+      },
+      {
+        "title": "Marco Silva Explains Benfica Selection and Tactical Balance",
+        "source": "Limapagi",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1MBBLQcg4rBO-IYeYvgWLOoCtwunIDkWeA2Gsul-wWKUVCoqNhzYVC7JcCDI"
+      },
+      {
+        "title": "Benfica without Lenglet, Barreiro and Durán for OFI clash",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsXNckRcRfZzJI3UdrchNbOGg1Lrdpz5gElUVvdNJgFv2GYIAS5XICZ0Vi0CQ"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "ca4f5e49d5a80706",
+  "created_at": "2026-12-11T03:25:44.622597+05:30",
+  "image_retry_after": 1796962369,
+  "image_retry_version": 22
+}
