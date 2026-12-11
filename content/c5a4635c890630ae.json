@@ -1,0 +1,113 @@
+{
+  "title": "US Stock Market Today: Stocks Fall Amid AI and Inflation Concerns",
+  "description": "Multiple sources report a decline in the US stock market due to concerns over AI spending and inflation data.",
+  "category": "Business",
+  "image_query": "US stock market graph",
+  "keywords": [
+    "stock market today",
+    "US stock market",
+    "AI concerns",
+    "inflation data"
+  ],
+  "paragraphs": [
+    "According to reports from Yahoo Finance, NPR, and Bloomberg, the US stock market has experienced a decline due to concerns over AI spending and inflation data.",
+    "Sources such as CNBC, Reuters, and NBC News also mention that investors are shifting away from AI-related stocks, contributing to the market's downturn."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance - How the Fed just crushed the stock market",
+      "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html"
+    },
+    {
+      "title": "NPR - Stocks tumble as investors shift away from AI",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai"
+    },
+    {
+      "title": "CNBC - Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
+    },
+    {
+      "title": "Bloomberg.com - Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5"
+    },
+    {
+      "title": "Investor's Business Daily - Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONV8tXy0yZEc1RDdzZFJiSURHcEVKQ2VGWTRFVzdSWHZ0TERtX1IwN2g2NXpNZktvbS1TdEdZTTZwbjNwTWswUUtfQWVMMXRweXlkOU1Hck90Tk5tZ25NUUtKSkpjNFE5SUgxYUxGU0twZUdvYzdKRGtTZmZMMVBtOHowSjVSaXFTOWdRTHFkQXFhY1FEeUZUbVJmdzlmaUhwQlRsd2R2a1JaS201?oc=5"
+    },
+    {
+      "title": "Reuters - Stocks slide on AI financing worries, boosting US bonds - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5"
+    },
+    {
+      "title": "The Motley Fool - Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUEN0eTRPSWFTQnBka2dFN082ZDdjcUxyd3hHbnUwU0dxMFFYT3FYRTdRcEZWdVdnM0s4SlUxRzJveXFaZTB3UnlqQzNBRTEwWjlscXZNaU1oTFdDd0JLUjRzQXJTY2ZUeWw5NmhPeXhIM0ljSEtFaEFyTTBYMmdoYmFXNXl3YWk4VF9FeVBDanV2Q1BncGpmb0J1LWFSZHlFN25RWGxvOEhMUzNGUmEyVkhiVnJmLW1uZjBQVlpvczhqNGRQSWR4dC1TNzdpMG84M1VBOXNSSFoxYjZ6NkNzTkN0OWtodFlpM0VnVw?oc=5"
+    },
+    {
+      "title": "Benzinga - Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflati - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHMxa09neGs3LXdMcGhONEE0amhRd3VFNnVfWGpBOGE3a3lHQkhIcXhpdkFVZUNiM09sNE9qR2JNVWZsS3JSYVVvNmZBeGpTajNrY2EtcnJCdV80UHZiVGY1dC05SkJteTNfajZHNXdJWnZFcUwzN1RKZmZsY21CM1Jya3ZQSzB5VEdNVmwydEJHdVVza3NjeFZLS3JmQXNFWDlybUZGWUMtVEV0MkJ1clh4a0dfdXQybjhrblV4R1pyT09TOEJZOHZrUzBlN2xtUWdRR3NSbnVSOW1UeHBES3pnNElWRkk2SWlDZXlRLWRXMERZeGhIc3hQeWR1YnJCaENNM09reGhqRk01MXkwR01QOGNzdw?oc=5"
+    },
+    {
+      "title": "Nasdaq - Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1BEc09UNjVnYXBJRURnME9sS3ZpeVhBUXhRS04xRFpLUzE5QzFhQy1KRmtvNDVzWTR0d3o1SFl1UXlkbFhDaW5YaHM0NG1ycVNlZWozOVJkVHc1WjFRb2YtUUs2RXVhb2hHN2NpdmYxMDRqVEo2cEd0WHVIYV90S05sd3ZEa0w1WGh4VzlKd1JuRW90amxuRVptbllxYTVjYXZ5dnRsQ29MV04wbm8zbTdYVnhYcFowTWZV?oc=5"
+    },
+    {
+      "title": "The Hill - Trump blames Fed’s ‘INSANE’ rates policy for stock market slide - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5"
+    },
+    {
+      "title": "Kotak Neo - US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5"
+    },
+    {
+      "title": "NBC News - Stock market tanks over A.I. buildout concerns - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmRqM05GZG5tNi1lVzZORHJNUlhlQ0NKS09LTTdMNk1tWXhfSHZIUW1oNk1kS3R2Z1FQVVJFcVZXOGdEU2dqZEViUFItVHYzSFpjRmsyOWh0b3V6VEdnclpMUVpSSnF4R1VwM0lPakJBd0xlUzJ3azdMbUZKcktFWkI2cjBpODJpdHdwektCcGFyZVZPV1lPbWhMVHNqZWFFd2lZ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stock market today",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Fri, 11 Dec 2026 02:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk",
+    "source": "Yahoo Finance",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "How the Fed just crushed the stock market",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk"
+      },
+      {
+        "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JNGWjNekpwCqlGmBGy1uH_z6IX5jNMsZGXQvtTKTEHQnSDeqWyEmu39vNrY"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "c5a4635c890630ae",
+  "created_at": "2026-12-11T16:41:42.644635+05:30",
+  "image_retry_after": 1797009525,
+  "image_retry_version": 22
+}

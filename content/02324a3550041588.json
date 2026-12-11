@@ -1,0 +1,103 @@
+{
+  "title": "Edmonton Weather Forecast: Winter Storm Expected to Hit Alberta",
+  "description": "A winter storm is forecasted to hit Edmonton and other parts of Alberta, bringing snow and high winds. Multiple sources confirm the storm's expected impact on the region.",
+  "category": "Weather",
+  "image_query": "Edmonton winter storm snow",
+  "keywords": [
+    "Edmonton weather forecast",
+    "Alberta winter storm",
+    "snow in Edmonton",
+    "high winds in Alberta"
+  ],
+  "paragraphs": [
+    "According to Global News and CBC, a winter storm is expected to sweep across Alberta, including Edmonton, bringing snow and high winds. The Weather Network also reports strong winds and whiteout conditions impacting travel on the Prairies.",
+    "CityNews Edmonton and CTV News state that a special weather statement has been issued for the Edmonton area ahead of the Friday snow storm. Daily Hive notes that the Edmonton forecast has been mild, but a big weather change is lurking."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Global News - Batten down the hatches: windy winter storm to sweep across Alberta",
+      "url": "https://globalnews.ca/news/12187540/alberta-winter-storm-warning/"
+    },
+    {
+      "title": "CBC - Snow, high winds forecast for parts of Alberta, including Edmonton and Calgary",
+      "url": "https://www.cbc.ca/news/canada/edmonton/alberta-snowstorm-edmonton-calgary-friday-9.7456005"
+    },
+    {
+      "title": "The Weather Network - Strong winds, whiteout conditions impact travel on the Prairies into Friday",
+      "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/strong-winds-whiteout-conditions-impact-travel-on-the-prairies-into-friday"
+    },
+    {
+      "title": "CityNews Edmonton - Special weather statement issued for Edmonton area ahead of Friday snow storm - CityNews Edmonton",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGhZN3FJUm1iOGw3Yy1jdG1hWDIwdFVTTlVrdTNwYjhaRHg5Vll2TUVaT0RueVc2d0JfNG1KR180V1RERk0zVDhvS1h3bXJYS0dPYXF2U29VOGZwOGlaX3gyWkdET1J6U3lJTVF4MVpHNnZVS2tzMFIwX3VLVi04cUEwZVM1blF4dmJFUHE4dDZxTnlQdG1hR3NJb1ZJWlJ2YVY4MWdtM3dVbzZlSl9oREV6SlVxdElScnc?oc=5"
+    },
+    {
+      "title": "Nacionale - How bad is Friday's Alberta storm? Edmonton and Calgary weather statements, wind warnings and snow totals - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1Q3VjVNM0hPb2FKb296UjIxNnpjd0hVTHczZ2RSdmNLaUF2RjlCRnBEOHl5X0FEWllNWHVQb1pfaFVMRmoyYkE1RTVzb05UU0tGVTI1eVlnTFRZM3IySTNpczlGMklicXBWcklORDFBcmlId0d4d3ZPVFVxQ3RmVWpSR1BpU2xsazdXdEdtOTZwZ1ZWNmlnZzRLeFZMeGozUkFYYXBNaWswSWFnWVpqczR6Mm1pNXdBcWc?oc=5"
+    },
+    {
+      "title": "CTV News - Snow, high winds blowing in Friday during winter storm: Environment Canada - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGxrTDdMTGNNbkxrd1RscDlVMl9VemtPdzlsOGxhcm1vYkVsX1ZmeWl6QVdnS2xFdXNqTFJ0NVIzd3IwT2FuTzRSTE9FbzN6cHVWb28td3BoSHBBOWExU1FwWXprQjBrTW5RckJpQWhkakxjQld4MDRUQlNlR1lZS0REbEhReHQxMDNFb0NPTk9PTU5tVUdPeWRsckVKVW9maDhKa3dqM3VIc0ZURFR1TUZ4cw?oc=5"
+    },
+    {
+      "title": "Daily Hive - Edmonton forecast has been mild but a big weather change is lurking - Daily Hive",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2WGFCcHN2MEp5ZG9UdnRlSS0xY0l3ci10RDlRNXJzMTZhRUNRaklPVl9xU0JDNHVhdGdIWkxuS2ppdUxjZC1nSDRvUXA1eEotV3M2N1l5aWJsSHFHQkFvb2hnX0owMEt1U29TNkE5eFYzSm8ySXp3Tm1QaUEwdw?oc=5"
+    },
+    {
+      "title": "Yahoo News Canada - Snow, high winds forecast for parts of Alberta, including Edmonton and Calgary - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAycUp1VlktczdvMV8wOHdLay1mbURYbFM3ZmlpUG1iNGM1R2VQUi1keFAyRmFZTDIwdXF1VkVIUVRzdGVsVzdxOF9VRjJab1pnampneEZuSS1RdkFHSkdHeTBEQ0szWms4eXo5RXFOaDFNOG5lYmxXcU9xMA?oc=5"
+    },
+    {
+      "title": "Edmonton Journal - ‘A shot of winter’: Potent storm expected to hit across Alberta Friday - Edmonton Journal",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQkdFUFZJdjdjX2hKQU5UaU5rdjk1UkJNcmV5Mi02am5FMFZONVFENnVyVWE5VVdFM2E3UlpyS3VxOXJiRU9VR09vR2JILTJ2Q3VNa3pJMHZPWXZMd0FzSENJWmJFVy1HaFAybHd2aWg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "edmonton weather forecast",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 11 Dec 2026 02:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFHPCvSd0ZYrZNJSrvV-s2LMYq8REaHO3tybbfI5jZnFV8SLnT97ppLV8nml0",
+    "source": "Global News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Batten down the hatches: windy winter storm to sweep across Alberta",
+        "source": "Global News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFHPCvSd0ZYrZNJSrvV-s2LMYq8REaHO3tybbfI5jZnFV8SLnT97ppLV8nml0"
+      },
+      {
+        "title": "Snow, high winds forecast for parts of Alberta, including Edmonton and Calgary",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKNSFBZv9wHXDO-N_YogLOtL0E-tHgBgUhFnw2FN0DGYiqJvYcP_8U4dmX9fs"
+      },
+      {
+        "title": "Strong winds, whiteout conditions impact travel on the Prairies into Friday",
+        "source": "The Weather Network",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ibYjwVmZfaYBZTR8ZtMS7ESTN109erfcJld5ZWh1-VXQD9jTeYWlJ7juc14"
+      }
+    ]
+  },
+  "date": "2026-12-11",
+  "slug": "02324a3550041588",
+  "created_at": "2026-12-11T16:42:06.982518+05:30",
+  "image_retry_after": 1797009390,
+  "image_retry_version": 22
+}
