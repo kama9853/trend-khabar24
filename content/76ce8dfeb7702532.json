@@ -1,0 +1,68 @@
+{
+  "title": "Dmitry Bivol conserve ses titres mondiaux face à Callum Smith",
+  "description": "Le boxeur Dmitry Bivol a remporté son combat contre Callum Smith, conservant ainsi ses ceintures de champion du monde AMB, OMB et FIB.",
+  "category": "Sports",
+  "image_query": "Dmitry Bivol vs Callum Smith boxing match",
+  "keywords": [
+    "Dmitry Bivol",
+    "Callum Smith",
+    "résultat combat Bivol Smith",
+    "championnat du monde boxe"
+  ],
+  "paragraphs": [
+    "Le boxeur Dmitry Bivol a confirmé sa suprématie sur le ring en s'imposant face à Callum Smith. Cette victoire permet au champion de conserver ses titres mondiaux dans les catégories AMB, OMB et FIB, selon les informations rapportées par MARCA.",
+    "L'affrontement, qui a suscité une attention internationale, a également mis en lumière les dynamiques complexes entre les différentes instances dirigeantes du monde de la boxe, comme l'a souligné Sports Illustrated."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Sports Illustrated - Bivol vs. Smith: Rusia recupera las grandes peleas de boxeo y exhibe las diferencias entre los organismos mundiales",
+      "url": "https://www.si.com/mx/box/bivol-vs-smith-rusia-recupera-grandes-peleas-boxeo-exhibe-diferencias-entre-organismos-mundiales"
+    },
+    {
+      "title": "MARCA - Dmitry Bivol vence a Callum Smith y mantiene sus campeonatos AMB, OMB y FIB",
+      "url": "https://www.marca.com/mx/boxeo/2026/12/12/dmitry-bivol-vende-callum-smith-mantiene-campeonatos-amb-omb-fib.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bivol vs smith",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 12 Dec 2026 11:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALc7bm-AU7FVfvT55YgQ2zNPj1au7pe5TxFIej8cHT1Of0AuOwPM0BzmOTsc",
+    "source": "Sports Illustrated",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bivol vs. Smith: Rusia recupera las grandes peleas de boxeo y exhibe las diferencias entre los organismos mundiales",
+        "source": "Sports Illustrated",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALc7bm-AU7FVfvT55YgQ2zNPj1au7pe5TxFIej8cHT1Of0AuOwPM0BzmOTsc"
+      },
+      {
+        "title": "Dmitry Bivol vence a Callum Smith y mantiene sus campeonatos AMB, OMB y FIB",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLbYzt3lyt0PpIdL8Gly4XgIGYhfd-RNdrxS0QrUYWi7hYTeMGBoUaE-JQYt4"
+      },
+      {
+        "title": "Peleas de box hoy sábado 12 de diciembre: horarios y dónde ver la cartelera completa",
+        "source": "El Informador",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwN8WbGp1EmFtiKjP75bloG4oJZDNwbAdUrdEd74VYY8j0bGYWNnzkKZguhww"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "76ce8dfeb7702532",
+  "created_at": "2026-12-13T01:20:17.225777+05:30",
+  "image_retry_after": 1797126807,
+  "image_retry_version": 22
+}

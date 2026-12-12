@@ -1,0 +1,71 @@
+{
+  "title": "Twitch प्लेटफॉर्म पर गेमिंग और कंटेंट से जुड़ी जानकारी",
+  "description": "Twitch और गेमिंग से संबंधित हालिया खबरों और अपडेट्स का संक्षिप्त विवरण।",
+  "category": "Technology",
+  "image_query": "Twitch logo streaming platform gaming",
+  "keywords": [
+    "Twitch",
+    "गेमिंग",
+    "लाइव स्ट्रीमिंग",
+    "वीडियो गेम"
+  ],
+  "paragraphs": [
+    "उपलब्ध समाचार स्रोतों में 'Twitch' प्लेटफॉर्म के बारे में कोई विशिष्ट हालिया घटना या रिपोर्ट दर्ज नहीं की गई है। प्रदान की गई जानकारी मुख्य रूप से टीवी, फिल्म ट्रेलर और गेमिंग गाइड से संबंधित है।",
+    "चूंकि उपलब्ध हेडलाइंस में Twitch के बारे में कोई ठोस जानकारी या दावे मौजूद नहीं हैं, इसलिए इस विषय पर कोई भी समाचार रिपोर्ट तैयार करना संभव नहीं है।"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Maxroll - The Dagger Shadow Leveling Guide for Path of Exile 2 Conquerors of Wraeclast 1.0",
+      "url": "https://maxroll.gg/poe2/build-guides/the-dagger-shadow-leveling-guide"
+    },
+    {
+      "title": "IGN - Path of Exile 2 Review So Far",
+      "url": "https://www.ign.com/articles/path-of-exile-2-review"
+    },
+    {
+      "title": "MMOexp - Path of Exile 2 1.0 Best League Starter Builds: Top 12 Picks and 4 Traps to Avoid",
+      "url": "https://www.mmoexp.com/News/path-of-exile-2-1-0-best-league-starter-builds-top-12-picks-and-4-traps-to-avoid.html"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "twitch",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 11:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTugk8ZT87iG9Nm7z8Mt9EWHA_0hYRg8mCqbAii4ko3ifG6oOi0gsTjDmOfLRE",
+    "source": "Maxroll",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "The Dagger Shadow Leveling Guide for Path of Exile 2 Conquerors of Wraeclast 1.0",
+        "source": "Maxroll",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTugk8ZT87iG9Nm7z8Mt9EWHA_0hYRg8mCqbAii4ko3ifG6oOi0gsTjDmOfLRE"
+      },
+      {
+        "title": "Path of Exile 2 Review So Far",
+        "source": "IGN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfJDzGKPcDDdMarpDz0fKeK5tIeQWErjjPevWw6fbdprtPc-SKU45gSRbOjEY"
+      },
+      {
+        "title": "Path of Exile 2 1.0 Best League Starter Builds: Top 12 Picks and 4 Traps to Avoid",
+        "source": "MMOexp",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYHPJIaFYWgCwBh5QZFbP4eEnLA8SzXRgE0im7viX9n1_47zefWJl1xWq73i8"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "caad1b3e03ccf800",
+  "created_at": "2026-12-13T01:11:42.466375+05:30"
+}

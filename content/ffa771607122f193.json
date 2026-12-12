@@ -58,6 +58,23 @@
   "date": "2026-12-09",
   "slug": "ffa771607122f193",
   "created_at": "2026-12-09T08:21:12.841266+05:30",
-  "image_retry_after": 1796854291,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=185703384",
+    "author": "Daiei Onoguchi",
+    "license": "BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Victor Wembanyama San Antonio Spurs 2025 NBA Cup (cropped)",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/ffa771607122f193-e08e68d19350.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: NBAカップ準決勝：グリズリーズ対スパーズの対戦に向け両チームが意気込み",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

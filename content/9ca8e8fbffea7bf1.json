@@ -83,5 +83,7 @@
     "image_version": 18,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797128687,
+  "image_retry_version": 22
 }

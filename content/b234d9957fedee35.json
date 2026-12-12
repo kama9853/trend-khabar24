@@ -1,0 +1,75 @@
+{
+  "title": "ইলিমান এনদিয়ায়ে সম্পর্কিত তথ্যের সত্যতা যাচাই",
+  "description": "ইলিমান এনদিয়ায়ে সম্পর্কিত সাম্প্রতিক খবরের সত্যতা এবং তথ্যের উৎস যাচাই করা হয়েছে।",
+  "category": "Sports",
+  "image_query": "Iliman Ndiaye football player",
+  "keywords": [
+    "ইলিমান এনদিয়ায়ে",
+    "ফুটবল সংবাদ",
+    "খেলোয়াড় আপডেট"
+  ],
+  "paragraphs": [
+    "প্রদত্ত সংবাদ উৎসগুলোতে ইলিমান এনদিয়ায়ে সম্পর্কিত কোনো নির্দিষ্ট তথ্য বা সাম্প্রতিক ঘটনার উল্লেখ নেই। উৎসগুলো মূলত চেলসি, ম্যানচেস্টার সিটি এবং উয়েফা চ্যাম্পিয়নস লিগের পরিসংখ্যানের ওপর ভিত্তি করে তৈরি।",
+    "ইলিমান এনদিয়ায়ে সম্পর্কে কোনো নির্ভরযোগ্য বা স্বাধীন সংবাদ প্রতিবেদন না থাকায় এই বিষয়ে কোনো নিশ্চিত তথ্য প্রদান করা সম্ভব নয়।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Foot Mercato - Enzo Maresca est encore dégoûté par son départ de Chelsea",
+      "url": "https://www.footmercato.net/a284466659225958120-enzo-maresca-est-encore-degoute-par-son-depart-de-chelsea"
+    },
+    {
+      "title": "CANAL+ - Manchester City / Chelsea",
+      "url": "https://www.canalplus.com/re/sport/manchester-city-chelsea-premier-league-15-e-journee/h/32389539_50001"
+    },
+    {
+      "title": "Goal.com - Xabi Alonso fait le point sur la blessure de Joao Pedro, Chelsea confirme l’absence de trois stars face à Manchester City",
+      "url": "https://www.goal.com/fr/news/xabi-alonso-fait-le-point-sur-la-blessure-de-joao-pedro-chelsea-confirme-l-absence-de-trois-stars-face-a-manchester-city/blt9c55a86007f917a0"
+    },
+    {
+      "title": "懂球帝 - উয়েফা চ্যাম্পিয়নস লিগ সর্বোচ্চ গোলদাতা 2026/27: গোল্ডেন বুট দৌড়, অ্যাসিস্ট এবং পরিসংখ্যান | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sTkM1UXplSFRCeGRPS2RwZXFMUjN2SzVfTVltSE11cmFGSFZ3WDUxc2dzNC1lTTIzUnhWMUxuMzdxM1hZRHhsOTE5Y2R2NGJGLVJvMVg4OA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iliman ndiaye",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZlG1mB82MoiKxzT7FwEHlzF31If_oqCajSVv54_WYP-sAeJA08hi1kuD-hg",
+    "source": "Foot Mercato",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Enzo Maresca est encore dégoûté par son départ de Chelsea",
+        "source": "Foot Mercato",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaZlG1mB82MoiKxzT7FwEHlzF31If_oqCajSVv54_WYP-sAeJA08hi1kuD-hg"
+      },
+      {
+        "title": "Manchester City / Chelsea",
+        "source": "CANAL+",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYXhN0t0qV1le0IzdDpkkfm7YDuTMGob7JlnUCWiZGEQcCvKM3Ny2mubuVKg8"
+      },
+      {
+        "title": "Xabi Alonso fait le point sur la blessure de Joao Pedro, Chelsea confirme l’absence de trois stars face à Manchester City",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrqCrAo0Bu_1aRycWX4n4DQPQzECQNfj2zyEePOU6DYwpGIRU2vHVavDwWb44"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "b234d9957fedee35",
+  "created_at": "2026-12-13T01:17:24.301406+05:30"
+}

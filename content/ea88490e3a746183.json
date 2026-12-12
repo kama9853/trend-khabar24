@@ -88,6 +88,23 @@
   "date": "2026-12-09",
   "slug": "ea88490e3a746183",
   "created_at": "2026-12-09T08:13:33.745800+05:30",
-  "image_retry_after": 1796854467,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Lionel_Messi%2C_Player_of_Argentina_national_football_team%2C_and_FC_Barcelona.JPG",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=23122727",
+    "author": "User:Inisheer and Christopher Johnson (https://www.flickr.com/people/42774464@N03)",
+    "license": "BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "title": "File:Lionel Messi, Player of Argentina national football team, and FC Barcelona.JPG",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/ea88490e3a746183-fe198417aabf.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: আর্জেন্টিনা জাতীয় ফুটবল দল ও লিওনেল মেসির সাম্প্রতিক পরিস্থিতি",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

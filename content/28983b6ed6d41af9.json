@@ -1,0 +1,69 @@
+{
+  "title": "PSG Extends Ligue 1 Lead Following Derby Victory Over Paris FC",
+  "description": "Paris Saint-Germain has secured their eleventh consecutive Ligue 1 victory after defeating Paris FC in a local derby, further extending their lead at the top of the table.",
+  "category": "Sports",
+  "image_query": "PSG vs Paris FC football match action",
+  "keywords": [
+    "PSG",
+    "Paris FC",
+    "Ligue 1",
+    "Paris derby",
+    "French football"
+  ],
+  "paragraphs": [
+    "Paris Saint-Germain (PSG) has extended its lead in Ligue 1 following a victory against Paris FC in the latest derby match. According to reports from L'Équipe and The Straits Times, the win marks the club's eleventh consecutive success in the league campaign.",
+    "The match featured a notable performance from Quentin Ndjantou, who scored for PSG under manager Luis Enrique, who had made six changes to the starting lineup. The derby, noted for the close proximity of the two clubs' stadiums, saw PSG maintain their dominant position in the standings."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    11
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - En dominant le Paris FC dans le derby, le PSG, leader, engrange son onzième succès de suite en Ligue 1 et creuse encore l'écart",
+      "url": "https://www.lequipe.fr/Football/Actualites/En-dominant-le-paris-fc-dans-le-derby-le-psg-leader-engrange-son-onzieme-succes-de-suite-en-ligue-1-et-creuse-encore-l-ecart/1750462"
+    },
+    {
+      "title": "The Straits Times - PSG cruise to derby win over Paris FC to extend Ligue 1 lead - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFBaWDFFYzM5eWIzektibFhTTVRhbVdwZXNKSFJMVHhaY3JhbVFFX2dEOEYyczd0dXlmWUI2RHZHcVFqTk1SclhzRGtoTDV3TkNfeXA0bGtINlVROEF1c2wzV1YxRnJLSlE4YXZrYUVreEs0Z180WGJjUktwc0dIQ01xSU5fcXExbjVVZnM3QW9qSEo2bWY3ZFEzVmlGVDNjOVFhdjA5dw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "psg",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 08:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpaHJK44QG-OJ3Of2drW-YDptdAXLy1WsPwOCBBU7UNA-Sr4df9hVt5aTZLck",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "En dominant le Paris FC dans le derby, le PSG, leader, engrange son onzième succès de suite en Ligue 1 et creuse encore l'écart",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpaHJK44QG-OJ3Of2drW-YDptdAXLy1WsPwOCBBU7UNA-Sr4df9hVt5aTZLck"
+      },
+      {
+        "title": "PSG-Paris FC : Lassine Sinayoko, la révélation tardive décidée à faire tomber le club de son enfance",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9PncCd2VfMocQHeRwZfzt-AO4WNJaTXAPvn7yX0hS6mcywL-s8epmGmOdQ1Q"
+      },
+      {
+        "title": "PSG - Le sublime hommage de Dro Fernandez à ses coéquipiers après la victoire dans le derby face au Paris FC",
+        "source": "MadeInParisiens",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAyJd-tijXFaY2dp3aaCknVAmSl0ofzgdDAmnMYyP_UCPyUfZSNWxqcpTimoo"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "28983b6ed6d41af9",
+  "created_at": "2026-12-13T01:12:22.146642+05:30",
+  "image_retry_after": 1797126913,
+  "image_retry_version": 22
+}
