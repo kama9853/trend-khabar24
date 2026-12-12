@@ -1,0 +1,73 @@
+{
+  "title": "NBA Commissioner Adam Silver Discusses League Expansion Plans",
+  "description": "NBA Commissioner Adam Silver addresses the potential for league expansion into new markets, including Seattle and Las Vegas, following recent developments.",
+  "category": "Sports",
+  "image_query": "Adam Silver NBA Commissioner press conference",
+  "keywords": [
+    "Adam Silver NBA expansion",
+    "NBA expansion Seattle Las Vegas",
+    "NBA Commissioner Adam Silver",
+    "NBA league expansion news"
+  ],
+  "paragraphs": [
+    "NBA Commissioner Adam Silver has provided updates regarding the league's interest in potential expansion. According to The Seattle Times, Silver remains hopeful about the possibility of the NBA expanding into both Seattle and Las Vegas in the future.",
+    "While interest in expansion remains, the landscape of potential ownership groups is shifting. ESPN reports that the owner of the Vegas Golden Knights has officially abandoned plans to pursue an NBA expansion team in Las Vegas. Meanwhile, NBA.com notes that Silver continues to evaluate the league's growth strategy, including international initiatives and the future of the Emirates NBA Cup."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+      "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team"
+    },
+    {
+      "title": "NBA.com - Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship",
+      "url": "https://www.nba.com/news/commissioner-silver-expansion-cup-nba-europe"
+    },
+    {
+      "title": "The Seattle Times - NBA commissioner provides update on possible Sonics return",
+      "url": "https://www.seattletimes.com/sports/sonics/adam-silver-still-hopeful-nba-expands-to-seattle-and-las-vegas/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "adam silver",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Fri, 11 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdcvlkLGyh_56C49eJnGl5uihJPHLSdx3o8hXtMpnp_73QsPJ68RO952q5J8I",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdcvlkLGyh_56C49eJnGl5uihJPHLSdx3o8hXtMpnp_73QsPJ68RO952q5J8I"
+      },
+      {
+        "title": "Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhIRauB-llR6KjgCefMt-HPqTd0Vlw_Muk0gQ5HIKUHAXg5vfeSy-LpMvXFJI"
+      },
+      {
+        "title": "NBA commissioner provides update on possible Sonics return",
+        "source": "The Seattle Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXWRT7pnkAnMXjoAQz4cJ8MuJu2aszCrFCVX6HYRHzdp7boBFy3t-jPX1KZcI"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "de83ab20d4ad87fd",
+  "created_at": "2026-12-12T09:41:03.027586+05:30",
+  "image_retry_after": 1797075975,
+  "image_retry_version": 22
+}

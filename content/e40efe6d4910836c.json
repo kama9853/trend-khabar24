@@ -1,0 +1,73 @@
+{
+  "title": "Fallece Ethel Caterham, la persona más longeva del mundo a los 117 años",
+  "description": "Ethel Caterham, reconocida como la persona más anciana del mundo, ha fallecido a los 117 años en Inglaterra, según confirman diversas fuentes.",
+  "category": "Internacional",
+  "image_query": "Ethel Caterham portrait",
+  "keywords": [
+    "Ethel Caterham",
+    "persona más longeva del mundo",
+    "fallecimiento Ethel Caterham",
+    "récord Guinness longevidad"
+  ],
+  "paragraphs": [
+    "Ethel Caterham, quien ostentaba el título de la persona más longeva del mundo, ha fallecido a los 117 años en Inglaterra. La noticia ha sido confirmada por múltiples fuentes, incluyendo Guinness World Records, que ha señalado el deceso de la británica pocas semanas antes de la Navidad.",
+    "Tanto The Guardian como Yahoo han reportado el fallecimiento de Caterham, quien residía en Surrey. Su partida marca el fin de una vida que alcanzó una longevidad excepcional, siendo reconocida oficialmente por las autoridades de los récords mundiales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - World’s oldest person, Ethel Caterham, dies aged 117 in England",
+      "url": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey"
+    },
+    {
+      "title": "Yahoo - World's oldest person Ethel Caterham dies at 117",
+      "url": "https://www.yahoo.com/news/world/articles/worlds-oldest-person-ethel-caterham-030459208.html"
+    },
+    {
+      "title": "Guinness World Records - World’s oldest person Ethel Caterham dies at age 117 just weeks before Christmas",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ethel caterham",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 11 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o"
+      },
+      {
+        "title": "World's oldest person Ethel Caterham dies at 117",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSd41n7wbcUF8WdCM6F0J3k4tKfiP3miYKZTSIKJctSmU61HId2V9Q-3cNkdg"
+      },
+      {
+        "title": "World’s oldest person Ethel Caterham dies at age 117 just weeks before Christmas",
+        "source": "Guinness World Records",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP9JmOiDTbMa3wQPUJ8LXyq_yrUqT7s8hKSYQ53xjAhTIPeN-DuBOiwv0_bMk"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "e40efe6d4910836c",
+  "created_at": "2026-12-12T09:54:36.656618+05:30",
+  "image_retry_after": 1797075945,
+  "image_retry_version": 22
+}

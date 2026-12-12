@@ -1,0 +1,73 @@
+{
+  "title": "নতুন এআই মডেল জিপিটি-৬.৩ আস্ট্রা উন্মোচন করল ওপেনএআই",
+  "description": "ওপেনএআই তাদের নতুন কৃত্রিম বুদ্ধিমত্তা মডেল জিপিটি-৬.৩ আস্ট্রা বাজারে এনেছে। পূর্ববর্তী মডেলের তুলনায় এর কার্যকারিতা ও মূল্য নির্ধারণ নিয়ে প্রযুক্তি বিশ্বে আলোচনা চলছে।",
+  "category": "প্রযুক্তি",
+  "image_query": "OpenAI logo, artificial intelligence technology, GPT-6.3 Astra interface",
+  "keywords": [
+    "জিপিটি-৬.৩ আস্ট্রা",
+    "ওপেনএআই নতুন মডেল",
+    "GPT-6.3 Astra",
+    "কৃত্রিম বুদ্ধিমত্তা সংবাদ"
+  ],
+  "paragraphs": [
+    "ওপেনএআই আনুষ্ঠানিকভাবে তাদের নতুন কৃত্রিম বুদ্ধিমত্তা মডেল 'জিপিটি-৬.৩ আস্ট্রা' (GPT-6.3 Astra) উন্মোচন করেছে। সিএনবিসি-এর প্রতিবেদন অনুযায়ী, পূর্ববর্তী মডেলের প্রতি ব্যবহারকারীদের মিশ্র প্রতিক্রিয়ার পর কোম্পানিটি এই নতুন সংস্করণটি বাজারে আনল।",
+    "রানটাইমওয়্যার-এর তথ্যমতে, ওপেনএআই তাদের নতুন এই ফ্ল্যাগশিপ মডেলটি জিপিটি-৬.২ এর সমান মূল্যেই গ্রাহকদের জন্য উন্মুক্ত করেছে। এছাড়া ওপেনএআই তাদের নিজস্ব প্ল্যাটফর্মে এই মডেলটির সিস্টেম কার্ডও প্রকাশ করেছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "OpenAI - GPT-6.3 Astra System Card",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+    },
+    {
+      "title": "CNBC - OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+    },
+    {
+      "title": "RuntimeWire - OpenAI ships GPT-6.3 Astra at GPT-6.2's price",
+      "url": "https://runtimewire.com/article/openai-quietly-lists-gpt-6-3-astra-as-its-flagship-at-6-2-s-price"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chatgpt 6.3 astra",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 11 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSseePJErAuwc18odzvYcAPRp-90yj-YIo0aKKtnOXdAp4TXlF5WtdF21V9WU",
+    "source": "OpenAI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "GPT-6.3 Astra System Card",
+        "source": "OpenAI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSseePJErAuwc18odzvYcAPRp-90yj-YIo0aKKtnOXdAp4TXlF5WtdF21V9WU"
+      },
+      {
+        "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQijrubEbSjOtFeQsr-0vTqDgmVNUTSiJUwTvjLjdaOKlWSyb7C6MVUjFYMa6s"
+      },
+      {
+        "title": "OpenAI ships GPT-6.3 Astra at GPT-6.2's price",
+        "source": "RuntimeWire",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTKrjENZHGpSMry8z2AYeUPPO4MNPwVBVlrRl-MbTrdDz4PrxJxCy1mK96t-4"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "4985932b3e2dc64b",
+  "created_at": "2026-12-12T11:01:59.197859+05:30",
+  "image_retry_after": 1797075758,
+  "image_retry_version": 22
+}

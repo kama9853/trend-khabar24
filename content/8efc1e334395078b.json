@@ -1,0 +1,72 @@
+{
+  "title": "高知東部自動車道の通行止めが解除",
+  "description": "高知東部自動車道の高知南ICからなんこく南ICまでの下り線で実施されていた通行止めが解除されました。",
+  "category": "交通情報",
+  "image_query": "Kochi Eastern Expressway, road sign, highway traffic Japan",
+  "keywords": [
+    "高知東部自動車道",
+    "通行止め解除",
+    "高知南IC",
+    "なんこく南IC",
+    "国道55号"
+  ],
+  "paragraphs": [
+    "高知東部自動車道の高知南ICからなんこく南ICまでの下り線で実施されていた通行止めが解除されたことが、高知新聞の報道で明らかになりました。",
+    "また、愛媛新聞によると、関連する国道55号の通行止めについても解除が確認されています。NHKニュースでも同自動車道における通行止めの発生が報じられていました。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 高知東部自動車道で通行止め",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90365"
+    },
+    {
+      "title": "愛媛新聞 - 国道55号 通行止解除",
+      "url": "https://www.ehime-np.co.jp/article/traffic2947"
+    },
+    {
+      "title": "高知新聞 - 【通行止め解除】高知東部道 高知南ーなんこく南（下り）",
+      "url": "https://www.kochinews.co.jp/article/detail/1074923"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "高知東部自動車道",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 11 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeK4E4Uc0FQG2l-f7GarEABJBgQxbptvCWQ4-kUZ4s2mXWDI_VAVC07ej8UUo",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "高知東部自動車道で通行止め",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeK4E4Uc0FQG2l-f7GarEABJBgQxbptvCWQ4-kUZ4s2mXWDI_VAVC07ej8UUo"
+      },
+      {
+        "title": "国道55号 通行止解除",
+        "source": "愛媛新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbWKZ9coWY4NlAZlzGuwTN7nupa_3ldVw1nwwJQWB_UTca6qIkZxsUrhWR1zk"
+      },
+      {
+        "title": "【通行止め解除】高知東部道 高知南ーなんこく南（下り）",
+        "source": "高知新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ88US3PGNyciv3jcSOEWjZ5lPrJMWpqyifKtpqSVVKvzpSxJahtPLFtedu7L4"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "8efc1e334395078b",
+  "created_at": "2026-12-12T11:10:43.035013+05:30"
+}

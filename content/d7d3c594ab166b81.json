@@ -1,0 +1,67 @@
+{
+  "title": "Ryan Garcia vs Teofimo Lopez Fight Details",
+  "description": "Information regarding the reported upcoming boxing match between Ryan Garcia and Teofimo Lopez scheduled for February 2027.",
+  "category": "Sports",
+  "image_query": "Ryan Garcia, Teofimo Lopez, professional boxing match",
+  "keywords": [
+    "Ryan Garcia vs Teofimo Lopez",
+    "Ryan Garcia fight date",
+    "Teofimo Lopez boxing news"
+  ],
+  "paragraphs": [
+    "Reports have emerged regarding a potential boxing match between Ryan Garcia and Teofimo Lopez. According to Max Boxing, the bout is currently set to take place on 6 February 2027.",
+    "Diario AS notes that while there is public interest in the matchup, details regarding the official status and arrangements of the fight between Garcia and Lopez remain a subject of ongoing discussion."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Diario AS - When is the fight between Ryan García and Teófimo López? What we know",
+      "url": "https://en.as.com/soccer/when-is-the-fight-between-ryan-garcia-and-teofimo-lopez-what-we-know-f202612-n/"
+    },
+    {
+      "title": "Max Boxing - Ryan Garcia v Teofimo Lopez set for 6 February 2027",
+      "url": "https://www.maxboxing.com/news/ryan-garcia-v-teofimo-lopez-february-2027"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ryan garcia",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 11 Dec 2026 19:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3NEwT9OgtLTv6EtgaOvDN51IHWrtDwVx2Vv8HPVPOMtXRbutCjk1F91x05Wo",
+    "source": "Bad Left Hook",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "This week in WBA idiocy: Jack Catterall and Murat Gassiev go under the bus",
+        "source": "Bad Left Hook",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3NEwT9OgtLTv6EtgaOvDN51IHWrtDwVx2Vv8HPVPOMtXRbutCjk1F91x05Wo"
+      },
+      {
+        "title": "When is the fight between Ryan García and Teófimo López? What we know",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-BBVI7fI0shUKoLQ_IdrtN8yhuanK1LFaMXXOd7xwbaxI3ABSPDP8RWsh0o0"
+      },
+      {
+        "title": "Ryan Garcia v Teofimo Lopez set for 6 February 2027",
+        "source": "Max Boxing",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPMf_kGQaSjx-FqBw0dwgboxtwAAzfGjo2c-kUBuEsBwDevldDX3QQE7jVKzo"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "d7d3c594ab166b81",
+  "created_at": "2026-12-12T10:55:10.341877+05:30",
+  "image_retry_after": 1797075770,
+  "image_retry_version": 22
+}

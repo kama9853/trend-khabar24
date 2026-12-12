@@ -1,0 +1,73 @@
+{
+  "title": "Martin Bakole derrota a Deontay Wilder en un combate decisivo",
+  "description": "El boxeador Martin Bakole se impuso ante Deontay Wilder en un enfrentamiento que, según reportes, marca el final de la carrera del estadounidense.",
+  "category": "Deportes",
+  "image_query": "Martin Bakole vs Deontay Wilder boxing match",
+  "keywords": [
+    "Martin Bakole",
+    "Deontay Wilder",
+    "resultado combate Bakole Wilder",
+    "boxeo internacional"
+  ],
+  "paragraphs": [
+    "El boxeador congoleño Martin Bakole ha logrado una victoria contundente frente a Deontay Wilder. Según informa el diario Marca, Bakole superó al estadounidense en un combate que ha sido calificado como el fin de la trayectoria profesional de Wilder.",
+    "Previo al encuentro, fuentes como Espabox y RFI destacaban la importancia del duelo para ambos púgiles, señalando las aspiraciones de Wilder por recuperar su estatus de campeón mundial y el desafío que representaba enfrentarse a un oponente de la talla de Bakole."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MARCA - La apisonadora Bakole destroza a Wilder y acaba con su carrera",
+      "url": "https://www.marca.com/boxeo/2026/12/12/apisonadora-bakole-destroza-wilder-acaba-carrera.html"
+    },
+    {
+      "title": "Espabox - Deontay Wilder, animado por ayudar a su hija, quiere ganar a Martin Bakole para volver a ser campeón mundial",
+      "url": "https://www.espabox.com/deontay-wilder-animado-por-ayudar-a-su-hija-quiere-ganar-a-martin-bakole-para-volver-a-ser-campeon-mundial/"
+    },
+    {
+      "title": "RFI - Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+      "url": "https://www.rfi.fr/fr/sports/20261211-boxe-le-congolais-martin-bakole-%C3%A0-la-relance-face-au-redoutable-deontay-wilder"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "martin bakole",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 17:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpfWaBOtR7AjPgr444WrlsW3OTAOeInWqPS_xUyQCdMKkGh5AjVH7SF7q4fGg",
+    "source": "MARCA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La apisonadora Bakole destroza a Wilder y acaba con su carrera",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpfWaBOtR7AjPgr444WrlsW3OTAOeInWqPS_xUyQCdMKkGh5AjVH7SF7q4fGg"
+      },
+      {
+        "title": "Deontay Wilder, animado por ayudar a su hija, quiere ganar a Martin Bakole para volver a ser campeón mundial",
+        "source": "Espabox",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe5doffKe_d6OKMsvgXGaq4NF5726NjyFd8cIb6dYyOQp61ulrpJVNCE38HFk"
+      },
+      {
+        "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+        "source": "RFI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpygI5wbX0_aTDTqRBTUk_ZC-SPJsCrzfow47GHzHYJWS2VophTo8QFFSDm-s"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "43546ef9f96b1695",
+  "created_at": "2026-12-12T10:32:00.285875+05:30",
+  "image_retry_after": 1797075816,
+  "image_retry_version": 22
+}

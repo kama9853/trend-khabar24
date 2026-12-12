@@ -1,0 +1,73 @@
+{
+  "title": "दक्षिण बंगाल में बारिश का पूर्वानुमान: तापमान में बदलाव की संभावना",
+  "description": "दक्षिण बंगाल में शनिवार से बारिश की संभावना जताई गई है। मौसम विभाग के अनुसार, बारिश के बाद तापमान में गिरावट आ सकती है।",
+  "category": "मौसम",
+  "image_query": "West Bengal weather, rain clouds, Kolkata cityscape, winter season India",
+  "keywords": [
+    "दक्षिण बंगाल मौसम",
+    "कोलकाता में बारिश",
+    "पश्चिम बंगाल मौसम अपडेट",
+    "बंगाल में ठंड का पूर्वानुमान"
+  ],
+  "paragraphs": [
+    "आनंदबाजार पत्रिका और हिंदुस्तान टाइम्स की रिपोर्ट के अनुसार, दक्षिण बंगाल के कई जिलों में शनिवार से बारिश होने की संभावना है। यह बारिश अगले कुछ दिनों तक जारी रह सकती है, जिससे मौसम के मिजाज में बदलाव आने की उम्मीद है।",
+    "द वॉल की रिपोर्ट के मुताबिक, सप्ताहांत में होने वाली इस बारिश के बाद तापमान में गिरावट दर्ज की जा सकती है। हिंदुस्तान टाइम्स ने यह भी उल्लेख किया है कि बारिश के बाद तापमान में 5 डिग्री तक की कमी आ सकती है, जिससे ठंड का असर बढ़ सकता है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Anandabazar Patrika - শনিবার থেকেই বৃষ্টি দক্ষিণবঙ্গে! কবে কতটা ভিজতে পারে কলকাতা? পারদ নামবে কবে থেকে? রইল পূর্বাভাস",
+      "url": "https://www.anandabazar.com/west-bengal/kolkata/light-rain-forecast-in-kolkata-and-surroundings-over-the-next-few-days-and-temperature-may-drop-after-that-dgtl/cid/1732226"
+    },
+    {
+      "title": "Hindustan Times - শনি থেকে বৃষ্টি শুরু বাংলায়, চলবে পরপর কয়েকদিন, শীতও কমে যাবে একধাক্কায়, তারপর ৫ ডিগ্রি পর্যন্ত পড়তে পারে পারদ, কবে? | Hindustan Times Bangla",
+      "url": "https://www.hindustantimes.com/bangla/bengal/rain-from-tomorrow-in-many-districts-continue-till-few-days-winter-feeling-decrease-then-5-degrees-drop-271796983274975.html"
+    },
+    {
+      "title": "TheWall - কলকাতার পারদ ১৬-র ঘরে! সপ্তাহান্তে বৃষ্টি বদলাতে পারে খেলা, বড়দিনের আগে কি জাঁকিয়ে শীত বঙ্গে?",
+      "url": "https://www.thewall.in/west-bengal/kolkata-temperature-16-degree-weekend-rain-christmas-winter-forecast-alipore-imd/tid/211494"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "দক্ষিণবঙ্গ",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Fri, 11 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSprisk0F_-LMvOyl8KjTT1fRT_NY7qBaHevly_3DKKFmBiKBnL8miwV5PzFGc",
+    "source": "Anandabazar Patrika",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "শনিবার থেকেই বৃষ্টি দক্ষিণবঙ্গে! কবে কতটা ভিজতে পারে কলকাতা? পারদ নামবে কবে থেকে? রইল পূর্বাভাস",
+        "source": "Anandabazar Patrika",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSprisk0F_-LMvOyl8KjTT1fRT_NY7qBaHevly_3DKKFmBiKBnL8miwV5PzFGc"
+      },
+      {
+        "title": "শনি থেকে বৃষ্টি শুরু বাংলায়, চলবে পরপর কয়েকদিন, শীতও কমে যাবে একধাক্কায়, তারপর ৫ ডিগ্রি পর্যন্ত পড়তে পারে পারদ, কবে? | Hindustan Times Bangla",
+        "source": "Hindustan Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsIt7HsNagltfHlvZ8Mpo3zKdL-BnQKANvNdG6DiW1iuOP8S1w6h3VvW7UnZ0"
+      },
+      {
+        "title": "কলকাতার পারদ ১৬-র ঘরে! সপ্তাহান্তে বৃষ্টি বদলাতে পারে খেলা, বড়দিনের আগে কি জাঁকিয়ে শীত বঙ্গে?",
+        "source": "TheWall",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtAoXpWxnHc8PIkf3UBuCxPVIsqZyBgmY3XL5rODQWtTrx8PrG7HQSRKPBcCM"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "f47bd16aef31faa2",
+  "created_at": "2026-12-12T09:40:19.851576+05:30",
+  "image_retry_after": 1797075978,
+  "image_retry_version": 22
+}

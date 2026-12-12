@@ -1,0 +1,68 @@
+{
+  "title": "توم بلونديل في مواجهة أستراليا: أداء لافت في الكريكيت",
+  "description": "تغطية لمشاركة توم بلونديل في مباريات الكريكيت بين أستراليا ونيوزيلندا، مع تسليط الضوء على أداء الفريقين في السلسلة.",
+  "category": "رياضة",
+  "image_query": "Tom Blundell cricket match Australia vs New Zealand",
+  "keywords": [
+    "توم بلونديل",
+    "كريكيت أستراليا ونيوزيلندا",
+    "أخبار الكريكيت",
+    "مباريات الكريكيت الدولية"
+  ],
+  "paragraphs": [
+    "شهدت منافسات الكريكيت بين أستراليا ونيوزيلندا مشاركة اللاعب توم بلونديل، حيث سلطت التقارير الإعلامية الضوء على مجريات المباريات والتحديات التي واجهها المنتخب الأسترالي أمام نظيره النيوزيلندي.",
+    "أشارت تقارير من 'عرب نيوز' و'بي بي سي' إلى تفاصيل المواجهات الأخيرة، بما في ذلك أداء اللاعبين وتأثيرهم على سير المباريات، في وقت تسعى فيه الفرق لتعزيز أدائها الدفاعي والهجومي في السلسلة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Arab News - Nicholls leaves Australia drained with Perth century",
+      "url": "https://www.arabnews.com/cricket/nicholls-leaves-australia-drained-with-perth-century-3016127"
+    },
+    {
+      "title": "BBC - Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
+      "url": "https://www.bbc.com/sport/cricket/articles/c8wy50zxv9veo"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tom blundell",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 11 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8_ifXIU5ufhduaqH1I1QxeRBDxpDJynVypjI7SIe0KXCoic3eLDvXIt6lfF4",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A gripping problem: Australia's catching compounds bowling woes",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8_ifXIU5ufhduaqH1I1QxeRBDxpDJynVypjI7SIe0KXCoic3eLDvXIt6lfF4"
+      },
+      {
+        "title": "Nicholls leaves Australia drained with Perth century",
+        "source": "Arab News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxoS25ZFMdqnrgZyUfvqUD_O2Plwh8jyxXjv422rj46N8HQNCtlHDWmJ4JUBs"
+      },
+      {
+        "title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZZy0RVAQDYw3zvnDPA2vd2C1QpZ9y4eUHMszBv4XxJ7dvaKjO16e74VLYo0k"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "fa6f36c8f35a1700",
+  "created_at": "2026-12-12T11:00:25.508356+05:30",
+  "image_retry_after": 1797075762,
+  "image_retry_version": 22
+}

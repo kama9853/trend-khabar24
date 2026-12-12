@@ -1,0 +1,71 @@
+{
+  "title": "東武東上線で人身事故が発生、志木駅～川越市駅間で一時運転見合わせ",
+  "description": "東武東上線で発生した人身事故の影響により、志木駅と川越市駅の間で運転が見合わせとなりました。事故の状況や影響についてお伝えします。",
+  "category": "社会",
+  "image_query": "Tobu Tojo Line train, railway station, Japan train tracks",
+  "keywords": [
+    "東武東上線",
+    "人身事故",
+    "運転見合わせ",
+    "東武東上線 運行情報"
+  ],
+  "paragraphs": [
+    "東武東上線において人身事故が発生し、志木駅から川越市駅の区間で一時運転が見合わせとなりました。この事故により、上下線合わせて127本が運休し、約2万9400人に影響が出たと報じられています。",
+    "埼玉新聞によると、急行列車にはねられた女性が死亡しました。運転士が急ブレーキをかけたものの間に合わなかったとのことで、警察が身元の確認を進めています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 東武東上線で人身事故 女性死亡…急行にはねられる 夕方前の線路上で悲劇 上下127本が運休、2万9400人に影響 運転士が急ブレーキも間に合わず 所持品見つからず、身元は不明（埼玉新聞）",
+      "url": "https://news.yahoo.co.jp/articles/16529b473f6bd2900fd43f75491cfb159515c8fc"
+    },
+    {
+      "title": "TBS NEWS DIG - 東武東上線 志木駅～川越市駅で運転見合わせ 人身事故の影響で",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3151428"
+    },
+    {
+      "title": "Infoseek - 東武東上線 志木駅～川越市駅で運転見合わせ 人身事故の影響で｜Infoseekニュース",
+      "url": "https://news.infoseek.co.jp/article/tbs_3151428/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "東武東 上線",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 11 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSngSY0bFMvwN4o1AgBPpGKRogg4_lYgIoO8iM3uIG6-6Hv81DWKZw_Q-wpvf0",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "東武東上線で人身事故 女性死亡…急行にはねられる 夕方前の線路上で悲劇 上下127本が運休、2万9400人に影響 運転士が急ブレーキも間に合わず 所持品見つからず、身元は不明（埼玉新聞）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSngSY0bFMvwN4o1AgBPpGKRogg4_lYgIoO8iM3uIG6-6Hv81DWKZw_Q-wpvf0"
+      },
+      {
+        "title": "東武東上線 志木駅～川越市駅で運転見合わせ 人身事故の影響で",
+        "source": "TBS NEWS DIG",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoeWC8lhlUF4hBgk17NyeZY4XGTH9dK8SBHWIkx-RNz4QsapkU9yIzVGbhLQw"
+      },
+      {
+        "title": "東武東上線 志木駅～川越市駅で運転見合わせ 人身事故の影響で｜Infoseekニュース",
+        "source": "Infoseek",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThy6N2hVq2S667v6CIgJ1ffNC58icg3KmM7Rzz4khAOuivaQIKxy-Sq4_qSZg"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "af282391b6a76987",
+  "created_at": "2026-12-12T09:56:06.939787+05:30"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "ダークマターの正体に迫るか、地下1500mで観測された謎の衝突",
+  "description": "地下1500mの観測施設でダークマターの候補となる謎の衝突現象が1回確認されました。科学界で注目を集めるこの観測結果について解説します。",
+  "category": "科学",
+  "image_query": "dark matter detection underground laboratory physics experiment",
+  "keywords": [
+    "ダークマター",
+    "暗黒物質",
+    "宇宙物理学",
+    "素粒子物理学"
+  ],
+  "paragraphs": [
+    "ナショナルジオグラフィック日本版によると、地下1500メートルの観測施設において、ダークマター（暗黒物質）の正体に関わる可能性のある謎の衝突現象が1回観測されました。",
+    "この観測結果を受け、科学者たちの間で期待が高まっています。ダークマターの直接的な証拠となるのか、今後のさらなる検証が待たれます。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ダークマターがついに見つかった？ 地下1500mで謎の衝突が1回 科学者興奮（ナショナル ジオグラフィック日本版）",
+      "url": "https://news.yahoo.co.jp/articles/ebdae716ec80bc5e36eb85e209024483af50f29a"
+    },
+    {
+      "title": "ナショナルジオグラフィック日本版 - ダークマターがついに見つかった？ 地下1.5kmで謎の衝突が1回",
+      "url": "https://natgeo.nikkeibp.co.jp/atcl/news/26/090700495/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ダークマター",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 11 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQfWQKmsAlHIDEFA6wg5Lta-KB68Ge__GDZ44KhqAI4EgalVJO0c0qwPGLEng",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ダークマターがついに見つかった？ 地下1500mで謎の衝突が1回 科学者興奮（ナショナル ジオグラフィック日本版）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQfWQKmsAlHIDEFA6wg5Lta-KB68Ge__GDZ44KhqAI4EgalVJO0c0qwPGLEng"
+      },
+      {
+        "title": "ダークマターがついに見つかった？ 地下1.5kmで謎の衝突が1回",
+        "source": "ナショナルジオグラフィック日本版",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv0ck9TtIsrjv2DGKiOPWGHhfPKNmlMAmDvU0iPxM4zFS-heUfs6zYbpHOGDo"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "747a67e96ef925ad",
+  "created_at": "2026-12-12T10:04:47.526624+05:30"
+}

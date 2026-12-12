@@ -1,0 +1,74 @@
+{
+  "title": "Charles Oliveira y Diego Lopes encabezan la cartelera del UFC 335",
+  "description": "Charles Oliveira y Diego Lopes protagonizan el evento principal del UFC 335 tras completarse el pesaje oficial y definirse el orden de los combates.",
+  "category": "Deportes",
+  "image_query": "Charles Oliveira UFC fighter, Diego Lopes UFC, UFC 335 weigh-in",
+  "keywords": [
+    "Charles Oliveira",
+    "UFC 335",
+    "Diego Lopes",
+    "pesaje UFC 335",
+    "cartelera UFC 335"
+  ],
+  "paragraphs": [
+    "El luchador Charles Oliveira se prepara para liderar el evento principal del UFC 335, donde se enfrentará a Diego Lopes. Según la información oficial publicada por la UFC, ambos atletas han completado el proceso de pesaje previo al enfrentamiento.",
+    "El diario MARCA ha confirmado el orden de los combates que integran la cartelera del evento, situando el duelo entre Oliveira y Lopes como el cierre de la jornada. Por su parte, Yahoo Sports ha reportado que otros peleadores, como Alex Pereira y Sergei Pavlovich, también han cumplido con el peso reglamentario para sus respectivos encuentros en la misma velada."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "UFC.com - Official Weigh-In Results | UFC 335: Oliveira vs Lopes",
+      "url": "https://www.ufc.com/news/official-weigh-in-results-ufc-335-oliveira-vs-lopes"
+    },
+    {
+      "title": "MARCA - UFC 335 Fight card: Complete list and order of fights prior to Oliveira and Lopes",
+      "url": "https://www.marca.com/en/ufc/2026/12/11/ufc-335-fight-card-complete-list-and-order-of-fights-prior-to-oliveira-and-lopes.html"
+    },
+    {
+      "title": "Yahoo Sports - Alex Pereira and Sergei Pavlovich make weight for UFC 335 co-main event",
+      "url": "https://sports.yahoo.com/general/videos/alex-pereira-sergei-pavlovich-weight-190121190.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "charles oliveira",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 11 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7xIOCG0FdvDAtP03yJ-zyHKHTyAlRQblP-WmFhLAcZMAKi3eey6HXCxF9IP8",
+    "source": "UFC.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Official Weigh-In Results | UFC 335: Oliveira vs Lopes",
+        "source": "UFC.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7xIOCG0FdvDAtP03yJ-zyHKHTyAlRQblP-WmFhLAcZMAKi3eey6HXCxF9IP8"
+      },
+      {
+        "title": "UFC 335 Fight card: Complete list and order of fights prior to Oliveira and Lopes",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx12QLLFypy8hqkwbDBdq1IgIhyWs6LH6V0xN6wS6hs1Y5OCKUSM_CUXcBQPo"
+      },
+      {
+        "title": "Alex Pereira and Sergei Pavlovich make weight for UFC 335 co-main event",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBeunZxXx5SQW5-M1QaIObvJAwa-Z9H_ZLXzb6TqJ7k9hp6sNLewnWVczesvI"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "082bce253d78f2c0",
+  "created_at": "2026-12-12T10:58:55.431628+05:30",
+  "image_retry_after": 1797075764,
+  "image_retry_version": 22
+}

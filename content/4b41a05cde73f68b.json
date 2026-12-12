@@ -74,6 +74,23 @@
   "date": "2026-12-11",
   "slug": "4b41a05cde73f68b",
   "created_at": "2026-12-11T03:17:05.838631+05:30",
-  "image_retry_after": 1797010776,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped1).jpg",
+    "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Gadi Eisenkot 2 (cropped1).jpg",
+    "description": "גדי איזנקוט",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/4b41a05cde73f68b-5d0ab8312956.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Gadi Eisenkot ist neuer Ministerpräsident von Israel",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

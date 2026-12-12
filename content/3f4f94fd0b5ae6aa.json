@@ -1,0 +1,73 @@
+{
+  "title": "La cadena neerlandesa Action acelera su expansión de supermercados en España",
+  "description": "La cadena de origen neerlandés Action continúa su crecimiento en el mercado español con la apertura de nuevos establecimientos en Cantabria y Zaragoza.",
+  "category": "Economía",
+  "image_query": "Action store opening Spain, retail expansion, supermarket interior",
+  "keywords": [
+    "tiendas Action España",
+    "apertura Action El Astillero",
+    "Action supermercado Zaragoza",
+    "expansión Action España"
+  ],
+  "paragraphs": [
+    "La cadena de origen neerlandés Action ha intensificado su presencia en el territorio español, consolidándose como un competidor relevante frente a otras grandes superficies como Lidl y Carrefour, según informa Diario AS.",
+    "El crecimiento de la compañía se ha hecho patente con la reciente inauguración de nuevos puntos de venta. El Diario Montañés reportó largas colas durante la apertura de su establecimiento en el centro comercial de El Astillero, mientras que Heraldo de Aragón confirmó la llegada de la marca al nuevo centro comercial ubicado en la zona de Zaragoza junto a Utebo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Diario AS - El supermercado neerlandés que se expande por España y compite con Lidl y Carrefour",
+      "url": "https://as.com/actualidad/sociedad/el-supermercado-neerlandes-que-se-expande-por-espana-y-compite-con-lidl-y-carrefour-f202612-n/"
+    },
+    {
+      "title": "El Diario Montañés - Colas en la apertura de Action en el centro comercial de El Astillero",
+      "url": "https://www.eldiariomontanes.es/region/el-astillero/colas-apertura-action-centro-comercial-astillero-20261210200737-nt.html"
+    },
+    {
+      "title": "Heraldo de Aragón - Doblete de estrenos en el nuevo centro comercial de Zaragoza junto a Utebo",
+      "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/10/action-centro-comercial-abre-tienda-utebo-2075830.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "supermercado",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 11 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrnHcVgcJ9uvmtDOJQGEiBd4kPHAJfAohJ95pJa8YYHIoe1jwWTD7p5RZOYZk",
+    "source": "Diario AS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El supermercado neerlandés que se expande por España y compite con Lidl y Carrefour",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrnHcVgcJ9uvmtDOJQGEiBd4kPHAJfAohJ95pJa8YYHIoe1jwWTD7p5RZOYZk"
+      },
+      {
+        "title": "Colas en la apertura de Action en el centro comercial de El Astillero",
+        "source": "El Diario Montañés",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZwUBWJEahIq4UaxvqxwIRHFHVdFRTJ6owH8E92UDkdSPRxTLkY8dcJ_uso_k"
+      },
+      {
+        "title": "Doblete de estrenos en el nuevo centro comercial de Zaragoza junto a Utebo",
+        "source": "Heraldo de Aragón",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb-DWzAM7cWipH2mzqR8klJylaTap4MzDDM_H9IpZaXxQBTOStUUaGCtIZmBE"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "3f4f94fd0b5ae6aa",
+  "created_at": "2026-12-12T10:22:34.830325+05:30",
+  "image_retry_after": 1797075837,
+  "image_retry_version": 22
+}

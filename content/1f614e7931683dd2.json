@@ -1,0 +1,72 @@
+{
+  "title": "Ministério da Saúde reforça vacinação contra Covid-19 diante do aumento de casos",
+  "description": "O Ministério da Saúde e a Fiocruz alertam para o crescimento de casos graves de Covid-19 em diversas regiões do Brasil, reforçando a importância da vacinação.",
+  "category": "Saúde",
+  "image_query": "Covid-19 vaccination, public health, Brazil Ministry of Health, Fiocruz",
+  "keywords": [
+    "vacina covid",
+    "aumento casos covid",
+    "Ministério da Saúde covid",
+    "Fiocruz covid-19",
+    "vacinação grupos prioritários"
+  ],
+  "paragraphs": [
+    "O Ministério da Saúde emitiu um alerta sobre o aumento de casos de Covid-19 no país, reforçando a necessidade de manter a vacinação em dia, especialmente para os grupos recomendados. A pasta orienta que a população siga as medidas de prevenção para conter a disseminação da doença.",
+    "Dados da Fiocruz corroboram o cenário de preocupação, indicando um crescimento nos registros de casos graves da doença em dez estados e no Distrito Federal. Em Sergipe, especificamente, a fundação também observou uma tendência de alta nas internações por complicações da Covid-19."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Governo Federal - Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação dos grupos recomendados",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados"
+    },
+    {
+      "title": "G1 - Covid-19 em Sergipe: casos graves voltam a crescer, diz Fiocruz",
+      "url": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/covid-19-em-sergipe-casos-graves-voltam-a-crescer-diz-fiocruz.ghtml"
+    },
+    {
+      "title": "Folha de S.Paulo - Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz",
+      "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "covid vacina",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 11 Dec 2026 18:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXIW8wNP122KJw8l9D8q5RysI5lI6CLgriP5PB-VeI0pJUm_GWbScxgPnMBnA",
+    "source": "Governo Federal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Covid-19: Ministério da Saúde mantém alerta para aumento de casos da doença, reforça medidas de prevenção e a vacinação dos grupos recomendados",
+        "source": "Governo Federal",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXIW8wNP122KJw8l9D8q5RysI5lI6CLgriP5PB-VeI0pJUm_GWbScxgPnMBnA"
+      },
+      {
+        "title": "Covid-19 em Sergipe: casos graves voltam a crescer, diz Fiocruz",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3F8RD413OffWjrwqAFmMhnwGBtg-5kauQtEpredoDvnT9xx9XGA91sUmng00"
+      },
+      {
+        "title": "Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz",
+        "source": "Folha de S.Paulo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-I0ePWv824PlWWMNNHfA-23OwWRKnUC_k5wxkWsU7xnCP2Z_jFEhQsr82DQY"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "1f614e7931683dd2",
+  "created_at": "2026-12-12T09:55:21.021187+05:30"
+}

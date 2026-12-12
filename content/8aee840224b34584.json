@@ -1,0 +1,72 @@
+{
+  "title": "যুক্তরাষ্ট্রের কেনটাকিতে অস্থির আবহাওয়া ও ঝড়ের পূর্বাভাস",
+  "description": "যুক্তরাষ্ট্রের সেন্ট্রাল কেনটাকিতে নতুন করে অস্থির আবহাওয়া এবং শক্তিশালী ঝড়ো পরিস্থিতির পূর্বাভাস দিয়েছে বিভিন্ন সংবাদমাধ্যম।",
+  "category": "আবহাওয়া",
+  "image_query": "Kentucky weather storm clouds, rain forecast",
+  "keywords": [
+    "কেনটাকির আবহাওয়া",
+    "যুক্তরাষ্ট্রের আবহাওয়া সংবাদ",
+    "ঝড়ো আবহাওয়া পূর্বাভাস"
+  ],
+  "paragraphs": [
+    "ডব্লিউডিআরবি (WDRB) এবং ডব্লিউকেওয়াইটি (WKYT)-এর প্রতিবেদন অনুযায়ী, যুক্তরাষ্ট্রের কেনটাকি অঙ্গরাজ্যের আবহাওয়া পরিস্থিতি পুনরায় অস্থির হয়ে উঠেছে। আবহাওয়া বিশেষজ্ঞরা সেখানে একটি বড় ধরনের ঝড়ো সিস্টেমের গতিবিধি পর্যবেক্ষণ করছেন।",
+    "ওয়াইজভোটার (Wisevoter)-এর তথ্যমতে, ১০ ও ১১ ডিসেম্বর সেন্ট্রাল কেনটাকিতে হালকা বৃষ্টিপাত এবং ঠান্ডা বাতাসের পূর্বাভাস দেওয়া হয়েছে। এই আবহাওয়া পরিস্থিতি নিয়ে স্থানীয়দের সতর্ক থাকার পরামর্শ দেওয়া হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WDRB - FORECAST: The weather pattern becomes more unsettled again",
+      "url": "https://www.wdrbwave.com/2026/12/10/forecast-weather-pattern-becomes-more-unsettled-again/"
+    },
+    {
+      "title": "WKYT - FIRST ALERT | Chris Bailey tracks another big storm system",
+      "url": "https://www.wkyt.com/2026/12/11/first-alert-chris-bailey-tracks-another-big-storm-system/"
+    },
+    {
+      "title": "Wisevoter - Light Rain, Cold Winds Forecast for Central Kentucky Thursday Into Friday, Dec. 10-11",
+      "url": "https://wisevoter.com/world/us/ky/2026/12/10/central-kentucky-light-rain-cold-winds-forecast"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather today",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 11 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSntm5suXGhNmCQkkU-rUqJ61Vq84_I3v_RZkSCemoVWT9BblOe2WMfT6AvXU",
+    "source": "WDRB",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "FORECAST: The weather pattern becomes more unsettled again",
+        "source": "WDRB",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSntm5suXGhNmCQkkU-rUqJ61Vq84_I3v_RZkSCemoVWT9BblOe2WMfT6AvXU"
+      },
+      {
+        "title": "FIRST ALERT | Chris Bailey tracks another big storm system",
+        "source": "WKYT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuuFmCj91iA-vlUL6enDPay9Xwe4UY01TwD0VPmbxtCXZPHdahwCq5XjPnRDg"
+      },
+      {
+        "title": "Light Rain, Cold Winds Forecast for Central Kentucky Thursday Into Friday, Dec. 10-11",
+        "source": "Wisevoter",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtVrdmxMZsiy1Wit-uiFSKhekLZIc4wHivB2X-QqWwuT8JzYaSXeWPI5CS9VE"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "8aee840224b34584",
+  "created_at": "2026-12-12T10:15:05.295291+05:30",
+  "image_retry_after": 1797075878,
+  "image_retry_version": 22
+}

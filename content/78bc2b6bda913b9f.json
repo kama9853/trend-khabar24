@@ -1,0 +1,70 @@
+{
+  "title": "Information regarding Rocchiccioli",
+  "description": "An investigation into recent news reports to verify information regarding the subject Rocchiccioli.",
+  "category": "General News",
+  "image_query": "news investigation, search, information verification",
+  "keywords": [
+    "Rocchiccioli news",
+    "Rocchiccioli update",
+    "Rocchiccioli information"
+  ],
+  "paragraphs": [
+    "A review of recent news headlines from major Australian publishers, including ABC News, WAtoday, and The Australian, has been conducted to identify information regarding the subject Rocchiccioli.",
+    "The provided source material does not contain any mentions, reports, or data concerning the subject. Consequently, the topic cannot be verified through the available independent news sources."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - How Australia's worst terror attack changed the future of surf lifesaving",
+      "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582"
+    },
+    {
+      "title": "WAtoday - Heatwave hits millions",
+      "url": "https://www.watoday.com.au/national/heatwave-hits-millions-20261212-p61lxw.html"
+    },
+    {
+      "title": "The Australian - Antisemitism: Left faction dominance corrupted Labor’s response to the hatred",
+      "url": "https://www.theaustralian.com.au/inquirer/government-fiddled-while-jewhatred-burned/news-story/a881697b1d3c2fe65996979708325a5c"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rocchiccioli",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq8GTrq_XV63xSvD8CokfiZ7tn1mOFZh9B1StWnKmrAej0iJM4xFwGXLwqifY",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "How Australia's worst terror attack changed the future of surf lifesaving",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq8GTrq_XV63xSvD8CokfiZ7tn1mOFZh9B1StWnKmrAej0iJM4xFwGXLwqifY"
+      },
+      {
+        "title": "Heatwave hits millions",
+        "source": "WAtoday",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPBY-vOwkOwGTVHSaDMpxoQH4G_fm_Gjt-YQnpEG3XachuJ7w5zSJGYkUd8Hc"
+      },
+      {
+        "title": "Antisemitism: Left faction dominance corrupted Labor’s response to the hatred",
+        "source": "The Australian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn7umh1_ihCVD9EyXs5aSNEwN9Tk1htd7RZxUaeWhnxv2slIQCg8AQUARpgr8"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "78bc2b6bda913b9f",
+  "created_at": "2026-12-12T10:47:09.524134+05:30"
+}

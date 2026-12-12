@@ -1,0 +1,68 @@
+{
+  "title": "بوسطن سيلتيكس يتغلب على سان أنطونيو سبيرز في دوري كرة السلة الأمريكي",
+  "description": "ملخص مباراة بوسطن سيلتيكس ضد سان أنطونيو سبيرز التي انتهت بفوز السيلتيكس بنتيجة 94-84 وفقاً للتقارير الرياضية.",
+  "category": "رياضة",
+  "image_query": "Boston Celtics vs San Antonio Spurs basketball game",
+  "keywords": [
+    "بوسطن سيلتيكس",
+    "سان أنطونيو سبيرز",
+    "نتائج دوري كرة السلة الأمريكي",
+    "مباراة سيلتيكس وسبيرز"
+  ],
+  "paragraphs": [
+    "حقق فريق بوسطن سيلتيكس فوزاً على فريق سان أنطونيو سبيرز بنتيجة 94-84 في المباراة التي جمعت بينهما، وفقاً لما أوردته شبكة NBA وESPN.",
+    "تأتي هذه النتيجة ضمن تغطية مباريات دوري كرة السلة الأمريكي للمحترفين، حيث انتهت المواجهة بتفوق السيلتيكس بفارق عشر نقاط عن منافسه سبيرز."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "NBA.com - LIVE | Spurs 84, Celtics 94",
+      "url": "https://www.nba.com/game/sas-vs-bos-0062600001"
+    },
+    {
+      "title": "ESPN - Celtics 94-84 Spurs (Dec 11, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909456"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "celtics vs spurs",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE",
+    "source": "NBA.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "LIVE | Spurs 84, Celtics 94",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE"
+      },
+      {
+        "title": "Celtics 94-84 Spurs (Dec 11, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG-BuGy9JDQtmfW5_iNcP4GvsqK_o7oNZZxMaNnuhhL-M6V7rLKNm-PliWZmw"
+      },
+      {
+        "title": "\"Our confidence is already high. This would be a great …",
+        "source": "HoopsHype",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaglHxWQfUvU90Yo1K8Jm922NzsRF0JnA63ffwtyEMnHocqQdO2HzXHQKY9no"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "ce53b11f5ae4c044",
+  "created_at": "2026-12-12T10:24:17.628771+05:30",
+  "image_retry_after": 1797075833,
+  "image_retry_version": 22
+}

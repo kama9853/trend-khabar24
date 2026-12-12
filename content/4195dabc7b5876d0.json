@@ -1,0 +1,68 @@
+{
+  "title": "バレーボールSVリーグ・オールスター戦、出場選手の変更を発表",
+  "description": "バレーボールのSVリーグオールスターゲームにおいて、出場予定だった選手2名の辞退と、代わりとなる追加選出選手が発表されました。",
+  "category": "スポーツ",
+  "image_query": "Japan volleyball league, SV League, volleyball player",
+  "keywords": [
+    "バレーボール",
+    "SVリーグ",
+    "オールスター",
+    "選手交代"
+  ],
+  "paragraphs": [
+    "バレーボールのSVリーグオールスターゲームを巡り、出場予定だったNEC川崎の山田二千華選手とSAGA久光の平山詩嫣選手が辞退することが公式に発表されました。",
+    "この発表を受け、代替選手として伊藤麻緒選手と柳千嘉選手が新たに追加選出されたことが、バレーボールキングおよび47NEWSにより報じられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "47NEWS - デンソー通信 ●柳がオールスター追加選出",
+      "url": "https://www.47news.jp/15368651.html"
+    },
+    {
+      "title": "バレーボールキング - NEC川崎・山田二千華とSAGA久光・平山詩嫣がSVオールスター出場を辞退 伊藤麻緒と柳千嘉が追加出場",
+      "url": "https://volleyballking.jp/article/99642/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "バレーボール",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 11 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi2F0eLlSCeOq7b3Y9xdnLT_nhgAQsxS9j4l44fQkWi0X8F26VQx413ERzCq4",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "バレー界に突如舞い込んだ悲報「え…」「大丈夫かな？」 開催約1か月前…公式発表に心配の声（THE ANSWER）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi2F0eLlSCeOq7b3Y9xdnLT_nhgAQsxS9j4l44fQkWi0X8F26VQx413ERzCq4"
+      },
+      {
+        "title": "デンソー通信 ●柳がオールスター追加選出",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E"
+      },
+      {
+        "title": "NEC川崎・山田二千華とSAGA久光・平山詩嫣がSVオールスター出場を辞退 伊藤麻緒と柳千嘉が追加出場",
+        "source": "バレーボールキング",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrCrJG7WfqNV_584N8yIqlZhDlZAsnQAsf3fBB-IUw_wkV5_9qj0dlp56_WEE"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "4195dabc7b5876d0",
+  "created_at": "2026-12-12T10:14:16.942791+05:30",
+  "image_retry_after": 1797075881,
+  "image_retry_version": 22
+}

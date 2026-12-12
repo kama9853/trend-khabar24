@@ -1,0 +1,66 @@
+{
+  "title": "Nvidia Stock Volatility: Jensen Huang Era Gains Erased",
+  "description": "Nvidia shares face significant market pressure, with recent reports indicating the stock has erased gains accumulated since Jensen Huang's return.",
+  "category": "Finance",
+  "image_query": "Nvidia logo, Jensen Huang, stock market trading screen",
+  "keywords": [
+    "Nvidia stock volatility",
+    "Jensen Huang Nvidia",
+    "Nvidia share price performance",
+    "Nvidia market valuation"
+  ],
+  "paragraphs": [
+    "Nvidia's stock has experienced a period of significant volatility, with recent reports from The New York Times indicating that the company has erased gains made since the return of CEO Jensen Huang. This downturn marks a challenging phase for the semiconductor giant, which has historically been a major driver of market momentum.",
+    "Yahoo Finance reports that the stock is currently testing a 13-year floor, reaching valuation levels not observed since 2008. While some analysts continue to speculate on the long-term growth potential of the company, the current market performance reflects broader concerns regarding Nvidia's recent valuation trajectory."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance - Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+    },
+    {
+      "title": "The New York Times - Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nvidia stock volatility jensen huang",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu6SwFwgh7rWU2jma8QghmodpYrpboRNQaDhC8AtxR1lmTEJLSPZB73Oi7uBs",
+    "source": "Yahoo Finance",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu6SwFwgh7rWU2jma8QghmodpYrpboRNQaDhC8AtxR1lmTEJLSPZB73Oi7uBs"
+      },
+      {
+        "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfX2iXyBrTrx_lV9UJHOBzeY9Fpu_jkqTLycVobIhcDQwbQ7UZl13nBf8YaeA"
+      },
+      {
+        "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
+        "source": "The Motley Fool",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNLAVS_k8MgZ05jzfuMHCFbJkgFac5ag7Phy-g-55rq3YO5oCSc_D8luToIzU"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "88a2bad79fcc99b8",
+  "created_at": "2026-12-12T10:19:36.171923+05:30"
+}

@@ -1,0 +1,71 @@
+{
+  "title": "La France accélère le développement d'un missile balistique conventionnel",
+  "description": "La France lance la préparation d'un nouveau missile balistique conventionnel de frappe dans la profondeur, un projet stratégique qui suscite des débats chez ses alliés.",
+  "category": "Défense",
+  "image_query": "French military missile, DGA defense technology, ballistic missile launch",
+  "keywords": [
+    "missile balistique français",
+    "DGA missile conventionnel",
+    "défense française",
+    "frappe dans la profondeur"
+  ],
+  "paragraphs": [
+    "La Direction générale de l'armement (DGA) a officiellement lancé les travaux préparatoires pour la conception d'un missile balistique conventionnel destiné à la frappe dans la profondeur, selon les informations rapportées par Mer et Marine.",
+    "Ce projet stratégique, visant à renforcer les capacités de défense face à la menace russe, fait l'objet d'une attention particulière. Les Echos soulignent que cette initiative française, qui porte sur des capacités de frappe à 2 500 km, suscite des critiques de la part du Royaume-Uni et de l'Allemagne, marquant une accélération notable de la France dans le domaine des missiles balistiques."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Les Echos - Frappes à 2.500 km : critiquée par le Royaume-Uni et l'Allemagne, la France accélère dans le missile balistique",
+      "url": "https://www.lesechos.fr/industrie-services/air-defense/missiles-a-2500-km-critiquee-par-le-royaume-uni-et-lallemagne-la-france-accelere-dans-le-missile-balistique-2267567"
+    },
+    {
+      "title": "Yahoo Life France - La France prépare des missiles qu’elle espère ne jamais avoir à utiliser : les dessous d’un projet stratégique face à la Russie",
+      "url": "https://fr.style.yahoo.com/france-pr%C3%A9pare-missiles-qu-esp%C3%A8re-160303229.html"
+    },
+    {
+      "title": "Mer et Marine - La DGA lance la préparation d’un missile balistique conventionnel de frappe dans la profondeur",
+      "url": "https://www.meretmarine.com/fr/defense/la-dga-lance-la-preparation-d-un-missile-balistique-conventionnel-de-frappe-dans-la-profondeur"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "missile balistique français",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 11 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShXgIER1CGf9isZVVyWK0FY5fJRLtQmzoQhGZVOqibGLKNdLoyfLT_4JPC0yU",
+    "source": "Les Echos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Frappes à 2.500 km : critiquée par le Royaume-Uni et l'Allemagne, la France accélère dans le missile balistique",
+        "source": "Les Echos",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShXgIER1CGf9isZVVyWK0FY5fJRLtQmzoQhGZVOqibGLKNdLoyfLT_4JPC0yU"
+      },
+      {
+        "title": "La France prépare des missiles qu’elle espère ne jamais avoir à utiliser : les dessous d’un projet stratégique face à la Russie",
+        "source": "Yahoo Life France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiTlP_6H3eglbD2YxOJO9ikja22tF6qXRVC_ZbcC_na-b29aED-t31aJ9bVPQ"
+      },
+      {
+        "title": "La DGA lance la préparation d’un missile balistique conventionnel de frappe dans la profondeur",
+        "source": "Mer et Marine",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYUYVUoLzn6H57nHtsfWZgScIUscOMxIPDgo2WJ0_wqbqzy4rDz9lwb4AVAPI"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "74c830cac5eb64bd",
+  "created_at": "2026-12-12T09:44:41.203717+05:30"
+}

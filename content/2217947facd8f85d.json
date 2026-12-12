@@ -1,0 +1,73 @@
+{
+  "title": "Performance de Baylor Scheierman lors de la victoire des Celtics",
+  "description": "Le joueur des Celtics Baylor Scheierman a contribué à la victoire de son équipe avec 14 points inscrits, incluant quatre paniers à trois points.",
+  "category": "Sport",
+  "image_query": "Baylor Scheierman Boston Celtics basketball game",
+  "keywords": [
+    "Baylor Scheierman",
+    "Celtics NBA Cup",
+    "résultats NBA",
+    "statistiques Baylor Scheierman"
+  ],
+  "paragraphs": [
+    "Lors d'une récente rencontre, le joueur des Boston Celtics, Baylor Scheierman, s'est illustré en inscrivant 14 points. Selon NBC Sports, sa performance a été marquée par la réussite de quatre tirs à trois points, contribuant ainsi au succès de son équipe.",
+    "Cette prestation s'inscrit dans un contexte de compétition intense pour les Celtics, qui ont notamment été suivis lors de la finale de la NBA Cup, comme le rapportent ESPN et le site officiel de la NBA."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC Sports - Baylor Scheierman has 14 points, four threes in win",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/baylor-scheierman-has-14-points-four-threes-in-win"
+    },
+    {
+      "title": "NBA.com - LIVE | Spurs 84, Celtics 94",
+      "url": "https://www.nba.com/game/sas-vs-bos-0062600001"
+    },
+    {
+      "title": "ESPN - NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+      "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "baylor scheierman",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvuidcv-b09NVzMm2wiCYNOESoALHfUg366bqShuyHPcnPUL5gY9Vsba920Xo",
+    "source": "NBC Sports",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Baylor Scheierman has 14 points, four threes in win",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvuidcv-b09NVzMm2wiCYNOESoALHfUg366bqShuyHPcnPUL5gY9Vsba920Xo"
+      },
+      {
+        "title": "LIVE | Spurs 84, Celtics 94",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE"
+      },
+      {
+        "title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiFC4UDmUeuF8omnlisDzH3gFszklhkcFmwOEyygZo_SDeWuQNPVXdzZPjgtA"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "2217947facd8f85d",
+  "created_at": "2026-12-12T10:21:16.229915+05:30",
+  "image_retry_after": 1797075838,
+  "image_retry_version": 22
+}

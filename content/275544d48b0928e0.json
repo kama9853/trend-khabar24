@@ -1,0 +1,73 @@
+{
+  "title": "Boxkampf: Martin Bakole besiegt Deontay Wilder durch K.o.",
+  "description": "Der kongolesische Boxer Martin Bakole hat sich in einem beachteten Duell gegen Deontay Wilder durchgesetzt und den Kampf vorzeitig für sich entschieden.",
+  "category": "Sport",
+  "image_query": "Martin Bakole vs Deontay Wilder boxing match",
+  "keywords": [
+    "Martin Bakole",
+    "Deontay Wilder",
+    "Boxen Ergebnis",
+    "Boxkampf heute"
+  ],
+  "paragraphs": [
+    "Der kongolesische Boxer Martin Bakole konnte sich in einem sportlich bedeutenden Duell gegen den US-Amerikaner Deontay Wilder durchsetzen. Wie Sport News Africa berichtet, endete der Kampf in Cardiff bereits in der dritten Runde mit einem K.o.-Sieg für Bakole.",
+    "Im Vorfeld des Aufeinandertreffens berichteten Medien wie RFI über die sportliche Relevanz des Kampfes für Bakole. Zudem thematisierte 7Sur7.cd die physischen Voraussetzungen der Kontrahenten und wies auf einen Gewichtsunterschied von 38 Kilogramm bei der offiziellen Einwaage hin."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "RFI - Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+      "url": "https://www.rfi.fr/fr/sports/20261211-boxe-le-congolais-martin-bakole-%C3%A0-la-relance-face-au-redoutable-deontay-wilder"
+    },
+    {
+      "title": "7Sur7.cd - BOXE : 38 kg séparent Martin Bakole de Deontay Wilder à la pesée",
+      "url": "https://7sur7.cd/2026/12/11/boxe-38-kg-separent-martin-bakole-de-deontay-wilder-la-pesee"
+    },
+    {
+      "title": "Sport News Africa - Bakole bat Wilder par K.-O. : le récit du combat · SNA",
+      "url": "https://sportnewsafrica.com/actualites/martin-bakole-deontay-wilder-ko-troisieme-round-cardiff/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "martin bakole",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 11 Dec 2026 16:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpygI5wbX0_aTDTqRBTUk_ZC-SPJsCrzfow47GHzHYJWS2VophTo8QFFSDm-s",
+    "source": "RFI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+        "source": "RFI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpygI5wbX0_aTDTqRBTUk_ZC-SPJsCrzfow47GHzHYJWS2VophTo8QFFSDm-s"
+      },
+      {
+        "title": "BOXE : 38 kg séparent Martin Bakole de Deontay Wilder à la pesée",
+        "source": "7Sur7.cd",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9FvXg6scMl1OD4ark3ZbMXAW-wzonYETPidKEORk-6mtw6nYJRHPBzCwn1C4"
+      },
+      {
+        "title": "Bakole bat Wilder par K.-O. : le récit du combat · SNA",
+        "source": "Sport News Africa",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE1IJ9DV-nBkIEuIPBL_2hNNrUoRCtJORf4n07jEZtgSIBW39xrqj_b6rsZ3A"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "275544d48b0928e0",
+  "created_at": "2026-12-12T10:10:20.028283+05:30",
+  "image_retry_after": 1797075889,
+  "image_retry_version": 22
+}

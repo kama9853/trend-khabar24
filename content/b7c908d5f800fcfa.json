@@ -1,0 +1,68 @@
+{
+  "title": "Boston Celtics besiegen San Antonio Spurs mit 94:84",
+  "description": "Die Boston Celtics konnten sich in einem NBA-Spiel gegen die San Antonio Spurs durchsetzen. Hier ist die Zusammenfassung des 94:84-Ergebnisses.",
+  "category": "Sport",
+  "image_query": "Boston Celtics vs San Antonio Spurs basketball game",
+  "keywords": [
+    "Celtics Spurs Ergebnis",
+    "NBA Spielbericht",
+    "Boston Celtics Sieg",
+    "San Antonio Spurs NBA"
+  ],
+  "paragraphs": [
+    "In einer NBA-Begegnung am 11. Dezember 2026 konnten die Boston Celtics einen Sieg gegen die San Antonio Spurs verbuchen. Das Spiel endete mit einem Endstand von 94:84 zugunsten der Celtics.",
+    "Sowohl NBA.com als auch ESPN bestätigen das Ergebnis von 94:84 für Boston. Weitere Details zum Spielverlauf wurden in den vorliegenden Quellen nicht spezifiziert."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "NBA.com - LIVE | Spurs 84, Celtics 94",
+      "url": "https://www.nba.com/game/sas-vs-bos-0062600001"
+    },
+    {
+      "title": "ESPN - Celtics 94-84 Spurs (Dec 11, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401909456"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "celtics – spurs",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 11 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE",
+    "source": "NBA.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "LIVE | Spurs 84, Celtics 94",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE"
+      },
+      {
+        "title": "Celtics 94-84 Spurs (Dec 11, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG-BuGy9JDQtmfW5_iNcP4GvsqK_o7oNZZxMaNnuhhL-M6V7rLKNm-PliWZmw"
+      },
+      {
+        "title": "\"Our confidence is already high. This would be a great …",
+        "source": "HoopsHype",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaglHxWQfUvU90Yo1K8Jm922NzsRF0JnA63ffwtyEMnHocqQdO2HzXHQKY9no"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "b7c908d5f800fcfa",
+  "created_at": "2026-12-12T10:30:29.338608+05:30",
+  "image_retry_after": 1797075822,
+  "image_retry_version": 22
+}

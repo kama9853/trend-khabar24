@@ -1,0 +1,73 @@
+{
+  "title": "Game Awards 2026: GTA 6 gewinnt acht Auszeichnungen",
+  "description": "Bei den Game Awards 2026 konnte sich GTA 6 insgesamt acht Preise sichern. Die Erfolge des Spiels wirkten sich zudem auf den Aktienkurs von Take-Two aus.",
+  "category": "Technologie",
+  "image_query": "GTA 6 Game Awards 2026 trophy",
+  "keywords": [
+    "Game Awards 2026",
+    "GTA 6 Gewinner",
+    "Take-Two Aktie",
+    "Gaming Nachrichten"
+  ],
+  "paragraphs": [
+    "Das Videospiel \"GTA 6\" war der große Gewinner der diesjährigen Game Awards 2026. Wie unter anderem BILD, Finanzen.net und der Spiegel berichten, wurde der Titel mit insgesamt acht Auszeichnungen prämiert.",
+    "Der Erfolg des Spiels hatte laut Finanzen.net auch Auswirkungen auf den Finanzmarkt, wo die Aktie des Publishers Take-Two an der NASDAQ zulegen konnte. Während der Preisverleihung kam es laut Spiegel zudem zu einem Boykottaufruf gegen Xbox."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BILD - Game Awards 2026: Alle Gewinner und der große GTA-6-Rekord",
+      "url": "https://www.bild.de/leben-wissen/digital/game-awards-2026-alle-gewinner-und-der-grosse-gta-6-rekord-6b1bb9aedada07c247d814a2"
+    },
+    {
+      "title": "Finanzen.net - Take-Two-Aktie steigt an der NASDAQ: \"GTA 6\" gewinnt acht Auszeichnungen bei den Game Awards",
+      "url": "https://www.finanzen.net/nachricht/aktien/gaming-branche-take-two-aktie-fester-gta-6-raeumt-preise-bei-den-game-awards-2026-ab-00-16113115"
+    },
+    {
+      "title": "Spiegel - Game Awards 2026: Acht Preise für »GTA 6«, ein Boykottaufruf gegen Xbox",
+      "url": "https://www.spiegel.de/netzwelt/games/game-awards-2026-acht-preise-fuer-gta-6-ein-boykottaufruf-gegen-xbox-a-494821f2-9163-4983-b325-970a876d0e66"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "spiele",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 11 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtkMty49dnqm8THZ4IRWsX-JTaLRIuESa-wPzv6QWt5uvQEu3DsgJwStsYhUU",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Game Awards 2026: Alle Gewinner und der große GTA-6-Rekord",
+        "source": "BILD",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtkMty49dnqm8THZ4IRWsX-JTaLRIuESa-wPzv6QWt5uvQEu3DsgJwStsYhUU"
+      },
+      {
+        "title": "Take-Two-Aktie steigt an der NASDAQ: \"GTA 6\" gewinnt acht Auszeichnungen bei den Game Awards",
+        "source": "Finanzen.net",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLKbmTRw4Cfiphq0N95_x7u1ZB9FTpT1mPvZ-63sY6DjuPTEnyY0Xn1cRn-Dw"
+      },
+      {
+        "title": "Game Awards 2026: Acht Preise für »GTA 6«, ein Boykottaufruf gegen Xbox",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRC_m1lFGxGWpiwNar1f78Fq5GpUVIEQCpnX8CbJ_x9lUaMtiWcKOfiZcLApbU"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "f805c01da5ffecda",
+  "created_at": "2026-12-12T09:52:57.031354+05:30",
+  "image_retry_after": 1797075947,
+  "image_retry_version": 22
+}

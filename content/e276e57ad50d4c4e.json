@@ -1,0 +1,66 @@
+{
+  "title": "Câmara dos Deputados promulga PEC do ajuste fiscal",
+  "description": "A Câmara dos Deputados aprovou e promulgou a PEC do ajuste fiscal em dois turnos, conforme informações oficiais do portal da Casa.",
+  "category": "Política",
+  "image_query": "Brazilian Chamber of Deputies, legislative session, Brazil politics",
+  "keywords": [
+    "PEC do ajuste fiscal",
+    "Câmara dos Deputados",
+    "aprovação PEC ajuste fiscal",
+    "política brasileira"
+  ],
+  "paragraphs": [
+    "A Câmara dos Deputados concluiu a votação da Proposta de Emenda à Constituição (PEC) do ajuste fiscal. O texto foi aprovado em dois turnos e a promulgação ocorreu nesta sexta-feira, segundo informações do Portal da Câmara dos Deputados.",
+    "O tema tem gerado debates sobre a atuação do Congresso Nacional, com críticas editoriais publicadas pelo jornal O Globo sobre as prioridades legislativas em relação ao cenário econômico do país."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Portal da Câmara dos Deputados - Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
+      "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"
+    },
+    {
+      "title": "O GLOBO - Congresso se mostra mais preocupado com o próprio dinheiro que com o país",
+      "url": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/congresso-se-mostra-mais-preocupado-com-o-proprio-dinheiro-que-com-o-pais.ghtml"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "boletim",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 11 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZ8MGpxDECl0DfsICoOb-RAXrK2Rp9crN66MXYPf0Pc2yLtA3uB-bC76bXiY",
+    "source": "APP-Sindicato",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Boletim APP – 11 de dezembro",
+        "source": "APP-Sindicato",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZ8MGpxDECl0DfsICoOb-RAXrK2Rp9crN66MXYPf0Pc2yLtA3uB-bC76bXiY"
+      },
+      {
+        "title": "Câmara aprova PEC do ajuste fiscal em dois turnos; texto foi promulgado nesta sexta-feira",
+        "source": "Portal da Câmara dos Deputados",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKEfCrjzA3sOgGvZvPifiKUF8_r5zCmz7Aifzru6mOvv7SW3aziCKkN6Adj5c"
+      },
+      {
+        "title": "Congresso se mostra mais preocupado com o próprio dinheiro que com o país",
+        "source": "O GLOBO",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO24lxNAk5UWJoB-TWVeOwiTGle9n4ZDr7e-1JerHqVnssnFmIezf07uebs-A"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "e276e57ad50d4c4e",
+  "created_at": "2026-12-12T09:46:07.131426+05:30"
+}

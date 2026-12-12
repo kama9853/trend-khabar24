@@ -1,0 +1,73 @@
+{
+  "title": "Mike Tyson gewinnt Rechtsstreit um geplatzte Werbekampagne",
+  "description": "Der ehemalige Boxweltmeister Mike Tyson hat einen Rechtsstreit gegen ein Glücksspielunternehmen gewonnen, nachdem eine geplante Werbekampagne nicht zustande kam.",
+  "category": "Sport",
+  "image_query": "Mike Tyson, boxing legend, court case",
+  "keywords": [
+    "Mike Tyson Rechtsstreit",
+    "Mike Tyson Klage",
+    "Mike Tyson Glücksspiel Werbung",
+    "Mike Tyson Nachrichten"
+  ],
+  "paragraphs": [
+    "Der ehemalige Boxweltmeister Mike Tyson hat einen juristischen Erfolg erzielt. Wie unter anderem die Daily Mail und die Anadolu Ajansı berichten, entschied ein Gericht zugunsten des Sportlers in einem Rechtsstreit mit einem Glücksspielunternehmen.",
+    "Hintergrund des Verfahrens war eine geplante Werbekampagne, die nicht wie vorgesehen umgesetzt wurde. Laut Berichten der Peoples Gazette Nigeria sprach das Gericht Tyson eine Entschädigung in Millionenhöhe zu, nachdem der Deal für die Werbeaktion, die unter anderem einen sprechenden Riesen-Tauben-Charakter vorsah, gescheitert war."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Daily Mail - Tyson wins court battle after pulling out of 'talking pigeon' ad",
+      "url": "https://www.dailymail.com/news/article-16362749/Mike-Tyson-wins-court-battle-gambling-firm-talking-giant-pigeon.html"
+    },
+    {
+      "title": "Peoples Gazette Nigeria - Jake Paul Fight: Mike Tyson wins £1.5 million lawsuit over pigeon advert",
+      "url": "https://gazettengr.com/jake-paul-fight-mike-tyson-wins-1-5-million-lawsuit-over-pigeon-advert/"
+    },
+    {
+      "title": "Anadolu Ajansı - Mike Tyson wins lawsuit over abandoned $2M betting promotion deal",
+      "url": "https://www.aa.com.tr/en/americas/mike-tyson-wins-lawsuit-over-abandoned-2m-betting-promotion-deal/4156082"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mike tyson",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 11 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM3GrQ8j4z7-svNXRRf43qw7vn8dvJcilRC6BcY17Aiqo0rOypYCJGSYyMZKw",
+    "source": "Daily Mail",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tyson wins court battle after pulling out of 'talking pigeon' ad",
+        "source": "Daily Mail",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM3GrQ8j4z7-svNXRRf43qw7vn8dvJcilRC6BcY17Aiqo0rOypYCJGSYyMZKw"
+      },
+      {
+        "title": "Jake Paul Fight: Mike Tyson wins £1.5 million lawsuit over pigeon advert",
+        "source": "Peoples Gazette Nigeria",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBl48cYREdcRslDfb9WyhQ_yfl5dIStliCa1piqhZkA_qa4hqWxei5sBsKVv4"
+      },
+      {
+        "title": "Mike Tyson wins lawsuit over abandoned $2M betting promotion deal",
+        "source": "Anadolu Ajansı",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuOq82DH8TXQm7ILshXDJVZHewGYzBJFnMlGP_jRPdXYI_qdPfjH7d8nTiQoI"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "3cf399d8be956fd2",
+  "created_at": "2026-12-12T11:06:35.591766+05:30",
+  "image_retry_after": 1797075720,
+  "image_retry_version": 22
+}

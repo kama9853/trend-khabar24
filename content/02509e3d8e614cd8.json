@@ -1,0 +1,73 @@
+{
+  "title": "Finale NBA Cup : Boston Celtics contre San Antonio Spurs",
+  "description": "Retrouvez les informations sur la finale de la NBA Cup opposant les Boston Celtics aux San Antonio Spurs de Victor Wembanyama.",
+  "category": "Sport",
+  "image_query": "Victor Wembanyama Boston Celtics San Antonio Spurs NBA Cup",
+  "keywords": [
+    "Boston Celtics San Antonio Spurs",
+    "finale NBA Cup",
+    "Victor Wembanyama NBA Cup",
+    "match Celtics Spurs"
+  ],
+  "paragraphs": [
+    "La finale de la NBA Cup met aux prises les Boston Celtics et les San Antonio Spurs, comme l'indique Le Parisien. Cet événement sportif majeur suscite l'attention des observateurs, alors que la performance individuelle des joueurs est scrutée.",
+    "De son côté, L'Équipe souligne la performance de Victor Wembanyama, auteur de 30 points lors d'une rencontre de NBA Cup. Parallèlement, Eurosport analyse les enjeux tactiques pour les Spurs, notamment leur adresse à trois points, un facteur jugé déterminant pour leur progression dans la ligue."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Eurosport - Ce \"détail\" qui empêche les Spurs d'écraser la NBA",
+      "url": "https://www.eurosport.fr/basketball/nba/2026-2027/ladresse-a-trois-points-ce-detail-qui-empeche-les-san-antonio-spurs-de-victor-wembanyama-decraser-la-nba_sto23363079/story.shtml"
+    },
+    {
+      "title": "L'Équipe - Vidéo : les 30 points inscrits par Victor Wembanyama en finale de NBA Cup | Basket - NBA",
+      "url": "https://www.lequipe.fr/Basket/Video/Nba-video-les-30-points-inscrits-par-victor-wembanyama-en-finale-de-nba-cup/20247486"
+    },
+    {
+      "title": "Le Parisien - Boston Celtics-San Antonio Spurs : à quelle heure et sur quelle chaîne TV voir la finale de la NBA Cup",
+      "url": "https://www.leparisien.fr/sports/basket/boston-celtics-san-antonio-spurs-a-quelle-heure-et-sur-quelle-chaine-tv-voir-la-finale-de-la-nba-cup-11-12-2026-IR2KSHO4CBH5TACDH7IIOQOGIE.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "statistiques de match du joueur celtics – spurs de san antonio",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 11 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtUQLkJbXKmxGlYDsSVAJ6wCBA1T0kQ-34ushSchi2R9hqEGlzy9EQLMB2Jw4",
+    "source": "Eurosport",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ce \"détail\" qui empêche les Spurs d'écraser la NBA",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtUQLkJbXKmxGlYDsSVAJ6wCBA1T0kQ-34ushSchi2R9hqEGlzy9EQLMB2Jw4"
+      },
+      {
+        "title": "Vidéo : les 30 points inscrits par Victor Wembanyama en finale de NBA Cup | Basket - NBA",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz4YwZ7so0-DAm77TvH2dQbm50wo2xPJq3zb0xY3DDC8uzGtzi45RdErtpcx0"
+      },
+      {
+        "title": "Boston Celtics-San Antonio Spurs : à quelle heure et sur quelle chaîne TV voir la finale de la NBA Cup",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjsc5CjrLzK-AiJj0dNRVyC0_NkmClfB4ueKzIwDZ3JMS9-owveoFDr_qGSJM"
+      }
+    ]
+  },
+  "date": "2026-12-12",
+  "slug": "02509e3d8e614cd8",
+  "created_at": "2026-12-12T10:11:10.770912+05:30",
+  "image_retry_after": 1797075887,
+  "image_retry_version": 22
+}
