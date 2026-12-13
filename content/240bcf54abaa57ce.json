@@ -1,0 +1,73 @@
+{
+  "title": "Verkaufsoffener Sonntag in Leipzig: Geschäfte öffnen zum dritten Advent",
+  "description": "Anlässlich des Weihnachtsmarktes laden die Geschäfte in Leipzig am dritten Adventssonntag zu einem verkaufsoffenen Sonntag ein.",
+  "category": "Lokales",
+  "image_query": "Leipzig Christmas market shopping street",
+  "keywords": [
+    "verkaufsoffener sonntag leipzig",
+    "weihnachtseinkauf leipzig",
+    "leipzig verkaufsoffener sonntag 3. advent",
+    "geschäfte leipzig sonntag geöffnet"
+  ],
+  "paragraphs": [
+    "In Leipzig haben Besucher und Einwohner am dritten Adventswochenende die Gelegenheit für einen ausgedehnten Weihnachtsbummel. Wie unter anderem t-online und die Leipziger Volkszeitung berichten, öffnen die Geschäfte in der Stadt an diesem Sonntag ihre Türen.",
+    "Die Maßnahme ist eng mit dem laufenden Weihnachtsmarkt verknüpft, der zum Einkaufen in die Innenstadt einlädt. Auch das Portal HalleSpektrum bestätigt, dass Leipzig für den Weihnachtseinkauf am Sonntag öffnet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "t-online – Leipzig - Zum Weihnachtsmarkt in Leipzig: Hier öffnen die Geschäfte an diesem Sonntag",
+      "url": "https://leipzig.t-online.de/region/leipzig/id_101568520/verkaufsoffener-sonntag-in-leipzig-hier-oeffnen-geschaefte-am-3-advent.html"
+    },
+    {
+      "title": "HalleSpektrum.de - Verkaufsoffener Sonntag: Halle und Leipzig laden zum Weihnachtseinkauf ein",
+      "url": "https://hallespektrum.de/kurz-knapp/verkaufsoffener-sonntag-halle-und-leipzig-laden-zum-weihnachtseinkauf-ein/480499/"
+    },
+    {
+      "title": "LVZ - Leipziger Volkszeitung - Verkaufsoffener Sonntag in Leipzig lädt zum Weihnachtsbummel ein",
+      "url": "https://www.lvz.de/lokales/leipzig/verkaufsoffener-sonntag-in-leipzig-laedt-zum-weihnachtsbummel-ein-3JU2WSICIZAG3MF7RWZMFPSMLM.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "verkaufsoffener sonntag leipzig",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpIBSroCAwXIy5wHzgIKBAWZ87dtQPuyAWdjuscjDW3ImyXE8OZMtb2tUcRnU",
+    "source": "t-online – Leipzig",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Zum Weihnachtsmarkt in Leipzig: Hier öffnen die Geschäfte an diesem Sonntag",
+        "source": "t-online – Leipzig",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpIBSroCAwXIy5wHzgIKBAWZ87dtQPuyAWdjuscjDW3ImyXE8OZMtb2tUcRnU"
+      },
+      {
+        "title": "Verkaufsoffener Sonntag: Halle und Leipzig laden zum Weihnachtseinkauf ein",
+        "source": "HalleSpektrum.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1tvB4bU8Ukyf6Q-jw5jXOq29M1Zrqp6m8bIm_wFsBH7zydALnNS17M1Gj3Gg"
+      },
+      {
+        "title": "Verkaufsoffener Sonntag in Leipzig lädt zum Weihnachtsbummel ein",
+        "source": "LVZ - Leipziger Volkszeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqTCSQYxdCk4yhFYA6HLhyxiPcuHTv9Q041zCS8Butc70z5T1kFuJvMDxW8iM"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "240bcf54abaa57ce",
+  "created_at": "2026-12-13T13:50:42.541058+05:30",
+  "image_retry_after": 1797172506,
+  "image_retry_version": 22
+}

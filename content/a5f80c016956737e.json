@@ -1,0 +1,86 @@
+{
+  "title": "Tödlicher Wohnungsbrand in Essen: Eine Person verstorben",
+  "description": "Bei einem Wohnungsbrand in einem Mehrfamilienhaus in Essen ist eine Person ums Leben gekommen. Die Feuerwehr war mit einem Großeinsatz vor Ort.",
+  "category": "Nachrichten",
+  "image_query": "fire department Essen, emergency services, residential fire, fire truck",
+  "keywords": [
+    "Feuerwehr Essen",
+    "Wohnungsbrand Essen",
+    "Essen Brand aktuell",
+    "Großeinsatz Feuerwehr Essen"
+  ],
+  "paragraphs": [
+    "Bei einem Wohnungsbrand in einem Mehrfamilienhaus in Essen ist eine Person ums Leben gekommen. Wie unter anderem die WAZ und Radio Essen berichten, war die Feuerwehr mit einem Großeinsatz vor Ort, um den Brand zu bekämpfen.",
+    "Weitere Details zu den Hintergründen des Vorfalls oder zur Identität der verstorbenen Person wurden bisher nicht bekannt gegeben. Die Einsatzkräfte waren aufgrund der Schwere des Brandes in dem Mehrfamilienhaus gefordert."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "WELT - Wohnungsbrand in Essen fordert ein Todesopfer",
+      "url": "https://www.welt.de/regionales/nrw/article6b1dbbd68324fcf23b7423d4/wohnungsbrand-in-essen-fordert-ein-todesopfer.html"
+    },
+    {
+      "title": "Radio Essen - Wohnungsbrand in einem Mehrfamilienhaus - eine Person verstorben",
+      "url": "https://www.radioessen.de/artikel/wohnungsbrand-in-einem-mehrfamilienhaus-eine-person-verstorben-2831301"
+    },
+    {
+      "title": "WAZ - Toter bei Wohnungsbrand in Essen: Feuerwehr im Großeinsatz in Mehrfamilienhaus",
+      "url": "https://www.waz.de/lokales/essen/article413929246/toter-bei-wohnungsbrand-in-essen-feuerwehr-im-grosseinsatz-in-mehrfamilienhaus.html"
+    },
+    {
+      "title": "Presseportal - FW-E: Wohnungsbrand in einem Mehrfamilienhaus - eine Person verstorben - Presseportal",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRZVp3Y0ZqVC1vVDk0eWhuVTR2c0Q5bzF1Q2hiQTFlUFM5b2RRTUJWNHVSX05HVkhtWlZYSmx4Mm4zaC1sX19Mc29kNXlMdVVYQ013TkxvUllvLWItT0tEWmM1cWE?oc=5"
+    },
+    {
+      "title": "Westdeutsche Zeitung - Wohnungsbrand in Essen fordert ein Todesopfer - Westdeutsche Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjhfdXBBenlmSGxtV1laSm5yekVBcXFhWWt3eGVvSzRWZTVZSGxVWVJWaWxLMlBlWmh3WDc3cFV1R1NoMDFqYXYxZXY1VGtXaVJqZkVfRDRVLW1hS3dLaHE4SjZoV3FXMWN6LVZocm9ZVjhxVFJ0a2tFWXBoYmVjM1RJUDJTUklI?oc=5"
+    },
+    {
+      "title": "MV Online - Wohnungsbrand in Essen fordert ein Todesopfer - MV Online",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uQm1pWkhOQk5BSXpQajVSdU5XN191UVpncVZZQjFaLURBSzBWMm5qMHhFV0d2RWlaWkNkeF8xQ28xaEZFLVo4VEVUVmVfc1AydWc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "feuerwehr essen",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 12 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTye4SrYDwoa42SUs086aQ83uaCJnE8iTxMSJ9OE2KaD31WnavzNRQ0DMDjiSk",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wohnungsbrand in Essen fordert ein Todesopfer",
+        "source": "WELT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTye4SrYDwoa42SUs086aQ83uaCJnE8iTxMSJ9OE2KaD31WnavzNRQ0DMDjiSk"
+      },
+      {
+        "title": "Wohnungsbrand in einem Mehrfamilienhaus - eine Person verstorben",
+        "source": "Radio Essen",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROPnoqeQzRjjF5EKBsRT4KU9NojtNTdt-tiNKzy5-4t2HcXQqKeg-qmmkGWZk"
+      },
+      {
+        "title": "Toter bei Wohnungsbrand in Essen: Feuerwehr im Großeinsatz in Mehrfamilienhaus",
+        "source": "WAZ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVo2RcRo2BqfF-OZBzzjkApXUGxZjhFP_8mFJAApyE4kHjUpF0dyXb62eXrbc"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "a5f80c016956737e",
+  "created_at": "2026-12-13T14:00:12.129684+05:30"
+}

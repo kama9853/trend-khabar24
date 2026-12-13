@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "79f35ace0bf6b98a",
   "created_at": "2026-12-13T01:04:11.221593+05:30",
-  "image_retry_after": 1797127046,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Gabriel_Jesus_2015.jpg/1280px-Gabriel_Jesus_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Jesus_2015.jpg",
+    "author": "Roberto Sabino",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Gabriel Jesus 2015.jpg",
+    "description": "Gabriel Fernando de Jesus, known as Gabriel Jesus, is a brazilian football player",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/79f35ace0bf6b98a-51e0364d3fb5.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: गैब्रियल जीसस अपने करियर का अंत पल्मीरास क्लब के साथ करना चाहते हैं",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

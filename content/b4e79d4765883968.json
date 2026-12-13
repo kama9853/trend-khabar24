@@ -1,0 +1,73 @@
+{
+  "title": "Global Progress in Nuclear Fusion Research",
+  "description": "Recent advancements in nuclear fusion technology are being reported as international research teams achieve new records in plasma temperature and duration.",
+  "category": "Science and Technology",
+  "image_query": "nuclear fusion reactor plasma experiment",
+  "keywords": [
+    "nuclear fusion progress",
+    "fusion energy research",
+    "plasma reactor records",
+    "clean energy technology"
+  ],
+  "paragraphs": [
+    "Recent reports highlight significant milestones in the field of nuclear fusion, with research teams in France and China achieving notable breakthroughs. According to Numerama, a French artificial sun project has successfully surpassed its previous performance records.",
+    "Meanwhile, 01net.com and Slate.fr report that Chinese research efforts have also reached new heights, with a reactor maintaining extreme temperatures for extended periods. These developments are being closely watched as potential steps toward the future of sustainable energy production."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Numerama - Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+      "url": "https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html"
+    },
+    {
+      "title": "Slate.fr - Trois heures à 10 millions de degrés: la prouesse d'un réacteur chinois relance les espoirs de fusion nucléaire",
+      "url": "https://www.slate.fr/sciences/10534-essais-reacteur-fusion-chine-plasma-energie-verte-electricite"
+    },
+    {
+      "title": "01net.com - Fusion nucléaire : une start-up chinoise pulvérise le record de la France",
+      "url": "https://www.01net.com/actualites/fusion-nucleaire-une-start-up-chinoise-pulverise-le-record-de-la-france.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fusion nucléaire",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 21:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHjLbzy_osxL6YSCQA1ZxOK2_-e3PE0KnoCV8uA_C_PlS1mdQwUaSY0Gc5H0",
+    "source": "Numerama",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fusion nucléaire : le soleil artificiel français pulvérise son propre record",
+        "source": "Numerama",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjHjLbzy_osxL6YSCQA1ZxOK2_-e3PE0KnoCV8uA_C_PlS1mdQwUaSY0Gc5H0"
+      },
+      {
+        "title": "Trois heures à 10 millions de degrés: la prouesse d'un réacteur chinois relance les espoirs de fusion nucléaire",
+        "source": "Slate.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtViQSnzYxq_701w7v17CIy7nXjRxB-B-0Ob9a7fH7AgBEBtprh7qjjzUwu0M"
+      },
+      {
+        "title": "Fusion nucléaire : une start-up chinoise pulvérise le record de la France",
+        "source": "01net.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt4MHq9Cf6RzG5kImg13CUAtoqjGnaUkB8Uz3q5GxAOaXIZMrXc302IfH_CS0"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "b4e79d4765883968",
+  "created_at": "2026-12-13T13:46:25.924427+05:30",
+  "image_retry_after": 1797172578,
+  "image_retry_version": 22
+}

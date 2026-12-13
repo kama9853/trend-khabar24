@@ -1,0 +1,66 @@
+{
+  "title": "Explosão em fábrica na Sérvia deixa mortos e mais de mil feridos",
+  "description": "Uma série de explosões em uma fábrica de explosivos na Sérvia resultou em 11 mortes e centenas de feridos, levando o governo a decretar luto nacional.",
+  "category": "Notícias Internacionais",
+  "image_query": "explosion factory Serbia emergency response",
+  "keywords": [
+    "explosão fábrica na Sérvia",
+    "Sérvia luto nacional",
+    "acidente fábrica explosivos Sérvia",
+    "vítimas explosão Sérvia"
+  ],
+  "paragraphs": [
+    "Uma série de explosões em uma fábrica de explosivos na Sérvia deixou ao menos 11 pessoas mortas e centenas de feridos, segundo informações de diversos veículos de imprensa. O governo sérvio decretou luto nacional de três dias em resposta à tragédia.",
+    "Embora o número exato de feridos varie entre as fontes — com relatos que mencionam desde 700 até mais de 1.800 pessoas atingidas —, autoridades e veículos como a CNN Brasil e o G1 confirmam o saldo de 11 óbitos. As causas do incidente, que ocorreu em uma unidade apontada como de alto risco, ainda estão sob investigação, com hipóteses que incluem erro humano e sabotagem, conforme reportado pelo InfoMoney."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    8
+  ],
+  "sources": [
+    {
+      "title": "G1 - Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml"
+    },
+    {
+      "title": "CNN Brasil - Explosões em fábrica da Sérvia deixam 11 mortos e mais de 1.770 feridos - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3M4a3YwRTBXbzVreU1CSktwS2hsZDN5LU5iT2NaSlRKNWtRcFRpZWNSck1yc3NJMWpoS2RGcmNWZElDaWQ0OS00MEU0eWNzZVdhQ2xvSGNEZkZSR2FpSVRlNmYwRWR6QVkxMHFLQm01ZG8xQTlSZnBYTHlWb1oxY3ZkODRwWmhvWHZKOElzYUl5eHhnRy1KZWhBUzg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "explosão fábrica na servia",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sat, 12 Dec 2026 23:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRP_HupmzrvtMZtQR_pSRQKUa_BNB1dhW_DyOO8HaUceSaY-eXWCnsZm6dGWA",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRP_HupmzrvtMZtQR_pSRQKUa_BNB1dhW_DyOO8HaUceSaY-eXWCnsZm6dGWA"
+      },
+      {
+        "title": "Sérvia decreta luto nacional após explosão mortal em fábrica de explosivos",
+        "source": "Euronews",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd8l_5_J6rlRvmuFsaeWBYKZ-Ui_ru5SQyfZoq4BrRRIoDfXRV-61iOPL9k1Q"
+      },
+      {
+        "title": "Explosão em fábrica na Sérvia causa mortes e centenas de feridos",
+        "source": "R7",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUX77OKZ43n2C-7Wcz3XwOtmMr5iTrbIu-zO2hzSOJed69Goa8-Cp5ZLf5YxM"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "2957011ca705cd0a",
+  "created_at": "2026-12-13T13:43:02.072114+05:30"
+}

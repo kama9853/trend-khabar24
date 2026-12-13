@@ -1,0 +1,74 @@
+{
+  "title": "Santiago Abascal propone un eje político entre Roma, Madrid y París",
+  "description": "El líder de Vox, Santiago Abascal, aboga por una alianza europea junto a Giorgia Meloni y busca una mayor influencia política en el continente.",
+  "category": "Política",
+  "image_query": "Santiago Abascal Giorgia Meloni political meeting",
+  "keywords": [
+    "Santiago Abascal",
+    "alianza ultra europea",
+    "política española",
+    "Vox",
+    "Giorgia Meloni"
+  ],
+  "paragraphs": [
+    "El líder de Vox, Santiago Abascal, ha manifestado su intención de impulsar una alianza política a nivel europeo. Según informan El País y La Vanguardia, Abascal ha invocado la creación de un eje que conecte Roma, Madrid y París, supeditando la participación francesa a los resultados electorales de la próxima primavera.",
+    "En sus declaraciones, recogidas por El Mundo, Abascal ha apostado por lo que denomina un \"cambio tranquilo\" para España y ha reclamado una mayor determinación en la toma de decisiones dentro de la Unión Europea. Esta propuesta se enmarca en su reivindicación de una alianza global junto a la primera ministra italiana, Giorgia Meloni."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
+      "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+    },
+    {
+      "title": "EL PAÍS - Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
+      "url": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html"
+    },
+    {
+      "title": "La Vanguardia - Abascal invoca un eje Roma-Madrid-París para refundar Europa",
+      "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "política",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 12 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrZbN3VFbL6o-AvEb_5OcQpcCw-QeU2QqglHIAeCYEQCvwmOeSg9kL3vvJYdk",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrZbN3VFbL6o-AvEb_5OcQpcCw-QeU2QqglHIAeCYEQCvwmOeSg9kL3vvJYdk"
+      },
+      {
+        "title": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIzGS1bJk1E0V9AcfSn_SPBm7PrMrgDfQsH5PzhKxvZU4VPd-d6mooFdlMa3U"
+      },
+      {
+        "title": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Ie6Li2u5OuBJ5WOLNw8nMSxH5qI_QgUycVaky6JwF52BfKUzZPs2_BJe9PE"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "618776a3b84345b3",
+  "created_at": "2026-12-13T13:45:02.171617+05:30",
+  "image_retry_after": 1797172594,
+  "image_retry_version": 22
+}

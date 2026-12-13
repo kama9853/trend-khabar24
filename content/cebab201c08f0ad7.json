@@ -1,0 +1,69 @@
+{
+  "title": "Menace du charançon rouge : les palmiers de la Côte basque et des Landes en péril",
+  "description": "Face à la prolifération du charançon rouge, des experts et municipalités alertent sur la disparition imminente des palmiers dans le sud-ouest de la France.",
+  "category": "Environnement",
+  "image_query": "red palm weevil damage palm tree",
+  "keywords": [
+    "charançon rouge palmiers",
+    "disparition palmiers Côte basque",
+    "abattage palmiers Dax",
+    "protection des palmiers",
+    "nuisibles palmiers France"
+  ],
+  "paragraphs": [
+    "La situation des palmiers dans le sud-ouest de la France devient critique. Selon Le Parisien, Romain Delage, élagueur à Bidart, prédit la disparition prochaine des palmiers de type Phoenix sur la Côte basque d'ici deux ans, en raison de l'infestation par le charançon rouge.",
+    "Cette menace est confirmée par la ville de Dax, rapportée par Sud Ouest, qui se voit contrainte d'abattre ses palmiers emblématiques. Les autorités locales soulignent la difficulté de la lutte contre ce nuisible, précisant que lorsque sa présence est détectée, il est souvent trop tard pour sauver l'arbre."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Le Parisien - « Dans deux ans, il n’y aura plus de phoenix » : Romain Delage, élagueur à Bidart, prédit la disparition des palmiers de la Côte Basque",
+      "url": "https://www.leparisien.fr/pyrenees-atlantiques-64/dans-deux-ans-il-ny-aura-plus-de-phoenix-romain-delage-elagueur-a-bidart-predit-la-disparition-des-palmiers-de-la-cote-basque-12-12-2026-JA56ZNUH6FE63FEAM2LP46RIIE.php"
+    },
+    {
+      "title": "Sud Ouest - Dax. « Quand on se rend compte qu’il est là, c’est déjà trop tard » : la Ville contrainte d’abattre ses palmiers emblématiques à cause du charançon rouge",
+      "url": "https://www.sudouest.fr/landes/dax-quand-on-se-rend-compte-qu-il-est-la-c-est-deja-trop-tard-la-ville-contrainte-d-abattre-ses-palmiers-emblematiques-a-cause-du-charancon-rouge-31773018.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "palmiers",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 12 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdknYX0RxyuAa5zk1uFmvVL17_z-mxRk3Mc2JMZehIlvkSqUHgO64IKn_5_IM",
+    "source": "Le Parisien",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Dans deux ans, il n’y aura plus de phoenix » : Romain Delage, élagueur à Bidart, prédit la disparition des palmiers de la Côte Basque",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdknYX0RxyuAa5zk1uFmvVL17_z-mxRk3Mc2JMZehIlvkSqUHgO64IKn_5_IM"
+      },
+      {
+        "title": "Dax. « Quand on se rend compte qu’il est là, c’est déjà trop tard » : la Ville contrainte d’abattre ses palmiers emblématiques à cause du charançon rouge",
+        "source": "Sud Ouest",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRvdRYhZoGhcLQ42HeSod9VidxHrRDyUGiljNMvzB0Co171E61s2d4wwXY3dk"
+      },
+      {
+        "title": "Des archéologues ont découvert la plus vieille fleur de palmier du monde : elle était cachée dans un caillou de musée depuis 130 ans",
+        "source": "Science et vie",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT76pNh9MOm1NfEPuz_oQOmq57V8M8qa7cTtvWpPB817vHVAe5fAPHZH68Jd7Y"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "cebab201c08f0ad7",
+  "created_at": "2026-12-13T13:56:20.255513+05:30",
+  "image_retry_after": 1797172431,
+  "image_retry_version": 22
+}

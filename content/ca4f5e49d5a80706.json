@@ -73,6 +73,23 @@
   "date": "2026-12-11",
   "slug": "ca4f5e49d5a80706",
   "created_at": "2026-12-11T03:25:44.622597+05:30",
-  "image_retry_after": 1797127214,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://live.staticflickr.com/196/513336847_89924bf9f0_b.jpg",
+    "source": "https://www.flickr.com/photos/90973553@N00/513336847",
+    "author": "anna pickard",
+    "license": "BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Benfica!",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/ca4f5e49d5a80706-3b4c3844b603.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: استعدادات بنفيكا لمواجهة أوفي كريت في الدوري الأوروبي",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

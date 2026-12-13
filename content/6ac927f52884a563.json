@@ -1,0 +1,78 @@
+{
+  "title": "ডিসকর্ড ডেস্কটপ অ্যাপে নতুন 'ফিনিক্স' আপডেট: র‍্যাম ও সিপিইউ ব্যবহারের চাপ কমবে",
+  "description": "ডিসকর্ড তাদের ডেস্কটপ অ্যাপটি ইলেকট্রন থেকে রাস্ট (Rust) প্রোগ্রামিং ভাষায় পুনর্লিখন করছে, যা পিসির রিসোর্স ব্যবহার উল্লেখযোগ্যভাবে কমিয়ে আনবে।",
+  "category": "প্রযুক্তি",
+  "image_query": "Discord app interface, Rust programming language logo, computer performance optimization",
+  "keywords": [
+    "ডিসকর্ড ফিনিক্স",
+    "Discord Rust update",
+    "ডিসকর্ড ডেস্কটপ অ্যাপ",
+    "পিসি পারফরম্যান্স অপ্টিমাইজেশন"
+  ],
+  "paragraphs": [
+    "জনপ্রিয় মেসেজিং প্ল্যাটফর্ম ডিসকর্ড তাদের ডেস্কটপ অ্যাপের কার্যক্ষমতা বাড়াতে বড় ধরনের পরিবর্তনের ঘোষণা দিয়েছে। আর্স টেকনিকা এবং কোয়ার্টজ-এর প্রতিবেদন অনুযায়ী, ডিসকর্ড তাদের বর্তমান ইলেকট্রন-ভিত্তিক কাঠামো পরিবর্তন করে 'ফিনিক্স' নামে রাস্ট (Rust) প্রোগ্রামিং ভাষায় তৈরি নতুন একটি ক্লায়েন্ট নিয়ে কাজ করছে।",
+    "টম'স হার্ডওয়্যার এবং অন্যান্য সূত্রের তথ্যমতে, এই নতুন সংস্করণের আর্লি অ্যাক্সেস প্রোগ্রামে দেখা গেছে যে এটি আগের তুলনায় ১০ গুণ কম রিসোর্স ব্যবহার করে। বিশেষ করে র‍্যাম এবং সিপিইউ-এর ওপর চাপ কমিয়ে গেমিং পারফরম্যান্স উন্নত করাই এই উদ্যোগের মূল লক্ষ্য। ল্যাভএক্স-এর তথ্য অনুযায়ী, প্রাথমিক পরীক্ষায় এটি র‍্যাম ব্যবহার ৯০% এবং সিপিইউ ব্যবহার ৯৯% পর্যন্ত কমাতে সক্ষম হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Ars Technica - Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+    },
+    {
+      "title": "qz.com - Discord's desktop app gets Phoenix after complaints about RAM use",
+      "url": "https://qz.com/discord-s-electron-ram-complaints-to-the-phoenix-early-access-rollout"
+    },
+    {
+      "title": "Tom's Hardware - Discord rebuilt using Rust to reduce impact on PC resources and gaming performance — early access program up to 10x less resource-intensive, using less RAM and CPU",
+      "url": "https://www.tomshardware.com/software/applications/discord-rebuilt-using-rust-to-reduce-impact-on-pc-resources-and-gaming-performance-early-access-program-up-to-10x-less-resource-intensive-using-less-ram-and-cpu"
+    },
+    {
+      "title": "news.lavx.hu - প্রাথমিক অ্যাক্সেসে Discord-এর Rust-এ পুনর্লিখন RAM ৯০% এবং CPU ৯৯% কমিয়েছে - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclA4YndxRlhiOVJNUnR3cmRoLW81LTlKYWozZENrY3p5ZmNXb184SzBpUDJZZ3BsOGJjczhDRUliVXBicUxtSlN0ZTVwUVZPUllVNERsZnIxekV1X0JLUm5UcVZibEY3YjlWcVFUUFR3Z2thb1VSbXZsaV9KZFlrYUg4UzVWR054b2lYMF9mZFZsOXZYdGZpd3R6SmhnZGFOZmc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "discord phoenix",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB_g-8IPmrW9EBEs_VovgRT_IC8J8eLkRcGbOGMlh1AwBDdDaGMnd0S_g5z-k",
+    "source": "Ars Technica",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Discord is ditching Electron for a new Rust-based client",
+        "source": "Ars Technica",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB_g-8IPmrW9EBEs_VovgRT_IC8J8eLkRcGbOGMlh1AwBDdDaGMnd0S_g5z-k"
+      },
+      {
+        "title": "Discord's desktop app gets Phoenix after complaints about RAM use",
+        "source": "qz.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSc7kN5MucTYmE_iEBxjyKM-5xuR5chTXG4c37C3J0JEs1e-ehCyBuPSJhU2ko"
+      },
+      {
+        "title": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance — early access program up to 10x less resource-intensive, using less RAM and CPU",
+        "source": "Tom's Hardware",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKj5UakblXe-BEJ8cr9VZPSKueCGud_rfr_lVrOZy6HB6n5fcMe4MPDIF8nfg"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "6ac927f52884a563",
+  "created_at": "2026-12-13T13:49:39.893518+05:30",
+  "image_retry_after": 1797172520,
+  "image_retry_version": 22
+}

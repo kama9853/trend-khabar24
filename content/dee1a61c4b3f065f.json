@@ -1,0 +1,74 @@
+{
+  "title": "Santé mentale : faut-il décrocher de l'actualité ?",
+  "description": "Face à un flux d'informations parfois accablant, la question de se déconnecter de l'actualité pour préserver sa santé mentale devient un sujet de réflexion.",
+  "category": "Société",
+  "image_query": "person reading news on smartphone, mental health, digital detox, information overload",
+  "keywords": [
+    "décrocher de l'actualité",
+    "santé mentale et information",
+    "s'informer mieux",
+    "surinformation",
+    "bien-être numérique"
+  ],
+  "paragraphs": [
+    "Face à la densité des flux d'informations, la question de la santé mentale est de plus en plus soulevée. Des médias comme Courrier international et La Croix interrogent la nécessité de prendre du recul face à une actualité qui peut parfois s'avérer accablante pour le public.",
+    "Cette réflexion s'inscrit dans une tendance plus large prônant une consommation médiatique plus raisonnée. L'idée de « s'informer moins, mais s'informer mieux » est mise en avant pour permettre aux citoyens de maintenir un équilibre personnel tout en restant conscients des enjeux du monde actuel."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Courrier international - Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
+      "url": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646"
+    },
+    {
+      "title": "La Croix - Cas de conscience : l’actualité m’accable, je coupe ?",
+      "url": "https://www.la-croix.com/culture/cas-de-conscience-l-actualite-maccable-je-coupe-20261212"
+    },
+    {
+      "title": "ActuaLitté.com - S'informer moins, s'informer mieux",
+      "url": "https://actualitte.com/livres/515401/extraits/s-informer-moins-s-informer-mieux-a-preciser-j-ai-lu-patrick-busquet-didier-pourquery-9782290261323"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "actualité",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 12 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfUwA2x0Q5eR8cAOOariIabu9MB9dUutDWnOKVAVA0GWV4DS4QgAemNsUdJZI",
+    "source": "Courrier international",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
+        "source": "Courrier international",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfUwA2x0Q5eR8cAOOariIabu9MB9dUutDWnOKVAVA0GWV4DS4QgAemNsUdJZI"
+      },
+      {
+        "title": "Cas de conscience : l’actualité m’accable, je coupe ?",
+        "source": "La Croix",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfdxItQvi4VYUgEF9fBqfuiUduSJjOIJzxQ2FVG6CN4MwjVajgU_V7AFoA3Y4"
+      },
+      {
+        "title": "S'informer moins, s'informer mieux",
+        "source": "ActuaLitté.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN2Ln24Ji02l-VBdd0zox08wNC6YoNufsHwrEHPxfdsSXUY0h5jHMQdoWnwkI"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "dee1a61c4b3f065f",
+  "created_at": "2026-12-13T13:50:51.776818+05:30",
+  "image_retry_after": 1797172503,
+  "image_retry_version": 22
+}

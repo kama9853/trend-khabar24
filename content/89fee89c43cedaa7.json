@@ -1,0 +1,71 @@
+{
+  "title": "中山競馬場でファンが「止まれ」と大声、馬が停止する迷惑行為が発生",
+  "description": "中山競馬場のパドックで、男性ファンが「止まれ」と大声を出し馬が停止する事態が発生しました。JRAは公式ホームページを通じて注意喚起を行っています。",
+  "category": "スポーツ",
+  "image_query": "Nakayama Racecourse paddock, horse racing, JRA",
+  "keywords": [
+    "中山競馬場",
+    "JRA",
+    "パドック",
+    "迷惑行為"
+  ],
+  "paragraphs": [
+    "中山競馬場のパドックにおいて、男性ファンが「止まれ」と大声を上げたことにより、周回中の馬が停止する迷惑行為が発生したことが報じられました。",
+    "この事態を受け、日本中央競馬会（JRA）は公式ホームページ上で注意喚起を行っています。Yahoo!ニュースや日刊スポーツなどの報道により、一連の出来事が明らかになりました。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ファンの大声で馬が停止 JRA声明",
+      "url": "https://news.yahoo.co.jp/pickup/6606089"
+    },
+    {
+      "title": "西日本新聞me - 中山競馬場のパドック＝2020年、千葉県船橋市 - 中山競馬で「止まれ」の迷惑行為 パドックで大声、馬止める - 写真・画像(1/1)",
+      "url": "https://www.nishinippon.co.jp/image/1112592/"
+    },
+    {
+      "title": "日刊スポーツ - パドック周回中に男性ファンの「止まれ」を受け、JRAが公式HPで注意喚起",
+      "url": "https://www.nikkansports.com/keiba/photonews/photonews_nsInc_202612130000675-1.html"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "yahoo!ニュース",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Sat, 12 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr0n9SkMgPEs78G6Ca5XUpwvR7i775KUNXrMlTktPV-KodtRJxNlH7rNwtyEY",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ファンの大声で馬が停止 JRA声明",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr0n9SkMgPEs78G6Ca5XUpwvR7i775KUNXrMlTktPV-KodtRJxNlH7rNwtyEY"
+      },
+      {
+        "title": "中山競馬場のパドック＝2020年、千葉県船橋市 - 中山競馬で「止まれ」の迷惑行為 パドックで大声、馬止める - 写真・画像(1/1)",
+        "source": "西日本新聞me",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWqa6sWomQzlY30Rj_SQ8IlSrbPGS1Yr9rSGcarCTL-EJBUcQ8iLA1VkHaU2M"
+      },
+      {
+        "title": "パドック周回中に男性ファンの「止まれ」を受け、JRAが公式HPで注意喚起",
+        "source": "日刊スポーツ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW9gs6-3306qVgZ-dfpFV1S5Uac8Vz5myXNWstVc4dtiNy6RRx-yN3MrzT4Xg"
+      }
+    ]
+  },
+  "date": "2026-12-13",
+  "slug": "89fee89c43cedaa7",
+  "created_at": "2026-12-13T13:43:29.836928+05:30"
+}
