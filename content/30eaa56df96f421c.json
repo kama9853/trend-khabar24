@@ -1,0 +1,79 @@
+{
+  "title": "Eisregen und Glättegefahr: Wetterdienst warnt im Nordosten Deutschlands",
+  "description": "Der Deutsche Wetterdienst warnt vor Eisregen und gefährlicher Glätte in Teilen Brandenburgs und Berlins. Autofahrer sollten aufgrund der winterlichen Bedingungen vorsichtig sein.",
+  "category": "Wetter",
+  "image_query": "icy roads winter weather Germany, freezing rain warning, slippery road conditions",
+  "keywords": [
+    "Eisregen Brandenburg",
+    "Glättegefahr Berlin",
+    "Deutscher Wetterdienst Warnung",
+    "Wetterwarnung Nordosten",
+    "Glatteisgefahr"
+  ],
+  "paragraphs": [
+    "Der Deutsche Wetterdienst (DWD) hat vor einer erhöhten Glättegefahr durch Eisregen in Teilen Brandenburgs und Berlins gewarnt. Wie unter anderem rbb24 und die tagesschau berichten, drohen insbesondere in den Nachtstunden und am frühen Morgen gefährliche Straßenverhältnisse, die bereits zu zahlreichen Unfällen geführt haben.",
+    "Die Wetterlage erstreckt sich laut wetter.net von Vorpommern bis in die Lausitz. Während im Süden Deutschlands teils starke Regenfälle dominieren, bleibt die Situation im Nordosten durch die Kombination aus Schnee und nachfolgendem Eisregen angespannt. Verkehrsteilnehmer werden zu erhöhter Vorsicht aufgerufen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "rbb24.de - Eisregen für Teile Brandenburgs angekündigt - zahlreiche Unfälle am Wochenende",
+      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/wetter-schnee-glatt-strassen-berlin-brandenburg.html"
+    },
+    {
+      "title": "tagesschau.de - Brandenburg Berlin: Deutscher Wetterdienst warnt vor Schneefall und Glätte",
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-deutscher-wetterdienst-warnt-vor-schneefall-und-glaette-102.html"
+    },
+    {
+      "title": "wetter.net - Eisregen von Vorpommern bis Lausitz: Nachts drohen glatte Straßen - wetter.net",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDY3UkxmYWxraWFRaUNtakhCT3E4RzlMOUUwRWhYR2I2RERuSmIydmp0d3ZmbW01RlltNGZkRWVoOTBMYVJMeV9mWVBhSFQ3QXh3YUFDbENKclJtcWRNZy1PbWhxbmdzNF9GWlN4eWJQOWJhaHFza3o2U3Z2QkZObWpuMUxJTjhwU0o3ZXpBWWtBV3Jnb0luOTNLbXlpejFfYnc?oc=5"
+    },
+    {
+      "title": "Berliner Kurier - Wetter Deutschland: Erst Schnee, dann Eisregen und Blitzeis – Glatteis-Gefahr im Osten - Berliner Kurier",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FkdGFwUm8wSERaWDZhQlBkYzl3eFhyNm9kdGNpa1JPVmhieDlPeEQ1MGRaRWlFU2t2NTNYb3ZxanF6UnN6WnFDMW1CNURFakpRd1diZ3k2MG9SQUYwa2JzWWhlSzAzeUc1VnpYQ0hHLTE5aF95Y0xuOElTVGJrekdET1N2SWpEWDlJblVhWFRPQUMyTGczbGotc082c1hXRVF2bFl5d1BORmdXRGVsTUlCQkRldmItbHhiUk42aUpzNHdsdmg5aXhUU0dSQ0NMUWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "eisregen",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Mon, 14 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRepcue05DMSruDcbQohF8vg_UZ0mjusIhC8R7EhqTs287c1eq7Se2g08VQTGU",
+    "source": "rbb24.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Eisregen für Teile Brandenburgs angekündigt - zahlreiche Unfälle am Wochenende",
+        "source": "rbb24.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRepcue05DMSruDcbQohF8vg_UZ0mjusIhC8R7EhqTs287c1eq7Se2g08VQTGU"
+      },
+      {
+        "title": "Wetter vor Weihnachtswoche: Nach Schnee folgt Regen - wo es glatt wird",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpvo_MXCktCzKhEZNQY8zKDfYFK4ixJf7BTGoQiBtDltQg5sKe0hrj4zh54G0"
+      },
+      {
+        "title": "Brandenburg Berlin: Deutscher Wetterdienst warnt vor Schneefall und Glätte",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbOAfgKg6x6TaWHv63BQn6Q2dPvoKy05i-1xQGsVnGWBS5sbbBByq5HD3TZAI"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "30eaa56df96f421c",
+  "created_at": "2026-12-14T17:15:39.212657+05:30",
+  "image_retry_after": 1797272384,
+  "image_retry_version": 22
+}

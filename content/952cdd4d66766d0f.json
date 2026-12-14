@@ -1,0 +1,68 @@
+{
+  "title": "ボートレース「グランプリ」大村で開幕、賞金1億円をかけた戦いへ",
+  "description": "ボートレースの最高峰「グランプリ」が15日に開幕。賞金1億円超のバトルに向け、注目選手のモーター2連対率や初戦の枠順情報をお届けします。",
+  "category": "スポーツ",
+  "image_query": "boat race grand prix Omura stadium",
+  "keywords": [
+    "大村グランプリ",
+    "ボートレースグランプリ",
+    "グランプリ出場選手",
+    "競艇グランプリ"
+  ],
+  "paragraphs": [
+    "ボートレースの最高峰である「グランプリ」が15日に開幕する。優勝賞金1億円超をかけた激戦が繰り広げられる中、中日スポーツによると、2連対率上位のモーターは山田康二と峰竜太が引き当てたことが報じられている。",
+    "また、トライアル1stの1回戦では、11Rに宮之原輝紀、12Rに吉田拡郎がそれぞれ1枠から登場する予定となっている。競艇マクールでは、出場選手の展示平均順位から直前の気配を読み解く重要性についても言及されている。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "競艇マクール - グランプリ出場選手のオリ展平均順位で直前気配が読める",
+      "url": "https://sp.macour.jp/columns/himura/197551/"
+    },
+    {
+      "title": "Yahoo!ニュース - 【グランプリ】賞金1億円超バトル15日開幕、2連対率上位2基は山田康二と峰竜太に TR1st1回戦11Rは宮之原輝紀、同12Rは吉田拡郎が1枠登場（中日スポーツ）",
+      "url": "https://news.yahoo.co.jp/articles/7e83100e29c482eb48e80880c4af4d0281949c6f"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "大村グランプリ",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpQ-n4WPvYGvNZQGEpDW1UGPzqlRLmKzOr_x1Go5MMtzrZlKZvybqN6lqpxzk",
+    "source": "競艇マクール",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "グランプリ出場選手のオリ展平均順位で直前気配が読める",
+        "source": "競艇マクール",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpQ-n4WPvYGvNZQGEpDW1UGPzqlRLmKzOr_x1Go5MMtzrZlKZvybqN6lqpxzk"
+      },
+      {
+        "title": "【グランプリ】賞金1億円超バトル15日開幕、2連対率上位2基は山田康二と峰竜太に TR1st1回戦11Rは宮之原輝紀、同12Rは吉田拡郎が1枠登場（中日スポーツ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmrlMnbEqPh_p0RmQPaSCOwwCIYExz_sClLnjcllqLAcl-TcOUDBHzH3XnJ4c"
+      },
+      {
+        "title": "【SGグランプリ】4回に1回が万舟！トライアル最終戦に潜む波乱の法則",
+        "source": "競艇マクール",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRingRQpkj66QwuenwjtHSHz8E6pK_5Mr8pmvY5rpgBp8DRFa7-paIkYRfG_eU"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "952cdd4d66766d0f",
+  "created_at": "2026-12-14T17:32:32.850613+05:30",
+  "image_retry_after": 1797271554,
+  "image_retry_version": 22
+}

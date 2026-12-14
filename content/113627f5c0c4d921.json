@@ -1,0 +1,66 @@
+{
+  "title": "Montreal residents face intimidation over residential surveillance cameras",
+  "description": "Activists in Montreal's Hochelaga neighborhood are reportedly targeting residential surveillance cameras, leaving residents feeling intimidated.",
+  "category": "Local News",
+  "image_query": "residential security camera, Montreal street, surveillance technology",
+  "keywords": [
+    "Montreal surveillance cameras",
+    "Hochelaga security cameras",
+    "residential surveillance controversy",
+    "Montreal activist intimidation"
+  ],
+  "paragraphs": [
+    "Residents in Montreal's Hochelaga neighborhood have reported being targeted by anti-surveillance activists. According to reports from Le Journal de Montréal and 98.5 Montréal, individuals have received tracts demanding the removal of their residential security cameras under threat of intimidation.",
+    "The incidents have raised questions regarding whether these actions represent isolated events or a broader trend of activism against private surveillance technology in the city. Local authorities and residents are currently monitoring the situation as concerns over privacy and property security continue to develop."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Montréal - « Enlevez votre caméra, sinon...» : des résidents d'Hochelaga intimidés par des tracts de militants anti-surveillance",
+      "url": "https://www.journaldemontreal.com/2026/12/14/enlevez-votre-camera-sinon--des-residents-dhochelaga-intimides-par-des-tracts-de-militants-anti-surveillance"
+    },
+    {
+      "title": "98.5 Montréal - Actes isolés ou réelle tendance? | Les caméras de surveillance résidentielles ciblées par des activistes à Montréal",
+      "url": "https://www.985fm.ca/audio/821592/les-cameras-de-surveillance-residentielles-ciblees-par-des-activistes-a-montreal"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "surveillance",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoB0dgtW1C9PqsZmEEenqCNlj300mhc7r0__n00Z2S0DF6AC29PeXHq3-f5JY",
+    "source": "Le Journal de Montréal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Enlevez votre caméra, sinon...» : des résidents d'Hochelaga intimidés par des tracts de militants anti-surveillance",
+        "source": "Le Journal de Montréal",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoB0dgtW1C9PqsZmEEenqCNlj300mhc7r0__n00Z2S0DF6AC29PeXHq3-f5JY"
+      },
+      {
+        "title": "Actes isolés ou réelle tendance? | Les caméras de surveillance résidentielles ciblées par des activistes à Montréal",
+        "source": "98.5 Montréal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOBBY0IodaYbiKU0qnN7LwOPlWYikTiEYXytngJ0aZgdM-opCtA0iLTitKP7E"
+      },
+      {
+        "title": "Belgique : après l’évasion de Jessica Lancini, nouveau scandale à la prison de Haren suite à la fuite d'un homme condamné pour viol",
+        "source": "CNews",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKNH5G9SLMBSwIfDFvG-yv6z4IzMipaFTrr4p2yXFl0rta_0pDeCvQjXKxkBc"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "113627f5c0c4d921",
+  "created_at": "2026-12-14T17:24:54.100442+05:30"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "GTA 6 : Microsoft annule des suspensions automatiques liées à un succès",
+  "description": "Microsoft a fait marche arrière après le bannissement automatique de joueurs Xbox ayant débloqué un succès jugé grossier dans Grand Theft Auto VI.",
+  "category": "Technologie",
+  "image_query": "Xbox controller, GTA 6 logo, gaming console",
+  "keywords": [
+    "GTA 6",
+    "Xbox bannissement",
+    "Grand Theft Auto VI",
+    "Microsoft modération IA"
+  ],
+  "paragraphs": [
+    "Des utilisateurs de la console Xbox ont été confrontés à des suspensions automatiques de leur compte après avoir débloqué un succès spécifique dans le jeu Grand Theft Auto VI. Selon IGN et The Verge, ces bannissements étaient le résultat d'un outil de modération par intelligence artificielle de Microsoft, qui a interprété le contenu du succès comme étant inapproprié ou grossier.",
+    "Face à la situation, Microsoft a réagi en annulant les suspensions concernées. La firme a confirmé avoir pris des mesures pour corriger le fonctionnement de ses outils de modération automatique, reconnaissant ainsi une erreur dans l'application de ses règles de conduite suite au déblocage de cet accomplissement en jeu."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "The Verge - Xbox walks back profanity suspensions over GTA 6 achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"
+    },
+    {
+      "title": "IGN - Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools",
+      "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
+    },
+    {
+      "title": "IGN France - Des joueurs Xbox débloquent un succès grossier sur GTA 6 et se font bannir par une IA de Microsoft, la société émet un communiqué - IGN France",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEtBbTV5SXhLcWRVRmtTTHZjM3NwcVJoMWRyZ3I4Z0llRkdKaEx2Um0xMVE2eV8wTXZUSF9VdXhfMUJLYU9sZkQ3YTliWkE3QUZ4aXRKZlBKeGNCLTdaYVAyV2h1ckZ6blhOUjI0TFZNdFZmTTlnNXBGMGxQUk1VeU1NcFhycWNqMDhsQUxBdTRjalBacWRRZ3czUEZ6TXMwbjR4TlJfOE84c3JDSE9LZmJndXhhYmNvaGV6bTNKbHBoLUFiZWFQaE9naUcwVlRpb29VQXFuT1hod0tr?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grand theft auto vi",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVxJVJinNnaTpMPetF2lCOSwgcIXJ_9-tX321j1DNPdMfDJfwfr4vYvt_giG4",
+    "source": "Windows Central",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement",
+        "source": "Windows Central",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVxJVJinNnaTpMPetF2lCOSwgcIXJ_9-tX321j1DNPdMfDJfwfr4vYvt_giG4"
+      },
+      {
+        "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+        "source": "The Verge",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9S0LstwlcGyo5weEVGVm8DyX6zngzgeuiCDb86rR3eRpqoSICxbL042bXZo4"
+      },
+      {
+        "title": "Unlocking a Profanity-Riddled GTA 6 Achievement Was All It Took to Get an Automatic Ban From Xbox's AI Moderation Tools",
+        "source": "IGN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6Oqj7Vgfb1pROUwVnLCBbDESmXe_ytVVLJRWpFHMXpA73wOG4pCTB7c3Kxok"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "d8f479e2ca92d283",
+  "created_at": "2026-12-14T17:15:50.409457+05:30",
+  "image_retry_after": 1797272381,
+  "image_retry_version": 22
+}

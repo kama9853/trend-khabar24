@@ -1,0 +1,73 @@
+{
+  "title": "Ivanka Trump rechaza la propuesta de su padre para ser embajadora ante la ONU",
+  "description": "Donald Trump propuso a su hija Ivanka Trump para el cargo de embajadora ante las Naciones Unidas, pero ella declinó la oferta según reportes internacionales.",
+  "category": "Internacional",
+  "image_query": "Ivanka Trump United Nations ambassador proposal",
+  "keywords": [
+    "Ivanka Trump ONU",
+    "Donald Trump embajadora ONU",
+    "Ivanka Trump noticias",
+    "nombramientos administración Trump"
+  ],
+  "paragraphs": [
+    "El expresidente Donald Trump ha propuesto a su hija, Ivanka Trump, como posible candidata para ocupar el puesto de embajadora de Estados Unidos ante las Naciones Unidas. La información, reportada por diversos medios internacionales, señala que la propuesta formaba parte de una serie de consideraciones para cargos diplomáticos clave.",
+    "Sin embargo, según Euronews, Ivanka Trump ha declinado la oferta para asumir dicha representación diplomática. La propuesta de Trump también habría incluido a Melania Trump como una de las figuras consideradas para este rol dentro de la organización internacional, según reportes de The Independent."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Euronews.com - Trump floats daughter Ivanka as next UN ambassador, she declines",
+      "url": "https://www.euronews.com/2026/12/14/donald-trump-floats-daughter-ivanka-as-next-ambassador-to-the-un-she-declines"
+    },
+    {
+      "title": "Bloomberg.com - Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-floats-ivanka-trump-as-possible-un-ambassador-nominee"
+    },
+    {
+      "title": "The Independent - Trump keeps it in the family by proposing Melania or Ivanka for key UN role",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-melania-ivanka-united-nations-ambassador-b3102133.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ivanka trump",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 14 Dec 2026 02:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAocXmbNs0x9EfnFxLU95p8UgdDSZaei4RrOd7U3Oz4Ehip6WiEgj_11lZ8ls",
+    "source": "Euronews.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trump floats daughter Ivanka as next UN ambassador, she declines",
+        "source": "Euronews.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAocXmbNs0x9EfnFxLU95p8UgdDSZaei4RrOd7U3Oz4Ehip6WiEgj_11lZ8ls"
+      },
+      {
+        "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPrwlBTtUU7GOjW5GiPX74Firen3GocSbSzEQ7bbb7ULORSPP9QGqXCmmNvF4"
+      },
+      {
+        "title": "Trump keeps it in the family by proposing Melania or Ivanka for key UN role",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXFseunGux3JPs2IBuaYmOt8YG86oWucZFU-9LjerEuXJFQZ2wuDqyUeNTFIc"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "d39f980f38fd86ba",
+  "created_at": "2026-12-14T17:34:10.501230+05:30",
+  "image_retry_after": 1797271524,
+  "image_retry_version": 22
+}

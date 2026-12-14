@@ -1,0 +1,73 @@
+{
+  "title": "Luca Waldschmidt: Trennung von Berater befeuert Wechselgerüchte beim 1. FC Köln",
+  "description": "Luca Waldschmidt sorgt beim 1. FC Köln für Schlagzeilen: Nach der Trennung von seinem Berater verdichten sich die Anzeichen für einen möglichen Vereinswechsel.",
+  "category": "Sport",
+  "image_query": "Luca Waldschmidt 1. FC Köln football player",
+  "keywords": [
+    "Luca Waldschmidt",
+    "1. FC Köln Transfer",
+    "Waldschmidt Beraterwechsel",
+    "FC Köln Stürmersuche"
+  ],
+  "paragraphs": [
+    "Der Profi des 1. FC Köln, Luca Waldschmidt, steht derzeit im Fokus der sportlichen Berichterstattung. Wie unter anderem der 'Express' und der 'Kicker' berichten, hat sich der Stürmer von seinem bisherigen Berater getrennt, was in Fußballkreisen als deutliches Signal für eine bevorstehende Veränderung gewertet wird.",
+    "Während der 'Express' von einer allgemeinen Unzufriedenheit des Spielers berichtet, deutet 'Fussball Transfers' darauf hin, dass der 1. FC Köln einen Wechsel des Angreifers forciert. Der 'Kicker' ordnet den Beraterwechsel zudem in den Kontext der allgemeinen Stürmersuche des Vereins für die kommende Transferperiode ein."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Express - Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
+      "url": "https://www.express.de/sport/fussball/1-fc-koeln/abgang-beim-1-fc-koeln-waldschmidt-trennt-sich-von-berater-1439590"
+    },
+    {
+      "title": "Fussball Transfers - Ablösefrei: 1. FC Köln forciert Waldschmidt-Wechsel",
+      "url": "https://www.fussballtransfers.com/a2864371057336052836-abloesefrei-koeln-draengt-auf-waldschmidt-wechsel"
+    },
+    {
+      "title": "Kicker - Beraterwechsel als Zeichen: Köln geht im Januar auf Stürmersuche",
+      "url": "https://www.kicker.de/beraterwechsel-als-zeichen-koeln-geht-im-januar-auf-stuermersuche-1280637/artikel"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "luca waldschmidt",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 14 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl6dZ8CvhpJnekn7e3FMs7cDxpvjIevth3Xb7aNQMzkMZLzhmnTA2lAtrjuZY",
+    "source": "Express",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Völlig unzufrieden: FC-Profi bereitet Abgang vor: Trennung von Berater",
+        "source": "Express",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl6dZ8CvhpJnekn7e3FMs7cDxpvjIevth3Xb7aNQMzkMZLzhmnTA2lAtrjuZY"
+      },
+      {
+        "title": "Ablösefrei: 1. FC Köln forciert Waldschmidt-Wechsel",
+        "source": "Fussball Transfers",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtUCFlk8c-iHTOg6ylWTW9mpNbiIhEusGIoK1kkxJz-f61gufzDU-5ePoEaYk"
+      },
+      {
+        "title": "Beraterwechsel als Zeichen: Köln geht im Januar auf Stürmersuche",
+        "source": "Kicker",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWJBMkJN5c8lJ3uWZkYYUIHftdJCDbK7aDiry9F8-ojcz9YjMvOSwF0dppCFI"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "b1963f5e0c4c6c65",
+  "created_at": "2026-12-14T17:21:08.034046+05:30",
+  "image_retry_after": 1797272298,
+  "image_retry_version": 22
+}

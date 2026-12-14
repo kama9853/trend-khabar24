@@ -1,0 +1,68 @@
+{
+  "title": "Marvel suggère l'arrivée d'un nouvel ennemi juré pour Spider-Man",
+  "description": "Marvel laisse entendre qu'un nouvel antagoniste pourrait bientôt remplacer le Bouffon Vert en tant qu'ennemi juré de Spider-Man.",
+  "category": "Divertissement",
+  "image_query": "Spider-Man comic book art, Marvel villain, Green Goblin",
+  "keywords": [
+    "Spider-Man",
+    "Marvel",
+    "ennemi juré Spider-Man",
+    "Bouffon Vert"
+  ],
+  "paragraphs": [
+    "Selon des informations relayées par Yahoo et ScreenRant, Marvel a récemment laissé entendre qu'un nouvel antagoniste pourrait faire son apparition pour devenir le principal ennemi juré de Spider-Man.",
+    "Ces publications suggèrent que ce personnage pourrait potentiellement remplacer le Bouffon Vert, figure emblématique des adversaires du super-héros, bien que les détails précis sur cette transition restent à confirmer."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo - Marvel Hints At New Spider-Man Archenemy, Finally Replacing Green Goblin",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-hints-spider-man-archenemy-130018230.html"
+    },
+    {
+      "title": "ScreenRant - Marvel Hints At New Spider-Man Archenemy, Finally Replacing Green Goblin",
+      "url": "https://screenrant.com/new-spider-man-archenemy-itsy-bitsy/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "spider-man",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ9gAZwe0euAs-YapAJY4ZNCkNPCaLWBJzsYBIhE4iQlDzBnjmeOBmxMSN_X0",
+    "source": "Yahoo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Marvel Hints At New Spider-Man Archenemy, Finally Replacing Green Goblin",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ9gAZwe0euAs-YapAJY4ZNCkNPCaLWBJzsYBIhE4iQlDzBnjmeOBmxMSN_X0"
+      },
+      {
+        "title": "Marvel Hints At New Spider-Man Archenemy, Finally Replacing Green Goblin",
+        "source": "ScreenRant",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA_hM6Nha3KV7dMp2f9WKFRnF4XjX81AqdQsZyaRy-YXFIhR4miYJx4wPoB7k"
+      },
+      {
+        "title": "Spider-Man Could Have an Unexpected New Face in the MCU, IShowSpeed Teases",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr5nJHmZv7d-M4oDxW-XtFJp7fS8vOKirJRCriiq5BXg2EUmNi4jKlO6ckNWc"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "357dde382536f5d0",
+  "created_at": "2026-12-14T17:31:49.922642+05:30",
+  "image_retry_after": 1797271574,
+  "image_retry_version": 22
+}

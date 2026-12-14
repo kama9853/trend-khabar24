@@ -1,0 +1,66 @@
+{
+  "title": "Schiffskollision an der Schleuse Knetzgau",
+  "description": "Ein Fahrgastkabinenschiff ist bei der Schleuse Knetzgau mit einer Brücke kollidiert. Der Vorfall führte zu einer vorübergehenden Sperrung der Anlage.",
+  "category": "Nachrichten",
+  "image_query": "ship collision, canal lock, bridge, inland waterway transport",
+  "keywords": [
+    "Schleuse Knetzgau",
+    "Schiffsunfall Knetzgau",
+    "Kollision Schleuse",
+    "Schifffahrt Main"
+  ],
+  "paragraphs": [
+    "Bei der Schleuse Knetzgau kam es zu einem Zusammenstoß zwischen einem Fahrgastkabinenschiff und einer Brücke. Wie unter anderem die Newsallianz.de und Mainfranken News berichten, wurde die Schleusenanlage infolge des Unfalls vorübergehend gesperrt.",
+    "Während an der Brücke nach ersten Erkenntnissen nur ein geringer Schaden entstand, wurde das Schiff bei der Kollision erheblich beschädigt. Die genauen Umstände des Vorfalls sind Gegenstand der Berichterstattung."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Mainfranken News - Schiff kollidiert bei Knetzgau mit Brücke in Schleuse: Geringer Schaden an der Brücke. hoher Schaden am Schiff - Mainfranken News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNM2NzU3J2aDdkSlpjdDRJT2NkT05BY0t5Smw1NmUwaE11eW41SjBFZEN6SUw2SzV2R0pMTzhnVC13WTJWTzRKWWtzMDUxdVRqYW11elBFWkJDV1dBam9CbEtTanVuMndQbTh1R1MyWXY0cFZqY1czY2hmTDRFQ0dQNVIteU9xMGo5MzVvVlhRSUd1YWZiX082OUY1MGduNDZINDA1di1BUkhyMHZiU3dKa210T1J0VThnNHJmY2tDc3NKeFBUeFN2elZPV1V2a3lCY294b3RySTJMQnY1aC1DTg?oc=5"
+    },
+    {
+      "title": "Newsallianz.de - Fahrgastkabinenschiff kollidiert mit Brücke – Schleuse Knetzgau gesperrt - Newsallianz.de",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWjF0VGMybEhCbl80UnI2Y0xlZjdzODIzVml1QUM1cmJZSE85dl91OEFZVzFkcEp4SUJNdnd1eHBVOFgyYnVST05BdTdtUVdETlYtWjloWW5nQzlvMzhVNXZPYzdsYlB0MEQ3Zk9HQVBsV1drd0RMb05udGtXdFdpYkZJQ1luNWc3cXRvaVRhbGU4S0FUWUxqbUFUN2hRdlJ4UG9fUnNHWUx3dw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schleuse",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmVPA2E1cx_sqMjLiE2yVqvx19Ntv5ur423bnjReNkLclTsoxzpSfR2RgFWZ8",
+    "source": "Main-Post",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "„Wasser donnert lautstark hinunter“: Familie klagt über Lärm durch die Himmelstadter Schleuse",
+        "source": "Main-Post",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmVPA2E1cx_sqMjLiE2yVqvx19Ntv5ur423bnjReNkLclTsoxzpSfR2RgFWZ8"
+      },
+      {
+        "title": "Zusammenstoß bei Knetzgau: Schiff prallt gegen Brücke",
+        "source": "Neue Presse Coburg",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLiU9BDJnrh2SYb4E2nlSWR6b-hNpinNaxFyAtZWaXLSVWnatV2AMpFQWW7sE"
+      },
+      {
+        "title": "Aktuelle Polizeiberichte – Zeugenaufrufe – Bereich Main-Rhön",
+        "source": "Revista Verlag",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMrnJrjwRHcNX_swYnroKDigXazYiXXFnupomIj05x4gQ7bzEnNZKOuXs4uyU"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "128a687b1d7306cb",
+  "created_at": "2026-12-14T17:23:11.271859+05:30"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Flamengo define nova estrutura de futebol para 2027 e confirma elenco principal no Carioca",
+  "description": "O Flamengo estabeleceu mudanças em sua estrutura de futebol para 2027, incluindo a transição de Danilo para dirigente, e confirmou o uso do elenco profissional no Carioca.",
+  "category": "Esportes",
+  "image_query": "Flamengo football team training",
+  "keywords": [
+    "Flamengo estrutura 2027",
+    "Flamengo elenco Carioca",
+    "Danilo Flamengo dirigente",
+    "planejamento futebol Flamengo"
+  ],
+  "paragraphs": [
+    "O Flamengo oficializou uma nova estrutura para o seu departamento de futebol visando a temporada de 2027. Segundo o portal ge, o planejamento inclui a transição do jogador Danilo para uma futura função como dirigente do clube.",
+    "Além das mudanças administrativas, o clube alterou seu cronograma para o Campeonato Carioca. Conforme confirmado pelo ge e pela Agenda do Poder, o Flamengo utilizará o elenco profissional desde a primeira rodada da competição, realizando uma excursão por três cidades."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ge - Flamengo define nova estrutura do futebol para 2027 e planeja Danilo em transição para futuro dirigente",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/14/flamengo-define-nova-estrutura-do-futebol-para-2027-e-planeja-danilo-em-transicao-para-futuro-dirigente.ghtml"
+    },
+    {
+      "title": "Instagram - FLAMENGO VAI COM ELENCO PRINCIPAL DESDE A ESTREIA NO CARIOCA O ge confirmou que o Flamengo mudou o planejamento e utilizará o elenco profissional desde a primeira rodada do Carioca. O detalhe que merece atenção: a reapresentação es - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lM2tqZTNOUXFHa29MX2IwVmdQejNlbVRtd09fWEhDZnJNdEVBY3FrLUM0Y3N4SFU1Z3dEV29FdHdjT2trbkxMUFZYYnVoSmYybGc?oc=5"
+    },
+    {
+      "title": "Agenda do Poder - Flamengo no Carioca terá titulares em excursão por três cidades - Agenda do Poder",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54ZW5RaDAta1lVWnBfSkJiRktiNkxaa2FMRUYzSW1UNGQ1VzlMcUNrNjNrZ1J6QV94WDhBN0Vna0I5a2VoTzZmREpkMEpWNWkyZVVWTHVGWHBUZGhhT0htQmRVdVczU3h3NUdVOWxFOVFCZ2M?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ge flamengo",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 14 Dec 2026 02:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCrh6Io2S_BathVUIP9_hw6OBZywhaK3jXTuv8-N0ExVZ_1eyoqo1aDhY7Pqc",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Flamengo define nova estrutura do futebol para 2027 e planeja Danilo em transição para futuro dirigente",
+        "source": "ge",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCrh6Io2S_BathVUIP9_hw6OBZywhaK3jXTuv8-N0ExVZ_1eyoqo1aDhY7Pqc"
+      },
+      {
+        "title": "Cortando custos, Flamengo não vai buscar substituto para Boto e define dupla que vai dividir função do português",
+        "source": "ESPN Brasil",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQqfu-8bOBe7gf5hPbgOPAuBl2mMjQUz3tzsmXdGaon_KFOH8PJy8DNuyvbN8"
+      },
+      {
+        "title": "Boto nega 'pega' com jogadores no Flamengo e revela única crítica o afetou",
+        "source": "UOL",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsspHw9odrd3mT29UDvhtyBqHMYkzH3g4HU24kPE0uDddf_gdLkzlN912u5K8"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e4be0d2535a62623",
+  "created_at": "2026-12-14T17:34:20.910966+05:30",
+  "image_retry_after": 1797271520,
+  "image_retry_version": 22
+}

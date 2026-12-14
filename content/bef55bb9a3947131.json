@@ -1,0 +1,79 @@
+{
+  "title": "Mild Temperatures and Rain Forecast Across France",
+  "description": "Weather reports indicate a week of mild temperatures and fog across much of France, with rain expected in several regions including Lyon and Paris.",
+  "category": "Weather",
+  "image_query": "France weather map, rain clouds, foggy landscape, autumn weather",
+  "keywords": [
+    "France weather forecast",
+    "mild temperatures France",
+    "rainy weather France",
+    "weather in Lyon",
+    "Paris weather forecast"
+  ],
+  "paragraphs": [
+    "A period of mild weather and fog is affecting a large portion of France as of Monday, December 14, 2026. According to reports from Le Figaro, these conditions are widespread across the country.",
+    "Regional forecasts highlight a contrast in weather patterns. In Lyon, the week is expected to be characterized by mild temperatures followed by the arrival of rain, a trend also noted in the Rhône department. Meanwhile, Paris is bracing for a week featuring wind gusts and repeated showers, according to Sortir à Paris."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Le Progrès - Rhône. Météo : des températures plus douces sur l’ensemble du département et de la pluie en fin de semaine",
+      "url": "https://www.leprogres.fr/environnement/2026/12/14/meteo-des-temperatures-plus-douces-sur-l-ensemble-du-departement-et-de-la-pluie-en-fin-de-semaine"
+    },
+    {
+      "title": "Lyon Capitale - Météo : douceur et pluie, une semaine contrastée à Lyon",
+      "url": "https://www.lyoncapitale.fr/actualite/meteo-douceur-exceptionnelle-puis-retour-de-la-pluie-une-semaine-contrastee-attend-lyon"
+    },
+    {
+      "title": "Le Figaro - De la douceur et des brouillards sur une grande partie de la France : découvrez la météo du lundi 14 décembre",
+      "url": "https://www.lefigaro.fr/meteo/de-la-douceur-et-des-brouillards-sur-une-grande-partie-de-la-france-decouvrez-la-meteo-du-lundi-14-decembre-20261214"
+    },
+    {
+      "title": "Sortir à Paris - Wind gusts and repeated showers: the weather forecast for Paris this week - Sortir à Paris",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORXIzWm5IYjlCSHF3TkNPU1psWTBtbm1KaEt5LXhpMF9qeG1CamRtb2tBYVBEcDQ1ckxWTDh0R2FhNGhoQ3NVclhTeXlNSk1WQmtvQlR5cmhaQTk4ZmhEWFdTTmpyX1lyZGpmeDRwM2hFSVhfZzU0Q1prYzhCV3NaT0h5d3FjRXExRjJSUnR4MnNnTmYyblFmWGwzRHdtWGNsSThMNk1nTGlvM1AyRGlLVGlYU09xNGxCSnQ1Tnl3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "météo",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 14 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4",
+    "source": "Le Progrès",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rhône. Météo : des températures plus douces sur l’ensemble du département et de la pluie en fin de semaine",
+        "source": "Le Progrès",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjzHGR_BTYeJ_bA4VYoGnbnszkXQ5ZGukwQE3HPULSb4AFdQ2XLqPhnlpRaZ4"
+      },
+      {
+        "title": "Météo : douceur et pluie, une semaine contrastée à Lyon",
+        "source": "Lyon Capitale",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLUUTsoIEkP2bzfgaL1V0mSAMebXYBnGxNyCZxD1p5S6LJ-YyOV572XyQiV-s"
+      },
+      {
+        "title": "De la douceur et des brouillards sur une grande partie de la France : découvrez la météo du lundi 14 décembre",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHE1aFzOIFGX5pyu1ubspYEfbWxgd_dUsv8KDKVHbmM25nabb5IaxGpR4Ax9o"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "bef55bb9a3947131",
+  "created_at": "2026-12-14T17:20:29.806329+05:30",
+  "image_retry_after": 1797272312,
+  "image_retry_version": 22
+}

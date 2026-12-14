@@ -1,0 +1,71 @@
+{
+  "title": "Chuva no RS causa transtornos e alerta meteorológico",
+  "description": "Temporal no Rio Grande do Sul provoca alagamentos, queda de árvores e acidentes em Porto Alegre, enquanto Defesa Civil emite alerta para o interior.",
+  "category": "Clima",
+  "image_query": "heavy rain flooding Porto Alegre Rio Grande do Sul",
+  "keywords": [
+    "chuva no RS",
+    "alagamentos Porto Alegre",
+    "Defesa Civil RS alerta",
+    "temporal Rio Grande do Sul"
+  ],
+  "paragraphs": [
+    "O Rio Grande do Sul enfrenta um cenário de instabilidade climática com registros de transtornos em diversas regiões. Em Porto Alegre, a chuva intensa causou o tombamento de um veículo em uma avenida alagada e o bloqueio de vias devido à queda de árvores. Além disso, o monitoramento meteorológico contabilizou mais de 600 raios no estado.",
+    "Paralelamente, a Defesa Civil do Rio Grande do Sul emitiu um alerta para a possibilidade de chuva forte, ventos e queda de granizo. O aviso meteorológico foca especialmente nas áreas próximas aos municípios de Santa Rosa e Porto Lucena, orientando a população sobre os riscos associados a essas condições climáticas."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Defesa Civil do Rio Grande do Sul - Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Santa Rosa e Porto Lucena",
+      "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-santa-rosa-e-porto-lucena"
+    },
+    {
+      "title": "G1 - Chuva no RS: carro tomba em avenida alagada, árvores bloqueiam vias e mais de 600 raios são registrados",
+      "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-rs-transtornos-porto-alegre-rs.ghtml"
+    },
+    {
+      "title": "GZH - Carro tomba em avenida alagada de Porto Alegre",
+      "url": "https://gauchazh.clicrbs.com.br/video/carro-tomba-em-avenida-alagada-de-porto-alegre-cmxn6mkf1001n01bbhyc6mz8a.html"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "g1 rs",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 14 Dec 2026 02:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xomW3PCu032Dp-L2DEPtq-UJWdKOAdOD3e24R12pCwCrdZRvP6I4ZwhNVj0",
+    "source": "Defesa Civil do Rio Grande do Sul",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Santa Rosa e Porto Lucena",
+        "source": "Defesa Civil do Rio Grande do Sul",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xomW3PCu032Dp-L2DEPtq-UJWdKOAdOD3e24R12pCwCrdZRvP6I4ZwhNVj0"
+      },
+      {
+        "title": "Chuva no RS: carro tomba em avenida alagada, árvores bloqueiam vias e mais de 600 raios são registrados",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXhCWkGNBqmPaJTpnoI81jy5F7d6w5KVkq6Rzs1tVvIJ6z-GjSS-7FBO3iEHU"
+      },
+      {
+        "title": "Carro tomba em avenida alagada de Porto Alegre",
+        "source": "GZH",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuQi45KGDTbRMm_w38G-uIQSOrTxcLbU0bJowls1DKon-6d9QnKnhAfHs541Q"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "68c80895c6d8c4f9",
+  "created_at": "2026-12-14T17:16:11.836418+05:30"
+}

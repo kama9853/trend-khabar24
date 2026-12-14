@@ -1,0 +1,89 @@
+{
+  "title": "NWS Issues Weather Advisories Across the United States",
+  "description": "The National Weather Service has issued various weather alerts across the U.S., including wind advisories for Long Island and Washington, and flood and fog warnings in other regions.",
+  "category": "Weather",
+  "image_query": "National Weather Service logo, severe weather storm clouds, wind advisory sign",
+  "keywords": [
+    "NWS weather alerts",
+    "National Weather Service advisories",
+    "Long Island wind advisory",
+    "NWS flood watch",
+    "weather forecast US"
+  ],
+  "paragraphs": [
+    "The National Weather Service (NWS) has issued a series of weather alerts across the United States as various regions face shifting conditions. On Long Island, residents are under a wind advisory with forecasts calling for gusts reaching up to 55 mph on Monday night, according to reports from RiverheadLOCAL, Patch, and Newsday.",
+    "Elsewhere in the country, the NWS has issued localized warnings including a flood watch for Western North Carolina and a dense fog advisory for parts of Central California. Additionally, a wind advisory is in effect for Eastern Washington starting Tuesday, with potential gusts up to 50 mph. These alerts follow a range of winter weather activity reported across other states, including freeze warnings and snow forecasts in various regions."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    11
+  ],
+  "sources": [
+    {
+      "title": "RiverheadLOCAL - Wind advisory calls for gusts up to 55 mph Monday night on Long Island",
+      "url": "https://riverheadlocal.com/2026/12/14/wind-advisory-calls-for-gusts-up-to-55-mph-monday-night-on-long-island/"
+    },
+    {
+      "title": "Patch - Wind Advisory, Soggy Skies Kick Of LI's Work Week: NWS",
+      "url": "https://patch.com/new-york/northfork/wind-advisory-soggy-skies-kick-lis-work-week-nws"
+    },
+    {
+      "title": "Newsday - Long Island weather: Pleasant Sunday gives way to heavy rain, high winds on Monday",
+      "url": "https://www.newsday.com/news/weather/wind-rain-gusts-long-island-s2kkiv3u"
+    },
+    {
+      "title": "Charlotte Observer - Flood watch for Western North Carolina until Monday afternoon, says the NWS - Charlotte Observer",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYa3ZMZVhyRFRCRnd4c05sd3BOWlkycS1XQ0g2ckxOSE9VOXpVamZ6S1lFV2pmUWx6TzdVem5DU3gtQmpxY09nRjNNMWpBRWFHMkRGTHhlRzVJbDl5Q3ZuY25IeXpBX2MyRmlJX0JCd3pvc1FmTnptVGU4dmdrZw?oc=5"
+    },
+    {
+      "title": "Sacramento Bee - UPDATE: Dense fog advisory for Central California for Monday, says the NWS - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EaTI0akd1YnlyME5oUjJKc0lKUmhueEhEaTl3bEUxUnJUSWxYMmFKLVJPNUtla2ZqNVhwN1ZWczY5VmJiU0xOVkRza25kSDEtckx0TDRiUlhha1JnUnI0YXY4eTdjM2hfRWswNEQtUQ?oc=5"
+    },
+    {
+      "title": "Tri-City Herald - Wind advisory issued for Eastern Washington for Tuesday - gusts to hit 50 mph - Tri-City Herald",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OVmR6bGNQcG1MNGl2NVFNT2F0SmRuMFZ4WHN4ZjdiN0ZSdm4wZC1yWHBoZWdnT2VReWMwd2thcVlzbVVfX0psZEUxLXJtUVE5alRvNU9ldGRWTnNCLVYtbElnMFNSOUdDZ3VZSEhwYWRwLTZOcnVIRXBR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nws",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXjMVD84O5xNs6PaqZomvFYjGPUQeFJKMw0UaEYLS8KuN2bQNvJcpQVFa8mYo",
+    "source": "RiverheadLOCAL",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wind advisory calls for gusts up to 55 mph Monday night on Long Island",
+        "source": "RiverheadLOCAL",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXjMVD84O5xNs6PaqZomvFYjGPUQeFJKMw0UaEYLS8KuN2bQNvJcpQVFa8mYo"
+      },
+      {
+        "title": "Wind Advisory, Soggy Skies Kick Of LI's Work Week: NWS",
+        "source": "Patch",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZrnUJG6aaFIRnLkfzAlbOaMwAwMuAJQNWBfEHoqNmYHctMlpNFrh0wGrBic"
+      },
+      {
+        "title": "Long Island weather: Pleasant Sunday gives way to heavy rain, high winds on Monday",
+        "source": "Newsday",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCV-q3_kOj4gKE358m4OylyVBi5wjGyQGLqaRkJeemen8cbPxhzIz68n5cuLo"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "12ca09ada972e74b",
+  "created_at": "2026-12-14T17:22:32.850530+05:30",
+  "image_retry_after": 1797272259,
+  "image_retry_version": 22
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Weather Forecast for New York and Rochester on December 14, 2026",
+  "description": "Local weather reports for New York City and Rochester, New York, for Monday, December 14, 2026.",
+  "category": "Weather",
+  "image_query": "New York City skyline winter weather, Rochester New York winter landscape",
+  "keywords": [
+    "clima New York 14 de diciembre",
+    "pronóstico del tiempo Rochester",
+    "weather forecast New York December 14",
+    "clima en Nueva York hoy"
+  ],
+  "paragraphs": [
+    "Multiple news outlets have reported on the weather conditions for New York state on Monday, December 14, 2026. Reports from La Nación, TN, and El Diario NY provide specific outlooks for the weather in both New York City and Rochester for this date.",
+    "These sources focus on the daily meteorological forecast for the region, providing residents with information regarding the expected conditions for the day."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Nación - Clima en Rochester, New York hoy: cuál es el pronóstico del tiempo para hoy 14 de diciembre",
+      "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-rochester-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-14-de-diciembre-nid14122026/"
+    },
+    {
+      "title": "TN - ¿Cómo estará el clima en New York este lunes 14 de diciembre?",
+      "url": "https://tn.com.ar/estados-unidos/clima/2026/12/14/como-estara-el-clima-en-new-york-este-lunes-14-de-diciembre/"
+    },
+    {
+      "title": "El Diario NY - Pronóstico del tiempo en Nueva York para este lunes 14 de diciembre",
+      "url": "https://eldiariony.com/2026/12/14/pronostico-del-tiempo-en-nueva-york-para-este-lunes-14-de-diciembre/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "clima",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
+    "source": "La Nación",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Clima en Rochester, New York hoy: cuál es el pronóstico del tiempo para hoy 14 de diciembre",
+        "source": "La Nación",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
+      },
+      {
+        "title": "¿Cómo estará el clima en New York este lunes 14 de diciembre?",
+        "source": "TN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsCD6xkYiFMjBxA7FKAen44V5VapdhdSiWuHcVggJI3W0uOPY1NxE-0K2v45g"
+      },
+      {
+        "title": "Pronóstico del tiempo en Nueva York para este lunes 14 de diciembre",
+        "source": "El Diario NY",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPc_qt30EcahowFmgJlPfX3Sxa8AL8ynhCjp9FzjrmM8WrOdxGMlzs-1FRfVg"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "55b9bbce7c1c784a",
+  "created_at": "2026-12-14T17:15:01.780697+05:30",
+  "image_retry_after": 1797272399,
+  "image_retry_version": 22
+}

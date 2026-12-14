@@ -1,0 +1,71 @@
+{
+  "title": "Significant Delays Reported Following Serious A12 Crash Near Colchester",
+  "description": "Emergency services, including an air ambulance, responded to a serious three-vehicle collision on the A12, resulting in major traffic disruption.",
+  "category": "News",
+  "image_query": "A12 road traffic, emergency services, air ambulance, Essex police",
+  "keywords": [
+    "A12 traffic",
+    "A12 crash Colchester",
+    "A12 road closure",
+    "Essex traffic news"
+  ],
+  "paragraphs": [
+    "A serious three-vehicle collision on the A12 near Colchester has caused significant traffic delays and road closures. Emergency services were deployed to the scene, with an air ambulance landing to assist, according to reports from local news outlets.",
+    "Motorists faced standstill traffic as authorities managed the incident and established diversion routes. While the road has been subject to ongoing disruption, officials have not provided further details regarding the condition of those involved."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "BBC - A12 crash near Colchester causes significant delays",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xz9epl5ro"
+    },
+    {
+      "title": "Thurrock Gazette - LIVE: Traffic held as air ambulance lands after A12 crash",
+      "url": "https://www.thurrockgazette.co.uk/news/26814967.a12-crash-updates-air-ambulance-lands-crash/"
+    },
+    {
+      "title": "Howl.Link - Full diversion routes as A12 closed after serious three-vehicle crash - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE00bkhFSi1kQl9FLUtXVjFqRk1HeWxNUFc5QlVuYTRYNnRpTlZldVJDOWd1Sml6SUlCdm9v?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a12 traffic",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3u2Vx3AYUbR3lWx_bj1LBK83R15F5F3cwDB7JiD8X--nfzc-v9NCxjnqdJtA",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A12 crash near Colchester causes significant delays",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3u2Vx3AYUbR3lWx_bj1LBK83R15F5F3cwDB7JiD8X--nfzc-v9NCxjnqdJtA"
+      },
+      {
+        "title": "A12: Guilty plea for dangerous driver",
+        "source": "Essex Police",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsID7wyTCk05M4y--rOrznQ8uPG-Bo1Wx6W3yFZjZa7NtJH0iS711cYPoCT-I"
+      },
+      {
+        "title": "LIVE: Traffic held as air ambulance lands after A12 crash",
+        "source": "Thurrock Gazette",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7jJT-DAOI3T1p2PN6E19GO_BobPyEp38MDMK5waQfMtWtIXhRp4TWY31-JDk"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "c02a6bdade0ab721",
+  "created_at": "2026-12-14T17:22:41.699010+05:30"
+}

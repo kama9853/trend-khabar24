@@ -1,0 +1,73 @@
+{
+  "title": "Australian EV charging network faces summer holiday strain",
+  "description": "As electric vehicle ownership rises across Australia, motorists are being warned of potential charging queues and infrastructure bottlenecks during the summer holiday period.",
+  "category": "Technology",
+  "image_query": "electric vehicle charging station Australia, EV charging queue, highway charging station",
+  "keywords": [
+    "electric vehicle charging",
+    "EV charging queues",
+    "summer holiday travel",
+    "EV infrastructure Australia"
+  ],
+  "paragraphs": [
+    "Australian motorists are being warned to prepare for potential delays at electric vehicle (EV) charging stations as the country enters the summer holiday season. Reports from the ABC and Carsales indicate that the rapid surge in EV adoption is placing significant pressure on the existing charging network, with experts predicting bottlenecks on major highways.",
+    "The issue has gained federal attention, with Senator David Pocock highlighting concerns regarding the adequacy of current infrastructure to handle the increased demand. Meanwhile, motoring organizations like the NRMA are advising drivers to plan their journeys carefully to avoid peak charging times and potential congestion at public charging hubs."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Charging bottlenecks predicted on major highway as EV numbers surge",
+      "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600"
+    },
+    {
+      "title": "AFR - EV boom leaves $2.85b budget hole as Pocock warns on charger queuing",
+      "url": "https://www.afr.com/politics/federal/ev-boom-leaves-2-85b-budget-hole-as-pocock-warns-on-charger-queuing-20261214-p61m6q"
+    },
+    {
+      "title": "Carsales - Australia's EV boom puts charging network under pressure - Carsales",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2NaeWdxYVVrQU5vck83Z0dIc3ZTWU1rUDJSeWE2QlVlR0tiMVpBcGZiTWR6NU1HZHI0MWZESDBwNUYwUG5NS211MXpzMk9zWTJCVzZLVlZ2MzhMZnhWTkRNMHJWSW9GUG1lT1hka0pfU2I3bjdLbW00WWNsb1F2S3ZnUW9SUzhIbEVtdzhYYXdzNllEaUxUSlZmQVVxMVFiWVk3em1RWnhNTW9aVFE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "electric vehicle",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 14 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS64eCMqBaOgNJeD7T8E90Y7yhhA589FhKaLYTKYNyLehyPt1gzheiYIUWLmq4",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Charging bottlenecks predicted on major highway as EV numbers surge",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS64eCMqBaOgNJeD7T8E90Y7yhhA589FhKaLYTKYNyLehyPt1gzheiYIUWLmq4"
+      },
+      {
+        "title": "EV boom leaves $2.85b budget hole as Pocock warns on charger queuing",
+        "source": "AFR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxWNZVAqCXUpZkUCX4_ZBLNHZYFh5PHYR_mDGlKYpDZ3RyK5qnTkPH10Knmd8"
+      },
+      {
+        "title": "Tensions grow between electric and traditional vehicle drivers as EV sales soar",
+        "source": "The Age",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-ldIqkg0_-s8pj6KdGKL_GMBQZPoEgSLUup5wIEWP1S8DCZo_sxuWRD4K73A"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "c5fee6a82d37d775",
+  "created_at": "2026-12-14T17:20:50.917522+05:30",
+  "image_retry_after": 1797272301,
+  "image_retry_version": 22
+}

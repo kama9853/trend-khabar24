@@ -1,0 +1,84 @@
+{
+  "title": "National Weather Service Issues Alerts for Severe Winter and Storm Conditions",
+  "description": "The National Weather Service has issued various weather alerts across the U.S., including winter storm warnings in the Midwest and tornado watches in Florida.",
+  "category": "Weather",
+  "image_query": "National Weather Service severe weather alert map",
+  "keywords": [
+    "National Weather Service",
+    "winter storm warning",
+    "tornado watch Florida",
+    "severe weather alerts",
+    "freeze warning"
+  ],
+  "paragraphs": [
+    "The National Weather Service (NWS) has issued a series of weather alerts across the United States as severe conditions impact multiple regions. According to reports, the NWS warned of dangerous driving conditions resulting from snow in the Midwest, while winter storm warnings have been posted for parts of Southern Missouri and Alaska.",
+    "In the Southeast, severe weather threats have prompted tornado warnings in Northeast Florida and a tornado watch for Central Florida. Additionally, freeze warnings and watches have been issued for areas including San Antonio and north of Houston, as residents prepare for biting wind chills and freezing temperatures."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    7,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "MySA - Freeze warning for San Antonio. What to know. - MySA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWnhBb09icVp3Xzl4SHB4Q3ltLXpoXzVuLVlTVG10ZU9XYlNxQ3FFUW9zcXlpa0VLUl9ac1ZBNC10YWF2ZDkxd25rWUw4R2M4VzR3WXBrcFlKNWJza05XSHV4VFhmSF9GbFRSNy10TkQtLVVHZjc2cHQ5ZXp1UEc4aV9mcEVnUjRqRDBR?oc=5"
+    },
+    {
+      "title": "Houston Chronicle - Freeze watch north of Houston at night: How long will the biting wind chill last this week? - Houston Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSU96bWxibkI0WmZCYTRRT2tUNlIzdzdKQlltVDc4eXFYUkRKQ0oyMjluN3MtMDJaNHRzZFhKU1ZnLWRFZUNSbnJSRXhKeTR4c2ZyR00wdVVBSml3dGgyTFNPbnZyaUpJMV9nWlc3c1JRMXE2WHYxRURCRVljOEhxWmZCNVc2RHpWWDlXY0h0OWF1dVhrdmtkRE9GM0txci1HN3JxLXlXbmNEdGZTT1E3QjZHWUJRa1IzNlBNb3dOS1R1MWhNVlVESk1TVQ?oc=5"
+    },
+    {
+      "title": "Gainesville Sun - Tornado warning issued for several cities in Northeast Florida - Gainesville Sun",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeUhCRnB3ZmROZ1lLdHJxVXQxWnVJYzduM2tlVUY4Q2R0a0piaUVKY1FsZFJVTFpxMUF0cS1lRlVfZjJCVFdRTkpYMWVMaE5OeGVhODE4VVBnWlVWcld2blVNMTlaQzUzQ1Jid0NOQ1Ywb3dRUmlhcVVVUkUwYmxyWXRvWDVKUUR4bnI4X2dKRW9YX1Z6dWZlNXBxN0pydGJSZi1ya25QRExManVFeFRzS2F4ODF6WVN3dEcwX0ZCSkFBLWNtR0NZODhpRi0?oc=5"
+    },
+    {
+      "title": "AOL.com - National Weather Service Warns of Dangerous Driving Conditions From Midwest Snow - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOamNHRU54SWJjTS1GYmxJZ0FSZUVseTdFdkpmS0laUWhlQWoxVkU3R282ek44TVNaeUtQU09QSGV6ODdxQUUtdmNRek9OLWZFWXU3V1pCdERJTHBSR3I5VzFkQjl4dWIxLUJIdjlNcXhGMVBaRmFJNGs2aUZ1VERDNjd5MDJBelFhNlZuYg?oc=5"
+    },
+    {
+      "title": "Orlando Sentinel - Tornado watch in place for Central Florida with severe weather incoming - Orlando Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNndFVEU0bXNtOENBdEN5QVNidjBKNzdZMjdaemNWQ1lJZGxzbzA5VnhBRll3OXlnS2lIRmlRcGpzaVJrODZrNlBKa0JadzIzNGlfWFB6MEEyX09xWXhTeWVXS2hrLWQxUlR0aU5KTURPTDBndlNZVGRtUHFaWTdLelc3TngzOGpxNVQ4Q3E2S0p6cEZ6NkJZQXhhVXlSVUJ5eUdnMFpNUkF1VkhaSW9DWWEtVTQwdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "national weather service",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM",
+    "source": "FOX10 News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "National Weather Service reports highest wind gusts for Mobile Sunday",
+        "source": "FOX10 News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1KUc0D6miQPD6oKDgP4AJCWVgZ9NZKrXSe7GSTgTswj1Un-GcZnu5yTieLM"
+      },
+      {
+        "title": "Understanding a “Wake Low” & the damage it causes",
+        "source": "WKRG",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6tK_E1eSDh8B9Ix99m14hO8DBmg4PyhRGRy9W6yLjdEAU4DKUPa2R1jsTedM"
+      },
+      {
+        "title": "Heavy Rain, Strong Winds, and Dangerous Beach Conditions Today; Arctic Cold Arrives This Week",
+        "source": "FOX10 News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmMyXQNkm7EgG57WC8vaxZgPkN8IiW2dp1E-gY9CJ7PRAjoCXXm5D3m8iQo_c"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "5a145d2a46d85366",
+  "created_at": "2026-12-14T17:26:30.871760+05:30",
+  "image_retry_after": 1797272102,
+  "image_retry_version": 22
+}

@@ -1,0 +1,78 @@
+{
+  "title": "A63 Reopens Following Multi-Vehicle Collision Near Humber Bridge",
+  "description": "A multi-vehicle crash on the A63 near the Humber Bridge caused significant traffic delays for motorists travelling into Hull before the road was reopened.",
+  "category": "Travel and Transport",
+  "image_query": "A63 road, Humber Bridge, traffic congestion, police incident",
+  "keywords": [
+    "A63 crash",
+    "Humber Bridge traffic",
+    "A63 delays",
+    "Hull road closure"
+  ],
+  "paragraphs": [
+    "A multi-vehicle collision on the A63 near the Humber Bridge resulted in severe traffic disruption for drivers heading into Hull. Reports indicated that the incident led to four-mile-long queues, with authorities initially urging motorists to avoid the area while emergency services responded.",
+    "Following the disruption, the road has since been reopened to traffic. Multiple news outlets confirmed the incident caused significant delays throughout the morning before the route was cleared."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "BBC - Crash causes delays for drivers getting into Hull",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4dwg9p3xo"
+    },
+    {
+      "title": "The York Press - Multi-vehicle crash closes major Yorkshire road with four-mile congestion reported",
+      "url": "https://www.yorkpress.co.uk/news/26814739.crash-causing-severe-delays-a63-near-humber-bridge/"
+    },
+    {
+      "title": "Rayo - Motorists urged to avoid area after collision under Humber Bridge",
+      "url": "https://www.hellorayo.co.uk/greatest-hits/east-yorkshire-north-lincolnshire/news/humber-bridge-a63-crash"
+    },
+    {
+      "title": "Demokratis.co.id - A63 Reopens After Multi-Vehicle Crash Near Humber Bridge - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbjlFS1JHTVViMzFSSldOVnRNUGJsRjNtdzkzV2xjRW5GWlc2UHAtbHlwb3U0ZEZ0SWhTczVaTkpVY24yZ1JwS25iZ0VHdzRyME9nMmc2Q1VnLXNtdnNQNGpiMHFvNmM5aGow?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a63 crash",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaVC0-rk80o8-HIuzdRH6_tMbcRt474RIJmqu-_I_fZ2oEYPBuY28OFteDUwg",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Crash causes delays for drivers getting into Hull",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaVC0-rk80o8-HIuzdRH6_tMbcRt474RIJmqu-_I_fZ2oEYPBuY28OFteDUwg"
+      },
+      {
+        "title": "Multi-vehicle crash closes major Yorkshire road with four-mile congestion reported",
+        "source": "The York Press",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO1R8_jQaqSGfk2XbDcQKKhSxN7rBCEXmvnLeMBJoKZ79CTZLo8p81E3eTAMo"
+      },
+      {
+        "title": "Motorists urged to avoid area after collision under Humber Bridge",
+        "source": "Rayo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLWa29mW1qBW1JqCTD2c9hvBPFSgUDePuglhva9JDAWr1TE_SEI3UP2Ew2JvY"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e4fa7196ef131dd9",
+  "created_at": "2026-12-14T17:20:39.573949+05:30",
+  "image_retry_after": 1797272307,
+  "image_retry_version": 22
+}

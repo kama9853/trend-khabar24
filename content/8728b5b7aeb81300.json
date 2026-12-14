@@ -1,0 +1,61 @@
+{
+  "title": "BVB Tickets: Vorverkauf für das Spiel gegen den HSV startet",
+  "description": "Borussia Dortmund startet den Ticket-Vorverkauf für das kommende Spiel gegen den Hamburger SV für Vereinsmitglieder.",
+  "category": "Sport",
+  "image_query": "Signal Iduna Park stadium Borussia Dortmund",
+  "keywords": [
+    "BVB Tickets",
+    "Borussia Dortmund HSV Tickets",
+    "BVB Vorverkauf",
+    "Signal Iduna Park"
+  ],
+  "paragraphs": [
+    "Borussia Dortmund hat den Start des Ticket-Vorverkaufs für die Begegnung gegen den Hamburger SV bekannt gegeben. Wie der Verein mitteilte, beginnt der Verkauf der Eintrittskarten für Vereinsmitglieder am kommenden Montag.",
+    "Weitere Informationen zum Erwerb der Tickets können über die offiziellen Kanäle von Borussia Dortmund abgerufen werden."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1
+  ],
+  "sources": [
+    {
+      "title": "BVB.de - Tickets gegen den HSV: Vorverkauf für Mitglieder startet am Montag",
+      "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/14/Tickets-gegen-den-HSV-Vorverkauf-fuer-Mitglieder-startet-am-Montag.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bvb tickets",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 02:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsSOGz88dZwLw3xcOygZHhC_vGMz4tVAzKDSJnm1nDbO92cN46iorncVnfZgs",
+    "source": "BVB.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tickets gegen den HSV: Vorverkauf für Mitglieder startet am Montag",
+        "source": "BVB.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsSOGz88dZwLw3xcOygZHhC_vGMz4tVAzKDSJnm1nDbO92cN46iorncVnfZgs"
+      },
+      {
+        "title": "BVB-Weihnachtssingen 2026: Musik, Emotionen und ein großes Versprechen",
+        "source": "BVB.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAKOZSrTKqShBtp2uSnDoFFJlNK9XPqhXz3cs22sOIw4v2OJhYM6DQNpb02k0"
+      },
+      {
+        "title": "Weihnachtslieder und BVB-Hymnen im Dortmunder Stadion",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpYWbMgcCOi6wGrzHs0Qxk49jCS_0PbyjjrTjhxTeBEFsjQV-KlkiLpXSscts"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "8728b5b7aeb81300",
+  "created_at": "2026-12-14T17:31:41.061238+05:30"
+}
