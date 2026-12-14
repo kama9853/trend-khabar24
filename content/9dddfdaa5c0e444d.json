@@ -1,0 +1,69 @@
+{
+  "title": "NBA : Tyrese Haliburton forfait pour le match Pacers vs Pistons",
+  "description": "Le meneur des Indiana Pacers, Tyrese Haliburton, est forfait pour la rencontre face aux Detroit Pistons ce dimanche en raison d'une blessure au mollet.",
+  "category": "Sport",
+  "image_query": "Tyrese Haliburton Indiana Pacers basketball action",
+  "keywords": [
+    "Pacers Pistons",
+    "Tyrese Haliburton blessure",
+    "NBA résultats",
+    "Indiana Pacers",
+    "Detroit Pistons"
+  ],
+  "paragraphs": [
+    "La rencontre de NBA opposant les Indiana Pacers aux Detroit Pistons, prévue ce dimanche 13 décembre 2026, se déroule sans Tyrese Haliburton. Le meneur des Pacers a été officiellement déclaré forfait en raison d'une blessure au mollet.",
+    "Cette absence, rapportée par NBC Sports et Sports Illustrated, a suscité des interrogations avant le coup d'envoi de la partie au Gainbridge Fieldhouse. Les deux équipes s'affrontent dans le cadre du calendrier régulier de la ligue nord-américaine."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Sports Illustrated - Pacers Injury Report on Haliburton Raises Eyebrows Prior to Pistons Game",
+      "url": "https://www.si.com/nba/pacers/onsi/pacers-injury-report-on-haliburton-raises-eyebrows-prior-to-pistons-game-01m9pe3jv19e"
+    },
+    {
+      "title": "NBC Sports - Tyrese Haliburton (calf) downgraded to out Sunday",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/tyrese-haliburton-calf-downgraded-to-out-sunday"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pacers – pistons",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 13 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXBKgEym6WRe4exOml07Qq4QuU2-byV-UPpYECc39-g0jxQc9kdMtvMkWU0DM",
+    "source": "Sports Illustrated",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pacers Injury Report on Haliburton Raises Eyebrows Prior to Pistons Game",
+        "source": "Sports Illustrated",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXBKgEym6WRe4exOml07Qq4QuU2-byV-UPpYECc39-g0jxQc9kdMtvMkWU0DM"
+      },
+      {
+        "title": "Tyrese Haliburton (calf) downgraded to out Sunday",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOaQmxfht1fGB38l6X7lgOGQcgH9wayjyt8-shqtgvoLTT5XzRGb5Cz3SE8Zo"
+      },
+      {
+        "title": "See photos from the Indiana Pacers game against the Detroit Pistons",
+        "source": "IndyStar",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAE5-yqK9nE96rCmsvRjjfSAAEY34PX4n-hO60_y3Oy-wg6Vxe33VMtVVjO-E"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "9dddfdaa5c0e444d",
+  "created_at": "2026-12-14T05:25:09.716362+05:30",
+  "image_retry_after": 1797228520,
+  "image_retry_version": 22
+}

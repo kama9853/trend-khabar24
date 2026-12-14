@@ -1,0 +1,73 @@
+{
+  "title": "Le FC Porto s'impose face à l'Estrela Amadora en Liga Portugal",
+  "description": "Le FC Porto a remporté une victoire serrée 3-2 contre l'Estrela Amadora lors de la rencontre de Liga Portugal disputée le 13 décembre 2026.",
+  "category": "Sport",
+  "image_query": "FC Porto vs Estrela Amadora football match",
+  "keywords": [
+    "FC Porto Estrela Amadora",
+    "résultat FC Porto Estrela",
+    "Liga Portugal score",
+    "match Porto Estrela Amadora"
+  ],
+  "paragraphs": [
+    "Le FC Porto a décroché une victoire difficile sur le score de 3-2 face à l'Estrela Amadora lors du match comptant pour la Liga Portugal, disputé le 13 décembre 2026. Selon les rapports de Portugoal.net et cwibc.co.id, cette rencontre a été marquée par un doublé de Froholdt en faveur des Dragons.",
+    "Avant la rencontre, des incertitudes pesaient sur la composition de l'Estrela Amadora, le club devant composer sans quatre de ses joueurs, comme l'avait rapporté Tu Futbolero. Le match a été suivi en direct par plusieurs médias sportifs, confirmant le dénouement favorable aux locaux dans les derniers instants de la partie."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Tu Futbolero - Estrela without four players for the FC Porto clash",
+      "url": "https://www.tufutbolero.com/en/news/estrela-without-four-players-for-the-fc-porto-clash-ec6213"
+    },
+    {
+      "title": "portugoal.net - Porto 3-2 Estrela da Amadora - Dragons Leave it Late in Liga Portugal",
+      "url": "https://portugoal.net/club-news/6374-porto-3-2-estrela-da-amadora-report-highlights"
+    },
+    {
+      "title": "cwibc.co.id - Froholdt Scores Twice as Porto Defeat Estrela 3-2",
+      "url": "https://cwibc.co.id/en/froholdt-brace-porto-estrela"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement fc porto – estrela amadora",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 13 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO449lQ1p0gEULF3dj4S_JzBSDK1hEDTQuE2pz9NEgOcRMHN5Te8H0n5Mxkas",
+    "source": "Tu Futbolero",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Estrela without four players for the FC Porto clash",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO449lQ1p0gEULF3dj4S_JzBSDK1hEDTQuE2pz9NEgOcRMHN5Te8H0n5Mxkas"
+      },
+      {
+        "title": "Porto 3-2 Estrela da Amadora - Dragons Leave it Late in Liga Portugal",
+        "source": "portugoal.net",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRomXs10EKIM0FaAU_Vkj5r3R4UANefS_-UwqV2QU4ZFGtTjibxOwtQpbTGplc"
+      },
+      {
+        "title": "Froholdt Scores Twice as Porto Defeat Estrela 3-2",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVUy6hJJY_13K0C7VYM5TwKmGu_veAcFexo3K_7yhil_vNpAEyOgJO4pm58WI"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e78f4bf812ec9224",
+  "created_at": "2026-12-14T05:16:47.992804+05:30",
+  "image_retry_after": 1797228929,
+  "image_retry_version": 22
+}

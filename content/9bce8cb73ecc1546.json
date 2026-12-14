@@ -1,38 +1,27 @@
 {
-  "title": "Australian Hospitals Face Growing Strain from Aged Care Bed Block",
-  "description": "Doctors and medical experts warn that thousands of aged care patients are stranded in Australian hospitals, exacerbating bed shortages and impacting patient safety.",
+  "title": "Reports of Rodent Infestation at The Alfred Hospital Psychiatric Ward",
+  "description": "Concerns have been raised regarding a rodent infestation affecting the psychiatric ward at The Alfred hospital in Melbourne.",
   "category": "Health",
-  "image_query": "Australian public hospital corridor, medical staff, aged care patient support",
+  "image_query": "The Alfred Hospital Melbourne building",
   "keywords": [
-    "aged care patients in hospital",
-    "hospital bed block Australia",
-    "aged care crisis",
-    "public hospital capacity",
-    "healthcare system strain"
+    "The Alfred hospital",
+    "The Alfred hospital psychiatric ward",
+    "hospital rodent infestation",
+    "Melbourne hospital news"
   ],
   "paragraphs": [
-    "Australian hospitals are experiencing significant operational pressure as thousands of aged care patients remain stranded in wards, unable to be discharged into appropriate care facilities. According to reports from ABC News and The Australian, this 'bed block' phenomenon is forcing some patients to be treated in hospital corridors and is raising urgent concerns regarding patient safety.",
-    "The West Australian reports that confronting statistics highlight a worsening squeeze on public hospitals, with state governments calling for federal intervention to address the aged care waitlist. Medical professionals have warned that the current situation is unsustainable, as the inability to transition elderly patients out of acute care settings continues to limit the capacity of hospitals to manage other medical needs."
+    "The Herald Sun has reported a growing rodent infestation within the psychiatric ward at The Alfred hospital. The report highlights significant concerns regarding the presence of mice in the facility.",
+    "The hospital has not yet provided a public statement regarding the reported pest control measures or the impact on patient care within the affected ward."
   ],
-  "verified": true,
+  "verified": false,
   "requires_review": true,
   "source_ids": [
-    1,
-    2,
-    3
+    8
   ],
   "sources": [
     {
-      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Doctors warn of struggle to stay afloat as 4000 aged care patients stranded",
-      "url": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706"
-    },
-    {
-      "title": "The Australian - Aged care-related bed block forces patients into hospital corridors: doctors",
-      "url": "https://www.theaustralian.com.au/health/caring/aged-caredriven-hospital-bed-block-threatens-patient-safety-doctors/news-story/d6de52e98b7a1061dba446f12444d648"
-    },
-    {
-      "title": "The West Australian - Confronting stats show hospitals aged care squeeze worsening",
-      "url": "https://thewest.com.au/politics/state-politics/states-target-albanese-government-over-aged-care-wait-list-that-has-overwhelmed-public-hospitals-c-23281096"
+      "title": "Herald Sun - ‘Mice everywhere’: Rodents plague The Alfred’s psych ward as infestation grows - Herald Sun",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcWdaWV9CNEl6cWV4Ni1mc2EtalRUQ0FmVXNSaW5qWjZkeTR0UG51cXVUbjRHdndQS3hyR3RxMWVvQzRBS05GV3VIeURUblRnQzRFZDdGYzhpalNlOVJwMVhXcXplOFlidTR0WFAwWkZxY0RkcFpqS0tNWUVXeGw5Z2pkLWlaS0VEWVplSWozeHIwd1NlbUtiSDktRFlBMm5sMDVCM3FBMXNieHVYcDVGWGFSdmxVQjZId1VFbmctV0NZQ2FoMTBqdEVWRGFjcElsbzhEUXJxM1hCbzdDR2x0NjNJWEdWNnB6U1ZCWVQyemRXblVRcmlIcEEwMkcwdEk?oc=5"
     }
   ],
   "published": false,
@@ -41,32 +30,32 @@
   "geo": "AU",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "hospital",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Thu, 10 Dec 2026 13:20:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 13 Dec 2026 14:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe6FlCpasPnGmlNo-bf3jLtGPvT02TDay7qL6iBLgBdps5kbFQd745d4oTld4",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkQ-1XGkLTwPGypLXCOae84Ho8rTIW4syRCV24FjBFyRwQfYJ5W8hmilQpijE",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Doctors warn of struggle to stay afloat as 4000 aged care patients stranded",
+        "title": "NDIS cuts force 23yo woman out of home and into hospital",
         "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe6FlCpasPnGmlNo-bf3jLtGPvT02TDay7qL6iBLgBdps5kbFQd745d4oTld4"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkQ-1XGkLTwPGypLXCOae84Ho8rTIW4syRCV24FjBFyRwQfYJ5W8hmilQpijE"
       },
       {
-        "title": "Aged care-related bed block forces patients into hospital corridors: doctors",
-        "source": "The Australian",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ6XBNBZNU_6EGzvj_SIMbU9hE5mX7vVq90tDZ2Hyt6aPWYGm6Od8Yinsstdc"
+        "title": "Jacqui Felgate provides update on MND sufferer Amy and her family",
+        "source": "3AW",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0OiJaUacPLRW5EIFA52R4S6aKsYHqwndYKsl5uLy_uE-5rznCJ0yUJpLlb6M"
       },
       {
-        "title": "Confronting stats show hospitals aged care squeeze worsening",
-        "source": "The West Australian",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC2ic0o-4gTccVXNr09c7Nw3hKA8ub_-04imtyhuKblKG30TEmiz60tMfCDU8"
+        "title": "'Shame on you': Jacqui Felgate takes Anthony Albanese and Mark Butler to task amid heartbreaking story",
+        "source": "3AW",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBGNo50x1VVVqfgIE4Y3PjcKc3yOQtUkfRHxjANMLnh1Lp_KkIPbUteY5qR5U"
       }
     ]
   },
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "slug": "9bce8cb73ecc1546",
-  "created_at": "2026-12-11T03:20:45.229512+05:30"
+  "created_at": "2026-12-14T05:23:18.376994+05:30"
 }

@@ -1,0 +1,71 @@
+{
+  "title": "Real Madrid gegen CA Osasuna: Informationen zum La-Liga-Spiel",
+  "description": "Informationen zur Begegnung zwischen Real Madrid und CA Osasuna in der spanischen La Liga, basierend auf aktuellen Medienberichten.",
+  "category": "Sport",
+  "image_query": "Real Madrid vs Osasuna Santiago Bernabeu stadium",
+  "keywords": [
+    "Real Madrid Osasuna",
+    "La Liga Spiel",
+    "Real Madrid Kader",
+    "Fußball Spanien"
+  ],
+  "paragraphs": [
+    "Im Vorfeld der Begegnung zwischen Real Madrid und CA Osasuna in der spanischen La Liga berichteten verschiedene Medien über den Kader des Madrider Vereins. Sport24.ru meldete, dass Real Madrid offiziell den Kader für das anstehende Spiel gegen Osasuna bekannt gegeben hat.",
+    "Während einige Quellen wie Fondo Ruso von einem 5:0-Sieg für Real Madrid im Santiago Bernabéu berichten, weisen andere Medien wie Sport Schredingera lediglich auf die Übertragung des Spiels hin. Da die Berichterstattung über das Ergebnis und den Status der Partie widersprüchlich ist, bleibt die aktuelle Tabellensituation unklar."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Fondo Ruso - «Реал Мадрид» – «Осасуна» 5-0. Голеада на «Бернабеу»",
+      "url": "https://fondoruso.ru/news/26734-real-madrid-osasuna-5-0-goleada-na-bernabeu/"
+    },
+    {
+      "title": "Спорт Шредингера - Реал Мадрид - Осасуна: прямая трансляция матча Ла Лиги",
+      "url": "https://sportilinet.kz/football/real-madrid-osasuna-pryamaya-translyatsiya-matcha-ligi-17533/"
+    },
+    {
+      "title": "Sport24.ru - «Реал» опубликовал заявку на матч с «Осасуной»",
+      "url": "https://sport24.ru/football/news-904655-real-opublikoval-zayavku-na-match-s-osasunoy"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "реал мадрид – осасуна турнирная таблица",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 13 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt3YDr6dl2bnB1W2ZYx9jYoUHyZ28kxu7lEl81ZIW7FTerq1SHZRTB2UR7RcQ",
+    "source": "Fondo Ruso",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "«Реал Мадрид» – «Осасуна» 5-0. Голеада на «Бернабеу»",
+        "source": "Fondo Ruso",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt3YDr6dl2bnB1W2ZYx9jYoUHyZ28kxu7lEl81ZIW7FTerq1SHZRTB2UR7RcQ"
+      },
+      {
+        "title": "Реал Мадрид - Осасуна: прямая трансляция матча Ла Лиги",
+        "source": "Спорт Шредингера",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSXIUELhJ5XJm2NjpeUwnqB17QJIQummPEb3LbMof9pJ_byI5KNVEXSIIsSSE"
+      },
+      {
+        "title": "«Реал» опубликовал заявку на матч с «Осасуной»",
+        "source": "Sport24.ru",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLMk4PdF9JSGugX1G4YysvHLnt71YHVJsH3sMuNv9vyAVCWxZDU3WsNmpRSTM"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "d247c4e2ade2785f",
+  "created_at": "2026-12-14T05:16:39.178522+05:30"
+}

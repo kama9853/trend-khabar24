@@ -1,0 +1,73 @@
+{
+  "title": "Cineplex Aachen schließt: Kinosessel werden verschenkt",
+  "description": "Das Cineplex in Aachen stellt den Betrieb ein. Zum Abschied haben Kinofans die Möglichkeit, sich einen der Kinosessel zu sichern.",
+  "category": "Lokales",
+  "image_query": "Cineplex cinema interior, movie theater seats, Aachen city",
+  "keywords": [
+    "Cineplex Aachen Schließung",
+    "Kinosessel verschenken Aachen",
+    "Cineplex Aachen Abschied",
+    "Kino Aachen aktuell"
+  ],
+  "paragraphs": [
+    "Das Cineplex in Aachen schließt seine Pforten. Wie unter anderem die Aachener Zeitung und die Tagesschau berichten, markiert die Schließung das Ende des Kinostandorts.",
+    "Als Abschiedsaktion bietet das Kino seinen Besuchern an, die Kinosessel zu verschenken. Interessierte haben somit die Gelegenheit, ein Stück Kinogeschichte mit nach Hause zu nehmen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Aachener Zeitung - Cineplex Aachen verschenkt Kinosessel zum Abschied",
+      "url": "https://www.aachener-zeitung.de/lokales/region-aachen/aachen/cineplex-aachen-verschenkt-kinosessel-zum-abschied/165662643.html"
+    },
+    {
+      "title": "tagesschau.de - Nordrhein-Westfalen: Kinosessel zu verschenken",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-cineplex-in-aachen-macht-dicht-kinosessel-zu-verschenken-100.html"
+    },
+    {
+      "title": "WDR - Cineplex in Aachen macht dicht",
+      "url": "https://www1.wdr.de/mediathek/video/sendungen/lokalzeit-aachen/cineplex-in-aachen-macht-dicht-100.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cineplex",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTciP5dvfKq7ueAJLIUn2mui0xDFgGzawNzaFliqh9tXs9TrJhxqVoAr9IHgPw",
+    "source": "Aachener Zeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cineplex Aachen verschenkt Kinosessel zum Abschied",
+        "source": "Aachener Zeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTciP5dvfKq7ueAJLIUn2mui0xDFgGzawNzaFliqh9tXs9TrJhxqVoAr9IHgPw"
+      },
+      {
+        "title": "Nordrhein-Westfalen: Kinosessel zu verschenken",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTQzTt05iPADcrmQGi1W2-g8ME2U6cFO8r2xq5KGJVdoq7zFF19CCLaJWPEiM"
+      },
+      {
+        "title": "Cineplex in Aachen macht dicht",
+        "source": "WDR",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhBE8zj1QosjjjuHIH3q-WWd0nC3iK_xzU-G7SpUIM8-aHHg8YXh7xp7tcQYs"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e79002653c696a11",
+  "created_at": "2026-12-14T05:30:18.730654+05:30",
+  "image_retry_after": 1797228254,
+  "image_retry_version": 22
+}

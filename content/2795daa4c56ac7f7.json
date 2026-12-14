@@ -1,0 +1,73 @@
+{
+  "title": "बेंगलुरु का मौसम: शहर में बढ़ती गर्मी और जलवायु परिवर्तन पर चर्चा",
+  "description": "बेंगलुरु के बदलते मौसम, बढ़ते तापमान और शहर की जलवायु स्थिति पर विशेषज्ञों की राय।",
+  "category": "Environment",
+  "image_query": "Bengaluru city skyline weather climate change",
+  "keywords": [
+    "बेंगलुरु का मौसम",
+    "Bengaluru weather",
+    "बेंगलुरु में गर्मी",
+    "climate change Bengaluru"
+  ],
+  "paragraphs": [
+    "बेंगलुरु, जिसे कभी अपने सुहावने मौसम के लिए जाना जाता था, अब बढ़ते तापमान और बदलती जलवायु परिस्थितियों का सामना कर रहा है। द हिंदू और द न्यू इंडियन एक्सप्रेस की रिपोर्टों के अनुसार, शहर के 'कूल' रहने के पुराने स्वरूप में बदलाव आया है और विशेषज्ञों ने इस पर चिंता व्यक्त की है।",
+    "बेंगलुरु लिटरेचर फेस्टिवल में विशेषज्ञों ने शहर के मौसम, जल संसाधनों और बढ़ती गर्मी के प्रभावों पर विस्तृत चर्चा की है। द टाइम्स ऑफ इंडिया ने भी इस विषय पर ध्यान आकर्षित करते हुए शहर के बढ़ते तापमान की स्थिति को रेखांकित किया है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Hindu - When a cool city hots up: Panellists at the Bangalore Literature Festival take a deep dive into the city’s weather, water, and more",
+      "url": "https://www.thehindu.com/news/cities/bangalore/when-a-cool-city-hots-up-panellists-at-the-bangalore-literature-festival-take-a-deep-dive-into-the-citys-weather-water-and-more/article71808368.ece"
+    },
+    {
+      "title": "The New Indian Express - Heat makes Bengaluru’s cool quotient melt away",
+      "url": "https://www.newindianexpress.com/cities/bengaluru/2026/Dec/13/heat-makes-bengalurus-cool-quotient-melt-away"
+    },
+    {
+      "title": "The Times of India - Keep Cool, Bengaluru. Heat Jasti Ayitu",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/keep-cool-bengaluru-heat-jasti-ayitu/articleshow/136687658.cms"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bengaluru weather",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLgyNfpnbGEe9CecIXJGDA6T3ps2JWKRP-J97tVVOQKuwbeWv8EdQJSGGPsFA",
+    "source": "The Hindu",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "When a cool city hots up: Panellists at the Bangalore Literature Festival take a deep dive into the city’s weather, water, and more",
+        "source": "The Hindu",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLgyNfpnbGEe9CecIXJGDA6T3ps2JWKRP-J97tVVOQKuwbeWv8EdQJSGGPsFA"
+      },
+      {
+        "title": "Heat makes Bengaluru’s cool quotient melt away",
+        "source": "The New Indian Express",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQg_dFnmrzUJ5fH5TMeRBwmt-nbSDgtTufRKS527Ryjyuyv1D7vqGmaIdWzXLk"
+      },
+      {
+        "title": "Keep Cool, Bengaluru. Heat Jasti Ayitu",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPXFwyG_FKyGyq_T-b5R2UOgHmCh5p5S7Vl9Yvn8pLw-ET26Sq95Nz9ZPWQwk"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "2795daa4c56ac7f7",
+  "created_at": "2026-12-14T05:29:35.544699+05:30",
+  "image_retry_after": 1797228274,
+  "image_retry_version": 22
+}

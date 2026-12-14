@@ -1,0 +1,89 @@
+{
+  "title": "वैश्विक तापमान में वृद्धि और भारत में मौसम का मिजाज",
+  "description": "विश्व स्तर पर बढ़ते तापमान के रिकॉर्ड और भारत के विभिन्न हिस्सों में बदलते मौसम के मिजाज पर एक विस्तृत रिपोर्ट।",
+  "category": "मौसम",
+  "image_query": "global warming climate change weather report",
+  "keywords": [
+    "वैश्विक तापमान",
+    "जलवायु परिवर्तन",
+    "भारत मौसम अपडेट",
+    "तापमान रिकॉर्ड",
+    "अल-नीनो प्रभाव"
+  ],
+  "paragraphs": [
+    "विश्व मौसम विज्ञान संगठन (WMO) और अन्य अंतरराष्ट्रीय स्रोतों के अनुसार, नवंबर में तापमान के नए रिकॉर्ड दर्ज किए गए हैं। वैज्ञानिकों ने चेतावनी दी है कि अल-नीनो के प्रभाव के कारण वैश्विक तापमान में वृद्धि देखी जा रही है, जिससे 2027 तक का वर्ष रिकॉर्ड स्तर पर सबसे गर्म होने की संभावना है।",
+    "भारत में भी मौसम का मिला-जुला असर देखने को मिल रहा है। जहां अकोला में दिसंबर के महीने में तापमान 34 डिग्री सेल्सियस के पार पहुंच गया है, वहीं हिमाचल प्रदेश के ताबो में पारा माइनस 10 डिग्री तक गिर गया है और भारी बर्फबारी के कारण सड़कें बंद हैं। इसके अलावा, कानपुर में पछुआ हवाओं के कारण ठंड बढ़ने की संभावना है, जबकि दिल्ली में बारिश के बाद मौसम के शुष्क होने का अनुमान है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    8,
+    10
+  ],
+  "sources": [
+    {
+      "title": "BBC - 2027 'virtually certain' to be world's hottest on record, says Met Office",
+      "url": "https://www.bbc.com/weather/articles/c95y1ez21rmjo"
+    },
+    {
+      "title": "World Meteorological Organization WMO - Temperature records smashed in November",
+      "url": "https://wmo.int/media/news/temperature-records-smashed-november"
+    },
+    {
+      "title": "Navbharat Live - Akola Weather: दिसंबर में अकोला का तापमान 34 डिग्री पार, गर्मी के कारण फिर चलने लगे पंखे और AC - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3RicTc0OThRQ2FBSmtpNk9SOHFMODR5MHJ5WFdHN1JheG5UMHJCTmlvT2dLYjRNcUFNR1YwNFI4cWJWOWZ4aE5vZHdMOTFseDFzZDB3TWJadjhDN29SSlJFLWxDb2RIRl9fZmRiLVZPaEgtY1EwU3R5TVZOQ1BIMFRsejBnU1hBUG1FelFwU0lDam5kcGxyekFRZ2t0a2hNdElTS1U1RlRfMHVCVWfSAbsBQVVfeXFMTWotNGhITXZtdlVHQ2dyaHg3WVVhYmlMSjVpcE1uUWtyNW5XQ1ZRdVZySEh0dVdHSENXNW95cFF6c3pIZUVjMGFlMDJMQWo0ZXctY0FDVk1kaGZjSklJSEpWbEZ1VUJKcnNEMkFhZ2hfNUVMS2tkT3owT3gxUW9qNkxYdTFLQzJjdk81LXB1dWw4NXZ5bzFpVV95YVNQbVM0Wkl4WU51RlBLNW92VkdlOHpqMlR4SXM1VXU2OA?oc=5"
+    },
+    {
+      "title": "Jagran - कानपुर में पछुआ हवाओं से बढ़ेगी ठंड, तापमान में भारी गिरावट की संभावना - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeU82YUxoU2ViREExVTB3cXF3LVo5UENsRFZhMnFEcVlOWk0wWTZ6R3RvSFRfNGtQendsWGpEVHRZQ0VFTXl2RlUtOUxTc1JrNFZFXzRqYi1wUjMxOXM0MGdmNVh5ZkdQYjlHYVhsVmtyRG1GVEduSDU3dEozY0tPV2pBS25WOGdRUVpwZDlsUEJCV3lKWkl5MWwwRlNYUWRHQk02VXVTLXgyYjhodFlIdHluS19hWXNmT255T1d4bnU?oc=5"
+    },
+    {
+      "title": "AajTak - धरती ने पार किया 2°C गर्मी का आंकड़ा, नवंबर में टूटा इतिहास का रिकॉर्ड; अल-नीनो ने बढ़ाई वैज्ञानिकों की चिंता - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeVhQeUxJSWwtbmc4NHJ0MnRtUFdsRlUzYVFpUVVUSGtYeE5jOVBLZ0o3MkllSF85NXpkSlc5SDhReWs3dVhPb0h3R0hJSmhhakFDeE5BSlk5aGN5U3dLOF9MS3hBNHdkN21yTXo0YVBWSm9iNFM4YUdrcmgxZ2VqMHd4YTRzUzVHaDk1NEoyM3FESXVjZHZXU2JzdXZZUVNwLTRONXppMFpYa2tGbnFlM0RYeG5MemNqN1U1VGNxNnlpWUZyZXdlNWZvcWvSAdIBQVVfeXFMTUJqV192YVYtWnZSRXhKQ2JfSzVzUkNRLVpHdk5VM3JvWUlkdzRBbHE3Y3g3M2Qxd0MxSThEaFhBZHktcURSVktwWWU1dlFuamxHRXVlMktWVzk5X1BQZTlSNWpOZkpNcWl6YlNKbVU0SEp4MEhUVVl4NG1ZRU9sekRyODFuamRDa1QyenJ1ZU5tS3JYVnAycVdRaGQxallvN29tYmlONi1DU1BpUVlRX1VUNXkxNlpBV2taODZpZHFwbzFPc0gwaXVuaFRaSU5VOW1R?oc=5"
+    },
+    {
+      "title": "ABP News - हिमाचल में बर्फबारी से बढ़ीं मुश्किलें, 183 सड़कें बंद ताबो में पारा माइनस 10 डिग्री - ABP News",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFFsb3czVWQzUHIxMVBFZ21BczBBX1NxSm1MU3l4amxzZ1dfa1U2eTdCVzhDZGgzQVNkTWJRMmZ5RUtMOUkzMkVkS0hMRGdjaDVwcEpaWnRaODZDQmVCVWl0dEhKQzd5UTVUS3FLbVVWdmk5alV0Z3lVSGJfeEwtS3NkSnptNHNKc1VvdHd3Ql95d29vOFVpZHphVkFNeHZ3bjdBcVBpY1NvWm1RRHRIQzhLVWhQaV9SNzFkTDlIdUZJb0tFeUVHQ1k0MG1CUy1Oa2lwNVRweWtxazUyS1HSAeMBQVVfeXFMUEo2VjQ1dDREVS1LaTlYSnZaUTdRNmUyeTAwSEEtYnRNVktpd0psQlNaeHR2MVpJc05UYnYtNExQSldrM2taLXh5RVlTZGFXNjR0RnFDOGVtYnpRRXFJUTlubmg4Y1AtdU5EeW5sa2ZpY095M2hqaVhCa255VTFSeE94dkI0WE9IUUUyY3FOSWpxbmpaOU5ISWlBSVVneC1YeHdOazFiZHlRX0x5UDgwSWw2VVlvRDh0UDR4M3VQZElqZ2RHU1RDOFphbUxoMmpNdUhPQlhLV25TNjQ3ZUt0MTZHX2M?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "temperature",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 13 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAIVq8LocceoEPY9mzPBxwnbhusnq2FHtooPyRESRzI6KBSxIKj-kv74dfytQ",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAIVq8LocceoEPY9mzPBxwnbhusnq2FHtooPyRESRzI6KBSxIKj-kv74dfytQ"
+      },
+      {
+        "title": "Temperature records smashed in November",
+        "source": "World Meteorological Organization WMO",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWEDt-9a_ysf2PtDrRbKiYiBXc30HGRseDkY6g1ZXMaA1E5yLwPXduXtdPfVw"
+      },
+      {
+        "title": "El Niño is Giving Companies a Preview of a 2°C World",
+        "source": "Time Magazine",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnwjc0JXhcb8pT5Fnx7yxmCd687mWymZe7eV9BJaHKYLAKRoL9ndKPadNGewc"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e6c102845aa43707",
+  "created_at": "2026-12-14T05:15:56.187089+05:30",
+  "image_retry_after": 1797228977,
+  "image_retry_version": 22
+}

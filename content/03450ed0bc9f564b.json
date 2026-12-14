@@ -1,0 +1,83 @@
+{
+  "title": "Pista de acesso ao estacionamento do Shopping Barra é interditada após afundamento de piso",
+  "description": "Acesso aos estacionamentos G1 e G2 do Shopping Barra, em Salvador, foi bloqueado após o piso ceder e comprometer a estrutura de contenção.",
+  "category": "Cidades",
+  "image_query": "Shopping Barra Salvador, construction site, parking entrance, structural damage",
+  "keywords": [
+    "Shopping Barra",
+    "interdição Shopping Barra",
+    "estacionamento Shopping Barra",
+    "Salvador"
+  ],
+  "paragraphs": [
+    "A pista de acesso aos estacionamentos G1 e G2 do Shopping Barra, localizado em Salvador, foi interditada após o afundamento de parte do piso da rampa. O incidente, ocorrido na noite de sábado (12), também causou o deslocamento lateral de uma parede de contenção no local.",
+    "Segundo informações veiculadas por veículos locais, a interdição do trecho deve durar 45 dias para a realização dos reparos necessários. Não foram reportados feridos em decorrência do problema estrutural."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "G1 - Piso cede e pista de acesso à garagem de shopping é interditada em Salvador",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/cedimento-piso-shopping-de-salvador.ghtml"
+    },
+    {
+      "title": "Alô Alô Bahia - Shopping Barra interdita rampa de acesso ao estacionamento após afundamento de piso",
+      "url": "https://aloalobahia.com/noticias/2026/12/13/acesso-ao-estacionamento-do-shopping-barra-e-interditado-apos-afundamento/"
+    },
+    {
+      "title": "Rádio Metrópole - Pista de acesso aos estacionamentos do Shopping Barra cede e trecho é interditado por 45 dias",
+      "url": "https://www.metro1.com.br/noticias/cidade/192789,pista-de-acesso-aos-estacionamentos-do-shopping-barra-cede-e-trecho-e-interditado-por-45-dias"
+    },
+    {
+      "title": "Jornal Correio - Pista de acesso aos estacionamentos do Shopping Barra é interditada após piso ceder - Jornal Correio",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVkxGZXJaek41VVFCMTh4UWN2YkZWVkdqaVhfWnFHcU5QOGlGTEZPeUZydFlMTjQ4SGg5Y3lqTFp5R1FaVGZhLU4wMmZWZE14MF82T2ZtMUZjcjJWLUZpWjc1dVVSV29YVnFKS2hGOVBIM1dLd1JWaTNIX1BZRzVpQVZFMkJuOXZYLVFQMExlMmdLdWhCN0VHYkdhaE9xYVZrWjFoU1Nqc2pEUnhsRjNHODBETmJLRngtemgxUXpySDBpdHJYRS01ZzVHSQ?oc=5"
+    },
+    {
+      "title": "Instagram - O acesso aos estacionamentos G1 e G2 do Shopping Barra, em Salvador, foi interditado após o afundamento de parte do piso da rampa na noite de sábado (12). O problema também provocou o deslocamento lateral de uma parede de contenção no local. E - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LcFcyWWp1bDI2LUZ6UlZJU25OQ0x4TnctRXk1eFJaTXNqRVNmT2dIRU9EbmMwckhZNHRDWWNZdHRGLXkzZHVNTkgxSFlYOWhiZHc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "shopping barra",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScAZYtZChk8cI0zR2bkm5yZxgEPaGxV9VG2jCZH7HzK8NKn2CivvTI6RUtnis",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Piso cede e pista de acesso à garagem de shopping é interditada em Salvador",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScAZYtZChk8cI0zR2bkm5yZxgEPaGxV9VG2jCZH7HzK8NKn2CivvTI6RUtnis"
+      },
+      {
+        "title": "Shopping Barra interdita rampa de acesso ao estacionamento após afundamento de piso",
+        "source": "Alô Alô Bahia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7h3DvrM2g2qBCqGasdhRFxWz1NM4Xx_DhiQx_EYPfCDGk84QwdEZc3vaGUk"
+      },
+      {
+        "title": "Pista de acesso aos estacionamentos do Shopping Barra cede e trecho é interditado por 45 dias",
+        "source": "Rádio Metrópole",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9UTh398m73lsf7lQYDe2DoAla4Q7RI9TW4-iSehnAXBId2FjRNqbge3PZrgs"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "03450ed0bc9f564b",
+  "created_at": "2026-12-14T05:28:59.838772+05:30",
+  "image_retry_after": 1797228289,
+  "image_retry_version": 22
+}

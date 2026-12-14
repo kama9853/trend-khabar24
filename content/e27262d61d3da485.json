@@ -1,0 +1,73 @@
+{
+  "title": "Championnat du Portugal : Estoril s'impose face à Santa Clara",
+  "description": "Le club d'Estoril a remporté son match contre Santa Clara dans le cadre du championnat du Portugal, Liga Portugal Betclic.",
+  "category": "Sport",
+  "image_query": "Estoril Praia football match, Liga Portugal stadium",
+  "keywords": [
+    "championnat du Portugal",
+    "Estoril Santa Clara",
+    "résultat Liga Portugal",
+    "football portugais"
+  ],
+  "paragraphs": [
+    "Dans le cadre du championnat du Portugal, également connu sous le nom de Liga Portugal Betclic, l'équipe d'Estoril a enregistré une victoire 2-0 face à Santa Clara, selon les informations rapportées par L'Équipe.",
+    "Avant cette rencontre, Santa Clara occupait la quatrième place du classement, tandis qu'Estoril cherchait à renouer avec le succès à domicile, comme l'indiquaient les analyses publiées par Vietnam.vn et Tu Futbolero."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Estoril 2-0 Santa Clara, Liga Portugal Betclic (ex Liga Nos) : match terminé",
+      "url": "https://www.lequipe.fr/Football/match-direct/championnat-du-portugal/2026-2027/estoril-santa-clara-live/694205"
+    },
+    {
+      "title": "Vietnam.vn - Pronostic Estoril - Santa Clara : L'équipe à domicile cherchera à renouer avec la victoire.",
+      "url": "https://www.vietnam.vn/fr/nhan-dinh-estoril-vs-santa-clara-chu-nha-tim-lai-chien-thang"
+    },
+    {
+      "title": "Tu Futbolero - Estoril-Santa Clara, samedi : le Santa Clara arrive quatrième",
+      "url": "https://www.tufutbolero.com/fr/actualites/estoril-santa-clara-samedi-le-santa-clara-arrive-quatrieme-01e6be"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "championnat du portugal",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgst5Fxck7uUC_lvfNCb_iD2UzaKWid6W5CZ3mhrLOFOOzu1qxyz1Xmm0dQZc",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Estoril 2-0 Santa Clara, Liga Portugal Betclic (ex Liga Nos) : match terminé",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgst5Fxck7uUC_lvfNCb_iD2UzaKWid6W5CZ3mhrLOFOOzu1qxyz1Xmm0dQZc"
+      },
+      {
+        "title": "Pronostic Estoril - Santa Clara : L'équipe à domicile cherchera à renouer avec la victoire.",
+        "source": "Vietnam.vn",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj1Vxf9pDpCX46NGwFo9QznonUUQuVENBO6oNeWXkeWyGdE8gCd61PdTeDxe8"
+      },
+      {
+        "title": "Estoril-Santa Clara, samedi : le Santa Clara arrive quatrième",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw6BKcY1sr8yR7WfAqaP-Qo7XZRigQVrZu2DUmQIM8eSGfADYWFQBuaTIDaS4"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "e27262d61d3da485",
+  "created_at": "2026-12-14T05:32:04.740624+05:30",
+  "image_retry_after": 1797228188,
+  "image_retry_version": 22
+}

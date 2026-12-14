@@ -1,0 +1,63 @@
+{
+  "title": "Final da Copa Chile 2026 terá clássico entre Colo-Colo e U de Chile",
+  "description": "A decisão da Copa Chile de 2026 será marcada pelo superclássico entre Colo-Colo e Universidad de Chile, conforme confirmado por veículos esportivos.",
+  "category": "Esportes",
+  "image_query": "Colo-Colo vs Universidad de Chile football match",
+  "keywords": [
+    "Colo-Colo x U de Chile",
+    "final Copa Chile 2026",
+    "superclássico chileno",
+    "futebol chileno"
+  ],
+  "paragraphs": [
+    "A edição de 2026 da Copa Chile terá um confronto decisivo de grande rivalidade. O torneio será decidido em um superclássico entre Colo-Colo e Universidad de Chile, conforme noticiado pelo Esportes Mais e pelo SpaceMoney.",
+    "A partida coloca frente a frente duas das maiores equipes do futebol chileno, com os veículos destacando a expectativa em torno do retrospecto e da importância do duelo para a conquista do título nacional."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Esportes Mais - Copa Chile de 2026 tem superclássico na final",
+      "url": "https://esportesmais.com.br/copa-chile-de-2026-tem-superclassico-na-final"
+    },
+    {
+      "title": "SpaceMoney - Colo-Colo x U de Chile: final da Copa Chile e retrospecto",
+      "url": "https://www.spacemoney.com.br/esportes/colo-colo-x-u-de-chile-final-copa-chile-retrospecto/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "colo colo x",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ShOWPQG9WLBZBfbhhvFhY-u_sxuz_uVkmhFSWL1Ul14vIYW1zJTJtfJuzNM",
+    "source": "Esportes Mais",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Copa Chile de 2026 tem superclássico na final",
+        "source": "Esportes Mais",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ShOWPQG9WLBZBfbhhvFhY-u_sxuz_uVkmhFSWL1Ul14vIYW1zJTJtfJuzNM"
+      },
+      {
+        "title": "Colo-Colo x U de Chile: final da Copa Chile e retrospecto",
+        "source": "SpaceMoney",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa5EKuodV5RGIs0CuIC8RxczmhVVloRO8E9giEa1cIBHX1Ra6hCUfOa-s1Y4o"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "9fc4e5c2e71ae3e5",
+  "created_at": "2026-12-14T05:32:15.243064+05:30",
+  "image_retry_after": 1797228184,
+  "image_retry_version": 22
+}

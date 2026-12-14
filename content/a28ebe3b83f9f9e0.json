@@ -1,0 +1,73 @@
+{
+  "title": "কোপা দেল রে: রিয়াল জারাগোজার বিপক্ষে বার্সেলোনার ম্যাচ নিয়ে প্রস্তুতি",
+  "description": "কোপা দেল রে-তে রিয়াল জারাগোজার মুখোমুখি হতে যাচ্ছে এফসি বার্সেলোনা। এই ম্যাচকে কেন্দ্র করে পরিবহন ব্যবস্থা জোরদার এবং টিকিট বিক্রির তথ্য পাওয়া গেছে।",
+  "category": "Sports",
+  "image_query": "FC Barcelona vs Real Zaragoza Copa del Rey match",
+  "keywords": [
+    "কোপা দেল রে",
+    "এফসি বার্সেলোনা",
+    "রিয়াল জারাগোজা",
+    "Copa del Rey"
+  ],
+  "paragraphs": [
+    "স্প্যানিশ ফুটবল টুর্নামেন্ট কোপা দেল রে-তে রিয়াল জারাগোজার বিপক্ষে মাঠে নামতে যাচ্ছে এফসি বার্সেলোনা। এল পেরিওডিকো ডি আরাগনের প্রতিবেদন অনুযায়ী, এই ম্যাচের জন্য এখনো কিছু টিকিট অবশিষ্ট রয়েছে এবং আগ্রহী দর্শকরা তা সংগ্রহ করতে পারছেন।",
+    "আরাগন প্লে-এর তথ্যমতে, এই ম্যাচকে কেন্দ্র করে দর্শকদের যাতায়াত সহজ করতে জারাগোজার স্থানীয় কর্তৃপক্ষ বাস এবং ট্রাম পরিষেবা জোরদার করার সিদ্ধান্ত নিয়েছে। তবে বার্সেলোনার এই টুর্নামেন্টে অভিষেকের বিষয়টি টিভি অ্যাজটেকা গুয়াতেমালার প্রতিবেদনে নিশ্চিত করা হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Periódico de Aragón - Todavía hay entradas para el Real Zaragoza-FC Barcelona: cuántas quedan y cómo conseguirlas",
+      "url": "https://www.elperiodicodearagon.com/real-zaragoza/2026/12/13/todavia-hay-entradas-real-zaragoza-137449488.html"
+    },
+    {
+      "title": "Aragón Play - El autobús urbano y el tranvía reforzarán sus servicios con motivo del partido de Copa del Rey entre el Real Zaragoza y el FC Barcelona",
+      "url": "https://www.aragonplay.es/aragonnoticias/zaragoza/autobus-urbano-tranvia-reforzaran-servicios-motivo-partido-copa-rey-real-zaragoza-fc-barcelona.html"
+    },
+    {
+      "title": "Tv Azteca Guatemala - Barcelona ya tiene rival para su debut en la Copa del Rey",
+      "url": "https://tvaztecaguate.com/deportes/2026/12/13/barcelona-ya-tiene-rival-para-su-debut-en-la-copa-del-rey/"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "copa del rey",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-RM5K3p-fVfKh99O3G2iS5x9Apkz3zaVP6WfL-b4HAopHG_TAPEr666reqcA",
+    "source": "El Periódico de Aragón",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Todavía hay entradas para el Real Zaragoza-FC Barcelona: cuántas quedan y cómo conseguirlas",
+        "source": "El Periódico de Aragón",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-RM5K3p-fVfKh99O3G2iS5x9Apkz3zaVP6WfL-b4HAopHG_TAPEr666reqcA"
+      },
+      {
+        "title": "El autobús urbano y el tranvía reforzarán sus servicios con motivo del partido de Copa del Rey entre el Real Zaragoza y el FC Barcelona",
+        "source": "Aragón Play",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSU4BIXrda3zTzkjrJzOfMoLJXZUalsN2wpQw_zafM9NDqT9Sz4ScqaP2tJvI"
+      },
+      {
+        "title": "Barcelona ya tiene rival para su debut en la Copa del Rey",
+        "source": "Tv Azteca Guatemala",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSGXy7HAVXIgXK9SVXS3Cuhk5XoykEky9IAsvMpsND5yZTXla85v8ziaYD98"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "a28ebe3b83f9f9e0",
+  "created_at": "2026-12-14T05:29:26.578218+05:30",
+  "image_retry_after": 1797228282,
+  "image_retry_version": 22
+}

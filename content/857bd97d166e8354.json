@@ -1,0 +1,79 @@
+{
+  "title": "Microsoft President Urges Congressional Action on AI Regulation",
+  "description": "Microsoft President calls for accelerated AI rule-making as the company addresses concerns regarding AI communication safety and recent cloud service disruptions.",
+  "category": "Technology",
+  "image_query": "Microsoft headquarters building, artificial intelligence technology, cloud computing server room",
+  "keywords": [
+    "Microsoft AI regulation",
+    "Microsoft Azure outage",
+    "AI safety concerns",
+    "Microsoft cloud services",
+    "AI policy Congress"
+  ],
+  "paragraphs": [
+    "Microsoft President Brad Smith has called on the United States Congress to expedite the development of regulations for artificial intelligence. The company has emphasized the urgent need for robust safety measures, with Microsoft officials highlighting concerns regarding how AI agents communicate, a phenomenon sometimes referred to as 'neuralese'.",
+    "The push for legislative action coincides with operational challenges for the tech giant. Microsoft has recently faced a significant global outage affecting Azure storage and various downstream services, which impacted organizations including the airline IndiGo. Additionally, the company is managing reports of Windows 11 updates that may inaccurately display CPU performance speeds."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    7,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance - Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-calls-congress-move-182535720.html"
+    },
+    {
+      "title": "Bloomberg.com - Microsoft President Calls on Congress to Move Faster on AI Rules - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5"
+    },
+    {
+      "title": "Ticker News - Microsoft works to restore Azure Storage after global outage - Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanJhSVJLWHc3VlBJZEx5Z2MtUnZxY2FHQU9JZHhodkliNmtSNUNvSUVkOWx6Q21LU2dYTmdRNDgtTWQ2cWw0VndTSlJFMzV3X3hrTktNMjRvWHVwblJiN3hpWE5tTVQyRW9QMEpEcEwyQ1pYQVQta2h4VVlMNzlZeUkyM0VYdlN4Tjhj?oc=5"
+    },
+    {
+      "title": "Gulf News - IndiGo hit by Microsoft outage: What passengers need to know - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHlVaGpUeTdMYnlUS0taeU5WRG9iTVU3a1FmcDJ6Rl9tV19helB2Ym9zUHBnVHFnUHM1SnIxSEZ0MURQeFpMWGwtNjRlZ0VzVTZwQldIM29KTG4xbWJ6RWJncGVNczhCN050MVB4dzBHZmhJNlN5dTBFU1gxYWJweEh3ZllHUXhXeUUtVWpVX0RQQldqYzZYWVY3QVpiM2pYSVFJUmZXZXFXS1ZWZW840gHCAUFVX3lxTFBzMm5NNnlwQXpqX3JsbEo1RTJCWVl6U0VKbHhvOTZoYmJ5RVFMaHlVdUNjXzJQT2hwdlBWdFRxWi1rNGxKX2FkYndzRjBfZUVlNjB5c09QSFRadjZGVWg0SHhvaS1BQVNSSlBONGllX0pfS3ZXN3hnN0pJN1p0dW9TSTZ2T3UwX2VZNkJpSVllWm9TbEZ0aHZuYk00M25qcHBSTTVMRWlFT0JfSkU5UmNmNEg1a25NRm0tNksyZzRRc29B?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "microsoft",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 13 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdTgXhWuE2g3bUgM5zfgfvtWw7JuADg4IswEs4Cuj-7d2AV4vpCcMjVAF5J60",
+    "source": "Yahoo Finance",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdTgXhWuE2g3bUgM5zfgfvtWw7JuADg4IswEs4Cuj-7d2AV4vpCcMjVAF5J60"
+      },
+      {
+        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRluQfjGTVwpNCkKE9mtN4-uqlZX0hhCJHLyf-tN76SEoqBSJYYABp-fcECqd0"
+      },
+      {
+        "title": "AI safety can't wait—We need bold action now to protect the public",
+        "source": "The Official Microsoft Blog",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgqsFDrjbxPY7p1No7b_EAbZPCHTWvrhqPv9EIqxGXbGVE9zFr_NjB4HxuLmU"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "857bd97d166e8354",
+  "created_at": "2026-12-14T05:18:00.182500+05:30",
+  "image_retry_after": 1797228875,
+  "image_retry_version": 22
+}

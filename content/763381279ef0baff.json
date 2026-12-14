@@ -1,0 +1,66 @@
+{
+  "title": "बेंगलुरु में पुलिस कर्मियों की कमी और रियल एस्टेट बाजार पर आईटी क्षेत्र का असर",
+  "description": "बेंगलुरु में पुलिस के रिक्त पदों और आईटी क्षेत्र की अनिश्चितता के कारण घर की बिक्री पर पड़ने वाले प्रभाव की जानकारी।",
+  "category": "General News",
+  "image_query": "Bengaluru city skyline, police station, residential buildings",
+  "keywords": [
+    "बेंगलुरु पुलिस रिक्त पद",
+    "बेंगलुरु रियल एस्टेट बाजार",
+    "बेंगलुरु आईटी क्षेत्र",
+    "बेंगलुरु समाचार"
+  ],
+  "paragraphs": [
+    "डेक्कन हेराल्ड की एक रिपोर्ट के अनुसार, बेंगलुरु के 11 पुलिस डिवीजनों में स्वीकृत पदों में से 17% पद वर्तमान में खाली पड़े हैं।",
+    "वहीं, बिजनेसलाइन की रिपोर्ट बताती है कि आईटी क्षेत्र में व्याप्त अनिश्चितता का सीधा असर बेंगलुरु के आवासीय संपत्ति बाजार पर पड़ रहा है, जिससे घर की बिक्री प्रभावित हुई है।"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Deccan Herald - 17% of sanctioned police posts vacant across Bengaluru's 11 divisions: Study",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/17-of-sanctioned-police-posts-vacant-across-bengalurus-11-divisions-study-4253053"
+    },
+    {
+      "title": "BusinessLine - Bengaluru home sales feel the chill of IT sector uncertainty",
+      "url": "https://www.thehindubusinessline.com/news/bengaluru-home-sales-feel-the-chill-of-it-sector-uncertainty/article71810695.ece"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bengaluru news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 13 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6na4ytW2EJd69ko5DKXQ1HN9MkoY53hoxeeaIDaVGzpYPiFi4T8jzir3XrmM",
+    "source": "Deccan Herald",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "17% of sanctioned police posts vacant across Bengaluru's 11 divisions: Study",
+        "source": "Deccan Herald",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6na4ytW2EJd69ko5DKXQ1HN9MkoY53hoxeeaIDaVGzpYPiFi4T8jzir3XrmM"
+      },
+      {
+        "title": "Bengaluru home sales feel the chill of IT sector uncertainty",
+        "source": "BusinessLine",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUavNmFFQkQR25mzP6v2EiaCEjtMEwuLWee8Q5zGePhQSwRc3MLSlHQVTfQOg"
+      },
+      {
+        "title": "Bengaluru home prices likely to moderate in 2027 as unsold stock rises",
+        "source": "Deccan Herald",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt6CzR-FK1hzPybv5GJuyikhUbF2FJFq-croXE_XgUI_ZTm4_rSlEEs_FYJpk"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "763381279ef0baff",
+  "created_at": "2026-12-14T05:31:20.768372+05:30"
+}

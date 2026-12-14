@@ -1,0 +1,73 @@
+{
+  "title": "Acidente entre carro e ambulância deixa feridos em Uberlândia",
+  "description": "Uma colisão envolvendo um carro e uma ambulância no centro de Uberlândia resultou em três pessoas feridas, segundo relatos da imprensa local.",
+  "category": "Notícias",
+  "image_query": "ambulance accident city street",
+  "keywords": [
+    "ambulância",
+    "acidente ambulância Uberlândia",
+    "SAMU Uberlândia",
+    "trânsito Uberlândia"
+  ],
+  "paragraphs": [
+    "Um acidente envolvendo um carro e uma ambulância deixou três pessoas feridas no centro de Uberlândia. O caso foi reportado por diversos veículos de comunicação locais, que destacaram a colisão na região central da cidade.",
+    "De acordo com informações do G1, do Diário de Uberlândia e do portal Correio Santa Vitória, a ocorrência mobilizou equipes de socorro para o atendimento das vítimas envolvidas no impacto."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - VÍDEO: Batida entre carro e ambulância deixa três feridos em Uberlândia",
+      "url": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-batida-entre-carro-e-ambulancia-deixa-tres-feridos-em-uberlandia.ghtml"
+    },
+    {
+      "title": "Diário de Uberlândia - VÍDEO: Acidente entre carro e ambulância deixa três feridos no Centro de Uberlândia",
+      "url": "https://diariodeuberlandia.com.br/noticia/42093/video-acidente-entre-carro-e-ambulancia-deixa-tres-feridos-no-centro-de-uberlandia"
+    },
+    {
+      "title": "correiosantavitoria.com.br - Vídeo: Batida entre carro e ambulância do Samu deixa três pessoas feridas no centro de Uberlândia",
+      "url": "https://correiosantavitoria.com.br/2026/12/11/video-batida-entre-carro-e-ambulancia-do-samu-deixa-tres-pessoas-feridas-no-centro-de-uberlandia/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ambulância",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 13 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3l8UcgR1b8QNXGYRy5_o7arrxlzKISRQYpK6Pt5AA7iVEDIrzAiuq96sgBU",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "VÍDEO: Batida entre carro e ambulância deixa três feridos em Uberlândia",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI3l8UcgR1b8QNXGYRy5_o7arrxlzKISRQYpK6Pt5AA7iVEDIrzAiuq96sgBU"
+      },
+      {
+        "title": "VÍDEO: Acidente entre carro e ambulância deixa três feridos no Centro de Uberlândia",
+        "source": "Diário de Uberlândia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNiHU85H8pJeTVbNsv-1bvgs8nPmOltHN4wBQ60FQelWLUY3IMF99sA4U9D8s"
+      },
+      {
+        "title": "Vídeo: Batida entre carro e ambulância do Samu deixa três pessoas feridas no centro de Uberlândia",
+        "source": "correiosantavitoria.com.br",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaemGS34iRMXehLVxOl4ecj1ribf9_eolPCYwBjy-2IOfeHeLghDv6q_vECN0"
+      }
+    ]
+  },
+  "date": "2026-12-14",
+  "slug": "b8aa02185f6d5d80",
+  "created_at": "2026-12-14T05:22:07.842666+05:30",
+  "image_retry_after": 1797228681,
+  "image_retry_version": 22
+}
