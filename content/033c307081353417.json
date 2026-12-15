@@ -1,0 +1,70 @@
+{
+  "title": "神戸市三宮の県道交差点でひき逃げ事件が発生、30歳男性が負傷",
+  "description": "神戸市三宮の県道交差点でひき逃げ事件が発生し、30歳の男性がけがを負いました。警察が捜査を進めています。",
+  "category": "社会",
+  "image_query": "Kobe Sannomiya intersection, police investigation, Japan traffic accident",
+  "keywords": [
+    "神戸市三宮 ひき逃げ",
+    "三宮 交通事故",
+    "神戸新聞 ひき逃げ"
+  ],
+  "paragraphs": [
+    "神戸市三宮の県道交差点において、ひき逃げ事件が発生したことが報じられました。この事故により、30歳の男性がけがを負いました。",
+    "複数の報道機関によると、現場は交通量の多い交差点であり、警察が事件の状況について捜査を行っています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 神戸・三宮の県道交差点でひき逃げ 30歳男性がけが（神戸新聞NEXT）",
+      "url": "https://news.yahoo.co.jp/articles/6d89b2076319c65197956677a886e4cb9c11e901"
+    },
+    {
+      "title": "47NEWS - 神戸・三宮の県道交差点でひき逃げ 30歳男性がけが",
+      "url": "https://www.47news.jp/15375196.html"
+    },
+    {
+      "title": "UQライフ - 神戸・三宮の県道交差点でひき逃げ 30歳男性がけが",
+      "url": "https://portal.uqmobile.jp/detail/1/2/5/10428_5_r_20261214_1797207582089934"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "神戸新聞",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 00:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5YGmJGr8km2ZzslUQLd0aMqpp9eG4NT3jildkwytcHRz4-pmcYLRZyuLqKDY",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "神戸・三宮の県道交差点でひき逃げ 30歳男性がけが（神戸新聞NEXT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5YGmJGr8km2ZzslUQLd0aMqpp9eG4NT3jildkwytcHRz4-pmcYLRZyuLqKDY"
+      },
+      {
+        "title": "神戸・三宮の県道交差点でひき逃げ 30歳男性がけが",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E"
+      },
+      {
+        "title": "神戸・三宮の県道交差点でひき逃げ 30歳男性がけが",
+        "source": "UQライフ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwiXSEatWV1uiVrJIgA7Ntb6bW6EDzY7C6IjnGgGuDtF-HS2nTqh8D3RoYSFQ"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "033c307081353417",
+  "created_at": "2026-12-15T14:51:28.929234+05:30"
+}

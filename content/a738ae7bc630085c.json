@@ -1,0 +1,79 @@
+{
+  "title": "Borussia Dortmund verteidigt Tabellenführung nach Sieg gegen Augsburg",
+  "description": "Borussia Dortmund festigt die Tabellenführung in der Bundesliga nach einem Erfolg gegen den FC Augsburg. Parallel laufen Planungen für das traditionelle Weihnachtssingen im Stadion.",
+  "category": "Sport",
+  "image_query": "Signal Iduna Park Dortmund stadium, Borussia Dortmund match, BVB fans",
+  "keywords": [
+    "Borussia Dortmund",
+    "BVB Tabellenführung",
+    "BVB Bundesliga",
+    "Weihnachtssingen Dortmund",
+    "BVB Nachrichten"
+  ],
+  "paragraphs": [
+    "Borussia Dortmund konnte seine Position an der Spitze der Bundesliga festigen. Nach einem Sieg gegen den FC Augsburg verteidigte der BVB die Tabellenführung, wie unter anderem die Sportschau berichtet. Die sportliche Entwicklung sorgt für positive Resonanz im Umfeld des Vereins.",
+    "Neben dem sportlichen Geschehen laufen die Vorbereitungen für das jährliche Weihnachtssingen im Dortmunder Stadion auf Hochtouren. Laut Berichten der Neuen Westfälischen und der Welt wird hierfür derzeit eine Bühne im Stadion errichtet, um die Veranstaltung für die Fans vorzubereiten."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "BILD - BVB: Stadion feiert Bayerns Pleite und Dortmunds Tabellenführung",
+      "url": "https://www.bild.de/sport/fussball/bvb-stadion-feiert-bayerns-pleite-und-dortmunds-tabellenfuehrung-6b1ef71643f732888aa45596"
+    },
+    {
+      "title": "Neue Westfälische - Weihnachtssingen von Borussia Dortmund: Unternehmer aus Salzkotten baut Bühne im Stadion",
+      "url": "https://www.nw.de/lokal/kreis_paderborn/salzkotten/24482104_Weihnachtssingen-von-Borussia-Dortmund-Unternehmer-aus-Salzkotten-baut-Buehne-im-Stadion.html"
+    },
+    {
+      "title": "WELT - Weihnachtslieder und BVB-Hymnen im Dortmunder Stadion",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b1ec9d6f3313e1952ccad5b/weihnachtslieder-und-bvb-hymnen-im-dortmunder-stadion.html"
+    },
+    {
+      "title": "sportschau.de - BVB schlägt Augsburg und verteidigt die Tabellenführung - sportschau.de",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPazJoTzlkOHl0UzBHM21FVV9VUHVILWVvU3BzVjJvX3MwSHE4MzdOcTlFWk9oaUZWRDA4akpsN1dHX2ZaOE1aVGtUd3htZHZTSWhITkc5SUVydXdPR0Z1MmZ5TzQ1R2RHOXREX1NsNnBfb0Z0c1A3YzNmMWNlY1FnbEgzZC1UX1dZX2IydElyNEp0TmRBYl9nNlA1VjRmdU1wUzVuNUs4S1B3a0QtMGtrdUthazNMTVpiZWZqY0d0TloxTEJYSDFrazFsYnJIeE5BTlFaaUNyREkyZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dortmund",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Tue, 15 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtH5trzyNTQiqSOyDqSvZATEaEgxeO0wtLtTfsPMrsvvubGoBf5n8ISHOtl68",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "BVB: Stadion feiert Bayerns Pleite und Dortmunds Tabellenführung",
+        "source": "BILD",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtH5trzyNTQiqSOyDqSvZATEaEgxeO0wtLtTfsPMrsvvubGoBf5n8ISHOtl68"
+      },
+      {
+        "title": "Weihnachtssingen von Borussia Dortmund: Unternehmer aus Salzkotten baut Bühne im Stadion",
+        "source": "Neue Westfälische",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2lqbKbMyYnJ6E1laeQ0a3cy0j_U5QRpixU4oGvW2-2zFO3N1kW5RmJ3c7Mhk"
+      },
+      {
+        "title": "Weihnachtslieder und BVB-Hymnen im Dortmunder Stadion",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpYWbMgcCOi6wGrzHs0Qxk49jCS_0PbyjjrTjhxTeBEFsjQV-KlkiLpXSscts"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "a738ae7bc630085c",
+  "created_at": "2026-12-15T14:28:46.895727+05:30",
+  "image_retry_after": 1797349836,
+  "image_retry_version": 22
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Incêndio atinge prédio na região da Rua 25 de Março em São Paulo",
+  "description": "Um grande incêndio atingiu um edifício na famosa região comercial da Rua 25 de Março, em São Paulo, causando interdições no trânsito local.",
+  "category": "Notícias",
+  "image_query": "fire 25 de Marco street Sao Paulo",
+  "keywords": [
+    "incêndio 25 de março",
+    "fogo centro são paulo",
+    "notícias são paulo hoje",
+    "trânsito 25 de março"
+  ],
+  "paragraphs": [
+    "Um incêndio de grandes proporções atingiu um edifício na região da Rua 25 de Março, um dos principais polos de compras de São Paulo. O incidente provocou o bloqueio de ruas na área, impactando o fluxo de pedestres e veículos no movimentado distrito comercial durante o período de compras de fim de ano.",
+    "Segundo informações da Agência Brasil e de veículos internacionais como a Reuters, a ocorrência mobilizou equipes de emergência para o combate às chamas. O G1 reportou que as autoridades ainda apuram detalhes sobre o ocorrido na região central da capital paulista."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Reuters Connect - Licensable picture: Fire In A Building On 25 De Marco Street.",
+      "url": "https://www.reutersconnect.com/item/fire-in-a-building-on-25-de-marco-street/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAyNjNHQlI"
+    },
+    {
+      "title": "Rus Tourism News - Major Fire Forces Street Closures in São Paulo’s Famous Christmas Shopping District",
+      "url": "https://www.rustourismnews.com/2026/12/14/major-fire-forces-street-closures-in-sao-paulos-famous-christmas-shopping-district/"
+    },
+    {
+      "title": "G1 - O que se sabe e o que falta saber sobre o incêndio na região da 25 de Março, Centro de SP - G1",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbWpGOVZuTTl5Sk8xWmJ0a0JUVTlueG8zNk1JVDlXUjNZT2RkTFFXR3diT1k4QXNkdkhNZDl1c2I3dzhlVC03enFCRTZBOEh5X3pfLW5mSnNWNGZRZzlOcDhNUE5paWxCc0JSNXRMMGZ4UVljclJHbnVKY1dDTzFjZnVuQ3NQc2hqXzlpN0c4Um5jYnBwdjlRZHFPXzNjYXJJSXZQa1RRdE1mdzJfVjFZWTBvcnpDOXhlZ2tjQm8yUHJyakFqVDRqaklCdkxNZnVvYWhNNXRMb1oxZGc4TWZqR9IB7wFBVV95cUxNdVFNWE1BU1hoc0hCcEd5VEh6SVVWYmRaenhXQTJSYTk2N0hTTDVMbk04M2F4eFhRemFyMEhBRjExNm1KcnlvQ0VMd1kxeFVkcWc1YnM2QkY2X3pHbUhqNklOZmVHZDlWeDRCSGVkaXpaVzdBMnpZbU91TGNfWC0zLVpmSkF5S3VkbHlJWWlqZGZCYlAyOFBmWUVyMmF4alU0SkZwSnRka091cElSLWdFTGUxLXRSbEJ1RzBiRnkzQjBJbWVYRVlKU2VfYUlLaGtiUS1Ga3cxQXBKUF9ubUtRR0U2d01nUHFwaUZ5SUtCQQ?oc=5"
+    },
+    {
+      "title": "Agência Brasil - Incêndio atinge região da Rua 25 de Março, em São Paulo - Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHRzRTRibHh6U3ZCX0c0SDJpRUhQVklPbWhrTjc4RDlIOVFmcmpaVDdFdEFEV2w3SUFlRVlfUHRwUDBjU1NHVVdtTlAxX0o4VTZrQVFPRnMtMkkxMTduR1hBX2UtYkctdzhVOTdaRkhFR1dWRDdsTVlhLWwtSXBzNXNaQ0pjUlc1YU05N1d4T20wR292ZFY1WHB0RWlOeDVxa3FNZFZwSTZiQy14SnFwcVZjRWpFMlhzZVYtenpSbk8wM1ZRWFgxRA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sao paulo news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 14 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NNMyjH94oX_EFQdon9Nz7VKXQQrsFx1rJaS9XdZKqpR9yZSbM_L756JCj90",
+    "source": "Reuters Connect",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Licensable picture: Fire In A Building On 25 De Marco Street.",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NNMyjH94oX_EFQdon9Nz7VKXQQrsFx1rJaS9XdZKqpR9yZSbM_L756JCj90"
+      },
+      {
+        "title": "Major Fire Forces Street Closures in São Paulo’s Famous Christmas Shopping District",
+        "source": "Rus Tourism News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWUXjZjSg-JlxyrGsLpV39Xlfu6OV1UDzGO-R2eQ8pd5P6kDJ9hqhLBiV4Az0"
+      },
+      {
+        "title": "Licensable picture: A 7 Storey Commercial Building Engulfed In Fire Sao Paulo.",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWf36whjA8IB5kC23zic_fxOrEDmtqMCyoK0_igq4uE5a1P6aREG77E6S-CMI"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "b658da008cf41473",
+  "created_at": "2026-12-15T14:43:19.800172+05:30"
+}

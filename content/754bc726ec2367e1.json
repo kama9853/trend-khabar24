@@ -1,0 +1,78 @@
+{
+  "title": "Power Restored to Northern Vancouver Island Following Multi-Day Outage",
+  "description": "Crews have restored electricity to over 8,200 customers on northern Vancouver Island after a significant power outage lasting nearly three days.",
+  "category": "News",
+  "image_query": "BC Hydro power lines repair crew Vancouver Island",
+  "keywords": [
+    "BC Hydro",
+    "Vancouver Island power outage",
+    "North Island power restoration",
+    "BC Hydro power lines"
+  ],
+  "paragraphs": [
+    "Power has been restored to more than 8,200 customers on northern Vancouver Island after residents experienced nearly three days without electricity. Utility crews from across British Columbia were deployed to the region to address the outages, according to reports from CBC and the North Island Gazette.",
+    "While power has returned to many areas, the event has sparked local debate regarding infrastructure capacity. The mayor of a North Island community suggested that the provincial push toward heat pump adoption may be exacerbating the impact of power outages, as reported by CHEK News."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CHEK News - North Island power outage worsened by B.C. push to heat pumps: mayor",
+      "url": "https://cheknews.ca/north-island-power-outage-worsened-by-bc-push-to-heat-pumps-mayor-1369223/"
+    },
+    {
+      "title": "CBC - Power restored to some parts of northern Vancouver Island after nearly 3 days in the dark",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/power-restored-north-vancouver-island-9.7460294"
+    },
+    {
+      "title": "CTV News - Crews from across B.C. working to restore power on northern Vancouver Island - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVlRFbHBaWWNrMDFzc3EzQ2E4MVZBWmN5QXAwMGhLX1UwT1Mya2JYaWZRRDktSkV2MXRHS1dtR3pIYXhBd0x6UU5xa0NwMm53bVZ4aUttMFlRQWJaZ2tDbG1Uc0E0QW8yd0tYN0FfQTlMTk1mN0ZPWUdhZm15ZTd0MkN6ZnR2bjAwWTdNU01JT2JwNGxlcjlHUXktZWdkVVk5N1hJZlJVUDlZRzNmLVl6NHJCcUMydEdjV051SHRnUUtIUQ?oc=5"
+    },
+    {
+      "title": "North Island Gazette - Power has been restored to over 8,200 people in North Island - North Island Gazette",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLVBLOUt4RW5rbWxkVXlYaDRJSVk3VWlmVDhZQnkzUnQyVlpBQWRDUEFZSVpRdmlYQWNzbld5YW1zRy1oX1B6X0pRejBHcUE2c2hKcVItOVhMa2d1SGM5TFlDMGwwd3h0b0VKTHh6UVZnMHNKN2MwRVYyNlFHbVd1WndURzFZSUZMQU5RdXYxMFZSZzZ6d281REdXbnBRWEhSRXI4VA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bc hydro",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 15 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQoGm3lZYbCBxF4X0ORDAK6U_hDsq1JnNYdjAZq8aH2GsgwCg4VGxdIp2KnDk",
+    "source": "CHEK News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "North Island power outage worsened by B.C. push to heat pumps: mayor",
+        "source": "CHEK News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQoGm3lZYbCBxF4X0ORDAK6U_hDsq1JnNYdjAZq8aH2GsgwCg4VGxdIp2KnDk"
+      },
+      {
+        "title": "Power restored to some parts of northern Vancouver Island after nearly 3 days in the dark",
+        "source": "CBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ4p3_0loFEl22DUmrst4iy44q_MnN3tAXfFrsOhP73faTTok0vs1TeLK7c2U"
+      },
+      {
+        "title": "Strong winds, heavy rainstorm bring trees down on Metro Vancouver power lines, roads",
+        "source": "Vancouver Sun",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTztvET9L6GUtdoTSg7vDljbB56AVh4iK40Cn7EowujI9cvoDcg88rADHw3ZTU"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "754bc726ec2367e1",
+  "created_at": "2026-12-15T14:32:49.716737+05:30",
+  "image_retry_after": 1797349596,
+  "image_retry_version": 22
+}

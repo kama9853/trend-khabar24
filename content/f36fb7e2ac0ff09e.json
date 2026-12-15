@@ -1,0 +1,114 @@
+{
+  "title": "Microsoft Azure Outage Causes Global Flight Cancellations and Service Disruptions",
+  "description": "A significant Microsoft Azure outage has led to widespread service disruptions and the cancellation of hundreds of flights, particularly impacting airline operations in India.",
+  "category": "Technology",
+  "image_query": "Microsoft Azure logo, airport flight information board, cloud computing server room",
+  "keywords": [
+    "Microsoft Azure outage",
+    "Azure service disruption",
+    "flight cancellations India",
+    "Microsoft cloud outage",
+    "Azure DNS fault"
+  ],
+  "paragraphs": [
+    "A major technical failure involving Microsoft Azure has caused widespread disruption to digital services across Europe and resulted in significant travel chaos. According to reports from The Guardian and the BBC, the outage led to the cancellation of hundreds of flights, with India's largest airline, IndiGo, cancelling over 200 services due to the system failure.",
+    "Industry reports, including those from Nacionale and The Register, identified the root cause as a DNS fault in the West Europe region, which subsequently triggered a broader storage failure affecting multiple downstream services globally. While some reports indicated that the storage incident was resolved, subsequent updates suggested ongoing instability, with TechRadar and Around Prague noting that the technical issues continued to impact businesses and transport operations."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+    },
+    {
+      "title": "BBC - India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o"
+    },
+    {
+      "title": "CNBC - India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+    },
+    {
+      "title": "Nacionale - What caused the Microsoft 365 outage? An Azure DNS fault in West Europe, explained - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU5JTTRXSlc3NWxrWnA5MnhWUDJweUlNb1FxQ040Z0ZlWnBHY29OaVRHNk5NbzhFLWZqcHFRQm9NX3MyVzViSXhQNUk0aGhCUFU0bmZlUzBnQk1nZlVIS01GVm5SN0NsekZIMkdjQW4zQ0gtQk10SnpZSElDMW9GTkc4V0ZoZUhMYmkwT0JqeXAzT0k4cFJTS1pRUDFrNGZybjM4YWliMHdHTWF1NHNCRVFLcw?oc=5"
+    },
+    {
+      "title": "The Independent - India’s largest airline cancels 300 flights amid Microsoft Azure outage - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzlCUUZrNWVUNGZVVjF1SUJaTTZaWW5Yc1N1eUQ5d0ozMFF3Yks2VkszS3d0RzBXSldaUXdXTWNiRHQybk5HRjBaY1JRZllJbHlCUzlQR2l2SFBkc2FOTjIyRF9ZckhRUkFhUVliZ01EOTl1dllSNGF6WXNzbHRETkd0M2RKajBOZGFhVXVEeDItcDF6ZlRzV05Ld3RnWm9UWFY3SA?oc=5"
+    },
+    {
+      "title": "TechRadar - A massive Microsoft Azure outage saw hundreds of flights cancelled and businesses hit - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3ZFUWFsV0hkVi1KVlpTMndJX0YwRjFBcGprSnVJUk1kSE1jek5rZHJYeFhNWklsZ0gtV1FQbV9zcWVqVml1U2R4WG91VkNYZTNERjE0ZHlMZkdWNUhGbnVEQ3JKZjBLNUYycEhjOVJQWnNnSE5EVUFYa3dyN3FVOGRJbk1tcm01NWFRVGF6WUdRR1gtNHZ5UFlvNFE2dnY4SjlWVmxwQk5RLXpZTkxmZzVWcWFLZw?oc=5"
+    },
+    {
+      "title": "Around Prague - Microsoft Azure Troubles Continue: Second Outage Follows Storage Failure and Flight Chaos - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWXBzbkFVdE9DUG94OUNHQmpybTVPNmpxcmlKRDlJam82NXdxUGZwQW9tb3pwUHBmT29CVXl6NWdTMDFjWW9PZ3FjMXFCNnBnb25wWkJGR0w5MlB3SzBZUnFmb2d2ek9DOVVkRmZEM1dmZE5FbGotVnNtZ0Y5NXNCMmJVSlp5X0dsQk00RlVLVm11eEtONE1RZ3ptemltWFVVWDNUcGxkUTdKSE56TS1V?oc=5"
+    },
+    {
+      "title": "The Register - Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services - The Register",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHNoV3lNQWdhQ2RrRnphWW1iMEpUMkE2b1JXdU9hX01ocXNiY3ZNTWx3bXFKbjBmNkM3Yl9RdzdYZk80TnNsQllDQi1heWVCS3JnTk9yUGZ5eVpfMDlOQTFRblFTMjlmV1FfekZaSEhETElobkJ2RDk4S0hzNjVsYlZyMG5WZFJyNVkxc1A3VG1FU0N3VDVCcnU5OEQ0Q3l6N2k5YWdFcU8yWmRnUlpfU0Y2MEZSYk5xeDlqXzJCUV9EMldJd2FaeDZkclFkY0doWG5JMHlKQzVsbWE4TEtkUm9nZ2JaUmc?oc=5"
+    },
+    {
+      "title": "remio - Global Azure Outage: Storage Incident Resolved - remio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFhiQ3V0NjNKcW5aLXByYm1fb0owdTdIYkl2dk82NkhNMGJxMUZ5b3pRdXVod3NQYkhyenIybVNaTkNyU3ZjQnJCakhTUW54VW9MdDVoLVdGaWFGU2ZRVWNCUkZGbUZOTWlxcjRGbkt5RGdoUk5LZ2pISDBhZm51cQ?oc=5"
+    },
+    {
+      "title": "شبكة تواصل الإخبارية - Microsoft Outages: IndiGo cancels 287 flights after Azure outage - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NNmxsbHI4aGNoRW90R3laSjg4RG9EX2VZSHNScjM3dUNMZ0xWZWZ6RVhoQU5tWHJVZnlFLTV1UWFpWGNoQ01hQTd0RDFZckg5MGE4?oc=5"
+    },
+    {
+      "title": "THE ELEC, Korea Electronics Industry Media - Microsoft Azure Storage Outage Hits Most Regions Worldwide - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lcEh1akYyRmFQUDRnZG1wUE1LLUR3RFE1a3V6SnRKem5MU1pncTNLUUV3a3Z2ckVycmFiU1FSMGRCUHVKeEdaM3o1TklLSHVoeUt0RlZhcFpJeXlGWTZrbldhZkpJMXM?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "azure",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Tue, 15 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw"
+      },
+      {
+        "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIVC3KZ5kiQXAIS8Uq0xXRfAOaSzhYobVNX2rK1MbG-ax4h-QjRhBY_kE74eU"
+      },
+      {
+        "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXurC8C1utyYuCGLsgQ-Ge1lINZ02YGGb4faEJK6gbgoB9J25faVueWTP-7NQ"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "f36fb7e2ac0ff09e",
+  "created_at": "2026-12-15T14:28:27.528525+05:30",
+  "image_retry_after": 1797349859,
+  "image_retry_version": 22
+}

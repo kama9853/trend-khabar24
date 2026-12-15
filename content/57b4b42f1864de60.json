@@ -1,0 +1,73 @@
+{
+  "title": "Previsión de nieve y lluvias en España antes de Navidad",
+  "description": "Un cambio de tiempo radical traerá precipitaciones y nevadas a España en los próximos días, con acumulaciones significativas previstas antes de las fiestas navideñas.",
+  "category": "Meteorología",
+  "image_query": "snowy landscape Spain, winter weather, mountain snow",
+  "keywords": [
+    "nieve en España",
+    "tiempo Navidad España",
+    "previsión nevadas",
+    "cambio de tiempo España"
+  ],
+  "paragraphs": [
+    "La llegada de un frente atlántico a la Península Ibérica marcará un cambio radical en las condiciones meteorológicas antes de la Navidad. Según informa 20 Minutos, se esperan precipitaciones en forma de lluvia y nevadas que podrían alcanzar acumulaciones de hasta 50 centímetros en determinadas zonas.",
+    "Por su parte, La Voz de Galicia y La Vanguardia coinciden en la llegada de un episodio de inestabilidad caracterizado por la entrada de aire polar y lluvias generalizadas a partir del miércoles. Aunque las fuentes señalan la llegada de este frente, la intensidad de las nevadas se perfila como uno de los factores más destacados del cambio de tiempo inminente."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Voz de Galicia - Lluvia y aire polar antes de Navidad",
+      "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/15/lluvia-aire-polar-navidad/0003_202612H15C7991.htm"
+    },
+    {
+      "title": "La Vanguardia - Un frente atlántico dejará lluvias en amplias zonas de la Península a partir del miércoles",
+      "url": "https://www.lavanguardia.com/natural/20261215/11708743/frente-atlantico-dejara-lluvias-amplias-zonas-peninsula-partir-miercoles.html"
+    },
+    {
+      "title": "20 Minutos - Llega un cambio de tiempo radical en España con lluvias y nevadas antes de Navidad: habrá acumulados de hasta 50 cm",
+      "url": "https://www.20minutos.es/nacional/llega-un-cambio-tiempo-radical-espana-con-lluvias-nevadas-antes-navidad-habra-acumulados-hasta-50-cm_7073112_0.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nieve",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Tue, 15 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOK5axcuUboEP0YKYkAFMLoi6MTZMEiTBTw5k3VuOPwD2sWYICOLkKx71b610",
+    "source": "La Voz de Galicia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Lluvia y aire polar antes de Navidad",
+        "source": "La Voz de Galicia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOK5axcuUboEP0YKYkAFMLoi6MTZMEiTBTw5k3VuOPwD2sWYICOLkKx71b610"
+      },
+      {
+        "title": "Un frente atlántico dejará lluvias en amplias zonas de la Península a partir del miércoles",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMd-DqdQUz9Ebez-dgvPJOyw7mLAHAqsfulughXVQpPJfnt57wNj4h12zuF_M"
+      },
+      {
+        "title": "Llega un cambio de tiempo radical en España con lluvias y nevadas antes de Navidad: habrá acumulados de hasta 50 cm",
+        "source": "20 Minutos",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx3jyhAbCxzRFzuI4u4aytBbw7ggHT7ZrUB0pg60cIXGhVcHcml-76Mk_h_Rc"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "57b4b42f1864de60",
+  "created_at": "2026-12-15T14:31:22.268755+05:30",
+  "image_retry_after": 1797349710,
+  "image_retry_version": 22
+}

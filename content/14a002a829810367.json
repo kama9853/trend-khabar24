@@ -1,0 +1,73 @@
+{
+  "title": "Former Quebec Education Minister Jean-François Roberge Returns to Teaching",
+  "description": "Former Quebec Education Minister Jean-François Roberge has returned to the classroom, sharing observations on student maturity levels.",
+  "category": "Education",
+  "image_query": "Jean-François Roberge, Quebec politician, classroom setting",
+  "keywords": [
+    "Jean-François Roberge",
+    "Quebec education news",
+    "former education minister Quebec",
+    "Jean-François Roberge teaching"
+  ],
+  "paragraphs": [
+    "Former Quebec Education Minister Jean-François Roberge has returned to his roots in the classroom. Reports from La Presse confirm that the former minister has resumed teaching duties.",
+    "Following his return to the education sector, TVA Nouvelles reports that Roberge has shared observations regarding his students, noting that they appear to be less mature than in the past. Additionally, the Journal de Québec reports that Roberge has received a 'Méritas' distinction following his transition back to the teaching profession."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Journal de Québec - Méritas à l'ex-ministre Jean-François Roberge",
+      "url": "https://www.journaldequebec.com/2026/12/15/meritas-a-lex-ministre-jean-francois-roberge"
+    },
+    {
+      "title": "TVA Nouvelles - De retour à l’enseignement: «Les élèves semblent moins matures», affirme Jean-François Roberge",
+      "url": "https://www.tvanouvelles.ca/2026/12/14/de-retour-a-lenseignement-les-eleves-semblent-moins-matures-affirme-jean-francois-roberge"
+    },
+    {
+      "title": "La Presse - Jean-François Roberge | Un ex-ministre de l’Éducation de retour devant la classe",
+      "url": "https://www.lapresse.ca/actualites/politique/2026-12-12/jean-francois-roberge/un-ex-ministre-de-l-education-de-retour-devant-la-classe.php"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jean francois roberge",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 14 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWLnwPL_1eYqhxMTb8BypjS-0VaH9AXlEZGo0Omab4HvwfFDn4UPgd_UHNsOI",
+    "source": "Journal de Québec",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Méritas à l'ex-ministre Jean-François Roberge",
+        "source": "Journal de Québec",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWLnwPL_1eYqhxMTb8BypjS-0VaH9AXlEZGo0Omab4HvwfFDn4UPgd_UHNsOI"
+      },
+      {
+        "title": "De retour à l’enseignement: «Les élèves semblent moins matures», affirme Jean-François Roberge",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF2QJ86wEkZfAGxXtHQ274l3P6cRtme28vXVsOgslGye_HjdXkzWCOwoBWeJc"
+      },
+      {
+        "title": "Jean-François Roberge | Un ex-ministre de l’Éducation de retour devant la classe",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrodw5ytlMzbk5e2N-Oesi6yhEkxNANu75A_79itmVaTsYqAs3a36k-f8GA20"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "14a002a829810367",
+  "created_at": "2026-12-15T14:38:36.279699+05:30",
+  "image_retry_after": 1797349305,
+  "image_retry_version": 22
+}

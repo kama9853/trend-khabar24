@@ -1,0 +1,61 @@
+{
+  "title": "Investigan una posible intoxicación alimentaria en un bar de Huesca",
+  "description": "Las autoridades de Salud Pública han iniciado una investigación tras detectarse una posible intoxicación alimentaria que ha afectado a varias personas en un establecimiento de Huesca.",
+  "category": "Salud",
+  "image_query": "Huesca city street, public health investigation, food safety inspection",
+  "keywords": [
+    "intoxicación alimentaria Huesca",
+    "Salud Pública Huesca",
+    "investigación bar Huesca",
+    "noticias Huesca hoy"
+  ],
+  "paragraphs": [
+    "El departamento de Salud Pública se encuentra investigando un posible brote de intoxicación alimentaria registrado en un establecimiento hostelero de la ciudad de Huesca, según informan medios locales como el Diario del AltoAragón y Heraldo de Aragón.",
+    "El suceso, que habría afectado a varias personas, está siendo analizado por las autoridades sanitarias para determinar el origen y las causas exactas de la posible intoxicación en el local."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "diariodelaltoaragon.es - Se investiga la posible intoxicación de varias personas en un bar de Huesca",
+      "url": "https://www.diariodelaltoaragon.es/noticias/huesca/2026/12/14/se-investiga-posible-intoxicacion-varias-personas-un-bar-huesca-2077226.html"
+    },
+    {
+      "title": "Heraldo de Aragón - Salud Pública investiga una posible intoxicación alimentaria en un bar de Huesca",
+      "url": "https://www.heraldo.es/noticias/aragon/huesca/2026/12/14/salud-publica-investiga-una-posible-intoxicacion-alimentaria-un-bar-huesca-2077156.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "intoxicación alimentaria huesca",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 15 Dec 2026 00:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb5KqQ_EGaii7q4DR3pv27rG93zUdb5EC3wtLHReTtX0kfBrmsmgfrTlMqZgU",
+    "source": "diariodelaltoaragon.es",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Se investiga la posible intoxicación de varias personas en un bar de Huesca",
+        "source": "diariodelaltoaragon.es",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQb5KqQ_EGaii7q4DR3pv27rG93zUdb5EC3wtLHReTtX0kfBrmsmgfrTlMqZgU"
+      },
+      {
+        "title": "Salud Pública investiga una posible intoxicación alimentaria en un bar de Huesca",
+        "source": "Heraldo de Aragón",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSELppB__1OC5Q6VU2BMs49eGy_xBpzP7bOy2xsnLC3XY0AfoK2HClNplq6fg8"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "4ff95d634f7979a0",
+  "created_at": "2026-12-15T14:41:05.186291+05:30"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "AIモデル「DeepSeek-V4.1-Flash-1214」が公開、PC操作や自律性能が向上",
+  "description": "DeepSeekが最新AIモデル「V4.1-Flash-1214」を無償公開。NVIDIAとHuaweiの半導体を用いた学習により、PC操作能力や自律的なエージェント機能が大幅に強化されました。",
+  "category": "テクノロジー",
+  "image_query": "DeepSeek AI logo, artificial intelligence, computer server room, technology abstract",
+  "keywords": [
+    "DeepSeek-V4.1-Flash-1214",
+    "AIモデル",
+    "DeepSeek",
+    "生成AI",
+    "PC操作"
+  ],
+  "paragraphs": [
+    "DeepSeekは、最新のAIモデル「DeepSeek-V4.1-Flash-1214」を無償公開した。各メディアの報道によると、本モデルはNVIDIAのGPUに加え、Huawei（ファーウェイ）の昇騰（Ascend）950DTチップを併用してトレーニングが行われた点が特徴である。",
+    "新バージョンでは、自律性や処理速度が向上しており、PC操作への対応や3Dモデル作成能力などが強化されている。また、OrcaCyberなどが本モデルのAPI提供を開始するなど、実用面での活用も進んでいる。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - PC操作も得意になった「DeepSeek-V4.1-Flash-1214」無償公開（PC Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QSFFQWnlQWDJWWnJaWXdQYmV4VUVEandkSDZOT2x1VjlvbUdGdGxJcS00QkNUeUVIR1RZOVgyNnZEQTlVSkFGcW92WkFqUHNCWVZjSnFHVWVfcVAydFJHN0JOSWc0WTFFNmhvNTV2WEF1bzFjcVExMGg0TWh1QU0?oc=5"
+    },
+    {
+      "title": "GIGAZINE - 「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xdTBoWXk3bFRoYnNFTjZxRjNwMUNxX21QOUFDdVlWU0VOU3BZTVItRUxpQnFrSTNvYTNjOEtXQ1RCSFNaci1WdHQ2VUhtRlZmWUM4ZTctUTNRSUFiTVBSd2xlNzFOVUZiR3FLZA?oc=5"
+    },
+    {
+      "title": "ITmedia - 「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN1hJUFRUWGloV0ZQbThXckxIMkxVZVdmOWhaLTBfYVBVajVnT0luRFRPVHpfUnc3Sk45RFhLOWJCUndoSnlyX3BlYkhzY0VULXJoT1pxZkYxWG8zb09BUEhMa0pMcDVSWVVyeA?oc=5"
+    },
+    {
+      "title": "株式会社インプレス - 「DeepSeek-V4.1-Flash-1214」公開、自律性と速度を向上 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xN0tBem44OV9ZOU8tOUZJMGlBWGY3eFMzbGVJNVplZ1pCSjQtNm5BQk92T0d6dzEwZUV3RWxEcHQ3a3pfNXg5ODdBbEF2Ykl6NXJBTnE2TmUtZEZCRVVxekFHcw?oc=5"
+    },
+    {
+      "title": "BigGo ファイナンス - DeepSeek V4.1-Flash-1214が公開：エヌビディアと昇騰950DTによる共同トレーニング、Agent能力が大幅に向上 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ajlrMVNVN0ItYTR5Q2VpSEtRdHN5bU5lLUlzeHNLbjc1SkpEWERtU2p4SS1aV0plWWxha1hiYVJuNHBWb3BjWk1UOGVzN0Z4a0ZpbVhBd0dTWWdEVmozdUtRVmhxRW5vWnloRG80VmVLYnNm?oc=5"
+    },
+    {
+      "title": "Bloomberg - DeepSeek、AIモデル更新－エヌビディアとファーウェイの半導体で訓練 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuT2RadlRvc2JFci1zazdpemN3ME9raFVQTV9OY1ZnTXE0aWk5YllJdW10N24yUC14Vml1SGd1cVBsQktTdTFPSW1VX2N0SDlyYnNQdjV0ZzhRQmRiRGhja2s1NFpyeUFyZUgzRno2ZDZDdGM0Nlpz?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "deepseek v4 1 flash 1214",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr3mpQseWjGFf4PpUSGwo_S8TytVLXd-zjvkA_Wa50xSC5ZIBi-dlQRu4BKDQ",
+    "source": "36氪",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "source": "36氪",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr3mpQseWjGFf4PpUSGwo_S8TytVLXd-zjvkA_Wa50xSC5ZIBi-dlQRu4BKDQ"
+      },
+      {
+        "title": "DeepSeek更新V4.1-Flash-1214模型英伟达与昇腾950DT联合训练- AI 人工智能",
+        "source": "cnBeta.COM",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8ZsKXxqmsfxIf4qylla42zMtZVjLVSP-gilvdq1UrTrHkU7_P5CoMxo1_tOE"
+      },
+      {
+        "title": "梁文锋赌对了",
+        "source": "电商派",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVVUFYOU8dRruymFgVLMLNjxPWYtXm97r5iBix1vR5M1CDFk69bTr5T5anmso"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "a9d29ef3a7479246",
+  "created_at": "2026-12-15T14:48:56.101102+05:30",
+  "image_retry_after": 1797348677,
+  "image_retry_version": 22
+}

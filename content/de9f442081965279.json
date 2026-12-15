@@ -1,0 +1,71 @@
+{
+  "title": "ホンダ、小型ジェットの防衛装備品納入要請を辞退",
+  "description": "ホンダが政府から打診されていた小型ジェット機を活用した防衛装備品の納入要請を辞退したことが明らかになりました。中国の反発やレアアース調達への影響を懸念した判断と報じられています。",
+  "category": "経済",
+  "image_query": "HondaJet, Honda aircraft, business jet",
+  "keywords": [
+    "ホンダジェット",
+    "防衛装備品",
+    "ホンダ",
+    "納入辞退"
+  ],
+  "paragraphs": [
+    "ホンダが、政府から打診を受けていた小型ジェット機を用いた防衛装備品の納入要請を辞退したことが、複数の報道により明らかになりました。",
+    "産経ニュースによると、今回の判断は、中国側の反発や、製造に必要なレアアースの調達に対する影響を懸念したことによるものとされています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ホンダ、防衛装備品納入の政府要請辞退（共同通信）",
+      "url": "https://news.yahoo.co.jp/articles/7f004fc3670fb77c4491a89d53423f3bef5b8e16"
+    },
+    {
+      "title": "産経ニュース - ホンダ、小型ジェットの防衛装備納入辞退 中国反発とレアアース調達への影響を懸念",
+      "url": "https://www.sankei.com/article/20261215-H76DLBBQXBNENDGMPADFY7QCUM/"
+    },
+    {
+      "title": "北海道新聞デジタル - 【独自】ホンダ、防衛装備納入辞退 小型ジェット、政府が打診",
+      "url": "https://www.hokkaido-np.co.jp/article/1427081/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ホンダジェット",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 00:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ホンダ、防衛装備品納入の政府要請辞退（共同通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk"
+      },
+      {
+        "title": "ホンダ、小型ジェットの防衛装備納入辞退 中国反発とレアアース調達への影響を懸念",
+        "source": "産経ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYIxtIB5FL15133CkXlAKb5DUMFInnJVuWNull-fCV8O7mZRVcUg2beb38DPs"
+      },
+      {
+        "title": "【独自】ホンダ、防衛装備納入辞退 小型ジェット、政府が打診",
+        "source": "北海道新聞デジタル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTJDGKRuYo1pgXy0oOJmjnntrBYfCcyAwlE8nNQsp3wr-Bj7OX56NVY7R6jrg"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "de9f442081965279",
+  "created_at": "2026-12-15T14:46:17.859982+05:30"
+}

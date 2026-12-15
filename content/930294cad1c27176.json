@@ -1,0 +1,103 @@
+{
+  "title": "Microsoft Azure Outage Disrupts Global Services and Flights",
+  "description": "A significant Microsoft Azure outage caused widespread service disruptions and flight cancellations, with reports indicating a DNS fault in West Europe.",
+  "category": "Technology",
+  "image_query": "Microsoft Azure server room, cloud computing outage, airport flight board",
+  "keywords": [
+    "Microsoft Azure outage",
+    "Azure service disruption",
+    "cloud computing failure",
+    "Microsoft cloud reliability"
+  ],
+  "paragraphs": [
+    "Microsoft Azure experienced a significant service outage on December 14, 2026, which impacted a wide range of business applications, school software, and flight operations. According to reports from outlets including The Guardian and GeekWire, the disruption led to flight cancellations in India and affected various services across Europe.",
+    "While the incident prompted concerns regarding cloud reliability, sources including Yahoo Finance and Nacionale reported that the outage was not the result of a cyberattack. Nacionale identified the root cause as an Azure DNS fault originating in West Europe. Microsoft has since worked to restore storage services following the disruption."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Ars Technica - A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/"
+    },
+    {
+      "title": "The Guardian - Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+    },
+    {
+      "title": "Yahoo Finance - Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+      "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html"
+    },
+    {
+      "title": "CBS News - Meta and Microsoft hit with Instagram, Facebook, Azure outages - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmpyMnJzRnJjN2pIYzc4ek9BYVZvRHRfMUZSSGRKMmRaUzl3ZHdFTV9NU1M5UVJnSDhOTk9IeUdDT2hMSnlqRU1WdGN5cHktMHJWS3NWWlNLdEZhaW9RcG1LZ0I2eVFvdW1QWWxxV0l3aUVaZGprLXduTUs4cWZGMFlFSzBMWXEz?oc=5"
+    },
+    {
+      "title": "PCMag - Meta Apps, Microsoft Azure Hit by Overnight Outages - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXhhMExabWdMdkkzS0xtOEFkLV9Pb0k4djhFb1ZiOHdseHJPZFJQdnEtM1VYRGpVUnVsQ3F0RGx0TFRHUmw3LXZ5bWlfWVVkcEQ5akEtZXIyaU5XaEZETkNVMmw1WGJVSUVUVFhabnF0RDk3bmpZbG8zWFJhOXRKeUlFUQ?oc=5"
+    },
+    {
+      "title": "WSJ - Meta, Microsoft Suffer Outages Across Services - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5"
+    },
+    {
+      "title": "qz.com - Microsoft's Azure outage joins a list of IT failures that hit airlines - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BbFFieUNMdFFUdVlHcjlNY0JQdVZ1OEtyczNRMGhIbjM3WF9WNk1Ocnc5NkFMZUlKUUttMnBqejJ4Yk9YV3ZDVk1wNWxaaVpNT2tTSnpvdGd2ek90NlVjQXhmcHdaeFZXUDVWTDZn?oc=5"
+    },
+    {
+      "title": "Nacionale - What caused the Microsoft 365 outage? An Azure DNS fault in West Europe, explained - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU5JTTRXSlc3NWxrWnA5MnhWUDJweUlNb1FxQ040Z0ZlWnBHY29OaVRHNk5NbzhFLWZqcHFRQm9NX3MyVzViSXhQNUk0aGhCUFU0bmZlUzBnQk1nZlVIS01GVm5SN0NsekZIMkdjQW4zQ0gtQk10SnpZSElDMW9GTkc4V0ZoZUhMYmkwT0JqeXAzT0k4cFJTS1pRUDFrNGZybjM4YWliMHdHTWF1NHNCRVFLcw?oc=5"
+    },
+    {
+      "title": "GeekWire - Microsoft restores Azure storage after outage disrupts flights, school software and business apps - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ3pBTjJ1djlablFVLWhaYWhvb2xMLXFNcEp3Q1ZBV1R1RWhsbUVTQWhiSUtzNHlMSFJQWEpXNkVDUTRNVFRZUDFQNDlBODNyZFh2ZlMxNGFjdWZPVEN4SUtsV1BGYU90cVU0bGRLZEw2SXR2ekZybzFjX3pGVlQ1QzZPcE5ZSmRfMGlXNE14UklHdGNreG9Ka2h4SDh0SVNjR2lETTB1Y1c2NmZNZC11Q1RPbGJaal9hZC03NzZ5Qzhfb0JBRFE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "azure",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc",
+    "source": "Ars Technica",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+        "source": "Ars Technica",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd4pstpYKRZp_MFqtpnY_Hb0lsiguMxpf3m8xtjbFBkevQ1mUxiu-u336wttc"
+      },
+      {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQrCKfo1JURt3H8bIqAXFJOEtOZEXTfpstWtcrxzKxvX85235H47wKn-upitw"
+      },
+      {
+        "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLfVX5jUGmX5tN2dblV9Ha8b60tpICJ8GNtdMofRB0H9FajOV04RRE2VmAwvI"
+      }
+    ]
+  },
+  "date": "2026-12-15",
+  "slug": "930294cad1c27176",
+  "created_at": "2026-12-15T14:46:56.746478+05:30",
+  "image_retry_after": 1797348834,
+  "image_retry_version": 22
+}
