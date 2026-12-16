@@ -1,0 +1,68 @@
+{
+  "title": "أتلتيكو مدريد يحقق فوزاً عريضاً في كأس ملك إسبانيا",
+  "description": "تقرير حول فوز نادي أتلتيكو مدريد في مباراته ضمن بطولة كأس ملك إسبانيا وتفاصيل الأداء في اللقاء.",
+  "category": "الرياضة",
+  "image_query": "Atletico Madrid football match Copa del Rey",
+  "keywords": [
+    "أتلتيكو مدريد",
+    "كأس ملك إسبانيا",
+    "نتائج مباريات أتلتيكو مدريد",
+    "أخبار أتلتيكو مدريد"
+  ],
+  "paragraphs": [
+    "تمكن نادي أتلتيكو مدريد من تحقيق فوز مريح في مباراته ضمن منافسات كأس ملك إسبانيا، حيث انتهى اللقاء بنتيجة خمسة أهداف دون مقابل أمام فريق أروسا.",
+    "وأشارت تقارير رياضية إلى أن المباراة شهدت أداءً قوياً من لاعبي أتلتيكو مدريد، مما ساهم في حسم النتيجة لصالحهم في هذه المواجهة ضمن البطولة المحلية."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Sports Mole - Preview: Arosa vs Atletico Madrid - prediction, team news, lineups",
+      "url": "https://www.sportsmole.co.uk/football/atletico-madrid/copa-del-rey/preview/arosa-vs-atletico-prediction-team-news-lineups_611198.html"
+    },
+    {
+      "title": "Into the Calderon - Ratings: Arnau Ortiz poker steers Atlético to comfortable Copa win",
+      "url": "https://www.intothecalderon.com/atletico-madrid-player-ratings/30854/arosa-sc-0-5-atletico-madrid-player-ratings-copa-del-rey-arnau-ortiz"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "atlético madrid",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7VN4sih5F_5tNVKFYvv0JluKM7HQFu-rDOVIzejB3hCR438-9q0J8kArVt0",
+    "source": "Sports Mole",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Preview: Arosa vs Atletico Madrid - prediction, team news, lineups",
+        "source": "Sports Mole",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe7VN4sih5F_5tNVKFYvv0JluKM7HQFu-rDOVIzejB3hCR438-9q0J8kArVt0"
+      },
+      {
+        "title": "Ratings: Arnau Ortiz poker steers Atlético to comfortable Copa win",
+        "source": "Into the Calderon",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX-UVo0277w2UWFDAeUMup0Rz4ZtWg_oJm2VyPFaWjOrSWuKYtkqPkDcRo0EE"
+      },
+      {
+        "title": "Kang In doubles his assist tally at A Lomba",
+        "source": "OneFootball",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgj7_VN5EAqhwmAFsql0JZt6JPHOM3k6QSciIVW0FwGWLOfkVgDIX1O-dEQ1Y"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "b4a85e7d0a2eea94",
+  "created_at": "2026-12-17T04:31:36.429682+05:30",
+  "image_retry_after": 1797483878,
+  "image_retry_version": 22
+}

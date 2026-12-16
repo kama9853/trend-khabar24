@@ -1,0 +1,78 @@
+{
+  "title": "ナスダック100指数の最新動向：アンソロピックの組み入れと市場の不透明感",
+  "description": "ナスダック100指数の構成銘柄変更や、米ハイテク株を巡る市場の不透明な見通しについて解説します。",
+  "category": "経済",
+  "image_query": "Nasdaq 100 stock market index display",
+  "keywords": [
+    "ナスダック100指数",
+    "アンソロピック",
+    "米ハイテク株",
+    "米国株見通し"
+  ],
+  "paragraphs": [
+    "ナスダック100指数を巡っては、AI企業のアンソロピックが新たに組み入れられることが報じられました。この変更はパッシブ投資資金の流入を促すものと期待されています。一方で、コアウィーブが同指数から除外されることも明らかになっています。",
+    "市場環境については見方が分かれています。OANDA証券によると、エヌビディアの株価下落などが影響し、ナスダック100指数が下落する場面も見られました。また、バンク・オブ・アメリカは米国株の調整が継続する可能性を警告しており、今後の動向には不透明感が残っています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    5,
+    6,
+    9
+  ],
+  "sources": [
+    {
+      "title": "OANDA証券 - ナスダック100の振り返りと見通し：エヌビディア安で0.86%下落、オラクルは約10%上昇(2026年12月16日)",
+      "url": "https://www.oanda.jp/lab-education/market_news/report_us100_20261216/"
+    },
+    {
+      "title": "TBS NEWS DIG - アンソロピック､ナスダック100指数組み入れ－パッシブ投資呼び込みへ フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmxhNVpidm4wQl9DQWRHeW5TNlhwb21hcmViSTNPYms4V1loUXJpMWNuNDJXMzF0NU12azBrYkZXdG9BZ3NyZXdPamlybWh5bk94NkVVT2xXMW1VVGlULUZOR3dJdGNRd1VrakVTNTNiVTlvOTRVOTZUS1Exek1JZkptV2RVRkk?oc=5"
+    },
+    {
+      "title": "BigGo ファイナンス - バンク・オブ・アメリカが警告、米国株の調整は終わっていない ナスダック100指数は最悪3割安も - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZW1QN3BBdllzSVh5bEJ3dENJaXhLMHN0WjFrV3ZlR1lTVzFySDh1RkFwMVdBSTNSTmpkTmt2RFJtTUlTbE9EaEVUWUNJRm1ma3drQVJ0cy1GV2JKNVhIM0xIa0RySC15OHYtV2tfaDlfNjNk?oc=5"
+    },
+    {
+      "title": "FinanceFeeds - コアウィーブ、ナスダック100から除外 アンソロピック加入 - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pczc1WF8yR3hWV200WmJEOTAwTGNmbVM3MU9FQlNzMmNGWnRjU0s3T3hyZVpqMnVFQXpaempacl9lcmxZRG9vbElyMHFRUndHVDJZVlVzVHU0ZXU4MVVQUnA0dHFVNGxaYU1kc3l2SHVWVGhlZ0E?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ナスダック100指数",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 16 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRlk2OlXwKDrxQc2j933KodqLX4sbzSKcFom0rq6wUWDP54Psch-QfCzzdw1c",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "米ハイテク株にデッドクロス、「買い手ストライキ」の兆しも…韓国総合株価指数は4800台に急落（中央日報日本語版）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRlk2OlXwKDrxQc2j933KodqLX4sbzSKcFom0rq6wUWDP54Psch-QfCzzdw1c"
+      },
+      {
+        "title": "ナスダック100の振り返りと見通し：エヌビディア安で0.86%下落、オラクルは約10%上昇(2026年12月16日)",
+        "source": "OANDA証券",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJxbITJEhhHHj1IA0-62yMgETulQvtHA--mpZ3BuyYPOiPKzbV46dUwR9D4-k"
+      },
+      {
+        "title": "ナスダック（NDAQ）の株価は、堅調な超過リターンにもかかわらず、完全に適正評価されているように見える",
+        "source": "Simply Wall St",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO0tCH0Y1kW9GCJgLgoeuX8iG3Eak3cNZ6_4B1VJReLRbDI3XSujUGQD9-eWk"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "57593b05cb732959",
+  "created_at": "2026-12-17T04:17:06.783669+05:30",
+  "image_retry_after": 1797484280,
+  "image_retry_version": 22
+}

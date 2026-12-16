@@ -1,0 +1,71 @@
+{
+  "title": "Investigación por presunta infiltración de narcotráfico en el Puerto de Valencia",
+  "description": "Autoridades investigan la supuesta infiltración de redes de narcotráfico en el Puerto de Valencia, mientras la dirección marca distancias con los centros afectados.",
+  "category": "Sucesos",
+  "image_query": "Valencia port container terminal, police investigation, maritime security",
+  "keywords": [
+    "Puerto de Valencia",
+    "investigación Puerto de Valencia",
+    "narcotráfico Puerto de Valencia",
+    "estibadores Valencia"
+  ],
+  "paragraphs": [
+    "El Puerto de Valencia se encuentra bajo el foco de una investigación policial por la supuesta infiltración de redes de narcotráfico en sus centros de estiba. Según informa La Vanguardia, se investiga cómo una estructura criminal habría logrado introducir colaboradores en el sector, mientras que elDiario.es señala que la Policía acusa al presidente de MSC España de colaborar con estos grupos en el contexto de la ampliación de las instalaciones portuarias.",
+    "Ante estos hechos, la dirección del Puerto de Valencia ha marcado distancias con los centros de estibadores bajo sospecha. Por su parte, el sindicato CC OO ha solicitado celeridad en las investigaciones judiciales para esclarecer lo ocurrido y minimizar el impacto negativo en la imagen del sector, según recoge El País."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - La directora del Puerto de Valencia marca distancias con los centros de estibadores investigados por presunta infiltración de narcos",
+      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/los-estibadores-de-cc-oo-piden-celeridad-en-la-investigacion-de-la-corrupcion-del-puerto-de-valencia-y-lamentan-el-dano-irreparable-a-su-imagen.html"
+    },
+    {
+      "title": "La Vanguardia - Así colonizó el “cártel” del Puerto de València la estiba con narcos infiltrados por 90.000 euros",
+      "url": "https://www.lavanguardia.com/local/valencia/20261215/11709042/asi-colonizo-cartel-puerto-valencia-estiba-narcos-infiltrados-90-000-euros.html"
+    },
+    {
+      "title": "elDiario.es - La Policía acusa al presidente de MSC España de colaborar con narcoestibadores para una ampliación pacífica del Puerto de València",
+      "url": "https://www.eldiario.es/comunitat-valenciana/policia-acusa-presidente-msc-colaborar-narcoestibadores-ampliacion-puerto-valencia_1_13741363.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "valencia",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 16 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQYSlrzKO5nxJYNSGPty_NJ7vMCGHXSzbtOdnmw6BakSaVSBR5hXwB8_Zg178",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La directora del Puerto de Valencia marca distancias con los centros de estibadores investigados por presunta infiltración de narcos",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQYSlrzKO5nxJYNSGPty_NJ7vMCGHXSzbtOdnmw6BakSaVSBR5hXwB8_Zg178"
+      },
+      {
+        "title": "Así colonizó el “cártel” del Puerto de València la estiba con narcos infiltrados por 90.000 euros",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST23DHtO4-5ln176oKydxtWFfRRPEgmHBpmAz5_kBpx3G8J2QFprJHx5USqvs"
+      },
+      {
+        "title": "La Policía acusa al presidente de MSC España de colaborar con narcoestibadores para una ampliación pacífica del Puerto de València",
+        "source": "elDiario.es",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYQ_uTrvOnu2xk2HEKeeUwY8JhAJVy857jRo6am0bgrA6gf03QnX5G0vvqMp8"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "ee57ad582a88b9e0",
+  "created_at": "2026-12-17T04:14:20.366746+05:30"
+}

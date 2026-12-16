@@ -1,0 +1,74 @@
+{
+  "title": "Nasdaq Composite Rebounds as Tech Sector Leads Market Recovery",
+  "description": "The Nasdaq Composite saw gains on Wednesday as a resurgence in technology stocks and chip manufacturers helped lift U.S. markets.",
+  "category": "Finance",
+  "image_query": "Nasdaq stock market trading floor, technology stock charts, Wall Street trading",
+  "keywords": [
+    "Nasdaq Composite",
+    "tech stocks",
+    "U.S. stock market",
+    "stock market rebound",
+    "Nasdaq 100"
+  ],
+  "paragraphs": [
+    "U.S. stock markets experienced a rebound on Wednesday, December 16, 2026, with the Nasdaq Composite rising as investors returned to the technology sector. According to reports from The Wall Street Journal and The Detroit News, the rally was driven largely by a bounce back in chip stocks, which helped push tech indices higher.",
+    "The positive movement followed a period of volatility for major U.S. indexes. While CNBC and AP News noted that the Dow and Nasdaq had previously erased their 2026 gains, Wednesday's trading session provided a shift in momentum. TradingView reported that the Nasdaq rose by 1.5% during the session, as market participants looked for signs of stability amid ongoing concerns regarding artificial intelligence and Federal Reserve expectations."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "WSJ - U.S. Stocks Rise as Tech Bounces Back - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
+    },
+    {
+      "title": "The Detroit News - S&P 500, Nasdaq climb as rebound in chips leads tech higher - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRmtrNnZhck02RDJha0M2YXlqMWgxRkdFbk42RUxDYnhQajN6dmRqMDZNdERBRmlrdG15MHZ3enN4MjZMNXUwTXZSS0JZMHZJRktMcm9Gdnp5WkNUUEVGMzk4X0IxbWdVb0dEVDZlWEk3S0F2MXNHNmVmVm5pa1RTaWtWQTgzWktnOXBNUEZrZ2VhSjd4RUtJSThqdEIyUmN5dmdNdDlqejN1WDRDaTBBaFdZdXlQRUxhWGFwVDItWVdmZw?oc=5"
+    },
+    {
+      "title": "TradingView - Nasdaq rises +1.5% as U.S. stocks rebounds on renewed tech trade - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR1VUaVNsdzU2MHNMZTQtb3FiYTd4REZBVlZONktVbW1MY0RHQ3dXeUdKbjBVV2JNVkxhTnhacVBNZXFZUkJJcFFocmpMV3B5TjZLRXFlVEhhR05pX0hHT092LU1QalZoc21ERTJTVmtmblhwZWVzZlk4ekJVR0lVSmpTM2lJaGNiRmFVbzAwNk16S3o2MnBZWEVERGotZk5hdXdVYi1aUVRVUUQyQkRXeDg1MTZ3cmlRcG1XV0RneHF1QQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nasdaq composite",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 16 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRADWciVz32e6f-cRbEQTmPbtnQtEiagsGVpU_u3-B4XV41ZfvV7eKsiBLYoxo",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRADWciVz32e6f-cRbEQTmPbtnQtEiagsGVpU_u3-B4XV41ZfvV7eKsiBLYoxo"
+      },
+      {
+        "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026",
+        "source": "AP News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi2VYq6mYnvSOyPQw8pKC5JxLkD5Hwg69x2oFOZC4_7HuPSrpa_tgdMNKfukw"
+      },
+      {
+        "title": "The S&P 500 is having its fourth-worst start to December since 1950, but history says a Santa Claus rally could still be coming",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Cbofc_7ZUkny-l9IUstU7UtjOjuBwk2CUdCb0aB2VfvFv3KcEXuWCZtVp-A"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "1d30b2ff801be2ec",
+  "created_at": "2026-12-17T04:19:40.040629+05:30",
+  "image_retry_after": 1797484228,
+  "image_retry_version": 22
+}

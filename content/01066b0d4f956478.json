@@ -1,0 +1,78 @@
+{
+  "title": "Sporting CP : Changements tactiques et actualités du club",
+  "description": "Le Sporting CP fait l'actualité avec des ajustements dans son onze de départ pour la Coupe du Portugal et des préparatifs en vue de ses prochaines échéances.",
+  "category": "Sport",
+  "image_query": "Sporting CP football team match",
+  "keywords": [
+    "Sporting CP",
+    "Coupe du Portugal",
+    "Sporting CP Atlético CP",
+    "Football portugais"
+  ],
+  "paragraphs": [
+    "Le Sporting CP a récemment fait l'objet d'ajustements tactiques importants. Selon le média A Bola, l'entraîneur Fonseca a procédé à neuf changements dans son onze de départ pour la rencontre de Coupe du Portugal opposant le Sporting à l'Atlético CP.",
+    "Parallèlement, les préparatifs pour cette compétition ont été largement relayés par la presse spécialisée, notamment par Record et Maisfutebol, qui ont suivi de près les compositions probables et le déroulement de ce match disputé le 16 décembre 2026."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Record - Jogos em Direto - Sporting vs Atlético CP - Jornal Record",
+      "url": "https://www.record.pt/jogos-em-direto/175265/sporting-vs-atletico-cp"
+    },
+    {
+      "title": "A Bola - Fonseca avisou e… mudou nove no onze do Sporting",
+      "url": "https://www.abola.pt/noticias/fonseca-avisou-e-mudou-nove-no-onze-do-sporting-2026121619452172503"
+    },
+    {
+      "title": "Maisfutebol - Taça: os onzes prováveis para o Sporting-Atlético CP",
+      "url": "https://maisfutebol.iol.pt/taca-de-portugal/taca/taca-os-onzes-provaveis-para-o-sporting-atletico-cp"
+    },
+    {
+      "title": "RMC Sport - Composition Sporting CP - Atlético CP, Coupe du Portugal, 5ème journée, match du mercredi 16 décembre 2026 - RMC Sport",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDdwOHVOeUNBdVoxMWhSZmtaRWlLZmx3Q0NHOGZ0eU9qbkwyNlN2bTMxR1ZpQTA1SHFEVjZxM1NMR0thTG9PVW5wcl9nbkd5WExlMDRWbWg3WWlqU0xtTXNvNTdOSm9TdjdMLUI3UDN4MDhRZk0wUVlZa2F4V3F1TXRRR3oyd2prT1pPaUQzbHhTeWdXLXZiSHRzdE9sSW54VkdIQlhYaWZlN1VXejA2ZXJsdjY1V19haVdhcjJrYmc0ZmNkRGlSVw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sporting",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGoMfBHy0pydxeKpExFjZuYhxSAeKWeElL5EDT3Gn2xorGuCCCAkshX8H0btw",
+    "source": "Record",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jogos em Direto - Sporting vs Atlético CP - Jornal Record",
+        "source": "Record",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGoMfBHy0pydxeKpExFjZuYhxSAeKWeElL5EDT3Gn2xorGuCCCAkshX8H0btw"
+      },
+      {
+        "title": "Fonseca avisou e… mudou nove no onze do Sporting",
+        "source": "A Bola",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStYY2PSp0klken0afejZC_IleOn7QNieKzKiI33Zvcq1Pb39klRvKmOhFbics"
+      },
+      {
+        "title": "Taça: os onzes prováveis para o Sporting-Atlético CP",
+        "source": "Maisfutebol",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_u7-pTkCqU_cxErBcZ7WpB1eDwJqVmKMwfjx65i8QP0_au0SBfpuFEgzaU6g"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "01066b0d4f956478",
+  "created_at": "2026-12-17T04:26:56.998240+05:30",
+  "image_retry_after": 1797483969,
+  "image_retry_version": 22
+}

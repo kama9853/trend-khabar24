@@ -1,0 +1,66 @@
+{
+  "title": "【松本市】12月17日の天気予報：朝から昼間は雨の予想",
+  "description": "12月17日の松本市の天気予報をお伝えします。Yahoo!ニュースおよびFNNプライムオンラインによると、当日は朝から昼間にかけて雨が降る見込みです。",
+  "category": "地域ニュース",
+  "image_query": "Matsumoto city rainy weather, Nagano prefecture landscape",
+  "keywords": [
+    "松本市 天気",
+    "長野県 天気予報",
+    "12月17日 松本市",
+    "松本市 雨"
+  ],
+  "paragraphs": [
+    "Yahoo!ニュースおよびFNNプライムオンラインの報道によると、12月17日の松本市は朝から昼間にかけて雨が降る予報となっています。",
+    "同日の最高気温は13℃と予想されており、ひんやりと感じられる場面もありそうです。外出の際は雨具の準備や服装に注意してください。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【松本市】12/17 最高13℃、ひんやりする場面も、朝から昼間は雨の予想【朝版】",
+      "url": "https://news.yahoo.co.jp/articles/23917a0dbeb24fbcf2256d916fceebe86a96ec4f?source=rss"
+    },
+    {
+      "title": "FNNプライムオンライン - 【長野県】12/17の天気予報",
+      "url": "https://www.fnn.jp/articles/-/1173122"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "松本市 天気",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUsU6YCalsa_aFocFOJskYhqODUKsRlS_kie1z_wJexS0oXA9hMBipeBigsJs",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【松本市】12/17 最高13℃、ひんやりする場面も、朝から昼間は雨の予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUsU6YCalsa_aFocFOJskYhqODUKsRlS_kie1z_wJexS0oXA9hMBipeBigsJs"
+      },
+      {
+        "title": "【長野県】12/17の天気予報",
+        "source": "FNNプライムオンライン",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbhToJquUXS506EdlHGnn6UJ12xS8k7yCDjyef7_gMgATequZZK1Dkl3ZgBMg"
+      },
+      {
+        "title": "【今後の雨と雪】長野県 14日（月）夜に県内の広い範囲で雪が降る可能性 ※15日（火）までの雨と雪のシミュレーション",
+        "source": "TBS NEWS DIG",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSViByL875D0w5MIWaDdYS89jocPvNTVqBfkFYSzhkyfJzmAGf1hiL02jcwXqY"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "0d66a17393f9b5c9",
+  "created_at": "2026-12-17T04:33:46.333083+05:30"
+}

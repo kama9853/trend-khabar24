@@ -1,0 +1,74 @@
+{
+  "title": "JAXAの火星衛星探査機「MMX」が火星の撮影に成功",
+  "description": "JAXAの火星衛星探査機「MMX」が、飛行中に火星を初めて撮影することに成功しました。NHKと共同開発した高精細カメラによる画像が公開されています。",
+  "category": "科学技術",
+  "image_query": "JAXA MMX spacecraft Mars image",
+  "keywords": [
+    "火星探査機",
+    "MMX",
+    "JAXA",
+    "火星撮影",
+    "宇宙探査"
+  ],
+  "paragraphs": [
+    "宇宙航空研究開発機構（JAXA）は、火星衛星探査機「MMX」が飛行中に火星を初めて撮影することに成功したと発表しました。今回公開された画像は、NHKと共同開発したスーパーハイビジョンカメラを用いて撮影されたものです。",
+    "報道によると、探査機は地球から約960万キロの距離を飛行中に撮影を行いました。NHKの井上会長は、今回の撮影成功を「今後に向けた大きな一歩」と評価しています。読売新聞などの報道では、赤みを帯びた火星の姿が捉えられていることが伝えられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4,
+    10
+  ],
+  "sources": [
+    {
+      "title": "JAXA｜宇宙航空研究開発機構 - 火星衛星探査機（MMX）搭載スーパーハイビジョンカメラによる撮影画像の公開",
+      "url": "https://www.jaxa.jp/press/2026/12/20261216-1_j.html"
+    },
+    {
+      "title": "スポニチ Sponichi Annex - NHK井上会長、火星探査機「MMX」で初めて宇宙空間撮影成功報告「今後に向けた大きな一歩」 - スポニチ Sponichi Annex",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHRWSzJSZ0lwenBiQWp1Wmt5ZmNmY1A2Nmo3TC0wN0hYd3dpc25NSkNNbndKQVBLa3ZodzJKWFBoMWpvSE4wcHFRbTllR3ZIbHF6NGFVejhqS2YxWDhOTnJUMWZLZDhMdllGdTE5VFBkUkR5VG1FNU0tS19LMVFEZ2ZnZjRhOW1XcS1oYWhuTDZvUzM3ZWc?oc=5"
+    },
+    {
+      "title": "読売新聞 - ＪＡＸＡ探査機「ＭＭＸ」撮影の星空の画像公開、１億７０００万キロ先の火星が赤み帯びた姿で - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1adUJyN3pGeXZiLWIzN3ZEdDdaU2xPQm50YlN1RG5BSFpYdldJMHZ0UEFYZWV0N3RVNnZneDdVTENKWG83MDZnaHYxdG5tQ09PZWNDU1NuakVBY2VEZHR6eEVlZVU?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "火星探査機",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 16 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBjY3KVWKMetCmSYzrW1zpVO8k6jeTat1znD8JiEIL8mfNv3qEOvxJQf1yQrw",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "日本の探査機 試し撮りで火星写す",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBjY3KVWKMetCmSYzrW1zpVO8k6jeTat1znD8JiEIL8mfNv3qEOvxJQf1yQrw"
+      },
+      {
+        "title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUPqW546QoFE_UnDItXQfNrOIn_Qeb9tI6APbbNTEyUyoQKGNANLXLZxrJ8Wo"
+      },
+      {
+        "title": "火星衛星探査機（MMX）搭載スーパーハイビジョンカメラによる撮影画像の公開",
+        "source": "JAXA｜宇宙航空研究開発機構",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuXRfKZ4kDrAc4akstJcWkRqEDgwJzjR9v-Yic6cDihTwsHt8wH84iUwRvs2Y"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "2770e2417b89ea5c",
+  "created_at": "2026-12-17T04:19:10.836964+05:30",
+  "image_retry_after": 1797484236,
+  "image_retry_version": 22
+}

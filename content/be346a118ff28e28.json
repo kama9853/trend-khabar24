@@ -1,0 +1,78 @@
+{
+  "title": "Congressional Democrats Scrutinize DoorDash and Instacart Merger",
+  "description": "Congressional lawmakers are raising concerns regarding the proposed $17 billion merger between DoorDash and Instacart, citing potential impacts on grocery market competition.",
+  "category": "Business",
+  "image_query": "DoorDash logo, Instacart logo, US Capitol building",
+  "keywords": [
+    "DoorDash Instacart merger",
+    "Congressional scrutiny DoorDash",
+    "DoorDash grocery competition",
+    "DoorDash merger news"
+  ],
+  "paragraphs": [
+    "A proposed $17 billion merger between DoorDash and Instacart is facing increased scrutiny from members of Congress. According to reports from the Wall Street Journal and Civic Media, lawmakers are questioning the deal, with concerns specifically focused on the potential impact on competition within the grocery delivery market.",
+    "In addition to the regulatory challenges, the company has recently faced other operational hurdles, including a reported disclosure regarding unauthorized access to customer information, as noted by TradingView."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "WSJ - Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+      "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf"
+    },
+    {
+      "title": "TradingView - Key facts: DoorDash's deal questioned; discloses unauthorized access to customer info",
+      "url": "https://www.tradingview.com/news/tradingview:e112fa3e7e631:0-key-facts-doordash-s-deal-questioned-discloses-unauthorized-access-to-customer-info/"
+    },
+    {
+      "title": "Civic Media - Baldwin, lawmakers question DoorDash's $17 billion Instacart deal",
+      "url": "https://civicmedia.us/news/2026/12/16/baldwin-lawmakers-question-doordashs-17-billion-instacart-deal"
+    },
+    {
+      "title": "Mass Market Retailers - DoorDash-Instacart deal faces scrutiny over grocery competition - Mass Market Retailers",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZk11cEFEVUxXSWZETWVGMkNwQ2N3T1ljQ01KWEZNOGJhTE01QmcyWW9LNktQWU5KbDR4Q0ZjS2wwQjNwRjdRUzVpejFWVGtTQ1d5VHR3VUMyWjdJOXJHWXpQb21ncFpmdFFqMnpYNlFxeXdiZDBkTHE4cERKQXlBQS14Vmk3Q1hQQ2Z4M0gxSEtmX0Q2aEFzVWl2VmY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "doordash",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Wed, 16 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVh0BVAgAEaIKuU1xzf_frXu2fMec5_UDHNl9NVy0of5lgm1E2LoqVMHZfRBA",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVh0BVAgAEaIKuU1xzf_frXu2fMec5_UDHNl9NVy0of5lgm1E2LoqVMHZfRBA"
+      },
+      {
+        "title": "Key facts: DoorDash's deal questioned; discloses unauthorized access to customer info",
+        "source": "TradingView",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+      },
+      {
+        "title": "Baldwin, lawmakers question DoorDash's $17 billion Instacart deal",
+        "source": "Civic Media",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXm1hK3NDbMkYm4ey_JLV4uPpXKb35vzefvOb4NxJTV4aWWMnJxhAhrMsAK_E"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "be346a118ff28e28",
+  "created_at": "2026-12-17T04:13:19.023256+05:30",
+  "image_retry_after": 1797484322,
+  "image_retry_version": 22
+}

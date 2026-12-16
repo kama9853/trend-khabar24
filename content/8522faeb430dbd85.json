@@ -78,6 +78,23 @@
   "date": "2026-12-16",
   "slug": "8522faeb430dbd85",
   "created_at": "2026-12-16T20:56:22.582125+05:30",
-  "image_retry_after": 1797457734,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://live.staticflickr.com/84/235442861_a0b135aff0_b.jpg",
+    "source": "https://www.flickr.com/photos/75449583@N00/235442861",
+    "author": "upabreak.com",
+    "license": "BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "Rafael Nadal practicing",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/8522faeb430dbd85-83f5898b2e46.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Rafael Nadal : influence sur les jeunes talents et réflexions sur sa vie privée",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

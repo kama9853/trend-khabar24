@@ -1,0 +1,70 @@
+{
+  "title": "大阪の天気：17日（木）は雨のち晴れの予報",
+  "description": "12月17日（木）の大阪の天気予報をお伝えします。雨のち晴れとなる見込みで、最低気温は16日と同程度が予想されています。",
+  "category": "天気",
+  "image_query": "Osaka city skyline weather",
+  "keywords": [
+    "大阪天気",
+    "大阪府天気予報",
+    "12月17日大阪天気"
+  ],
+  "paragraphs": [
+    "近畿地方の天気予報によると、12月17日（木）の大阪は雨のち晴れとなる見込みです。最低気温については、16日とほぼ同じ水準で推移すると予想されています。",
+    "なお、16日（水）の大阪は晴れのち曇りとなり、最高気温は13℃と報じられていました。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "au Webポータル - 【近畿の天気】あす17日（木）大阪は雨のち晴れ 最低気温は16日と同じくらいのところが多い予想 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpRGVDYTcxSGV0R1BvZTMyU1p5SFpYNExhWUhSVG5MS21QY1FFbF9zblZGbGN5WDBqLWxWeEZ5SFJobzNKOXFNOGVtc0NobmxaWk5rVHBWbDhsSDF4SHNSaDdtM2xndUtoUXd2OTJR?oc=5"
+    },
+    {
+      "title": "ｄメニューニュース - 【近畿の天気】あす17日（木）大阪は雨のち晴れ　最低気温は16日と同じくらいのところが多い予想 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yUFlKMDJ2XzdHN1Y2azhaamF2OFVEREFvWXJaUF9Da1hWRVpBcGRic25oZEQxaGpzSnZVNmE5cmo0N0RxMVBCUjE3REZsVGdOUkRlQkZXRi1la19wcF9XX0FvV1hJQ09XVmJrd0NTUTVGaDQ0T2djMXZub9IBgAFBVV95cUxQUWpINUY5SjdaSkxVYUNXRXVfT2hiUXNwcmlSWk5xcHdLdzhlQV9kWjA0M2JCQVhtaWYyTjNCRmpoOUxNeE5vZGhmdlhSbHk3UWh3Yko4ZUlFcGJUTVlKb3lZVWRjSTFTU0RzOC1kaXR1YmsyYzhPOERSTHRCVVdNNg?oc=5"
+    },
+    {
+      "title": "Excite エキサイト - 【大阪府】12/17の天気予報 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FdlpnLWc2NEFYalNwS2l1R2xQVkhwUVpmWUNGeDdMWHN5dm5FQzdoUWo0aVcySEpTTTRNeGZjWTJ3akxIZ0FjQXlodkRoMGhJSlZSR3lPdmtsem5mNjRXaExaTGVqblRnOWFYOGR3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "大阪天気",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 16 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkz4e50SukC7Ke5uSTRV4SS7HsQ2OOf2JpVJbl7TADW6o2rvqXYA6MpdcX2pM",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "関東で雪エリア拡大のおそれ、20日（日）夜〜21日（月）未明は平野部でも雪や「雨や雪」か…都心付近も境目に 18日（金）にかけ東北は暴風警戒、西日本は19日（土）警報級大雨のおそれ 3時間ごとの雨雪シミュレーション（NBC長崎放送）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkz4e50SukC7Ke5uSTRV4SS7HsQ2OOf2JpVJbl7TADW6o2rvqXYA6MpdcX2pM"
+      },
+      {
+        "title": "広く雨で北陸は雷雨に注意 関東は厳しい寒さ 今日17日(木)の天気",
+        "source": "愛媛新聞",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFRN4y2Hwcdwqj6PiPUQ5HzyB9MccFV2RDVLxuVn7hkGScnEAAl8DypK1v2h4"
+      },
+      {
+        "title": "12月に積もれば“22年ぶり”20日午後 東京都心で雪の可能性",
+        "source": "テレ朝NEWS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz0SJjy0-l7HZof2ElCSSFuDGHIOevEsYmdo-BLYxF3zSb6bMDoAw9BOTFQu0"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "24092358cae63454",
+  "created_at": "2026-12-17T04:14:50.077166+05:30"
+}

@@ -1,0 +1,73 @@
+{
+  "title": "El INCIBE alerta sobre anuncios maliciosos en Instagram que comprometen iPhones",
+  "description": "El Instituto Nacional de Ciberseguridad (INCIBE) ha emitido una advertencia sobre anuncios fraudulentos en Instagram capaces de tomar el control de dispositivos iPhone sin actualizar.",
+  "category": "Tecnología",
+  "image_query": "iPhone security warning, cyber security concept, smartphone protection",
+  "keywords": [
+    "INCIBE alerta iPhone",
+    "anuncios maliciosos Instagram",
+    "seguridad dispositivos Apple",
+    "ciberseguridad España"
+  ],
+  "paragraphs": [
+    "El Instituto Nacional de Ciberseguridad (INCIBE) ha alertado a los usuarios sobre la circulación de anuncios maliciosos en la red social Instagram. Según la información difundida por medios como El Mundo y El Independiente, estos anuncios tienen la capacidad de tomar el control de dispositivos iPhone que no cuentan con las últimas actualizaciones de seguridad instaladas.",
+    "La alerta subraya la importancia de mantener los sistemas operativos actualizados para mitigar riesgos de seguridad. Aunque el INCIBE ha emitido esta advertencia específica sobre los dispositivos de Apple, se recomienda a los usuarios extremar la precaución al interactuar con publicidad en redes sociales para evitar posibles brechas de seguridad en sus terminales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - El Instituto de Ciberseguridad (Incibe) alerta de anuncios en Instagram que toman el control de dispositivos iPhone sin actualizar",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/16/6b22c921fdddffb5668b4570.html"
+    },
+    {
+      "title": "El Independiente - El anuncio malicioso en Instagram que puede tomar el control de tu iPhone",
+      "url": "https://www.elindependiente.com/futuro/gadget/2026/12/16/el-anuncio-malicioso-en-instagram-que-puede-tomar-el-control-de-tu-iphone/"
+    },
+    {
+      "title": "La Referencia - Pueden hackear tu iPhone con solo mirar Instagram, alerta el INCIBE",
+      "url": "https://www.lareferencia.net/2026/12/16/alerta-incibe-hackear-iphone-mirar-instagram-anuncios-maliciosos/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "incibe",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 16 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmLWUfK-jJJ7pUKZOj2d1Tl507VuSOCnVcTjSMJiO8yik5NBKENfSmLv8KKg8",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El Instituto de Ciberseguridad (Incibe) alerta de anuncios en Instagram que toman el control de dispositivos iPhone sin actualizar",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmLWUfK-jJJ7pUKZOj2d1Tl507VuSOCnVcTjSMJiO8yik5NBKENfSmLv8KKg8"
+      },
+      {
+        "title": "El anuncio malicioso en Instagram que puede tomar el control de tu iPhone",
+        "source": "El Independiente",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh7Xm5BT-2d1jk404JDzmD2yVy-CocTBtKOnfw5B3rls2lZKZE_qgVFInG9KY"
+      },
+      {
+        "title": "Pueden hackear tu iPhone con solo mirar Instagram, alerta el INCIBE",
+        "source": "La Referencia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXhQ1GAgcLDwJkG8OV4c68o54md0ZggBRzfVSQbf1tLVgE5WSVjKCg34FrO-8"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "ee636d6d91077b84",
+  "created_at": "2026-12-17T04:20:46.539276+05:30",
+  "image_retry_after": 1797484207,
+  "image_retry_version": 22
+}

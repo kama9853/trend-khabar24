@@ -1,0 +1,83 @@
+{
+  "title": "Atlético Madrid and Barcelona Advance in Copa del Rey",
+  "description": "Atlético Madrid and Barcelona have secured their spots in the next round of the Copa del Rey following recent victories.",
+  "category": "Sports",
+  "image_query": "Copa del Rey football match, Atletico Madrid players, FC Barcelona players",
+  "keywords": [
+    "Copa del Rey results",
+    "Atletico Madrid Copa del Rey",
+    "Barcelona Copa del Rey",
+    "Spanish football news"
+  ],
+  "paragraphs": [
+    "Atlético Madrid has advanced to the round of 16 of the Copa del Rey after a decisive 5-0 victory against Arosa, a match highlighted by a four-goal performance from Arnau Ortiz, according to reports from L'Équipe and BeFoot.",
+    "Meanwhile, FC Barcelona has also progressed in the tournament following a 3-0 win over Real Zaragoza. The victory, which included two goals from Gabriel Jesus, was confirmed by multiple sources including OneFootball and beninwebtv.com."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Eurosport - Coupe du Roi I L'Atlético Madrid et la Real Sociedad passent en 8es, Osasuna éliminé",
+      "url": "https://www.eurosport.fr/football/copa-del-rey/2026-2027/coupe-du-roi-i-latletico-madrid-et-la-real-sociedad-passent-en-8es-osasuna-elimine_sto23365381/story.shtml"
+    },
+    {
+      "title": "L'Équipe - Arosa 0-5 Atlético de Madrid, Coupe du Roi : match terminé",
+      "url": "https://www.lequipe.fr/Football/match-direct/coupe-du-roi/2026-2027/arosa-atletico-de-madrid-live/706183"
+    },
+    {
+      "title": "OneFootball - Le Barça surclasse le Real Saragosse (3-0) pour réussir ses débuts en Coupe du Roi - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVdkWGg3SzJ5bE1UQzFDSTBiSVQtajV4bjAyb1JObS1zbXRrSnUwUk5SczhnQ1dNWlUzeEZvS3dNZGlKb3VkV3c4WHJhZEQwNlFkZlYwYVJDRHJKY201OGkyRklJdTlfY0t6VEVGVmRoYTZVQlV5T19vR3ZxYTQ4SThIUU01MU5rMHo0YzJqY250Ym01cDVTQ1EzRFpiYklxOUZ2dzdQRGo0TDU1NHQtOXFEcEFiZmtnZjdZNDRzQQ?oc=5"
+    },
+    {
+      "title": "BeFoot - Atlético de Madrid : quadruplé d'Arnau Ortiz face à Arosa - BeFoot",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR2lHazhUTU1iTmtFR1JzMHRHNXhzOHBFeVZjVXhadE1hc1ZldzFBeG9TSW9xcWZlUmZ5Q3dHcGZxNkRlck45Tmk3ZmNaSC1BYnZmV041ZzdXUGxxUk5kcXJPVUZxUWFEVVhCMXQ5Tlg1QUltN2RjRXFoZHpSVFJ1N2NJTnlnZw?oc=5"
+    },
+    {
+      "title": "beninwebtv.com - Copa del Rey: Barcelona knock out Zaragoza as Gabriel Jesus scores twice - beninwebtv.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb0VLNlBDNkxSNzZudVhqYkU5ZTF3RExtSDJxN2dHSVVUcFVYZ3ZrbWx4RHhCc2hhRDExaTJkcXVBUGViS1ZjcUJjMmRYTzVxVWxaVzBXdFdHZWJtRWRoTnlkVm1LTjRGQVNhY0hHUXRoMWt2eHdBV3R6ak9yYWktbDBpVUJMWldIVVFuVmhLemZyQ3BSZkpfcTRrTQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "coupe du roi",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPQ_7yu17r00fEWatXyW3m9XIZMvuB5DBFuqnFK_0ilVYq3999sw42GAWbC9k",
+    "source": "Eurosport",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Coupe du Roi I L'Atlético Madrid et la Real Sociedad passent en 8es, Osasuna éliminé",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPQ_7yu17r00fEWatXyW3m9XIZMvuB5DBFuqnFK_0ilVYq3999sw42GAWbC9k"
+      },
+      {
+        "title": "Arosa 0-5 Atlético de Madrid, Coupe du Roi : match terminé",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1Wc9bCqsJ_NK4dGjWY7aRdxe4q0q2GunkWjVjlHKZPuYGiYQrFXHw_UYhGjw"
+      },
+      {
+        "title": "Coupe du Roi : l’Atlético déroule, Osasuna prend la porte",
+        "source": "Sport.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPb3uNzdw7DyeaFjIcslPHMLN9kvNcSpelDoVQHmb9NBWYKWPJwpessPphTjA"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "4c0be950c6a8fe9e",
+  "created_at": "2026-12-17T04:26:24.503117+05:30",
+  "image_retry_after": 1797483973,
+  "image_retry_version": 22
+}

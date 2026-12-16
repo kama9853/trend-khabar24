@@ -1,0 +1,70 @@
+{
+  "title": "船橋の天気予報に関する情報について",
+  "description": "船橋市の天気予報に関する情報をお探しの方へ。提供されたニュースソースに基づき、現在の状況を整理しました。",
+  "category": "地域ニュース",
+  "image_query": "Funabashi city, weather forecast, Japan landscape",
+  "keywords": [
+    "船橋 天気",
+    "船橋市 天気予報",
+    "千葉県 天気"
+  ],
+  "paragraphs": [
+    "船橋市の天気予報に関する情報について調査しましたが、提供されたニュースソース内には、船橋市の具体的な天気予報や気温に関する直接的な記述は含まれていませんでした。",
+    "なお、提供された情報には千葉県の雨雲レーダーに関するtenki.jpのリンクや、市立船橋高校のサッカー部に関するニュースが含まれていますが、これらは船橋市の天気予報を裏付けるものではありません。"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【西尾市】12/16 最低7℃、冷えるタイミングがありそうで、朝はくもり・昼間は晴れの予想【朝版】",
+      "url": "https://news.yahoo.co.jp/articles/3592cdf4c1e98ab64560aaff0c2af39f63f34130"
+    },
+    {
+      "title": "tenki.jp - 千葉県の雨雲レーダー(実況) / リアルタイムの雨雲 - tenki.jp",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UYzl4RVZjSUlJaTd3S3R3QnppUDdkeG5DeFQ3Wmtuc3lGWEhnZHBlNEpIYXNNNnU2ZmdZZjdPUlVPQQ?oc=5"
+    },
+    {
+      "title": "Dosya Haber - 市立船橋がプレミア昇格、毛利貴大主将「このチームで良かった」 - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxYkJqb0ZuYXFFR0R3cWItMlNSc2hiRzZhbXlhOWlKVnJJSTEwSDdieWNxT0xoUlkzTzQ1a2M3MmsyRmMxMFdyS0J0RHBvYXpjRzZSUjZObTF2dTZpaDBRVktiMlM?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "船橋 天気",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ27QHm_q2iAv6cM9TLkTFqzWxGXE94HEGmzY-F-I11odiwJbzNh8KkcpXWl4",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【西尾市】12/16 最低7℃、冷えるタイミングがありそうで、朝はくもり・昼間は晴れの予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ27QHm_q2iAv6cM9TLkTFqzWxGXE94HEGmzY-F-I11odiwJbzNh8KkcpXWl4"
+      },
+      {
+        "title": "【岡崎市】12/16 最低気温5℃、冷え込みに注意、昼間は晴れる予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNijfY2tUaEX0RqkRhRyd8JMmzCYRja-LJrTQ2oEDByNamBTcsh1dx5TDhPw0"
+      },
+      {
+        "title": "【藤沢市】12/16 最低7℃、ひんやりする一日、くもり空が続く予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuktPzNkupdY5UQRRI00Sf5f2AQb9rgMLVMJUcCzcuOAvy4Nu4WO-O0OlAIIU"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "5528dd6dc07b409e",
+  "created_at": "2026-12-17T04:29:41.047208+05:30"
+}

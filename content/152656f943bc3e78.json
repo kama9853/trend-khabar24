@@ -1,0 +1,73 @@
+{
+  "title": "رايو ماخاداهوندا يقصي أوساسونا من كأس ملك إسبانيا",
+  "description": "تأهل فريق رايو ماخاداهوندا إلى الدور التالي من كأس ملك إسبانيا بعد فوزه على أوساسونا بنتيجة 2-1 في مباراة مثيرة.",
+  "category": "الرياضة",
+  "image_query": "Rayo Majadahonda vs Osasuna Copa del Rey match",
+  "keywords": [
+    "رايو ماخاداهوندا ضد أوساسونا",
+    "كأس ملك إسبانيا",
+    "نتائج مباريات كأس الملك",
+    "أوساسونا"
+  ],
+  "paragraphs": [
+    "نجح فريق رايو ماخاداهوندا في تحقيق مفاجأة ضمن منافسات كأس ملك إسبانيا، حيث تمكن من إقصاء نادي أوساسونا بعد التغلب عليه بنتيجة 2-1.",
+    "أشارت تقارير إعلامية إلى أن المباراة شهدت خروج أوساسونا من البطولة، في حين كان يسعى رايو ماخاداهوندا لتجاوز دور الـ32 للمرة الأولى في تاريخه."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ABC - Osasuna, nueva víctima de Primera en la Copa",
+      "url": "https://www.abc.es/deportes/futbol/real-inicia-exito-defensa-titulo-20261216205858-nt.html"
+    },
+    {
+      "title": "Diario de Navarra - Batacazo en la Copa",
+      "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/rayo-majadahonda-osasuna-directo-copa-no-admite-errores-846107-32.html"
+    },
+    {
+      "title": "懂球帝 - نتيجة مباراة رايو ماخاداهوندا ضد أوساسونا (2-1) – الأهداف والإحصائيات والمباراة القادمة | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLVA1Q2R1S3ZKODctaWQzaktDckp3OGRzUjMzRHdpX1U0NnRQV0dqd0l6NDdnR25mOU1TX1I0em1hb05zb0NzM1N2T0dHOHNFUS1KMU9tdVVtNFdTTy0xY3NrdWRuYTFrS1c3OWdCbkdqTzFOTFUxcHV3SXNxczkyNTN3eTR5djA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rayo majadahonda vs osasuna",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 16 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2uiR_LPpdA8Y9LcgJfmODy_6vr7NKcQDW_hG649QeXXjH5KPe0O-8jfwBfOc",
+    "source": "ABC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Osasuna, nueva víctima de Primera en la Copa",
+        "source": "ABC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2uiR_LPpdA8Y9LcgJfmODy_6vr7NKcQDW_hG649QeXXjH5KPe0O-8jfwBfOc"
+      },
+      {
+        "title": "El Rayo Majadahonda busca superar por primera vez los dieciseisavos",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBcXYHkTBlNFYwsOFjR2xfN14gstXcxXJnkKx2DDoJVt1eLTs8oWlZlHarKFo"
+      },
+      {
+        "title": "Batacazo en la Copa",
+        "source": "Diario de Navarra",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLcTP0j1x8799a6urcCCrCPtfiTb0D1rTaqJ-8DfENbN_JyX5Zjizx9suOsvM"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "152656f943bc3e78",
+  "created_at": "2026-12-17T04:23:10.984622+05:30",
+  "image_retry_after": 1797484159,
+  "image_retry_version": 22
+}
