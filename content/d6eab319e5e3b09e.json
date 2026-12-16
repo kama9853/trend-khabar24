@@ -1,0 +1,94 @@
+{
+  "title": "ニューヨーク市場の動向：株価下落と経済指標の発表",
+  "description": "ニューヨーク市場における株価の続落や、インフレ圧力に伴う追加利上げ観測、およびニューヨーク連銀による経済指標の発表についてまとめました。",
+  "category": "経済",
+  "image_query": "New York Stock Exchange, Wall Street, financial chart",
+  "keywords": [
+    "ニューヨーク市場",
+    "NYダウ",
+    "米国株",
+    "インフレ圧力",
+    "ニューヨーク連銀"
+  ],
+  "paragraphs": [
+    "ニューヨーク市場では、根強いインフレ圧力や追加利上げ観測を背景に、主要株価指数が下落する展開が続いています。NHKや日本経済新聞などの報道によると、ダウ平均株価は大幅な下落を記録し、今年の上昇分を失う場面も見られました。",
+    "また、経済指標の面では、12月のニューヨーク連銀サービス業活動指数がマイナス8.3となったことが報じられています。市場では、インフレ目標への回帰に向けた追加利上げの必要性が示唆されるなど、金融政策の先行きに対する警戒感が重荷となっています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "マネクリ - （朝）米国市場は3指数揃って下落　PPI発表を受け根強いインフレ圧力から追加利上げ観測くすぶり売り優勢の展開",
+      "url": "https://media.monex.co.jp/articles/-/30715"
+    },
+    {
+      "title": "日本経済新聞 - 米国株、ダウ一進一退で始まる 半導体株高が支え 米利上げ観測は重荷",
+      "url": "https://www.nikkei.com/article/DGXZQOFL16BYL0W6A211C2000000/"
+    },
+    {
+      "title": "NHKニュース - ダウ平均株価 786ドル下落 ことしの上昇分を失う",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92198"
+    },
+    {
+      "title": "47NEWS - 【速報】NY株、続落して始まる - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12RVF5WWxwMkROZW1sVVlZUzFHNm9kS08yblV2Qk1JQ2NOVFB2M1o5MGZ4ZDdMNzFYVDAyNUxscGVab0Z5S2JmYmhlaw?oc=5"
+    },
+    {
+      "title": "ザイFX！ - 【速報】米・12月ニューヨーク連銀サービス業活動指数は－8.3｜FX・為替ニュース - ザイFX！",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13MEtKQjJnZUh4YlJOUnFlMGpPamdtcXlIZDVDTnhHczM5TExuS1AxVXBJa2p2QW1nc19yRVpuRExSdDhqLW5waEJURFppdXdIT1E?oc=5"
+    },
+    {
+      "title": "沖縄タイムス社 - ＮＹ株、続落して始まる - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14dF8wMVJWVWszOFFyVjlWZ2tZMVEwM2hsc2pEQnBNc1R5ZTVpUXM5SllLbUJCVG5YTk55Uk1xbWZqeGtDVm1nV3RQbjJaRlNHbWdWaW9ZZ3kwWlVHSkE?oc=5"
+    },
+    {
+      "title": "Reuters - 米追加利上げ必要となる公算、インフレ目標回帰へ＝ＮＹ連銀総裁 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3ZPQ0Z5dk13bWp2bFFzMHowdzRkRUN6UXB0aG1pdlMtSkktWVh5WGdYM2s3Z0pyZ0RCQ1AxMHFfZ2YxU0dzNF9GU3dTTVp5WHJ3al9zV1JwWExaU2JZcGM3RUxyWEJjVDZYbDFfNUJ6QzVCNXVGOVl3UWp3bklkRTRsZm45Zm9ad3lGd2ZQcjY5Qmh2NXhlOHlVOA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ニューヨーク",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 16 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBTB3cyhBQzMR2pLgZNcvyScr19GaxPhrheZ9C7t_h-CxeEf5Km_852IKuppM",
+    "source": "マネクリ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "（朝）米国市場は3指数揃って下落　PPI発表を受け根強いインフレ圧力から追加利上げ観測くすぶり売り優勢の展開",
+        "source": "マネクリ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBTB3cyhBQzMR2pLgZNcvyScr19GaxPhrheZ9C7t_h-CxeEf5Km_852IKuppM"
+      },
+      {
+        "title": "米国株、ダウ一進一退で始まる 半導体株高が支え 米利上げ観測は重荷",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR05mPPLP4As7i4_m8O1RJCZ9ZLG_4s0mvYU8WGEqYiguZwyYppj_yO02fO_1A"
+      },
+      {
+        "title": "ダウ平均株価 786ドル下落 ことしの上昇分を失う",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9s2zmmJB2jkfYlHjUt3xTPHamhbzb6YW3THBJsJ6xqgBa1Q7IhxWciVPkRR4"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "d6eab319e5e3b09e",
+  "created_at": "2026-12-16T20:58:06.738782+05:30",
+  "image_retry_after": 1797457716,
+  "image_retry_version": 22
+}

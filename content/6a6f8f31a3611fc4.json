@@ -1,0 +1,76 @@
+{
+  "title": "Wolf auf der Hornisgrinde nach Hunde-Angriff zum Abschuss freigegeben",
+  "description": "Nach einem Angriff auf einen Hund im Schwarzwald soll der als Problemwolf bekannte Wolf auf der Hornisgrinde abgeschossen werden.",
+  "category": "Nachrichten",
+  "image_query": "wolf in the black forest, Hornisgrinde landscape, wildlife management",
+  "keywords": [
+    "Hornisgrinde Wolf",
+    "Wolf Schwarzwald Abschuss",
+    "Wolf Angriff Hund",
+    "Problemwolf Baden-Württemberg"
+  ],
+  "paragraphs": [
+    "Nach einem Angriff auf den Hund eines Spaziergängers soll der Wolf, der im Gebiet der Hornisgrinde im Schwarzwald heimisch ist, abgeschossen werden. Wie verschiedene Medien, darunter der SWR und die Tagesschau, berichten, wurde diese Entscheidung infolge des Vorfalls getroffen.",
+    "Der Wolf, der in Berichten teilweise als GW2672m identifiziert wird, steht nun unter behördlicher Beobachtung für eine Entnahme. Die Maßnahme folgt auf den Angriff auf das Haustier, der die Debatte um den Umgang mit Wölfen in der Region Baden-Württemberg erneut verschärft hat."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "SWR - Angriff auf Hund eines Spaziergängers: Hornisgrinde-Wolf soll abgeschossen werden",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/hornisgrinde-wolf-soll-abgeschossen-werden-100.html"
+    },
+    {
+      "title": "tagesschau.de - Baden-Württemberg: Angriff auf Hund eines Spaziergängers: Hornisgrinde-Wolf soll abgeschossen werden",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-angriff-auf-hund-eines-spaziergaengers-hornisgrinde-wolf-soll-abgeschossen-werden-100.html"
+    },
+    {
+      "title": "FOCUS online - Wolf auf Hornisgrinde im Schwarzwald soll erschossen werden",
+      "url": "https://www.focus.de/panorama/wolf-auf-hornisgrinde-im-schwarzwald-soll-erschossen-werden_42b681c5-8842-417b-a129-ed9c5cc3ded5.html"
+    },
+    {
+      "title": "T-Online - Schwarzwald-Problemwolf fällt Hund an: Jetzt soll GW2672m sterben - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOXJGdE5kQThkVm8tTUd3VVFnVVlCUHN1Wnl4QXNacS1JcWNSV0VFUjJBQTV6emp3eFlmYmZndGQtYVk1bDJPYTdzMjlvMmw2T2JOTGFfQURZa09sN3dRbWFHQ2pnbi1PdVRxM2VsbmVDckxJUnVqM0FsOWF6Tk16SkxxUFBDbE5JV0JybXZYdzdYTDhveUIzU0tkNDg1N2szTEJxLTdmWk4zZWVFWVNXbjk4c09pdVpCYzB6d195OUNOUTBKME1CSXFaYWxZWWdZU0g4?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hornisgrinde",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 16 Dec 2026 06:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxNKjZWt--KbpWWGxkZ6-9R8AOh9QyH5kfPpgXIOd48psNmAuJZH01DrgKW7Q",
+    "source": "SWR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Angriff auf Hund eines Spaziergängers: Hornisgrinde-Wolf soll abgeschossen werden",
+        "source": "SWR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxNKjZWt--KbpWWGxkZ6-9R8AOh9QyH5kfPpgXIOd48psNmAuJZH01DrgKW7Q"
+      },
+      {
+        "title": "Baden-Württemberg: Angriff auf Hund eines Spaziergängers: Hornisgrinde-Wolf soll abgeschossen werden",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7Mtkttnwx4LVK3CjGpdBBlhSEj1Gx0QOBgXMeToyPpkCfQ1fBpZnLbK-xR3k"
+      },
+      {
+        "title": "Wolf auf Hornisgrinde im Schwarzwald soll erschossen werden",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcUHQBfmNABono-ZuTIuXNqnkOo1NDPmgElmyGyXnnTaRcS3-PJxdyRIJbgAM"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "6a6f8f31a3611fc4",
+  "created_at": "2026-12-16T20:59:17.252138+05:30"
+}
