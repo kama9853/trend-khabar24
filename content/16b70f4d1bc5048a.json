@@ -1,0 +1,72 @@
+{
+  "title": "RED Cinemas anuncia reabertura em Greensboro após fechamento",
+  "description": "O cinema RED Cinemas, localizado em Greensboro, planeja retomar suas atividades menos de um ano após encerrar suas operações.",
+  "category": "Entretenimento",
+  "image_query": "movie theater exterior cinema building",
+  "keywords": [
+    "RED Cinemas Greensboro",
+    "reabertura cinema Greensboro",
+    "notícias cinema"
+  ],
+  "paragraphs": [
+    "O RED Cinemas, localizado em Greensboro, anunciou planos para reabrir suas portas menos de um ano após o encerramento de suas atividades, conforme reportado por veículos locais como a WFMY News 2 e a WUNC News.",
+    "A notícia da possível retomada das operações também foi destacada pelo Greensboro News and Record, que informou que o estabelecimento tem sinalizado um retorno ao público através de comunicados sobre a reabertura em breve."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "wfmynews2.com - RED Cinemas announces plans to reopen in Greensboro less than a year after closing",
+      "url": "https://www.wfmynews2.com/article/entertainment/movies/red-cinemas-announces-plans-to-reopen-greensboro-less-than-a-year-after-closing/83-bbc77aa9-f381-4d7f-b27d-313b88f31534"
+    },
+    {
+      "title": "WUNC News - RED Cinemas to reopen in Greensboro",
+      "url": "https://www.wunc.org/2026-12-15/red-cinemas-to-reopen-in-greensboro"
+    },
+    {
+      "title": "Greensboro News and Record - 'Reopening Soon': Shuttered Greensboro movie theater teases comeback",
+      "url": "https://greensboro.com/news/local/business/article_47745d0a-dc21-4458-8998-6bc96d6fef60.html"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cinema",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 15 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNE5d59sRNLzQAn4RgmsKxad9aRjr5WGWHeuKTFr5joHaz3PjyLn-14cmfyns",
+    "source": "wfmynews2.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "RED Cinemas announces plans to reopen in Greensboro less than a year after closing",
+        "source": "wfmynews2.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNE5d59sRNLzQAn4RgmsKxad9aRjr5WGWHeuKTFr5joHaz3PjyLn-14cmfyns"
+      },
+      {
+        "title": "RED Cinemas to reopen in Greensboro",
+        "source": "WUNC News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtNt1rS9akIfn6x_o-maPXAy6GhBOYkzujApa2E_-MFTD2A_Oq4tU-eYT84ug"
+      },
+      {
+        "title": "'Reopening Soon': Shuttered Greensboro movie theater teases comeback",
+        "source": "Greensboro News and Record",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlE6BKkeS0Qh6Ks-e2smP5opwyfoJmhfexEgr7f79pTG15dmBRqX351yL7ra4"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "16b70f4d1bc5048a",
+  "created_at": "2026-12-16T09:41:43.431409+05:30",
+  "image_retry_after": 1797417785,
+  "image_retry_version": 22
+}

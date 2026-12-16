@@ -1,0 +1,74 @@
+{
+  "title": "国税庁、所得税の追徴税額が過去最高の1,539億円に",
+  "description": "国税庁の発表により、所得税の追徴税額が過去最高の1,539億円に達したことが明らかになりました。暗号資産取引に関する調査や各地での申告漏れ事案が相次いでいます。",
+  "category": "経済",
+  "image_query": "National Tax Agency Japan office building",
+  "keywords": [
+    "所得税",
+    "国税庁",
+    "追徴税額",
+    "申告漏れ",
+    "確定申告"
+  ],
+  "paragraphs": [
+    "国税庁の発表によると、所得税の追徴税額が1,539億円に達し、過去最高を更新したことが分かりました。税理士法人山田&パートナーズや山口新聞などの報道により、税務調査による追徴額の増加が浮き彫りとなっています。",
+    "また、暗号資産取引に関する調査においても、申告漏れが156億円、追徴総額が44億円に上ることがCoinPostやIoliteによって報じられました。各地の国税局による調査でも申告漏れ事案が報告されており、適正な申告の重要性が改めて強調されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "税理士法人山田&パートナーズ - 国税庁発表 所得税の追徴税額1,539億円で過去最高を更新 - 税理士法人山田&パートナーズ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RbDZkTi04THRiMUNJUU92RUZKdHpHZWpPRmhHdGx2WjZ0X19OMnpfUi1JcFhOaFFTU0xGMVZxTzQyQkRnQ2RzN05tX3NvMlhfelJORzhiTkRWNXVib19XMVJyWWktdWQtbXlvWm9GYw?oc=5"
+    },
+    {
+      "title": "Iolite（アイオライト） - 追徴総額44億円、申告漏れは156億円 国税庁の暗号資産取引調査で - Iolite（アイオライト）",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91WnpnSkFFUXlfMTYyQ3JsZWR0WDlWbjN6V0tkN210MkMxRzlRcmlaOFBRZk5sZG5wWkd5Qkg0ZWstSTdCYU1uaUMxUXRkekRG?oc=5"
+    },
+    {
+      "title": "山口新聞 電子版 - 所得税の追徴額１５３９億円で最高に/国税庁 - 山口新聞 電子版",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jdGp4bkZ0UGhvejZrMVFsaXZ6cFRlNjFicVUxWmswbHBIZm12akVncnJpSmRxLVFhb2F5VVhzV0VmVDF5N0RkMm5OSG9hOTNhRFdOcF85YVV3bko1elRVMkFtTnRCOExtUlE?oc=5"
+    },
+    {
+      "title": "CoinPost - 追徴総額44億円、申告漏れは156億円 国税庁の暗号資産取引調査で - CoinPost",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zdjdiNDZNQmhxYlVzUEo4VnFLRGw1YjVtNDZwcVRNd0JMRTRkeVhodnVHdmtCM05LRlFPa2s0WGhLc2s?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "所得税",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 15 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5mB2gA5ja8pUH-ZjTtB5DyTpyYdFGRPaB3dfk5VcQ4CdwSD2_J22V2-kLbc",
+    "source": "BT财经",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "马来西亚2027年拟下调中小企业企业所得税，最低税率降至14%",
+        "source": "BT财经",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5mB2gA5ja8pUH-ZjTtB5DyTpyYdFGRPaB3dfk5VcQ4CdwSD2_J22V2-kLbc"
+      },
+      {
+        "title": "不用开发票也能抵税了？税总新规降低企业取票门槛- 重点解读",
+        "source": "BT财经",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9AzfdTBrUqfh2HLHUzmCCMBodlC9d0_fM3xISPDFz58q9ozBqRmYDO43aH7E"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "c32c1a7c6ea4d8de",
+  "created_at": "2026-12-16T09:52:24.284041+05:30",
+  "image_retry_after": 1797417155,
+  "image_retry_version": 22
+}

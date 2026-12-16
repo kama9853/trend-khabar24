@@ -1,0 +1,68 @@
+{
+  "title": "Changements dans les services d'adhésion des cinémas MOVIX",
+  "description": "Les cinémas MOVIX annoncent une transition vers de nouveaux services d'adhésion, incluant la fin du programme SMT Members et l'introduction de mySMT.",
+  "category": "Actualités",
+  "image_query": "MOVIX cinema building Japan",
+  "keywords": [
+    "MOVIX services d'adhésion",
+    "SMT Members fin",
+    "mySMT MOVIX",
+    "actualités cinémas MOVIX"
+  ],
+  "paragraphs": [
+    "La chaîne de cinémas MOVIX procède à une restructuration de ses services aux membres. Selon le journal Kahoku Shimpo, le programme actuel « SMT Members » prendra fin le 6 janvier 2027 au sein de l'établissement de Sendai, au profit du nouveau service payant « mySMT ».",
+    "Parallèlement, le site officiel de MOVIX Yao indique que cette transition vers le nouveau système d'adhésion s'accompagne de modifications concernant les horaires d'ouverture ainsi que le calendrier de vente anticipée des billets."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "松竹マルチプレックスシアターズ - 新有料会員制度導入に伴う、営業時間・先売券の販売スケジュールの変更について｜MOVIX八尾",
+      "url": "https://www.smt-cinema.com/site/yao/news/detail/100798.html"
+    },
+    {
+      "title": "河北新報オンライン - 【太白区】MOVIX仙台の会員サービス『SMT Members』が、2027年1月6日で終了。有料会員サービスの『mySMT』を導入へ。",
+      "url": "https://kahoku.news/kiji/nor1504241157665243543.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "movix",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGt6grZJLUl6M0IxFpykdPgOQHSu4ZqQ-VLcfsQWMmNVWVUFFxJnZFDFLinn0",
+    "source": "松竹マルチプレックスシアターズ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "新有料会員制度導入に伴う、営業時間・先売券の販売スケジュールの変更について｜MOVIX八尾",
+        "source": "松竹マルチプレックスシアターズ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGt6grZJLUl6M0IxFpykdPgOQHSu4ZqQ-VLcfsQWMmNVWVUFFxJnZFDFLinn0"
+      },
+      {
+        "title": "【太白区】MOVIX仙台の会員サービス『SMT Members』が、2027年1月6日で終了。有料会員サービスの『mySMT』を導入へ。",
+        "source": "河北新報オンライン",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1vrR04Ejlji_JDO5EB0pBQd_YzzG81mywR8QT6f8zpqHkEaHi3YL_nUwRU9E"
+      },
+      {
+        "title": "新有料会員制度導入に伴う、営業時間・先売券の販売スケジュールの変更について｜MOVIX日吉津",
+        "source": "松竹マルチプレックスシアターズ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkAjlJUjGNkb4gf2Zk-ZR0cgYV2TFvsnOyM7F439vLX1NVByyspzWVTsFfRtA"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "abf30b6b9401bb66",
+  "created_at": "2026-12-16T09:55:54.902292+05:30",
+  "image_retry_after": 1797417090,
+  "image_retry_version": 22
+}

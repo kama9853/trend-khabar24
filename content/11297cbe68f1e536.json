@@ -1,0 +1,68 @@
+{
+  "title": "Toronto Maple Leafs Fall 3-2 to Minnesota Wild",
+  "description": "The Toronto Maple Leafs were defeated 3-2 by the Minnesota Wild in their most recent NHL matchup on December 16, 2026.",
+  "category": "Sports",
+  "image_query": "Toronto Maple Leafs vs Minnesota Wild NHL game",
+  "keywords": [
+    "leafs score tonight",
+    "Maple Leafs vs Wild result",
+    "Toronto Maple Leafs game recap",
+    "NHL scores December 16 2026"
+  ],
+  "paragraphs": [
+    "The Toronto Maple Leafs concluded their recent game against the Minnesota Wild with a 3-2 loss, according to game reports from December 16, 2026.",
+    "This result follows a previous victory for the Maple Leafs, where John Tavares scored the overtime game-winner to secure a 4-3 win against the Vegas Golden Knights."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CTV News - John Tavares scores in overtime, Maple Leafs top Golden Knights 4-3",
+      "url": "https://www.ctvnews.ca/toronto/sports/article/john-tavares-scores-in-overtime-maple-leafs-top-golden-knights-4-3/"
+    },
+    {
+      "title": "ESPN - Wild 3-2 Maple Leafs (16 Dec, 2026) Game Recap - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYWx6V3pzZ2NBNW5LRDhodUIycjZxSWRMY3pfR1kwQWZiYTFKVG5wbGtSN0ZWX1lXT3RzQmt1WjFiaXFsc2lGcDdkS19ORHhVdjhqLUVUcDVLclBsT2pz?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "leafs score tonight",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 15 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeirkFr7uuKmWt6NII-J2ZfDcEfHR5BOVOwk_07hFUaEsw9ioONzcmsySJRjc",
+    "source": "Yahoo Sports",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Golden Knights Get Clear Warning After Maple Leafs Game",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeirkFr7uuKmWt6NII-J2ZfDcEfHR5BOVOwk_07hFUaEsw9ioONzcmsySJRjc"
+      },
+      {
+        "title": "Tavares deflects in game winner in OT",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSszXhlGGO_Tp9eZF0Iat6j2i3gpcgecVMzHXOeepMQzp33c9hkZK-xoCpeYjI"
+      },
+      {
+        "title": "John Tavares scores in overtime, Maple Leafs top Golden Knights 4-3",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStuclII06ruBd2Xuvx2JgVjfy93rXcLJIrGFs6Md2hDbEjmspsvyCDOgdP1qQ"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "11297cbe68f1e536",
+  "created_at": "2026-12-16T09:51:13.809011+05:30",
+  "image_retry_after": 1797417170,
+  "image_retry_version": 22
+}

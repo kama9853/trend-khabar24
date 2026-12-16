@@ -1,0 +1,88 @@
+{
+  "title": "OpenAI lance Skydive : vers un contrôle de l'ordinateur par la voix",
+  "description": "OpenAI dévoile Skydive, un nouvel outil permettant à ChatGPT de piloter votre ordinateur par commande vocale, visant à réduire l'usage du clavier et de la souris.",
+  "category": "Technologie",
+  "image_query": "OpenAI logo technology computer interface",
+  "keywords": [
+    "OpenAI Skydive",
+    "ChatGPT contrôle ordinateur",
+    "Skydive OpenAI",
+    "IA commande vocale"
+  ],
+  "paragraphs": [
+    "OpenAI a officiellement présenté Skydive, une nouvelle fonctionnalité conçue pour permettre aux utilisateurs de piloter leur ordinateur par la voix. Selon les informations rapportées par Reuters et BFM, cet outil vise à transformer l'interaction homme-machine en permettant à ChatGPT d'exécuter des tâches directement sur le système, avec l'ambition affichée de limiter le recours au clavier et à la souris.",
+    "Si l'outil promet une exécution rapide des commandes, plusieurs sources soulignent des contraintes techniques et financières. BFM précise que Skydive nécessite une puissance de calcul importante et qu'il est, pour le moment, réservé aux abonnements les plus onéreux. Parallèlement, L'Usine Digitale note que cette avancée s'inscrit dans une stratégie plus large d'OpenAI, qui a également introduit le modèle GPT-6.3 Astra, capable d'une autonomie de travail prolongée."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Reuters - Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+      "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+    },
+    {
+      "title": "Frandroid - OpenAI veut enterrer votre clavier et votre souris avec ChatGPT Skydive - Frandroid",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeFhUUVdaLVlRQUlOQkRLR3BtRW5mU1hqZkJMdUxORjNHeWlKbXNuWkVGR1RoN18wZ3huV3d5WFJGTXR5LXVEWllmN0cwdHVoa0RFUTVReEVRLVRzVTFiQktvMFZaU1BES1NEbWZuczFENWtvR1lqWm93aGl5c3NvaEd6Zkpvdy1fMldyYlo2OFNNbmZ5WTQtTk5wUnZjRDlZR19yMXZRcUR6ZEJPOVRSc3dPc0RheXMxblZJU3hDMGIzc0F0UmV4S2paY3p4NG5SdlJ3VXBEWDNwdEpMZzU3cTNoZjN2SmZiSnRrUFRqT2FOYTlaemY0YjJ6ME11NG1Yd2dNcXF5U1Nmb1AtS0cw?oc=5"
+    },
+    {
+      "title": "BFM - OpenAI lance Skydive, un outil pour \"utiliser votre ordinateur à la vitesse de la pensée\", un vieux fantasme, vanté par Bill Gates en 1999: très gourmand en puissance, il est réservé aux forfaits les plus coûteux - BFM",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPNlpqRUQ1WkRiWVd2UmJ0b3picTNPR3RwR0RIeUNqbUFTaTNmaXhQM3BXNHFoXzRPaFptVGVuR3ZpWTlVWGhzNWdqX1Y3eVJpSVhRM2E2c1ZHQUtTTVZfa3NtY21pT3ZFemFHSkNqVkp1VHZROWhfbWpYZlhBTFBtMXpzYUpFaVpEQU1ENHoyMWgyel9JNFRRRk85Ujh6Vm5GeHZKQkprYzBvcE9WVkZhengtdHlMM0cwaDBpQjRnX01lTUM3MlBqZlF0MXdIcXN5ZFU0d2JBeEVZR2x6OHFyM2hPeFNIbFY5OGNtQ0NoTTZSVzFVT1FzM1hXeTVJcFlzUU9BV2RBd28xX3NtTm1saXBmTTJUNVVCdWlROVE4SWdFaDQ4aXM0azNFU0I2c0pGcTVZNGg2OXBtOXp3X0tEekRqYlA2RGN6MmU5M01CTUM1T0NtTTNwdzhZbXYxamFsTmpfaWFkUUJESnNuOUk1RXhPbkc4X1pUS2xqMHRoaW1BSDl4NXYwX1BEV1dQRnNKbFE?oc=5"
+    },
+    {
+      "title": "Le Monde Informatique - Avec Skydive, OpenAI accélère le contrôle vocal des ordinateurs - Le Monde Informatique",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9abFRyODd3WWVBM0dMSjVnUXhtMW85cUJVc3FYTU1KYmR2SWhhMWJCQTNGSXB5eWtCUWV5VnVYeW41NEJpSEZxMEJYQU5SYjBhdzhEOFdObmQ5akQ2SnBXSS1lbzJPWFdQSGZjT25vXzk1OEVsVjhUNVhBZnQ0VTc1WlZvdDdwRi1jZG1XTG1WZlo5dy0yQTA1ZWotbnVvYl8wSmx2RUlFcGsy?oc=5"
+    },
+    {
+      "title": "Boursorama - EXPLICATION-Qu'est-ce que \"Skydive\" d'OpenAI, et comment permet-il à ChatGPT d'utiliser votre ordinateur ? - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnJHQzFLcjdsYk81eWlId05OQm8zRk1CX0M4TFVDSWk2ZDloLWdIcmxlZFdNZ1hfZGg0VEJCM3VwbVFIam9LWDJidnJkRWV3NWQ1bGdob2t4YUY0cDMwS2xLeDNtYkNsNm1meHd1VWxZZmpmdkxIN0xWN0JRQ1NZOXhhcWtyTEZwUEd6SmpEd0tyekIxY05TQ0oyejg5V0xDc2Z6RmJJVXRVbzlWR081NXY1cmZZeFBHYzFlczFVUU1IbTdMdHFOVS1NanRwUXZ0WHJpbVJmV3ZMNFBBUGdCYVZLOGt2amJ4dzRSc29vS2VzTUdwMWZ0RlpDR0xPeGV2MGQyakNIemZYNDjSAZACQVVfeXFMTXpHX1UwaXJCbmRnX1FyN0Z3ZTdqS1VSaVYzOHFqRE1aZTR1RnpLZ3BiSXI3cjF2eGh0NjhxVFNlV2k0Q3dQYWl2VG9DTU5OWTE3MkFsOHcxTU1YU2JSWFAwRXhCQTR6Q0FqUXNiQXZmRWtaZkdXTFprVXlTQnJ3R1NfUmZOejU5MXBQeS1Yb2RGbWRLODd3RlFEcV8xWmIyVXhsZFlDQUZpTWJIT3gzMXJUYVNjQ2lrdlRJUzBnaGhSVVoyRHFXY3RBZlY0bWVQeEZCcTBOUFFpeUwtUV80Rzc4aEtHWEljbFJud2VieEF0d2tPR3NXS3dsanowNDFyZFhfZDY4NHZ6b1QtWHN5dUM?oc=5"
+    },
+    {
+      "title": "Les Echos - OpenAI dévoile Skydive pour tuer l'idée du clavier et de la souris devant un ordinateur - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmY1QTFmRWpiTEhBekJBTTg5Y1hsTG1XNUQyNlVfVm1iNlFIcS1IcWxVcV9CNklVaHhra2ZfSlRzSFF0U3BFNTdKcVlwMWx5V2pheVYtNlhkSmt3UWZDUUctdW1XWEZ2SWNwdFRYTDNnclRJTnpLcFZnbEMtaVpGZHdKd2RqcUFFYS0wZnZ5OElrOTh1cDFHWHFHaGhsZkpSMU9zZ1lDWHJYV0o0R1JJYWJWMG9QaTQ5T25FT2xjaDV2aE9TSGlfMVNNNkFFRklwWDVkeERyamQ4V19saTJ2c2JLeDVOOTJUUUVFcQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "openai",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 15 Dec 2026 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQs9RkGmmHisc6WwmTapQJiIsh0kMTPJNvqkJnX9sFBcTYv8bG_xUDHZl0rY",
+    "source": "OpenAI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Meet Skydive",
+        "source": "OpenAI",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQs9RkGmmHisc6WwmTapQJiIsh0kMTPJNvqkJnX9sFBcTYv8bG_xUDHZl0rY"
+      },
+      {
+        "title": "Explainer: What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpq8ZVwsMshDSFvCnDh5VDOGMvw1y6gRtnSN7Yc6IN6WKgLCOSRzwLNnbQCUM"
+      },
+      {
+        "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPuv3j6Ol4b0vDKBv-dGvYc5bn84WjOuRALlnAGG3jIAAbZGsE_AM6dNErAAk"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "050fb0b047b7a90a",
+  "created_at": "2026-12-16T09:51:45.051761+05:30",
+  "image_retry_after": 1797417162,
+  "image_retry_version": 22
+}

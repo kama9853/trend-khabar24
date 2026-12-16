@@ -73,6 +73,23 @@
   "date": "2026-12-15",
   "slug": "9a76e6cf63962d3b",
   "created_at": "2026-12-15T14:49:36.681124+05:30",
-  "image_retry_after": 1797348603,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://live.staticflickr.com/3658/3477182855_e694f1e0be_b.jpg",
+    "source": "https://www.flickr.com/photos/44124401641@N01/3477182855",
+    "author": "istolethetv",
+    "license": "BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "title": "dionne warwick- toothy",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/9a76e6cf63962d3b-b584c405efb3.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Dionne Warwick Announces Retirement From Performing After 66-Year Career",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

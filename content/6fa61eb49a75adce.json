@@ -1,0 +1,74 @@
+{
+  "title": "マレーシアで中国支援の東海岸鉄道（ECRL）が開業",
+  "description": "中国の「一帯一路」構想の旗艦案件とされるマレーシアの東海岸鉄道（ECRL）が一部開業しました。マラッカ海峡の輸送リスク軽減が期待されています。",
+  "category": "国際ニュース",
+  "image_query": "Malaysia East Coast Rail Link ECRL train",
+  "keywords": [
+    "マレーシア",
+    "東海岸鉄道",
+    "ECRL",
+    "一帯一路",
+    "中国"
+  ],
+  "paragraphs": [
+    "マレーシアにおいて、中国の支援を受けて建設が進められてきた東海岸鉄道（ECRL）が12月12日に一部開業しました。このプロジェクトは中国の巨大経済圏構想「一帯一路」の旗艦案件と位置付けられており、クアラルンプール近郊から東海岸を結ぶ全長523kmの路線です。",
+    "日経ビジネス電子版やロイターなどの報道によると、本鉄道はマラッカ海峡を経由する輸送ルートのリスクを資本の力で軽減する狙いがあるとされています。再交渉を経て実現した今回の開業は、一帯一路における重要な節目として注目されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "日経ビジネス電子版 - 中国、マレー半島「横断」鉄道を開通 マラッカ海峡リスクを資本の力で軽減",
+      "url": "https://business.nikkei.com/atcl/gen/19/00957/121400004/"
+    },
+    {
+      "title": "Yahoo!ニュース - マレーシアの中国支援鉄道、再交渉の末に一部開業 一帯一路の節目（ロイター）",
+      "url": "https://news.yahoo.co.jp/articles/bacf8cbcebcca08b447b1bd5c70072a4ec5c0b5e"
+    },
+    {
+      "title": "旅とおでかけ 鉄道チャンネル - マレーシアの東海岸鉄道(ECRL) 12/12開業、クアラルンプール近郊から東海岸へ523kmを特急で約4時間！中国「一帯一路」の旗艦案件、日本との関係は？",
+      "url": "https://tetsudo-ch.com/13046096.html"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "マレーシア",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 15 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8YNT6v9dh5Lx_swzvtE73nYviggUe2o3KIgOQN5-8kY7GOCyHkq-cwMDqJV8",
+    "source": "日経ビジネス電子版",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "中国、マレー半島「横断」鉄道を開通 マラッカ海峡リスクを資本の力で軽減",
+        "source": "日経ビジネス電子版",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8YNT6v9dh5Lx_swzvtE73nYviggUe2o3KIgOQN5-8kY7GOCyHkq-cwMDqJV8"
+      },
+      {
+        "title": "マレーシアの中国支援鉄道、再交渉の末に一部開業 一帯一路の節目（ロイター）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk"
+      },
+      {
+        "title": "マレーシアの東海岸鉄道(ECRL) 12/12開業、クアラルンプール近郊から東海岸へ523kmを特急で約4時間！中国「一帯一路」の旗艦案件、日本との関係は？",
+        "source": "旅とおでかけ 鉄道チャンネル",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlpfVh5H6y5_noBuZeIi28CWXQcTU_SfY4qt76xwPx7iOMxZSyE99UR1WeULI"
+      }
+    ]
+  },
+  "date": "2026-12-16",
+  "slug": "6fa61eb49a75adce",
+  "created_at": "2026-12-16T09:46:21.369183+05:30",
+  "image_retry_after": 1797417317,
+  "image_retry_version": 22
+}

@@ -83,6 +83,23 @@
   "date": "2026-12-15",
   "slug": "180fc9f269dc3669",
   "created_at": "2026-12-15T14:38:07.784047+05:30",
-  "image_retry_after": 1797349389,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://live.staticflickr.com/4377/36338551506_3229bfa34a_b.jpg",
+    "source": "https://www.flickr.com/photos/107021564@N05/36338551506",
+    "author": "Geo Max",
+    "license": "BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "title": "A7-AHB Qatar Airways",
+    "description": "",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/180fc9f269dc3669-aef8cc12f1bc.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Qatar Airways Adjusts Global Route Network and US Flight Schedules",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }
