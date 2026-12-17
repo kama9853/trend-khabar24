@@ -1,0 +1,66 @@
+{
+  "title": "Festnahme nach Messerangriff in Erkrath durch Aktenzeichen XY",
+  "description": "Nach einer Ausstrahlung bei Aktenzeichen XY konnte die Polizei einen Tatverdächtigen im Fall eines Messerangriffs auf zwei Mädchen in Erkrath festnehmen.",
+  "category": "Kriminalität",
+  "image_query": "police tape, crime scene investigation, Aktenzeichen XY studio, German police",
+  "keywords": [
+    "Aktenzeichen XY",
+    "Erkrath Messerangriff",
+    "Polizei Festnahme",
+    "Kriminalfall Erkrath"
+  ],
+  "paragraphs": [
+    "Fast drei Jahre nach einem Messerangriff auf zwei Mädchen in Erkrath konnte die Polizei einen Tatverdächtigen festnehmen. Wie unter anderem die Tagesschau und RP Online berichten, führte die Ausstrahlung des Falls in der Sendung „Aktenzeichen XY… ungelöst“ zum entscheidenden Ermittlungserfolg.",
+    "Der Mann steht im Verdacht, für den Angriff verantwortlich zu sein, der sich bereits vor längerer Zeit ereignet hatte. Die Behörden bestätigten die Festnahme, nachdem Hinweise aus der Bevölkerung nach der Fernsehfahndung eingegangen waren. Der Tatverdächtige befindet sich derzeit in Untersuchungshaft."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    5
+  ],
+  "sources": [
+    {
+      "title": "RP Online - „Aktenzeichen XY“: Nach Messerangriff auf Mädchen in Erkrath – Tatverdächtiger gefasst",
+      "url": "https://rp-online.de/nrw/staedte/erkrath/aktenzeichen-xy-erkrath-tatverdaechtiger-gefasst_aid-160203761"
+    },
+    {
+      "title": "tagesschau.de - Nordrhein-Westfalen: Verdächtiger nach Messerangriff in Erkrath gefasst - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmJGbUFMbnpia0lEQ3pBYjBfVEhQb2RfQ0xuRndtMC1LTXMzM3VnTmVKN0dOaDNTcFNLRnFjbFZlQ1hRaGRxS1Zod1U0WmQ1ZFFkWHBKSW04eVBKVGJrRkQtSjZrUFJKcVhDRHh1SzlOVkp1bUN6VFU2NGx0eFE2MWo4NjFFenBTYmxEeE9IZFVUbzhXN1J4SXRoWW9OYmdPOWhhU1U4SkVTNmtEMno1WG1aZTFvMVNWR1NTVnlwaFktdWVNX0lDb2d6bktzWEJua21welZ1YkpESUNfdG5JTy1rU2ZnX2Nh?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aktenzeichen x y",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 07:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMWGMFER2rq5RJlZu_uf6BGgPvBHlZNnA3pEFVZ6KBy8N3w0XeJKNijdQLLuE",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Zwei Mädchen in Erkrath niedergestochen! Mann in U-Haft",
+        "source": "BILD",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMWGMFER2rq5RJlZu_uf6BGgPvBHlZNnA3pEFVZ6KBy8N3w0XeJKNijdQLLuE"
+      },
+      {
+        "title": "„Aktenzeichen XY“: Nach Messerangriff auf Mädchen in Erkrath – Tatverdächtiger gefasst",
+        "source": "RP Online",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCxSVyjgQ2qp5qja5ZOrVss1VrBywZDevtIpAywcdA_e6n14JI1lhoT-bcmAk"
+      },
+      {
+        "title": "Zwei 17-Jährige beraubt: Polizei nimmt Verdächtigen von versuchtem Doppelmord fest",
+        "source": "n-tv.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRzgIKFumRAxdh60obNs224-_CpR9piJj680DWRARN5rqqiBQ-ULEpxWJFF4g"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "36a0d1082d3b278a",
+  "created_at": "2026-12-17T21:20:03.289528+05:30"
+}

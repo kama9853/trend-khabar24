@@ -1,0 +1,68 @@
+{
+  "title": "Windsor Weather Forecast: Rain Expected Before Holiday Cold Snap",
+  "description": "The latest weather forecast for Windsor indicates a period of rain is expected to arrive before temperatures drop for the upcoming holiday season.",
+  "category": "Weather",
+  "image_query": "Windsor Ontario winter weather, rain clouds, cold weather forecast",
+  "keywords": [
+    "Windsor weather",
+    "Windsor Ontario forecast",
+    "weather before Christmas",
+    "Windsor rain forecast"
+  ],
+  "paragraphs": [
+    "The weather forecast for Windsor, Ontario, indicates that the region will experience rain in the coming days. According to reports, this precipitation is expected to precede a shift toward colder temperatures as the holiday season approaches.",
+    "The outlook suggests a transition from wet conditions to a colder climate, marking a change in the local weather pattern leading up to the holidays."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    9
+  ],
+  "sources": [
+    {
+      "title": "CTV News - CTV Windsor: Weather at Six, Dec. 16 - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbmFaYnJ4ZUxfMDdQa2dhM05ZSnFZVjUtbWpPQkdyNmxIenN0M2xqc1M0UDlIc3JMNkNYQW5BWWhvMmVPXy0yRlJ5LTFGMktrMDJUbWM4RnVLWVBkdS1LaWhFVmd6SXJoWHU4NFhqaXhjWFFPa3JEMGNfY3o2TDl5NWktdklIQ25kc3c?oc=5"
+    },
+    {
+      "title": "cwibc.co.id - Windsor Forecast Brings Rain Before Christmas Cold - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRcUxWbDhZS1VweDAwdlJ4ZFlua0VjSHRMcGtnaVdJeURBc09oa0hiZUZqZWtFQ2R4M0dBY1VfamZYMF9QdndvOURDYng2QVdFOWNRT3FIcU9RU0xFY1A4?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "windsor weather",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjUPRykFFyQiR0xKFCPfCb4VVBwLMdTwqiXtXEWRQNjUnKowbjozSKij21okg",
+    "source": "windsor news",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "WEATHER: Thursday December 17th, 2026",
+        "source": "windsor news",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjUPRykFFyQiR0xKFCPfCb4VVBwLMdTwqiXtXEWRQNjUnKowbjozSKij21okg"
+      },
+      {
+        "title": "AM Dec 17 Early THURSDAY Forecast Rebecca Stevenson",
+        "source": "KIRO 7 News Seattle",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB7bl9T-FZa_Wjz4Cb2a7p1UBmSJq1S3F70zp6Z_ygq3Ee54Kg8zCpS8Ind3Y"
+      },
+      {
+        "title": "High Surf Advisory issued",
+        "source": "Curry Pilot",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKtmPHfC2jGD841CKIHI4jdpXGpLsLTOJRxZhZPT67ayy-xEOBcAKLzDsZ_NM"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "19e4846a0fed363a",
+  "created_at": "2026-12-17T21:48:00.974774+05:30",
+  "image_retry_after": 1797546026,
+  "image_retry_version": 22
+}

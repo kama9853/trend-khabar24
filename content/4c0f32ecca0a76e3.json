@@ -1,0 +1,61 @@
+{
+  "title": "Previsión meteorológica: el frío marca la sensación térmica en España",
+  "description": "Las temperaturas en la península ibérica se ven afectadas por una baja sensación térmica, con valores que podrían descender hasta los -6 ºC en diversas capitales.",
+  "category": "Meteorología",
+  "image_query": "winter weather Spain cold thermometer",
+  "keywords": [
+    "sensación térmica España",
+    "tiempo en España",
+    "predicción meteorológica",
+    "frío extremo península"
+  ],
+  "paragraphs": [
+    "La meteorología en la España peninsular se enfrenta a un episodio de frío intenso, con previsiones que alertan sobre una sensación térmica que podría alcanzar los -6 ºC en varias capitales durante este domingo, según informa Meteored España.",
+    "Este descenso en la sensación térmica obliga a extremar las precauciones ante las bajas temperaturas, contrastando con las condiciones climáticas reportadas en otras regiones internacionales, donde se han registrado alertas por calor extremo."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1
+  ],
+  "sources": [
+    {
+      "title": "Meteored España - Urgen abrigos y guantes: este domingo habrá -6 ºC de sensación térmica en capitales de la España peninsular",
+      "url": "https://www.tiempo.com/noticias/prediccion/urgen-abrigos-y-guantes-este-domingo-habra-6-c-de-sensacion-termica-en-capitales-de-la-espana-peninsular.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sensación térmica",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 07:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR947nMpObQtRH-LmwuNJf-Df6y1Jf55CN_YZq-NPjjR0uiNgV5Agai4NBDAss",
+    "source": "Meteored España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Urgen abrigos y guantes: este domingo habrá -6 ºC de sensación térmica en capitales de la España peninsular",
+        "source": "Meteored España",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR947nMpObQtRH-LmwuNJf-Df6y1Jf55CN_YZq-NPjjR0uiNgV5Agai4NBDAss"
+      },
+      {
+        "title": "El 90% de los techos de viviendas autoconstruidas en Lima está riesgo por lluvias de El Niño",
+        "source": "El Comercio Perú",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx9zDhkJt6rCqgFOWZp2VjhWdci9EHu_0BUr8sRdGO0YuygMZYlE66OeUtbBw"
+      },
+      {
+        "title": "ENFEN y reporte meteorológico sobre el fenómeno El Niño en el Perú",
+        "source": "Infobae",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0GNzrzH3z_5tpnwYtENJ3TpiVsv3luQzZsxjNWfw6o1cMUOdgJdc_aQDJA64"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "4c0f32ecca0a76e3",
+  "created_at": "2026-12-17T21:26:30.925416+05:30"
+}

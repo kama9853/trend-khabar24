@@ -1,0 +1,73 @@
+{
+  "title": "Gonzalo Plata, atacante do Flamengo, abre processo contra companhia aérea",
+  "description": "O jogador Gonzalo Plata, do Flamengo, iniciou uma ação judicial contra uma companhia aérea, alegando problemas com voo e exposição a assédio de torcedores.",
+  "category": "Esportes",
+  "image_query": "Gonzalo Plata Flamengo player",
+  "keywords": [
+    "Gonzalo Plata Flamengo",
+    "processo Gonzalo Plata",
+    "atacante Flamengo justiça",
+    "Gonzalo Plata companhia aérea"
+  ],
+  "paragraphs": [
+    "O atacante Gonzalo Plata, jogador do Flamengo, ingressou com uma ação judicial contra uma companhia aérea. De acordo com informações veiculadas pelo jornal O Globo e pelo portal Terra, o atleta busca reparação após enfrentar problemas relacionados a um voo cancelado.",
+    "Além do cancelamento, o processo movido pelo jogador também cita reclamações sobre a exposição a situações de assédio por parte de torcedores em ambiente aeroportuário. O caso segue em tramitação na Justiça."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Terra - Atacante do Flamengo, Plata vai à Justiça e abre processo",
+      "url": "https://www.terra.com.br/esportes/flamengo/atacante-do-flamengo-plata-vai-a-justica-e-abre-processo,fa34130c1d64dfa2fad8340d9f46bc11iidr4hhf.html"
+    },
+    {
+      "title": "O GLOBO - Plata, do Flamengo, processa companhia aérea e reclama de exposição ao assédio de fãs no aeroporto",
+      "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/plata-do-flamengo-processa-companhia-aerea-e-reclama-de-exposicao-ao-assedio-de-fas-no-aeroporto.ghtml"
+    },
+    {
+      "title": "SpaceMoney - Gonzalo Plata processa American Airlines por voo cancelado",
+      "url": "https://www.spacemoney.com.br/esportes/gonzalo-plata-processa-american-airlines/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "plata flamengo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOI8pBV_IlgM1RGbnuLOz5JIYQwqyjY4fuNYwv9IAoHa06eMsO3Gbo8EREwuI",
+    "source": "Terra",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Atacante do Flamengo, Plata vai à Justiça e abre processo",
+        "source": "Terra",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOI8pBV_IlgM1RGbnuLOz5JIYQwqyjY4fuNYwv9IAoHa06eMsO3Gbo8EREwuI"
+      },
+      {
+        "title": "Plata, do Flamengo, processa companhia aérea e reclama de exposição ao assédio de fãs no aeroporto",
+        "source": "O GLOBO",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFwQqkMUtEebR8poUyxSUM27mARTi9s0nj2rGUyDMZBcvOskBVOwKir6q6eIM"
+      },
+      {
+        "title": "Gonzalo Plata processa American Airlines por voo cancelado",
+        "source": "SpaceMoney",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwfl0OTMP9GxTEfHWBqha5dI0IZFUPFA8I5a5KC_TD29VJ02PU6ZGjTXOsUWE"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "7d3f77d488b3b226",
+  "created_at": "2026-12-17T21:27:57.914387+05:30",
+  "image_retry_after": 1797546567,
+  "image_retry_version": 22
+}

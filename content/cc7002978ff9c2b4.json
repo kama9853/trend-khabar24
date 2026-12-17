@@ -1,0 +1,71 @@
+{
+  "title": "Five People Hospitalised Following House Fire in Salford",
+  "description": "Three children and two adults have been taken to hospital after a house fire in Cadishead, Salford.",
+  "category": "UK News",
+  "image_query": "fire engine, emergency services, house fire, Salford",
+  "keywords": [
+    "Salford house fire",
+    "Cadishead fire",
+    "Greater Manchester fire",
+    "house fire injuries"
+  ],
+  "paragraphs": [
+    "Emergency services were called to a residential property in Cadishead, Salford, following reports of a house fire. According to reports from The Sun, the Manchester Evening News, and Hits Radio, five people were injured in the incident.",
+    "The casualties, consisting of three children and two adults, have been transported to hospital for treatment. Local authorities have not yet provided further details regarding the condition of those involved or the cause of the blaze."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Sun - Three children among five injured after fire rips through home in UK village",
+      "url": "https://www.thesun.co.uk/news/41418525/five-injured-house-fire/"
+    },
+    {
+      "title": "Manchester Evening News - Three children and two adults taken to hospital after house fire in Salford",
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/three-children-two-adults-taken-35068714"
+    },
+    {
+      "title": "Rayo - Two adults and three children taken to hospital after house fire in Cadishead",
+      "url": "https://www.hellorayo.co.uk/hits-radio/manchester/news/two-adults-three-children-hospital-house-fire-cadishead"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fire",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc2ECudddQzek_kzpa8a8WZW5wpF0LeBU3DvVCV1HwmNuySfQh0IHgli4cmpg",
+    "source": "The Sun",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Three children among five injured after fire rips through home in UK village",
+        "source": "The Sun",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc2ECudddQzek_kzpa8a8WZW5wpF0LeBU3DvVCV1HwmNuySfQh0IHgli4cmpg"
+      },
+      {
+        "title": "Three children and two adults taken to hospital after house fire in Salford",
+        "source": "Manchester Evening News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfiX2m6Ibr9aaw7kNpHSBlDcezUXBo4p2cJUMXPMn6NKK5QnT0UjiqJw0_cWk"
+      },
+      {
+        "title": "Two adults and three children taken to hospital after house fire in Cadishead",
+        "source": "Rayo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdNXYuaTECcJ-V7oZmCwqtQy-uyN5CWXbHpjqfWAht_3nhPuXYm46zFB1ATAg"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "cc7002978ff9c2b4",
+  "created_at": "2026-12-17T21:30:58.688818+05:30"
+}

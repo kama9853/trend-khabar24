@@ -1,0 +1,65 @@
+{
+  "title": "Nine-year-old boy survives fall at indoor climbing centre",
+  "description": "A nine-year-old boy has been hospitalised after falling up to 10 metres from a wall at an indoor climbing centre.",
+  "category": "News",
+  "image_query": "indoor climbing wall safety, climbing gym, emergency services",
+  "keywords": [
+    "indoor climbing centre fall",
+    "climbing accident",
+    "nine-year-old boy climbing fall"
+  ],
+  "paragraphs": [
+    "A nine-year-old boy is recovering after falling up to 10 metres from a wall at an indoor climbing centre. Reports from The Age and Nine.com.au indicate the incident occurred at the facility, with footage of the event being featured on A Current Affair.",
+    "The circumstances surrounding the fall are currently under attention following the incident. No further details regarding the boy's condition or the specific cause of the fall have been confirmed by authorities at this time."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Age - Boy plunges up to 10 metres from indoor climbing centre wall",
+      "url": "https://www.theage.com.au/national/boy-plunges-up-to-10-metres-from-indoor-climbing-centre-wall-20261217-p61net.html"
+    },
+    {
+      "title": "Nine.com.au - Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
+      "url": "https://www.nine.com.au/australia-news/a-current-affair/moment-nine-year-old-plunges-up-to-10m-from-indoor-climbing-centre-wall-20261217-p61nej.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "climbing",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0YFaBEZnQIML2TtZS3YNYexB4MvP5W-0e0Mc5LcBpmUwR8qUNK3b8iESwuPo",
+    "source": "The Age",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Boy plunges up to 10 metres from indoor climbing centre wall",
+        "source": "The Age",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0YFaBEZnQIML2TtZS3YNYexB4MvP5W-0e0Mc5LcBpmUwR8qUNK3b8iESwuPo"
+      },
+      {
+        "title": "Watch A Current Affair - Season 2026 - Boy survives terrifying indoor climbing wall fall",
+        "source": "9Now",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOyuZM1kL0LwXULfa3UVJm2jqMYiMCT3pZEXetpVqQPQnv7pwGvPxBJje-DFA"
+      },
+      {
+        "title": "Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSviw1ZY9VgXzQWzpNPvEdWMpc3AI0LZEkGLUAfJVaXRDp3hxnlaqrNdrniJt4"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "02221183e853544f",
+  "created_at": "2026-12-17T21:17:38.015106+05:30"
+}

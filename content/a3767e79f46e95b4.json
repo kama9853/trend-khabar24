@@ -79,6 +79,23 @@
   "date": "2026-12-17",
   "slug": "a3767e79f46e95b4",
   "created_at": "2026-12-17T14:49:42.478079+05:30",
-  "image_retry_after": 1797521579,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/LEXUS_TZ_China.jpg/1280px-LEXUS_TZ_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:LEXUS_TZ_China.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:LEXUS TZ China.jpg",
+    "description": "LEXUS TZ China",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/a3767e79f46e95b4-bc038e901f20.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: レクサス、3列シートの新型EV「TZ」を発売　航続距離707kmを実現",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

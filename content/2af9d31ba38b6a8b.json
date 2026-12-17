@@ -1,0 +1,68 @@
+{
+  "title": "Biathlon-Comeback im DSV-Team nach langer Pause",
+  "description": "Ein deutscher Biathlon-Star kehrt nach einer einjährigen Zwangspause in den Weltcup zurück. Die Rückkehr folgt auf eine lange Leidenszeit.",
+  "category": "Sport",
+  "image_query": "German biathlon athlete, biathlon competition, winter sports",
+  "keywords": [
+    "Biathlon Comeback",
+    "DSV Biathlon",
+    "Biathlon Weltcup",
+    "Biathlon Deutschland"
+  ],
+  "paragraphs": [
+    "Nach einer einjährigen Zwangspause steht ein deutscher Biathlon-Star vor der Rückkehr in den Weltcup. Wie Sport Bild und SPORT1 berichten, kehrt die Athletin nach einer langen Leidenszeit in das Wettkampfgeschehen zurück.",
+    "Die Rückkehr markiert einen wichtigen Schritt für das DSV-Team, nachdem die Sportlerin aufgrund gesundheitlicher Probleme ein Jahr lang pausieren musste."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Sport Bild - DSV-Star vor Weltcup-Comeback! Sie musste ein Jahr pausieren",
+      "url": "https://sportbild.bild.de/sportmix/wintersport/dsv-star-vor-weltcup-comeback-musste-ein-jahr-pausieren-6b22824d0a225cf940a845ca"
+    },
+    {
+      "title": "SPORT1 - Deutsches Biathlon-Comeback nach langer Leidenszeit",
+      "url": "https://www.sport1.de/news/wintersport/biathlon/2026/12/biathlon-comeback-dsv-ass-kehrt-nach-langer-leidenszeit-zurueck"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "biathlon",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPmBdZDY3DxPbHYbHaDvT8yBhL_fNsIgyrnQ6FJCIXYiFPzWj-wQr4agi8i60",
+    "source": "Sport Bild",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "DSV-Star vor Weltcup-Comeback! Sie musste ein Jahr pausieren",
+        "source": "Sport Bild",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPmBdZDY3DxPbHYbHaDvT8yBhL_fNsIgyrnQ6FJCIXYiFPzWj-wQr4agi8i60"
+      },
+      {
+        "title": "Deutsches Biathlon-Comeback nach langer Leidenszeit",
+        "source": "SPORT1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7SEpYFTLgwjcqrWmkA5WtpWugFFybAvPNuPW3TSLY2YVbenwa-o7vTefv27c"
+      },
+      {
+        "title": "Deutscher Biathlon-Star vergibt Siegchance",
+        "source": "sport.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV8NXMNpII3sTU2V7WyGwtYlsklbHvm-YNA8Rp5zMDhfGwBoQONjff0gp-j0I"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "2af9d31ba38b6a8b",
+  "created_at": "2026-12-17T21:26:07.974716+05:30",
+  "image_retry_after": 1797546592,
+  "image_retry_version": 22
+}

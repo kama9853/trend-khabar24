@@ -1,0 +1,87 @@
+{
+  "title": "M6 Traffic Disruptions Reported Following Multiple Incidents",
+  "description": "Drivers face significant delays on the M6 motorway due to a series of incidents, including medical emergencies, vehicle crashes, and a vehicle fire.",
+  "category": "Travel and Transport",
+  "image_query": "M6 motorway traffic jam, motorway emergency services, UK traffic congestion",
+  "keywords": [
+    "M6 traffic",
+    "M6 motorway delays",
+    "M6 crash updates",
+    "motorway travel news",
+    "M6 road closure"
+  ],
+  "paragraphs": [
+    "Motorists travelling on the M6 have experienced significant disruption this week due to a variety of incidents across the motorway network. Reports indicate that traffic has been brought to a standstill or faced lane closures following multiple crashes, a vehicle fire, and several medical emergencies.",
+    "Local news outlets have documented delays reaching up to 55 minutes in certain areas, including Wigan and Staffordshire. While authorities have worked to manage the flow of traffic, drivers are advised to remain updated on local travel conditions as incidents continue to impact journey times."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Manchester Evening News - M6 RECAP as all traffic stopped on motorway amid reports of crash",
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m6-live-traffic-stopped-motorway-35067257"
+    },
+    {
+      "title": "St Helens Star - Drivers warned after rush hour crash on motorway sees lane closure and delays",
+      "url": "https://www.sthelensstar.co.uk/news/26814722.drivers-warned-crash-m6-haydock-sees-lane-closure/"
+    },
+    {
+      "title": "Wigan Today - There are delays of 55 minutes on the M6 in Wigan",
+      "url": "https://www.wigantoday.net/news/traffic-and-travel/m6-wigan-closed-medical-emergency-9511033"
+    },
+    {
+      "title": "cwibc.co.id - Medical Emergency Stops M6 Traffic in Staffordshire - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BcHVyQ0xBZzkzQ1dRb0NaUERXd1JkRHFlV3k1LWdCdngyWndINXBNUGF0MVlUMnNlTWhVSFcyVzNRQ2NzX1lkVVBsMzBhQkl5U1NaZzZwd0ZIZjI0NC1sd3Awdm1oRld6?oc=5"
+    },
+    {
+      "title": "The Bolton News - RECAP: 50 minute delays on M6 as lanes shut due to medical emergency - The Bolton News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUk3SEh2ZFgtV0U1UDNIWHhQRlprSzFIZEV1M1FtTW1mckU3aUU4aDJZYVhCcDE1SnB6XzNaVXJUaXZzX1l3MVEyVzZVSkNQNGdlbDFwOHNSYlA5SWh1YUxTMnhQYjlkVW5ucTItY1VWOERsQzNvdFA5NW9iSXk1c0ExdWVuTGptOHd4X3AzNllMTzhlaG5LMm5sVQ?oc=5"
+    },
+    {
+      "title": "https://www.birmingham-now.co.uk/ - RECAP - motorway blocked as vehicle fire on the M6 is causing heavy traffic - https://www.birmingham-now.co.uk/",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa1V4Q1hRWHg4czBfUlhYUHkyU2RXUHRvaVlVMkhXMFRMN2VtVUZJdDVKYzV0ay1WU0tYaGp0WVdRRERxbjVEN3VnUDFxb2ZRYWtTUm1ibnZMLXQ4djhtOTd1dkIwN28tckZrYmdoQkZrX3lwNjFrTVRDb0ctaVhCMlJnTGQ3OGRHZHVyOXJFR3BqNWhXYzU1RkFDaw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "m6 traffic",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 07:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHa_fHjkmpxvhCgiQjIlf4fJgcv30818qFL7KGfs0E1w7IZzKqjJCOZgkX5lk",
+    "source": "Manchester Evening News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "M6 RECAP as all traffic stopped on motorway amid reports of crash",
+        "source": "Manchester Evening News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHa_fHjkmpxvhCgiQjIlf4fJgcv30818qFL7KGfs0E1w7IZzKqjJCOZgkX5lk"
+      },
+      {
+        "title": "Drivers warned after rush hour crash on motorway sees lane closure and delays",
+        "source": "St Helens Star",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyInKrv7AeXPAF1urxkxudIzGfCwfy4_P27VOZnkaMBr0Crst7bS30KAjcRFU"
+      },
+      {
+        "title": "There are delays of 55 minutes on the M6 in Wigan",
+        "source": "Wigan Today",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJKEBN3T0cqdaXAtcbzD-qaOhr-KCu-ARgNocmUyNh0sgUnJP1L63OsBXAuD4"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "eda95d76881e1c46",
+  "created_at": "2026-12-17T21:25:39.628979+05:30"
+}

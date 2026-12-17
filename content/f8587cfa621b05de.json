@@ -1,0 +1,82 @@
+{
+  "title": "Beginn der Grippewelle: Infektionszahlen in Deutschland steigen deutlich",
+  "description": "Das Robert Koch-Institut meldet den Beginn der Grippewelle in Deutschland. Neben Influenza-Fällen nehmen auch Corona-Infektionen sprunghaft zu.",
+  "category": "Gesundheit",
+  "image_query": "influenza virus, medical mask, hospital, flu season, vaccination",
+  "keywords": [
+    "Grippewelle",
+    "Grippefälle Deutschland",
+    "Robert Koch-Institut Grippe",
+    "Influenza Infektionen",
+    "Corona und Grippe"
+  ],
+  "paragraphs": [
+    "Das Robert Koch-Institut (RKI) hat den Beginn der diesjährigen Grippewelle in Deutschland bestätigt. Wie verschiedene Medien berichten, steigen die gemeldeten Influenza-Fälle derzeit sprunghaft an, wobei der Schwellenwert für eine offizielle Welle laut Experten bereits überschritten sein könnte.",
+    "Neben der Influenza verzeichnen die Behörden zudem einen deutlichen Anstieg bei den Corona-Infektionszahlen. Die aktuelle gesundheitliche Lage ist durch eine hohe Dynamik bei den Atemwegserkrankungen geprägt, was zu einer zunehmenden Belastung führt."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html"
+    },
+    {
+      "title": "T-Online - Grippewelle hat begonnen: Infektionen auf sehr hohen Niveau",
+      "url": "https://www.t-online.de/gesundheit/aktuelles/id_101582152/grippe-und-corona-infektionszahlen-steigen-stark-an.html"
+    },
+    {
+      "title": "n-tv.de - Krankheitswelle in Deutschland: Zahl der Grippefälle steigt sprunghaft an - Corona zieht mit",
+      "url": "https://www.n-tv.de/wissen/Zahl-der-Grippefaelle-steigt-sprunghaft-an-Corona-zieht-mit-id31655246.html"
+    },
+    {
+      "title": "ZDFheute - RKI: Grippewelle deutet sich an - Fast jeder Zehnte erkältet - ZDFheute",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEa0ZXWnJ0b1JCeG5MSm5CZldOS21MODNmQkJ0ekt0QmpOZ3pkZnQ2Zm5NaWMzUnBSUDhLcWlGdE9uMGIwVVN2RlA3NVhnV3JjcXdDWmo1YU9pUjVhOVJFWS1EcmFmRUptZldLZUN2TlZnMWNOdHc?oc=5"
+    },
+    {
+      "title": "Tagesspiegel - Beginn der Grippewelle: Zahl gemeldeter Influenza-Fälle steigt stark - Tagesspiegel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcldscGJjNU1pNXpSbUhFOGwzZmtQNGFrb09wbUk1dE1IQmlrT1NZZkdScmhlb29LdkpCYlgwOWR5V0tPLVB1UUxWTjdPNE1FVWVHVXhId1hrc0tKR3d4ZFNuRDlnSThod01wdDdZS0Ywb2FCaHI0QkFkUXhJdDB0aEswLW80ZFlZTUdCRXY2NGRQaXZKd0xRNlB4SzhTWU9jOUcwNUk0S3RGN0gycC0zd1ptSkhlM1Y1?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grippewelle",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 07:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStGbisRZ68tfQZGedrN2qG8ETDZYEvWAFt6TvEfuwzNlImoFqrVd67sf3XLwY",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStGbisRZ68tfQZGedrN2qG8ETDZYEvWAFt6TvEfuwzNlImoFqrVd67sf3XLwY"
+      },
+      {
+        "title": "Grippewelle hat begonnen: Infektionen auf sehr hohen Niveau",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQIdMb825A8RT6oZ3CqsTPi1fknw7mfgZpl4k5tgdIaPImzZmSfBkYq7rhx4Q"
+      },
+      {
+        "title": "Krankheitswelle in Deutschland: Zahl der Grippefälle steigt sprunghaft an - Corona zieht mit",
+        "source": "n-tv.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr3R8O_9uev8AiP7IVZNCs0T6Ir7VPNwcjDcxqUw3TC0itaMoWC_nlICzk588"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "f8587cfa621b05de",
+  "created_at": "2026-12-17T21:17:47.110016+05:30"
+}
