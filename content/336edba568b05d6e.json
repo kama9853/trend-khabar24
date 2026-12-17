@@ -1,0 +1,73 @@
+{
+  "title": "Real Ávila gegen Real Madrid: Copa del Rey Begegnung am 17. Dezember 2026",
+  "description": "Informationen zur anstehenden Copa del Rey Partie zwischen Real Ávila und Real Madrid am 17. Dezember 2026 sowie Berichte über Personalsorgen bei den Madrilenen.",
+  "category": "Sport",
+  "image_query": "Real Madrid football match stadium",
+  "keywords": [
+    "Real Ávila Real Madrid",
+    "Copa del Rey 2026",
+    "Real Madrid Spielplan",
+    "Real Ávila Fußball"
+  ],
+  "paragraphs": [
+    "Für den 17. Dezember 2026 ist im Rahmen des spanischen Pokalwettbewerbs Copa del Rey die Begegnung zwischen Real Ávila und Real Madrid angesetzt. Laut Berichten von Championat.ru und dem Рейтинг Букмекеров soll das Spiel an diesem Datum stattfinden.",
+    "Die Vorbereitung auf die Partie wird von personellen Herausforderungen bei Real Madrid begleitet. Wie Vesti.kz berichtet, fallen derzeit Kylian Mbappé sowie fünf weitere Leistungsträger aus dem Kader der Madrilenen aus."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "https://www.championat.ru/ - «Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск",
+      "url": "https://www.championat.ru/football/news-6744258-real-avila-real-madrid-pryamaya-onlajn-translyaciya-matcha-kubka-ispanii-nachnetsya-v-23-00-msk-17-dekabrya-2026-goda.html"
+    },
+    {
+      "title": "Рейтинг Букмекеров - Матч КФ Реал Авила - Реал Мадрид 17 декабря 2026",
+      "url": "https://bookmaker-ratings.ru/match/football/kubok-ispanii/real-avila-real-madrid-16-12-2026/"
+    },
+    {
+      "title": "Vesti.kz - Килиан Мбаппе и ещё пять лидеров выбыли из состава \"Реала\"",
+      "url": "https://vesti.kz/spain/kilian-mbappe-i-esch-pyat-liderov-vyibyili-iz-sostava-reala-392613/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "real ávila – реал мадрид",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0iZg9mlHQsl0Go-LgsNKscC5hdlN0KgM7gQRI5DQTkQvB-fV-xA9pluDjMFI",
+    "source": "https://www.championat.ru/",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "«Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск",
+        "source": "https://www.championat.ru/",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0iZg9mlHQsl0Go-LgsNKscC5hdlN0KgM7gQRI5DQTkQvB-fV-xA9pluDjMFI"
+      },
+      {
+        "title": "Матч КФ Реал Авила - Реал Мадрид 17 декабря 2026",
+        "source": "Рейтинг Букмекеров",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWON0IvkcoA0FuxlI1WL9GAiVAMJCN1VD9FRt9ucTL7ihPwb1FpWYlz_jMf_A"
+      },
+      {
+        "title": "Килиан Мбаппе и ещё пять лидеров выбыли из состава \"Реала\"",
+        "source": "Vesti.kz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsZJ7HYKFjswP2L3GVrr_5tXyf5ufbnFRRAAsbPGYrhy3FHCFS83XuKzSRXz0"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "336edba568b05d6e",
+  "created_at": "2026-12-18T01:54:03.958951+05:30",
+  "image_retry_after": 1797561182,
+  "image_retry_version": 22
+}

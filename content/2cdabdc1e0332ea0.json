@@ -1,0 +1,68 @@
+{
+  "title": "Sydney weather: Severe storms impact city as Christmas forecast remains in focus",
+  "description": "Sydney experiences recent severe thunderstorm activity as residents and meteorologists look ahead to the upcoming Christmas Day weather outlook.",
+  "category": "Weather",
+  "image_query": "Sydney storm clouds, Sydney weather, Bureau of Meteorology Australia",
+  "keywords": [
+    "Sydney weather",
+    "Sydney storm",
+    "Christmas Day weather Sydney",
+    "Bureau of Meteorology Sydney"
+  ],
+  "paragraphs": [
+    "Sydney has recently been impacted by severe thunderstorms, with reports of significant damage occurring in the region. The volatile conditions have drawn attention to local weather patterns as the city prepares for the upcoming holiday period.",
+    "As residents monitor the latest updates from the Bureau of Meteorology, experts are currently analyzing the long-range outlook for Christmas Day. While specific conditions for the holiday remain a subject of ongoing forecasting, the recent storm activity highlights the potential for extreme weather risks across the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Sydney Times - Sydney 7 Day Weather Forecast from the Bureau of Meteorology - Sydney Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkpzSFloWDRUN0JGMnAxQUY4aW41Vlp5ZEJZSS1GSkhuZm42VndTTkRMLUhoNzF5aUFXU0RSMEk2cGNCOU9NbFFlanJoNEU3TElkZEtJM3Naa2RMZGFFcHd5VmZRU0JlVUNQSTBFQ1JhSHNMSVFfWENfRGFVT0VlUFpDUDdrb3l6bVJXMm9JN0VZNU1md0w0anZCM3BZV1o3NWhGcnJuOWF5NTBsU244OU5lMVVIWUFTaWhSZ2VwRkFEdGFka01WbQ?oc=5"
+    },
+    {
+      "title": "News.com.au - Severe thunderstorms slam Sydney - News.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXRVR0ZtLWdjSi1IMDdtV2x5QnhpVnZKSGl4VElTejN3X0NENVhxNkQ0RkxIR3Zwd3hPV0dNcUJsb3VGOVQtZ0tfcHk0b1dDekpYQWhGV1N0QktlSmtRTkhlU3VPczdXQlpYMW1ZX0pVLXV3N24xSjZkVkcyeEtxekZhbVdtZjFaalR1YlNMRjBaVGk4dWNaZUtycXdrQUVKeXFtWWZ0X1lmRmdKQm5SeHhHRGJ6dXNialk2NGFvR0kzWVhCUFY0SHZmbW1kNHEzNldwY1FzaWVDWVcxY0k40gHkAUFVX3lxTE5kZW9FcDllN28tZUtNWTRYVmFSMGdMd0ZNd0NyUHlxcU81NC1CN0kzcE5TYUNka0hGUmJYYm5TMDhwekVfc0hqejZ3dWRKUE4xTXVCTktsWUxnNGRQWGd0dzhVNFNqTWtFc3NncGpoV0VMZVIyWi1yMzM0MkkzMV8zd05WNDBnLUlDczFQWlVJM0w2dEltcV9uSjVPdDVHSnd3Wko5emdCcVhUOTE5WUhPbmdlS3piODFCUHZwSlBZdjhGOGtNTU5hU3F1ekEyaklZTmJNVWo3a0Z4TTRQekxZZGtjWQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather sydney",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfckpnbt-bHsTYaapcaLo0wOo4Wx1R1FjwyAgytYj5xCgTkQ55gmgNumn2a0s",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Christmas Day weather forecast for each Australian city",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfckpnbt-bHsTYaapcaLo0wOo4Wx1R1FjwyAgytYj5xCgTkQ55gmgNumn2a0s"
+      },
+      {
+        "title": "Here’s what the experts are forecasting for Christmas Day weather",
+        "source": "SMH.com.au",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlAOVx8eR_-u0-xts2eXyGqQLcKySk8oIPduPXtX3YbExkxxrdUxkseRg_9tI"
+      },
+      {
+        "title": "The Christmas Day call every Perth family is waiting on",
+        "source": "PerthNow",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMPzspxyJhs_VBYj8Rhk9sgp_L5wASFghFicRi414r7WEVemmQ6p7h9hc_bVc"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "2cdabdc1e0332ea0",
+  "created_at": "2026-12-18T01:52:21.833504+05:30",
+  "image_retry_after": 1797561227,
+  "image_retry_version": 22
+}

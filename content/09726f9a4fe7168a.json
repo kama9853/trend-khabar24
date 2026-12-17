@@ -1,0 +1,74 @@
+{
+  "title": "El temps demà a Catalunya: previsió de pluges, tempestes i neu",
+  "description": "Consulta la previsió del temps per a demà a Catalunya, amb l'arribada de pluges generalitzades, tempestes i una baixada en la cota de neu segons els mitjans.",
+  "category": "Meteorologia",
+  "image_query": "rainy weather Catalonia landscape, snow in Pyrenees, storm clouds",
+  "keywords": [
+    "el temps demà",
+    "previsió temps Catalunya",
+    "pluges Catalunya",
+    "cota de neu Catalunya",
+    "temps Barcelona"
+  ],
+  "paragraphs": [
+    "Segons informen El Periódico de Catalunya i RAC1, aquest dijous s'espera un canvi significatiu en les condicions meteorològiques a Catalunya. Després d'un període d'estabilitat, s'ha pronosticat l'arribada de precipitacions, tempestes i una baixada en la cota de neu.",
+    "Per la seva banda, Betevé ha indicat que es preveu pluja a Barcelona per a la jornada del 17 de desembre, oferint seguiment en directe sobre l'evolució d'aquest episodi de precipitacions a la capital catalana."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Periódico de Catalunya - El temps a Catalunya demà dijous: arriben les pluges, les tempestes i la neu",
+      "url": "https://www.elperiodico.cat/temps/20261216/temps-catalunya-dema-dijous-pluges-tempestes-neu-137565055"
+    },
+    {
+      "title": "Betevé - Pluja a Barcelona el 17 de desembre: segueix-la en directe",
+      "url": "https://beteve.cat/medi-ambient/directe-temps-pluja-barcelona-dijous-17-desembre-2026/"
+    },
+    {
+      "title": "RAC1 - Aquest dijous arriba un canvi de temps: després de molts dies, tornen les pluges i baixa la cota de neu",
+      "url": "https://www.rac1.cat/meteo/20261216/392821/dijous-arriba-canvi-dies-tornen-pluges-baixa-cota-neu.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "el temps demà",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 11:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVLNopP9GCNs0TL-m-BNDIx6yuDKE6xYEFwGp_U6jE2mi72X5YOsPcchfN2sI",
+    "source": "El Periódico de Catalunya",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El temps a Catalunya demà dijous: arriben les pluges, les tempestes i la neu",
+        "source": "El Periódico de Catalunya",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVLNopP9GCNs0TL-m-BNDIx6yuDKE6xYEFwGp_U6jE2mi72X5YOsPcchfN2sI"
+      },
+      {
+        "title": "Pluja a Barcelona el 17 de desembre: segueix-la en directe",
+        "source": "Betevé",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpG2cJ4QKmydjnJMXFyrEey5mW6OVG4xyq1Bdk9t7zjHRUDpiRGuW2buRZpks"
+      },
+      {
+        "title": "Aquest dijous arriba un canvi de temps: després de molts dies, tornen les pluges i baixa la cota de neu",
+        "source": "RAC1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNJYgy7D2tI5gCTzRtuMgyaN6pe1jG0XO0MKqFcfEHOnIXaiPlu0EFaqsDNAo"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "09726f9a4fe7168a",
+  "created_at": "2026-12-18T01:49:12.342132+05:30",
+  "image_retry_after": 1797561497,
+  "image_retry_version": 22
+}

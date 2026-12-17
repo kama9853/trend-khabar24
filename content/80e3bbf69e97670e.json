@@ -1,0 +1,71 @@
+{
+  "title": "Previsión del tiempo para mañana: situación meteorológica en Europa",
+  "description": "Consulta la información sobre la previsión del tiempo para mañana en Europa y las alertas meteorológicas vigentes en diversas regiones.",
+  "category": "Meteorología",
+  "image_query": "Europe weather map, satellite weather forecast",
+  "keywords": [
+    "previsión del tiempo para mañana",
+    "tiempo en Europa",
+    "meteorología",
+    "pronóstico del tiempo"
+  ],
+  "paragraphs": [
+    "Euronews ha publicado un informe sobre la previsión del tiempo para mañana, 16 de diciembre de 2026, detallando las condiciones meteorológicas esperadas en el continente europeo.",
+    "Por otro lado, fuentes internacionales informan sobre fenómenos meteorológicos adversos en otras regiones, como la densa niebla y las alertas por frío extremo que afectan a 18 estados y territorios en la India, según reportes de Inshorts y DW."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "DW.com - India: Delhi wakes to first fog of winter as cold grips north India",
+      "url": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953"
+    },
+    {
+      "title": "Inshorts - Dense fog warning issued for 18 states and UTs | Cold day warning also issued for several places | Inshorts",
+      "url": "https://inshorts.com/en/news/dense-fog-warning-issued-for-18-states-and-uts-1797498712721"
+    },
+    {
+      "title": "Euronews.com - Vídeo. Weather Europe Tomorrow (2026/12/16) - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12YzRxSHhsZkp3ek8zM3BEdXhudkdfR0JhZE9ERjZNSXEtZUZzUmZ0NlViTFZqMDQ2QjE4eUJXNER4MHlYRGpWT0FfTDQzQ3JiMXBnSjdEQThmUDNHdlRxZnY1bnlFdzhqQU1rRTJpTDZGbElGNXFCRjU4UEFkQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather tomorrow",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYPapK3eLO3u6D98r1IAGILa7-tgD3C2MgsQg7o9jiySHKll4xONzQlgSd89Y",
+    "source": "DW.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "India: Delhi wakes to first fog of winter as cold grips north India",
+        "source": "DW.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYPapK3eLO3u6D98r1IAGILa7-tgD3C2MgsQg7o9jiySHKll4xONzQlgSd89Y"
+      },
+      {
+        "title": "India Weather",
+        "source": "The Herald Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7qikhObse5LoH1rokAXI-19m7ognl3h1FSY5p-JjXjjKjzDBZiDDhHarEzak"
+      },
+      {
+        "title": "Dense fog warning issued for 18 states and UTs | Cold day warning also issued for several places | Inshorts",
+        "source": "Inshorts",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWE-ojkMTpBmBS5TtAyDuojB3OdkJrUk8kLUgKZLJdBe6wi0Mq16XZvUc57dc"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "80e3bbf69e97670e",
+  "created_at": "2026-12-18T01:47:32.132836+05:30"
+}

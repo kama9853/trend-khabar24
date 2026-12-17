@@ -1,0 +1,74 @@
+{
+  "title": "Previsión del tiempo de mañana viernes en Barcelona y Catalunya",
+  "description": "Consulta la previsión meteorológica para mañana viernes 18 de diciembre en Barcelona y Catalunya, marcada por lluvias, tormentas y un descenso de las temperaturas.",
+  "category": "Meteorología",
+  "image_query": "rainy weather Barcelona city street",
+  "keywords": [
+    "tiempo de mañana",
+    "tiempo en Barcelona",
+    "lluvias en Catalunya",
+    "previsión meteorológica viernes",
+    "AEMET Barcelona"
+  ],
+  "paragraphs": [
+    "Para la jornada de mañana, viernes 18 de diciembre, la Agencia Estatal de Meteorología (AEMET) prevé la llegada de lluvias y tormentas a Barcelona, aunque se espera una tregua hacia el final del día, según informa OkDiario.",
+    "Por su parte, El Periódico señala que en el conjunto de Catalunya se espera un ambiente más frío, con una cota de nieve que podría descender hasta los 900 metros de altitud. Estas precipitaciones, descritas por ABC como lluvias prenavideñas, afectarán a la región durante el viernes."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ABC - Lluvias prenavideñas en Barcelona",
+      "url": "https://www.abc.es/bienestar/lluvias-prenavidenas-barcelona-20261217170309-nt.html"
+    },
+    {
+      "title": "OkDiario - AEMET prevé lluvias y tormentas en Barcelona, con una tregua al final del día",
+      "url": "https://okdiario.com/cataluna/aemet-preve-lluvias-y-tormentas-en-barcelona-con-una-tregua-al-final-del-dia-21418431"
+    },
+    {
+      "title": "El Periódico - Tiempo en Catalunya mañana viernes: más frío y una cota de nieve que podría bajar hasta los 900 metros - El Periódico",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjNsX05wSzhIWTA5aDRtQzNJelZ2RkZFVTFZLUhuMGJFUnptSzlKcjBMTGJZWWxCQVhLWGJwdk4tempnZkwwSWZLVS1IcFlYb1ZNNGF5LWU3ZHlUVjhaTkd4THZWUXRWcjNoTXlTUGczZzlHTjdSd0RwemJRdjJrRmppeXhfRlBNaXlSb0hmcmhxUk5Ba25jMGJmX2NVV3dF0gGgAUFVX3lxTE9VNDd1U1FraGFyd1dUUm81ZmJmY3BEZlhDbUxxU3p6Q3JYZGRCaTEtVHUxaUc3TEJ6bWFIQ1RRWlB2SmMxNlJSN1p0RS1HYl84ZThZT0hiTUQtNjN4WE1HdmJPOHoxSkRJbFpoNVNTV09jd21GUlhtWVhBanRsaGJzRExQOGpLVXZ4VnhFTDI1MXNudXQzUXk1RmRIbTV4LUk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tiempo de mañana",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Thu, 17 Dec 2026 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA8Ro-cYWJrVpDq2jubNQXk0t7Wpw0U-HbrPPTyrm5evBWJXi-fuDwU2CoXy0",
+    "source": "El Confidencial",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "AEMET: así será el tiempo en L' Hospitalet de Llobregat mañana, viernes 18 de diciembre",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA8Ro-cYWJrVpDq2jubNQXk0t7Wpw0U-HbrPPTyrm5evBWJXi-fuDwU2CoXy0"
+      },
+      {
+        "title": "Lluvias prenavideñas en Barcelona",
+        "source": "ABC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxMNwjKu1c4MuMWmeKgtep6QMejxLY9FQEcm9nuGBPK-qjuVB1L5xDjb7rPgo"
+      },
+      {
+        "title": "AEMET prevé lluvias y tormentas en Barcelona, con una tregua al final del día",
+        "source": "OkDiario",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCz23gs0gCY67hiERsF0vFelKEa9EkIQnGQobhx87KrnurCcgZaiHgV7deYw"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "45af784d702dc569",
+  "created_at": "2026-12-18T01:44:18.621021+05:30",
+  "image_retry_after": 1797561877,
+  "image_retry_version": 22
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Recent News Involving Teachers Across Canada and Internationally",
+  "description": "A summary of recent reports concerning teachers, including community recognition in Canada, legal challenges, and international developments.",
+  "category": "Education",
+  "image_query": "teacher in classroom, school setting, education news",
+  "keywords": [
+    "Canadian teachers",
+    "teacher news",
+    "education updates",
+    "teacher recognition",
+    "school news"
+  ],
+  "paragraphs": [
+    "In Canada, educators continue to be recognized for their community contributions, such as a teacher in St. Albert who was recently honored for her dedication, and a Surrey teacher who successfully led a Christmas food drive. Meanwhile, in Ontario, an educator is facing potential deportation after being denied a work permit extension, despite the local town's need for teachers, according to CBC.",
+    "Internationally, news reports highlight various legal and professional challenges. A teacher in Port St. Lucie, Florida, was arrested on a child pornography warrant, and a Swedish teacher was fined for taping students' mouths to manage a noisy classroom. Additionally, a teacher lost an appeal regarding a dispute over transgender pronouns, and nearly 1,000 artists have petitioned Iran to prevent the expulsion of a Georgian piano teacher."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "WPBF - Deputies arrest Port St. Lucie teacher on child pornography warrant as he heads to work",
+      "url": "https://www.wpbf.com/article/florida-port-st-lucie-teacher-arrested-child-pornography/74723930"
+    },
+    {
+      "title": "WIOD - Elementary School Teacher Arrested For Child Porn Possession",
+      "url": "https://wiod.iheart.com/featured/florida-news/content/2026-12-17-elementary-school-teacher-arrested-for-child-porn-possession/"
+    },
+    {
+      "title": "WPEC - Woman claims Port St. Lucie teacher charged with child porn harassed her for years",
+      "url": "https://cbs12.com/news/local/woman-claims-port-st-lucie-teacher-charged-with-child-porn-harassed-her-for-years"
+    },
+    {
+      "title": "BBC - Teacher fined for taping children's mouths in Swedish preschool class - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LU2VOZ3A4WTV2YWJWOU9GaWVYSlJnY1hUZXpMLWdZek1MTU1Iai15RTBOamw2QUFCZUo1UmI0N1NJc3ZRVDFnVXlrQmZPMTFuUkVIM0V6eDV1RnM?oc=5"
+    },
+    {
+      "title": "Peace Arch News - Surrey teacher keeps Christmas food drive winning streak alive - Peace Arch News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUhGdHpseUlFd3pLTDFpeUwtMWxKYzI1ckdSZ0FHVmhXVEJlWDBvNWhUZkVQYUJpRU1pMkRfR3BjSGprT0I0M0xtaXJhbGtaTkswSmJQbkVlRV80bVJ3bG1OSzJVbTJrTzh0VnNtMEFrTE9ENDAxcTB0TW9CUFlfakR4Q1o0bU4tcXlBX2hCNjFSbDRvb3poT3ZiTm5fWXdMdUE?oc=5"
+    },
+    {
+      "title": "CBC - Educator in Ontario town needing teachers faces deportation after Ottawa rejects work permit extension - CBC",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWxSNW83WHF0Vk1kaUpCUE82OU1qSzl5LXpiYVltUmxJSjBXbUVMTzFIZlhDby15eEtpUElNc0p5SHZ5WHBlTVB3NVlUODlUU2FLLTAzbTVHSXk2ZzFDdGVHUzNqR0hSbHd4X3dXazVtV3g3eUVESEpFOHpfTExJZ0tyRkZQNzN6anBhbG9kTFhOTkg5SU10TFJn?oc=5"
+    },
+    {
+      "title": "Yahoo News Canada - Sacked teacher loses appeal over trans pronouns row - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VREpyWkFuOGh2YlYzWlNJNTFNNG9zUjNYLVBQSXZVQ1VBZ1paYXluV2sxZlplNl8wcDY5Q0cyOUVDYXk1dkVEOUpIaGxHdkxEb2hiZkIzX18yQ0p1T01sSWxkNGlNYXhITmp4NGNiQklJNlFudEp1WTBkYXJGdw?oc=5"
+    },
+    {
+      "title": "CTV News - Swedish teacher’s attempt to silence noisy classroom ends in court - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3NwM3ItVWFRcEFETFZQVTNzYTByT1BTbUVnSmh2MlU4bFQyNktIamFzQjBKbmd3NURZY3lVcHNHR1RGZE9QclJIWmZRT3B3QmhXREdER0JkMTVPbTBaX0UtN2VkM3ZfLWdHU2k4LVo4WE0yRjJCQ25FRlc2V215QnMxcGxWc1lKUEhINHFwYUczbXFGVEdj?oc=5"
+    },
+    {
+      "title": "St. Albert Gazette - We surprised an amazing St. Albert teacher today for her incredible dedication - St. Albert Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjgzNmdGR1hxeU5EVXJYZTZTUjI4NFcwOXRTTV93WlZTM3MyelYyNmdZelR3d1pkTWRLRUp3RHBmTHF0cVlpLU1TRS1GS1JNWjNZbC00eTBXYWlmN3ZPa0NyUzdPU0R6eXRDelVqeXhreTVza0FLMjVtNE1nLVpQXzZ1N09MQWJkMWU0amxhUnIxbFo1TDFxcGpQUEdKVmZTWncteTA2bndJSlFodkdwd1BsaXBtbDhtWjFWS2c0TzJJNlBDSEZCZmVFZ0w4ajl5WmlPRWZUZ1dtbXdla1JZeVBNRQ?oc=5"
+    },
+    {
+      "title": "IranWire - Nearly 1,000 Artists Urge Iran Not to Expel Georgian Piano Teacher Klara Bokuchava - IranWire",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVNfLXFDMVZZTzNDVGpVUm9aWjdJUTlGRlk3VFNLVTB4X3M1RVlrUmRMZzh6Z1U3OWpfY0FMRDdIaF9kYlBPZTloTktqOXRhWWR4bDRjbUtoTVlOcFk4ZkJKZU1PZVdTZWJ2bWxRRDdlaThOcE1Ncl9RMVJZUl9tOU04NVdVbF84OEpSTzdaOXJfaFJiTkFXUWtlWWE1V1BOWkZIMGVYUXZQZVdxeHFka1lwUVNGMWpSV1E?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "teacher",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc5LhxEBUCvnkKR7xEBeOWS-82s1ep_eHSzpWdT32ZL0x-0WiVIg5pn7Gmzis",
+    "source": "WPBF",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Deputies arrest Port St. Lucie teacher on child pornography warrant as he heads to work",
+        "source": "WPBF",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc5LhxEBUCvnkKR7xEBeOWS-82s1ep_eHSzpWdT32ZL0x-0WiVIg5pn7Gmzis"
+      },
+      {
+        "title": "Elementary School Teacher Arrested For Child Porn Possession",
+        "source": "WIOD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgs4X_cw2INEmac4ZNZukmOCXErZKkUGpgt3LOnmkJezZdDAVJY-na-LFHGV4"
+      },
+      {
+        "title": "Woman claims Port St. Lucie teacher charged with child porn harassed her for years",
+        "source": "WPEC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlLsxaOP4Kqg6lVi4kWt6MMySiyPBKPF84ugz1G0pPgUokf2W_KCDpIFa-FHw"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "df018ed4989e92bf",
+  "created_at": "2026-12-18T01:55:38.832352+05:30"
+}

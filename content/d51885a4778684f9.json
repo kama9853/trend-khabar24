@@ -1,0 +1,71 @@
+{
+  "title": "उत्तर प्रदेश में कड़ाके की ठंड: लखनऊ और अन्य जिलों में मौसम का हाल",
+  "description": "उत्तर प्रदेश में बढ़ती ठंड और कोहरे के कारण जनजीवन प्रभावित। जानिए लखनऊ और राज्य के अन्य हिस्सों में मौसम की स्थिति और स्कूलों की छुट्टियों से जुड़ी जानकारी।",
+  "category": "मौसम",
+  "image_query": "winter fog in Uttar Pradesh, cold wave India, school closure due to cold",
+  "keywords": [
+    "लखनऊ तापमान",
+    "उत्तर प्रदेश में ठंड",
+    "यूपी स्कूल छुट्टी",
+    "कोहरे का असर"
+  ],
+  "paragraphs": [
+    "उत्तर प्रदेश में कड़ाके की ठंड और घने कोहरे का असर लगातार बढ़ता जा रहा है। द प्रिंट की रिपोर्ट के अनुसार, राज्य के कई हिस्सों में ठंड का प्रकोप तेज हो गया है, जिससे जनजीवन प्रभावित हुआ है।",
+    "बढ़ती ठंड और खराब मौसम के मद्देनजर, प्रशासन द्वारा कई जिलों में स्कूलों में अवकाश की घोषणा की गई है। जागरण जोश और टेलीग्राफ इंडिया की रिपोर्ट के अनुसार, बरेली जैसे जिलों में कक्षा 1 से 8 तक के छात्रों के लिए छुट्टियां घोषित की गई हैं, ताकि उन्हें भीषण ठंड और कोहरे से बचाया जा सके।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ThePrint - Chill intensifies in UP, severe cold day conditions in Bareilly",
+      "url": "https://theprint.in/india/chill-intensifies-in-up-severe-cold-day-conditions-in-bareilly/3129822/"
+    },
+    {
+      "title": "Jagran Josh - School Holiday in UP 2026: DM Announces 2-Day Holiday for Classes 1 to 8 in These Districts",
+      "url": "https://www.jagranjosh.com/news/school-holiday-in-up-2026-dm-announces-2day-holiday-for-classes-1-to-8-in-these-districts-189541"
+    },
+    {
+      "title": "Telegraph India - Bareilly Schools Closed for Classes Up to 8 on December 15, 16 Amid Cold Wave and Dense Fog",
+      "url": "https://www.telegraphindia.com/edugraph/news/bareilly-schools-closed-for-classes-up-to-8-on-december-15-16-amid-cold-wave-and-dense-fog/cid/2194514"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lucknow temperature",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 17 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFWk1aI0K_L3Xuln9L0bpLvKRD5KqjbYRzIK225854WGOeNFxBYStGeyURgbc",
+    "source": "ThePrint",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chill intensifies in UP, severe cold day conditions in Bareilly",
+        "source": "ThePrint",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFWk1aI0K_L3Xuln9L0bpLvKRD5KqjbYRzIK225854WGOeNFxBYStGeyURgbc"
+      },
+      {
+        "title": "School Holiday in UP 2026: DM Announces 2-Day Holiday for Classes 1 to 8 in These Districts",
+        "source": "Jagran Josh",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTTcc5zlkmVChJK-7sjR24i4_Vz-1Rp-qy05nhosZ4SNpQoYqP7tviHPT6dY8"
+      },
+      {
+        "title": "Bareilly Schools Closed for Classes Up to 8 on December 15, 16 Amid Cold Wave and Dense Fog",
+        "source": "Telegraph India",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCffvT7XS-ZdPHo5ZHz7fzOD1MpmAMWtWnHEdP3crz1yjNtLs41EUOhPuIbNQ"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "d51885a4778684f9",
+  "created_at": "2026-12-18T01:45:02.495516+05:30"
+}

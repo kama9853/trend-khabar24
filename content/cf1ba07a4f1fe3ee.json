@@ -1,0 +1,78 @@
+{
+  "title": "مباراة فليتوود تاون وإيفرتون في كأس الرابطة الإنجليزية: الموعد والتفاصيل",
+  "description": "تستعد جماهير كرة القدم لمتابعة مواجهة فليتوود تاون ضد إيفرتون ضمن منافسات كأس الكاراباو، حيث يسعى فريق فليتوود لتحقيق مفاجأة جديدة في البطولة.",
+  "category": "الرياضة",
+  "image_query": "Fleetwood Town vs Everton football match",
+  "keywords": [
+    "مباراة فليتوود تاون وإيفرتون",
+    "كأس الكاراباو",
+    "موعد مباراة فليتوود وإيفرتون",
+    "نتائج كأس الرابطة الإنجليزية"
+  ],
+  "paragraphs": [
+    "يستعد فريق فليتوود تاون لمواجهة نظيره إيفرتون في إطار منافسات كأس الرابطة الإنجليزية (كأس الكاراباو)، في مباراة يطمح فيها الفريق الملقب بـ \"جيش الكود\" إلى تحقيق مفاجأة جديدة في البطولة، وفقاً لما ذكرته تقارير إعلامية.",
+    "وتحظى المباراة باهتمام واسع، حيث تترقب الجماهير معرفة التشكيلة والقنوات الناقلة للمواجهة التي تأتي ضمن مراحل متقدمة من البطولة، وسط تطلعات من فريق فليتوود لتقديم أداء قوي أمام إيفرتون."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5,
+    10
+  ],
+  "sources": [
+    {
+      "title": "BBC - 'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "url": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o"
+    },
+    {
+      "title": "La Nación - This lowly team pulled off one of English soccer's biggest upsets and wants to do it again",
+      "url": "https://www.lanacion.com.ar/usa/this-lowly-team-pulled-off-one-of-english-soccers-biggest-upsets-and-wants-to-do-it-again-nid16122026/"
+    },
+    {
+      "title": "Vietnam.vn - توقعات مباراة فليتوود تاون وإيفرتون: الفوز للتأهل - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHRCSFJBanhJNTliRGpwRmdxaktrMkdsNDdqQ2xEWS15YkdwRzRrOVZ4QzhObGZUZ3FTWXZSUWdVaTBHRmNhVDBvbzdmXzkzRjRHRkFtY0tpVFF6amt2V1NLYXJzSmsxcXc5MlBaQm5tVnJvNGJFZkJFTnl1dlB3TExLY3A?oc=5"
+    },
+    {
+      "title": "السعودية نيوز - موعد مباراة فليتوود تاون ضد إيفرتون والقنوات الناقلة في كأس الكاراباو - ربع النهائي - السعودية نيوز",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wRFNBejV1VXQtMFpsaGZiWUVUdWt4NElnbUE2WXlvamlkanZ0anRlMTd6REhBUVFIQU5pa1U1WUJETFo5bWtScWRJMA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fleetwood vs everton",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3-mzbi2lcaA3oJgXOqhqkb6p7P2lBfWmw5FO6oIc2t8r4HjnsDcCMnOnF844",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3-mzbi2lcaA3oJgXOqhqkb6p7P2lBfWmw5FO6oIc2t8r4HjnsDcCMnOnF844"
+      },
+      {
+        "title": "This lowly team pulled off one of English soccer's biggest upsets and wants to do it again",
+        "source": "La Nación",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx2eQJLVPL6a7m_t4xa8UYKEoEIHh-MHaZcjoAu5ZAljp11z-2vh3dH25Cbi4"
+      },
+      {
+        "title": "SBK boosts: Fresh Legs and Acca Boost for Fleetwood vs Everton",
+        "source": "talkSPORT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv0C-cHZXoZ-NDoLsSkvk2YmZ8n9kJdVYOfWzM7p-PSbFEX9qMprmyHuOCviI"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "cf1ba07a4f1fe3ee",
+  "created_at": "2026-12-18T01:56:33.277598+05:30",
+  "image_retry_after": 1797561021,
+  "image_retry_version": 22
+}

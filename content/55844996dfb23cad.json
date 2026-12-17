@@ -1,0 +1,78 @@
+{
+  "title": "Copa del Rey: Real Ávila empfängt Real Madrid",
+  "description": "Der Viertligist Real Ávila trifft in der Copa del Rey auf Real Madrid. Trainer José Mourinho verzichtet dabei auf mehrere Stammspieler.",
+  "category": "Sport",
+  "image_query": "Real Madrid football match stadium",
+  "keywords": [
+    "Real Ávila Real Madrid",
+    "Copa del Rey heute",
+    "Real Madrid Aufstellung",
+    "José Mourinho Real Madrid"
+  ],
+  "paragraphs": [
+    "In der Copa del Rey kommt es heute zum Aufeinandertreffen zwischen dem Viertligisten Real Ávila und dem spanischen Spitzenclub Real Madrid. Das Spiel wird von verschiedenen Medien als bedeutendes Ereignis für den unterklassigen Verein hervorgehoben.",
+    "Wie die Sportzeitung Marca berichtet, wird Real-Trainer José Mourinho für die Partie auf einen Großteil seiner Stammbesetzung verzichten. Spieler wie Kylian Mbappé, Thibaut Courtois und Jude Bellingham wurden nicht in den Kader berufen, während Akteure wie Endrick zum Einsatz kommen sollen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
+      "url": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html"
+    },
+    {
+      "title": "MARCA - Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+      "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-deja-casa-guardia-pretoriana-mbappe-courtois-konate-cucurella-valverde-bellingham.html"
+    },
+    {
+      "title": "DAZN - Copa del Rey heute live: Real Avila vs. Real Madrid im TV und LIVE-STREAM - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmlLd2J3WHFVbEdzZkJtWWVuaC05d3lNUXFhMEhvekVLaE9PSng2NFNzZ20wc200SWVCeXhjblZDbm1XakMxWXhYbkhoN0dkeGpVVk42TGd1WkxjMG50SDMtbDAxbDQtSkZ3QzlSb2Z5cXlJMnMxRlFYY015REFZR0tLWE9Zb0lXSVRGdzB1TllmeTZ1ZlQyeG9PVXRKRjRaNE1mR3pneFo3aFVJSmpCVVhMZ3NKckE5elZxa05qVDZ3R0MzNGMwSm9uUDhEUkpxeG5j?oc=5"
+    },
+    {
+      "title": "SPOX - Real Avila gegen Real Madrid: TV-Übertragung, Livestream und Anstoßzeit - SPOX",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFY2LVBQZE1FQkROdWo4RGFOcjF1WW51UTRBSGRHa3JyRDNWMkRJSGNydUxjYmZ2WHZzaGlWVkhjS3V2RUpIVzJ1ZjI4R0ZvTmprUlVJazRUNkFLMFpuNmwyM1ptNWZ2cS1JWG1IcjR5dnpVRVphdjRYM0h2QjRiNUFpbG1Db25paWxhVnNFR0xWMnFLcjVJMUpFMXhUaGVGdEdIS2lwMk5uQUNGZWNVQ0EtdlRVb0J6TXM2WS1YUEo0TFBmWEk2ZDJ0WDFfOWFOVXlodjVFMzJZMFE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "real ávila vs real madrid",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 11:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8cz2ADpl2gGn7wDOf0OhRUr1CWNOOJmkRH690yZjUyRwelivreSd3P0vlUE",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8cz2ADpl2gGn7wDOf0OhRUr1CWNOOJmkRH690yZjUyRwelivreSd3P0vlUE"
+      },
+      {
+        "title": "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzjS2mNvjdFKfpzFML3rGIztuJXf6et1U5D8Df-rsBb7BNa1sr9p9sLCkg9pw"
+      },
+      {
+        "title": "Un monitor de gimnasio, el sueño de varios africanos, duchas a 600 metros y la realidad del Real Ávila: \"Nuestras butacas eran del Madrid\"",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr6F0FtxVtty7nNzz28li7l3FpNuDcH2g1RH_4XDvAkzZr86JpE0BS1hd2ZAE"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "55844996dfb23cad",
+  "created_at": "2026-12-18T01:45:37.551676+05:30",
+  "image_retry_after": 1797561788,
+  "image_retry_version": 22
+}

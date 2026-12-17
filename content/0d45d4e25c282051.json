@@ -1,0 +1,74 @@
+{
+  "title": "El tiempo mañana: inestabilidad meteorológica en gran parte de España",
+  "description": "Consulta la previsión del tiempo para mañana viernes 18 de diciembre, con avisos por lluvias y condiciones revueltas en diversas regiones de España.",
+  "category": "Meteorología",
+  "image_query": "rainy weather Spain landscape",
+  "keywords": [
+    "tiempo mañana",
+    "previsión meteorológica España",
+    "avisos lluvia Cataluña",
+    "tiempo viernes 18 diciembre",
+    "estado del tiempo"
+  ],
+  "paragraphs": [
+    "La inestabilidad meteorológica marcará el tiempo mañana, viernes 18 de diciembre, en gran parte del territorio español. Según informan diversos medios, se espera que las condiciones continúen revueltas durante el fin de semana tras una jornada de jueves marcada por precipitaciones generalizadas y nevadas en el norte del país.",
+    "En Cataluña, las autoridades han activado avisos de nivel amarillo ante las lluvias previstas, afectando zonas desde el Empordà hasta el Baix Llobregat. Por otro lado, en Canarias se pronostican lloviznas para la jornada del viernes, especialmente en el norte y este de las islas, mientras que en otras regiones el pronóstico sigue sujeto a la evolución de las tormentas y el viento, según reportan fuentes como ABC y el Diari ARA."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "El Periódico - Catalunya activa avisos de nivel amarillo desde el Empordà hasta el Baix Llobregat ante las lluvias previstas a partir de este jueves",
+      "url": "https://www.elperiodico.com/es/sociedad/20261217/cataluna-avisos-amarillos-lluvia-jueves-137589159"
+    },
+    {
+      "title": "ABC - Lluvias, tormentas, viento y frío ponen este jueves en aviso a Catalunya",
+      "url": "https://www.abc.es/sociedad/lluvias-tormentas-viento-frio-ponen-jueves-aviso-20261217161837-nt.html"
+    },
+    {
+      "title": "Diari ARA - El tiempo continuará revuelto el viernes y el fin de semana - Diari ARA",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnRtSm1uRlVldHgxRmhqQ3A2T3BXY0I2Q2d3T0FDcTBySDUxcUlkY1VWN25hVmNZMTVtaWdHc3VkU05ZdURTMEctZ3VMc0t0UnJLYWRLckluLWJNaDN5bDI4Z2JXWGpuS2VOZ2xMdlpYbFg5YkxUc2haNTAxT2twRnlQcnlmV19wWWJULVFZMGFENkVIcU5pSER5NTI?oc=5"
+    },
+    {
+      "title": "RTVE.es - El tiempo hoy 17 de diciembre en España: lluvias generalizadas, con nevadas copiosas en el norte - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWm5UZllRbEJybnlKM0ZjRHdubks1Y0d0ZVZUUnJxMm5MVDE5dXd3UFV5ZnowS3hBQ0tfUmRJOEZCYjFmQ25TTk1fT19BRTJzdjV3aHYzQmZfdnJ6YlpMNUNNSlhMeHFJUWk3Q1BsTjhSR1B6UnlYREdIUnJQV1h2NnhmajN1NWc5N0k0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tiempo mañana",
+  "trend_search_volume": "500000+",
+  "trend_search_min": 500000,
+  "trend_date": "Thu, 17 Dec 2026 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP0AeTmXMMAyK8P4n3Vmg43xL_4GIa1Vi5UsqeIprRRObC-7sBXzFbpmZgOb0",
+    "source": "El Periódico",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Catalunya activa avisos de nivel amarillo desde el Empordà hasta el Baix Llobregat ante las lluvias previstas a partir de este jueves",
+        "source": "El Periódico",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP0AeTmXMMAyK8P4n3Vmg43xL_4GIa1Vi5UsqeIprRRObC-7sBXzFbpmZgOb0"
+      },
+      {
+        "title": "Los meteorólogos coinciden: Barcelona, preparada para la lluvia a partir de esta hora",
+        "source": "Mundo Deportivo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsaVRROHolZ2rQqqhX7EZcxPoZlinTo8GcMDPaUA-WVUyw2M8VhTV9ezTxpCg"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "0d45d4e25c282051",
+  "created_at": "2026-12-18T01:42:31.434844+05:30",
+  "image_retry_after": 1797561939,
+  "image_retry_version": 22
+}
