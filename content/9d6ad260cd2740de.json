@@ -1,0 +1,78 @@
+{
+  "title": "Aufnahmeprogramm für Afghanistan: Weitere bedrohte Familien erreichen Deutschland",
+  "description": "Im Rahmen des Aufnahmeprogramms für Afghanistan sind erneut bedrohte Menschen in Deutschland eingetroffen, während die Taliban die Arbeitsverbote für Frauen verschärfen.",
+  "category": "Politik",
+  "image_query": "Afghanistan humanitarian aid arrival Germany",
+  "keywords": [
+    "Afghanistan Aufnahmeprogramm",
+    "Taliban Frauenrechte",
+    "Flüchtlinge aus Afghanistan",
+    "Deutschland Afghanistan Politik"
+  ],
+  "paragraphs": [
+    "Im Zuge des deutschen Aufnahmeprogramms für Afghanistan sind weitere bedrohte Familien in Deutschland eingetroffen. Laut Berichten von tagesschau.de und DIE ZEIT wurden etwa 30 Personen erwartet, die aufgrund der Herrschaft der Taliban als besonders schutzbedürftig eingestuft wurden.",
+    "Parallel zur humanitären Lage verschärfen die Taliban in Afghanistan die Umsetzung von Arbeitsverboten für Frauen. Wie unter anderem Nau berichtet, gehen die Behörden zunehmend strenger gegen Frauen vor, die versuchen, am öffentlichen Leben teilzunehmen, was von Aktivistinnen als systematischer Ausschluss kritisiert wird."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html"
+    },
+    {
+      "title": "DIE ZEIT - Taliban-Herrschaft: In Afghanistan bedrohte Familien kommen in Deutschland an",
+      "url": "https://www.zeit.de/gesellschaft/2026-12/afghanistan-taliban-deutschland-einreise-ortskraefte-gesellschaft-fuer-freiheitsrechte"
+    },
+    {
+      "title": "UNTERNEHMEN-HEUTE.de - Politik - 30 bedrohte Menschen aus Afghanistan in Deutschland erwartet - UNTERNEHMEN-HEUTE.de",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02SGQ5RHpDWHB5N291S1V6b0ZfOTdsRHBUS05Ca0p3ZkVRZ3VHRUJCLU5wMllvcWo4c2RTek9aT3ZzSnNTS05TbXZZMnNPRlZXT19EUDgyZWJYWXFmemkwU1BR?oc=5"
+    },
+    {
+      "title": "Nau - UN: Taliban strenger bei Umsetzung von Frauen-Arbeitsverbot - Nau",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaTJNamN4NDNYUDVkbWF2WUNsbWhxdy1vNkV3UXBaRjVDVkt6S1dmUUlZU0o3RUZDS0NwQWZ5TTdHdURRdG05WUVFdi1xTGNGc3E1aEY2dldobGFqTGJ4eTNxVDg2X1VmMm1rREQzbHhaaml3Unhid3NGNGUwYVZKYVNTampkM3RGLVV0cm1qOGNVVTNpclIxWVRwV0FHdUd6U2tLTXB6N18xdzds?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "afghanistan",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiRbYh7L7S067aPbBHhW4C8NqRrQGE1YHzwxdLTXU-dw96qEtJsaDGinUe6Hg",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiRbYh7L7S067aPbBHhW4C8NqRrQGE1YHzwxdLTXU-dw96qEtJsaDGinUe6Hg"
+      },
+      {
+        "title": "Taliban-Herrschaft: In Afghanistan bedrohte Familien kommen in Deutschland an",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkM8N5BbAS-CneisV_GeHTFvHVjZrSUnIhqf8J-1OnSmVoriuMpGXI5wABBPQ"
+      },
+      {
+        "title": "Verweigerte Aufnahme von Menschen aus Afghanistan: Deutschlands doppelte Standards in Menschenrechtsfragen",
+        "source": "Frankfurter Rundschau",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLUTmyCcp5EYguQfyLN9pXmspxfR6H9z2Pl_4zskwyp1gPyyQzJcgHsksUDNY"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "9d6ad260cd2740de",
+  "created_at": "2026-12-17T08:37:29.181925+05:30",
+  "image_retry_after": 1797499003,
+  "image_retry_version": 22
+}

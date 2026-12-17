@@ -1,0 +1,72 @@
+{
+  "title": "PS6 Release: Aktueller Stand zu Gerüchten und technologischen Entwicklungen",
+  "description": "Erfahren Sie den aktuellen Stand zu Gerüchten rund um das PS6 Release, mögliche technische Spezifikationen und neue Patententwicklungen von Sony.",
+  "category": "Technologie",
+  "image_query": "PlayStation console concept, Sony gaming hardware, futuristic gaming technology",
+  "keywords": [
+    "PS6 Release",
+    "Playstation 6 Gerüchte",
+    "Sony PS6 Technik",
+    "PS6 Raytracing",
+    "Playstation 6 Spezifikationen"
+  ],
+  "paragraphs": [
+    "Rund um die kommende PlayStation 6 gibt es derzeit zahlreiche Spekulationen. Während verschiedene Medien wie PC Games Hardware und GameStar über mögliche technische Daten und Leistungsmerkmale berichten, bleibt ein offizielles Release-Datum weiterhin Gegenstand von Gerüchten.",
+    "Aktuelle Berichte deuten darauf hin, dass Sony an neuen Technologien arbeitet, die unter anderem die Raytracing-Leistung verbessern und eine flüssige Darstellung bei 4K-Auflösung und 120 Bildern pro Sekunde ermöglichen könnten. Diese Informationen basieren auf Patentanmeldungen, die auf eine KI-gestützte Bildverarbeitung hindeuten."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "PC Games Hardware - PS6: Technische Daten, Leistung, Release und Preise – alle Gerüchte zur Playstation 6",
+      "url": "https://www.pcgameshardware.de/Playstation-6-Konsolen-281371/Specials/PS6-Specs-Leistung-Release-Preis-1562605/"
+    },
+    {
+      "title": "GameStar - PS6: Sony-Alternative zu Nvidia- und AMD-Technik taucht in Patenten auf – soll für sauberes Raytracing und 120 Fps bei 4K sorgen",
+      "url": "https://www.gamestar.de/artikel/sony-patent-ki-denoising-raytracing-ps6-ray-reconstruction,3465085.html"
+    },
+    {
+      "title": "PC Games.de - PS6: Release, Preis und Spiele – alles zur Playstation 6",
+      "url": "https://www.pcgames.de/Playstation-6-Konsolen-281371/Specials/PS6-Release-Preis-Spiele-1562613/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ps6 release",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 16 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVkL_l-C3F4TocFGLmjLAwc5ipG2kfivI0l_0S4tefc8tBy37gAQMCn1lF1Dc",
+    "source": "PC Games Hardware",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PS6: Technische Daten, Leistung, Release und Preise – alle Gerüchte zur Playstation 6",
+        "source": "PC Games Hardware",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVkL_l-C3F4TocFGLmjLAwc5ipG2kfivI0l_0S4tefc8tBy37gAQMCn1lF1Dc"
+      },
+      {
+        "title": "PS6: Sony-Alternative zu Nvidia- und AMD-Technik taucht in Patenten auf – soll für sauberes Raytracing und 120 Fps bei 4K sorgen",
+        "source": "GameStar",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4mVuhUsrU_vtr81XGfsb3XEiIZP0eelGcOG2bu8VWJ6haEqGXNaxXqYIh6Dw"
+      },
+      {
+        "title": "PS6: Release, Preis und Spiele – alles zur Playstation 6",
+        "source": "PC Games.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwiX6WRsAP1FOCJDcjiuyrwiQygG3-YzkkSq_unb0Y7ls76f_Mq7-2bi61hw0"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "c63b322f77f2912d",
+  "created_at": "2026-12-17T08:27:06.585193+05:30"
+}

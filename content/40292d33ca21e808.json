@@ -1,0 +1,78 @@
+{
+  "title": "stern TV Reportage Spezial: Neue Einblicke in die Geschichte der Familie Ritter",
+  "description": "RTL beleuchtet in einer stern TV Reportage Spezial erneut die bewegte Geschichte der Familie Ritter, inklusive aktueller Entwicklungen wie Gerichtsprozessen.",
+  "category": "Unterhaltung",
+  "image_query": "stern TV studio, television camera, German television production",
+  "keywords": [
+    "stern TV Reportage Spezial",
+    "Familie Ritter",
+    "RTL stern TV",
+    "Familie Ritter Geschichte"
+  ],
+  "paragraphs": [
+    "Das Fernsehen widmet sich erneut der Familie Ritter. In einer „stern TV Reportage Spezial“ wird die langjährige Geschichte der Familie thematisiert, die bereits seit Jahren medial begleitet wird.",
+    "Wie unter anderem Happy-Spots berichtet, zeigt RTL im Dezember 2026 neue Entwicklungen aus dem Umfeld der Familie. Dabei werden Themen wie ein Gerichtsprozess sowie finanzielle Belastungen und persönliche Verluste aufgegriffen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "TV Spielfilm - stern TV Reportage Spezial – Die Geschichte der Familie Ritter im TV - Sendung",
+      "url": "https://www.tvspielfilm.de/tv-programm/sendung/stern-tv-reportage-spezial-die-geschichte-der-familie-ritter,6aff38f4328b063a1f61919d.html"
+    },
+    {
+      "title": "tele.at - stern TV Reportage Spezial - Die Geschichte der Familie Ritter",
+      "url": "https://www.tele.at/tv-programm/sendungen/154472/stern-tv-reportage-spezial-die-geschichte-der-familie-ritter-folge-0102"
+    },
+    {
+      "title": "Happy-Spots - Gerichtsprozess, 100.000 Euro Schulden und schmerzhafte Verluste: RTL zeigt am 9. Dezember 2026 Neues aus der Welt der Familie Ritter",
+      "url": "https://www.happy-spots.de/gerichtsprozess-100-000-euro-schulden-und-schmerzhafte-verluste-rtl-zeigt-am-9-dezember-2026-neues-aus-der-welt-der-familie-ritter.html"
+    },
+    {
+      "title": "Télépro - stern TV Reportage Spezial - Die Geschichte der Familie Ritter - Télépro",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQmJ1Y2FraTNkZDZGb1lEN3RVNDNDMXdHc2Q5ZC1KRC0wQ0ZEakpjNm95b0xPQ2lmd1pfVTVnNWZmT3hFTm5OaFhmT2FoNmhDdWVXcHBNOXl1dzRnNG1faW1BTURxRHdUM0pMSXZtZFE4V2k3ME1UcFZhZW5fcXRPempiN0lMYWo0OUtMeWI1WUlHMTFxVnlNakdrbGNaal9BbmJzSkhR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stern tv",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUGvW4cr4ksIeZfWQaTPOv0Cs_p_NBKRlLrYPw-uDWroccbxd1RPZvX753oNc",
+    "source": "TV Spielfilm",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "stern TV Reportage Spezial – Die Geschichte der Familie Ritter im TV - Sendung",
+        "source": "TV Spielfilm",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUGvW4cr4ksIeZfWQaTPOv0Cs_p_NBKRlLrYPw-uDWroccbxd1RPZvX753oNc"
+      },
+      {
+        "title": "stern TV Reportage Spezial - Die Geschichte der Familie Ritter",
+        "source": "tele.at",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCnCXjy8fHsm5KCrcGGDv4OrbqyzVqSxeE3LpGQdG2PGFff_ZZA9FpL10QUL0"
+      },
+      {
+        "title": "Gerichtsprozess, 100.000 Euro Schulden und schmerzhafte Verluste: RTL zeigt am 9. Dezember 2026 Neues aus der Welt der Familie Ritter",
+        "source": "Happy-Spots",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWgSeI_NDlBigiR3UMb7l-EL4waOH0iG60u9hvBtlwN6vxQQh7GQVeP4jdghc"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "40292d33ca21e808",
+  "created_at": "2026-12-17T08:40:33.272805+05:30",
+  "image_retry_after": 1797498885,
+  "image_retry_version": 22
+}

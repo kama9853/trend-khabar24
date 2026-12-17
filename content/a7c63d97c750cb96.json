@@ -1,0 +1,68 @@
+{
+  "title": "Los Indiana Pacers vencen a unos Golden State Warriors mermados",
+  "description": "Los Indiana Pacers lograron una contundente victoria frente a los Golden State Warriors en un encuentro marcado por las bajas y la lesión de Tyrese Haliburton.",
+  "category": "Deportes",
+  "image_query": "Indiana Pacers vs Golden State Warriors NBA game",
+  "keywords": [
+    "Pacers vs Warriors",
+    "resultado Pacers Warriors",
+    "Tyrese Haliburton lesión",
+    "NBA resultados"
+  ],
+  "paragraphs": [
+    "Los Indiana Pacers se impusieron a los Golden State Warriors con un marcador de 129-106 en un partido donde los visitantes contaron con una plantilla reducida. Durante el encuentro, Tyrese Haliburton tuvo que abandonar la cancha antes de tiempo debido a una lesión.",
+    "Por parte de los Warriors, el jugador Kelly Oubre Jr. destacó al anotar 33 puntos. La disponibilidad de Stephen Curry para este enfrentamiento estuvo en duda debido a una lesión en el codo, según reportes previos al encuentro."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Eurohoops - Steph Curry questionable again with an elbow injury",
+      "url": "https://www.eurohoops.net/en/nba-news/2050873/steph-curry-questionable-again-with-an-elbow-injury/"
+    },
+    {
+      "title": "iNFOnews.ca - Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+      "url": "https://infonews.ca/news/8012440/kelly-oubre-jr-scores-33-as-haliburton-leaves-early-and-pacers-rout-short-handed-warriors-129-106/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pacers - warriors",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 16 Dec 2026 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7zzO92HI2IVznk6NZ-43mhkMLKuq1PrhM1pfDiM64-Q_bavlrmkVAnukeNMQ",
+    "source": "Eurohoops",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Steph Curry questionable again with an elbow injury",
+        "source": "Eurohoops",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7zzO92HI2IVznk6NZ-43mhkMLKuq1PrhM1pfDiM64-Q_bavlrmkVAnukeNMQ"
+      },
+      {
+        "title": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+        "source": "iNFOnews.ca",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs_Fwah1SIc60P-8shBfRVwXIHpxdkYew5wJY_U2orQlP3vAwiBKQ-48WJ4Yg"
+      },
+      {
+        "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
+        "source": "Oddschecker",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS02l_TqZxP-wK6IskHo8GCoTesOfQ1DiK8MLY5jz2S1zV7RzmwEn-Xelayu6w"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "a7c63d97c750cb96",
+  "created_at": "2026-12-17T08:31:15.091959+05:30",
+  "image_retry_after": 1797499433,
+  "image_retry_version": 22
+}

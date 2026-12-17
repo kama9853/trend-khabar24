@@ -1,0 +1,68 @@
+{
+  "title": "NBA : Incertitude autour de la participation de Victor Wembanyama pour Raptors - Spurs",
+  "description": "À l'approche du match entre les Toronto Raptors et les San Antonio Spurs, la présence de Victor Wembanyama reste incertaine en raison d'une blessure.",
+  "category": "Sport",
+  "image_query": "Victor Wembanyama San Antonio Spurs basketball game",
+  "keywords": [
+    "Raptors Spurs",
+    "Victor Wembanyama blessure",
+    "NBA match Toronto San Antonio",
+    "Wembanyama incertain"
+  ],
+  "paragraphs": [
+    "La rencontre de NBA opposant les Toronto Raptors aux San Antonio Spurs, prévue pour le 16 décembre 2026, fait l'objet d'une attention particulière concernant l'état de santé de la star française Victor Wembanyama. Selon NBC Sports et Air Alamo, le joueur est considéré comme incertain pour ce match en raison d'une blessure au fessier.",
+    "Le rapport médical des Spurs indique également que d'autres joueurs, dont Harper, sont incertains, tandis que cinq membres de l'effectif sont d'ores et déjà annoncés absents. Cette situation place le staff technique de San Antonio dans l'attente d'une décision de dernière minute pour déterminer si Wembanyama pourra tenir sa place sur le parquet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC Sports - Victor Wembanyama (glute) is a game-time decision",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/victor-wembanyama-glute-is-a-game-time-decision"
+    },
+    {
+      "title": "Air Alamo - Spurs-Raptors injury report: Wemby and Harper are questionable, five Spurs are out, and Kawhi sits again",
+      "url": "https://airalamo.com/spurs-raptors-injury-report-wemby-and-harper-are-questionable-five-spurs-are-out-and-kawhi-sits-again"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "raptors – spurs",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 16 Dec 2026 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6iJGR71xanS__llDkFyZcSPJeQMvkbB3WYVR0ZNwbyzOYaUgtnOArCbxRwUY",
+    "source": "Pounding The Rock",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Game Preview: San Antonio Spurs at Toronto Raptors",
+        "source": "Pounding The Rock",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6iJGR71xanS__llDkFyZcSPJeQMvkbB3WYVR0ZNwbyzOYaUgtnOArCbxRwUY"
+      },
+      {
+        "title": "Victor Wembanyama (glute) is a game-time decision",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLblSgBQVviYHo2zbsNleWUizMbwUfU2zPNDqhmLlo8BwyjmUK4AccuLZ2rKo"
+      },
+      {
+        "title": "Spurs-Raptors injury report: Wemby and Harper are questionable, five Spurs are out, and Kawhi sits again",
+        "source": "Air Alamo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpinlOqlggSZshHWCeLu30vj_xf0lTN5HU5Zr39XHRWek6SU9klFVZI19EGng"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "4ac95fbd024a737c",
+  "created_at": "2026-12-17T08:21:33.913865+05:30",
+  "image_retry_after": 1797499809,
+  "image_retry_version": 22
+}

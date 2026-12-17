@@ -1,0 +1,71 @@
+{
+  "title": "Coupe d'Italie : La Fiorentina élimine le SSC Napoli aux tirs au but",
+  "description": "La Fiorentina s'est qualifiée pour les quarts de finale de la Coupe d'Italie après avoir battu le SSC Napoli lors d'une séance de tirs au but marquée par des tensions sur le terrain.",
+  "category": "Sport",
+  "image_query": "SSC Napoli vs Fiorentina Coppa Italia match action",
+  "keywords": [
+    "SSC Napoli Fiorentina",
+    "Coupe d'Italie résultats",
+    "élimination Naples",
+    "Fiorentina quarts de finale"
+  ],
+  "paragraphs": [
+    "Le SSC Napoli a été éliminé de la Coupe d'Italie par la Fiorentina à l'issue d'une séance de tirs au but. Cette défaite marque une sortie prématurée pour le club napolitain dans la compétition, comme le rapportent La Gazzetta dello Sport et Sky Sport.",
+    "La rencontre a été marquée par des incidents physiques notables, le Corriere della Sera faisant état d'une altercation violente impliquant Scott McTominay et Viery. Les autorités sportives et les médias soulignent la tension extrême ayant entouré cette confrontation."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Gazzetta dello Sport - Napoli, notte fonda! La Fiorentina vince ai rigori e vola ai quarti, Allegri ora rischia grosso",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml"
+    },
+    {
+      "title": "Corriere della Sera - McTominay contro Viery, rissa da far west in Napoli-Fiorentina di Coppa Italia: testate, pugni e sangue, cosa è successo",
+      "url": "https://www.corriere.it/sport/calcio/coppa-italia/26_dicembre_16/mctominay-viery-rissa-napoli-fiorentina-9a917330-5f4e-4bc0-b514-7a0c08bfdxlk.shtml"
+    },
+    {
+      "title": "Sky Sport - La Fiorentina va ai quarti: Napoli ko ai rigori",
+      "url": "https://sport.sky.it/calcio/coppa-italia/partite/2026/ottavi/napoli-fiorentina/risultato-gol"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ssc napoli – fiorentina",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 16 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8UDgkhgsLbylpRmYKlLBayz2WX-GeqCY_o610ko_gkQBfsbBrOuRaeTrwqxE",
+    "source": "La Gazzetta dello Sport",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Napoli, notte fonda! La Fiorentina vince ai rigori e vola ai quarti, Allegri ora rischia grosso",
+        "source": "La Gazzetta dello Sport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8UDgkhgsLbylpRmYKlLBayz2WX-GeqCY_o610ko_gkQBfsbBrOuRaeTrwqxE"
+      },
+      {
+        "title": "McTominay contro Viery, rissa da far west in Napoli-Fiorentina di Coppa Italia: testate, pugni e sangue, cosa è successo",
+        "source": "Corriere della Sera",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc3lecqMVL1o7V9ngUxQO-PLDjOQu47W0fdWqHm6qWlj2UJQZ_znb3GTkwn-E"
+      },
+      {
+        "title": "La Fiorentina va ai quarti: Napoli ko ai rigori",
+        "source": "Sky Sport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpepcwMSMiaZWX-K2VxQXahzyTL5KIcHH0CXl1tQLefSZzKAKk9PIOvLTucPY"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "43958c9fa2dfda54",
+  "created_at": "2026-12-17T08:24:04.084401+05:30"
+}

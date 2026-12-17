@@ -1,0 +1,104 @@
+{
+  "title": "Googleが個人向け「Geminiエージェント」を提供開始、タスクの先回り実行が可能に",
+  "description": "Googleは、ユーザーのタスクを先回りして実行する個人向けの「Geminiエージェント」の提供を開始しました。パソコン操作の自動化やリアルタイムでのタスク処理に対応し、一部機能は無料で利用可能です。",
+  "category": "テクノロジー",
+  "image_query": "Google Gemini AI logo, artificial intelligence, futuristic technology, computer interface",
+  "keywords": [
+    "Geminiエージェント",
+    "Google AI",
+    "Gemini Live",
+    "AIエージェント",
+    "Gemini Decision 2"
+  ],
+  "paragraphs": [
+    "Googleは、ユーザーの指示を待たずにタスクを先回りして実行する個人向けの「Geminiエージェント」の提供を開始しました。この新機能は、パソコン操作の自動化や、連続した会話を通じたリアルタイムでのタスク処理を可能にします。日本国内でも対象となっており、一部機能は無料で利用できることが報じられています。",
+    "また、今回のアップデートでは、通話後も作業を継続できる「Gemini Live」の強化や、判定に特化したAIモデル「Gemini Decision 2」も発表されました。各報道機関によると、これらの機能はメタ社の「Muse」などの競合サービスに対抗する狙いがあるとされています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に（海外）",
+      "url": "https://news.yahoo.co.jp/articles/17032a0519e0c4e5c5eb94d5f55e9eab5b44b26c"
+    },
+    {
+      "title": "ASCII.jp - グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
+      "url": "https://ascii.jp/elem/000/004/455/4455142/"
+    },
+    {
+      "title": "Gizmodo - Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84amNHSHBUTV9tTzBJVVdkWkFFbzV6VG5NeUh1dEduZUNTTjNMX282d0d6NS02dElvaDh4WHFYXzI5SDBMZEhxdjlTY2tPbXc4TS12V3lzTWo1dmY5VF96U2J1ZDU?oc=5"
+    },
+    {
+      "title": "Ledge.ai - Google、個人向けGeminiエージェントを拡充 Liveは通話後も作業、判定特化型AI「Gemini Decision 2」も発表 - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UW1XMVZJM25saElJUmFCTkhhdXFWanNJWEJmUXVPMWhPa2FwdFM3TEstMXA0MlF3ektEMi16TGVKd1kyNXE2Q2Rkd3JJYS1yYkZ3dzVlelJUc2lvM2h2NUpJVTFzNE1IR013LTVB?oc=5"
+    },
+    {
+      "title": "ZDNET Japan - グーグル、「Gemini」のAIエージェントを提供開始--「Muse」や「Dots」に対抗 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZRzVQem9xbUNsdnR2MXpkR1dLMnJJTXJlQ0J3cFVkWjBIOXh4NHBuWGFZa0s3SmxPc2pldW9laHNUTVhrOEZ4MzI1Wk1zWXFKWmlF?oc=5"
+    },
+    {
+      "title": "Impress Watch - グーグル、個人向けの「Geminiエージェント」 タスクを先回り作業 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tdll0U3ZWUlVsWVRmblhWSFNGdkpkZ3dWblBIOXBOdDRLcV9hdlFkODhBTHdkR3RHQVFxWGVJZkNUT3dRRlcybHNSVkdwSjBmWnZGQmFuLTI3Wm4xSDdhV1JIUm0?oc=5"
+    },
+    {
+      "title": "GIGAZINE - 連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2ei1sV2ZhUkMtODJUWW11emFvcUlNemNyci1RZ0hTNXBHUkZiOHlSTFd2QXJSNlpqelM4c05sUG1NZENUWGhvaTJ1OWxnQm5UQy1Hc0EwbXFVOUQ3?oc=5"
+    },
+    {
+      "title": "日本経済新聞 - Googleが無料の自律型AIエージェント 米テック6社で縄張り争い - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05VUFxaHZYNXF0c21Vbk9vZDNUM1pOXzNzTnVZY1pkT1p3Mk8wRld2aWxVcjJfbnNPZFU2dl9vMVQzNVo2bmtpTzdJWXhpSDlWZW1NQVZLVHpVUWNVb0RISXktOHdfYW1FdU1hOA?oc=5"
+    },
+    {
+      "title": "マイナビニュース - Google、頼まなくても先回りして仕事をこなす新たなGeminiエージェント 無料で提供 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ba3RMam4temxLcnhqRkhQZjRZMVczWVhYUnQ2Z1VXWWpHYU9Pa1RaQ2hXeVcxUU9PanNiNUdnWWRfN1laYjhQZzFBWVN4Nnl4ZWNmZzk5bHRpUjI0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "geminiエージェント",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 16 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRujDxTtXyHg2iSdb-93vuPkA1YgVjIEV2igK18dK_zRuVzIYUuRkfc0dRnD8Q",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "グーグルが「Geminiエージェント」を投入…メタ「Muse」に対する決定的な優位性を武器に（海外）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRujDxTtXyHg2iSdb-93vuPkA1YgVjIEV2igK18dK_zRuVzIYUuRkfc0dRnD8Q"
+      },
+      {
+        "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+        "source": "ITmedia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpU6vDHi1mHxkZJaWLReqGFKeoM_FgYpDmxMIqFE7-oJ9RFtWt3pDi_6UOi30"
+      },
+      {
+        "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放 日本も対象に",
+        "source": "ASCII.jp",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Pgfz1wgRa04tKBzMWi7D_fYaOp5zjxxcl9WVzHByvE3nMgLh4ccwskv9qhs"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "4dd83b4704b57f7f",
+  "created_at": "2026-12-17T08:41:20.185038+05:30",
+  "image_retry_after": 1797498875,
+  "image_retry_version": 22
+}
