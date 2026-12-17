@@ -1,0 +1,73 @@
+{
+  "title": "Wohngeld-Reform: Keine Erhöhung im Jahr 2027 beschlossen",
+  "description": "Der Bundestag hat eine Reform des Wohngelds verabschiedet, die für das Jahr 2027 keine Erhöhung vorsieht. Kritiker warnen vor finanziellen Belastungen für Mieter.",
+  "category": "Politik",
+  "image_query": "German Bundestag building Berlin, housing policy, apartment building",
+  "keywords": [
+    "Wohngeld 2027",
+    "Wohngeld Reform Bundestag",
+    "Wohngeld Nullrunde",
+    "Mietzuschuss Deutschland"
+  ],
+  "paragraphs": [
+    "Der Deutsche Bundestag hat eine Reform des Wohngelds beschlossen, die für das kommende Jahr 2027 keine Erhöhung der Leistungen vorsieht. Wie unter anderem die Tagesschau berichtet, bleibt das Wohngeld damit auf dem aktuellen Stand, was in der politischen Debatte bereits als „Nullrunde“ kritisiert wird.",
+    "Medienberichten zufolge äußern Kritiker Bedenken hinsichtlich der Auswirkungen auf Mieter, die durch ausbleibende Anpassungen bei steigenden Lebenshaltungskosten belastet werden könnten. Während die Bundesregierung die Reform auf den Weg brachte, lehnten parlamentarische Gremien weitergehende Anträge, etwa zu verstärkten Investitionen in den sozialen Wohnungsbau, ab."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Telepolis - Wohngeld-Nullrunde: Was sie Mieter kostet und was der Staat spart",
+      "url": "https://www.telepolis.de/article/Wohngeld-Nullrunde-Was-sie-Mieter-kostet-und-was-der-Staat-spart-11562801.html"
+    },
+    {
+      "title": "tagesschau.de - Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
+      "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+    },
+    {
+      "title": "taz.de - „Zickzackkurs mit Existenzängsten“",
+      "url": "https://taz.de/Wohngelderhoehung-faellt-2027-aus/!6237941/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wohngeld",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 17 Dec 2026 00:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFH-sjHWypim9FesE2zjR16d40uysa9XlmBR2IgYYio0edbnnjhW3JXem8gXQ",
+    "source": "Telepolis",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wohngeld-Nullrunde: Was sie Mieter kostet und was der Staat spart",
+        "source": "Telepolis",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFH-sjHWypim9FesE2zjR16d40uysa9XlmBR2IgYYio0edbnnjhW3JXem8gXQ"
+      },
+      {
+        "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7fw8ihRwj2SLlEFE14ings_TqRdzQRqydpucYHuLawS93iXQcOJG6Dx8ZA2Q"
+      },
+      {
+        "title": "„Zickzackkurs mit Existenzängsten“",
+        "source": "taz.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxj51X9g2TQC2NXjhbfq_N-5w3KnxeU3WhvCOBt4x1ozMu3isJkRs-XuW3dOI"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "13c003a58047a9a4",
+  "created_at": "2026-12-17T14:40:48.225564+05:30",
+  "image_retry_after": 1797522034,
+  "image_retry_version": 22
+}

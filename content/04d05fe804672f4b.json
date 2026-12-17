@@ -1,0 +1,117 @@
+{
+  "title": "Aktuelle Berichte über Sachschaden bei Unfällen und Einbrüchen",
+  "description": "Ein Überblick über aktuelle Vorfälle in Deutschland, bei denen Sachschaden durch Verkehrsunfälle, Einbrüche und technische Defekte entstanden ist.",
+  "category": "Nachrichten",
+  "image_query": "police investigation, car accident, broken window, property damage",
+  "keywords": [
+    "Sachschaden",
+    "Verkehrsunfall",
+    "Einbruch",
+    "Polizeimeldungen",
+    "Unfallursachen"
+  ],
+  "paragraphs": [
+    "In den vergangenen Tagen wurden aus verschiedenen Regionen Deutschlands zahlreiche Vorfälle gemeldet, die zu erheblichem Sachschaden führten. Neben Verkehrsunfällen, die teilweise unter Drogeneinfluss oder durch Bedienfehler beim Ausparken verursacht wurden, verzeichnen Polizeidienststellen vermehrt Einbrüche in Pfarramts- und Gaststättengebäude.",
+    "Die Schadenssummen variieren dabei stark je nach Vorfall. Während bei kleineren Auffahrunfällen oder Einbrüchen wie in Görlitz Schäden im niedrigen vierstelligen Bereich gemeldet wurden, beziffern Behörden die Folgen bei anderen Einbrüchen, etwa in Aulendorf oder bei einem Autounfall in Moritzburg, auf jeweils rund 30.000 Euro. Auch technische Defekte, wie ein Kabelbrand in einem Traforaum in Papenburg, führten zu Sachschäden."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Presseportal - POL-ME: Verkehrsunfall unter Drogeneinfluss: Hoher Sachschaden - 2612065",
+      "url": "https://www.presseportal.de/blaulicht/pm/43777/6411829"
+    },
+    {
+      "title": "Express - Heftiger Crash in NRW: Fahrer stand unter Drogeneinfluss",
+      "url": "https://www.express.de/nrw/unfall-in-langenfeld-nrw-fahrer-auf-drogen-kracht-in-bmw-1441837"
+    },
+    {
+      "title": "polizei.news - Unfall beim Anfahren – Drogenschnelltest bei Transit-Fahrer (37) positiv",
+      "url": "https://polizei.news/2026/12/16/unfall-beim-anfahren-drogenschnelltest-bei-transit-fahrer-37-positiv/"
+    },
+    {
+      "title": "Stadt Papenburg - Hoher Sachschaden durch Kabelbrand im Traforaum - Stadt Papenburg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzJSdmRSMVhNT1Y1cUxfZTZGQmNGVnRkWTFhd3VodWdkbGEtQ21CVDg4Z2VkYUVzOTlHYnp2NHJSNlQxTDBHeExLSnRnTjBsM2RHcXN6V2RqZTA4WjJyQy1UeTdJakFjQkg2dFhvMXBpVlJxbVVXQy1nZXNrbkNocjE0VG9Ec1hRal9kU090NFFLaEdna1JRYzVlc0JXeUxjOEVpLWVhTEVFcXJEUW1wOFdKdEo?oc=5"
+    },
+    {
+      "title": "BSAktuell - Einbruch in Pfarramt am Neunkirchenweg in Ulm: Sachschaden höher als Beute - BSAktuell",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGF5UlBsbzlvZXhhYlIxbS02bnI3UUJoX09rTjVZVUw5aEJzM2RRdGdhQk1jRTRUR1RFVk5qLVA5M1BpdndYS0RHb2pCNGJnNGFjWDQ5QkZBVzJQVDVOWmI1TmRlNTN0bGIxSFl2X1U0c213V3FfalJ4Zk85OVo5MWhGbENxQ0gtMkRkOHo3bm9oMzRpTDJVNHhrWVNJb2x2TVpYcEtCVW9PUFJCSGNQdWhoSlZmbTB5TUR6dy14VkRWRW5xLVo0UUNaMFp2RmctaHpWNHpYY3RoU2M?oc=5"
+    },
+    {
+      "title": "DNN - Dresdner Neueste Nachrichten - Moritzburg: Zwei Verletzte und 30.000 Euro Sachschaden nach Autounfall - DNN - Dresdner Neueste Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekl2MHc0MlNQdm5MQjZpZll3a3VTeTZJXzA4aFZuY2JUUXh4UE8tNzlTYTY2UHZlUGttcGpqWEE5NDJNcjJobjJFZDdwZ0dsXzBNeTVTNXhPS1VyNF9fbkRKYTlRRElyNlEza0JubGhUbEhwWF81T2xLSEFUSTZwZzVVcGt6MF93bkNwWjFOVDk5ZmFKbnY4S1dRcUIzM20zd1ZydGdyWlZrYzJ1d2t4Rkpma1lTcl9QXzRBcDVEQ3pMVk91RV9ObXphUUIzSEJ60gHsAUFVX3lxTE1ZY2U1QXdQeS03OVJVUGJOOTlMdHZUcWRMNnA3RDliODBqZ1JBRVpiYVNWTEVTcVYxYi1OM1ZEMnFia055dFA2YnJ1aFhnQWlJTlMxWVdOQTQ2bFJBWXFlLVlGS0phN1RreXpHM2psdHRqemZ3aEd3Q0p1LVV6NF9WYWJ0VUlwUWhuTlZOQzduV0NWYko0SXZ4c2RTNkNCWURnTjMyUUVOSVhFQ1FSLUNZcVFmT1JRNGJ5RjBIX0c0TDJ2TlVUVk11UTB4ZDU3SlRLYlVMWGtsTTNYMnQ5bmxpSmtXWktJZmxsWUdr?oc=5"
+    },
+    {
+      "title": "News.de - Polizei-News Wilhelmshaven, 17.12.26: Beim Ausparken Gas- und Bremspedal verwechselt - Sachschaden an zwei Fahrzeugen - News.de",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0ZsOTI4QTJtajJkcURLV2lkS0VDNU1FdWRIWElJVVRScTJFRUFaZGc1QnNrQnBHbU1MMWtPZ2dGY1JXWG5MZ3ZXUjZqVTJPcS1RZ3NmWU5Da1pMME1wZVJTbExIUmNVZGJDXzVseTVXM0ZHZndpdHRaOHYxX3FpMmlwZjd0UE41YVR6M0VoOGpXV1RZZmQ2VUpYRzFIV21RMDRzczZOMjR5d1U0cEdZLTAySGY2cFNlMEQyMjB1UTF4SHQ1dWdn?oc=5"
+    },
+    {
+      "title": "Die Glocke - Zwei Autos in Beelen zusammengestoßen – hoher Sachschaden - Die Glocke",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZnhSZDdueG5HMjRuWF91WExTVElpRVJlZGQwbnBYNmRLendJdWlyN3ZFWlRjUnEzRnYzREpzc2EyeExxU1ptTmk5UERldi1qV1EzcDd1X0pDU0NaTTIzRnI5TUdubXl5R2owTzZqanpEdDh3VnZKRzh1c2c2WTlBTHdFQjZwekVwaUVLNlIyYVRwaENHUWhWMVRMeFJlQTdEME1FOEZHSHJpUXhyQkZESnRkYkRUeVNMQkdiNnZEcHg1Zw?oc=5"
+    },
+    {
+      "title": "Wochenblatt News - Einbruch in Aulendorf: 30.000 Euro Sachschaden - Wochenblatt News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlFVcWZNNTZkaVhGQzJDaXY1NzRXZFZzRm9kWDhtNTByOFZWSE92TzI3Ui1SNGNkT0V5YkJmamVxT09QUWtVR1U5VmRWVDc1QmxNMDMwcGJsaDdZMWp1TGlNQy1MUjdBVTVxWVBpWE12SUtZQnMzSHdUSkZwek9kbnJmYmJYb1FnTDZnMUhqR2xqSldUeEtUeUtVd01UR3kwd2ZxMXY1V3Bidw?oc=5"
+    },
+    {
+      "title": "dieBildschirmzeitung - Einbruch in Gaststätte – 30.000 € Sachschaden - dieBildschirmzeitung",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOVBjcXZEczRvblhlR0VHalhuMFlYV3MyTFBxQUkycVZJTjBCanV1akFvRGltTVNaYnpPaVA2UG1DeWhTMnVaZEF5aUplU2hZc01mY3g0Q0tSMjM1T0xvcHJTMW1HWGgzR3Y4R0lHQmpLbjJhT0U1VVNfMllYNHB2cnVCYVFPSHBIT2w5dEtoakVhZGdtbnlfNDZn?oc=5"
+    },
+    {
+      "title": "Augsburger Allgemeine - 3000 Euro Sachschaden bei Auffahrunfall in Landsberg - Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekdyZjVfUWJfNm8xOTJ0bEE0ay1ZWi15eVR0R2JZdVc5THgtazdXTG1IdG9oQVZNMnZXQ0NtN2VfcXZNRWc2amRWLTVIdk9TUHp2cDc1X1VsbkhPRW8tUFE1U2M0RnhwS1F4cmVrNjZyTlNZRTl5ZF9rWWgwYUxOZVpUbjd3VU1mMXNOYnFXOWo4RmVDSy1kNDJMaUpvaFIyX3Baclhxd1lOSkZVNFE?oc=5"
+    },
+    {
+      "title": "Blaulicht Ticker - Wohnungseinbruch in Görlitz: 1.000 Euro Sachschaden - Blaulicht Ticker",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZTNQSTdmZTNYMXBTWUhSNmw5enpkblBuSnFJRzdZOXZfZ0J3bTVpVngwNFRzdVdQVGN1MmlVUFVMd3FEcUpVU3FKNXg3SVFNdHVpdmZjYWRkSjZ1UEwwM2JSTXE3R1hjaThBX0JlYzNmTTZ1a0ZsRWl1Q01VcFVPNXRwVGk4UEQ0MU5PZ2JVdjgyZ3M?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sachschaden",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZSopnWdUs-iA95wu-78uT1eVXw7ZXCwgFPl3fir3GeWLwKLZjySm9PqOcxbo",
+    "source": "Presseportal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "POL-ME: Verkehrsunfall unter Drogeneinfluss: Hoher Sachschaden - 2612065",
+        "source": "Presseportal",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZSopnWdUs-iA95wu-78uT1eVXw7ZXCwgFPl3fir3GeWLwKLZjySm9PqOcxbo"
+      },
+      {
+        "title": "Heftiger Crash in NRW: Fahrer stand unter Drogeneinfluss",
+        "source": "Express",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrJnpZ59GsaGB6XkwG-lT5fsnCf_RB8F4C_el1RIigDhOcE4NAaK7bd0eS7H8"
+      },
+      {
+        "title": "Unfall beim Anfahren – Drogenschnelltest bei Transit-Fahrer (37) positiv",
+        "source": "polizei.news",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwD7HKv3BIgl3U3AUBukSyUn5G6gUWysAi7IYfOCzGuEMJxxA2SoR-zqBIwbI"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "04d05fe804672f4b",
+  "created_at": "2026-12-17T14:50:54.201764+05:30"
+}

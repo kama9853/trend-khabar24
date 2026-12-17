@@ -1,66 +1,73 @@
 {
-  "title": "অস্ট্রেলিয়ার বিপক্ষে টেস্ট ম্যাচে ড্যারিল মিচেলের পারফরম্যান্স",
-  "description": "অস্ট্রেলিয়ার বিপক্ষে টেস্ট সিরিজে নিউজিল্যান্ডের ব্যাটার ড্যারিল মিচেলের পারফরম্যান্স এবং ম্যাচের পরিস্থিতি নিয়ে বিস্তারিত তথ্য।",
-  "category": "Sports",
-  "image_query": "Daryl Mitchell cricket match action",
+  "title": "আইপিএল নিলামের আগে পিএসএলে নাম লেখালেন ড্যারিল মিচেল",
+  "description": "আসন্ন আইপিএল নিলামের ঠিক আগেই পাকিস্তান সুপার লিগে (পিএসএল) নাম লিখিয়েছেন নিউজিল্যান্ডের ক্রিকেটার ড্যারিল মিচেল।",
+  "category": "ক্রীড়া",
+  "image_query": "Daryl Mitchell cricket player",
   "keywords": [
     "ড্যারিল মিচেল",
-    "নিউজিল্যান্ড বনাম অস্ট্রেলিয়া টেস্ট",
-    "ক্রিকেট সংবাদ",
-    "ড্যারিল মিচেল ব্যাটিং"
+    "পিএসএল",
+    "আইপিএল নিলাম",
+    "নিউজিল্যান্ড ক্রিকেট"
   ],
   "paragraphs": [
-    "অস্ট্রেলিয়ার বিপক্ষে চলমান টেস্ট ম্যাচে নিউজিল্যান্ডের ব্যাটারদের পারফরম্যান্স নিয়ে আলোচনা চলছে। ক্রিকইনফো এবং দ্য ডেইলি স্টারের প্রতিবেদন অনুযায়ী, নিউজিল্যান্ডের ব্যাটাররা অস্ট্রেলিয়ান বোলারদের বেশ চ্যালেঞ্জের মুখে ফেলেছেন।",
-    "যদিও বিভিন্ন সংবাদমাধ্যমে নিউজিল্যান্ডের ব্যাটারদের লড়াইয়ের কথা উল্লেখ করা হয়েছে, তবে ড্যারিল মিচেলের ব্যক্তিগত পারফরম্যান্সের সুনির্দিষ্ট তথ্য এই শিরোনামগুলোতে স্পষ্টভাবে উঠে আসেনি। ফলে তার বর্তমান ম্যাচের অবদান সম্পর্কে বিস্তারিত তথ্যের অভাব রয়েছে।"
+    "আসন্ন আইপিএল নিলামের আগে পাকিস্তান সুপার লিগে (পিএসএল) খেলার সিদ্ধান্ত নিয়েছেন নিউজিল্যান্ডের তারকা ক্রিকেটার ড্যারিল মিচেল। নাগরিক টিভি এবং বিডিনিউজ২৪-এর প্রতিবেদন অনুযায়ী, আইপিএল নিলামের ঠিক আগেই তিনি পিএসএলে নাম লিখিয়েছেন।",
+    "২৪ আপডেট নিউজের তথ্যমতে, লাহোর কালান্দার্স তাকে ১০ লাখ ডলারে দলে নিয়েছে। তবে এই বিষয়ে বিস্তারিত আর কোনো তথ্য সরবরাহ করা হয়নি।"
   ],
-  "verified": false,
-  "requires_review": true,
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
-    1,
-    2
+    7,
+    8,
+    10
   ],
   "sources": [
     {
-      "title": "Cricinfo - Australia tested by Test cricket in the slow lane",
-      "url": "https://www.cricinfo.com/story/australia-tested-by-test-cricket-in-the-slow-lane-in-perth-1566414"
+      "title": "nagorik tv - আইপিএল নিলামের আগে পিএসএলে নাম লেখালেন ড্যারিল মিচেল - nagorik tv",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBpQVpVLVdUMUc1R25oc2FUNF95Rmp0OHFpVkRZYmkxeEplM0JiR0hDMWg1TU5YQjBXTm5kXzBwczg?oc=5"
     },
     {
-      "title": "The Daily Star - Starc equals Anderson’s record with 29th first-over wicket as Conway, Nicholls frustrate Australia",
-      "url": "https://www.thedailystar.net/sports/cricket/news/starc-equals-andersons-record-29th-first-over-wicket-conway-nicholls-frustrate-australia-4357506"
+      "title": "bdnews24.com - আইপিএল নিলামের আগে পিএসএলে ব্রেসওয়েল-মিচেল, ‘প্রস্তাব প্রত্যাখ্যান’ ব্রুকের - bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iR1VGWmdBd3JOMHNIZGo4YkUtQ0RkNW1JbGFUMzIzYzZhWGdiUVBRY1o2cXNnZkJ0N1VhTWhYMEJVUmRvMmRMdFhMN1hWRHN6c3EtUGZ3OHMtZw?oc=5"
+    },
+    {
+      "title": "24updatenews - আইপিএল নিলামের আগেই ১০ লাখ ডলারে মিচেলকে নিল লাহোর - 24updatenews",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DYTdlZzZBQnhhZVplMzFLTUV4bkpDTWJpZUNzTC1rY0hRbDFCQmxVazZWaDAwb3h2WW5Gb0U0a1M2T0RSYUpuRFJRVllPeWVnTFZ1WGln?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "daryl mitchell",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Fri, 11 Dec 2026 19:20:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 00:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkIwiBdLH7qDvyEZXoq2U7AZCWpZ92TI5uY0BcPsrq1ybNszeS6SIQzjq2K8c",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3cdkvSNSb7xyjG9z6-LCwWJGaanwUOc6SPI8MJKji6yLXUJhMw_WFdwerypk",
     "source": "Cricinfo",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Australia tested by Test cricket in the slow lane",
+        "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
         "source": "Cricinfo",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkIwiBdLH7qDvyEZXoq2U7AZCWpZ92TI5uY0BcPsrq1ybNszeS6SIQzjq2K8c"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3cdkvSNSb7xyjG9z6-LCwWJGaanwUOc6SPI8MJKji6yLXUJhMw_WFdwerypk"
       },
       {
-        "title": "Starc equals Anderson’s record with 29th first-over wicket as Conway, Nicholls frustrate Australia",
-        "source": "The Daily Star",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsItj36MbmQ_gu6HN0cBHeuIlYOZa4epUoANHZ2uxBZNpIWHosqgfkLObM83U"
+        "title": "Kohli closes in No.1 ranking following Vizag ODI century",
+        "source": "ICC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdWvlPrOBF0YvMqCZi4ppo7sq9VHRdj0GHCum2VnPRPg9HrjVL3rMLtqwOB_M"
       },
       {
-        "title": "Debutant Clayton out for 144, Cummins gets ovation as Australia make 379",
-        "source": "Prothom Alo English",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRMcAUxGv63ucnjfc6tbubaYOMTOSw9D9GHWtgd3-pmJYnEQXYAIaMLn0BT70"
+        "title": "Kohli threatens Gill’s top spot after Visakhapatnam ton | The Daily Guardian - newspaper",
+        "source": "Magzter",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTjauKnTqaUUkVwnLTFydIy_feNzVlb5j7ckjAauUlYLQmk-iZXLGIZA3wbeg"
       }
     ]
   },
-  "date": "2026-12-12",
+  "date": "2026-12-17",
   "slug": "ce56d35afde66f6d",
-  "created_at": "2026-12-12T10:35:01.423622+05:30"
+  "created_at": "2026-12-17T14:39:32.323852+05:30",
+  "image_retry_after": 1797522057,
+  "image_retry_version": 22
 }

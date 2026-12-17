@@ -1,0 +1,66 @@
+{
+  "title": "Previsão do tempo hoje: confira as condições climáticas em Goiás",
+  "description": "Veja a previsão do tempo para hoje em cidades de Goiás, incluindo Monte Alegre de Goiás e Goiânia, com informações sobre a nebulosidade.",
+  "category": "Clima",
+  "image_query": "weather forecast Brazil, Goias state, clouds, sky",
+  "keywords": [
+    "previsão do tempo hoje",
+    "tempo em Goiás",
+    "clima em Goiânia",
+    "previsão do tempo Monte Alegre de Goiás"
+  ],
+  "paragraphs": [
+    "A previsão do tempo para hoje em Monte Alegre de Goiás, segundo o G1, indica um dia de sol com muitas nuvens, alternando com períodos de céu nublado, mantendo a nebulosidade durante a noite.",
+    "Em Goiânia, o portal Terra informa que a previsão do tempo para esta quinta-feira detalha como ficará o clima na capital goiana ao longo do dia."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Previsão do tempo hoje para Monte Alegre de Goiás (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "url": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-monte-alegre-de-goias-go-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
+    },
+    {
+      "title": "Terra - Previsão do tempo em Goiânia hoje: veja como fica o clima nesta quinta-feira",
+      "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-goiania-hoje-veja-como-fica-o-clima-nesta-quinta-feira,17028c4dd6c7710a806c74dddd5644e1t3x78owv.html"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "previsão do tempo para hoje",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ09lZTCv1fqkBYOYISsW1Qj9auvKIQJJEl_qtBBLCVjzERUS0YGimGv40Hx1U",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para Monte Alegre de Goiás (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ09lZTCv1fqkBYOYISsW1Qj9auvKIQJJEl_qtBBLCVjzERUS0YGimGv40Hx1U"
+      },
+      {
+        "title": "Previsão do tempo em Goiânia hoje: veja como fica o clima nesta quinta-feira",
+        "source": "Terra",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqvKE20l8Htq7L3dyEm8q1e5BGXjyRtsZFYWydTRTaw5HzkgrKnjTjOGl_WXg"
+      },
+      {
+        "title": "Previsão do tempo hoje para Novo Planalto (GO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVdP7Ltc2EB8xGfqlo3oQS6qo53JD6T3G8T3WoRY5dnYwP37iSExZlmaj6Z-c"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "21f7ea07b8a43c38",
+  "created_at": "2026-12-17T14:43:17.828228+05:30"
+}

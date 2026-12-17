@@ -1,0 +1,76 @@
+{
+  "title": "Séisme de magnitude 3 ressenti près de Colmar",
+  "description": "Un tremblement de terre de magnitude 3 a été enregistré et ressenti dans la nuit près de Colmar, dans le Haut-Rhin.",
+  "category": "Faits divers",
+  "image_query": "seismograph, Colmar city, Alsace landscape",
+  "keywords": [
+    "tremblement de terre Colmar",
+    "séisme Haut-Rhin",
+    "séisme ressenti Alsace",
+    "magnitude séisme Colmar"
+  ],
+  "paragraphs": [
+    "Un séisme d'une magnitude de 3 a été signalé dans la nuit du mercredi 16 au jeudi 17 décembre 2026 à proximité de Colmar, dans le département du Haut-Rhin. Le phénomène a été ressenti par les habitants de la zone, ainsi que dans certaines parties des Vosges.",
+    "Plusieurs sources, dont les Dernières Nouvelles d'Alsace et Volcano Discovery, confirment la secousse. Les autorités et les services de surveillance géologique ont enregistré cet événement sismique, qui a suscité des interrogations parmi la population locale quant à son intensité."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Les Dernières Nouvelles d'Alsace - Haut-Rhin. Un séisme de magnitude 3 a été ressenti dans la nuit près de Colmar",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/17/un-seisme-de-magnitude-3-a-ete-ressenti-dans-la-nuit-pres-de-colmar"
+    },
+    {
+      "title": "Remiremont Vallées - Un tremblement de terre ressenti dans les Vosges en pleine nuit ce jeudi",
+      "url": "https://remiremontvallees.com/2026/12/17/un-tremblement-de-terre-ressenti-dans-les-vosges-en-pleine-nuit-ce-jeudi/"
+    },
+    {
+      "title": "jds.fr - La terre a tremblé cette nuit près de Colmar : avez-vous ressenti le séisme ?",
+      "url": "https://www.jds.fr/colmar/actu/la-terre-a-tremble-cette-nuit-pres-de-colmar-avez-vous-ressenti-le-seisme-1897725_A"
+    },
+    {
+      "title": "Volcano Discovery - Faible séisme de magnitude 3.0 frappe près de Colmar (Haut-Rhin, Alsace-Champagne-Ardenne-Lorraine) - Volcano Discovery",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMmNmbHRJclBtMnd3cWwxbElCUUNBMlR4bFdlanMzSGdqbmZXS1ZOeUVKdkZzZnRrc2M2Z0pMUFBYbWtncm1HX2VEcF9ULXZuTURqZmROc1gwRERKR3VvRDFFeHlBVGFXSlA0OWtMMUx1RVhTRTBETGJfT2libWppMm45dGJSMGJDdGJla0Y2QTkzLW9fOEMyS2dpSVVSeWlrT0pCUFBOcHAyamJ3YTE2TzNWdVJTLXktUmJDUHFXWTFfS3A5YVF6dGJ1Q2VYSGdybUphcXdPVTBDYlZZVEczYXpXendVdWx4eVhrbkJLaEFqZ2VfRVE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tremblement colmar",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdGrVmkbN4EL8nzA5mkuAsHxaTaf50Mr5lgaEWDXHgZ9IGB83VAuSvZhnnEDI",
+    "source": "Les Dernières Nouvelles d'Alsace",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Haut-Rhin. Un séisme de magnitude 3 a été ressenti dans la nuit près de Colmar",
+        "source": "Les Dernières Nouvelles d'Alsace",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdGrVmkbN4EL8nzA5mkuAsHxaTaf50Mr5lgaEWDXHgZ9IGB83VAuSvZhnnEDI"
+      },
+      {
+        "title": "Un tremblement de terre ressenti dans les Vosges en pleine nuit ce jeudi",
+        "source": "Remiremont Vallées",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoFs3bd-vyhoS9KqpMenXSfb5GNfl59owzN2iwB77ikE1S424pjQqDs4_9dXY"
+      },
+      {
+        "title": "La terre a tremblé cette nuit près de Colmar : avez-vous ressenti le séisme ?",
+        "source": "jds.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiWOQg9zylN1FqJvYZ0ZvODtWVXHYeMXFag6mj0cKAhRAtAOz0G35Nv3_acH0"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "32cf3926e198e048",
+  "created_at": "2026-12-17T14:42:58.785564+05:30"
+}

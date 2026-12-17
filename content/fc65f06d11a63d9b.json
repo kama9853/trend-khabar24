@@ -1,0 +1,78 @@
+{
+  "title": "Affinity Water supply disruption affects thousands in Baldock",
+  "description": "Thousands of residents in Baldock are facing water supply issues following a burst water main, with reports indicating significant service interruptions.",
+  "category": "Local News",
+  "image_query": "Baldock water main burst, Affinity Water repair, Hertfordshire water supply",
+  "keywords": [
+    "Affinity Water Baldock",
+    "Baldock water supply cut",
+    "Hertfordshire burst water main",
+    "Baldock water outage"
+  ],
+  "paragraphs": [
+    "Thousands of residents in Baldock have been left without water following a burst water main, according to reports from the BBC and The Comet. The disruption has impacted a significant number of households in the area.",
+    "The Comet reports that the water supply was scheduled to be cut off for approximately 22,000 residents starting from 4pm to facilitate repairs. The incident has caused widespread service interruptions across the affected Hertfordshire community."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "BBC - Thousands left without water after Baldock main bursts",
+      "url": "https://www.bbc.co.uk/news/articles/cwe855mljy6no"
+    },
+    {
+      "title": "The Comet - Water cut-off to leave 22,000 residents without supply from 4pm",
+      "url": "https://www.thecomet.net/news/26824651.baldock-water-supply-cut-off-22-000-residents/"
+    },
+    {
+      "title": "cwibc.co.id - Burst Water Main Cuts Supply to 22000 Hertfordshire Residents",
+      "url": "https://cwibc.co.id/en/baldock-water-main-burst"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Burst Water Main Cuts Supply to 22000 Hertfordshire Residents - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUHlaS3V0OVRsOG5rMkhoZU93ZEVpT1ZQTnNTb3BXdnh5LWc0cWU1Mk94b0k4RVBBZFJtVm81czlIdWN4WG1wODA3aTBOWWZybGZyY1REMjNhUkdZYnFSVFJicmRsUk0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "affinity water baldock",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 00:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV5d22ZQz081uiBZjE2yPvm3uupP9oqPQ48wRUF6ZemSaiGuGsZPVv7P8E6Y",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Thousands left without water after Baldock main bursts",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRV5d22ZQz081uiBZjE2yPvm3uupP9oqPQ48wRUF6ZemSaiGuGsZPVv7P8E6Y"
+      },
+      {
+        "title": "Water cut-off to leave 22,000 residents without supply from 4pm",
+        "source": "The Comet",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJF3--QgafLR_iEtzsbJ2hKkzkqDLy9IdIxOfXilxeQujYRs3ZbzuutN0NiGw"
+      },
+      {
+        "title": "Burst Water Main Cuts Supply to 22000 Hertfordshire Residents",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcFjlgYlfBi2xu7D3Ybo6l0blUDJNmv0O2-JWFHJyPBA5ZiTRONKhglLAODHk"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "fc65f06d11a63d9b",
+  "created_at": "2026-12-17T14:35:54.419075+05:30",
+  "image_retry_after": 1797522224,
+  "image_retry_version": 22
+}

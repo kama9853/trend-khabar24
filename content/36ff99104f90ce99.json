@@ -1,0 +1,68 @@
+{
+  "title": "نظرة على مستويات نسبة الدين إلى الناتج المحلي الإجمالي في الاقتصادات الكبرى",
+  "description": "تقرير حول تصنيفات الدول بناءً على نسبة الدين إلى الناتج المحلي الإجمالي وتأثير الأعباء المالية على الاقتصادات العالمية الكبرى.",
+  "category": "اقتصاد",
+  "image_query": "global economy, government debt chart, financial statistics, international finance",
+  "keywords": [
+    "نسبة الدين إلى الناتج المحلي الإجمالي",
+    "اقتصاد عالمي",
+    "ديون الدول",
+    "مؤشرات اقتصادية"
+  ],
+  "paragraphs": [
+    "أشارت تقارير صادرة عن Visual Capitalist وCNBC TV18 إلى وجود تباين في مستويات نسبة الدين إلى الناتج المحلي الإجمالي بين الاقتصادات الكبرى حول العالم، حيث يتم تصنيف الدول بناءً على حجم الأعباء المالية التي تواجهها.",
+    "تأتي هذه البيانات في وقت يراقب فيه المحللون الاقتصاديون استدامة الديون الحكومية وتأثيرها على النمو الاقتصادي العالمي، مع التركيز على الدول التي تسجل أعلى معدلات مديونية ضمن مجموعة العشرين."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Visual Capitalist - Ranked: Countries With the Highest Debt-to-GDP Ratios in 2026",
+      "url": "https://www.visualcapitalist.com/ranked-government-debt-to-gdp-by-country-2026/"
+    },
+    {
+      "title": "CNBC TV18 - G20 government debt: Major economies with the heaviest debt burden and where India ranks",
+      "url": "https://www.cnbctv18.com/photos/world/g20-countries-government-debt-to-gdp-ratio-japan-italy-us-india-20055158.htm"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "debt-to-gdp ratio",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 16 Dec 2026 21:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9sRvS3Ywl0CVfiwEkBOpOJX7nVX34Ope79dhfmTFZvhO7KxsofWd2YmifhC0",
+    "source": "Visual Capitalist",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ranked: Countries With the Highest Debt-to-GDP Ratios in 2026",
+        "source": "Visual Capitalist",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9sRvS3Ywl0CVfiwEkBOpOJX7nVX34Ope79dhfmTFZvhO7KxsofWd2YmifhC0"
+      },
+      {
+        "title": "G20 government debt: Major economies with the heaviest debt burden and where India ranks",
+        "source": "CNBC TV18",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmqsW_3-Cl8HE6-3c1sly50s6XSP7NqE6PIphk4ybHL1fkjiHB3AqDcDaLeXg"
+      },
+      {
+        "title": "Is There a Tipping Point for US Debt?",
+        "source": "The Daily Economy",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EJZeQI8EICZw3rcruzPOvYcUScoq_bXku-N4qwPhaCV90HPY4Na2XsKNVC4"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "36ff99104f90ce99",
+  "created_at": "2026-12-17T14:49:30.800027+05:30",
+  "image_retry_after": 1797521593,
+  "image_retry_version": 22
+}

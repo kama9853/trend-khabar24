@@ -1,0 +1,72 @@
+{
+  "title": "いすゞ自動車、トラックのリコールを届け出　エンジン等の不具合で約22万台",
+  "description": "いすゞ自動車がトラックのエンジンや電気装置に不具合があるとして、大規模なリコールを届け出ました。対象は22万台超にのぼります。",
+  "category": "経済",
+  "image_query": "Isuzu truck, Isuzu logo, vehicle recall",
+  "keywords": [
+    "いすゞ",
+    "リコール",
+    "トラック",
+    "エンジン不具合",
+    "いすゞ自動車"
+  ],
+  "paragraphs": [
+    "いすゞ自動車は、トラックのエンジンや電気装置に不具合があるとして、大規模なリコールを届け出ました。複数の報道によると、対象となるのはトラック5車種などで、その数は22万台を超えるとされています。",
+    "NHKや朝日新聞などの報道によれば、今回のリコールはエンジンや電気系統の不具合に対応するものです。対象車種や詳細な不具合の内容については、各報道機関が報じており、安全確保のための措置が進められています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - いすゞ自動車 トラック5車種 約22万台 リコール",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93086"
+    },
+    {
+      "title": "Yahoo!ニュース - いすゞ、トラック3車種リコール エンジンに問題（共同通信）",
+      "url": "https://news.yahoo.co.jp/articles/e90e980253ba6faa8a8e303879cbb3ff244f8d4f"
+    },
+    {
+      "title": "朝日新聞 - いすゞが22万台超リコール届け出 エンジン、電気装置に不具合",
+      "url": "https://www.asahi.com/articles/ASVDK262DVDKUTIL020M.html"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "いすゞ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 00:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq4qCjnwmMFrHdjG4fIlLAW1Hy2R5k6TRCc_YkKx4Cbn6ogXVYjTMbet5mBis",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "いすゞ自動車 トラック5車種 約22万台 リコール",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq4qCjnwmMFrHdjG4fIlLAW1Hy2R5k6TRCc_YkKx4Cbn6ogXVYjTMbet5mBis"
+      },
+      {
+        "title": "いすゞ、トラック3車種リコール エンジンに問題（共同通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk"
+      },
+      {
+        "title": "いすゞが22万台超リコール届け出 エンジン、電気装置に不具合",
+        "source": "朝日新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBb60EAQRKjvVATvO4EPVgbW06ESx_RvvHc4goPw9f5VoQhE95quTRW-nSibY"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "f3d0f4fe320ebbee",
+  "created_at": "2026-12-17T14:43:40.835053+05:30"
+}

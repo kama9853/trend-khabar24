@@ -1,0 +1,73 @@
+{
+  "title": "Sécurité informatique : des correctifs critiques pour la faille PHP attendus ce jeudi",
+  "description": "Le langage PHP déploie ce jeudi des correctifs de sécurité critiques sur l'ensemble de ses branches supportées pour corriger des vulnérabilités identifiées.",
+  "category": "Technologie",
+  "image_query": "PHP programming language logo, cybersecurity server protection, software update",
+  "keywords": [
+    "faille PHP",
+    "mise à jour PHP",
+    "sécurité informatique",
+    "correctifs critiques PHP"
+  ],
+  "paragraphs": [
+    "Le langage de programmation PHP a annoncé le déploiement de correctifs de sécurité critiques ce jeudi 17 décembre 2026. Selon plusieurs sources, dont MacGeneration et Enerzine, ces mises à jour concernent l'ensemble des branches actuellement supportées par le projet.",
+    "Cette intervention vise à corriger des vulnérabilités identifiées, une mesure de sécurité essentielle pour les administrateurs de sites web, notamment ceux utilisant des systèmes comme WordPress. Les utilisateurs sont invités à appliquer ces correctifs rapidement pour protéger leurs infrastructures contre d'éventuelles exploitations malveillantes."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "MacGeneration - Sécurité : PHP s'offre une saison 3 de correctifs critiques ce jeudi",
+      "url": "https://www.macg.co/ailleurs/2026/12/securite-php-soffre-une-saison-3-de-correctifs-critiques-ce-jeudi-313173"
+    },
+    {
+      "title": "Cyberattaque.org - PHP lance une nouvelle alerte : des failles critiques seront dévoilées ce jeudi - Cyberattaque.org",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEY5bjZKYVZISW9WaDJaQ19PamFCYmFwT0QxS1VOQnJ4YnhJQTk1T202MlFBaDVOVHhkTlhkWE9ucEdPYS0zb3REWUFNcWE2SnNSMnVsV1dER3hUV1dlSEFtZ2NseWZkNGxQa0xiTGhQcFdwSUlCNDVDQ0NZVTZIM0tiVm84cF9wQjAwUGU5bmlkdm1VOXJtbEtyd2dQNnd3WDU3SU1ORXFSUm8?oc=5"
+    },
+    {
+      "title": "FrenchBreaches - Alerte de sécurité mondiale : PHP annonce de nouvelles failles critiques pour ce jeudi - FrenchBreaches",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xNmdKZDVpeTk5ZVZQRDlRbkoyR2o4RmhHclBKZFRsZVdrcDhSVllfdWVmc3RjTGhFWnNxV2o0T0lueVlmQ1EtLXRXamJyZGpKQUdkVFNSRnpicFpCOFJqWDEzczljSWhoSVp0TG9CX1dqT21RajV3cWlRMDRjR1U?oc=5"
+    },
+    {
+      "title": "Enerzine - PHP : des correctifs critiques attendus le 17 décembre sur toutes les branches supportées - Enerzine",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeVpVVkVQNUNlNlMxaDlXUDFWb0JaR1VmUHBjQ01iSWVzUm1ST01NSE1mZkhXaVRnYVFMWUhIZXdoUWF4VW9YQ2tNOHlUdjJ4WndvNXl0bm42Tnc1S0lQTDg5X2xiMWcxaTNfVVd6RnotcTR5Nzg2ZURPVV9iUkFLYzhIWVRkNDlZeGdqNmczMURTWU5SNUlBNmd5QURMaDQ?oc=5"
+    },
+    {
+      "title": "Kingofgeek - Faille PHP : les correctifs critiques arrivent ce jeudi à 15 h, ce que les sites WordPress doivent faire - Kingofgeek",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFNXVUR3Nm9ReGRQM2ZkY2IzQmY0TExxT25qQ3lNNnBMelhxMkM5WVo0OTFWN3hPeU1lSmVGb3ZNUWZXOEl6YnV4WU5PVDQ1RkYzNDVCRk41Q0xNUWlsVW5sY05JVE5ZQTZueGE3Zy1DLUJRZE5DMnU5aG9TcUFOVDhNYWVSdzRFanVVaw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "faille php",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 17 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHRgKqCHsqZd1ETObJgrDDfZ_2TQ_n-68rvsUlk4gCjHpEmTCrfAtU-mC_5iM",
+    "source": "MacGeneration",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sécurité : PHP s'offre une saison 3 de correctifs critiques ce jeudi",
+        "source": "MacGeneration",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHRgKqCHsqZd1ETObJgrDDfZ_2TQ_n-68rvsUlk4gCjHpEmTCrfAtU-mC_5iM"
+      }
+    ]
+  },
+  "date": "2026-12-17",
+  "slug": "6fef301e5d322a30",
+  "created_at": "2026-12-17T14:49:04.025956+05:30",
+  "image_retry_after": 1797521612,
+  "image_retry_version": 22
+}
