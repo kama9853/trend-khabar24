@@ -1,0 +1,77 @@
+{
+  "title": "GPT-6.3 Astra: Sicherheitsbedenken durch KI-gestützte PIN-Erkennung",
+  "description": "Das neue KI-Modell GPT-6.3 Astra von OpenAI sorgt für Diskussionen, da es in Tests Smartphone-PINs anhand von Videoaufnahmen identifizieren konnte.",
+  "category": "Technologie",
+  "image_query": "artificial intelligence, smartphone security, digital privacy, technology concept",
+  "keywords": [
+    "GPT-6.3 Astra",
+    "OpenAI",
+    "Datenschutz",
+    "Smartphone PIN Sicherheit",
+    "KI Sicherheitsrisiken"
+  ],
+  "paragraphs": [
+    "Das neue KI-Modell GPT-6.3 Astra von OpenAI steht derzeit aufgrund potenzieller Sicherheitsrisiken in der Kritik. Wie verschiedene Medien, darunter Tom's Hardware und TechRadar, berichten, ist das Modell in der Lage, Smartphone-PINs durch die Analyse von Videoaufnahmen zu erraten, bei denen Nutzer ihre Codes eingeben.",
+    "In durchgeführten Tests konnte die KI in vier von fünf Fällen den korrekten Code identifizieren, was laut Berichten von CHIP und AppleInsider neue Fragen zum Schutz der Privatsphäre bei der Eingabe von Passwörtern in der Öffentlichkeit aufwirft. Während das Modell auch für kreative Anwendungen wie die Entwicklung von Spielen oder die Erstellung von 3D-Welten genutzt wird, mahnen Experten zur Vorsicht bei der Preisgabe sensibler Daten vor Kameras."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Tom's Hardware - OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam"
+    },
+    {
+      "title": "AppleInsider - Entering your passcode in public may be less safe thanks to AI",
+      "url": "https://appleinsider.com/articles/26/12/17/entering-your-passcode-in-public-may-be-less-safe-thanks-to-ai"
+    },
+    {
+      "title": "TechRadar - Covering your phone's screen might not be enough anymore — OpenAI's GPT-6.3 Astra has guessed phone PINs from videos, raising new privacy concerns",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openais-new-gpt-6-3-astra-can-guess-your-phone-pin-just-by-watching-you-type-and-its-becoming-a-privacy-nightmare"
+    },
+    {
+      "title": "CHIP - ChatGPT errät jetzt Ihre Handy-PIN: Wie Sie sich davor schützen können - CHIP",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX3lvV3Q4SFg1cWtpU2dNT1g2bFF6ajBDSHQ0WkxGUWJKQ1ZJRlVVVHRZLWpGZHlRTU9QQmx1eGpSeHBiVUQ2OEdWbC0weTlKVnhGQnhnZFAtYTdZeGdYRzVyaTdoVWZlTklKTVN3V014WXFOU2tXVkY5bnhkWDgyUVFjOV9KVTZGTF9MNjhRQUx0TWphRGtVVmVNM3pGcGFwZ1V3dGRhUkctZDE3LWpuRUVOdldTU0I2Vk9jbjZNNFJoaENKdS1JWWhLajdiQU1KTEMyNUg1QVF2Y3hKZFRwdU1R?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gpt-6.3",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFg7hKsA63JPwEp7qD5qWspt5ucrsjAr1ClAloDm576r0LVQVwrX6qn1Win5g",
+    "source": "Tom's Hardware",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam",
+        "source": "Tom's Hardware",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFg7hKsA63JPwEp7qD5qWspt5ucrsjAr1ClAloDm576r0LVQVwrX6qn1Win5g"
+      },
+      {
+        "title": "Entering your passcode in public may be less safe thanks to AI",
+        "source": "AppleInsider",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2WiqhzWwVNf0DhTDaqSy5nF5mNXQmdtTdAH61FEtw0Xi_pZaJD0V57-tXo9s"
+      },
+      {
+        "title": "Covering your phone's screen might not be enough anymore — OpenAI's GPT-6.3 Astra has guessed phone PINs from videos, raising new privacy concerns",
+        "source": "TechRadar",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScA4IIsXYnujg_qlUGw6GGka_YlDzJgEeywdkepn_HVzZZTMn3IcXSDcJEmr8"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "feceb631c9bcc942",
+  "created_at": "2026-12-18T14:36:50.971757+05:30"
+}

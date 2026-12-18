@@ -1,0 +1,66 @@
+{
+  "title": "El empresario Pérez Dolset declara ante el juez sobre sus reuniones con Sánchez",
+  "description": "El empresario Pérez Dolset ha comparecido ante el juez para aclarar sus declaraciones previas sobre supuestas reuniones en La Moncloa con el presidente del Gobierno.",
+  "category": "Justicia",
+  "image_query": "Spanish court building, judge gavel, legal proceedings",
+  "keywords": [
+    "Pérez Dolset",
+    "juez caso Leire",
+    "declaración judicial",
+    "La Moncloa"
+  ],
+  "paragraphs": [
+    "El empresario Pérez Dolset ha comparecido ante el juez instructor del denominado 'caso Leire' para rectificar sus afirmaciones anteriores. Según informa El País, el empresario ha negado haberse reunido con el presidente del Gobierno, Pedro Sánchez, en La Moncloa, calificando de inexacta su declaración previa sobre este encuentro.",
+    "Por su parte, el diario Vozpopuli señala que esta rectificación se produce en el marco de las actuaciones seguidas ante el juez Pedraz. La comparecencia busca esclarecer los hechos relatados por el empresario, los cuales han generado diversas interpretaciones en el ámbito judicial y político."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+      "url": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html"
+    },
+    {
+      "title": "Vozpopuli - Dolset despeja la incógnita: las cloacas salvarán a Sánchez ante el juez Pedraz",
+      "url": "https://www.vozpopuli.com/tribunales/dolset-despeja-la-incognita-las-cloacas-salvaran-a-sanchez-ante-el-juez-pedraz.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "juez",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Thu, 17 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZhMtnsvZzItEx2PB49YifbpVh3R2WagExo6hIJ98H0OTzlJiR8xNBQdfyLk",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZhMtnsvZzItEx2PB49YifbpVh3R2WagExo6hIJ98H0OTzlJiR8xNBQdfyLk"
+      },
+      {
+        "title": "Dolset despeja la incógnita: las cloacas salvarán a Sánchez ante el juez Pedraz",
+        "source": "Vozpopuli",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu33kNFTTUSKRjdBJ8cLU-GSi702TGLd6Tp3z-0OSTHTr0TrX9a0G8RsoZmq8"
+      },
+      {
+        "title": "Las revelaciones de Dolset obligan a investigar a Antonio Hernando y a su jefe Óscar López",
+        "source": "El Español",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVEdpzuPE5LG9D_BKhVnsOOVIOdi-gN2Sr308dpTA3lGzpl8mqtlMTFvO5trg"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "5eecabde5377c445",
+  "created_at": "2026-12-18T14:21:18.003790+05:30"
+}

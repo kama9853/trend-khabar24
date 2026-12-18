@@ -1,0 +1,67 @@
+{
+  "title": "تصاعد حدة المواجهات في تعز ودخول المسيرات الانقضاضية خط المعارك",
+  "description": "تشهد محافظة تعز تصعيداً عسكرياً متزايداً مع دخول المسيرات الانقضاضية في المواجهات، وسط تحذيرات أممية من تفاقم الأوضاع الإنسانية تحت الحصار.",
+  "category": "أخبار دولية",
+  "image_query": "Taiz Yemen conflict, Houthi drone, humanitarian crisis Yemen",
+  "keywords": [
+    "أحداث تعز",
+    "المسيرات في تعز",
+    "الحصار في تعز",
+    "المواجهات في تعز",
+    "الوضع الإنساني في تعز"
+  ],
+  "paragraphs": [
+    "تشهد محافظة تعز تصعيداً عسكرياً لافتاً، حيث أفادت تقارير إعلامية بدخول المسيرات الانقضاضية لأول مرة في خط المواجهة، بالتزامن مع استمرار الهجمات الحوثية على عدة جبهات في المحافظة.",
+    "وتتزامن هذه التطورات الميدانية مع تحذيرات أممية من كارثة إنسانية تهدد نحو 1.6 مليون مدني يعانون من الحصار، في ظل تقارير عن إغلاق الطرق وصعوبة وصول الإسعافات للمتضررين من المعارك المستمرة."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "العربية - لأول مرة.. المسيرات الانقضاضية تدخل خط المواجهة في تعز",
+      "url": "https://www.alarabiya.net/arab-and-world/yemen/2026/12/18/%D9%84%D8%A7%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B6%D8%A7%D8%B6%D9%8A%D8%A9-%D8%AA%D8%AF%D8%AE%D9%84-%D8%AE%D8%B7-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2"
+    },
+    {
+      "title": "Euronews.com - تعز تشتعل مجدداً.. هجمات حوثية على عدة جبهات وحصار يفاقم معاناة 1.6 مليون نسمة",
+      "url": "https://arabic.euronews.com/2026/12/18/taiz-yemen-clashes-drones-shelling-houthi-government-forces"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "تعز",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfVnuLXEQcfySjhtnQagjRX0eb1xBz5Ceiwm7gYY8Q9XlqKwnismbcgLVUCo0",
+    "source": "العربية",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "لأول مرة.. المسيرات الانقضاضية تدخل خط المواجهة في تعز",
+        "source": "العربية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfVnuLXEQcfySjhtnQagjRX0eb1xBz5Ceiwm7gYY8Q9XlqKwnismbcgLVUCo0"
+      },
+      {
+        "title": "تعز تشتعل مجدداً.. هجمات حوثية على عدة جبهات وحصار يفاقم معاناة 1.6 مليون نسمة",
+        "source": "Euronews.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgjpSo8ayRi-_pDlEc5QZsNAWDVKyov3GIcZvBsmpaGlHDfvL2Jk0a_4vBko8"
+      },
+      {
+        "title": "القوات اليمنية تحيد 352 حوثياً وتسيطر على مواقع مهمة جنوب غربي صبر",
+        "source": "جريدة الرياض",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8kBvnN5Hwmctwoi84Pz2nCPruZ8N2dC7k5IeSyH4vhdz9ktGMbE8SAYf7OlU"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "560fd78b18c33234",
+  "created_at": "2026-12-18T14:30:23.873440+05:30"
+}

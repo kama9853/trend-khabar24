@@ -1,0 +1,71 @@
+{
+  "title": "Cresce preocupação com roubos e furtos de veículo elétrico no Brasil",
+  "description": "Levantamentos apontam aumento na incidência de crimes envolvendo carros elétricos e híbridos, com destaque para o Rio de Janeiro e São Paulo.",
+  "category": "Segurança Pública",
+  "image_query": "electric car charging station city street",
+  "keywords": [
+    "veículo elétrico",
+    "roubo de carros elétricos",
+    "segurança automotiva",
+    "mercado de elétricos no Brasil"
+  ],
+  "paragraphs": [
+    "O cenário de segurança pública para proprietários de veículos eletrificados tem gerado atenção. Segundo levantamento citado pelo G1, um carro elétrico ou híbrido é alvo de roubo ou furto a cada seis horas no estado do Rio de Janeiro. A revista Veja Rio reforça que o estado lidera o número de casos desse tipo de crime no país.",
+    "Em São Paulo, a situação também é monitorada. De acordo com estudo publicado pelo Portal Revista Kdea 360, a capital paulista concentra 76,6% dos roubos e furtos de veículos 100% elétricos registrados em todo o estado."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Um carro elétrico ou híbrido é roubado ou furtado a cada 6 horas no RJ, mostra levantamento",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/um-carro-eletrico-ou-hibrido-e-roubado-ou-furtado-a-cada-6-horas-no-rj-mostra-levantamento.ghtml"
+    },
+    {
+      "title": "VEJA RIO - Por que o Rio lidera o número de casos de roubo de carros elétricos no país",
+      "url": "https://vejario.abril.com.br/cidade/rio-lidera-casos-roubo-carros-eletricos/"
+    },
+    {
+      "title": "Portal Revista Kdea 360 - Capital concentra 76,6% dos roubos e furtos de veículos 100% elétricos no estado de SP, aponta estudo",
+      "url": "https://revistakdea360.com.br/noticia/109970/capital-concentra-76-6-dos-roubos-e-furtos-de-veiculos-100-eletricos-no-estado-de-sp-aponta-estudo"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "veículo elétrico",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRehWeD2CcYSWwzw2ddj4ktpk3Vnk-ivD-lsP3kINNygfdoawHwSA8dtjzRxBw",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Um carro elétrico ou híbrido é roubado ou furtado a cada 6 horas no RJ, mostra levantamento",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRehWeD2CcYSWwzw2ddj4ktpk3Vnk-ivD-lsP3kINNygfdoawHwSA8dtjzRxBw"
+      },
+      {
+        "title": "Por que o Rio lidera o número de casos de roubo de carros elétricos no país",
+        "source": "VEJA RIO",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgLrTcGZ-lrXtTRyCsGl-hSi4BS8rHOslDcMMtUm3aOM9cujvvijfTbc8JUgM"
+      },
+      {
+        "title": "Capital concentra 76,6% dos roubos e furtos de veículos 100% elétricos no estado de SP, aponta estudo",
+        "source": "Portal Revista Kdea 360",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSLaEkOescntbn9B7X-9IlFFLSG-ijYBPPCeq9uDSwQfPTj-KmAVtli18VFTg"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "49680df487af662d",
+  "created_at": "2026-12-18T14:32:02.680592+05:30"
+}

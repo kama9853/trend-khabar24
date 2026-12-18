@@ -1,0 +1,74 @@
+{
+  "title": "手数料を巡る動き：国際物流からスマホアプリ、証券業界まで",
+  "description": "国際宅急便の手数料改定やスマホ新法施行1年後の現状、証券業界の収益構造転換など、多岐にわたる「手数料」に関する最新動向をまとめました。",
+  "category": "経済",
+  "image_query": "financial transaction, logistics, smartphone app, stock market",
+  "keywords": [
+    "手数料",
+    "国際宅急便",
+    "スマホ新法",
+    "証券会社",
+    "収益構造"
+  ],
+  "paragraphs": [
+    "物流業界では、ヤマト運輸が国際宅急便における「関税後日精算手数料」および「禁制品手数料」の値上げを決定しました。物流関連メディアによると、これらの手数料は12月20日から引き上げられ、禁制品手数料は約3.9万円となる見込みです。",
+    "一方、デジタルプラットフォームを巡っては、スマホ新法施行から1年が経過しました。朝日新聞やケータイ Watchによると、アプリの手数料率は低下傾向にあるものの、公正取引委員会は手数料の是非について判断を留保しており、依然として課題が残る状況です。また、米国ではYouTubeの投げ銭機能における手数料の透明性を巡る集団訴訟も報じられています。",
+    "金融業界においても手数料は重要なテーマとなっています。東洋経済オンラインは、中堅証券会社が売買手数料に依存しない収益構造への転換を急ぐ必要性を指摘しています。また、香港では積金局がMPF（強制積立年金）の手数料引き下げ案を提示するなど、国内外で手数料のあり方が見直されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    4,
+    5,
+    6,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "朝日新聞 - スマホ新法1年、何が変わった? アプリの手数料率下がるもなお課題 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYcmVzUHNGVk93MUlqY2dHT1NkRlJQVkl5SW5takRlQ1NnNzlJRXRYaVJhUE5tWXdEQzc5TTJDa21tbHljVENfUi1fNE84akZHbnNJWmswU2I5blFtQW9XbXByelBqbmM?oc=5"
+    },
+    {
+      "title": "LOGISTICS TODAY - ヤマト、国際宅急便の2手数料を6％超値上げ - LOGISTICS TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OQ2FsUmJzWV9aamxQSWMtenJJMnpGNjlkZlI5NGhpZEViQW5ydU84WTFrSzhXcENyZENBT3lPa3F1YVNtMmQ3dEdB?oc=5"
+    },
+    {
+      "title": "LOGI-BIZ online - ヤマト運輸／国際宅急便の関税後日精算・禁制品手数料を値上げ - LOGI-BIZ online",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJT2xWVGNMUk9jLTJIemdnb3pqNXBxZGgzczUzcEdaNElqUEd2WkxidzUzQjFhN0NIZmwzMEpTNE1JeVVZOVZwSHB6QQ?oc=5"
+    },
+    {
+      "title": "ケータイ Watch - 公取委が「スマホ法」施行1年の報告書、手数料の是非は未判断・AI規制も視野 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sTm5HVVdJRVlMV0VVbldOUzVBUUVtbDBPNHp2QW1hbHNkdXJDUjBNTWd2UW5HWDJaRmhtZ2FSVXFhWDd1ZW1QLVBVTC02UF9jVGFUR1FwY2xUcUREMnk0b2FwUkFqNEE?oc=5"
+    },
+    {
+      "title": "物流ニュースのLNEWS - ヤマト運輸／国際宅急便の手数料を12月20日から値上げ、禁制品は約3.9万円に - 物流ニュースのLNEWS",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54Qy1ncm5zT0xyOU1WSWlzNVpTZWpkVEdFblcwV3JNdlhlblBzSEs5cDFwNmVxOVZsaTI2NExtSFdhVGcxclRvNlIzWjBBaFBtNkFZag?oc=5"
+    },
+    {
+      "title": "東洋経済オンライン - ｢株屋｣から脱却できるか､中堅証券の正念場…株式相場に翻弄される業績､売買手数料に依存しない収益構造への転換が急務 - 東洋経済オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51TUxYbUM3LUJ1d3otbFM4YWNDb1V1QWQ2TGVXc0M2VVBVXzhYTmJsdHlWbXhYMjgtQjBBd3ViVDhWRkI5UEVpbXJzQWowYXg1LWd1SzdtTHluRkYwcDhF?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "手数料",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-18",
+  "slug": "0a61413492f9db61",
+  "created_at": "2026-12-18T14:25:53.469688+05:30",
+  "image_retry_after": 1797606649,
+  "image_retry_version": 22
+}

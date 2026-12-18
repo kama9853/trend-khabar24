@@ -1,0 +1,73 @@
+{
+  "title": "تحديات تواجه فريق برشلونة للسيدات في المنافسات الأوروبية والمحلية",
+  "description": "يواجه فريق برشلونة للسيدات فترة من تراجع الأداء في الدوري الإسباني ودوري أبطال أوروبا، وسط تصريحات من اللاعبات حول ضرورة تقييم التأهل لربع النهائي.",
+  "category": "الرياضة",
+  "image_query": "FC Barcelona Femení players, women's football match, Champions League",
+  "keywords": [
+    "برشلونة للسيدات",
+    "دوري أبطال أوروبا للسيدات",
+    "أخبار برشلونة النسائي",
+    "فريق برشلونة للسيدات"
+  ],
+  "paragraphs": [
+    "أشارت تقارير صحفية إسبانية إلى وجود حالة من التباطؤ في أداء فريق برشلونة للسيدات، سواء على مستوى المنافسات المحلية في إسبانيا أو في بطولة دوري أبطال أوروبا.",
+    "وفي سياق متصل، أكدت اللاعبة باتري غويجارو على أهمية تقدير وصول الفريق إلى ربع نهائي البطولة الأوروبية، مشيرة إلى أن الفريق يدرك ضرورة تحسين مستواه الفني بعد الأداء الأخير في ميونخ."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "SPORT - ¿Qué pasó en el vestuario del Barça para cambiar tanto en Múnich?",
+      "url": "https://www.sport.es/es/noticias/barca/futbol-femenino/paso-vestuario-barca-cambiar-munich-137604692"
+    },
+    {
+      "title": "Mundo Deportivo - Patri da la cara: \"Debemos valorar estar en cuartos\"",
+      "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264097/patri-da-cara-no-gusta-jugar-mal-debemos-valorar-cuartos.html"
+    },
+    {
+      "title": "La Vanguardia - El Barça desacelera en España y Europa",
+      "url": "https://www.lavanguardia.com/deportes/20261217/11711250/barca-desacelera-espana-europa-champions-liga-f.html"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fc barcelona femení",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwDyoLAoXbtAMycrmeMtnRdHSP851ex85h3Ni7UymgbGXDzl43TFGxycvWW_0",
+    "source": "SPORT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "¿Qué pasó en el vestuario del Barça para cambiar tanto en Múnich?",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwDyoLAoXbtAMycrmeMtnRdHSP851ex85h3Ni7UymgbGXDzl43TFGxycvWW_0"
+      },
+      {
+        "title": "Patri da la cara: \"Debemos valorar estar en cuartos\"",
+        "source": "Mundo Deportivo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREyTi8An094PxcqMyj-Ei3Gcu9xKguE7jH7hI9EB82uwNPJCiujKQ3mXU1XRU"
+      },
+      {
+        "title": "El Barça desacelera en España y Europa",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcWc5T5rWHn93oMtnk_oodTYIQJ8-8tI1Yx9OZHaI6CJ1ZS_AjA31X6qiqsxY"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "8ef36f2b49d1c780",
+  "created_at": "2026-12-18T14:37:26.140125+05:30",
+  "image_retry_after": 1797606478,
+  "image_retry_version": 22
+}

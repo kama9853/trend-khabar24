@@ -1,0 +1,84 @@
+{
+  "title": "Aktuelle Entwicklungen im Ukraine-Krieg: Berichte über Angriffe auf Krim-Brücke",
+  "description": "Berichte über einen erneuten Angriff auf die Krim-Brücke sorgen für Aufmerksamkeit. Zudem gibt es Diskussionen über EU-Beitrittsverhandlungen und Reformen in der Ukraine.",
+  "category": "Politik",
+  "image_query": "Crimea Bridge, Ukraine war, military conflict",
+  "keywords": [
+    "Ukraine-Krieg",
+    "Krim-Brücke",
+    "Ukraine News",
+    "EU-Beitritt Ukraine",
+    "Russland Ukraine Konflikt"
+  ],
+  "paragraphs": [
+    "Medienberichten zufolge wurde die Krim-Brücke erneut Ziel eines Angriffs. Wie unter anderem der Spiegel, die Süddeutsche Zeitung und T-Online unter Berufung auf russische Angaben berichten, wurde der Verkehr auf der Brücke infolge der Vorfälle beeinträchtigt.",
+    "Parallel dazu gibt es diplomatische und politische Entwicklungen: Während die EU laut taz.de die Beitrittsverhandlungen mit der Ukraine voranbringen möchte, gibt es laut SRF Kritik an der ukrainischen Regierung bezüglich der Umsetzung notwendiger Reformen. Zudem wird in verschiedenen Medien über die aktuelle militärische Lage und die politische Rhetorik im Kontext des Konflikts berichtet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Ukrainekrieg: Russland meldet erneuten ukrainischen Angriff auf Krimbrücke",
+      "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526"
+    },
+    {
+      "title": "SZ.de - Ukraine News: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt - Politik - SZ.de",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-gesperrt-angriffe-li.3597521"
+    },
+    {
+      "title": "RND.de - Berichte: Ukraine hat erneut Krim-Brücke angegriffen",
+      "url": "https://www.rnd.de/politik/ukraine-news-im-ticker-ukraine-greift-laut-berichten-erneut-krim-bruecke-an-HE2HCGE6JQFTFWLUN43NO5POI4.html"
+    },
+    {
+      "title": "T-Online - Ukraine-Krieg aktuell | Berichte über Angriff auf Krimbrücke - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenprVXJWdjJ3N1NnU0lSVmFLZWtJRHBVb0NYb0FPUVdCWFY5UHNlVHN6M29PZGp4VjZqWjNrRDhjbUoxYUh5RGxJZEJ0WEFYY1Bpc0RISEg5QVNjeHNKclNjWm0tZG9IZUlzWFIxT0d0alhuVXRORnhuMjUycUlDTlltd0MwLVdyeGVqSURZdkwwMFhNelpzRDNMVGNUN25nc2FSYzJhX3dnR0JZTUpqNGt1TQ?oc=5"
+    },
+    {
+      "title": "SRF - Selenski blockiert Reformen – EU kritisiert Ukraine scharf - SRF",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWXd5M2cxMDBNcEN3VVVOV1RoRWpvM3hPMWl1cHNQdEhROVRiR3NTVHlTdGx4S3pmLXVlS2o2bnYtRG9TYkl2SWhycE5wRG50QkZuMkVwMDBWLU5HM2VUeGNXR1c1bDQyVFgyMGI2X1RzZWJPWkNPcHBqbFVlTlZHMzNJZ1FKRUxtZDJsaUtvQm1wZFpKWUptNjBtV2ZRbG03VEJYZVN2MnZrcGJKWkl1c2liSEpCZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "krieg ukraine news",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 18 Dec 2026 00:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz-Kqd8RPAKaeKH2VK7VuNsKd5lFc3H7md_mzRTLGjL3SwkMRTh9C37uHEsxg",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ukrainekrieg: Russland meldet erneuten ukrainischen Angriff auf Krimbrücke",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz-Kqd8RPAKaeKH2VK7VuNsKd5lFc3H7md_mzRTLGjL3SwkMRTh9C37uHEsxg"
+      },
+      {
+        "title": "Ukraine News: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt - Politik - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREahphy8qjLvRoRLnZMAKL49yoS0TOE6hCX-H7GdNyp6KbIPwcK3zWROCAq9g"
+      },
+      {
+        "title": "Berichte: Ukraine hat erneut Krim-Brücke angegriffen",
+        "source": "RND.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWsmshJ6et3eAEN9rSJuSlX0qV1nvhjcRmReGAplaSnpEPmQMWAP9kqrU7luI"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "1298599a02971ba5",
+  "created_at": "2026-12-18T14:26:45.228074+05:30",
+  "image_retry_after": 1797606647,
+  "image_retry_version": 22
+}

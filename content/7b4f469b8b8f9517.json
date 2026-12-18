@@ -1,0 +1,73 @@
+{
+  "title": "El Banco de Japón eleva los tipos de interés al 1,5% ante el repunte de la inflación",
+  "description": "El Banco de Japón ha incrementado los tipos de interés hasta el 1,5%, su nivel más alto en 31 años, tras registrarse una inflación del 2,6% en noviembre.",
+  "category": "Economía",
+  "image_query": "Bank of Japan building Tokyo, Japanese Yen currency, financial charts",
+  "keywords": [
+    "Banco de Japón tipos de interés",
+    "inflación Japón noviembre",
+    "política monetaria Japón",
+    "economía internacional"
+  ],
+  "paragraphs": [
+    "El Banco de Japón ha decidido elevar los tipos de interés hasta el 1,5%, alcanzando así su nivel más alto en los últimos 31 años, según informan fuentes como El País. Esta medida se produce en un contexto de presión inflacionaria, con datos que sitúan la inflación en el país en un 2,6% durante el mes de noviembre.",
+    "La agencia EFE confirma el incremento de los tipos y el dato de inflación, mientras que Yahoo Finanzas destaca que la inflación subyacente se situó en el 2,6% antes de que el Banco de Japón (BOJ) oficializara la subida de tasas, planteando interrogantes sobre la posible recuperación del yen en los mercados internacionales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
+      "url": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html"
+    },
+    {
+      "title": "Yahoo - La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
+      "url": "https://es.finance.yahoo.com/noticias/inflaci%C3%B3n-subyacente-jap%C3%B3n-llega-2-023000132.html"
+    },
+    {
+      "title": "EFE - Agencia de noticias - La inflación en Japón subió en noviembre hasta el 2,6 % y suben los tipos de interés",
+      "url": "https://efe.com/economia/2026-12-18/inflacion-japon-noviembre/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "economía",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 18 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWPidCU6XqDyqM9iCLQfiahtQFA3WZOr2tYvgSJauJ0yJJy7_wAY7rMQEn8Rs",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWPidCU6XqDyqM9iCLQfiahtQFA3WZOr2tYvgSJauJ0yJJy7_wAY7rMQEn8Rs"
+      },
+      {
+        "title": "La inflación subyacente de Japón llega a 2.6% antes de la subida de tasas del BOJ: ¿se recuperará el yen?",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYJpOtGjaAdih9ePHxdAzEKmUIJVsIVJLRPLYhQROpFuU_YXEslguta0rbeak"
+      },
+      {
+        "title": "La inflación en Japón subió en noviembre hasta el 2,6 % y suben los tipos de interés",
+        "source": "EFE - Agencia de noticias",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6Ty7cRBZENQFTIzUq9YXicHUsBxhFPOukk6UGqT16za4VeYEHTcU06Ku8IPs"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "7b4f469b8b8f9517",
+  "created_at": "2026-12-18T14:27:03.649104+05:30",
+  "image_retry_after": 1797606641,
+  "image_retry_version": 22
+}

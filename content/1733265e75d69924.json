@@ -1,17 +1,17 @@
 {
-  "title": "Previsão do tempo no Rio de Janeiro: chuva e temporais marcam esta quinta-feira",
-  "description": "Confira a previsão do tempo para o Rio de Janeiro nesta quinta-feira, com alerta para chuvas intensas, temporais e variação de temperatura na capital fluminense.",
+  "title": "Previsão do tempo no Rio de Janeiro: instabilidade marca o fim de semana",
+  "description": "Confira a previsão do tempo para o Rio de Janeiro, com alertas de tempestade e a expectativa para a condição climática no fim de semana.",
   "category": "Clima",
-  "image_query": "Rio de Janeiro rain storm weather",
+  "image_query": "Rio de Janeiro rain storm weather, cloudy sky Rio de Janeiro",
   "keywords": [
     "previsão do tempo rj",
-    "chuva no Rio de Janeiro hoje",
-    "alerta de temporal RJ",
-    "clima Rio de Janeiro"
+    "chuva no Rio de Janeiro",
+    "alerta de tempestade RJ",
+    "clima Rio de Janeiro fim de semana"
   ],
   "paragraphs": [
-    "A previsão do tempo para o Rio de Janeiro nesta quinta-feira, 17 de dezembro de 2026, indica um dia de tempo nublado com ocorrência de chuvas pela manhã e previsão de temporais durante a tarde e a noite, segundo informações do G1 e O Globo. O Instituto Nacional de Meteorologia (INMET) emitiu um alerta para chuvas intensas na região.",
-    "Além da instabilidade climática, o estado enfrenta variações térmicas significativas. Enquanto fontes como o Brasil 61 apontam máximas de 36°C, a Agência Brasil reportou que o Rio chegou a registrar 39°C, levando a cidade a entrar em protocolo de calor nível 3. A persistência da chuva é atribuída por veículos como o Agrolink à presença de uma frente fria no mar."
+    "O estado e a capital do Rio de Janeiro enfrentam um período de instabilidade climática. Segundo a Agência Brasil e o portal tmc.com.br, o Rio de Janeiro permaneceu sob alerta de tempestade, com o Instituto Nacional de Meteorologia (INMET) emitindo um alerta amarelo para a região.",
+    "Após episódios recentes de fortes temporais que causaram alagamentos em diversas áreas, a população aguarda a definição sobre a melhora das condições. Veículos de imprensa como O GLOBO buscam esclarecer se o sol voltará a aparecer no Rio de Janeiro durante o próximo fim de semana, enquanto cidades como Mangaratiba e Petrópolis seguem monitorando a ocorrência de nuvens e pancadas de chuva."
   ],
   "verified": true,
   "requires_review": true,
@@ -19,29 +19,24 @@
     1,
     2,
     3,
-    6,
     7
   ],
   "sources": [
     {
-      "title": "G1 - Previsão do tempo hoje para o Rio de Janeiro (RJ): Tempo nublado com chuva de manhã e temporal à tarde e à noite",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-tempo-nublado-com-chuva-de-manha-e-temporal-a-tarde-e-a-noite.ghtml"
+      "title": "O GLOBO - O sol vai voltar a aparecer no Rio? Veja a previsão do tempo para o fim de semana",
+      "url": "https://oglobo.globo.com/rio/noticia/2026/12/18/o-sol-vai-voltar-a-aparecer-no-rio-veja-a-previsao-do-tempo-para-o-fim-de-semana.ghtml"
     },
     {
-      "title": "O GLOBO - Vai continuar chovendo no Rio nesta quinta? Veja a previsão do tempo",
-      "url": "https://oglobo.globo.com/rio/noticia/2026/12/17/vai-continuar-chovendo-no-rio-nesta-quinta-veja-a-previsao-do-tempo.ghtml"
+      "title": "Agência Brasil - Rio de Janeiro permanece com risco de tempestade nesta quinta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/rio-de-janeiro-permanece-com-risco-de-tempestade-nesta-quinta-feira"
     },
     {
-      "title": "Agência Brasil - Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3"
+      "title": "R7 - Forte temporal deixa ruas alagadas na capital e estado do Rio de Janeiro",
+      "url": "https://record.r7.com/cidade-alerta-rj/video/forte-temporal-deixa-ruas-alagadas-na-capital-e-estado-do-rio-de-janeiro-15122026/"
     },
     {
-      "title": "Agrolink - Frente fria no mar mantém chuva forte no RJ; nordeste de MG tem calor severo em 17/12 - Agrolink",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZm1mQ0RkMG5BbnZMNGFHT0lTUjV3TENOaHhwd3AzUmNOa0tDdUk2TVdWQ2ZMRXhPZEtWM3VUVVo5RmYySmp2a3BtczdySUZ4WTN2QTJ2QU9aTmVKMjZ6SWx6OTBZUlplckJ6a1g3aHFIenhqaDI5ZkNQMElCMl9CbG9YQUZJZTI3VUJMbTVsOUNOdzJQOUZ6Y1VOVlFyeGNjLVRYVjhkTTZuZEMxbWFfY2k1aWZlTjZwdm9ocExrd2ROb29RbjFXM2dLZU1BYlJ3LTZ3MnhkTEdhR0U?oc=5"
-    },
-    {
-      "title": "tmc.com.br - Previsão do tempo no Rio de Janeiro hoje: alerta de chuvas intensas do INMET - tmc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pS0tha1pKUVJJZ0phRlN0LWxHVHdVcUJOcnF5eWhWaWlBcWRXZ1ZVc2M5T1B4Rk9yVHVhd0ZKM1JWZVF1aE5oaUxMbzF4UmFrV0NkTFA0RmVHdzZka0xYRjFzX1RYNmFWazYyZmpaR3NLemg0TW5na1pB?oc=5"
+      "title": "tmc.com.br - Previsão do tempo no Rio de Janeiro hoje: alerta amarelo de tempestade do INMET - tmc.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14LXhmdUdOSWZPSkl0eE5abzY5ZExRMmlZZkxhOTBtMjJtb3ZScHRKUjBsWWdaVVlwOGJWZTFTM3BDRTk2dTVfSGhrQnBEWnY4b3BuUzJRQ1ZZcWQxME16aS0yUXI2TTZXODRlajVTaDIxMGRLZGpqelZn?oc=5"
     }
   ],
   "published": false,
@@ -50,32 +45,32 @@
   "geo": "BR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "previsão do tempo rj",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Wed, 16 Dec 2026 23:40:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 00:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCkxRFzcLmd5yWtXA_1BOmH6w9NTZz0jIi8_aEPjOws8NvPtVY4Z8gfiFuEbU",
-    "source": "G1",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRPILrubJtRfUM6SDwVM6kUKZPA8lyETwFr__pkst5gh8gCaDGVj3D815YAw0",
+    "source": "O GLOBO",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Tempo nublado com chuva de manhã e temporal à tarde e à noite",
-        "source": "G1",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCkxRFzcLmd5yWtXA_1BOmH6w9NTZz0jIi8_aEPjOws8NvPtVY4Z8gfiFuEbU"
-      },
-      {
-        "title": "Vai continuar chovendo no Rio nesta quinta? Veja a previsão do tempo",
+        "title": "O sol vai voltar a aparecer no Rio? Veja a previsão do tempo para o fim de semana",
         "source": "O GLOBO",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaLe4JCmzEj2DRv6zxMKt8juHTvNctaLxXd4O9M8X8zXyATu0_-qCiCsnIfQ0"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRPILrubJtRfUM6SDwVM6kUKZPA8lyETwFr__pkst5gh8gCaDGVj3D815YAw0"
       },
       {
-        "title": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
+        "title": "Rio de Janeiro permanece com risco de tempestade nesta quinta-feira",
         "source": "Agência Brasil",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQfX_sa5x6CU6fnVYS7zHZhEMxg6ULU-X3N9l3ik6FN1k31bXMTAWhzXdg_h4"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWL5mrAT2Y66GvFYESGCx8Wkx6FO5m47SkIYR3lrrK4fVPdLoXFKq39NM3AOU"
+      },
+      {
+        "title": "Forte temporal deixa ruas alagadas na capital e estado do Rio de Janeiro",
+        "source": "R7",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2u5VZ8P5vAQBtaeIYb1qaHAORG0BoaNgVzi-UikEA_rIn_uEOerg_G726vb0"
       }
     ]
   },
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "slug": "1733265e75d69924",
-  "created_at": "2026-12-17T14:36:54.547681+05:30"
+  "created_at": "2026-12-18T14:25:35.673676+05:30"
 }

@@ -1,0 +1,71 @@
+{
+  "title": "ईरान में ऊर्जा संकट और आर्थिक चुनौतियों का सामना",
+  "description": "ईरान में कड़ाके की ठंड के बीच गहराते ऊर्जा संकट और अमेरिकी प्रतिबंधों को दरकिनार करने के लिए सोने की खरीद से जुड़ी ताजा जानकारी।",
+  "category": "International News",
+  "image_query": "Iran energy crisis, gold reserves, winter in Iran",
+  "keywords": [
+    "ईरान ऊर्जा संकट",
+    "ईरान अमेरिकी प्रतिबंध",
+    "ईरान गैस की कमी",
+    "ईरान सोना खरीद"
+  ],
+  "paragraphs": [
+    "मेट्रो जर्नल ऑनलाइन और रिपोर्टर टीवी की रिपोर्ट के अनुसार, कड़ाके की ठंड के कारण ईरान में ऊर्जा संकट गहरा गया है। देश में बिजली और गैस की भारी कमी के चलते आम जनता को काफी परेशानियों का सामना करना पड़ रहा है, जिसके चलते सरकार ने लोगों से गैस की खपत को नियंत्रित करने की अपील की है।",
+    "मनोरमा ऑनलाइन के अनुसार, अमेरिकी प्रतिबंधों को दरकिनार करने के लिए ईरान ने 65 टन सोने की खरीद की है। इस प्रक्रिया में तीन देशों द्वारा ईरान की मदद करने का दावा किया गया है, जिसके चलते अमेरिकी प्रशासन के लिए स्थिति चुनौतीपूर्ण बनी हुई है।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Manorama Online - സ്വർണം വാങ്ങി യുഎസ് ഉപരോധം ‘പൊളിക്കാൻ’ ഇറാൻ; സഹായിച്ച് 3 രാജ്യങ്ങൾ, ഒന്നും ചെയ്യാനാവാതെ ട്രംപ് ഭരണകൂടം",
+      "url": "https://www.manoramaonline.com/business/economy/2026/12/18/iran-buys-65-tonnes-gold-bypass-us-sanctions-aks.html"
+    },
+    {
+      "title": "Reporter Tv - ഗ്യാസ് ഉപഭോഗം നിയന്ത്രിക്കണം; ജനങ്ങളോട് അഭ്യര്‍ത്ഥിച്ച് ഇറാന്‍",
+      "url": "https://www.reporterlive.com/gulf/gulf-news/2026/12/16/iran-fuel-crisis-deepens-gas-consumption-restrictions"
+    },
+    {
+      "title": "Metro Journal Online - ശൈത്യകാലം കടുത്തതോടെ ഊർജപ്രതിസന്ധി രൂക്ഷം; യുദ്ധത്തിന്റെ ആഘാതത്തിൽ വൈദ്യുതിയും ഗ്യാസും ലഭിക്കാതെ ഇറാൻ ജനത",
+      "url": "https://metrojournalonline.com/world/the-energy-crisis-worsens-as-winter-intensifies/cid30073934.htm"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ഇറാന്",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNtkIauOhyT8nLKdoRpWSNJChLIICecPBDOl8yrHSEgJFVJ--JNNBvazzK4uQ",
+    "source": "Manorama Online",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "സ്വർണം വാങ്ങി യുഎസ് ഉപരോധം ‘പൊളിക്കാൻ’ ഇറാൻ; സഹായിച്ച് 3 രാജ്യങ്ങൾ, ഒന്നും ചെയ്യാനാവാതെ ട്രംപ് ഭരണകൂടം",
+        "source": "Manorama Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNtkIauOhyT8nLKdoRpWSNJChLIICecPBDOl8yrHSEgJFVJ--JNNBvazzK4uQ"
+      },
+      {
+        "title": "ഗ്യാസ് ഉപഭോഗം നിയന്ത്രിക്കണം; ജനങ്ങളോട് അഭ്യര്‍ത്ഥിച്ച് ഇറാന്‍",
+        "source": "Reporter Tv",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNJauoqsvon-VCDpFwvdRq9J5IszCF4bKxSddqnijrZpSFc8rXN2jbfvT_wLE"
+      },
+      {
+        "title": "ശൈത്യകാലം കടുത്തതോടെ ഊർജപ്രതിസന്ധി രൂക്ഷം; യുദ്ധത്തിന്റെ ആഘാതത്തിൽ വൈദ്യുതിയും ഗ്യാസും ലഭിക്കാതെ ഇറാൻ ജനത",
+        "source": "Metro Journal Online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-WRSUYLhvktlmpdjeNxJp1A8cgnbvHT2xZFi8XLIlOKm33DozSSP3HlJTyEk"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "c3afa1e452c2c45e",
+  "created_at": "2026-12-18T14:26:10.413341+05:30"
+}

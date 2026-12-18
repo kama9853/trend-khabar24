@@ -1,0 +1,71 @@
+{
+  "title": "Aina Calvo, número dos de Interior, declara ante el juez por la crisis de Ceuta",
+  "description": "La secretaria de Estado de Seguridad, Aina Calvo, comparece ante la justicia en relación con la gestión de la crisis migratoria en Ceuta y las órdenes de blindaje.",
+  "category": "Política",
+  "image_query": "Aina Calvo, Spanish Ministry of the Interior, Ceuta border",
+  "keywords": [
+    "Aina Calvo declaración",
+    "Ministerio del Interior Ceuta",
+    "crisis migratoria Ceuta",
+    "secretaria de Estado de Seguridad"
+  ],
+  "paragraphs": [
+    "La secretaria de Estado de Seguridad, Aina Calvo, ha comparecido hoy ante la justicia en calidad de investigada. Según informa El Mundo, esta declaración sitúa al ministro del Interior, Fernando Grande-Marlaska, bajo el foco mediático y político en un momento cercano a su salida del departamento.",
+    "De acuerdo con La Razón y OkDiario, el interrogatorio a la número dos de Interior se centra en las órdenes impartidas durante la crisis migratoria en Ceuta, específicamente en relación con las directrices de blindaje hacia Rabat. La investigación busca esclarecer las actuaciones del Ministerio del Interior en la gestión de estos eventos fronterizos."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - Ceuta: La declaración hoy de la mano derecha de Marlaska como imputada pone al ministro en el punto de mira a días de su salida de Interior",
+      "url": "https://www.elmundo.es/espana/2026/12/18/6b15a9a2e4d4d876498b4584.html"
+    },
+    {
+      "title": "La Razón - La orden de blindar a Rabat, clave en la declaración de Aina Calvo",
+      "url": "https://www.larazon.es/espana/orden-blindar-rabat-clave-declaracion-aina-calvo_202612186b24e501187d0d4959ba9fb3.html"
+    },
+    {
+      "title": "OkDiario - Última hora de la actualidad política, en directo hoy: negociaciones del PP y Vox para formar Gobierno e interrogatorio de la nº 2 de Interior por la invasión de Ceuta",
+      "url": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-negociaciones-del-pp-vox-formar-gobierno-interrogatorio-no-2-interior-invasion-ceuta-21426485"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ministerio del interior",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 17 Dec 2026 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkiIeSfFV0G4vuHxX4XLabEui4DbWEhV3W9tOLeEtILw_6SSBjtVlLVroKQv4",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ceuta: La declaración hoy de la mano derecha de Marlaska como imputada pone al ministro en el punto de mira a días de su salida de Interior",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkiIeSfFV0G4vuHxX4XLabEui4DbWEhV3W9tOLeEtILw_6SSBjtVlLVroKQv4"
+      },
+      {
+        "title": "La orden de blindar a Rabat, clave en la declaración de Aina Calvo",
+        "source": "La Razón",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3vuWXM-W6-t2N0ZCY3qKMVANxb3eJZVeXsMb-U38ghIpU2QYBNr4Db54evC4"
+      },
+      {
+        "title": "Última hora de la actualidad política, en directo hoy: negociaciones del PP y Vox para formar Gobierno e interrogatorio de la nº 2 de Interior por la invasión de Ceuta",
+        "source": "OkDiario",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9lkZGFHlI0EL0lnqt3LHCK7x6wFE3dN0M4DVScPKoBZuVN43uRauAPJ7w3_E"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "6594708019be905d",
+  "created_at": "2026-12-18T14:31:52.438076+05:30"
+}

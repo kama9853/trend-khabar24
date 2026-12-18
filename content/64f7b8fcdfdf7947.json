@@ -1,0 +1,71 @@
+{
+  "title": "Reports of New Ukrainian Strike on Kerch Bridge",
+  "description": "Explosions have been reported at the Kerch Bridge connecting Crimea to Russia, with officials noting disruptions to railway traffic following a suspected missile and drone attack.",
+  "category": "World News",
+  "image_query": "Kerch Bridge Crimea, Crimean Bridge damage, Ukraine war infrastructure",
+  "keywords": [
+    "Kerch Bridge",
+    "Crimean Bridge",
+    "Ukraine Russia war",
+    "Crimea bridge attack"
+  ],
+  "paragraphs": [
+    "The Kerch Bridge, a critical link between Russia and occupied Crimea, has reportedly been targeted in a new attack involving missiles and drones. Multiple reports indicate that explosions were heard at the site, leading to the suspension of railway traffic across the crossing.",
+    "While Moscow-installed officials have acknowledged the strike, the extent of the damage remains under assessment. The bridge, often described as a key strategic and symbolic asset for Russia, has been the subject of repeated targeting throughout the ongoing conflict."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "title": "BBC - Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+    },
+    {
+      "title": "The Kyiv Independent - Railway traffic suspended on Crimean Bridge as Ukraine targets key crossing again - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVZrSGpxMGpSVlpJWUZlQmFVcHBtdHRtSFA1NXEzdnVSeVVBQzRWTFFMUTk3UFlBdmNjdGNQZjdOYjlabnU4R05OODNXaWZYOUNZeHN6RldrbGJPV0JKd3k1NmZMRndtcTlZNGxXeVROeG13Z0tQNUhzSG5HTUF3d3ZpU3FfZGdFOF9pRk1LMG9QWVdkdkxjZWo3Wk5GN01vRWdUSl9HdG9XSmtWX05BVnp1dmM?oc=5"
+    },
+    {
+      "title": "Reuters - Ukraine attacks Crimean Bridge, Moscow-installed official says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kerch bridge",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTR6lKdSqfsYJdI0YfLUDeJsWTeMYypPly0MSUiVCXW1DX_fpr2sopq4EbOYQ",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTR6lKdSqfsYJdI0YfLUDeJsWTeMYypPly0MSUiVCXW1DX_fpr2sopq4EbOYQ"
+      },
+      {
+        "title": "Missiles and drones attack Crimean Bridge again: explosions heard – video",
+        "source": "Українська правда",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbiabw6YUlGMEQR9RCH0Kl89i3ZBjeOCf9txpuWk1LbtIzxHj8Bzi57yBAaN0"
+      },
+      {
+        "title": "Ukraine war latest: Kyiv 'strikes Crimea bridge' described as Putin's 'pride and joy'",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlvu2nbUeJDk2rUl8tGP-8nhXW2ebDUlYjCp_q7GNMO_7Gyl4FKcFvvI5xBuk"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "64f7b8fcdfdf7947",
+  "created_at": "2026-12-18T14:28:01.263140+05:30"
+}
