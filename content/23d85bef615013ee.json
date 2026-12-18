@@ -1,0 +1,72 @@
+{
+  "title": "Alberta Government Confirms Personal Data Stolen in Cyberattack",
+  "description": "The Alberta government has confirmed that a recent cyberattack resulted in the theft of sensitive personal information, including social insurance and health-care numbers.",
+  "category": "Technology",
+  "image_query": "Alberta government building, cybersecurity, data breach, digital security",
+  "keywords": [
+    "Alberta cyberattack",
+    "Alberta data breach",
+    "stolen personal data Alberta",
+    "Alberta government security breach",
+    "Alberta health-care numbers stolen"
+  ],
+  "paragraphs": [
+    "The Alberta government has confirmed that a significant cybersecurity breach resulted in the unauthorized access and theft of personal information belonging to residents. According to multiple reports, the compromised data includes sensitive identifiers such as social insurance numbers (SINs) and health-care numbers.",
+    "Provincial officials have acknowledged the incident, which has prompted ongoing investigations into the scope of the breach. While the government continues to provide updates on the situation, the incident has raised concerns regarding the security of citizen data held by public institutions."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    5,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CBC - Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
+      "url": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321"
+    },
+    {
+      "title": "CTV News - Cybersecurity breach included Albertans’ social insurance, health-care numbers: province - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdl8xV0F5QkxQX2puczJvRlVBRG9qQTFxQ1RfaHRxbXpKSkZqRDk4bnZOWUpKbzRRU1dDbld1Mnl2MFlqMVpLSnZRRlYyUmhkMXdRcm5CUW1CZVNyV3pBaUs1b2pPMHlnc3JTNTRCaEo3Tjc3SVF2YWNrTUdFR1BmZTg5ZmxqLVN0YzZSVUR3ZTJBQUpPcXdsU21PU09PY0d5VnV6SVhjaWc2aUZ0QmJqV3hJU0kxNGhkTmhjQjVXc1Vzcnlt?oc=5"
+    },
+    {
+      "title": "The Globe and Mail - Albertans’ SINs, health care numbers accessed by criminal group, government says - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSkg4ODFwcFF4WGJaeVBEUFpFdmM1REJ5dXBUNnZRMDNEM0lGWjJnTnlxcVBGdXRjYmNNRlREUmJUbzBqN3RRczBQR05MQmdhcVJnOVJBMEM0S3lnaC1Ud2o0V2tkZFZfb2U1X1g4RlpBVFI2Sk9KR0ktYWRVMU53cWFDN29NUU1iR0Zadm8wc2JFRWw3b1h6WVJZalJfWmI4RG0zcTJRVjlISUhO?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "alberta cyberattack stolen personal data",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 17 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRgLmIcUfZ3mO_OGohl0CwWOwq1-jXwfzevElRP-0kfm9BJm3m7PdW0BeSpHw",
+    "source": "Bloomberg.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cyberattackers Have Released Personal Information, Alberta Says",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRgLmIcUfZ3mO_OGohl0CwWOwq1-jXwfzevElRP-0kfm9BJm3m7PdW0BeSpHw"
+      },
+      {
+        "title": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
+        "source": "CBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjWVupQwvaP2oBbNVl59lwW4IYqoxY3aLBI9up1mFJRtFsW2pKlcWheB3xcZo"
+      },
+      {
+        "title": "Some personal info accessed in Alberta government cybersecurity breach",
+        "source": "Global News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa04vNBo4eHSvWxPiAo1SxrhcI949OEa2KIpgCj8KdAnPJ288ZL8L53jYn85w"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "23d85bef615013ee",
+  "created_at": "2026-12-18T05:07:27.201917+05:30"
+}

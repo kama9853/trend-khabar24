@@ -1,0 +1,77 @@
+{
+  "title": "Nvidia (NVDA) : une période de volatilité marquée pour le géant des semi-conducteurs",
+  "description": "L'action Nvidia (NVDA) traverse une phase de correction boursière importante, tandis que les investisseurs scrutent les perspectives du secteur de l'IA.",
+  "category": "Finance",
+  "image_query": "Nvidia stock market ticker, Jensen Huang, semiconductor industry",
+  "keywords": [
+    "Nvidia action",
+    "NVDA bourse",
+    "Jensen Huang Nvidia",
+    "marché des semi-conducteurs",
+    "investissement IA"
+  ],
+  "paragraphs": [
+    "Le titre Nvidia (NVDA) fait face à une pression baissière notable, le cours de l'action ayant reculé de moitié par rapport à son sommet historique d'octobre, selon le Financial Times. Cette chute a également eu un impact direct sur la fortune personnelle du PDG Jensen Huang, dont la valeur nette a subi une baisse significative ces dernières semaines, rapporte Business Insider.",
+    "Malgré ce contexte difficile, certains analystes soulignent que l'histoire boursière de l'entreprise a montré par le passé une capacité de rebond après des baisses de 50 %, comme le note Yahoo Finance. Parallèlement, le secteur technologique reste sous surveillance, Morningstar anticipant un ralentissement substantiel des dépenses d'investissement (Capex) dans l'intelligence artificielle pour l'année prochaine, ce qui pourrait influencer des acteurs majeurs comme Nvidia, Amazon et Google."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Financial Times - Nvidia stock halves from October’s record high",
+      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Yahoo Finance - History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+      "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html"
+    },
+    {
+      "title": "Business Insider - Jensen Huang's Net Worth Has Taken a Walloping",
+      "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-net-worth-plunged-in-few-weeks-2026-12"
+    },
+    {
+      "title": "TradingView - AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY2JMQ1ZSaFVXczY1SVRqaWhCR3NfT2NTcDl0bU9XVGFuVFBjYmVUV0NVc0d6SjNic0lNdzNBMWJnQ2d2TTBwQU95OXpzSC1JMGhuLVFLTmdPOGRSYV9acnRkbVZEem9HMTZGU3VkMko4N202Ni1WSldtYUFCR1V6YjBiSUVMNlp3cXZIRHVQQlVPWFQwdnNUZGRub29mZHhUb0ZuV0VkVFhlT3hUS3I3RzRXYkNmdUJ6NWRYRXFjM3FvdlV6dFlrN0dmUUxmUlJmbHVzZUU5aV9zdzF4djlYYlRkM0pBa1k?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nvda",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_b-ZjatOTj5KszH47ZVSb-MYy7XEk1woWs0XpH44SbDoPEACkn178j0dk97o",
+    "source": "Financial Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nvidia stock halves from October’s record high",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_b-ZjatOTj5KszH47ZVSb-MYy7XEk1woWs0XpH44SbDoPEACkn178j0dk97o"
+      },
+      {
+        "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuQUj4sjF-oTlFwxaLVx01il4JdZ9i6oSbQ-o7v9kFkaHW9OZZTNCL1vCWoxY"
+      },
+      {
+        "title": "Jensen Huang's Net Worth Has Taken a Walloping",
+        "source": "Business Insider",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmiPwIwQXFK-d66CmgWzKFwMmswipPOtdLI3F8FkD3Vqch1eS_iP0CV4hO3Co"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "7284f16f7e4223fa",
+  "created_at": "2026-12-18T05:11:05.097876+05:30"
+}

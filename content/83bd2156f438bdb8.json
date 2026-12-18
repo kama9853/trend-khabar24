@@ -1,0 +1,87 @@
+{
+  "title": "Snow squall warnings issued for parts of Ontario as winter weather arrives",
+  "description": "Environment Canada has issued snow squall warnings for regions across Ontario, with forecasts predicting up to 15 cm of snow and potential for near-zero visibility.",
+  "category": "Weather",
+  "image_query": "snow squall Ontario winter road conditions",
+  "keywords": [
+    "snow squall warning Ontario",
+    "Ontario weather forecast",
+    "winter storm Ontario",
+    "snow accumulation Ontario",
+    "road safety snow squall"
+  ],
+  "paragraphs": [
+    "Environment Canada has issued snow squall warnings across parts of Ontario, including Northern Wellington County and the London region, as winter weather conditions move into the province. Forecasters are advising residents to prepare for rapidly changing conditions, with potential for near-zero visibility and significant road closures.",
+    "Meteorologists anticipate that some areas could see up to 15 cm of snow heading into the weekend. According to reports from CTV News, The Weather Network, and local outlets, the system is expected to bring widespread snow, marking a shift into winter weather patterns for the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Snow squall watch: Up to 15 cm of snow possible heading into the weekend",
+      "url": "https://www.ctvnews.ca/barrie/article/snow-squall-watch-up-to-15-cm-of-snow-possible-heading-into-the-weekend/"
+    },
+    {
+      "title": "The Weather Network - Widespread snow hits Ontario Thursday with more expected this weekend",
+      "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/is-winter-finally-here-widespread-snow-makes-its-way-to-ontario"
+    },
+    {
+      "title": "Barrie News - Near-zero visibility, road closures possible from Friday snow squalls",
+      "url": "https://www.barrietoday.com/local-news/near-zero-visibility-road-closures-possible-from-friday-snow-squalls-13144994"
+    },
+    {
+      "title": "Grand 101.1 FM - Environment Canada issues yellow snow squall warning for Northern Wellington County - Grand 101.1 FM",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRjJYVkhGdVVvT3VpZEpDUDFxWV9IYjZTVm4ta2JJSnZRYWtic0JSU2MtWHhobU1MWmFsWGNvODlYY0djdXpEUmE0NmpEWm1RU0FFRFFidUdwOTg2eEE2aXlzUHhaZ2g3TF9SZlltQ1VRTklfWG5XRDc1NmxtMURMNi1mV2FfQWFWUTFfckdhYjFtMEwtX1dUdTVDcGNIVWxMZUJtQlRLcHhHeHlvWXJRY1RyaFlyZEpPQ2tB?oc=5"
+    },
+    {
+      "title": "insauga.com - Weather Alert: Over 15 cm of snow may hit parts of southern Ontario - insauga.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanlhTGNwbEpqNW43ZGdveHNjclNhLU1qLU9Pb1pDR24tLW5FOXRaS1hfRHlHTXhXVGFmM1B1OHRZMDRMMGNQSmdOREtMZzdGSU0xcW9nNndmc3dkVDZnMUJwVzFPcF9IR1VSVU9jS3Q5VFVpbi0wRzBvVGs3cmJVdE1ET2J0bk1oNTJuVmpVR0NMY01iZnc?oc=5"
+    },
+    {
+      "title": "London Free Press - Goodbye fall, hello winter: Snow squall warning for London region - London Free Press",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3pBeF9BRGJseHVldEdOcW9BNlpIWkJNVHdRdjEwU2JlOUIyVmVxai1weUZSTFlJTTVzcnpiRFZncUZ6MU5uVGlIbHVrSnF1SUE3VF81R1dSS1d6T3hmSEhaR0g0ZmtielZVVWItN0JKS0RCRC1Gck83VnBkQVVUX2lOUHprVTZRTGdfMlNwanR0THFw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "snowsquall",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ00OuxIWkQOJaNqxJTgn1KHdIdGIkzSwklKkLU4ooWm3VlmaHcJd0jED8Q5o",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Snow squall watch: Up to 15 cm of snow possible heading into the weekend",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ00OuxIWkQOJaNqxJTgn1KHdIdGIkzSwklKkLU4ooWm3VlmaHcJd0jED8Q5o"
+      },
+      {
+        "title": "Widespread snow hits Ontario Thursday with more expected this weekend",
+        "source": "The Weather Network",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7rcnALE-T1DLkt_1s7ytwyzMoFgAOw_ZGPYS0BJx7IcA9KDTXQe68oSrQ10"
+      },
+      {
+        "title": "Near-zero visibility, road closures possible from Friday snow squalls",
+        "source": "Barrie News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2qTIgPAQnu059MeJHzzy_8CzLjsy4Zeg5k0n7EW-afyavL-Aq2R-3OUzFQcw"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "83bd2156f438bdb8",
+  "created_at": "2026-12-18T05:17:22.891330+05:30"
+}

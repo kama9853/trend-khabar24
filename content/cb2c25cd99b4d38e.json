@@ -1,0 +1,66 @@
+{
+  "title": "Bonds caught in cyberattack as Australian businesses restrict remote work",
+  "description": "Retailer Bonds has been impacted by a cyberattack, contributing to a broader trend of Australian businesses rolling back work-from-home policies to mitigate security threats.",
+  "category": "Technology",
+  "image_query": "Bonds clothing store, cyber security, Australian business technology, data breach",
+  "keywords": [
+    "Bonds cyberattack",
+    "Australia cyber security breach",
+    "work from home cyber threat",
+    "retail data security Australia"
+  ],
+  "paragraphs": [
+    "Clothing retailer Bonds has been identified as the latest entity caught in a series of cyberattacks affecting Australian businesses. According to reports from Nine.com.au, the breach has further complicated the operational landscape for companies already grappling with significant digital security threats.",
+    "In response to the heightened cyber risk, the Australian Financial Review reports that many businesses are rolling back work-from-home arrangements. The shift aims to combat the massive cyber threat environment, as organizations seek to tighten control over their internal networks and data security."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "AFR - Businesses roll back working from home to combat massive cyber threat",
+      "url": "https://www.afr.com/politics/federal/businesses-roll-back-working-from-home-to-combat-massive-cyber-threat-20261218-p61n8o"
+    },
+    {
+      "title": "Nine.com.au - Australia cyberattack live updates: Bonds caught in latest breach as WFH efforts are hampered",
+      "url": "https://www.nine.com.au/australia-news/live-updates-woolworths-cyberattacks-cyber-crisis-continues-20261218-p61ng3.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bonds cyberattack live updates",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 17 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgX-ADQsYJl3bzultnA438hV-g9_y-0tcdajLMzM2_AFmAfRD7lzuEFNU4xpg",
+    "source": "AFR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Businesses roll back working from home to combat massive cyber threat",
+        "source": "AFR",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgX-ADQsYJl3bzultnA438hV-g9_y-0tcdajLMzM2_AFmAfRD7lzuEFNU4xpg"
+      },
+      {
+        "title": "Australia cyberattack live updates: Bonds caught in latest breach as WFH efforts are hampered",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1E8B6if0rB0jP6dA0qzFbr4QeFErZ8TExeEmlzMmZ1Ie3PElljmzjFL6ewIg"
+      },
+      {
+        "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
+        "source": "SBS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmoZdwrWOTtD6kTPYrp_17c39_6hSjL-FOM0TEqMYN9Brs3AO-0bgCRi1qyqM"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "cb2c25cd99b4d38e",
+  "created_at": "2026-12-18T05:07:36.003537+05:30"
+}

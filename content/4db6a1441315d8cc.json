@@ -1,0 +1,66 @@
+{
+  "title": "Hydro-Québec Cancels Planned Power Outages in Montreal",
+  "description": "Hydro-Québec has officially cancelled two planned power outages that were scheduled for the NDG neighbourhood in Montreal.",
+  "category": "News",
+  "image_query": "Hydro-Québec logo, power lines, Montreal street",
+  "keywords": [
+    "Hydro-Québec outage",
+    "Montreal power outage",
+    "NDG power outage",
+    "Hydro-Québec news"
+  ],
+  "paragraphs": [
+    "Hydro-Québec has confirmed the cancellation of two planned power outages that were set to impact the NDG neighbourhood in Montreal. According to reports from CityNews Montreal and TheSuburban.com, the utility provider successfully avoided both scheduled service interruptions.",
+    "These cancellations follow previous reports of avoided outages in the Hampstead area. While Hydro-Québec has managed to avoid these specific planned maintenance disruptions, residents are encouraged to stay updated on utility notices through official channels."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "CityNews Montreal - Second planned Montreal power outage also avoided",
+      "url": "https://montreal.citynews.ca/2026/12/16/second-planned-power-outage-avoided/"
+    },
+    {
+      "title": "TheSuburban.com - Two power outages planned for NDG have been cancelled: Hydro-Québec",
+      "url": "https://www.thesuburban.com/news/city_news/two-power-outages-planned-for-ndg-have-been-cancelled-hydro-qu-bec/article_1d2c3498-a6ff-4c86-a73f-ed48e3aa3274.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hydro quebec outage",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQnr01_HsmxjuIJrCNRmY244XLfpDieG0h8_FaBU28VhTuPHyt5htS7CyU3PU",
+    "source": "CityNews Montreal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Second planned Montreal power outage also avoided",
+        "source": "CityNews Montreal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQnr01_HsmxjuIJrCNRmY244XLfpDieG0h8_FaBU28VhTuPHyt5htS7CyU3PU"
+      },
+      {
+        "title": "Two power outages planned for NDG have been cancelled: Hydro-Québec",
+        "source": "TheSuburban.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYtzdh6kbF3kgF6O380JCLLqdPhB9drqSS8eDbbat4ESp_KAwXKEPcZBLTfTI"
+      },
+      {
+        "title": "Hydro-Québec avoids first power outage in Hampstead.. and a new date threatens 7,000 subscribers",
+        "source": "arabcanadanews.ca",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyYeOTMMqaHFlq9AlWLqGcYBbjdU7_aj1sdGq2J1lCSV01OBHdL9U9xhFEyAw"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "4db6a1441315d8cc",
+  "created_at": "2026-12-18T05:20:17.291415+05:30"
+}

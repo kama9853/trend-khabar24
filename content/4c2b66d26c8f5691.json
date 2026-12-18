@@ -1,0 +1,92 @@
+{
+  "title": "Actualités des streamers : entre succès, polémiques et nouveautés techniques",
+  "description": "Découvrez les dernières actualités du monde du streaming, incluant les performances records sur Twitch, les nouvelles fonctionnalités audio de Spotify et les enjeux de société.",
+  "category": "Technologie et Médias",
+  "image_query": "streamer recording setup gaming live broadcast",
+  "keywords": [
+    "streamer Twitch",
+    "actualité streaming",
+    "Spotify streaming audio",
+    "tournoi Delta Force",
+    "Papy Officiel streamer"
+  ],
+  "paragraphs": [
+    "Le paysage du streaming est en constante évolution. Sur Twitch, le créateur Caedrel a marqué l'année 2026 en atteignant 114 millions d'heures visionnées, selon The Loadout. Parallèlement, le secteur voit émerger des initiatives variées, comme le tournoi de streamers sur le jeu Delta Force prévu pour le 19 décembre, rapporté par FPSNews.",
+    "Sur le plan technique, Spotify a déployé une mise à jour permettant aux utilisateurs d'importer et de diffuser leurs propres fichiers audio sur tous leurs appareils, une information confirmée par plusieurs sources spécialisées comme Korben, Fredzone et Linformatique.org. Par ailleurs, le monde du streaming fait également face à des sujets plus sensibles, allant de la vie privée des influenceurs à des faits divers graves, tels que l'interpellation d'un streamer pour maltraitance animale signalée par 20 Minutes, ou encore les témoignages personnels de figures comme Papy Officiel sur BFM."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The Loadout - Caedrel Tops Twitch in 2026 With 114 Million Hours Watched",
+      "url": "https://theloadout.com/caedrel-tops-twitch-2026-114-million-hours-watched"
+    },
+    {
+      "title": "Korben - Spotify va vous permettre de streamer en privé vos propres fichiers audio - Korben",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14MG5PT3FmU05fYVpZNVAwR0x0N2FTcGtNSkxzWnpVU1hjb2xZYUhObjhxTzg1LTNlcXcteHVxaXI3MVZVM2hEMlJaWXVmNGJXSlp3Q2k4NWxiTnA4V3lQQzRHOA?oc=5"
+    },
+    {
+      "title": "20 Minutes - Ce streamer s'en prend violemment à son chiot en direct et finit en garde à vue - 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRU4zalZQS3A2V0JiOHRmSFNBLWJyMGc2eEU1Ti1ZcUgxV2xoTTVPdGlsdzdIVG1hcHU3ZU1tUWNBWFF0ZnRIb0lhTzhuejZHZDZkRS1veGFyTjVrUFA2VnhyczRNSDctVWZISk5XVXRYVUxYdXBYNFk1YXkxb1lBSGNFMEVBRTUyUmNzSTh3XzlETW00OTZnN1FPaDJuQ3VEZ081bkFVREJtQQ?oc=5"
+    },
+    {
+      "title": "FPSNews - Delta Force Streamer Rumble : tournoi de streamers le 19 décembre - FPSNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1NaTEdvS0ZuWWplYjRhTGRJTlVtMl9CZkoxcTBfZkxjN2FwTENacmxKTVBtU3VWNFNySDJRTFFMQ05IbTVzVmJnQ3dQRUJxQVp6MGZNdUVxQm9YMUN0T3ViNWlWSjFVUjhXdjVFMXI5eHVIaUYyLTJsYlVEeWNlenFFcTNFTWtrS1I2TVJ5T2hwTDJGT0RzQnY2dkhSUmVzMUh5bTJ0UkNuVkZpYlE?oc=5"
+    },
+    {
+      "title": "BFM - FORUM BFM - \"On a fait des études, on a galéré. C'était pareil pour tout le monde\", déclare Papy Officiel, streamer - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaF9nS1lJdEczYW1oaTZJd3RTNVgyaTluSXh3cHpJWXY0bXJfZVJuV20wLXZpelVyWFNhQ0c0cnJzb0ZQVDR1N2ZyXzdCdlBna1lWVUNiUVVNMlhIX1BYNGNNUjZFNlA2V0FmMkRRZWZJVTVoVC1TRzdsUnFtZ1RJbXBGbzJUWUNpNlpxeVJ0UGt3SV8zTVNIMlBnd2IzaHpBNTBCYWdwYl9QUl9LTlI5aHRnRWRYZFA0OHpCNGl1VjhMb3ZZSFhFZVJGdEI1X181NU9qMms4TlhVTmZndVN1UldNN0tiYzg0N1dXYTgtYlQxYmRmMHVF?oc=5"
+    },
+    {
+      "title": "Fredzone - Spotify permet désormais d’uploader et de streamer ses propres audios sur tous les appareils - Fredzone",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFJSYVloYTBock14X1JRM1RxQlY4Zld0RTFKZjBWUFNwUHN1UTM3WnIzZExCVEJURzhlc3lvd21LUE9BQVhqZzFlSXdDS01Uc05lREV4RGVYMnF1WmdwclZidWQ3aTNPWTRQaERUQmFlRlZfRXJaM1RLMEVRVHRaNHI5bUMtaTNWSFJuVzZ6Z0VhUWVxbi1qSGVxeHhodnRMTGdnTzd4X0ZrcHdkRk1HbThuYktuNXI3?oc=5"
+    },
+    {
+      "title": "Linformatique.org - Spotify permet d’importer et de streamer ses propres fichiers audio - Linformatique.org",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1Q3VTlZQ2J6Vm8tMzk5Wm1SQzBPbjNtZ0ZKSWl0TXp6TDdzWnRWT2NYQjRRR3B3Z3J0UnVST3p2RjdKMWVzZ3BUamlKb3cySWI0S1JFWXR3elp1RVcxTTFhM1RBVlBQNGRvTHpTLVAxa09weEM1Q2xyNXpjajYxbTdMcw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "streamer",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm9AX5kV3Kv3JKIxzUztIfib1GQz-iUMKl2Lw3JTgDXs6Cf59UhzKhA5dnngc",
+    "source": "The Loadout",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Caedrel Tops Twitch in 2026 With 114 Million Hours Watched",
+        "source": "The Loadout",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm9AX5kV3Kv3JKIxzUztIfib1GQz-iUMKl2Lw3JTgDXs6Cf59UhzKhA5dnngc"
+      },
+      {
+        "title": "Who Is Kai Cenat Dating? The Streamer Said 'I'm Single' After His Gigi Split — Then Fans Spotted Them Together Again",
+        "source": "www.mcgoo.com.au",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuM5KczWcFM7I8Dht23FKsjGSEWJMcBYVC3QgNNnyJ2pn1eWjzT1GU0LU1nwo"
+      },
+      {
+        "title": "Free browser game is Super Smash Bros. but with popular streamers",
+        "source": "Dexerto",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTcweiOEk8ZbTaDs8WjqPl0OkZfX8jy6LVnvxV4C_mAyeBKdPO_zgUV-mp2MM"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "4c2b66d26c8f5691",
+  "created_at": "2026-12-18T05:09:29.621273+05:30"
+}

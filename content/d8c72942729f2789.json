@@ -1,0 +1,92 @@
+{
+  "title": "検察の起訴方針や不起訴処分をめぐる近況",
+  "description": "日本国内および海外における起訴や不起訴処分に関する最新の動向をまとめました。スマホデータ提出拒否に伴う起訴取り消しの方針や、各地の不起訴処分の事例、海外での起訴をめぐる議論についてお伝えします。",
+  "category": "社会",
+  "image_query": "Japanese courthouse, legal documents, gavel, prosecution office",
+  "keywords": [
+    "起訴",
+    "不起訴処分",
+    "検察",
+    "スマホデータ提出拒否",
+    "刑事事件"
+  ],
+  "paragraphs": [
+    "国内では、スマートフォンなどのデータ提出を拒否した事案に対し、検察が起訴を一律に取り消す方針を固めたことが報じられました（朝日新聞）。一方で、各地の検察庁による不起訴処分の事例も相次いでおり、高級シャンパンやウイスキーの詐取容疑で逮捕された女性（日テレNEWS NNN、テレ朝NEWS）や、奈良県知事に関する虚偽動画公開の疑いで書類送検された男女（奈良新聞）、福岡での盗撮未遂容疑の男性（KBC九州朝日放送）などが不起訴となっています。",
+    "海外に目を向けると、米国の商務長官がエヌビディア関連の問題で対応を擁護しつつ、アリス氏の起訴が近いと言及したことや（Reuters）、中国スパイ疑惑の女性をめぐりラトニック氏が起訴の可能性を示唆する一方、司法長官が異論を唱えるといった動きが報じられています（Bloomberg.com）。また、ドジャース共同オーナーが買収をめぐる詐欺捜査で米当局と協議を行っているとの報道もあります（日本経済新聞）。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "朝日新聞 - スマホのデータ提出拒否、起訴を一律取り消しへ 検察が方針固める",
+      "url": "https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html"
+    },
+    {
+      "title": "日テレNEWS NNN - “業者から高級シャンパンなど詐取”逮捕の女性不起訴（2026年12月17日掲載） - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0RE0tcXdHMmNieVNsODRfU1ZEbmFNYWFvQ3lDQUZPdDdQTzZWbnVGOTBJRjNFNlpfbUJTZHV2SHhUa2FTU0dqbmMxM3hKdnhoS0FJNWRJMVl5MDdDYTcwVlFOQ3FBRzlsNVl1b250b09vWnFXaXB5S1RjSC0?oc=5"
+    },
+    {
+      "title": "Reuters - 米商務長官、エヌビディア問題巡り対応擁護 「アリス氏近く起訴」 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjJkMG9TUEJocGdjaXBHaWFnMzBhYVI1aHVQSUNvclNWcHNKVERmbVpaNTkxTWxDNFF0OElpelU4R3hDMzdjWHBNN1lCdTRpNnplMW1HSk5vb2xxeTJ3M1Jxa1dqRHRDOHBrQ2V2WHF0Wlg5a2wwS0hUdnQxSWxhNHNLbDZqN2c?oc=5"
+    },
+    {
+      "title": "奈良新聞 - 名誉毀損で書類送検の男女を不起訴処分 山下・奈良県知事の虚偽動画公開疑い - 奈良地検 - 奈良新聞",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HSTRSaVFOWWlGQlVtajAwcUhFQ1NGNFFBUTdEUnJvRDFaOEtqUzVSVzZBT3RrQ0QtcE53TEJiclFaaU1GbUNuWl94Q3ptalFRR2xkMHVwRkpsVno1TUl3?oc=5"
+    },
+    {
+      "title": "KBC九州朝日放送 - 勤務先トイレに小型カメラ“盗撮未遂”男性を不起訴処分 福岡地検 - KBC九州朝日放送",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtZWg4UHpXUFkxN0MzY0VtTk5NaUdHaGw2MUxLeGZCZnhZNkMzSzZISHFQbEVQdHJERmJWb1RmLTE0a3FMMDJqb3dDb1RBRDdoU2NiUThncHpBYXdDald5czZISnc4VDl0Qkp2QWd3?oc=5"
+    },
+    {
+      "title": "Bloomberg.com - 中国スパイ疑惑の女性、ラトニック氏「近く起訴」－司法長官は異論 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FaVd1ZHB5UU1vTVlBQkVSY2JKRVc1ZTNBWFJsSC1xMTdSaHhMakM3UzdHLU5LcnZLTHZTT0I3eDM3NDVLNW1KSldTZ1A5RnFaaG5MMXJ0blJjcGV5Q0NHQUFmSElFVkxFTmR6V1dKNXo2bWxNa1o4?oc=5"
+    },
+    {
+      "title": "テレ朝NEWS - 高級ウイスキーなど代金1000万円相当を詐取の疑いで逮捕の女性を不起訴処分 東京地検 - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9scVpoVXNlUFRDclJCSzZIR3hOSWMzMEZwdVF2ZVlRaUItQmxCYUt1OU1HdmVQWFdfVGQ1d1EyNDZBdHdrVnpZYXpaM3lRZkpXbEo4U1BMSm93LUNLWnZjUTNMZ1pvMzYwR2twaFEwakwtZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "起訴",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgNuwnkeF7yexYy-_IGaaKjDKIzUyYr13e4yUR0yQmIsKyg9LsCIUzwHFjnw",
+    "source": "朝日新聞",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "スマホのデータ提出拒否、起訴を一律取り消しへ 検察が方針固める",
+        "source": "朝日新聞",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqgNuwnkeF7yexYy-_IGaaKjDKIzUyYr13e4yUR0yQmIsKyg9LsCIUzwHFjnw"
+      },
+      {
+        "title": "＜社説＞スマホ情報捜査 人権意識し適正運用を",
+        "source": "北海道新聞デジタル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPabxN6oL7ubHTAipH8IH_hZD9xt0bnWuB36INwnaIc2XKn4m9_4Q1CLoqGwg"
+      },
+      {
+        "title": "＜社説＞スマホ情報捜査人権意識し適正運用を",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "d8c72942729f2789",
+  "created_at": "2026-12-18T05:21:13.962461+05:30"
+}
