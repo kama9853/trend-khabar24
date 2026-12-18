@@ -1,0 +1,76 @@
+{
+  "title": "Search Underway for Cruise Passenger Overboard Near Hawke's Bay",
+  "description": "A search operation is currently active off the coast of New Zealand's Hawke's Bay after a passenger went overboard from a cruise ship.",
+  "category": "News",
+  "image_query": "cruise ship search and rescue operation, New Zealand coast, Hawke's Bay ocean",
+  "keywords": [
+    "cruise ship passenger overboard",
+    "Hawke's Bay search",
+    "New Zealand cruise ship incident",
+    "missing cruise passenger"
+  ],
+  "paragraphs": [
+    "A search and rescue operation is currently underway off the coast of Hawke's Bay, New Zealand, following reports that a passenger went overboard from a cruise ship. According to reports from 1News and Stuff, authorities have been conducting an active search, which included the broadcasting of mayday calls overnight.",
+    "The NZ Herald reports that a rāhui, a traditional Māori prohibition, has been placed in the area as the search for the missing individual continues. The incident has drawn significant attention as emergency services coordinate efforts near the Māhia Peninsula, as noted by RNZ."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "NZ Herald - Woman who went overboard from cruise ship remains missing, rāhui in place",
+      "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/person-who-went-overboard-from-cruise-ship-near-mahia-remains-missing-rahui-in-place/GSIKDLZHKVFWNJHALUX5J43G6A/"
+    },
+    {
+      "title": "Stuff - Mayday calls broadcast overnight in search for person overboard from cruise ship",
+      "url": "https://www.stuff.co.nz/nz-news/361072546/mayday-calls-broadcast-overnight-search-person-overboard-cruise-ship"
+    },
+    {
+      "title": "1News - Passenger overboard from cruise ship off Hawke's Bay, search underway",
+      "url": "https://www.1news.co.nz/2026/12/17/passenger-overboard-from-cruise-ship-off-hawkes-bay-search-underway/"
+    },
+    {
+      "title": "RNZ - Search continues for person who went overboard from cruise ship near Māhia Peninsula - RNZ",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEp3UG80cUFjelpJNFl6Szh2dFN2NjAyczlLUEpQVWtpWGVzRk85TUVpYVQ0LVJGeTluNHZpTDg2RlF1c2ctc2lIY3h2WlZQeWtmejlvUHcya1F4ZWhjSEVZaTNyZ3Bta2NlT2xiNmRQTzJSczRTZVZpcXNaRHp3WTBvLUxkZDhDMUhiaEQ4emp3dWlvYW1IbW9xTlBNc1ZkUEltWnVTd2hTNnB5XzlYLW1uZWlZZUlSb1hXVkQ0ZEZ1Vl9yY25lNlotVzR3YVNERm0w?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "man overboard",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 17 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlmoUZ224o1N3JuNkN7x_X0_I33MBFv0oFdTmCLZIa9C9uRHoZU1CgU37lNfI",
+    "source": "NZ Herald",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Woman who went overboard from cruise ship remains missing, rāhui in place",
+        "source": "NZ Herald",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlmoUZ224o1N3JuNkN7x_X0_I33MBFv0oFdTmCLZIa9C9uRHoZU1CgU37lNfI"
+      },
+      {
+        "title": "Mayday calls broadcast overnight in search for person overboard from cruise ship",
+        "source": "Stuff",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9cVU0tdK2V5ACEhjYv6Vt05fcsO9VWF4lMmNjkjltQTzhgI2J-2ekuJqDutE"
+      },
+      {
+        "title": "Passenger overboard from cruise ship off Hawke's Bay, search underway",
+        "source": "1News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6ohfqPy_n3aQhFRCvUg4E4vSLbkrZlSJlraukRF4qem-geMYEO2_LnD45H0s"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "2e7f8e1af0cdfb2e",
+  "created_at": "2026-12-18T08:18:28.617815+05:30"
+}

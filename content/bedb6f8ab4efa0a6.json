@@ -1,0 +1,76 @@
+{
+  "title": "Polémica por la designación forzosa de escoltas para Óscar Puente en Valladolid",
+  "description": "La Jefatura de Policía ha designado de forma obligatoria a seis agentes de Valladolid para escoltar a Óscar Puente tras la falta de voluntarios, una medida que ha generado críticas por el impacto en la plantilla.",
+  "category": "Política",
+  "image_query": "Oscar Puente Spanish Minister",
+  "keywords": [
+    "Óscar Puente",
+    "escoltas Óscar Puente",
+    "policía Valladolid",
+    "seguridad Óscar Puente"
+  ],
+  "paragraphs": [
+    "La Jefatura de Policía ha recurrido a la designación forzosa de seis agentes de la Unidad de Prevención y Reacción (UPR) de Valladolid para conformar el equipo de escolta del ministro Óscar Puente. Según reportan medios como El Español y El Debate, la medida se tomó ante la ausencia de voluntarios entre los efectivos policiales para realizar estas labores de protección.",
+    "La decisión ha generado controversia debido a que el desvío de estos agentes afectará a la capacidad operativa de la plantilla en Valladolid, al dejar de patrullar las calles para dedicarse a la escolta. ABC informa que, tras la polémica generada, la Policía ha frenado el uso indebido de agentes para estas funciones, aunque la situación sigue siendo objeto de debate sobre la gestión de los recursos de seguridad."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ABC - La Policía frena el desvío forzoso de agentes para escoltar a Óscar Puente",
+      "url": "https://www.abc.es/espana/policia-frena-uso-indebido-agentes-escoltar-oscar-20261218012043-nt.html"
+    },
+    {
+      "title": "El Debate - La designación forzosa de seis escoltas para Puente diezmará la plantilla de la Policía en Valladolid",
+      "url": "https://www.eldebate.com/espana/castilla-y-leon/20261217/designacion-forzosa-seis-escoltas-puente-diezmara-plantilla-policia-valladolid_492436.html"
+    },
+    {
+      "title": "El Español - Ningún policía quiere escoltar a Óscar Puente: seis agentes de Valladolid dejarán de patrullar las calles para protegerle",
+      "url": "https://www.elespanol.com/reportajes/20261215/ningun-agente-quiere-escoltar-oscar-puente-policias-valladolid-dejaran-patrullar-calles-protegerle/1003744495263_0.html"
+    },
+    {
+      "title": "Howl.Link - Ningún policía se ofrece a escoltar a Óscar Puente y la Jefatura obliga a seis agentes de la UPR de Valladolid - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lNHN3NmpEMTBsMWRYeWx1N3pnOU94Tlh1UExUSXlLQ3lLajAwZ1dUVERIRnNzRkpDcmxV?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "óscar puente",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 17 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV4ShKxiGTVhJcPFR0bscA9CpohNfa73P0zpNIXTnD8aPnCUihv1XZzKNutAo",
+    "source": "ABC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Policía frena el desvío forzoso de agentes para escoltar a Óscar Puente",
+        "source": "ABC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV4ShKxiGTVhJcPFR0bscA9CpohNfa73P0zpNIXTnD8aPnCUihv1XZzKNutAo"
+      },
+      {
+        "title": "La designación forzosa de seis escoltas para Puente diezmará la plantilla de la Policía en Valladolid",
+        "source": "El Debate",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbyRvu3f4T4xz53KtFg18XkBoQC2rLM9e9fpSKBGxOjq06yQKEmgHmNEr0uj0"
+      },
+      {
+        "title": "Ningún policía quiere escoltar a Óscar Puente: seis agentes de Valladolid dejarán de patrullar las calles para protegerle",
+        "source": "El Español",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxQdV_vWUQyN9PPqHhGecXv_livigsW8bEmEAV_SEDHRI3nePjZPjD-niuiDA"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "bedb6f8ab4efa0a6",
+  "created_at": "2026-12-18T08:22:53.217878+05:30"
+}

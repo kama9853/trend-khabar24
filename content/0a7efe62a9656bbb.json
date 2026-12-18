@@ -1,0 +1,92 @@
+{
+  "title": "楽天証券の個人情報漏洩問題、集団訴訟へ発展の動き",
+  "description": "楽天証券で発生した大規模な個人情報漏洩問題を受け、被害者らが集団訴訟を検討しています。同社が提示した見舞金2000円に対する不満の声も上がっています。",
+  "category": "経済",
+  "image_query": "Rakuten Securities office building, financial security, data breach concept",
+  "keywords": [
+    "楽天証券",
+    "個人情報漏洩",
+    "集団訴訟",
+    "情報流出",
+    "見舞金"
+  ],
+  "paragraphs": [
+    "楽天証券において、最大441万件の顧客情報が漏洩した問題が明らかになりました。報道によると、同社は流出対象者に対して1人あたり2000円の見舞金を提示していますが、この対応に対して不十分であるとの批判が相次いでいます。",
+    "この事態を受け、被害者らは損害賠償を求めて集団訴訟を検討しており、来年2月にも提訴される見通しです。金融庁の片山金融相は、顧客の不安を真剣に受け止めるよう同社に求めています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    6,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "日本経済新聞 - 「住所もバレた、本当に怖い」 楽天証券が見逃したデータ管理の穴",
+      "url": "https://www.nikkei.com/article/DGXZQOUB04C4H0U6A201C2000000/"
+    },
+    {
+      "title": "ABEMA - 楽天証券の情報流出問題 “適正金額”求め集団訴訟へ 提示見舞金「2000円」",
+      "url": "https://abema.tv/video/episode/89-44_s0_p555269"
+    },
+    {
+      "title": "Bloomberg - 片山金融相、楽天証券の漏洩問題「顧客の不安、真剣に受け止めを」 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPdlczU0pQdEZTVXkzbW8tcnhDcUZxOGU2MUJIZVI0TGtoSmUwei1XaHQzekRLMURMdnItbHRzMXhGVmFsb0czSUIxcHRpTWQyYnpqLU9QblBiQ2FpRlZsN1N6SjltekZtZ3Z2SGNTRjV5VzJPcURj?oc=5"
+    },
+    {
+      "title": "山陽新聞 - 楽天証券情報流出で集団提訴へ 来年２月にも、損害賠償請求 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZOEQ1Y19DRW5GdXR4eHJqRXhOT1J5WXFYNmdJd1NBYWxaMFRDTDNESG1vNGlUaW12QkhnX0hTSENiRmNTVWVOVUE5SEVMcnBteHc?oc=5"
+    },
+    {
+      "title": "ASCII.jp - 楽天証券、441万件の顧客情報漏えい確認 口座未開設者の情報も - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SNFEwRFBOZXVEWlR3TUZjSHBYQlBiUHU3b1ZXeHlfckFxdDJtZkdadFdEZ0VCZHBXOWZVWmp0UEt5R205Unp2ODdldUlGN3IxUWZBRVp6MkUxQ01FRVFrTjZBZFo3dHhtTEFNVzJSekI?oc=5"
+    },
+    {
+      "title": "通販新聞社 - 楽天証券が資産情報漏えいに見舞金、1人あたり2000円 無加工データ使用あだに - 通販新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KYkNFek1XLTlTSEhoLXJNUEJVVVoyclVuZl91V0FzS09yQjZyUVptbXBlT0FvdVQxVWtMbmZCbEhYSld5MDNlOTNOc2ZSTGRnUjNfLXNMRTF4NzlWaFhz?oc=5"
+    },
+    {
+      "title": "佐賀新聞 - 【写真・画像】楽天証券、顧客に「２千円」 流出２７１万件、対策怠る | | 全国のニュース - 佐賀新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92RUFPOFNYdmdQYzItWnhkTXR0ZGhLeXRzdzMyMWxPWUlyTFN2SWNWTDV2eXNudkVqYXdrMlBXN2oxRXpEeW1tdXdIZ243eEFTSDNEY1UwTzhTbTYzcWNLNS1jaWo?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "楽天証券",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Thu, 17 Dec 2026 18:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNXUjQBnfYrxFp9ryR3HQ-c27pcZiY2MUwisnGwhwsYYuqA0uFrm1Iu1DbJKg",
+    "source": "日本経済新聞",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "「住所もバレた、本当に怖い」 楽天証券が見逃したデータ管理の穴",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNXUjQBnfYrxFp9ryR3HQ-c27pcZiY2MUwisnGwhwsYYuqA0uFrm1Iu1DbJKg"
+      },
+      {
+        "title": "「これで2000円補填とか会員馬鹿にしすぎ」怒る元・青汁王子 楽天証券から個人情報流出でふりかかる災難",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-kmaPGVv3nl3PVzP0viAzjf7fjoNsZQ8A-dCXlrgntkrX4PQHynhxwJM_ZFw"
+      },
+      {
+        "title": "楽天証券の情報流出問題 “適正金額”求め集団訴訟へ 提示見舞金「2000円」",
+        "source": "ABEMA",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQlDeYI4bf_ZqeISHkOEK2PxKxHQHH1EWjD9gJVicujQ4s8oxv9eQe_lguf8"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "0a7efe62a9656bbb",
+  "created_at": "2026-12-18T08:15:08.514436+05:30"
+}
