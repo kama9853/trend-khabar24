@@ -1,0 +1,84 @@
+{
+  "title": "Debatte um Beamtenbesoldung: Gewerkschaften fordern Anpassungen",
+  "description": "In Deutschland gibt es anhaltende Diskussionen über die Besoldung von Beamten. Während Gewerkschaften höhere Bezüge fordern, bleibt der Zeitplan für gesetzliche Anpassungen unklar.",
+  "category": "Politik",
+  "image_query": "German government building, civil servants, protest, finance committee",
+  "keywords": [
+    "Beamtenbesoldung",
+    "Besoldungsanpassung",
+    "Gewerkschaften Besoldung",
+    "Landesbeamte Besoldung",
+    "Finanzverwaltung Besoldung"
+  ],
+  "paragraphs": [
+    "Die Besoldung von Beamten sorgt derzeit für politische Auseinandersetzungen. In Niedersachsen fordern Gewerkschaften eine Erhöhung der Bezüge für Landesbeamte, während im Finanzausschuss über die Ausgestaltung der Besoldung debattiert wird, wie unter anderem der NDR und die HAZ berichten.",
+    "Auf Bundesebene bereitet die Regierung zwar Anpassungen bei Besoldung und Versorgung vor, ein konkreter Zeitplan für das entsprechende Gesetz wurde jedoch laut Netz Trends bisher nicht genannt. Während die Finanzverwaltung NRW auf Änderungen ab dem 1. Januar 2027 hinweist, bleibt die allgemeine politische Lage in dieser Frage dynamisch."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Finanzverwaltung NRW - Besoldungsanpassung ab 1. Januar 2027: Was sich für Sie ändert",
+      "url": "https://www.finanzverwaltung.nrw.de/dienststellen/landesamt-fur-besoldung-und-versorgung-nrw/besoldungsanpassung-ab-1-januar-2027-was-sich-fur-sie-andert"
+    },
+    {
+      "title": "NDR.de - Finanzausschuss: Zoff um Beamtenbesoldung",
+      "url": "https://www.ndr.de/fernsehen/sendungen/hallo_niedersachsen/finanzausschuss-zoff-um-beamtenbesoldung,hallonds-12214.html"
+    },
+    {
+      "title": "HAZ - Niedersachsen: Gewerkschaften fordern höhere Besoldung für Landesbeamte",
+      "url": "https://www.haz.de/politik/regional/niedersachsen-gewerkschaften-fordern-hoehere-besoldung-fuer-landesbeamte-LZ5QBPTR4BCKVE76ED76PQI25A.html"
+    },
+    {
+      "title": "Netz Trends - Bundesbesoldung: Regierung nennt keinen Termin fürs Gesetz - Netz Trends",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeW9Ma3NoUGRhQ1NxSjEyeGFOQktkcXhRYjF4YWNmQWIxWmVOVS1nd0E4azdvQ0RzUDFFTnN5dXdGb0xQcDRFa1k5UWFwTHFmdmNVS1R4UWJlZ2NaazlkTUhWck12VkVwOFp0czFVaUlyd0pfTXRoZjRRWXk0RDg4RTlDLVdua3FL?oc=5"
+    },
+    {
+      "title": "Traders Union - Bund bereitet Anpassung von Besoldung und Versorgung vor - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1JBQzlSYk1aeUZRSjhDZkx2M2VfTWdYTFZ6RkJ0VnNfR004Q09FS21PODdoSTBiNE55YkprdXdzTUlPdkNOTFNXUFVtYV9yU2tONEliNnp0aHVodWZndDJ0NnBtR0pLN3FZTm9TeHVwbGlTSlUzUHNPZkU3ZFg0YWRVNk1CVFpCcEFodTF5bVlsdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "besoldung",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 18 Dec 2026 06:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1unrv4AlF65ume1X4lt2hb0mhDZliEFt2a0lLld904vN1yWPK5WtQTN2oeRY",
+    "source": "Finanzverwaltung NRW",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Besoldungsanpassung ab 1. Januar 2027: Was sich für Sie ändert",
+        "source": "Finanzverwaltung NRW",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1unrv4AlF65ume1X4lt2hb0mhDZliEFt2a0lLld904vN1yWPK5WtQTN2oeRY"
+      },
+      {
+        "title": "Finanzausschuss: Zoff um Beamtenbesoldung",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7aSV_1xxMUS4jjA8zVULQ7nHssjxsNRgMyWcLizA8V5R1Dqj_mSQGtnQW-Ws"
+      },
+      {
+        "title": "Niedersachsen: Gewerkschaften fordern höhere Besoldung für Landesbeamte",
+        "source": "HAZ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ31vpQuWbFKoIKlxeKsEngnjdVHkeuHiwjJAfHdbxh_X8Bm7d_qfujnCbZR2E"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "24cc47eed0a80ab3",
+  "created_at": "2026-12-18T21:01:39.753502+05:30",
+  "image_retry_after": 1797632869,
+  "image_retry_version": 22
+}

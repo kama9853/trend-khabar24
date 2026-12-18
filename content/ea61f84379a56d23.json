@@ -1,0 +1,68 @@
+{
+  "title": "Disney Announces $60 Billion Investment in Parks, Cruises, and AI Technology",
+  "description": "The Walt Disney Company is launching a major $60 billion expansion focused on theme park infrastructure, cruise line growth, and the integration of artificial intelligence.",
+  "category": "Business",
+  "image_query": "Disney theme park, Disney cruise ship, artificial intelligence technology",
+  "keywords": [
+    "Disney $60 billion investment",
+    "Disney parks and cruises expansion",
+    "Disney AI technology",
+    "Disney business news"
+  ],
+  "paragraphs": [
+    "The Walt Disney Company has announced a significant $60 billion investment strategy aimed at revitalizing its parks, expanding its cruise line operations, and incorporating advanced artificial intelligence into its guest experiences. According to reports from Open Jaw and Forbes, this massive capital injection is part of a broader effort to modernize the company's physical and digital offerings.",
+    "In addition to infrastructure upgrades, the company is exploring new ways to utilize guest data to create more personalized and realistic character interactions. While the company pursues these technological advancements, it continues to navigate challenges in its film division, including recent critical reception issues surrounding 'Avengers: Doomsday' and subsequent impacts on its stock performance."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Open Jaw - Disney Major Reboot: Pouring US$60B Into Parks, Cruises and AI",
+      "url": "https://openjaw.com/newsroom/tourism/2026/12/18/disney-to-pour-us60b-into-parks-cruises-and-ai/"
+    },
+    {
+      "title": "Forbes - Disney’s $60 Billion Reinvention Includes, Robots, AI, And A Glimpse Of Westworld IRL",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/15/disneys-60-billion-reinvention-includes-robots-ai-and-a-glimpse-of-westworld-irl/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "disney +",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREnNk_ypXZpCJBsJ3OW0svUKv6Ohh_A6-wAfLhopdggHemqYZ7cn7dBFnWEiQ",
+    "source": "Open Jaw",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Disney Major Reboot: Pouring US$60B Into Parks, Cruises and AI",
+        "source": "Open Jaw",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREnNk_ypXZpCJBsJ3OW0svUKv6Ohh_A6-wAfLhopdggHemqYZ7cn7dBFnWEiQ"
+      },
+      {
+        "title": "Disney's Latest Patent Hopes to Make Character Interactions More Personalized & Realistic Using Guest Data",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_WJK-v1SnQZ78RXZhdfpIHZwNl6nOpg9rcaIrSd4rXRADRcvEYF17zMWp43w"
+      },
+      {
+        "title": "Disney’s $60 Billion Reinvention Includes, Robots, AI, And A Glimpse Of Westworld IRL",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyy7G9TlXrPTyqI7crId_BUZJRAH3H8p8o7en9WjuQpFfjLQxNqXGGaeaMPxo"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "ea61f84379a56d23",
+  "created_at": "2026-12-18T21:13:10.315941+05:30",
+  "image_retry_after": 1797631917,
+  "image_retry_version": 22
+}

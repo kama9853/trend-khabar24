@@ -1,0 +1,71 @@
+{
+  "title": "Starkes Erdbeben erschüttert die Region Hokkaidō in Japan",
+  "description": "Ein schweres Erdbeben der Stärke 7,1 bis 7,2 hat die Küste vor Hokkaidō in Japan erschüttert. Behörden warnten vor möglichen Tsunamis.",
+  "category": "Nachrichten",
+  "image_query": "Hokkaido Japan earthquake, seismic activity Japan, Pacific Ring of Fire",
+  "keywords": [
+    "Erdbeben Hokkaidō",
+    "Japan Erdbeben aktuell",
+    "Tsunami Warnung Japan",
+    "Erdbeben Stärke 7,2"
+  ],
+  "paragraphs": [
+    "Vor der Küste der japanischen Insel Hokkaidō hat sich ein schweres Erdbeben ereignet. Während FOX Weather und USA Today die Stärke des Bebens mit 7,1 angeben, berichtet die Nachrichtenagentur AP unter Berufung auf die japanische Wetterbehörde von einer Magnitude von 7,2.",
+    "Das Beben war laut Berichten von USA Today auch in Teilen Russlands spürbar. Infolge der seismischen Aktivität wurde eine Tsunami-Warnung herausgegeben. Die Erschütterungen ereigneten sich entlang des pazifischen Feuerrings, einer Region, die für ihre hohe tektonische Aktivität bekannt ist."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "FOX Weather - Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
+      "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan"
+    },
+    {
+      "title": "AP News - A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+      "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68"
+    },
+    {
+      "title": "USA Today - Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
+      "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hokkaidō",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY",
+    "source": "FOX Weather",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
+        "source": "FOX Weather",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLVItqyBMxluayD1hvvWPLYNnV_psebyjY1ruBscSayEG_t3ZJ958hpG41CfY"
+      },
+      {
+        "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
+        "source": "AP News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxytuQ4aGf2BOxfux9vnLUnsxmXV6_4vU1gfZLf7dr_vdaPit7PYKHCUsALk"
+      },
+      {
+        "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
+        "source": "USA Today",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBV4gl99qtVNuF2R0AzJWkhjyQUfxI-IPiKcnFHymnxcxhj48mQfIb-edijU0"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "ab1967e3a3d3a939",
+  "created_at": "2026-12-18T21:20:57.010731+05:30"
+}

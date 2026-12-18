@@ -1,0 +1,68 @@
+{
+  "title": "Seoul Weather Forecast: Cold Snap and Potential Weekend Precipitation",
+  "description": "Seoul is bracing for freezing temperatures and a significant wind chill, with forecasts indicating colder conditions over the weekend and potential snow or rain on Sunday.",
+  "category": "Weather",
+  "image_query": "Seoul winter weather, snow in Seoul, cold weather, South Korea winter",
+  "keywords": [
+    "Seoul weather forecast",
+    "Seoul cold snap",
+    "weekend weather Seoul",
+    "Seoul snow and rain forecast"
+  ],
+  "paragraphs": [
+    "Residents in Seoul are facing a sharp drop in temperatures, with reports from MBC News and Yonhap News TV indicating that the city will experience freezing conditions. Yonhap News TV reports that the perceived temperature in Seoul is expected to reach minus 7 degrees Celsius.",
+    "Looking ahead to the weekend, both MBC News and Yonhap News TV have warned of colder weather, with temperatures in Seoul dropping to minus 5 degrees Celsius. Additionally, forecasts suggest that snow or rain is expected to return to various regions on Sunday."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "MBC 뉴스 - '주말 더 춥다' 서울 영하 5도‥일요일 또다시 눈·비",
+      "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001675_37004.html"
+    },
+    {
+      "title": "연합뉴스TV - 내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
+      "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "내일 날씨",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 03:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsaWWZS6NauJM54H7-m62OsJkURvs2X9ItVImvfQ04qBHy0blIN8gFEbIlC48",
+    "source": "MBC 뉴스",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "'주말 더 춥다' 서울 영하 5도‥일요일 또다시 눈·비",
+        "source": "MBC 뉴스",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsaWWZS6NauJM54H7-m62OsJkURvs2X9ItVImvfQ04qBHy0blIN8gFEbIlC48"
+      },
+      {
+        "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
+        "source": "연합뉴스TV",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrXtXdvKL5u-ZTT2HPeCWIJw9zbVQ8xUtm4NYWXg_r_iRkz8hZTNuq7CiDVtQ"
+      },
+      {
+        "title": "[오늘 날씨] '영하 4도' 쌀쌀한 출근길…강풍에 체감온도 '뚝'",
+        "source": "머니투데이",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuyX5Y67BjqBnC0mWyHjZv8m2bTPpXJ6ulrCcEQBu1E2nUio103eq64TMH4Ak"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "17489388b2e042eb",
+  "created_at": "2026-12-18T21:20:47.980777+05:30",
+  "image_retry_after": 1797630733,
+  "image_retry_version": 22
+}

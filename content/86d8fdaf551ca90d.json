@@ -1,0 +1,90 @@
+{
+  "title": "VPN Providers Windscribe and Proton VPN Consider Exiting Canada Over Bill C-22",
+  "description": "Major VPN providers Windscribe and Proton VPN are planning to move operations or halt infrastructure investment in Canada, citing concerns over the implications of Bill C-22.",
+  "category": "Technology",
+  "image_query": "VPN server, Canadian flag, digital privacy, internet security",
+  "keywords": [
+    "Windscribe Canada exit",
+    "Proton VPN Bill C-22",
+    "VPN infrastructure Canada",
+    "Bill C-22 privacy concerns",
+    "VPN providers leaving Canada"
+  ],
+  "paragraphs": [
+    "VPN providers Windscribe and Proton VPN have announced plans to reduce their presence in Canada in response to the introduction of Bill C-22. According to reports from TechRadar, BetaKit, and MobileSyrup, Windscribe intends to relocate its headquarters out of the country, while Proton VPN has indicated it may halt infrastructure investment and remove its Canadian servers.",
+    "The companies have expressed concerns regarding the potential impact of the legislation on user privacy. Tech Times notes that while providers may move their physical operations, legal experts suggest that legislation could still apply to services that continue to provide connectivity to Canadian users.",
+    "Separately, cybersecurity experts have issued warnings regarding a critical, actively exploited vulnerability (CVE-2026-131524) affecting Cisco ASA and FTD VPN firewalls. Multiple sources, including The Hacker News and The Register, have confirmed that this flaw is currently being targeted by attackers."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    6,
+    7,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Hacker News - Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+      "title": "TechRadar - Proton VPN halts Canadian infrastructure investment and warns of server exit over Bill C-22 - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRG54V3dBU01xSmNsMVdaREV3SWhfYlFvNWJOLXJETWYzMGhXaUw3VnJFaUc5dXZWSWxycWdjcS1vTUtDdG1YUHpZM2xyRy0wREpvdkZjazZsNnpyU0tfRTdOTDl0VjBNLWE2VEhPT0lNVlRoTEtvWWZIRFc5cHRwbHlvOTJGSU80Vk56UG85ZzZXTF9UNDdkZWc0ME1leXpMWXg4OGJ3MTlndDVZWGFJMU51Ung0TFhVY0RnclJia3FRd2dZQ2N0S1AySmRwYzBUNlpwXzRTRHYyQQ?oc=5"
+    },
+    {
+      "title": "BetaKit - VPN provider Windscribe plans to move HQ out of Canada over Bill C-22 - BetaKit",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ2VRbW0zSEh3ZWd4X2E4T1ltWFVwQ052clBhd1gxVDFTYnN0SU9IeVV0MDE1LVpYRE1tWXZCZmhlQ0laRkpQWTRCYV96WllnSFZ5aXNGRWpQckIyRTVoLWtLYU1ZLXVXNkMwWTNRMUMzTkZkMjRteENoclJnY0t4TjlBY2I3ZmhCZHc0M05jWkdudkot?oc=5"
+    },
+    {
+      "title": "Tech Times - Windscribe Leaving Canada After Royal Assent: Law Can Still Cover VPNs That Serve Canadians - Tech Times",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYm1aNjFyeXpXYXplS3phMmtzNTNFUnloeTRoNkZoUENmN1VpWGJxV2tKLWZ5emhHcm9CMlNGX0tOZl9mOW1PZ3BncXpsMENfRUctZ0VnUDJ4NmtuMTlKQmsxY01OQ2p5YlN4c0lIcnFwMkFJYTNRQlVMbkRKaGt1a1hmUG9kWHVsMWh4WHNxMXNxZ3hPak1LT1RrTkNlcFVhZUZEZTlKYklRbmV2R0hlRjF5ZjhoVmRDdFpZQnhCYnRqZGdJcmRCWTE5OEs1MXdrdFBFQ3RnWlpVemVOLUE?oc=5"
+    },
+    {
+      "title": "iPhone in Canada - Proton VPN Could Pull Its Canadian Servers Over Carney’s Spy Bill - iPhone in Canada",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObnRUNEVwSVo3dXZZSXhtTVVZc1pZNXJsREcxa1JBYTg3d0ZDY1BNRDd6STFaTE55X0dOLTEzcGhOZWdsZnVLRkZSbFRhSWtRdWFPWUpQMGU1a3lORkIwUXAwcHNqWVBwZEJRbEM4emoyb0xVRXBOa2JmbDM0b2RHUFhB?oc=5"
+    },
+    {
+      "title": "MobileSyrup - Canadian VPN company Windscribe to leave Canada over Bill C-22 - MobileSyrup",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTg2UWNqNzJPbzUwbUlGakc1VG1KcmU1X0llS2pCb0FnOG45ME9MaXo4a1Z5ODg1dlkxeWtZNWgyTTV2OVljZTU1cXh5MFJnbm96RnNETTJHQlJXNzZHeDZweUV4N2Q3T29WNGJEWUJMbzJlZGhjNW8tNXplWHc4QWVmdWtodw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vpn",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmo2G9Yp4xxOtlAxgNxQ2xv6t2XzItfhxlHgd4tOYNPBqFmkUnO4fgmcOcPm0",
+    "source": "censys.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dec 16 Advisory: Cisco Secure Firewall ASA and FTD VPN Web Server Remote Code Execution [CVE-2026-131524]",
+        "source": "censys.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmo2G9Yp4xxOtlAxgNxQ2xv6t2XzItfhxlHgd4tOYNPBqFmkUnO4fgmcOcPm0"
+      },
+      {
+        "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+        "source": "The Register",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmg4uDl9d7sQlx7ZfA-TVqKop9flMp1Vcs1k_LQmvoxhg9SfIvSGUAea2iy0"
+      },
+      {
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "source": "The Hacker News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIA-CcXgQPMh7IafzqWNQ19SyQifTRP5ctX4QuEPe58NCzFkXrqgjCd2_8sus"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "86d8fdaf551ca90d",
+  "created_at": "2026-12-18T21:16:57.051397+05:30",
+  "image_retry_after": 1797631589,
+  "image_retry_version": 22
+}

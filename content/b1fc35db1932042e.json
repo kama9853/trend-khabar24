@@ -1,0 +1,76 @@
+{
+  "title": "Séisme de magnitude 7,2 au large de l'île d'Hokkaido au Japon",
+  "description": "Un puissant séisme de magnitude 7,2 a été enregistré au large de l'île d'Hokkaido, au nord du Japon. Aucune alerte au tsunami n'a été émise.",
+  "category": "International",
+  "image_query": "Hokkaido Japan coastline, earthquake aftermath, seismology",
+  "keywords": [
+    "séisme Japon",
+    "séisme Hokkaido",
+    "magnitude 7,2 Japon",
+    "actualité Japon"
+  ],
+  "paragraphs": [
+    "Un séisme d'une magnitude de 7,2 a été détecté au large de l'île d'Hokkaido, située dans le nord du Japon, selon plusieurs sources concordantes. L'événement sismique a été rapporté par différents médias, dont Le Figaro, La Presse, BFM et Ouest-France.",
+    "Malgré la puissance du séisme, aucune alerte au tsunami n'a été déclenchée suite à cette secousse, comme l'a précisé Ouest-France."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Le Figaro - Japon : un séisme de magnitude 7,2 enregistré au large de l’île de Hokkaido",
+      "url": "https://www.lefigaro.fr/international/japon-un-seisme-de-magnitude-7-2-enregistre-au-large-de-l-ile-de-hokkaido-20261218"
+    },
+    {
+      "title": "La Presse - Un séisme de magnitude 7,2 secoue le Japon",
+      "url": "https://www.lapresse.ca/international/asie-et-oceanie/2026-12-18/un-seisme-de-magnitude-7-2-secoue-le-japon.php"
+    },
+    {
+      "title": "BFM - Un puissant séisme de magnitude 7,2 enregistré au large du nord du Japon",
+      "url": "https://www.bfmtv.com/international/asie/japon/un-puissant-seisme-de-magnitude-7-2-enregistre-au-large-du-nord-du-japon_AD-202612180499.html"
+    },
+    {
+      "title": "Ouest-France - Un séisme de magnitude 7,2 relevé au Japon au large de l’île d’Hokkaido, pas d’alerte tsunami - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeDd5a0hxT0ZaYV81TDVVZjNaQlhSd3VwWGlzNVM4bFl6cVh2dU5uR3dhYnUtM2hjYUNCQ2NXRDFRek4tRWtnVl9tOG05ZUhBZE1UWW9wYzVSel9PM0pZQU5Hc240VWV4ekczczBGWEk5b1I5YTBfWHhLOS0tZk9ydldGa2lReXVEMFprbUx3T1A0bmJKX3JfLVltekdjdG9qS3BSZmEyaHJlUEM2SXRwYTJnNG5XZXhhYzlyODRNTGlEcU01bE5aZVJmTVAwUG1a?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "japon",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 18 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTma-jiEbnZXag7RmvyLO40OTjPV63Gu7uWlVVB6rAVtNM48IKhXSItjBNKcRg",
+    "source": "Le Figaro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Japon : un séisme de magnitude 7,2 enregistré au large de l’île de Hokkaido",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTma-jiEbnZXag7RmvyLO40OTjPV63Gu7uWlVVB6rAVtNM48IKhXSItjBNKcRg"
+      },
+      {
+        "title": "Un séisme de magnitude 7,2 secoue le Japon",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyLa-8z7k3nIS2jKZHY6hHjB_3Yu6Zvgsk_Pb8Th6NCPoH_s4NaRNUK8gyOo4"
+      },
+      {
+        "title": "Un puissant séisme de magnitude 7,2 enregistré au large du nord du Japon",
+        "source": "BFM",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3SyiRXBqfJEPsxSRMdc-x0upy5ZZ2colcwPywnpw6UEmHIWDst0VONqaDvNk"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "b1fc35db1932042e",
+  "created_at": "2026-12-18T21:11:28.713805+05:30"
+}

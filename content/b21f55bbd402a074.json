@@ -1,0 +1,72 @@
+{
+  "title": "Belarus President Calls for De-escalation and Normalization of Relations",
+  "description": "Belarusian President Alexander Lukashenko has expressed a willingness to help end the conflict in Ukraine and seeks to normalize relations with the European Union.",
+  "category": "International Relations",
+  "image_query": "Alexander Lukashenko Belarus president",
+  "keywords": [
+    "Belarus Ukraine conflict",
+    "Alexander Lukashenko",
+    "EU-Belarus relations",
+    "Ukraine grain transit"
+  ],
+  "paragraphs": [
+    "Belarusian President Alexander Lukashenko has stated his readiness to do everything possible to help bring an end to the ongoing war in Ukraine. According to reports from Le Figaro, the president emphasized his commitment to finding a resolution to the conflict.",
+    "In addition to his comments on the war, CGTN Français reports that Lukashenko has called for a normalization of relations between Belarus and the European Union, while simultaneously warning against further escalation. Furthermore, Zonebourse notes that Belarus may consider allowing the transit of Ukrainian grain, provided that such actions do not negatively impact Russia.",
+    "While these statements highlight a shift in rhetoric regarding regional stability and trade, the situation remains complex due to the ongoing geopolitical tensions involving Russia and NATO-aligned interests."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Figaro - Guerre en Ukraine : le président biélorusse affirme être «prêt à faire tout son possible» pour la fin de la guerre",
+      "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-le-president-bielorusse-affirme-etre-pret-a-faire-tout-son-possible-pour-la-fin-de-la-guerre-20261217"
+    },
+    {
+      "title": "CGTN Français - Le président biélorusse appelle à une normalisation des relations avec l'UE et met en garde contre une escalade",
+      "url": "https://francais.cgtn.com/2026/12/18/ARTI1797561767011432"
+    },
+    {
+      "title": "Zonebourse - Le Bélarus pourrait autoriser le transit de céréales ukrainiennes si cela ne nuit pas à la Russie, affirme Loukachenko",
+      "url": "https://www.zonebourse.com/actualite-bourse/le-belarus-pourrait-autoriser-le-transit-de-cereales-ukrainiennes-si-cela-ne-nuit-pas-a-la-russie-a-ce7850d8d18cf22d"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "russie otan",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3vUF-EYO6L739cU5Ze6zftuURjueDRZ7DQcLNPq1tIvV-mDKJqZHbWMqeQXQ",
+    "source": "Le Figaro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Guerre en Ukraine : le président biélorusse affirme être «prêt à faire tout son possible» pour la fin de la guerre",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3vUF-EYO6L739cU5Ze6zftuURjueDRZ7DQcLNPq1tIvV-mDKJqZHbWMqeQXQ"
+      },
+      {
+        "title": "Le président biélorusse appelle à une normalisation des relations avec l'UE et met en garde contre une escalade",
+        "source": "CGTN Français",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBlnZf40mTCMPRgc0jTV9SxXv5r4GJujOhRSXKnQ0oUwLoy-KQLlHrpJyPIYQ"
+      },
+      {
+        "title": "Le Bélarus pourrait autoriser le transit de céréales ukrainiennes si cela ne nuit pas à la Russie, affirme Loukachenko",
+        "source": "Zonebourse",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRteq65yzRHQ_mVUzB_2uTR0pz7ImoTU3gMUn_s3BrMY13zmpfrsQxCZpIUVvE"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "b21f55bbd402a074",
+  "created_at": "2026-12-18T21:18:46.918083+05:30"
+}

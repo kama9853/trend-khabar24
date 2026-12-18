@@ -1,0 +1,99 @@
+{
+  "title": "Microsoft 365 और Outlook में तकनीकी खराबी, यूजर्स को मिला 503 एरर",
+  "description": "माइक्रोसॉफ्ट 365 और आउटलुक की सेवाओं में तकनीकी खराबी के कारण यूजर्स को लॉगिन करने में परेशानी हुई और HTTP 503 एरर का सामना करना पड़ा।",
+  "category": "Technology",
+  "image_query": "Microsoft 365 logo, computer screen showing error message, technology outage",
+  "keywords": [
+    "Microsoft 365 outage",
+    "Microsoft 503 error",
+    "Outlook login issue",
+    "माइक्रोसॉफ्ट 365 डाउन",
+    "503 एरर"
+  ],
+  "paragraphs": [
+    "माइक्रोसॉफ्ट 365 और आउटलुक की सेवाओं में हाल ही में तकनीकी खराबी देखी गई, जिसके कारण उपयोगकर्ताओं को अपने अकाउंट में लॉगिन करने में काफी दिक्कतों का सामना करना पड़ा। कई यूजर्स ने रिपोर्ट किया कि उन्हें बार-बार लॉगिन करने का मैसेज मिल रहा था और वे सेवाओं का उपयोग करने में असमर्थ थे।",
+    "विभिन्न मीडिया रिपोर्ट्स के अनुसार, प्रभावित उपयोगकर्ताओं को 'HTTP 503' एरर का सामना करना पड़ा। यह तकनीकी समस्या माइक्रोसॉफ्ट की कई सेवाओं को प्रभावित करने वाली एक बड़ी रुकावट का हिस्सा थी, जिससे कामकाज पर भी असर पड़ा।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "AP7AM - Microsoft 365 faces login disruptions; users report HTTP 503 errors",
+      "url": "https://www.ap7am.com/en/141646/microsoft-365-faces-login-disruptions-users-report-http-503-errors"
+    },
+    {
+      "title": "AajTak - Microsoft Outlook फिर हुआ ठप! यूजर्स को बार-बार मिल रहा लॉगिन का मैसेज, 503 Error से बढ़ी परेशानी - AajTak",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTzhYY0lVN0dNQm5sYUJHeE5nQlVzc0FXOGJfcEtzR2R6UXAyNWVMTndTT3A2WFlLSFJubGEyMHpld1k1VlMxWk54dlZhU2pMOFV1UHAxci1aRENHRU00enJjNlh4U3hKTjllMWlvMzlSenEzMWF5Wkx1Yms1NG43dUxRNjhtZU5YUnJTM0U0VXMzNS1ab01fcFhaMGhCaFU1V0xFUFdrWWVMQnZFam5UTUdwejEwT2hLRXRKd1BXd2NUR01CSE56MnVaalJQOHExRi1JYWRFcjJCbzJlNERQNDBB0gHnAUFVX3lxTFBVczNoU1NHQkhUM2tiV3poU3hrWFJXSU8wSEVuQW9rdENObVpLOXh5WlFYT1FuNzBMMkVjcHNMSmF1Vm9OcEtrcWM5RENjTmd0TTRXdkhzaElGc3JCOW1DOFJJVmVCVlgwRENJSHhfa0NHemNHQ0tFemI0RVM2NWJwVlgwYUFqXzhZVmlqdG5NV0RLQXBUeEpVTktINVNvMEx6c2xtZ1VHUlkzdUlLazdwSmpKZGdxRGIyblNiZU5KVC1wanRXRURuUXhpWXlKcnNTRlhFUlBrYXJ0c0JsMEZtQTZmSUM2VQ?oc=5"
+    },
+    {
+      "title": "Amar Ujala - माइक्रोसॉफ्ट आउटलुक फिर हुआ ठप: बार-बार आ रहा लॉगिन का मैसेज, 503 एरर से बढ़ी परेशानी - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2FDNDRfdk5DNlc4Z3FhczFBUnprNGdmWlRFc21xSnA1MUxteURuRDNmbnRTd3lQdlo5LW42d2pVLVk1WGtTYXVLYUtxZFVDRkZDc1R4Q0xEbS15Skp3aXF2QWpEUnhueHNaVU11OVRWeUhkVmtNNGlQcVRKUDBRTmhISGFsTDNjUXluM1B5T1RCWXpPd3I3X1JSQzVEYWI2VmtCM1pjMVpwSkh4d0lTY3Zsd1l3a2s?oc=5"
+    },
+    {
+      "title": "दैनिक भास्कर हिन्दी - माइक्रोसॉफ्ट 365 की सेवाएं प्रभावित, यूजर्स को एचटीटीपी 503 एरर का करना पड़ा सामना - दैनिक भास्कर हिन्दी",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc3o5WDJNdTNPazF1RFJkbmp6R2steUpsNG80Rl9VbHhlcFVvSC1DOFhjelo4a2NfdXRNSTNhUTUxRklPLTE5WEpWZVZaSkVxUEhlU3pUS25XSlJNTjlDS3dlaVZZeE1lNDY0Rk1VLVBMWFpCNk9kNUhsTUNVQjF3M1ltNUI1RURqV2lqdE44djRsU1NxTldTNlhPOUJ2UUdfWG00Z1FEMnJ0MUs0dXYtOVNsMnF1YjFuSENpb0ZRQmMxc1lBcmd3SEVB?oc=5"
+    },
+    {
+      "title": "Khabar Fast - Outlook फिर हुआ ठप, बार-बार मांग रहा लॉगिन, 503 एरर से यूजर्स परेशान, कामकाज ठप - Khabar Fast",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlNaZm5ZRHYtSXQ3blRUWGp4SHlWN3hucXQxSmtJY3hZOG5FTUpFTExNaWhGX21rZ01CT1dSUk1pYnFXSWs2M3J0eEpFOWF5RXBaYWpmSVVwQ3ZxVFgtSlhJV3pUdGx4U2xSako2MkJSLUpIVDJOXzZvWmw4REViQlpjMVMycWRZbmVSSGhiTVlkVFp5ek9GNFhhTi1BSVVfZEVWVVUwLUJvSFIwLTJsenBSeXNWQnRTYnhKVHZn?oc=5"
+    },
+    {
+      "title": "Lokmat News Hindi - माइक्रोसॉफ्ट 365 में लॉगिन की समस्या, उपयोगकर्ताओं ने की HTTP 503 त्रुटियों की रिपोर्ट - Lokmat News Hindi",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTm1kMHRBU0NjLTVVMndHTGl2UGZwR090Q2JtV00wbWxEbi1jRjJ5TG5IcEQxT1B6UWJCSW9wbkpwVm4xM0dLeEo0RXJhbzIycmdSMzZzdkZfZUU3OVBsSW1ZM2hrdU1VWDlYQ1k0Z2NBbXp3RlBOQnBaLXVMcHZFdDNmRUV6N21RbU5JdDRfVjRQV1ZKenUybXBvSE5sdS1vS1hxcnF3dnUzdlhLSVEwZlVkUdIBuAFBVV95cUxONnlZcUtIU3pQTm83UTRlUnRRYm1xV0FyUDJERjZHaDZUWWlfcW5kMmIwMnRTd192c2U4emJidjYtSDhDNy1vY1NKOHdWUjlCY2lNVVZXS1RKbzdiaXFZLUo4UnhqbXFJZ2NKQUdvNHdHbnNwWnR4bVlxMS01cXFPTm1RbThYZmlhLVp5bHd3N1o5dnZ0U1ByWXJGOHBzNnBGM1BoTS1USDBiSGFTampsVmdKU2JYNnZM?oc=5"
+    },
+    {
+      "title": "Jagran - माइक्रोसॉफ्ट 365 में फिर खराबी, यूजर्स को लॉगिन करने में हुई परेशानी - microsoft 365 login issues second outage this week - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFJSaDNteHU5V3lsMDVLa3YtN2pMVWZrSGY4TXF2RERiNms3MUktNENSaHVwaE9IWlJwUWlBR29iSW5zVmVVd2tLMldhM3VYRzRtUng2YkpjQXhOd0drOERRZXRoak1pY0puU2I4MkpHRVZ1V0FES3QwU0RSRTF6LXlsYVk0VV9UUG9BdUlhOG9tcF91NlBBb21tbFZib2JOUkpZ?oc=5"
+    },
+    {
+      "title": "Prabhat Khabar - Microsoft 365 डाउन: Outlook, Teams में लॉगिन एरर - Prabhat Khabar",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeEJRcGhNOUV2NTJHRE80Ul9qQU9NUTBCYzFMNTVGSlpQZ1Zvc0p3U0tUa1F1S05pRFJVSlppM2oyNm1FaWdzb2hDdldvYVZnanhhVjBQcFQ3RzFIRk9NNmZfZDNsaHNNWnVJLXdHRDROZ3ZVUGpLa1FMdW8xeklMcS1laXRQTXA1d0pWNHpaazhhRmJ4YlN2R29IbHhrLW5pU2V6NVdkN3JvQ09xR1R5MDVn0gG3AUFVX3lxTE04R01lbE1fQjhzbU9ibVk0NnM2YXFzeFlLbUMzNEFmN2JZTHdVaGF3b2JoOW53R0tRNWtSSmJZVE9JNTFRYnpkRkR0allzdktDY3I2NmwySEoxNnlQUG5wRjh5aHhZOUZ0YW9SQlJuMFdQbm5TTWVrVFVUT1ZSeGgwdzFBakVIdkFuS1RIT0dmRGJIaEpaWmVfdjBQVG00OU9teEZVS1otbXVpaVZTNmg5c0FSYzYwUQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "503",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 18 Dec 2026 07:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHCGhYcioLJfSw3JXjwNLKmlQcnmDYcwZxLYSUt3ifhTHSKiVX7NKI3qyAPs",
+    "source": "ET Enterprise AI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Another day, another outage: Microsoft 365 users unable to sign in to apps",
+        "source": "ET Enterprise AI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHCGhYcioLJfSw3JXjwNLKmlQcnmDYcwZxLYSUt3ifhTHSKiVX7NKI3qyAPs"
+      },
+      {
+        "title": "Microsoft Outage Highlights: Users Face Sign-In Issues On Multiple Apps",
+        "source": "NDTV",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvrJ3bZMyav5qMCgP4uyCcuX2tK0r4asj-TXBLcBtocWYmrVjCEdQkb6uQZwg"
+      },
+      {
+        "title": "Microsoft 365 faces login disruptions; users report HTTP 503 errors",
+        "source": "AP7AM",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmJK5pCCXI4-PzdfSzkhyaJC3IjpUuxMCONh8kHAy_04XTWzQn7HobuVjBQf8"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "954a4ed75cec33e9",
+  "created_at": "2026-12-18T21:08:51.865854+05:30",
+  "image_retry_after": 1797632252,
+  "image_retry_version": 22
+}

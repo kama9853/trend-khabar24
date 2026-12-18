@@ -1,0 +1,74 @@
+{
+  "title": "Mリーグ速報：仲林圭が今期8勝目、瀬戸熊直樹は個人10勝目を達成",
+  "description": "Mリーグ2026-27シーズンの試合結果を速報。仲林圭が鮮やかな高打点で今期8勝目を挙げ、瀬戸熊直樹は苦しい場面から連続で高打点を決め個人10勝目に到達しました。",
+  "category": "スポーツ",
+  "image_query": "M League mahjong player, professional mahjong game",
+  "keywords": [
+    "Mリーグ速報",
+    "仲林圭",
+    "瀬戸熊直樹",
+    "Mリーグ2026-27",
+    "麻雀"
+  ],
+  "paragraphs": [
+    "Mリーグ2026-27シーズンの試合において、仲林圭が快勝し今期8勝目を記録しました。この勝利により、所属チームはマイナス2ケタ台まで順位を戻し、浮上をうかがう展開となっています。",
+    "また、同日の試合では瀬戸熊直樹が苦しい局面から連続で高打点を決める活躍を見せ、個人10勝目を達成しました。特にドラ単騎リーチからのツモ上がりなど、圧巻の打ち回しが注目を集めています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABEMA TIMES - 「いい年越しにできれば」仲林圭が快勝で今期8勝目 チームはマイナス2ケタ台まで復帰、水面間近に／麻雀・Mリーグ",
+      "url": "https://times.abema.tv/articles/-/10298577"
+    },
+    {
+      "title": "麻雀ウォッチ - 【12/17 Mリーグ2026-27 第2試合結果】麻雀chは仲林圭が鮮やかな高打点を捉えて快勝！B卓は瀬戸熊直樹が苦しい場面から連続で高打点を決めて個人10勝目！",
+      "url": "https://mj-news.net/news/mleague/20261218267698"
+    },
+    {
+      "title": "ライブドアニュース - もう理屈じゃない！瀬戸熊直樹、周囲を制圧するドラ単騎リーチ→圧巻の「スーパートルネードツモ」に騒然「ばちこーーん」／麻雀・Mリーグ",
+      "url": "https://news.livedoor.com/article/detail/33094178/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mリーグ速報",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 06:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxJUBbHJD9wpnfvaHSR6UqERISPE4NM3lIexySZLHdjAggJxc_xl-hQFN5fzg",
+    "source": "ABEMA TIMES",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "「いい年越しにできれば」仲林圭が快勝で今期8勝目 チームはマイナス2ケタ台まで復帰、水面間近に／麻雀・Mリーグ",
+        "source": "ABEMA TIMES",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxJUBbHJD9wpnfvaHSR6UqERISPE4NM3lIexySZLHdjAggJxc_xl-hQFN5fzg"
+      },
+      {
+        "title": "【12/17 Mリーグ2026-27 第2試合結果】麻雀chは仲林圭が鮮やかな高打点を捉えて快勝！B卓は瀬戸熊直樹が苦しい場面から連続で高打点を決めて個人10勝目！",
+        "source": "麻雀ウォッチ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcz8nEN3XvE40VzI8ZOflsLh81sRdkcLNFipZzBAEbhLvuRsL3_JjR2QqsUQ"
+      },
+      {
+        "title": "もう理屈じゃない！瀬戸熊直樹、周囲を制圧するドラ単騎リーチ→圧巻の「スーパートルネードツモ」に騒然「ばちこーーん」／麻雀・Mリーグ",
+        "source": "ライブドアニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSadRV_We0WUoARh5XmXUsbIsvxtqlbmjnxp8_N-Mvnxp8zjal0Czx9QAnUQE8"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "54c557a792d2813d",
+  "created_at": "2026-12-18T21:19:55.150425+05:30",
+  "image_retry_after": 1797630744,
+  "image_retry_version": 22
+}

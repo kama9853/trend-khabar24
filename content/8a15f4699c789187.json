@@ -1,0 +1,79 @@
+{
+  "title": "La familia real noruega enfrenta una caída en su popularidad y cambios en su sucesión",
+  "description": "La monarquía noruega atraviesa un momento de tensión tras la muerte del rey Harald V, con una baja en el apoyo público y cambios en el testamento real.",
+  "category": "Internacional",
+  "image_query": "Norwegian Royal Family, King Harald V, Queen Sonja, Princess Martha Louise",
+  "keywords": [
+    "familia real noruega",
+    "rey Harald V",
+    "reina Sonia",
+    "Marta Luisa de Noruega",
+    "monarquía noruega"
+  ],
+  "paragraphs": [
+    "La monarquía noruega se encuentra bajo escrutinio público tras la reciente muerte del rey Harald V. Según reportes de medios como Lecturas y Vanitatis, el apoyo a la institución ha disminuido cinco puntos, mientras que la popularidad de la reina Mette-Marit ha descendido, contrastando con la alta valoración de la reina Sonia.",
+    "En el ámbito patrimonial, diversos medios han informado que la princesa Marta Luisa de Noruega ha quedado fuera del testamento de su padre. El rey Harald V habría legado sus propiedades exclusivamente al príncipe heredero Haakon y a la reina Sonia, un hecho que ha generado atención mediática en medio de la crisis familiar que atraviesa la Casa Real."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Lecturas - Primera encuesta sobre la monarquía en Noruega: “El apoyo cae 5 puntos. La popularidad de la reina Mette-Marit baja y la reina Sonia es el miembro más popular con una media de 9”",
+      "url": "https://www.lecturas.com/realeza/primera-encuesta-sobre-monarquia-noruega-apoyo-cae-5-puntos-popularidad-reina-mette-marit-baja-y-reina-sonia-es-miembro-mas-popular-media-9_203097"
+    },
+    {
+      "title": "Vanitatis - La encuesta que revela la pérdida de apoyo a la familia real noruega: un resultado ajustado para la reina Mette-Marit frente a la popularidad de Sonia",
+      "url": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-12-18/familia-real-noruega-encuesta-muerte-harald-v-mette-marit-popularidad-sonia_4487634/"
+    },
+    {
+      "title": "El Mundo - La 'exigua' herencia de la princesa Marta Luisa de Noruega: no recibirá ninguna propiedad de su padre, el rey Harald V",
+      "url": "https://www.elmundo.es/loc/casa-real/2026/12/15/6b217e95e4d4d84d4b8b4599.html"
+    },
+    {
+      "title": "Super Channel 12 - Marta Luisa de Noruega queda fuera del testamento de su papá: el rey Harald dejó todo a Haakon y la reina Sonia - Super Channel 12",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkF6cUR5VWRJVnU4M0M5Nnd2bUhrSV92VGtvV0RrTTVoRUpxXzRwQU56cnRiX1lkbHdZemNFSkNSNmJlQi1pOVhvQ2F6Z201NWxOdW0zWWxuQS1rcmhkaUtneEFQOHBZYkZEOTNRdi0tMm5jdkhkUkJZYnJBMlkzSjlreEU1WlF4bDFrcFdNTXI0aFJnY2lsMmtwSW01UlY5TjZERl9PS1lsWjlBQ1dLNjB5bUFUQ1huVjlR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "familia real noruega",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqQ0vxa_r-hUsdj2h0OGcBo625TxFreEcCnFlpJjUKRSVwZp7ndqfGdsoMg_Y",
+    "source": "Lecturas",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Primera encuesta sobre la monarquía en Noruega: “El apoyo cae 5 puntos. La popularidad de la reina Mette-Marit baja y la reina Sonia es el miembro más popular con una media de 9”",
+        "source": "Lecturas",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqQ0vxa_r-hUsdj2h0OGcBo625TxFreEcCnFlpJjUKRSVwZp7ndqfGdsoMg_Y"
+      },
+      {
+        "title": "La encuesta que revela la pérdida de apoyo a la familia real noruega: un resultado ajustado para la reina Mette-Marit frente a la popularidad de Sonia",
+        "source": "Vanitatis",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAnKLxw45XUhbZovsTNR8z0x0di2AfZHTWlpRRNvQ5hMdpAZtCKGgQd-S26dU"
+      },
+      {
+        "title": "La 'exigua' herencia de la princesa Marta Luisa de Noruega: no recibirá ninguna propiedad de su padre, el rey Harald V",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGoquCnEYnesp5ZtgCZGeh46SbHpeB8sXi2VHxRHmMt5X9E3b6riXICPRnFKM"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "8a15f4699c789187",
+  "created_at": "2026-12-18T21:08:06.373776+05:30",
+  "image_retry_after": 1797632399,
+  "image_retry_version": 22
+}

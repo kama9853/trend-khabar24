@@ -1,0 +1,81 @@
+{
+  "title": "パナソニックなど家電各社、冷蔵庫の部品自主回収へ　基準超の化学物質検出",
+  "description": "ニデック製部品から食品衛生法の基準を超える化学物質が検出された問題で、パナソニックを含む家電各社が冷蔵庫の自主回収を行うことが判明しました。",
+  "category": "経済",
+  "image_query": "Panasonic refrigerator, home appliance recall, Nidec logo",
+  "keywords": [
+    "パナソニック 冷蔵庫",
+    "冷蔵庫 自主回収",
+    "ニデック 化学物質",
+    "食品衛生法 基準値超過"
+  ],
+  "paragraphs": [
+    "ニデックの子会社が製造した冷蔵庫の自動製氷用給水ポンプ部品から、食品衛生法の材質規格で定められた基準値を超える化学物質が検出されたことが明らかになりました。この部品はパナソニックをはじめとする家電メーカー各社の製品に採用されており、対象となる冷蔵庫は最大で約2230万台にのぼる見通しです。",
+    "パナソニックは自社製品における当該部品の不適合について公表しており、厚生労働省も家庭用冷蔵庫の部品に関する自主回収について情報を発信しています。なお、報道によると、現時点では継続使用は可能とされていますが、各社は対象製品の自主回収を進める方針です。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    4,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Panasonic Newsroom Global - 冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法材質規格の不適合について",
+      "url": "https://news.panasonic.com/jp/press/jn261218-1"
+    },
+    {
+      "title": "読売新聞 - ニデック、子会社製造の冷蔵庫部品に食品衛生法の基準値超える化学物質…家電６社で最大２２３０万台に使用",
+      "url": "https://www.yomiuri.co.jp/economy/20261218-GYT1T00288/"
+    },
+    {
+      "title": "Panasonic - 冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法材質規格の不適合および当社検証結果のお知らせ - Panasonic",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqeEZpb00wVzQ4dThHQzluVF9pMWpadFNjYTdfNV90UHd2U0pWTXFqaUg3Q19QYjhZTFc2VDBEMUlXZnFPTTZOVXZzNTJ5ck5XRzhZZlZZU2dQa1hITEtCUThkUHFsODlwS01KbHFiNHgxZGJX?oc=5"
+    },
+    {
+      "title": "厚生労働省 - 家庭用冷蔵庫の部品の自主回収のお知らせ（第１報） - 厚生労働省",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRVWo5SW1vZUZ2cldEblRicjFFMGhPSDgtZGhWOEp6OFVzRjZwYlJxVTI1T1d0TFdILVI2d05Lb2tsai1jTGNTdF9iVExYcjJZeWVrV1NTcnY?oc=5"
+    },
+    {
+      "title": "FNNプライムオンライン - ニデック製造の冷蔵庫部品に食品衛生法の上限超える化学物質 パナソニックやシャープ、日立など 最大2230万台に使用 - FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xOFdVMC1GUlBkSjVEV3BVbU1VT1o4THpCOXBCZmhhc2d4U09Na3Q3ekNRVTl1UzNYY0FGQlNNeFNCc1VlMmVROFJFTHlIZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "パナソニック 冷蔵庫",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 18 Dec 2026 06:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDG_yMPg3NgZvUyRUjJbZgvw9tUSyYpRzaAbEgMG9xWKgNKNkA_ETym9MFbhU",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "シャープなど冷蔵庫2000万台超の部品を自主回収 化学物質検出で（毎日新聞）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDG_yMPg3NgZvUyRUjJbZgvw9tUSyYpRzaAbEgMG9xWKgNKNkA_ETym9MFbhU"
+      },
+      {
+        "title": "冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法材質規格の不適合について",
+        "source": "Panasonic Newsroom Global",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0svKyoR-1jjrGIjd_ZOZGdrkMCRRHU4dhGlWAJwv0GVUx6Yx64l_bYl3ZCvw"
+      },
+      {
+        "title": "ニデック、子会社製造の冷蔵庫部品に食品衛生法の基準値超える化学物質…家電６社で最大２２３０万台に使用",
+        "source": "読売新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU0bj4miZ_IPvcpne_NfitFBiPYhF9hYGzulBuExwcdsjkl8RYuvvxa-SL7rE"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "defc440bbfa3a994",
+  "created_at": "2026-12-18T21:05:33.541677+05:30"
+}

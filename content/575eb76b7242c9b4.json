@@ -1,0 +1,73 @@
+{
+  "title": "Deutsche Eishockey Liga: Grizzlys Wolfsburg in der Krise",
+  "description": "Die Grizzlys Wolfsburg stecken in der Deutschen Eishockey Liga (DEL) in einer sportlichen Abwärtsspirale und müssen sich im Abstiegskampf behaupten.",
+  "category": "Sport",
+  "image_query": "Grizzlys Wolfsburg ice hockey match",
+  "keywords": [
+    "Deutsche Eishockey Liga",
+    "Grizzlys Wolfsburg",
+    "DEL Abstiegskampf",
+    "Eishockey Nachrichten"
+  ],
+  "paragraphs": [
+    "Die Grizzlys Wolfsburg befinden sich in der Deutschen Eishockey Liga (DEL) derzeit in einer schwierigen Phase. Wie die Sportschau berichtet, kämpft der Verein mit einem deutlichen Abwärtstrend, der das Team mitten in den Abstiegskampf befördert hat.",
+    "Auch der NDR thematisiert die sportliche Talfahrt der norddeutschen Eishockey-Clubs. Die WAZ-Online stellt zudem die Frage, wie sich die aktuelle sportliche Situation der Grizzlys Wolfsburg auf die Stimmung rund um die Weihnachtszeit auswirkt, während der Verein versucht, den Anschluss im Tabellenkeller zu sichern."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - Eishockey: Der Norden taumelt",
+      "url": "https://www.ndr.de/sport/mehr_sport/eishockey-taumeln-im-norden,audio-3659688.html"
+    },
+    {
+      "title": "sportschau.de - Abwärtstrend und Abstiegskampf: Darum geht es mit den Grizzlys Wolfsburg in der DEL bergab",
+      "url": "https://www.sportschau.de/regional/ndr/grizzlys-wolfsburg-in-der-del-abwaertstrend-und-abstiegskampf,eishockey-466.html"
+    },
+    {
+      "title": "WAZ-ONLINE.de - Grizzlys Wolfsburg: Wie viel Abstiegskampf liegt unterm Weihnachtsbaum?",
+      "url": "https://www.waz-online.de/sport/regional/grizzlys-wolfsburg-wie-viel-abstiegskampf-liegt-unterm-weihnachtsbaum-WUWEM5MJCRHSHD5BDVMU3263CM.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "deutsche eishockey liga",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeMMaZpvbbT6BLStEBJZ8_pqxccPyTkFZeRqXYk72KLKKeN80eigb3GKYluto",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Eishockey: Der Norden taumelt",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeMMaZpvbbT6BLStEBJZ8_pqxccPyTkFZeRqXYk72KLKKeN80eigb3GKYluto"
+      },
+      {
+        "title": "Abwärtstrend und Abstiegskampf: Darum geht es mit den Grizzlys Wolfsburg in der DEL bergab",
+        "source": "sportschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_gjx9McPbSCQT4muW9aQ37qP6M4ev_53Dox71i-fCbszYMr9CRd57CFb1P0A"
+      },
+      {
+        "title": "Grizzlys Wolfsburg: Wie viel Abstiegskampf liegt unterm Weihnachtsbaum?",
+        "source": "WAZ-ONLINE.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkVW0ZGJN4o4NXqX2m0KRmu_bqFX4D6hm3Pp-KihYmXPk96i7jFQTWrht_WsM"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "575eb76b7242c9b4",
+  "created_at": "2026-12-18T21:15:20.490145+05:30",
+  "image_retry_after": 1797631709,
+  "image_retry_version": 22
+}

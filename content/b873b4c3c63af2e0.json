@@ -1,0 +1,71 @@
+{
+  "title": "Incendie à Monistrol-sur-Loire : une maison détruite malgré l'intervention des pompiers",
+  "description": "Une habitation a été ravagée par un incendie à Monistrol-sur-Loire. L'intervention rapide des pompiers et l'aide des voisins ont permis d'éviter la propagation aux maisons adjacentes.",
+  "category": "Faits divers",
+  "image_query": "firefighters, house fire, Monistrol-sur-Loire, emergency services",
+  "keywords": [
+    "Monistrol-sur-Loire",
+    "incendie Monistrol-sur-Loire",
+    "pompiers Haute-Loire",
+    "feu d'habitation"
+  ],
+  "paragraphs": [
+    "Un incendie s'est déclaré dans une habitation située à Monistrol-sur-Loire, entraînant la destruction totale de la maison. Selon Le Progrès, l'action conjointe des riverains et des sapeurs-pompiers a été déterminante pour protéger les propriétés voisines et empêcher la propagation des flammes.",
+    "La mobilisation des secours a été importante pour maîtriser le sinistre. La Commère 43 rapporte que 25 pompiers ont été engagés sur les lieux pour combattre le feu d'habitation, tandis que Zoomdici.fr souligne que cet événement fait partie des deux incendies survenus en Haute-Loire ce jour-là."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Le Progrès - Une maison détruite par les flammes à Monistrol-sur-Loire : voisins et pompiers sauvent les habitations voisines",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/18/une-maison-detruite-par-les-flammes-a-monistrol-sur-loire-les-voisins-et-les-pompiers-sauvent-les-maisons-voisines"
+    },
+    {
+      "title": "La Commère 43 - Monistrol-sur-Loire : 25 pompiers engagés sur un feu d'habitation",
+      "url": "https://www.lacommere43.fr/component/k2/item/87132-monistrol-sur-loire-25-pompiers-engages-sur-un-feu-d-habitation.html"
+    },
+    {
+      "title": "Zoomdici.fr - 2 incendies en Haute-Loire : l’un d’eux risque de s’étendre - Zoomdici.fr",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1U3Z1pPZkoteWFpc3FWLU5KY0pzdnlndW9sNjhhcTlacGZKdzZvUDE0RUdnZ0F0WlRCem0zNjluVzNXSEhWbE9scC1jN19vNEY3UElGZGM1c1BfR0VSRDI2VmxvZnQySkotZ0pRbkxhckF0Z3NyWGUzSzE1Q1I3QjdxVW5lWUh3YksyT01ZWm8zUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "monistrol-sur-loire",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 18 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZrsg-aPlSEk7pqrXohek18iQwgV4iYp-ymiaaYayUxmzhWDYWebx84wdbJQQ",
+    "source": "L’Éveil de la Haute-Loire",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Haute-Loire : un corps de ferme en flammes mobilise 30 pompiers",
+        "source": "L’Éveil de la Haute-Loire",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZrsg-aPlSEk7pqrXohek18iQwgV4iYp-ymiaaYayUxmzhWDYWebx84wdbJQQ"
+      },
+      {
+        "title": "Une maison détruite par les flammes à Monistrol-sur-Loire : voisins et pompiers sauvent les habitations voisines",
+        "source": "Le Progrès",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsxumgduVQkCqYWm526J-RZy9QOX6osDrXrnETrzpT9TabnjBvSc_QK4w5PB4"
+      },
+      {
+        "title": "Monistrol-sur-Loire : 25 pompiers engagés sur un feu d'habitation",
+        "source": "La Commère 43",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBj31uSK0lPJN4-S3T6kGy80HysNRbmjjH9naMdq9pEJg3FvodqdZkGmxOiE"
+      }
+    ]
+  },
+  "date": "2026-12-18",
+  "slug": "b873b4c3c63af2e0",
+  "created_at": "2026-12-18T21:03:46.110887+05:30"
+}
