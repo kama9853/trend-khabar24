@@ -1,0 +1,66 @@
+{
+  "title": "El Manchester City vence al Hull City y recorta distancias en la Premier League",
+  "description": "El Manchester City logra una victoria frente al Hull City, acercándose a tres puntos del Arsenal en la clasificación de la Premier League tras un doblete de Haaland.",
+  "category": "Deportes",
+  "image_query": "Manchester City vs Hull City football match, Erling Haaland celebration",
+  "keywords": [
+    "Manchester City Hull City",
+    "resultado Manchester City",
+    "Premier League clasificación",
+    "doblete Haaland"
+  ],
+  "paragraphs": [
+    "El Manchester City ha conseguido una victoria importante frente al Hull City en el marco de la Premier League. Según informa L'Équipe, este resultado permite al conjunto dirigido por Pep Guardiola situarse a tres puntos del Arsenal en la tabla clasificatoria.",
+    "El encuentro destacó por la actuación de Erling Haaland, quien anotó un doblete. El delantero noruego atribuyó el éxito del equipo al trabajo realizado durante las sesiones de entrenamiento, tal como recoge OneFootball."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième",
+      "url": "https://www.lequipe.fr/Football/Actualites/Avec-rayan-cherki-titulaire-manchester-city-bat-hull-et-revient-a-3-points-d-arsenal-leeds-quatrieme/1752094"
+    },
+    {
+      "title": "OneFootball - « Notre travail à l’entraînement paie », dit Haaland, auteur d’un doublé",
+      "url": "https://onefootball.com/fr/news/notre-travail-a-lentrainement-paie-dit-haaland-auteur-dun-double-43992574"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement manchester city – hull city",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwJAMeITZQ9-IpApzQwMdKxrRGxH415bdLGhMZO2pw2hIRuJHxYr4B6MhrqH8",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Avec Rayan Cherki titulaire, Manchester City bat Hull et revient à 3 points d'Arsenal, Leeds quatrième",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwJAMeITZQ9-IpApzQwMdKxrRGxH415bdLGhMZO2pw2hIRuJHxYr4B6MhrqH8"
+      },
+      {
+        "title": "Suivez Manchester City - Hull City En direct - Premier League - 16e journée",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-EkQq4UV60n8sKUniTvhgjiOLQ0wEOKRtDN_C__IPPsKZs2il76V5sddqCpA"
+      },
+      {
+        "title": "« Notre travail à l’entraînement paie », dit Haaland, auteur d’un doublé",
+        "source": "OneFootball",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsUKgh7dqQIZbN41ss3LIrwslj3mSW0GOGhBG1wRb5uUrmqFaU93ejdeeEnsw"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "6707f0a85868b607",
+  "created_at": "2026-12-20T00:35:31.857677+05:30"
+}

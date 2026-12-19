@@ -1,0 +1,78 @@
+{
+  "title": "Grouse Grind Closed Due to Hazardous Winter Conditions",
+  "description": "Metro Vancouver has officially closed the Grouse Grind hiking trail as winter weather creates hazardous conditions on the mountain.",
+  "category": "Local News",
+  "image_query": "Grouse Mountain winter landscape, Grouse Grind trail sign, snow covered mountain trail",
+  "keywords": [
+    "Grouse Grind closure",
+    "Grouse Mountain winter conditions",
+    "Metro Vancouver hiking trails",
+    "Grouse Mountain ski season"
+  ],
+  "paragraphs": [
+    "The popular Grouse Grind hiking trail in Metro Vancouver has been closed to the public due to hazardous winter conditions. Authorities have restricted access to the trail as snow and ice have made the route unsafe for hikers.",
+    "While the hiking trail remains closed, Grouse Mountain has officially opened for the ski season. Reports indicate that the mountain, along with Cypress Mountain, began operations earlier this year compared to the 2025 season following recent snowfall."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Daily Hive - ‘Hazardous winter conditions’ force closure of Grouse Grind",
+      "url": "https://dailyhive.com/vancouver/grouse-grind-closure-winter-snow"
+    },
+    {
+      "title": "cwibc.co.id - Metro Vancouver Closes Grouse Grind Over Winter Hazards",
+      "url": "https://cwibc.co.id/en/grouse-grind-winter-closure"
+    },
+    {
+      "title": "CityNews Vancouver - Cypress and Grouse ski slopes open earlier than in 2025",
+      "url": "https://vancouver.citynews.ca/2026/12/18/cypress-and-grouse-ski-slopes-open-earlier-than-in-2025/"
+    },
+    {
+      "title": "Global News - 2 North Shore mountains open for the season with limited operations for now - Global News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQckVFTEVfeHdjYTNlQl9fQzJOV2JlVHBxRGx0Zk85dDN4MUhpdlBEaHpURkh0SHVnVURWd3JhUkJnV2VmSnFZVDFQZEotXzNTZm1sYjZKY3o2cmliR2ZoUzJrYnZHaW5TVlhHbmxaVG1WQlRoVnFJUWFYUFZZT0pmWXpOcC0waEJ2bklaU0d1aw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grouse mountain",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 09:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi8UhDwOong0YtpyppyOW9D9cU-W7iEUbFlpQmU50TD--OHj28z-qIhrDGOII",
+    "source": "Daily Hive",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "‘Hazardous winter conditions’ force closure of Grouse Grind",
+        "source": "Daily Hive",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi8UhDwOong0YtpyppyOW9D9cU-W7iEUbFlpQmU50TD--OHj28z-qIhrDGOII"
+      },
+      {
+        "title": "Metro Vancouver Closes Grouse Grind Over Winter Hazards",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjy3Bio5ZjH9YY7PHjM1rFQaJTb4JBlNg9AY4HZcIbJtNx5-rKC5GqcwLrmTU"
+      },
+      {
+        "title": "Cypress and Grouse ski slopes open earlier than in 2025",
+        "source": "CityNews Vancouver",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyNJgky0AYGIopa2nsm6ZaoAtVUHQOcUEJHhMqox3QRwRlUKlciJKq2r_XHA"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "d950bb18c1b2c7c2",
+  "created_at": "2026-12-20T00:35:04.536921+05:30",
+  "image_retry_after": 1797729356,
+  "image_retry_version": 22
+}

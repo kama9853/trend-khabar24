@@ -1,0 +1,71 @@
+{
+  "title": "Seven Soldiers Killed in Military Hospital Fire in Volgograd, Russia",
+  "description": "A fire at a military hospital in Volgograd, Russia, has resulted in the deaths of seven soldiers, according to multiple reports.",
+  "category": "World News",
+  "image_query": "Volgograd military hospital fire, Russian emergency services, emergency response",
+  "keywords": [
+    "Volgograd military hospital fire",
+    "Russia military hospital deaths",
+    "soldiers killed in hospital fire",
+    "Russia fire incident"
+  ],
+  "paragraphs": [
+    "A fire at a military hospital in the Russian city of Volgograd has claimed the lives of seven soldiers. The incident was reported by multiple international news outlets.",
+    "While the reports confirm the death toll and the location of the facility, details regarding the cause of the blaze remain limited. The incident is currently being monitored as an emergency event."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Libre.be - Russie: 7 soldats morts dans un incendie dans un hôpital militaire",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/19/russie-7-soldats-morts-dans-un-incendie-dans-un-hopital-militaire-JP2RBPE5ZBHRBJTUB5RWNINSKE/"
+    },
+    {
+      "title": "Vietnam.vn - Russie : Un incendie dans un hôpital militaire à Volgograd fait 7 morts.",
+      "url": "https://www.vietnam.vn/fr/nga-chay-benh-vien-quan-y-o-thanh-pho-volgograd-7-nguoi-thiet-mang"
+    },
+    {
+      "title": "DHnet - Russie : 7 soldats morts dans un incendie dans un hôpital militaire",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/19/russie-7-soldats-morts-dans-un-incendie-dans-un-hopital-militaire-OBIWWC7DTJGB5FHDYHNNQJKDKE/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "deces hopital",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9VWETOGeZpD2-UHCqgEMoMYAK0bJb2_zjXNXTmQU5OfYbLINYx7Qni9o8hdM",
+    "source": "La Libre.be",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Russie: 7 soldats morts dans un incendie dans un hôpital militaire",
+        "source": "La Libre.be",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9VWETOGeZpD2-UHCqgEMoMYAK0bJb2_zjXNXTmQU5OfYbLINYx7Qni9o8hdM"
+      },
+      {
+        "title": "Russie : Un incendie dans un hôpital militaire à Volgograd fait 7 morts.",
+        "source": "Vietnam.vn",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfIle5lJNBFkwBpFLhVuLG8Ldspx5UgLCFFh5n39jupYsqidsvQG3B6LqW61Q"
+      },
+      {
+        "title": "Russie : 7 soldats morts dans un incendie dans un hôpital militaire",
+        "source": "DHnet",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNXLS41d8hYnPE8UIf7tOlWs5Jo9IjtFKKTaFknL90Bw1ZXPcRZ-RJwAkspDI"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "32a5b462152620b2",
+  "created_at": "2026-12-20T00:30:14.046138+05:30"
+}

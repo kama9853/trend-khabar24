@@ -1,0 +1,66 @@
+{
+  "title": "ليدز يونايتد يحقق فوزاً على فولهام في الدوري الإنجليزي",
+  "description": "تقرير عن فوز ليدز يونايتد على فولهام في الدوري الإنجليزي الممتاز، متضمناً تفاصيل المباراة وحالة الطرد.",
+  "category": "الرياضة",
+  "image_query": "Leeds United vs Fulham football match action",
+  "keywords": [
+    "ليدز يونايتد ضد فولهام",
+    "نتائج الدوري الإنجليزي",
+    "مباراة ليدز وفولهام",
+    "ترتيب الدوري الإنجليزي"
+  ],
+  "paragraphs": [
+    "حقق نادي ليدز يونايتد فوزاً بنتيجة 3-0 على نادي فولهام في مواجهة ضمن منافسات الدوري الإنجليزي الممتاز، وفقاً لما ذكرته هيئة الإذاعة البريطانية (BBC).",
+    "شهدت المباراة طرد اللاعب أنطوني روبنسون بعد حصوله على بطاقة صفراء ثانية، مما أدى إلى إيقافه لمباراة واحدة، بحسب تقارير موقع Nacionale."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Leeds 3-0 Fulham: Calvert-Lewin hands Leeds win over Fulham",
+      "url": "https://www.bbc.com/sport/football/live/cm4gn5n5130pt"
+    },
+    {
+      "title": "Nacionale - Why was Antonee Robinson sent off against Leeds? A second yellow card, and a one-match ban",
+      "url": "https://www.nacionale.com/en/articles/why-was-antonee-robinson-sent-off-leeds-fulham-second-yellow-ban-brighton-man-utd"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "leeds united f.c. vs fulham f.c. standings",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 09:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPI8YpdUVDsYW6oZJ2xGYf2l2VY41X4lNrJ_Lm18_nZ7DrXMmqaTzFN5JTrSY",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leeds 3-0 Fulham: Calvert-Lewin hands Leeds win over Fulham",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPI8YpdUVDsYW6oZJ2xGYf2l2VY41X4lNrJ_Lm18_nZ7DrXMmqaTzFN5JTrSY"
+      },
+      {
+        "title": "Daniel Farke names starting XI for final home clash of 2026",
+        "source": "Leeds United | Official Website",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvubOZY5K47ocmaWZG3berPbw_DXhYxCwIbDUYakzwHqthdHnMTM3FycPmxf8"
+      },
+      {
+        "title": "Why was Antonee Robinson sent off against Leeds? A second yellow card, and a one-match ban",
+        "source": "Nacionale",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMkvZt1Ze2HI6Lzxz92q8WL_y-9Mf-c9Reez_qjnCzDztjX__Sws6jYrUEq1o"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "34f37958c975a314",
+  "created_at": "2026-12-20T00:26:05.544630+05:30"
+}

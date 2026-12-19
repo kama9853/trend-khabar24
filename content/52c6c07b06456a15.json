@@ -1,0 +1,71 @@
+{
+  "title": "Brandstiftung in Dortmund: Zeuginnen verhindern weiteren Fahrzeugbrand",
+  "description": "In Dortmund-Körne konnte durch das Eingreifen von Zeuginnen ein zweiter Fahrzeugbrand verhindert werden, nachdem bereits ein Auto in Flammen aufgegangen war.",
+  "category": "Blaulicht",
+  "image_query": "police investigation, burnt car, fire department, Dortmund city",
+  "keywords": [
+    "Fahrzeugbrand Dortmund",
+    "Brandstiftung Dortmund-Körne",
+    "Auto in Flammen",
+    "Polizei Dortmund"
+  ],
+  "paragraphs": [
+    "In Dortmund-Körne ermittelt die Polizei nach einem Fahrzeugbrand. Wie unter anderem die Ruhr Nachrichten und das Presseportal berichten, konnten aufmerksame Zeuginnen einen zweiten Brandanschlag in unmittelbarer Nähe verhindern.",
+    "Die Polizei sucht derzeit nach dem oder den Brandstiftern. Weitere Details zu den Hintergründen der Tat sind derzeit noch Gegenstand der polizeilichen Ermittlungen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Ruhr Nachrichten - Auto in Flammen, Zeuginnen verhindern zweiten Versuch Polizei sucht Brandstifter in Dortmund",
+      "url": "https://www.ruhrnachrichten.de/dortmund-innenstadt/auto-feuer-brand-polizei-dortmund-sucht-brandstifter-kaiserviertel-hildesheimer-strasse-w1288708-2002342362/"
+    },
+    {
+      "title": "Presseportal - POL-DO: Brandstiftung in Dortmund-Körne - Zeuginnen verhindern zweiten Fahrzeugbrand",
+      "url": "https://www.presseportal.de/blaulicht/pm/4971/6413186"
+    },
+    {
+      "title": "WA.de - Auto brennt in Körne – Zeuginnen verhindern zweiten Brand",
+      "url": "https://www.wa.de/nordrhein-westfalen/auto-brennt-in-koerne-zeuginnen-verhindern-zweiten-brand-94645747.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fahrzeugbrand",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsW1BIsw1vroAcXRv0vkCo9YLiLP7Yr06Gne0XmY1tikt5t0s-rpygexiUKQk",
+    "source": "Ruhr Nachrichten",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Auto in Flammen, Zeuginnen verhindern zweiten Versuch Polizei sucht Brandstifter in Dortmund",
+        "source": "Ruhr Nachrichten",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsW1BIsw1vroAcXRv0vkCo9YLiLP7Yr06Gne0XmY1tikt5t0s-rpygexiUKQk"
+      },
+      {
+        "title": "POL-DO: Brandstiftung in Dortmund-Körne - Zeuginnen verhindern zweiten Fahrzeugbrand",
+        "source": "Presseportal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsAo6xyUcGd8vI9ktsP2xAPblSFyOfJtAfDe5GJ5ox2UGDwRPelqYy2KGtw"
+      },
+      {
+        "title": "Auto brennt in Körne – Zeuginnen verhindern zweiten Brand",
+        "source": "WA.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5npzmubVC4n_ZhD7uNZ27u4C0jEn4cYVoqi5usyTwG9fIjOf0PD7QWGYf7fw"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "52c6c07b06456a15",
+  "created_at": "2026-12-20T00:23:34.775110+05:30"
+}

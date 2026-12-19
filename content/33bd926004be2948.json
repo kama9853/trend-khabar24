@@ -1,0 +1,66 @@
+{
+  "title": "Previsão do tempo em Praia Grande indica instabilidade e alerta da Defesa Civil",
+  "description": "A previsão do tempo para Praia Grande, em São Paulo, aponta sol com muitas nuvens e pancadas de chuva, com alerta da Defesa Civil para temporais.",
+  "category": "Clima",
+  "image_query": "Praia Grande beach weather clouds rain",
+  "keywords": [
+    "previsão do tempo praia grande",
+    "chuva em praia grande",
+    "alerta defesa civil praia grande",
+    "tempo litoral de são paulo"
+  ],
+  "paragraphs": [
+    "A previsão do tempo para Praia Grande, no litoral de São Paulo, indica um dia de sol com muitas nuvens, acompanhado de pancadas de chuva previstas para a tarde e a noite, segundo informações do G1.",
+    "Adicionalmente, o Diário do Litoral reporta que a Defesa Civil emitiu um alerta para a região, prevendo a ocorrência de chuva forte, rajadas de vento e possibilidade de queda de granizo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Previsão do tempo hoje para Praia Grande (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-praia-grande-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
+    },
+    {
+      "title": "Diário do Litoral - Defesa Civil emite alerta para Praia Grande e Mongaguá com previsão de chuva forte, rajadas de vento e queda de granizo",
+      "url": "https://www.diariodolitoral.com.br/brasil/defesa-civil-emite-alerta-para-praia-grande-e-mongagua-com-previsao-de-chuva-forte-rajadas-de-vento-e-queda-de-granizo/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "previsão do tempo praia grande",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqfnzlOHgCjNB5X8EZBR92aMOz9NKmx5dKGhP0dfEVTfT08ZpKA_5BEnckqb0",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para Praia Grande (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqfnzlOHgCjNB5X8EZBR92aMOz9NKmx5dKGhP0dfEVTfT08ZpKA_5BEnckqb0"
+      },
+      {
+        "title": "Defesa Civil emite alerta para Praia Grande e Mongaguá com previsão de chuva forte, rajadas de vento e queda de granizo",
+        "source": "Diário do Litoral",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyuotTsrYWGBO5YeAGKLiO6BN0RWQpjLGNqB0CHwX0RvWNpzJsYqlZhrgOFWY"
+      },
+      {
+        "title": "Previsão do tempo hoje para São Vicente (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhO8d_4yqiY0hzugW8StH_SR3vuWh7HUrbCtieeWSNlA7xyq_3hokcazIJBwg"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "33bd926004be2948",
+  "created_at": "2026-12-20T00:24:01.464701+05:30"
+}

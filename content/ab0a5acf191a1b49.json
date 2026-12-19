@@ -1,0 +1,66 @@
+{
+  "title": "Vorwürfe der Tierquälerei in Dressurstall: Soko Tierschutz und Verbände reagieren",
+  "description": "Nach der Veröffentlichung von Videoaufnahmen über Tierquälerei in einem Dressurstall beziehen Tierschutzvereine und der Pferdesport Stellung.",
+  "category": "Nachrichten",
+  "image_query": "horse dressage training, animal welfare, equestrian sport, investigation",
+  "keywords": [
+    "Soko Tierschutz Dressurstall",
+    "Tierquälerei Pferdesport",
+    "Pferdesport Deutschland Gewalt gegen Pferde",
+    "Münchner Tierschutzverein Dressur"
+  ],
+  "paragraphs": [
+    "Der Münchner Tierschutzverein hat nach eigenen Angaben Fälle von Tierquälerei in einem Dressurstall aufgedeckt. Die Vorwürfe stützen sich auf Videoaufnahmen, die das Vorgehen im Stall dokumentieren sollen.",
+    "Der Pferdesport Deutschland hat auf die Aufnahmen reagiert und Gewalt gegen Pferde scharf verurteilt. Die Organisation distanzierte sich in einem offiziellen Statement von den gezeigten Praktiken."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Equi Pages - Münchner Tierschutzverein deckt Tierquälerei in Dressurstall auf",
+      "url": "https://equi-pages.de/news/szene-neuigkeiten/muenchner-tierschutzverein-deckt-tierquaelerei-in-dressurstall-auf/"
+    },
+    {
+      "title": "Reitturnier - Statement zu Videoaufnahmen über Tierquälerei - Pferdesport Deutschland verurteilt Gewalt gegen Pferde",
+      "url": "https://reitturniere.de/news/19122026-statement-zu-videoaufnahmen-ber-tierqu-lerei-pferdesport-deutschland-verurteilt-gewalt"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "soko tierschutz",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVa3Fi7vgUyPIFVDfE1Y3N9T-UNkn_V098Tw8fuZi7WpN73mpB4FwdU88lYS0",
+    "source": "Equi Pages",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Münchner Tierschutzverein deckt Tierquälerei in Dressurstall auf",
+        "source": "Equi Pages",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVa3Fi7vgUyPIFVDfE1Y3N9T-UNkn_V098Tw8fuZi7WpN73mpB4FwdU88lYS0"
+      },
+      {
+        "title": "Statement zu Videoaufnahmen über Tierquälerei - Pferdesport Deutschland verurteilt Gewalt gegen Pferde",
+        "source": "Reitturnier",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRARpndMOP0B-pAp5YUrrL0DZfSkhDy-vlWvc7i347huj-JvXkcFH5QBF9nHCA"
+      },
+      {
+        "title": "Dr. Dennis Peiler, Pferdesport Deutschland: \"Die Bilder und Schilderungen sind erschütternd\"",
+        "source": "Equi Pages",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfJF7HvCOeKOVKnOVW9UA-42Fdt0Hj1b2FpFpHDtIUT62ccAsObJbg54wf3TY"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "ab0a5acf191a1b49",
+  "created_at": "2026-12-20T00:27:14.570013+05:30"
+}

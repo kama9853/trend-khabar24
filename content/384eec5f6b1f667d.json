@@ -1,0 +1,69 @@
+{
+  "title": "iPhoneのSiriがChatGPTと連携、AI機能の強化が進む",
+  "description": "Appleの音声アシスタント「Siri」がChatGPTと連携し、iPhoneの標準アプリとの操作が可能になりました。最新のiOSアップデートに伴うSiriのAI機能強化について解説します。",
+  "category": "テクノロジー",
+  "image_query": "Apple iPhone Siri AI integration",
+  "keywords": [
+    "Siri",
+    "ChatGPT",
+    "iOS 27",
+    "iPhone AI",
+    "Apple Intelligence"
+  ],
+  "paragraphs": [
+    "Appleの音声アシスタント「Siri」がChatGPTと連携し、iPhoneの標準アプリと直接やり取りできるようになったことが報じられています。この連携により、ユーザーはより高度なAI機能をiPhone上で活用できるようになります。",
+    "一方で、SiriのAI機能に関しては利用上限に関する報告や、今後のアップデートに向けた試験的な機能の実装も続いています。また、AppleはスマートグラスやSiriの開発に注力するため、一部のプロジェクトで人員配置を見直しているとの報道もあります。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Gizmodo - Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jXzJsTWVQdUlsaHloZHpYN0dkMzN5b2k2azlQMnA1UEJ4VkRLWm1iRmc0OFlHRkQ1eFVjcU1UOGlQODFCMk9JcEJwWmJkcVZnY0diMkF4Rm16SXRYdGdDelRhTzdUeEc5WkZmSzFFMm0?oc=5"
+    },
+    {
+      "title": "Yahoo!ニュース - Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携 (ギズモード・ジャパン) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSTU4djRWM2FJcFFBMVhlTHY1czB4bXBoRG1wOHVaOVZQalZyODd4cVRXTm82azFhX0R2SlczQnFBLXdjVUFmMDhsaDc0aWdBNlpiREhiaDdMVTk5OXZhX0VySG1BSGtIZzRmT3FHMTVZMm5mbm5MSjNoanFvSTY3bGJuSzhXLVVFd01XNVRB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "siri",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9hWFFr5jboecOupjYkh4_HqVfnBMrO8-6g-EqhMaCzPlXsb5nT7CjrkecaRM",
+    "source": "9to5Mac",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "iOS 27.3 adds new Apple Photos feature that’s an instant favorite",
+        "source": "9to5Mac",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9hWFFr5jboecOupjYkh4_HqVfnBMrO8-6g-EqhMaCzPlXsb5nT7CjrkecaRM"
+      },
+      {
+        "title": "5 New Features Added To Your Mac In macOS 27.3 Golden Gate",
+        "source": "SlashGear",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV8Jd1tSUbXkkl_bKcD97WAkUVIPo8-3xVfCXA79rD7nq4baR99WKBXZpGubQ"
+      },
+      {
+        "title": "The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I Put It to the Test.",
+        "source": "Men's Health",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhbl6jq__ojzA4VdRgccYmvm5oOkJL5-TVZ2dvMpksfdH9bmG2_N-l0GNwLS4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "384eec5f6b1f667d",
+  "created_at": "2026-12-20T00:35:58.977670+05:30",
+  "image_retry_after": 1797728780,
+  "image_retry_version": 22
+}

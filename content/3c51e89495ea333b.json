@@ -1,72 +1,107 @@
 {
-  "title": "木原音瀬の名作BL小説『美しいこと』がFODで実写ドラマ化決定",
-  "description": "木原音瀬のBL小説『美しいこと』が実写ドラマ化され、FODにて独占配信されることが決定しました。小野寺晃良と近藤頌利がW主演を務めます。",
+  "title": "FODでダンススタジアムやimaseワンマンライブなど多彩なコンテンツを配信",
+  "description": "FODプレミアムおよびPPVにて、高校生ダンスバトル「ダンススタジアム2026」のライブ配信や、活動を再開したimaseのワンマンライブ配信が決定しました。",
   "category": "エンタメ",
-  "image_query": "Akira Onodera Shori Kondo Utsukushii Koto",
+  "image_query": "FOD streaming service logo, Japanese high school dance competition, imase live concert",
   "keywords": [
-    "美しいこと",
     "FOD",
-    "小野寺晃良",
-    "近藤頌利",
-    "BLドラマ"
+    "ダンススタジアム2026",
+    "imase",
+    "ホスト万葉集",
+    "ライブ配信"
   ],
   "paragraphs": [
-    "木原音瀬による名作BL小説『美しいこと』の実写ドラマ化が決定した。本作は、小野寺晃良と近藤頌利のW主演で描かれるラブストーリーで、FODにて独占配信される。",
-    "配信開始日は2027年1月8日（金）25時を予定している。また、本作の主題歌には吉井和哉の楽曲「リキッド」が起用されることが発表されている。"
+    "動画配信サービス「FOD」では、高校生による3on3ダンスバトル『ダンススタジアム2026 冬のバトルトーナメント』の東日本大会、西日本大会、および日本一決定戦の模様をFODプレミアムでライブ配信することが決定した。東西計128チームが即興ダンスで頂点を目指す熱戦が繰り広げられる。",
+    "また、音楽アーティスト・imaseのワンマンライブ『imase LIVE 2027 「本音」』がFODのPPV（ペイ・パー・ビュー）にて配信される。約1年間の活動休止を経て再始動したimaseの待望のライブとなり、チケット購入者限定の特典映像も用意されている。このほか、木村慧人主演のFODオリジナルドラマ『ホスト万葉集』の配信や、全日本総合バドミントン選手権のライブ配信など、幅広いコンテンツが展開されている。"
   ],
   "verified": true,
   "requires_review": false,
   "source_ids": [
+    1,
+    2,
     3,
     4,
+    5,
+    7,
+    8,
+    9,
+    10,
     11
   ],
   "sources": [
     {
-      "title": "FOD INFO - 小野寺晃良＆近藤頌利W主演！木原音瀬のBL小説を実写化した『美しいこと』独占配信決定",
-      "url": "https://news.fod.fujitv.co.jp/article/15629"
+      "title": "FOD INFO - 東西128チームが激突！『ダンススタジアム2026 冬のバトルトーナメント』ライブ配信決定",
+      "url": "https://news.fod.fujitv.co.jp/article/15824"
     },
     {
-      "title": "フジテレビ - 嘘を重ねた彼が惹かれたのは、会社の冴えない先輩だった。 木原音瀬の名作BL小説がついに実写ドラマ化！ 小野寺晃良＆近藤頌利W主演で描く、切なくも美しいラブストーリー FODにて独占配信決定！ - フジテレビ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tT1RDR3lSTkFLQjBrQ2szTV9abkFtQUFacC01aVZoLUtGVFBzRVo4SlNRMHpwd2RpRkticFZoUGdFWVhjOThTMWN5dVpFZjJYV0J4SkdDTXJRQzVKRldB?oc=5"
+      "title": "au Webポータル - 初開催！3on3高校ダンスバトル頂上決戦『ダンススタジアム2026 冬のバトルトーナメント』東日本大会・西日本大会／日本一決定戦をFODプレミアムでLIVE配信",
+      "url": "https://article.auone.jp/86d0a416-fafd-4130-8ffc-cccc24e7aa07"
     },
     {
-      "title": "PR TIMES - 【フジテレビ】小野寺晃良＆近藤頌利W主演で描く、切なくも美しいラブストーリー 『美しいこと』FODにて独占配信決定！ 2027年１月８日（金）25時より独占配信スタート - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NUXJCMDJ3LXlCdnpoaC15MU9sZW9oeThhNXBsdnM0eUN1aGh6eFFiclUzLUFXRUhCbFl0Nkt1M1BJdGtOUm53Mjl5U0dMaUo2Zy1mQm1NMElNZTlFams3cDVLd0lmcG9YSkE?oc=5"
+      "title": "マイナビニュース - 高校生128チームが即興ダンスで激突! 『ダンススタジアム』初の東西日本一決定戦をFODで生配信",
+      "url": "https://news.mynavi.jp/article/20261219-5566563/"
+    },
+    {
+      "title": "フジテレビ - 約１年間の活動休止期間を経て活動再開したimase、待望のワンマンライブ！ FODのPPVにてLIVE配信決定！ チケット購入者限定の特典映像を先行公開！ - フジテレビ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Lc3ZFajlvM0V4RlpUdzB0Qk5yVEZvUUtKc19GaEhYdkkzLU9YM0RVY19sQWhyRkxaY2YxZXItWUdSM2RLempIZWE2bEtuUGhEZzBDM3J0Tmc3Rmt2Zllj?oc=5"
+    },
+    {
+      "title": "めざましmedia - 『imase LIVE 2027 「本音」』FODのPPVでLIVE配信！約1年間の休止を経て活動再開したimase待望のワンマンライブ！購入者限定特典も - めざましmedia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZFNCZEduT1NCeDN1ZGtfZDVyWVRZbkpmcHpOOUx0Y0t2VGNaVUNDbm9tdk5KRXUzUk5OUmc5dEZ0QnVqbVlUVHQ5SnBMNmExRjZz?oc=5"
+    },
+    {
+      "title": "UQライフ - 『imase LIVE 2027 「本音」』FODのPPVでLIVE配信！約1年間の休止を経て活動再開したimase待望のワンマンライブ！購入者限定特典も - UQライフ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORkFkTmNROU1weEx4akdBT18ybDlyc0tKYXZLLTMzeWh3TnI4SFhoaDdrajMtWXVBOUhod0tpUGhzSy1FVnFYNE4wMC1EMnpMTHlaV0JqTDdjZnVRN3NJWEVzeS0zd21kM0NtcGRjSVd4WnJ4UjNMbElPbFM4dTJONg?oc=5"
+    },
+    {
+      "title": "CINEMAS＋ - - 全日本総合バドミントン、FODで準々決勝から決勝をライブ配信 12月28日から3日間 - CINEMAS＋ -",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FZy12NXo1SU81WjQ0MVpUNGE5SjhKZFNXZmdDVms3bXk3ZFVPRnpEMk5RLXJLRXhfT0dhX01ycjdpZmxQVVZwVlRhM2l4SThOWXJB?oc=5"
+    },
+    {
+      "title": "WEBザテレビジョン - FANTASTICS木村慧人が主演＆GENIC増子敦貴が共演に決定 FODオリジナルドラマ「ホスト万葉集」、キービジュアル公開 - WEBザテレビジョン",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VdW40enRKVGdjTTNnbEg5SlVMUk5xY1JOS3BzMlJqdnVLbVlFWktEb3FKNjRkM2lVZThuZWxDSS1HNHpHal82dHc2UXFNRmRfR0JLV0x0LU45QQ?oc=5"
+    },
+    {
+      "title": "オリコンニュース - 【フジテレビ】初開催！３on３高校ダンスバトル頂上決戦！手に汗握る即興バトル 『ダンススタジアム2026 冬のバトルトーナメント』 FODプレミアムでLIVE配信決定！ - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5STVp6Wm9vT2RvQzlkbnBfcEhuTEdtUlUwTHE1dnZMNmQ3M0pYWkZzRk5wOGtMZmZIZ01kcVV0enZyTlVXRnNqczVtMG4tbEo5R3o5M1BMS1k?oc=5"
+    },
+    {
+      "title": "LDH - 木村慧人主演 FODオリジナルドラマ ホスト万葉集 12/18(金)20:00より配信スタート!! - LDH",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVHdrc3hPOXduVER2bmtGb2hoY0lGbGhoV3p1dzNDMHRNRHd6WlppMTlCRzNoMFZ1MXd2YVdZNS1mVlpZcmZiWnlQb1FPUWhVSjRmOHFCQm15U3pyYkI3Y0ZMQnFxSVVhSThRRFVBeXlOVXJBVHg5eWZoNWtuc1ZJcQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ja",
   "country": "Japan",
   "geo": "JP",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "fod",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Mon, 7 Dec 2026 09:00:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 09:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnaT20iWKb8_KLnC19ABxey_60o3g3bdEyGBZSWaFbQ3_LRUz2iIQ1Iku-B-Y",
-    "source": "吉井和哉",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfh7KKok0FuBWzlklXNoDD5eHZitN15WNshxdXftU_lS9tcAIc_QgU_CJS_-M",
+    "source": "FOD INFO",
     "publish_allowed": false,
     "related": [
       {
-        "title": "アルバム『イキモノエネジー』収録曲「リキッド」が来年1月スタートのドラマ「美しいこと」主題歌に決定！",
-        "source": "吉井和哉",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnaT20iWKb8_KLnC19ABxey_60o3g3bdEyGBZSWaFbQ3_LRUz2iIQ1Iku-B-Y"
-      },
-      {
-        "title": "名作BL「美しいこと」実写ドラマ化 週1女装する男性に小野寺晃良・女性と思い込み恋する先輩に近藤頌利（モデルプレス）",
-        "source": "Yahoo!ニュース",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTQ0t6OxCCJ1GbyQGx634ZqELe-cH_9qV8b3YFOQSWrH1B36xrmik3KglB8mI"
-      },
-      {
-        "title": "小野寺晃良＆近藤頌利W主演！木原音瀬のBL小説を実写化した『美しいこと』独占配信決定",
+        "title": "東西128チームが激突！『ダンススタジアム2026 冬のバトルトーナメント』ライブ配信決定",
         "source": "FOD INFO",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxlf9FM17n47Y5c6Rr6XBHrFQfCs05whVEu2M8FBi7CE99GBsq9UstcoEP-Ik"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfh7KKok0FuBWzlklXNoDD5eHZitN15WNshxdXftU_lS9tcAIc_QgU_CJS_-M"
+      },
+      {
+        "title": "初開催！3on3高校ダンスバトル頂上決戦『ダンススタジアム2026 冬のバトルトーナメント』東日本大会・西日本大会／日本一決定戦をFODプレミアムでLIVE配信",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDG4gY4HvzRo84OfAChvUR3zrr2_cocwCMbTcmM5tEUeHqvABt4xWuhn64wsk"
+      },
+      {
+        "title": "高校生128チームが即興ダンスで激突! 『ダンススタジアム』初の東西日本一決定戦をFODで生配信",
+        "source": "マイナビニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpMdPe7HW_3jrGqyZrK1tm2M8VjWBHQ5V1dK2FRyhvViL7EtE8AfD3XCpi6yc"
       }
     ]
   },
-  "date": "2026-12-08",
+  "date": "2026-12-20",
   "slug": "3c51e89495ea333b",
-  "created_at": "2026-12-08T01:37:24.777347+05:30"
+  "created_at": "2026-12-20T00:26:15.147997+05:30"
 }

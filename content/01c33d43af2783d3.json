@@ -1,0 +1,77 @@
+{
+  "title": "Spotifyの最新動向：ローカルファイル機能の刷新と日本での音声広告展開",
+  "description": "Spotifyがローカルファイル機能を刷新し、複数端末での再生や楽曲共有が可能に。また、日本国内では「Spotify Hits Japan 2026」に音声広告が選出されるなど、サービスと市場展開が注目されています。",
+  "category": "テクノロジー",
+  "image_query": "Spotify logo, music streaming app interface, smartphone music player",
+  "keywords": [
+    "Spotify",
+    "スポティファイ",
+    "Spotify ローカルファイル",
+    "Spotify Hits Japan 2026",
+    "音楽ストリーミング"
+  ],
+  "paragraphs": [
+    "音楽ストリーミングサービスのSpotifyは、ローカルファイル機能を刷新しました。今回のアップデートにより、複数の端末間での再生が可能になったほか、対象となる楽曲を最大10人と共有できる機能が追加されています。",
+    "日本国内の展開では、株式会社オトナルが企画・制作を手がけた音声広告6作品が「Spotify Hits Japan 2026」に選出されました。一方で、海外メディアの報道では、一部ユーザーから接続に関する問題が報告されているとの情報もあります。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Tech - Is Spotify Down? The Latest on the Outage",
+      "url": "https://tech.yahoo.com/streaming/articles/spotify-down-latest-outage-163140977.html"
+    },
+    {
+      "title": "재경일보 - Is Spotify Down? Users Report Problems, According to Downdetector",
+      "url": "https://news.jkn.co.kr/editions/english/post/1177215"
+    },
+    {
+      "title": "財経新聞 - [写真]Spotifyがローカルファイル機能を刷新―複数端末で再生、対象楽曲は最大10人と共有 - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YRkhaVlVKS2NSRGd0SElLWU9JcTVuLVNlY1RnTWNhdFJFZFVOVWQ1R0EwaGd5a19uRm96a0htZ0ZyVEh4ZzdGSHBfQWdfanIxaC10ag?oc=5"
+    },
+    {
+      "title": "株式会社オトナル - 「Spotify Hits Japan 2026」でオトナルが企画・制作を手がけた音声広告6作品が選出 - 株式会社オトナル",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE83NDg1RnlMMVFyZGl0UmxVeUJqVTFSTEk5NDhkcmhaSVI1RUdQOGRxdlNBRmE4aWNNVHljTnVyN1ZzUUpjdWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "スポティファイ",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbb6E7zfvz6klSYbH-wo5WgmX3VWCI3dVCEpmkZxHdqPRt5pyIRGFlgfxQXn0",
+    "source": "Yahoo Tech",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Is Spotify Down? The Latest on the Outage",
+        "source": "Yahoo Tech",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbb6E7zfvz6klSYbH-wo5WgmX3VWCI3dVCEpmkZxHdqPRt5pyIRGFlgfxQXn0"
+      },
+      {
+        "title": "Spotify Not Working on PC or Mac? Spotify’s Own Fixes",
+        "source": "Digital Boom",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT39_YytV0MtzNuuESD2D6Z0Oeo4wHePtrFffVAUct1RvZR0KSOvocM-oJRDWA"
+      },
+      {
+        "title": "Is Spotify Down? Users Report Problems, According to Downdetector",
+        "source": "재경일보",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQznMYD_krt_3WK3RXkfX9zHEAfuiNFx15Ob9msqtrn-l1dIal3jeQjlbeL1RM"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "01c33d43af2783d3",
+  "created_at": "2026-12-20T00:34:21.252611+05:30"
+}

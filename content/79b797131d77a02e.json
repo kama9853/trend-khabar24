@@ -1,0 +1,76 @@
+{
+  "title": "Vermisste Jugendliche aus Neuss wohlbehalten angetroffen",
+  "description": "Die Polizei hat die Öffentlichkeitsfahndung nach einer vermissten 14-jährigen Jugendlichen aus Neuss zurückgenommen, nachdem diese wohlbehalten angetroffen wurde.",
+  "category": "Nachrichten",
+  "image_query": "police car, missing person search, German police, Neuss city",
+  "keywords": [
+    "Neuss vermisste Jugendliche",
+    "Polizei Neuss Fahndung",
+    "14-jährige Neusserin gefunden",
+    "Öffentlichkeitsfahndung Neuss beendet"
+  ],
+  "paragraphs": [
+    "Die Polizei hat die Suche nach einer vermissten 14-jährigen Jugendlichen aus Neuss offiziell eingestellt. Wie unter anderem die Polizei NRW und lokale Medien berichten, wurde die Öffentlichkeitsfahndung zurückgenommen, nachdem die Jugendliche wohlbehalten angetroffen werden konnte.",
+    "Die Behörden hatten zuvor mit einer öffentlichen Fahndung nach der jungen Person gesucht. Mit dem Auffinden der Jugendlichen ist der Vermisstenfall abgeschlossen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "RP Online - Nach Vermisstenmeldung: 14-jährige Neusserin wurde angetroffen",
+      "url": "https://rp-online.de/nrw/staedte/neuss/neuss-14-jaehrige-neusserin-ist-wieder-da_aid-160331443"
+    },
+    {
+      "title": "Presseportal - POL-NE: Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen",
+      "url": "https://www.presseportal.de/blaulicht/pm/65851/6413568"
+    },
+    {
+      "title": "News.de - Polizei-News Neuss, 19.12.26: Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen - News.de",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2ZBd3pvSGFpS2ZIUGVGejRDVnpCZGtZZWh3ZXgtc2JURUsxUXkzMktob1FqNDV2VUgwZmtVQ3A0UlFER2lDZTFfNkdSTGpCR3NSaTlMa1hDZ1kxUGdOeDZXc1ZobUpKRDVZanItaUpPd21WZ1ZQWG5Oc05aS0ZZOHl0eDBvZy1XS1NQd2dFWll0NS0wQzg1Qlh3bHVEWHZUTHdScjdYd2thS2s4?oc=5"
+    },
+    {
+      "title": "NE-WS 89.4 - Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen - NE-WS 89.4",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmtsMGRUa3F5a3ByNGFuX1hHT3JBR0trYzUtNkJDN2xyNjFXYy15MzJnNUsyWVpzV3U4dmpjODYzTUkxN1J0eE1kNnFFUDZBMmVib2oyNHFkTTE1MjNvVXcxdjMwLU1iMWpBaHo5VXM3bjUyVGlIWHNXNTdMMFU1SDhXVFdUZEt6SThTdlNEVk4tSVZpUHRZUQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "neuss",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYJAGdwN0y4cQEhZQR8Da23Of8zHOJ7SPv9CFKs39sKqLoJ9-yyOlFMDarwRA",
+    "source": "Polizei NRW",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Neuss - vermisste Jugendliche",
+        "source": "Polizei NRW",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYJAGdwN0y4cQEhZQR8Da23Of8zHOJ7SPv9CFKs39sKqLoJ9-yyOlFMDarwRA"
+      },
+      {
+        "title": "Nach Vermisstenmeldung: 14-jährige Neusserin wurde angetroffen",
+        "source": "RP Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm3-p4ow0hdWSXMlGnmVC0FARsIz9lnJtbLtBbUd_eRTkUPs3PA4AnY86F-E"
+      },
+      {
+        "title": "POL-NE: Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen",
+        "source": "Presseportal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsILStHvRjMkQG2Z5-ZPo3qDH10gfgAmF2pF1lCnLxP4OZ7q2gPTCzmnsEoz4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "79b797131d77a02e",
+  "created_at": "2026-12-20T00:21:47.074728+05:30"
+}
