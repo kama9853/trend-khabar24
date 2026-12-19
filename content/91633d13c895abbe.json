@@ -1,0 +1,66 @@
+{
+  "title": "Abschiebung ukrainischer Staatsbürger aus Deutschland",
+  "description": "Berichte über eine Abschiebung einer Gruppe ukrainischer Staatsbürger aus Deutschland sorgen für Aufmerksamkeit. Es ist die erste derartige Maßnahme seit Jahren.",
+  "category": "Politik",
+  "image_query": "German police, deportation, border control, Ukraine flag",
+  "keywords": [
+    "Abschiebung Ukraine Deutschland",
+    "Ukrainer abgeschoben",
+    "Migration Deutschland",
+    "Abschiebung aktuell"
+  ],
+  "paragraphs": [
+    "Medienberichten zufolge hat Deutschland eine Gruppe ukrainischer Staatsbürger abgeschoben. Wie unter anderem Interia Wydarzenia und Kresy.pl berichten, handelt es sich dabei um die erste derartige kollektive Maßnahme seit mehr als fünf Jahren.",
+    "Die Berichterstattung über die Hintergründe und den Umfang der Maßnahmen variiert in den Quellen. Während einige Medien von einer gezielten Abschiebung sprechen, gibt es zudem unbestätigte Meldungen über eine angebliche Weiterleitung von Migranten nach Polen, die jedoch nicht durch alle vorliegenden Quellen konsistent belegt sind."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Interia Wydarzenia - Grupa Ukraińców musiała opuścić Niemcy. Pierwsza taka sytuacja od lat",
+      "url": "https://wydarzenia.interia.pl/zagranica/news-zbiorowa-deportacja-ukraincow-z-niemiec-pierwszy-raz-od-piec,nId,23588718"
+    },
+    {
+      "title": "Kresy.pl - Niemcy deportowały grupę Ukraińców. Pierwsza taka operacja od ponad pięciu lat",
+      "url": "https://kresy.pl/wydarzenia/niemcy-deportowaly-grupe-ukraincow-pierwsza-taka-operacja-od-ponad-pieciu-lat/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "deportacja",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 06:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGssHYli4DVmJyFTdxcccJWxHKMosnktm1RjuE-xI5pR676S9TiGic63zH2n0",
+    "source": "Interia Wydarzenia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Grupa Ukraińców musiała opuścić Niemcy. Pierwsza taka sytuacja od lat",
+        "source": "Interia Wydarzenia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGssHYli4DVmJyFTdxcccJWxHKMosnktm1RjuE-xI5pR676S9TiGic63zH2n0"
+      },
+      {
+        "title": "W Niemczech ruszyły masowe deportacje. Imigranci zostali skierowani do Polski",
+        "source": "PCH24.pl",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWuULArnD80iEUBghgyCypzkbHSTheM_ddwSJOR3995rh1s6zOB5_ceWkBHGs"
+      },
+      {
+        "title": "Niemcy deportowały grupę Ukraińców. Pierwsza taka operacja od ponad pięciu lat",
+        "source": "Kresy.pl",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjC8y0G9XeHVmFhozkrlvQPD-mDIXGUj7kkqmrHoAWcGMROlytT3L7rtkoZuI"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "91633d13c895abbe",
+  "created_at": "2026-12-19T20:23:31.718686+05:30"
+}

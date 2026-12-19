@@ -1,0 +1,73 @@
+{
+  "title": "مباراة إشبيلية ضد راسينغ سانتاندير في الدوري الإسباني",
+  "description": "تغطية لمباراة إشبيلية وراسينغ سانتاندير ضمن منافسات الدوري الإسباني لموسم 2026-2027، مع تفاصيل التشكيلة ومجريات اللقاء.",
+  "category": "الرياضة",
+  "image_query": "Sevilla FC vs Racing Santander match, La Liga stadium",
+  "keywords": [
+    "إشبيلية ضد راسينغ سانتاندير",
+    "مباراة إشبيلية اليوم",
+    "الدوري الإسباني 2026-2027",
+    "تشكيلة إشبيلية وراسينغ"
+  ],
+  "paragraphs": [
+    "شهدت منافسات الدوري الإسباني لموسم 2026-2027 مواجهة جمعت بين نادي إشبيلية وفريق راسينغ سانتاندير. وقد سلطت التقارير الضوء على التشكيلة الأساسية للفريقين، حيث أتيحت الفرصة للاعب روبي يور للمشاركة في المباراة.",
+    "وفقاً لمصادر متابعة للمباراة، تقدم نادي إشبيلية في النتيجة بهدفين نظيفين بفضل أداء اللاعبين روبي يور وروبن فارغاس، وذلك في إطار سعي الفريق لتعزيز موقعه في جدول ترتيب الدوري."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo - 🚨 ONCES del Sevilla-Racing: ¡Oportunidad para Robbie Ure; Prati suplente!",
+      "url": "https://es-us.noticias.yahoo.com/deportes/onces-sevilla-racing-oportunidad-robbie-115100762.html"
+    },
+    {
+      "title": "Flashscore.es - Fútbol: Sigue las noticias de última hora en directo",
+      "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-robbie-ure-y-ruben-vargas-encarrilan-el-partido-para-el-sevilla-2-0/GzDSvkAT/"
+    },
+    {
+      "title": "Sevilla FC - EN DIRECTO EL SEVILLA FC VS RACING DE LALIGA 2026-2027",
+      "url": "https://sevillafc.es/actualidad/noticias/partido-directo-sevilla-racing-laliga-2026-2027"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sevilla vs racing santander",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 05:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUHyhUu4Tg3iNrJQmlleMcywVh5o0qk6v4SMD_EprTkfSomJQOx8iLzlBqWoU",
+    "source": "Yahoo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "🚨 ONCES del Sevilla-Racing: ¡Oportunidad para Robbie Ure; Prati suplente!",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUHyhUu4Tg3iNrJQmlleMcywVh5o0qk6v4SMD_EprTkfSomJQOx8iLzlBqWoU"
+      },
+      {
+        "title": "Fútbol: Sigue las noticias de última hora en directo",
+        "source": "Flashscore.es",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOortSQgebSoH1VDBpdwTM_J1D3rno5ezEGWVsPCDa9KkyO3nGTCBWi_37GFI"
+      },
+      {
+        "title": "EN DIRECTO EL SEVILLA FC VS RACING DE LALIGA 2026-2027",
+        "source": "Sevilla FC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFuFK3OrdaoB0m8p6Wtq5JzOG5s7ogeW1NGvg42ONOym43qu8cAXfFFgscXs8"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "18352c13d3e2ac3c",
+  "created_at": "2026-12-19T20:24:08.266482+05:30",
+  "image_retry_after": 1797713926,
+  "image_retry_version": 22
+}

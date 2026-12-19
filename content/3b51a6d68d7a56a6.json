@@ -1,0 +1,73 @@
+{
+  "title": "Suspendida la Cabalgaza de León 2026 por condiciones meteorológicas adversas",
+  "description": "La tradicional Cabalgaza de Papá Noel en León ha sido cancelada debido a las fuertes rachas de viento previstas para este sábado.",
+  "category": "Sociedad",
+  "image_query": "Christmas parade cancellation, Leon Spain, winter storm",
+  "keywords": [
+    "Cabalgaza León 2026",
+    "cancelación Cabalgaza León",
+    "tiempo León sábado",
+    "desfile Papá Noel León"
+  ],
+  "paragraphs": [
+    "La edición 2026 de la Cabalgaza de Papá Noel en León, que estaba programada para celebrarse este sábado, ha sido suspendida. La decisión ha sido comunicada por la organización, Leche Gaza, ante la previsión de condiciones meteorológicas adversas en la ciudad.",
+    "Diversos medios locales, incluyendo Leonoticias, León 24 Horas y La Nueva Crónica, han confirmado que el evento, que contaba con la participación de cerca de 450 personas y un recorrido previsto desde Papalaguinda, no podrá llevarse a cabo debido al temporal de viento que afecta a la zona."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Leonoticias - Leche Gaza suspende la Cabalgaza en León por la previsión meteorológica adversa",
+      "url": "https://www.leonoticias.com/leon/leche-gaza-suspende-cabalgaza-leon-prevision-meteorologica-20261219142850-nt.html"
+    },
+    {
+      "title": "León 24 Horas - ÚLTIMA HORA - Suspendida la Cabalgaza de León por el temporal de viento",
+      "url": "https://www.leon24horas.net/leon/suspendida-cabalgaza-leon-temporal-viento/20261219143601217433.html"
+    },
+    {
+      "title": "La Nueva Crónica - Suspendida la Cabalgaza por la alerta de viento este sábado en León - La Nueva Crónica",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXNVNWtHb2xBeGItYlhhSzltSV93X2NsdmlrTmlic1I4d0dmOVJLZ1pwaFp2cFF6TVA2WTFNY2lzaVEySVF6aHRHREt2RUhMQ3NvczB1MkQ0Vi1BRGVaZ1NQa3Q1VENFRW1tcGh6QUU4dkJVMHdBRnJNcUF0MXZFNzNzTTRqWW9tZGZ5RGk1MmNrSi1KR0VKOEJNSHlRclRwMnoxMHVJMW1KUGJtQ1NSZW5OZF9ibG8?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cabalgaza leon 2026",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbbQ9QfEpZrYJL-cnOvbfaj9GHqL3DUO2VGSKKR2Fl2xxDEkIPHk642u46cQo",
+    "source": "Leonoticias",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leche Gaza suspende la Cabalgaza en León por la previsión meteorológica adversa",
+        "source": "Leonoticias",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbbQ9QfEpZrYJL-cnOvbfaj9GHqL3DUO2VGSKKR2Fl2xxDEkIPHk642u46cQo"
+      },
+      {
+        "title": "De la Cabalgaza a la Cabalgata",
+        "source": "Diario de León",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSB3uZpVcGa2mv6sw9Ch9RrzpQaICQFo6q3rK_uHCA5UE-VBL2mC84aNvaOgoc"
+      },
+      {
+        "title": "ÚLTIMA HORA - Suspendida la Cabalgaza de León por el temporal de viento",
+        "source": "León 24 Horas",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbfkmgYaW5NH74EJi7VGKLbYw5RZtbLiwWdqrecGqvWzAmY1WRibEc0MCk4s4"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "3b51a6d68d7a56a6",
+  "created_at": "2026-12-19T20:27:26.244682+05:30",
+  "image_retry_after": 1797713898,
+  "image_retry_version": 22
+}

@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "b585d99b27f2bea9",
   "created_at": "2026-12-19T14:15:11.175808+05:30",
-  "image_retry_after": 1797691940,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Waxing_Gibbous_%285837031188%29.jpg/1280px-Waxing_Gibbous_%285837031188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "https://commons.wikimedia.org/wiki/File:Waxing_Gibbous_(5837031188).jpg",
+    "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Waxing Gibbous (5837031188).jpg",
+    "description": "Waxing gibbous. Visible to the southeast in early evening, up for most of the night.\nThis marks the first time that accurate shadows at this level of detail are possible in such a computer simulation. The shadows are based on the global elevation map being developed from measurements by the Lunar Orbiter Laser Altimeter (LOLA) aboard the Lunar Reconnaissance Orbiter (LRO). LOLA has already taken more than 10 times as many elevation measurements as all previous missions combined.\nThe Moon always keeps the same face to us, but not exactly the same face. Because of the tilt and shape of its orbit, we see the Moon from slightly different angles over the course of a month. When a month is compressed into 12 seconds, as it is in this animation, our changing view of the Moon makes it look like it's wobbling. This wobble is called libration.\nThe word comes from the Latin for \"balance scale\" (as does the name of the zodiac constellation Libra) and refers to the way such a scale tips up and down on alternating sides. The sub-Earth point gives the amount of libration in longitude and latitude. The sub-Earth point is also the apparent center of the Moon's disk and the location on the Moon wher",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/b585d99b27f2bea9-994f0a49f901.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: Current Moon Phase: Understanding the Lunar Cycle",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

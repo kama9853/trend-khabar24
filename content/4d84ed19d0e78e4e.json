@@ -1,0 +1,76 @@
+{
+  "title": "Detenidas tres personas en Córdoba por la inmovilización de cientos de jamones",
+  "description": "La Guardia Civil ha inmovilizado cientos de jamones y paletas en Córdoba debido a la falta de trazabilidad, resultando en la detención de tres personas.",
+  "category": "Sucesos",
+  "image_query": "Guardia Civil police tape, Spanish ham, food safety inspection",
+  "keywords": [
+    "detenidos Córdoba jamones",
+    "Guardia Civil Córdoba jamones",
+    "falta de trazabilidad jamones",
+    "sucesos Córdoba"
+  ],
+  "paragraphs": [
+    "La Guardia Civil ha llevado a cabo una operación en Córdoba que ha culminado con la detención de tres personas por presuntos delitos contra la salud pública. Según informan diversos medios, las autoridades han procedido a la inmovilización de una partida de productos cárnicos, concretamente 300 jamones y 189 paletas, debido a la falta de trazabilidad de los mismos.",
+    "Mientras que fuentes como ABC y El Confidencial cifran el total de piezas intervenidas en 489 unidades, otros medios como El Mundo y El Periódico elevan la cifra a 500 jamones. La investigación continúa abierta para esclarecer las irregularidades detectadas en la gestión de estos productos."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - La Guardia Civil inmoviliza casi 500 jamones en Córdoba y detiene a tres personas por varios delitos",
+      "url": "https://www.elmundo.es/andalucia/2026/12/19/6b267c5921efa054598b45a9.html"
+    },
+    {
+      "title": "ABC - Tres detenidos e inmovilizados 300 jamones y 189 paletas por falta de trazabilidad",
+      "url": "https://www.abc.es/espana/tres-detenidos-inmovilizados-300-jamones-189-paletas-20261219140026-nt.html"
+    },
+    {
+      "title": "El Confidencial - Tres detenidos en Córdoba tras precintar 300 jamones y 189 paletas por falta de trazabilidad",
+      "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-19/detenidos-jamones-falta-trazabilidad-salubridad-1tna-1tps_4488340/"
+    },
+    {
+      "title": "El Periódico - La Guardia Civil inmoviliza 500 jamones en Córdoba y detiene a tres personas por un delito contra la salud pública - El Periódico",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHQ0VUtYNGNzVDgwbW1yQ2V1TTV1Q2NRVXhfUl9LamVTR1RmUzZMTnFvaklmVkhZSVdpdGJtSzF5THZXbzllZmplaUpsRHhMQU1IbG9tTkJRUWRmQTM1cEZuS0pTYk40OUJlVUVjS0h5aFNrTk55OEIxXzNUN2g5X0hXbU5oVEhvNldkMmFpS052dk40RU12VDRNbkRYMUlvWGdEemhjUkN1eWFLQTh4Ng?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "córdoba",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyoyYH002iK-BFx_WGptowJc1OZJNSKmniGF90sUzr-5PxHH4Lph4yFSVMr5E",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Guardia Civil inmoviliza casi 500 jamones en Córdoba y detiene a tres personas por varios delitos",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyoyYH002iK-BFx_WGptowJc1OZJNSKmniGF90sUzr-5PxHH4Lph4yFSVMr5E"
+      },
+      {
+        "title": "Tres detenidos e inmovilizados 300 jamones y 189 paletas por falta de trazabilidad",
+        "source": "ABC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_lG20CdLmba0w_vHvurlr4HmLnyQHm7-QuBNd5MZ0UAoN-iU9ukR8X94T8b8"
+      },
+      {
+        "title": "Tres detenidos en Córdoba tras precintar 300 jamones y 189 paletas por falta de trazabilidad",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc96FfqeoxIv7C9uLzCYy_BISHcdLGKjANP9aytoU6yztn3YrNy8U05vo7g0Q"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "4d84ed19d0e78e4e",
+  "created_at": "2026-12-19T20:14:19.814619+05:30"
+}

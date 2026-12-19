@@ -1,0 +1,70 @@
+{
+  "title": "মার্কেস অ্যাকারম্যান সংক্রান্ত তথ্যের সত্যতা যাচাই",
+  "description": "ক্রিকেট সংবাদে মার্কেস অ্যাকারম্যানের নাম উল্লেখ থাকলেও তার ভূমিকা সম্পর্কে নির্ভরযোগ্য তথ্যের অভাব রয়েছে।",
+  "category": "Sports",
+  "image_query": "cricket match, South Africa vs England test series, cricket stadium",
+  "keywords": [
+    "মার্কেস অ্যাকারম্যান",
+    "ক্রিকেট সংবাদ",
+    "দক্ষিণ আফ্রিকা বনাম ইংল্যান্ড টেস্ট"
+  ],
+  "paragraphs": [
+    "বিভিন্ন আন্তর্জাতিক সংবাদমাধ্যমে দক্ষিণ আফ্রিকা ও ইংল্যান্ডের মধ্যকার টেস্ট সিরিজ নিয়ে প্রতিবেদন প্রকাশিত হয়েছে। তবে এই প্রতিবেদনগুলোতে 'মার্কেস অ্যাকারম্যান' নামের কোনো খেলোয়াড় বা ব্যক্তির সংশ্লিষ্টতা সম্পর্কে কোনো তথ্য পাওয়া যায়নি।",
+    "বিবিসি, ক্রিকইনফো এবং ক্রিকবাজের মতো সংবাদমাধ্যমগুলো দক্ষিণ আফ্রিকা ও ইংল্যান্ডের মধ্যকার টেস্ট ম্যাচের আপডেট প্রদান করলেও, সেখানে মার্কেস অ্যাকারম্যানের নাম উল্লেখ নেই। ফলে এই বিষয়ে প্রাপ্ত তথ্য অসম্পূর্ণ এবং যাচাইযোগ্য নয়।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - South Africa vs England LIVE: First Test, day three, Johannesburg - cricket score & updates",
+      "url": "https://www.bbc.com/sport/cricket/live/c4gyk2zez41t"
+    },
+    {
+      "title": "Cricinfo - Joe Root fifty builds big lead for England",
+      "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report"
+    },
+    {
+      "title": "Cricbuzz - Nortje six-fer takes the sting out of England's start in Jo'burg",
+      "url": "https://www.cricbuzz.com/cricket-news/141333/nortje-six-fer-takes-the-sting-out-of-englands-start-in-joburg-cricbuzzcom"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "marques ackerman",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 05:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrRDiP7IVSGf1H1sL2qp0AO1u2dzMrPZOxIa4UkzE5YD4L3CEfflXIBKv7O1w",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "South Africa vs England LIVE: First Test, day three, Johannesburg - cricket score & updates",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrRDiP7IVSGf1H1sL2qp0AO1u2dzMrPZOxIa4UkzE5YD4L3CEfflXIBKv7O1w"
+      },
+      {
+        "title": "Joe Root fifty builds big lead for England",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSqzpE-GXTMgj0YMzDkL7yjJqIuJMdw5GPWSynk8pUCXQhVCNHsErr8bOXaDs"
+      },
+      {
+        "title": "Nortje six-fer takes the sting out of England's start in Jo'burg",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStHfYIX0E4vXsSZEVLpmzM-EgeMg8S1uJ513yP4dls7KCkzeOlSMYDUMaufrM"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "df10eb96cae55ecc",
+  "created_at": "2026-12-19T20:14:55.560565+05:30"
+}

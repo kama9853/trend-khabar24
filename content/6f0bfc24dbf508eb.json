@@ -1,0 +1,68 @@
+{
+  "title": "Previsión del tiempo en Zaragoza: viento intenso y temperaturas al alza",
+  "description": "La Agencia Estatal de Meteorología (AEMET) informa sobre la evolución del tiempo en Zaragoza, destacando una disminución de las lluvias, rachas de viento intenso y un aumento de las temperaturas.",
+  "category": "Meteorología",
+  "image_query": "Zaragoza city skyline weather clouds",
+  "keywords": [
+    "tiempo Zaragoza",
+    "AEMET Zaragoza",
+    "previsión meteorológica Zaragoza",
+    "clima Zaragoza"
+  ],
+  "paragraphs": [
+    "La Agencia Estatal de Meteorología (AEMET) ha indicado que las precipitaciones comienzan a remitir en Zaragoza. Según los reportes, la situación meteorológica en la capital aragonesa se caracteriza actualmente por la presencia de viento intenso y una tendencia al alza en las temperaturas.",
+    "Aunque se ha registrado un aviso especial previo por lluvias y rachas de viento de hasta 65 km/h, las condiciones actuales muestran una mejoría respecto a los días anteriores. Se recomienda a los ciudadanos mantenerse informados a través de los canales oficiales de la AEMET para conocer la evolución del tiempo en los próximos días."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    9
+  ],
+  "sources": [
+    {
+      "title": "OkDiario - AEMET: la lluvia remite en Zaragoza, con viento intenso y temperaturas al alza",
+      "url": "https://okdiario.com/aragon/aemet-la-lluvia-remite-en-zaragoza-con-viento-intenso-y-temperaturas-al-alza-21433698"
+    },
+    {
+      "title": "Diario de Zaragoza - Lluvia en Zaragoza hasta el martes y rachas de 65 km/h: la AEMET lanza un aviso especial - Diario de Zaragoza",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTFVOOFI4ZlBCZWxxLXZxLUFUcTE3QmFwaGNYcUV6OEJEQm9mV0dLSGJfbWRkSmN1M2p6QTJaYmRSbXhELWZSTUNLZHZUU3ctREFmOS1KbTNab3RPTTR0MTI1Q1hJZW9hT1NZNTBrQjZmcnJBQ2wzTXZjbmFIb2J3MUlsUmtmbk5lWnFXNk9SWG96T081VmZIRFJIWThqdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tiempo zaragoza",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98uDVRe9MZ8Nyv5sC6e75MeSI6OEaH9RyjjGBjKc_E7qziKS6hXx2-EJe_Pw",
+    "source": "El Confidencial",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsión de AEMET para Zaragoza hoy, viernes 18 de diciembre: consulta el tiempo",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR98uDVRe9MZ8Nyv5sC6e75MeSI6OEaH9RyjjGBjKc_E7qziKS6hXx2-EJe_Pw"
+      },
+      {
+        "title": "AEMET: la lluvia remite en Zaragoza, con viento intenso y temperaturas al alza",
+        "source": "OkDiario",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0p_s_4kQEB4MwxqMg_g7pFdUVKB1k3__jCjT7WiRlmsvQXgGDRE8achD_-NE"
+      },
+      {
+        "title": "Es oficial: la Aemet avisa de lluvias en Zaragoza y alerta por frío en estas zonas de Aragón",
+        "source": "Heraldo de Aragón",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUkMLWSvI3QhRJdoEglTyRX7ABMMzycepCTYL9O_fA0NDXPXS7ESFVA_jlb68"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "6f0bfc24dbf508eb",
+  "created_at": "2026-12-19T20:16:29.765155+05:30",
+  "image_retry_after": 1797714125,
+  "image_retry_version": 22
+}

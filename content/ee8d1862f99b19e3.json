@@ -1,0 +1,71 @@
+{
+  "title": "Proposed Mining Project in Murdochville Sparks Uncertainty and Local Division",
+  "description": "A new mining project in Murdochville, Gaspésie, has raised concerns for nearly 400 properties and created social tensions within the local community.",
+  "category": "Regional News",
+  "image_query": "Murdochville Quebec landscape, mining project site, Gaspésie region",
+  "keywords": [
+    "Murdochville mining project",
+    "Gaspésie mining development",
+    "Murdochville property concerns",
+    "Murdochville community impact"
+  ],
+  "paragraphs": [
+    "A proposed mining project in Murdochville, Gaspésie, has left residents facing significant uncertainty, with reports indicating that nearly 400 properties could be impacted by the development. According to the Journal de Québec and Le Journal de Montréal, the project has caused notable friction within the community, with residents noting that the situation has created divisions even among family members.",
+    "While the project has revived difficult memories for some locals, the MRC de la Côte-de-Gaspé has expressed confidence that the community will receive government assistance regarding the situation, as reported by Radio Gaspésie."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Journal de Québec - « Tout le monde est dans l’incertitude » : près de 400 propriétés menacées par un projet minier en Gaspésie",
+      "url": "https://www.journaldequebec.com/2026/12/19/tout-le-monde-est-dans-lincertitude--pres-de-400-proprietes-menacees-par-un-projet-minier-en-gaspesie"
+    },
+    {
+      "title": "Le Journal de Montréal - «Ç’a divisé même dans les familles» : le projet de mine à Murdochville ravive de mauvais souvenirs",
+      "url": "https://www.journaldemontreal.com/2026/12/19/ca-divise-meme-dans-les-familles--le-projet-de-mine-a-murdochville-ravive-de-mauvais-souvenirs"
+    },
+    {
+      "title": "Radio Gaspésie - La MRC de la Côte-de-Gaspé confiante que de l'aide gouvernementale sera octroyée à Murdochville",
+      "url": "https://www.radiogaspesie.ca/a-la-une/la-mrc-de-la-cote-de-gaspe-confiante-que-de-laide-gouvernementale-sera-octroyee-a-murdochville/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "murdochville",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 06:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_O9w7UXVVBcUqjEolbuK0pJlJlpEOgXiE40a-5c7wbAhTIpzQgCOSyOUgUTY",
+    "source": "Journal de Québec",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Tout le monde est dans l’incertitude » : près de 400 propriétés menacées par un projet minier en Gaspésie",
+        "source": "Journal de Québec",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_O9w7UXVVBcUqjEolbuK0pJlJlpEOgXiE40a-5c7wbAhTIpzQgCOSyOUgUTY"
+      },
+      {
+        "title": "«Ç’a divisé même dans les familles» : le projet de mine à Murdochville ravive de mauvais souvenirs",
+        "source": "Le Journal de Montréal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWQPlWzrNP49PRPoxj8SvrM3zeB9Z7S-oF2JbohtBCmXQmaXTS68rgEF9lMXw"
+      },
+      {
+        "title": "La MRC de la Côte-de-Gaspé confiante que de l'aide gouvernementale sera octroyée à Murdochville",
+        "source": "Radio Gaspésie",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVwDUXxu7WW5tyRhgKOouxu9xtuIwYjjRXrZ1yuG6HksFaDxSiD-ma6DpQCPg"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "ee8d1862f99b19e3",
+  "created_at": "2026-12-19T20:26:48.650767+05:30"
+}

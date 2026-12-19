@@ -1,0 +1,69 @@
+{
+  "title": "Brighton and Chelsea Women's Super League Match Update",
+  "description": "Coverage of the Women's Super League clash between Brighton and Chelsea, featuring team news, lineups, and live score updates.",
+  "category": "Sports",
+  "image_query": "Brighton Women vs Chelsea Women football match",
+  "keywords": [
+    "Brighton vs Chelsea WSL",
+    "Women's Super League results",
+    "Brighton Women team news",
+    "Chelsea Women lineup",
+    "WSL live score"
+  ],
+  "paragraphs": [
+    "Brighton and Chelsea faced off in a Women's Super League (WSL) fixture on December 19, 2026. The match drew significant attention as both teams prepared their lineups for the competitive encounter.",
+    "According to reports from the BBC and Sky Sports, the match featured live score updates and team news as the sides competed in the WSL. Chelsea players, including Bjorn, expressed confidence heading into the match, while various outlets provided coverage on how to follow the action."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - WSL: Brighton level against Chelsea, Earps saves penalty for London City v Villa",
+      "url": "https://www.bbc.com/sport/football/live/cq39gjm9nv01t"
+    },
+    {
+      "title": "Sky Sports - Brighton Women vs Chelsea Women! WSL score updates, news, lineups and how to watch or stream",
+      "url": "https://www.skysports.com/football/live-blog/13625354/brighton-women-vs-chelsea-women-wsl-score-updates-news-lineups-and-how-to-watch-or-stream"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "brighton vs chelsea",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 05:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3-h7gEO5M3WLLNqf0dqq5Bo3cdNrD9CIAP0e_S7_bWGmKz7GOnW6z2R_PAXo",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "WSL: Brighton level against Chelsea, Earps saves penalty for London City v Villa",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3-h7gEO5M3WLLNqf0dqq5Bo3cdNrD9CIAP0e_S7_bWGmKz7GOnW6z2R_PAXo"
+      },
+      {
+        "title": "Brighton Women vs Chelsea Women! WSL score updates, news, lineups and how to watch or stream",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs7IPa1qSz5ZyCvnDsOyrn1TuWIiOFMVc2WzcNMHNsv0TfK58BDn4QFzRF2Jg"
+      },
+      {
+        "title": "Bjorn feeling 'confident and clear' ahead of tough Brighton clash | News | Official Site",
+        "source": "Chelsea Football Club",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW4Raz3HTahQMXVMq6SV-HwBbCx0N6bEeHmtKPx_ieVTLMyIiI7h5bqYSKuOo"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "cea213cc165fbdea",
+  "created_at": "2026-12-19T20:16:02.677488+05:30",
+  "image_retry_after": 1797714128,
+  "image_retry_version": 22
+}

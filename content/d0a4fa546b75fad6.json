@@ -1,0 +1,72 @@
+{
+  "title": "Comprendre la guerre hybride : entre stratégies militaires et enjeux technologiques",
+  "description": "Analyse des dynamiques de la guerre hybride, mêlant méthodes militaires conventionnelles, influences géopolitiques et risques liés aux nouvelles technologies.",
+  "category": "International",
+  "image_query": "hybrid warfare, cyber security, geopolitics, technology",
+  "keywords": [
+    "guerre hybride",
+    "stratégie militaire",
+    "cyberguerre",
+    "enjeux géopolitiques",
+    "risques technologiques"
+  ],
+  "paragraphs": [
+    "La notion de guerre hybride s'impose aujourd'hui comme un mélange complexe entre les stratégies militaires conventionnelles et de nouvelles méthodes d'influence. Selon RFI, ce concept se manifeste notamment à travers des luttes de pouvoir et d'influence qui redéfinissent les terrains de confrontation à l'échelle internationale.",
+    "Parallèlement, le paysage sécuritaire est marqué par des risques accrus liés aux technologies émergentes. Atlantico souligne que, outre les tensions géopolitiques, les menaces liées à l'intelligence artificielle représentent un défi majeur pour la stabilité européenne, s'ajoutant aux enjeux de défense traditionnels."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "RFI - Journal d'Haïti et des Amériques - Guerre hybride: l’Amérique latine, terrain de luttes de pouvoir et d’influence",
+      "url": "https://www.rfi.fr/fr/podcasts/journal-d-ha%C3%AFti-et-des-am%C3%A9riques/20261217-guerre-hybride-l-am%C3%A9rique-latine-terrain-de-luttes-de-pouvoir-et-d-influence"
+    },
+    {
+      "title": "Orange Actualités - Guerre hybride : un mélange entre stratégie militaire conventionnelle et nouvelles méthodes",
+      "url": "https://actu.orange.fr/videos/monde/guerre-hybride-un-melange-entre-strategie-militaire-conventionnelle-et-nouvelles-methodes-CNT000002uhzl9.html"
+    },
+    {
+      "title": "Atlantico - Guerre avec la Russie et catastrophe liée à l’IA : ces deux risques qui planent sur l’Europe (et sur les présidentielles 2027…)",
+      "url": "https://atlantico.fr/article/decryptage/guerre-avec-la-russie-et-catastrophe-liee-a-lia-ces-deux-risques-qui-planent-sur-leurope-et-sur-les-presidentielles-2027-Kremlin-Vladimir-Poutine-OTAN-defense-Frederic-Dulin-Xavier-Raufer"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberguerre",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 19 Dec 2026 05:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeINPnG8lp8tIvLew848mXQnYtkZrd-mVa1Bg2x0YKDgWZfWilg-8YaV_K0Lg",
+    "source": "RFI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Journal d'Haïti et des Amériques - Guerre hybride: l’Amérique latine, terrain de luttes de pouvoir et d’influence",
+        "source": "RFI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeINPnG8lp8tIvLew848mXQnYtkZrd-mVa1Bg2x0YKDgWZfWilg-8YaV_K0Lg"
+      },
+      {
+        "title": "Guerre hybride : un mélange entre stratégie militaire conventionnelle et nouvelles méthodes",
+        "source": "Orange Actualités",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLay1yIYp7ZjUfW9titxv2zD2qDosYbvCqupt2YSWp3kAAZ5mBVx3xdZ_z3ag"
+      },
+      {
+        "title": "Guerre avec la Russie et catastrophe liée à l’IA : ces deux risques qui planent sur l’Europe (et sur les présidentielles 2027…)",
+        "source": "Atlantico",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGOM2YzZy021hLR9Qknb3zAzsg5gi0ey4De6fzxnGKZOlg2UkFHQZpTTyTGgc"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "d0a4fa546b75fad6",
+  "created_at": "2026-12-19T20:10:47.983989+05:30"
+}

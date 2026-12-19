@@ -1,0 +1,66 @@
+{
+  "title": "Student Loan Forgiveness and PSLF Program Updates",
+  "description": "The U.S. Department of Education has confirmed potential losses in forgiveness credit following updates to the Public Service Loan Forgiveness (PSLF) program.",
+  "category": "Education",
+  "image_query": "U.S. Department of Education building, student loan documents, graduation cap",
+  "keywords": [
+    "student loan forgiveness",
+    "PSLF program updates",
+    "student debt relief",
+    "Department of Education loan rules"
+  ],
+  "paragraphs": [
+    "Borrowers participating in the Public Service Loan Forgiveness (PSLF) program are facing setbacks following recent adjustments to the initiative. According to reports from Business Insider and Forbes, the U.S. Department of Education has confirmed that some borrowers may lose previously earned forgiveness credit as a result of these updates.",
+    "The Department of Education is also reportedly planning to establish a committee to review and potentially revamp existing student loan regulations. While these broader policy changes are expected to be aimed at late 2027, borrowers are currently navigating the impact of recent administrative shifts on their repayment and forgiveness progress."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Business Insider - Student-loan borrowers in public service see forgiveness setbacks after adjustments to a key program",
+      "url": "https://www.businessinsider.com/student-loan-borrowers-late-payments-pslf-tracker-forgiveness-setbacks-trump-2026-12"
+    },
+    {
+      "title": "Forbes - Education Department Confirms Some Student Loan Forgiveness Credit May Be Lost After PSLF Updates",
+      "url": "https://www.forbes.com/sites/adamminsky/2026/12/16/education-department-confirms-some-student-loan-forgiveness-credit-may-be-lost-after-pslf-updates/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "student loan news",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sat, 19 Dec 2026 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMV1KXVSDdgfcr-knQIwL0FKk8Cgwm415LucHYikX-vCoqe5RUXqYa64iqH6s",
+    "source": "Business Insider",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Student-loan borrowers in public service see forgiveness setbacks after adjustments to a key program",
+        "source": "Business Insider",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMV1KXVSDdgfcr-knQIwL0FKk8Cgwm415LucHYikX-vCoqe5RUXqYa64iqH6s"
+      },
+      {
+        "title": "Education Department Confirms Some Student Loan Forgiveness Credit May Be Lost After PSLF Updates",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTP4vcShrKq323FQgaarJG7ohN9SCU7Aa1e_xilkKkuBF4mAMoYkouY_3lR_E"
+      },
+      {
+        "title": "People in the US: do you have student debt despite qualifying for loan forgiveness?",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZVPibV24qQd-39mShcqUxej1PsICkeNV-xFRvAA2A3KGi9gr-UtqhZueahv8"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "c9c869ffe572ef1a",
+  "created_at": "2026-12-19T20:08:36.901020+05:30"
+}
