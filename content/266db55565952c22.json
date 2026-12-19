@@ -1,0 +1,71 @@
+{
+  "title": "وفاة الدكتور علي رضا مرندي رئيس أكاديمية العلوم الطبية الإيرانية",
+  "description": "توفي الدكتور علي رضا مرندي، رئيس أكاديمية العلوم الطبية في إيران، وسط تباين في التقارير الإعلامية حول مسيرته المهنية وتأثير قراراته الصحية.",
+  "category": "أخبار دولية",
+  "image_query": "Alireza Marandi Iranian doctor",
+  "keywords": [
+    "وفاة علي رضا مرندي",
+    "أكاديمية العلوم الطبية الإيرانية",
+    "الدكتور علي رضا مرندي",
+    "إيران"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية بوفاة الدكتور علي رضا مرندي، رئيس أكاديمية العلوم الطبية في إيران، عن عمر ناهز 87 عاماً. وقد نعى المرشد الأعلى الإيراني الدكتور مرندي في بيان رسمي، مشيداً بمسيرته في القطاع الصحي.",
+    "في المقابل، أشارت مصادر إعلامية أخرى إلى أن وفاته أثارت جدلاً واسعاً، حيث ربطت تقارير بين دوره في النظام الصحي وبين قرارات سابقة تتعلق بحظر لقاحات كوفيد-19، مما أدى إلى تجدد الانتقادات حول تلك السياسات الصحية."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Tasnim - Leader Extends Condolences on Passing of Dr. Marandi",
+      "url": "https://www.tasnimnews.ir/en/news/2026/12/18/3775692/leader-extends-condolences-on-passing-of-dr-marandi"
+    },
+    {
+      "title": "Iran International - Death of Khamenei’s doctor revives anger over Iran’s COVID vaccine ban",
+      "url": "https://www.iranintl.com/en/202612188163"
+    },
+    {
+      "title": "PressTV - Dr. Alireza Marandi, architect of major advances in Iran's healthcare system, passes away",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/17/783429/head-of-iranian-academy-of-medical-sciences-alireza-marandi-dies-at-87"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mohammad marandi",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 22:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJspC1RFnmcjNCrCZm2_YSenNz1wIg_AoGgZ_gysXxNiG3zYlnf-CR-0y4Jmo",
+    "source": "Tasnim",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leader Extends Condolences on Passing of Dr. Marandi",
+        "source": "Tasnim",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJspC1RFnmcjNCrCZm2_YSenNz1wIg_AoGgZ_gysXxNiG3zYlnf-CR-0y4Jmo"
+      },
+      {
+        "title": "Death of Khamenei’s doctor revives anger over Iran’s COVID vaccine ban",
+        "source": "Iran International",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi50RPHd06VkB-7X1wDL4zORlf9WVut0sPWzGvu54Q6oYss2_slFb-j16OZfA"
+      },
+      {
+        "title": "Dr. Alireza Marandi, architect of major advances in Iran's healthcare system, passes away",
+        "source": "PressTV",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjAq-DVLTw66nPk82InvZh7vvsJCJ9cT-dX5b1udCelf7oQzZGN7JkYCxb-fI"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "266db55565952c22",
+  "created_at": "2026-12-19T14:11:46.067307+05:30"
+}

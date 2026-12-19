@@ -1,48 +1,63 @@
 {
-  "title": "تحديات اقتصادية متصاعدة تواجه إيران وسط توترات إقليمية",
-  "description": "تشير تقارير اقتصادية إلى انكماش في الاقتصاد الإيراني وتوقعات بأزمة مالية، بالتزامن مع تحركات دبلوماسية دولية بشأن أزمة مضيق هرمز.",
+  "title": "تصريحات ترامب حول إيران وتداعيات الضغوط الاقتصادية",
+  "description": "تتواصل التطورات المتعلقة بإيران في ظل تصريحات الرئيس الأمريكي دونالد ترامب بشأن استكمال الضغوط الاقتصادية، وسط تحذيرات من تأثير ذلك على أمن الملاحة في مضيق هرمز.",
   "category": "أخبار دولية",
-  "image_query": "Iran economy, Hormuz Strait, international diplomacy",
+  "image_query": "Donald Trump Iran flag, Strait of Hormuz oil tankers",
   "keywords": [
-    "اقتصاد إيران",
-    "أزمة مضيق هرمز",
-    "تضخم إيران",
-    "العلاقات الإيرانية الدولية",
-    "عقوبات أمريكية"
+    "إيران",
+    "دونالد ترامب",
+    "مضيق هرمز",
+    "عقوبات النفط",
+    "السياسة الأمريكية تجاه إيران"
   ],
   "paragraphs": [
-    "يواجه الاقتصاد الإيراني ضغوطاً متزايدة، حيث أفادت تقارير بانكماش الاقتصاد بنسبة 10.8 بالمئة خلال النصف الأول من العام الفارسي. كما حذرت مصادر اقتصادية من أزمة مالية محتملة بحلول عام 2027 نتيجة تراجع عائدات النفط وتفاقم معدلات التضخم.",
-    "على الصعيد الدبلوماسي، تجري مباحثات دولية مكثفة، حيث بحث وزير الخارجية البريطاني في برلين تطورات الحرب وأزمة مضيق هرمز. وفي سياق متصل، حذرت الولايات المتحدة دولاً إفريقية من عقوبات محتملة بسبب التقارب مع طهران، بينما تتواصل التحذيرات الدولية بشأن حرية الملاحة في مضيق هرمز."
+    "أكد الرئيس الأمريكي دونالد ترامب عزمه على مواصلة الضغوط الاقتصادية على إيران، مشيراً إلى رغبته في استكمال ما وصفه بـ\"المهمة\" في إيران، وذلك في سياق تشديد العقوبات النفطية التي تهدف إلى تقليص صادرات طهران. وقد تزامنت هذه التصريحات مع مطالبة ترامب للكونغرس بدعم إجراءات عسكرية لتعزيز السيطرة في منطقة مضيق هرمز.",
+    "من جانبها، دعت أطراف دولية وإقليمية، بما في ذلك دول عربية وأوروبية، إلى ضرورة تجنب التصعيد مع إيران والعمل على تعزيز أمن الملاحة البحرية. وتأتي هذه التحركات في وقت تشير فيه تقارير اقتصادية إلى أن التوترات الإيرانية قد تشكل تهديداً لتعافي صادرات النفط في منطقة الخليج."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
+    3,
+    7,
     8,
+    9,
     10,
-    11
+    12
   ],
   "sources": [
     {
-      "title": "العربية - اقتصاد إيران يواجه أزمة مالية متصاعدة.. نفاد عائدات النفط يهدد بتفاقم الانهيار في 2027",
-      "url": "https://www.alarabiya.net/aswaq/economy/2026/12/18/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%A7%D8%B2%D9%85%D8%A9-%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF%D8%A9-%D9%86%D9%81%D8%A7%D8%B0-%D8%B9%D8%A7%D8%A6%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A7%D9%84%D8%A7%D9%86%D9%87%D9%8A%D8%A7%D8%B1-%D9%81%D9%8A-2027"
+      "title": "سكاي نيوز عربية - ترامب: نريد استكمال ما بدأناه في إيران",
+      "url": "https://www.skynewsarabia.com/middle-east/1912296-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D8%B1%D9%8A%D8%AF-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A8%D8%AF%D8%A3%D9%86%D8%A7%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86"
     },
     {
-      "title": "Anadolu Ajansı - اقتصاد إيران ينكمش 10.8 بالمئة في النصف الأول من العام الفارسي",
-      "url": "https://aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D9%86%D9%83%D9%85%D8%B4-108-%D8%A8%D8%A7%D9%84%D9%85%D8%A6%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D8%B3%D9%8A/4162978"
+      "title": "صحيفة عاجل - ترمب: الحصار حوّل إيران إلى دولة فاشلة.. ولن يبقى لديها أي نفط خلال أسبوعين",
+      "url": "https://ajel.sa/international/oy4scfzvh"
     },
     {
-      "title": "قناة الغد - اقتصاد إيران يترنح.. تضخم قياسي وشبح انكماش حاد - قناة الغد",
-      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNVkt0Z016SWxNdVlXY25rNkxtTjJVYUx4d1c3c3VCQV90alQzVlRFeEk0YlJCNlJVRUxwdUt6dTFRTXlHNDBrYms3NEg4RXZyZzV3cC10Tkt3MjM1ODczVW5LdVBwSTlLOUFtdmEtSjdZVUI2RXMtNnNCVFdjRFNkNHJrdENjTzVDbnR0Y0tuUEZMd1R4OG80LVk5ZkRQWUdNTVNQVEU2S09aelVzZkFoRDVtQ0E2QVh5S2Z3cjl2QnZsUDR0cmpMMjVZVFp3bDY3d2g0eE41U0xNby1HaHJrRGUxM194YXdLVTkzNGZ4ckJ2cWpteDQ1VFRBdW1RenpLajF2c0wwNTBIQlJDR1M3QWhKVUVhVlNFYXZTeVJhR2RuZ19RR1VnUHJFYXdzVXQxdnhqanZTYVZOQm5wbFNHeWY4RUJsOGtpZ1UydldDNGRFa2FDY0Q4cWoySEI3dGxDbDlYeUpiTlBuUGpQRTIwc3BVZzJIeTN6c0ZtTnloanI1N25jNDBFMVdmUGpVVkZwS1JhQ05yZVlpbUJfdnkxTDJPbk5wM1pWenJYMUROc2JJTUg4S2EyTU0ycHBYZlFpTTRhUw?oc=5"
+      "title": "العربية - ترامب يكرر.. \"ننتصر في إيران ونسيطر على هرمز\"",
+      "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/18/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%83%D8%B1%D8%B1-%D9%86%D9%86%D8%AA%D8%B5%D8%B1-%D9%81%D9%8A-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%86%D8%B3%D9%8A%D8%B7%D8%B1-%D8%B9%D9%84%D9%89-%D9%87%D8%B1%D9%85%D8%B2"
     },
     {
-      "title": "الجزيرة نت - ميليباند يبحث في برلين الحرب على إيران وأزمة هرمز - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQVk1laURndW85bERRTFhlaHdtNlFRV2U3R0xYOFBLM0VwOGd6aUk0TXFoSHM3WlZCdFBpSWNLNklHbTItMEF0alpWai1nX0NNSmpTR0Y4a2libXRIWlU3R0piYXpkLURfd0xJSVR0djNzQkZ4cWJ3UWFoN1J6OThRRXNxM0NOcjIwTXNNNk11UEh4Wjc5ZHJncElnVW5IU2xpM1BTV1dPS3VVWTlRZlR3UHBxV0V6RlpaZGw3VGhlQWJpNmxtZ0FTNW5RcExIaUNIOXVNOVN4N254LVAwQW1fNFE1MllhenEteGJLSEdCcWZYQTRIa2ZzVmJFbm8zUnl6b2lvY0UtazVhSVNNX2dBWjdkVTNTVDBnSkV3TEpQYmp0ZnZUWnNzZk1xRnVTMDUyM05lMzNPQXEyMWNELTZkUnh1UnBYQlJUZk55Y0RCR0dvQQ?oc=5"
+      "title": "اندبندنت عربية - ترمب يطالب الكونغرس بأن يسمح للجيش بـ \"إنهاء المهمة\" في إيران - اندبندنت عربية",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxOanNsZUpuVG04dDhsQ0pYMnJYTW9HM3oxUHVyUVhjdzByTE9qTTBwT1QtejdrcWJzeVNYV3NNZGM5LTlJaDlmVlgxOXJOVHlVbHd3b3Nwb0hXaTRmSFQ3Mm9SRzJWVTJ3aGYtcUJLZ21aVldnSHE5Rkd5WFRSNkJ0RnhVMGo4b2NxbDFib2F1WW9VUkRWSkhVOEdERnVmS3BUQUJiYkVnQnlmZXA0aGZqcjFBOFpGRmxBT1VQQmZvbUxaWEFxRHRUQlNySEMtdFZFYVBXQnV1bTFjVS1Gc3dfYzZ3WnMwWmIySnBUb280SHBXdW1Hc0UyMnJ5M1JWcVlRUEpZdlVlbzJaSUFOUURZQ2Y3am1uQ2puWVpMMTFGblNFVzQ4ejZIbS1ZYk1MSEtrelBKTXNRc2JWZFdRTDVRWWVKVGpITnhpSHJBNzUyWl9jVHhid1A5MGJqb2Q3SmNlTlpYLVVHZHp5Vmh3UzYwbHIzMnNJTzRTY2RLeDA4cmtkdXBUVjZyWnRtLTlzclRPLTNZM1VWd0daRDlhVERMM1dHbHZGYnVEdkVJR0tWZzc1UVVkTHBNS1B0SXdxRGZnRkZVNWNEUDZVWXcxYzczOXpOZmFpemQybDQ0d0w0RFY5M0hNTnpkaXlnd1RKLWdRNE1fT0VQT2N4VFFUbkFTWUt3T3RaRk5vbVQ2LS00N1ZyQTgxWEw3UUFoR3N3dmRRcXY2WnFLTzg?oc=5"
     },
     {
-      "title": "الشرق - أميركا تحذر مالي والنيجر وبوركينا فاسو من عقوبات بسبب التقارب مع إيران - الشرق",
-      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPQ3JXMENheXNHVjFrVUxKTDl6WUZOR2ViUzZvNERTVURwUjc0eXdsSUhyYU1wWXNtekJTdnU3QzVJSGlodzBaMHR4OFdKYkNPcVpONVZmV0IwNGlqY0tZVG9OSzg5dnRBZGNpc3dqbEgyVTd0QmpBZjV1Uk9HMXIwOGo3bzdVSXprd1htVk9sQmQ0UUIwSng1LTY0aE81bDJ6SnYtdWJuVnVuODllbHpLWHRTaE5jWko5ckFFNEp5VXpfcUh0a2FiUmxodlFWYXFJU3AtWi1EVkJpY1QwU0o1YWVuTHRjb2FaSzZ0MUY1Uk5yNXpwWm9nNmd1Q2ZJYXJGWjFXOENjbnR5RXhMcTJkY1Z2X3VqYkdMVHpUX0dKalNORHlnQnZSVVYzNTVweXNXUmRSSUd0Z01jbVRZWm14cUdmTlE2RWxfWG5RUmVGMHJkUHR0NmdDSExuWUJyUHYzelk0ek1HSjBjVlFQLTlnNWhTd1A4TGxMSXMwa2h0ME9rQ3hsZlI0Qk9DMTZPZWFIblNCRHRSUi1yQ0owZ0hJODhrVEVWbUkxMkVVOGJSZVNlRm9iNkhYMnJKSVp1OGltbldZc2dzN3k5SlRHWUxia2FKa3l6Q3IxWWJwa0JkNG0xVUlQR2hFSw?oc=5"
+      "title": "الشرق - ترمب يطالب الكونجرس بإقرار مشروع قانون الدفاع لـ\"إنهاء المهمة\" في إيران - الشرق",
+      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPWVNrZ1g0UEhSM2pPd0JWS1ZFQklRTzJPMXZjdjB3REY1NExXcDNrY1dscTBLV0YtWVJuNjF5TGExS1gzNVhxNmlPMkNYTjZDMW9tYkNITjNGdnQyU1dYdFY5bWtjeGRWQzVtRFdIZmViMjJabGJla19PU3lFd05VQzNLTUxUSE05M2tVOXNrZHp3MU5jM1BaMTI3cW1kQUo3UjdhaTZsaUxCNnNtX3JacUF2QkR2cWhYN3RCQU9CTXlTTFhHS0QwVXQ0ejhiWmh1Vk1vRkRNcHhEMWxWbURjbXpCVEl6VmNjV29YNmR0bVNsell0VkpqWW4yNWYzYlR1SjkwdlhVaWx4T000M3NrLUlkV2xjeEgtLTdMaHQ3cmQ4aHJNdTYtQ0hRV05GS1pJNWo2RmIxUThaeThxcW9wOHhNNjdvQUZDc19mTTIwSHBuc1pPcFVxUG9PNEx4ZUp2SEFaUmt0Q2lIbk42MlI4MDNvaVA3U0Mwa0hwc20xVWRVM3hudTZBX1IybkoyVmJoeVlUN0pqVjBZRFZGWW1nT3FNazFoalZPWXBNVFg0TDFNMlcyZ1JjaHRxdnhHVHhmTGg3Sm03UEhWaWUzTHVoVWxKUkNzQ3R1WlVycndfVzhVVlZ6V1pxUi1B?oc=5"
+    },
+    {
+      "title": "الجزيرة نت - ما وراء هرمز.. هجمات إيران تهدد تعافي صادرات النفط - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOENRWHNpQWdKN3BLVEhJeUY2a2ZwdWozV0ZmaXpSWlVjaHk3bzk4Zi0wNE5vVDZjTmE2bWhldFduWXVjdDM3Si16eDZGeERBbDJ4OTJ5Z2hOZTMyalpvbVk1aWI4MHphdDdiRXMtaEdWZGl6ZjdRY3NSemJoZy05dTJhNzZaZExySG9jdEQwd0xqNWs5OW5hUnB1SjJZSWlIN0pIOGRlWWRZN09xR2o4ay0ybTBmdlBVYzZBM1hHZERMSU0tV3Q2cUdUMUJGUnJCakFtZGxYb3dQbjFuU2dyZk5BWjVaSEE5QndDd20wMEVnU1E3YjlzUDc2QkhZSGJRMFBocTBZbWRLU2hpMWFQWEk4SzBPOFdlN2JRdEJETGgxcFFvckMxVGJSUWFZdVMwdDI1Q241d0laRGFYOGRKSUI0QWI?oc=5"
+    },
+    {
+      "title": "مونت كارلو الدولية - وزراء خارجية أوروبيون وعرب يدعون إلى تجنب التصعيد مع إيران وتعزيز أمن الملاحة البحرية - مونت كارلو الدولية",
+      "url": "https://news.google.com/rss/articles/CBMi0AVBVV95cUxQLTBFQjZTSTBEWXIyanFvZWJuaXlHZ1BXdTdGSUcyRU9IVWJkQlFhRjUtS1FneDFCMk0tR1ZtUVRpWldZWU1UV3E3aU9TVThwX0VXQVZadFpac3k0bUthYzRfQ0o5M00xQmItRUtwV3IyYnhUMkVUcDZ4ekEzT3lRczdlU3NsSmdoSGVXMUdwWUlqajRzZGVoTEhDVmpBMmE4V0JKajJxbnpzaGZUWDhheWFEOTIzcW9VTGhBcFFLWDd0YWxjZHM1X0JoNFlPWkVQano3NVQ4SG5fUVFXdWJvZ0VWSF8tZW1SWC1yV3B0MFlvLTdmd0ROUWY3OE5EYVc3V1RYX2NKa3BqYXEyWDdfWlpGTUdBYzFYLVBlSmRIZ2p0XzJicXdHdGlmRURKTEltWXplT1Z2emNyRWlqd0VmS0wteUVnazVUY3J4VE9jU2hPR0tkbGhOd09iTU13NVVQeWU3eGhkRVZWQmJ1Rmh5dEpfQWZUTXRobDREWksxVHRzRXVOVDFpYkdKcEpNQXk2dWhfcEU4UTRlRHlwUF9zdW5pU1JCVWFZVmpKZExValpKUTRjU1ZDVDVxd1U1TDEwUVFwWFVjM3ZOSVMwWERLcE5mQkVJbTJpNFpoUjUtRWU2cjhoR21LXzFyb1FLRjdHb3hScjVwMGpWSkRPUkVKRnBOb2sxWDNBSmpkcXJLdi1DVXBUTTRGNWM5SEN2ZzJxU294eU0tWnM0eG92RjhldkNYYVhoQTRuX1d0MWI4bGJnSFpCWDlBNWgyZnRSREpVRjlxdFdydG1VeVl6bm9Uemg1VU5Nd0VjNWNXdjhhaVhJOGhLSWM0bWlveFc5dmUyNTRnT0FjSG1iOEktdGJtaXlYajBoNXlhSndXdE1OVjRQc2lKOG5LNUxkbTdHU1Q0RzBQOXNPNVJ6QmtoT25vdTkzZzE5RXhodGdVSk9zOUQ?oc=5"
+    },
+    {
+      "title": "Investing.com - حرب إيران تهدد تعافي الخليج مع تشديد واشنطن عقوبات النفط - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kLXJxaWV2SjBqZk1maDFmd2xCWm95Z0gtbmE3SUZVX1VJMlhKT18zWEpCVmZsY1VGeTR1NUtqaFQ4Zkp1Y2ZiaUpxeVcwQ3FPcGpMNm9QOXNnRTZ4SEVTMUExUEk4cWdGMkE?oc=5"
     }
   ],
   "published": false,
@@ -51,32 +66,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "إيران",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Thu, 17 Dec 2026 23:00:00 -0800",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 18 Dec 2026 22:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNumrOmLa6elgj9MlLuXdJa8Iie8NxVBRqDjTuH4-bgj3A5-P_cn_cvboVC5c",
-    "source": "العربية",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsOSt5gkrDJHjO5X_kMclB0ZUSUhv-zVRkUDoBcEK8TnD5Nehk8E1Jc_7QYbk",
+    "source": "سكاي نيوز عربية",
     "publish_allowed": false,
     "related": [
       {
-        "title": "اقتصاد إيران يواجه أزمة مالية متصاعدة.. نفاد عائدات النفط يهدد بتفاقم الانهيار في 2027",
-        "source": "العربية",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNumrOmLa6elgj9MlLuXdJa8Iie8NxVBRqDjTuH4-bgj3A5-P_cn_cvboVC5c"
+        "title": "ترامب: نريد استكمال ما بدأناه في إيران",
+        "source": "سكاي نيوز عربية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsOSt5gkrDJHjO5X_kMclB0ZUSUhv-zVRkUDoBcEK8TnD5Nehk8E1Jc_7QYbk"
       },
       {
-        "title": "اقتصاد إيران يخسر أكثر من عُشْر ناتجه... من أين تموّل طهران استمراره؟",
-        "source": "العربية",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5DkSBtmE_xJTz3742--m2Eid_ONcIzOdesH_mSBdwlHiGtDQrqYX_ACib4Xk"
+        "title": "ترمب: الحصار حوّل إيران إلى دولة فاشلة.. ولن يبقى لديها أي نفط خلال أسبوعين",
+        "source": "صحيفة عاجل",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJE9Ju7FWxRZfs1A1sMvO1_4JGD8oNMtz0nlZeMmWrU3KMuKnWgrynoHq4ycE"
       },
       {
-        "title": "اقتصاد إيران ينكمش 10.8 بالمئة في النصف الأول من العام الفارسي",
-        "source": "Anadolu Ajansı",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuutZ7wCsSSj2d68jNsj3MrK8RrVHacdTwHFLMC3hMl6ylUkOoJ0qN3ydB4eA"
+        "title": "ترامب يكرر.. \"ننتصر في إيران ونسيطر على هرمز\"",
+        "source": "العربية",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj80-fwaRqEmDvoN51_pPw0yjCC8pfNOs2M-_bHxxVXuty3y511jcke5FppQw"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "slug": "2644cd5f6fa967fd",
-  "created_at": "2026-12-18T14:25:44.533019+05:30"
+  "created_at": "2026-12-19T14:07:51.761842+05:30"
 }

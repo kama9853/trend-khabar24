@@ -1,0 +1,73 @@
+{
+  "title": "Ind vs SL: Entscheidung im 3. ODI steht bevor",
+  "description": "Vor dem entscheidenden 3. ODI zwischen Indien und Sri Lanka stehen die indische Bowling-Taktik und die Wetterbedingungen in Ahmedabad im Fokus.",
+  "category": "Sport",
+  "image_query": "India vs Sri Lanka cricket match, Ahmedabad cricket stadium, ODI cricket",
+  "keywords": [
+    "Ind vs SL",
+    "Indien gegen Sri Lanka ODI",
+    "Cricket Ahmedabad",
+    "Indien Cricket Bowling"
+  ],
+  "paragraphs": [
+    "Im Vorfeld des dritten ODI zwischen Indien und Sri Lanka richtet sich die Aufmerksamkeit auf die indische Mannschaft, die laut Berichten des Ahmedabad Mirror versucht, Schwachstellen in ihrem Bowling-Angriff zu beheben. Die Serie befindet sich in einer entscheidenden Phase, in der beide Teams um den Gesamtsieg kämpfen.",
+    "Zusätzlich zur sportlichen Vorbereitung spielt das Wetter in Ahmedabad eine Rolle. Laut Sporting News gibt es Prognosen zu möglichen Regenfällen und den durchschnittlichen Temperaturen, die den Spielverlauf beeinflussen könnten. Cricinfo begleitet das Spielgeschehen im Live-Blog, während die Fans gespannt auf den Ausgang der Serie blicken."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - Ind vs SL 3rd ODI LIVE - Which way will the series go?",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog"
+    },
+    {
+      "title": "Ahmedabad Mirror - India look to plug gaps in their bowling attack",
+      "url": "https://www.ahmedabadmirror.com/india-look-to-plug-gaps-in-their-bowling-attack/81928251.html"
+    },
+    {
+      "title": "Sporting News - Ahmedabad weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 3rd ODI",
+      "url": "https://www.sportingnews.com/in/cricket/news/ahmedabad-weather-forecast-india-sri-lanka-chances-rain-temperatures-3rd-odi/966ac69eac508ee2dd299d1f"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ind vs sl",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ind vs SL 3rd ODI LIVE - Which way will the series go?",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA"
+      },
+      {
+        "title": "India look to plug gaps in their bowling attack",
+        "source": "Ahmedabad Mirror",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR00A4v5GVdDSgsQzosI9xoCIoepmVGXiDfiV2XPXl7h90MDqCStPK8ia9FzJk"
+      },
+      {
+        "title": "Ahmedabad weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 3rd ODI",
+        "source": "Sporting News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA4YsLa8Asr_9dJh_lHRzSOT_jlrz-g0fgGA4XAsXqcDQ6DoDe64IwfEPhors"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "780fea149ed940e4",
+  "created_at": "2026-12-19T14:09:00.190664+05:30",
+  "image_retry_after": 1797691993,
+  "image_retry_version": 22
+}

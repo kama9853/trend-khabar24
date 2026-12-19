@@ -1,0 +1,68 @@
+{
+  "title": "Bayer-Aktie im Fokus: Analysten optimistisch für das kommende Jahr",
+  "description": "Die Bayer AG rückt durch positive Analysteneinschätzungen und Kurszielanpassungen in den Fokus. Marktbeobachter diskutieren das Potenzial für 2027.",
+  "category": "Wirtschaft",
+  "image_query": "Bayer AG corporate headquarters building, stock market trading floor",
+  "keywords": [
+    "Bayer Aktie",
+    "Bayer Kursziel",
+    "Bayer Analyse",
+    "Bayer Aktie Prognose"
+  ],
+  "paragraphs": [
+    "Die Aktie der Bayer AG steht derzeit im Zentrum des Marktinteresses. Die Deutsche Bank hat ihre Kaufempfehlung für das Papier bestätigt und das Kursziel von 65 Euro auf 66 Euro angehoben. Diese Einschätzung stützt sich auf eine positive Analyse des Unternehmens, die in Finanzkreisen für Aufmerksamkeit gesorgt hat.",
+    "Neben der Kurszielanpassung wird in verschiedenen Medienberichten über das Potenzial des Unternehmens für das Jahr 2027 spekuliert. Während einige Marktbeobachter auf eine mögliche Erholung und Chancen für Anleger hinweisen, wurden zudem regulatorische Pflichtmitteilungen gemäß WpHG veröffentlicht. Die Jahresprognose des Konzerns wird dabei von Marktteilnehmern weiterhin aufmerksam verfolgt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Finanzen.net - Buy für Bayer-Aktie: Analyse von Deutsche Bank AG sorgt für Aufsehen",
+      "url": "https://www.finanzen.net/nachricht/aktien/deutsche-bank-ag-bescheinigt-buy-fuer-bayer-aktie-16124328"
+    },
+    {
+      "title": "MarketScreener Deutschland - Bayer: Deutsche Bank bestätigt die Empfehlung Buy und erhöht das Kursziel von 65 EUR auf 66 EUR.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/bayer-deutsche-bank-bestaetigt-die-empfehlung-buy-und-erhoeht-das-kursziel-von-65-eur-auf-66-eur-ce7850ddd08ff021"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bayer ag",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZ5UUksuC5lSitW6Ol4PHIKiwpa-zPmf_spqh22saZMVH7S385XrlA-YKk8g",
+    "source": "Finanzen.net",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Buy für Bayer-Aktie: Analyse von Deutsche Bank AG sorgt für Aufsehen",
+        "source": "Finanzen.net",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZ5UUksuC5lSitW6Ol4PHIKiwpa-zPmf_spqh22saZMVH7S385XrlA-YKk8g"
+      },
+      {
+        "title": "Bayer Aktie: Aus dem Sorgenkind wurde der Börsenstar! Zündet die Aktie jetzt die nächste Stufe Richtung 70 Euro?",
+        "source": "FinanzNachrichten.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT20IZ-LiwkHEJKoPoFzVMfRJ2na222vFyRBkBDYepKEI9zFIUA8ZoZoJ55ksY"
+      },
+      {
+        "title": "Bayer: Deutsche Bank bestätigt die Empfehlung Buy und erhöht das Kursziel von 65 EUR auf 66 EUR.",
+        "source": "MarketScreener Deutschland",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLAIE18YIrMO_HwV28nBPQ-kB_qbocz-TxOxNg011quj0Zws14RUvqhOEprk8"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "d0f624677143bb3e",
+  "created_at": "2026-12-19T14:14:08.525901+05:30",
+  "image_retry_after": 1797691944,
+  "image_retry_version": 22
+}

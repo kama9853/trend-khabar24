@@ -1,0 +1,73 @@
+{
+  "title": "クリスティアーノ・ロナウドの通算1000得点達成を巡る議論と現状",
+  "description": "クリスティアーノ・ロナウド選手の通算1000得点達成が注目される中、記録の定義やカウント方法を巡る議論が報じられています。",
+  "category": "スポーツ",
+  "image_query": "Cristiano Ronaldo, football match, goal celebration",
+  "keywords": [
+    "クリスティアーノ・ロナウド",
+    "通算1000得点",
+    "サッカー記録",
+    "C・ロナウド"
+  ],
+  "paragraphs": [
+    "サッカー界のスター、クリスティアーノ・ロナウド選手の通算1000得点達成が近づいているとして注目を集めています。一部報道では、ロナウド選手が通算1000得点に迫っているとの見方がある一方で、その記録の定義については議論も生じています。",
+    "東スポWEBによると、ロナウド選手の通算1000得点という数字を巡っては、ギネス記録が認定するペレ氏の1279得点と比較するなど、記録の算出方法について議論に発展していると報じられています。また、Goal.comなどのメディアでも、達成までの残り得点数や記録の捉え方について様々な見解が示されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - Ｃ・ロナウド通算１０００得点で〝紛糾〟 ギネス記録はペレ氏の１２７９得点「議論に発展」（東スポWEB）",
+      "url": "https://news.yahoo.co.jp/articles/c6a4f8f0670fe1e8e2658ccbadbcd1e7003629bd"
+    },
+    {
+      "title": "au Webポータル - 「41歳のジャンプ力じゃねぇ」「全盛期を彷彿」Ｃ・ロナウドが高打点ヘッド弾を含む２発！ 四桁の大台まであと“９”にファン興奮「伝説を目に焼き付けるしかない」",
+      "url": "https://article.auone.jp/86c457a9-c7d3-4cd5-9355-180dd6b62363"
+    },
+    {
+      "title": "Goal.com - 思わぬ近道か、C・ロナウドは通算1000ゴールまで残り4点に迫ったのか",
+      "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%80%9D%E3%82%8F%E3%81%AC%E8%BF%91%E9%81%93%E3%81%8B-c-%E3%83%AD%E3%83%8A%E3%82%A6%E3%83%88%E3%82%99%E3%81%AF%E9%80%9A%E7%AE%971000%E3%82%B3%E3%82%99%E3%83%BC%E3%83%AB%E3%81%BE%E3%81%A6%E3%82%99%E6%AE%8B%E3%82%8A4%E7%82%B9%E3%81%AB%E8%BF%AB%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B/blt7fc9b3e8cd948cdc"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "クリスティアーノ・ロナウド",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQfiJxljF69HT9dpFs1Y9Lt8e2ZedZ6U7Q0tKjyrGIrCuWSVCzdygYaX3gVI4",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ｃ・ロナウド通算１０００得点で〝紛糾〟 ギネス記録はペレ氏の１２７９得点「議論に発展」（東スポWEB）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQfiJxljF69HT9dpFs1Y9Lt8e2ZedZ6U7Q0tKjyrGIrCuWSVCzdygYaX3gVI4"
+      },
+      {
+        "title": "「41歳のジャンプ力じゃねぇ」「全盛期を彷彿」Ｃ・ロナウドが高打点ヘッド弾を含む２発！ 四桁の大台まであと“９”にファン興奮「伝説を目に焼き付けるしかない」",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoog34bjZ9fZLENVwogoKtU07QZfF6yVplWsulIARC-XvFctLBxJC737JsVaI"
+      },
+      {
+        "title": "思わぬ近道か、C・ロナウドは通算1000ゴールまで残り4点に迫ったのか",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGbiq7mE-hhnP-n-FCjcoCUlOq_23iPnYle4yKLgnde2ke7hsycvbgYfcbJHI"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "9b3b0aecb86ea154",
+  "created_at": "2026-12-19T14:14:53.330852+05:30",
+  "image_retry_after": 1797691942,
+  "image_retry_version": 22
+}

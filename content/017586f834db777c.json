@@ -1,0 +1,78 @@
+{
+  "title": "Witz des Tages: Humorvolle Unterhaltung in deutschen Medien",
+  "description": "Verschiedene deutsche Medienportale präsentieren regelmäßig einen Witz des Tages, um ihre Leser mit humorvollen Inhalten zu unterhalten.",
+  "category": "Unterhaltung",
+  "image_query": "comedy, humor, laughing people, newspaper reading",
+  "keywords": [
+    "Witz des Tages",
+    "humorvolle Sprüche",
+    "tägliche Witze",
+    "Unterhaltung online"
+  ],
+  "paragraphs": [
+    "Verschiedene deutsche Medienhäuser wie der Berliner Kurier, TAG24 und der Express bieten ihren Lesern regelmäßig einen sogenannten „Witz des Tages“ an. Diese Rubriken dienen dazu, den Alltag der Nutzer mit kurzen humorvollen Inhalten aufzulockern.",
+    "Die Themen der Witze variieren dabei stark und reichen von alltäglichen Situationen, wie einem Anruf bei der Feuerwehr, bis hin zu humorvollen Wortspielen oder gesellschaftlichen Beobachtungen, wie sie beispielsweise auch auf Plattformen wie Twitterperlen aufgegriffen werden."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Berliner Kurier - Witz des Tages am Freitag: Ruft eine Oma bei der Feuerwehr an",
+      "url": "https://www.berliner-kurier.de/article/witz-des-tages-am-freitag-ruft-eine-oma-bei-der-feuerwehr-an-10674349"
+    },
+    {
+      "title": "TAG24 - Witz des Tages vom 12.12.2026 - Täglich lachen mit TAG24",
+      "url": "https://www.tag24.de/thema/witz-des-tages/witz-des-tages-vom-12-12-2026-taeglich-lachen-mit-tag24-3496966"
+    },
+    {
+      "title": "Express - Lach mal wieder!: Witz des Tages: Wer ist der gefährlichste Mann der Welt?",
+      "url": "https://www.express.de/witz-des-tages/witz-des-tages-am-19-12-2026-wer-ist-der-gefaehrlichste-mann-der-welt-1431361"
+    },
+    {
+      "title": "Twitterperlen - Witz des Tages: Dolce & Banana - Twitterperlen",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wcE5HU1MxVDB5cDB0UnlPdjFsT1YzWkx5Nm5yckxkU0pMLTNRZDZHcDBVRUcwMEFHT1dFaUpUbW5NbHFKYlFWeXZCMlJoUlNISl9sWW5idlZPWUpicUlrZllXWUs3NnBI?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "witz des tages",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRZVh2t_KTeucZhrDaXC0NGOWOOIitfjixtRQ63jItmr-xSLgf28I8EziA_2M",
+    "source": "Berliner Kurier",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Witz des Tages am Freitag: Ruft eine Oma bei der Feuerwehr an",
+        "source": "Berliner Kurier",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRZVh2t_KTeucZhrDaXC0NGOWOOIitfjixtRQ63jItmr-xSLgf28I8EziA_2M"
+      },
+      {
+        "title": "Witz des Tages vom 12.12.2026 - Täglich lachen mit TAG24",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxN_iUouCjGg3oW9bnTYUqqxMqY7VtPmnHLdoQZJlKlJwWxCpckXHBCgghcNU"
+      },
+      {
+        "title": "Lach mal wieder!: Witz des Tages: Wer ist der gefährlichste Mann der Welt?",
+        "source": "Express",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWizlpc2_uNFoRlKfUmT3pTY5ZBp9mF8rSxjPVysNNgVcE3bnQDXwb-iVnR0A"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "017586f834db777c",
+  "created_at": "2026-12-19T14:11:13.816361+05:30",
+  "image_retry_after": 1797691981,
+  "image_retry_version": 22
+}

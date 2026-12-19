@@ -1,0 +1,73 @@
+{
+  "title": "Andy Burnham Announces Major Crackdown on Anti-Social Behaviour",
+  "description": "Greater Manchester Mayor Andy Burnham has unveiled new measures to tackle anti-social behaviour, including increased police presence and community reparation schemes.",
+  "category": "Politics",
+  "image_query": "Andy Burnham, UK police, community safety, urban security",
+  "keywords": [
+    "Andy Burnham anti-social behaviour",
+    "anti-social behaviour crackdown",
+    "community reparation schemes",
+    "UK police powers"
+  ],
+  "paragraphs": [
+    "Greater Manchester Mayor Andy Burnham has announced a significant new strategy to address anti-social behaviour across the region. The plan includes the deployment of additional police resources and the introduction of new powers designed to curb disruptive conduct in local communities.",
+    "As part of the initiative, the crackdown will involve community-based measures, such as requiring offenders to perform tasks like cleaning graffiti and filling potholes. These proposals follow a series of localized enforcement actions across the UK, where authorities have increasingly utilized closure orders to manage properties associated with persistent anti-social behaviour."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Sky News - Andy Burnham announces extra police and new powers to clamp down on anti-social behaviour",
+      "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529"
+    },
+    {
+      "title": "The Independent - Burnham outlines plans for major anti-social behaviour crackdown",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-anti-social-behaviour-crackdown-b3105560.html"
+    },
+    {
+      "title": "LBC - Criminals to clean up graffiti and fill potholes as Burnham unveils anti-social behaviour crackdown - LBC",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelpLNWg4QWo1X05CbWcyaFMtaG1fa1paUW5veWJ1bXRWWG5GM1FfTzlkSFFWYVA1WW1ZR3R6X2x0VTlrNDgzNU1LU3I4eE42LW00REdMWDhDRHJSSWx0cWxKUGpLdmNzbDZpSDRIQmZyRWlncGZ2WFRNcGxjZHRqU2JkWUZwSndjOFhHeHpUdHhucUx5NGNPUnpQYzRKSEE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "anti-social behaviour",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTImJdozZPcOLE-ya5ZzneJ9-pl5swZtrP8VOrY1YtVXews79xvATUkCTbN4lQ",
+    "source": "Sky News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Andy Burnham announces extra police and new powers to clamp down on anti-social behaviour",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTImJdozZPcOLE-ya5ZzneJ9-pl5swZtrP8VOrY1YtVXews79xvATUkCTbN4lQ"
+      },
+      {
+        "title": "Burnham outlines plans for major anti-social behaviour crackdown",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKK6bocWCkfZzLDuznlF5OGgHJWilra6ZIjaCwKV3tKmXaXM3aRITkPxhH5-w"
+      },
+      {
+        "title": "Facial recognition cameras to be rolled out on trains and buses",
+        "source": "The Telegraph",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6Foz28Yq4uVcLHyTNmdu71Qe_8OfQMplL07E_Iqo70fWL6VncvKLaNOut504"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "705c705178665fb7",
+  "created_at": "2026-12-19T14:20:09.119907+05:30",
+  "image_retry_after": 1797691913,
+  "image_retry_version": 22
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Actualités médicales : entre départs en retraite et enjeux judiciaires",
+  "description": "Un point sur l'actualité des médecins en France, marqué par des départs en retraite, de nouvelles installations et des procédures judiciaires en cours.",
+  "category": "Santé",
+  "image_query": "French doctor in medical office, stethoscope, medical professional",
+  "keywords": [
+    "médecin généraliste",
+    "installation médecin",
+    "actualité santé France",
+    "Ordre des médecins"
+  ],
+  "paragraphs": [
+    "Le paysage médical français connaît des évolutions contrastées. Tandis que certains praticiens, comme Pascal, tirent leur révérence après 37 ans de carrière, de jeunes médecins choisissent de s'implanter dans des communes pour assurer la continuité des soins, à l'image de Julien Navarre à Saint-Etienne-de-Tinée.",
+    "Parallèlement, l'actualité est marquée par des procédures judiciaires concernant plusieurs praticiens. Selon Sud Ouest et Actu.fr, des médecins ont été condamnés pour des agressions sexuelles sur des patients, tandis que d'autres affaires sont en cours d'instruction. Dans ce contexte, le Conseil national de l’Ordre des médecins rappelle l'importance du contrôle de l'honorabilité des professionnels de santé."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - « Je me suis éclaté en exerçant l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune, va s’arrêter",
+      "url": "https://sante.ouest-france.fr/medecins/je-me-suis-eclate-en-exercant-lun-des-plus-beaux-metiers-du-monde-pascal-medecin-pendant-37-ans-dans-cette-commune-va-sarreter-6f92819e-f7d4-11f1-b219-3f5f3696a494"
+    },
+    {
+      "title": "maville.com - « Je me suis éclaté en exerçant l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune, va s’arrêter",
+      "url": "https://laval.maville.com/actu/actudet_-je-me-suis-eclate-en-exercant-l-un-des-plus-beaux-metiers-du-monde-pascal-medecin-pendant-37-ans-dans-cette-commune-va-s-arreter_fil-7620018_actu.Htm"
+    },
+    {
+      "title": "Radio France - Julien Navarre, un jeune médecin de 31 ans s'installe à Saint-Etienne-de-Tinée - Radio France",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLTJJYU4yMXJOejBBWEl0SFRLVmNoaVZvMW4xRUNyRnVHVnAxSzhoR0xpNGw4OEk3Q08yMjY4QUNjN09wQWZVU3NWcTBRb3R6NHJOZDV2THRVVlNRRk42d21tSDQ4a1Jya0sxSmNyNFM4WURDWUtpbHhjZ3cyYXRWMkltRGMycE5aN3lhcFZBWnl0RUFuTUstYVhZeGd6MExQWm9YczhTajFURW0yZThveHFjNWFNbGM4bGZ1bDdVYVdCTDlKTjJONWtlZFBLV2NZcTlXS3gxYw?oc=5"
+    },
+    {
+      "title": "Sud Ouest - Médecin accusé de viols sur des patientes à Libourne : le praticien condamné à dix-huit ans de réclusion criminelle - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamlWUGVSVnEzSnh0NlRCR1JBTnZvM01Gb0RaU1RiOUttc3JQYmJyNkFIdTUzRmk0eWJPX0dleFFMcVBmV0xxbUhKZjVhUVlmdDBuazVSU3Z5SkpqWVBlRnp3czBGczZrdlZ3NE1KLVcyaXR5b0lSXzUxdlI3S0dTZmFYbVYxVWRWc2pocTEtYmdFT2V0Vm56SV9YSURiV1l3MUdZMHZIV1ctNm05ZzRGNGE0cmsxblZPWU9BM0UzLUlldm9MbDNOVXExMWhTMVZvM2dxUkU0Q0t3dHo5WVlCTjhSajRqTW5DOWotWDlOMmN5U3VGWS1XNjJuOA?oc=5"
+    },
+    {
+      "title": "Conseil national de l’Ordre des médecins - Contrôle de l'honorabilité des médecins - Conseil national de l’Ordre des médecins",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXNHQ1dqUU85VjBIVlZQRnk0TTR3LURObmwwQTkwYWRsR3dFN2o3OGlUUzAxbDlIMlY3YnNkbC1kR3BHbjZzNUFBc0Vja0U4YW1zY09TLU1qZ2xwdlljU2g0Sk9PNkY2b2F6YzgwczhRVXhISDJUVktUb0g4YUdQSVhZbGdwbzktNjlrcE1UVjJhMktTZTFPSDg1aUFDZ092VFM5SXNn?oc=5"
+    },
+    {
+      "title": "Actu.fr - Il masturbait des jeunes patients : ce médecin de Loire-Atlantique condamné, mais pas incarcéré - Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNjBEc2pPUTJ2UG5Ic2hWMldTMGg4SUplWFVtZG9GckVaLUxFTVVzb3hoYVlZRHQ4ajQ2d2xiSnpPYTlHNmMxRGhjdWNpLXdBc015SXdFWW03WEluUWxnXzNUSmY5OF9ENEhUSkFQcDVVd1BuZ190U0NXZFZWcHdZZ0RRWFozQXh5a1FYVzNTX09RSFgzVjVzaGpTQWRHdXBncFA2emk5d1p2SEtEakF3QmxUcDZxNGJJY2tnSVlGemt3YjBiMUxWbEU4VTlEWm53QWljeGl3Qm1NbVNoa3FKOTB5bmNQOTM2YUswVjkyUzVrRk1xd2ozRUZPTTY?oc=5"
+    },
+    {
+      "title": "ici.fr - \"J'ai dérapé\" : un médecin d'Aigrefeuille-sur-Maine jugé sur deux jours pour des agressions sexuelles sur ses patients - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNak03NGRybE8tRXNLWXF5TUNpS1lMaC1aTWdEVk9aUzFzOUVUMEdtLXNTTmEtdkhUVEE3OFFtN2M2OHpIdzBmM1FiWUYwZ1h2U3J6SkUtdEpiX0ZibHBhbFJkWXlCV0hQVzRkUkxfYnZEUElDaUpNS0hXNlBrSVJtczlCY1B6cmNOcWVHVUwxcmRrTUwyZk1GR0NwZ0RZdmt5VndsX2h2T1NBUzkybktTeFA0U21henhZcWJvdDh4allJTERCLVFyWElBa09oRTM0SVplM3ctb05sYmQzQXdMVlhHeTJsNUlGbHJjdmRFclZVVXJpYTRvdzA4aUNUb3BuR0FBdHpiMlFMbjR5RHlLcFZEMEcxOExYMURjdzI0R0N0aFJobENRcg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "médecin",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxmeLPN-TuH5XHmNc7yxCXHjDXJOiU4JuLmXVZFyxIVGfGbX-vWQcNiwOw5YE",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Je me suis éclaté en exerçant l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune, va s’arrêter",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxmeLPN-TuH5XHmNc7yxCXHjDXJOiU4JuLmXVZFyxIVGfGbX-vWQcNiwOw5YE"
+      },
+      {
+        "title": "« Je me suis éclaté en exerçant l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune, va s’arrêter",
+        "source": "maville.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYD57uT0c2pJnZnSJPQQYcA7Nv7blJKaFhn99WJBOsj8ITvIdi-i4ef-XarPw"
+      },
+      {
+        "title": "« Je me suis éclaté en exerçant l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune, va s’arrêter",
+        "source": "maville.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYD57uT0c2pJnZnSJPQQYcA7Nv7blJKaFhn99WJBOsj8ITvIdi-i4ef-XarPw"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "64b19eb82818ca60",
+  "created_at": "2026-12-19T14:05:39.060116+05:30"
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Neuer TV-Sender SAT.2 über Astra empfangbar",
+  "description": "Der neue Fernsehsender SAT.2 ist über Satellit Astra gestartet. Erfahren Sie, wie Sie den Sender an Ihrem TV-Gerät einrichten und empfangen können.",
+  "category": "Technologie",
+  "image_query": "satellite dish, television screen, Astra satellite, TV signal reception",
+  "keywords": [
+    "neue tv sender satellit",
+    "SAT.2 empfangen",
+    "Astra Sendersuchlauf",
+    "SAT.2 Frequenzen",
+    "TV Sender einrichten"
+  ],
+  "paragraphs": [
+    "Der neue Fernsehsender SAT.2 hat seinen Sendebetrieb über den Satelliten Astra aufgenommen. Wie verschiedene Medien berichten, können Zuschauer den Sender über einen Sendersuchlauf an ihrem TV-Gerät empfangen.",
+    "Die Portale CHIP, digital fernsehen und Teltarif bieten detaillierte Anleitungen zur Einrichtung und Informationen zu den Empfangsparametern sowie dem Programmangebot des neuen Senders an."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CHIP - SAT.2 am Fernseher einrichten: So empfangen Sie den neuen Sender",
+      "url": "https://www.chip.de/news/tv-streaming-sound/sat-2-am-fernseher-einrichten-so-empfangen-sie-den-neuen-sender_fc3b06c8-51a7-41d2-baa2-1829a9e7b4b1.html"
+    },
+    {
+      "title": "digital fernsehen - Sat.2 auf Astra gestartet: Frequenzen, Empfang und Programm im Überblick",
+      "url": "https://www.digitalfernsehen.de/top-news/sat-2-auf-astra-gestartet-frequenzen-empfang-und-programm-im-ueberblick-1193336/"
+    },
+    {
+      "title": "Teltarif - SAT.2 neu auf Astra: So empfangen Sie den TV-Sender",
+      "url": "https://www.teltarif.de/sat2-astra-satellit-empfang-fernsehen/news/108670.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "neue tv sender satellit",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 00:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNLw_xJXuzMnRNxlJgbnOwlIlt_Z89Cl2ak9WM9zUhoq-r1FLTFigsn7_h6II",
+    "source": "CHIP",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SAT.2 am Fernseher einrichten: So empfangen Sie den neuen Sender",
+        "source": "CHIP",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNLw_xJXuzMnRNxlJgbnOwlIlt_Z89Cl2ak9WM9zUhoq-r1FLTFigsn7_h6II"
+      },
+      {
+        "title": "Sat.2 auf Astra gestartet: Frequenzen, Empfang und Programm im Überblick",
+        "source": "digital fernsehen",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNvQcRmcYhnmEi_JskYvrfXX26_s990vu_vwt-Ph7Snvg2ytZHlSbxoV9gTwA"
+      },
+      {
+        "title": "SAT.2 neu auf Astra: So empfangen Sie den TV-Sender",
+        "source": "Teltarif",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY8bvXxbA5W0WE_kX3NqmChTN-lu3fxhZDFGkRqcoZcgo0ElywQLgnoREwBSI"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "18b1a1f991de09b6",
+  "created_at": "2026-12-19T14:05:30.314142+05:30",
+  "image_retry_after": 1797692008,
+  "image_retry_version": 22
+}
