@@ -1,0 +1,71 @@
+{
+  "title": "L'ONU prolonge la mission de maintien de la paix en RDC",
+  "description": "Le Conseil de sécurité des Nations Unies a officiellement renouvelé pour une année supplémentaire le mandat de la mission de maintien de la paix en République démocratique du Congo.",
+  "category": "International",
+  "image_query": "United Nations peacekeeping mission DR Congo MONUSCO",
+  "keywords": [
+    "ONU RDC",
+    "MONUSCO mandat",
+    "maintien de la paix Congo",
+    "Conseil de sécurité ONU"
+  ],
+  "paragraphs": [
+    "Le Conseil de sécurité des Nations Unies a annoncé le renouvellement du mandat de la mission de maintien de la paix en République démocratique du Congo (MONUSCO) pour une durée d'un an.",
+    "Cette décision, rapportée par plusieurs sources dont l'Associated Press et la mission américaine auprès de l'ONU, vise à poursuivre les efforts de stabilisation dans la région."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "10TV - UN extends peacekeeping mission in Congo for a year",
+      "url": "https://www.10tv.com/article/syndication/associatedpress/un-extends-peacekeeping-mission-in-congo-for-a-year/616-7362b2d4-9630-4b34-9c2c-81d0ad016011"
+    },
+    {
+      "title": "United States Mission to the United Nations (.gov) - Remarks at UNSC MONUSCO Adoption",
+      "url": "https://usun.usmission.gov/remarks-at-unsc-monusco-adoption/"
+    },
+    {
+      "title": "US Muslims - UN Security Council renews mandate of peacekeeping mission in DR Congo for another year",
+      "url": "https://www.usmuslims.com/un-security-council-renews-mandate-of-peacekeeping-mission-in-dr-congo-for-another-388233h.htm"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 18 Dec 2026 17:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeM8OCYIHfDTB99TwxFw9dl4t8szCC2qdSEdCaMUsbRkrHKFR5GcMGubEKkd4",
+    "source": "10TV",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UN extends peacekeeping mission in Congo for a year",
+        "source": "10TV",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeM8OCYIHfDTB99TwxFw9dl4t8szCC2qdSEdCaMUsbRkrHKFR5GcMGubEKkd4"
+      },
+      {
+        "title": "Remarks at UNSC MONUSCO Adoption",
+        "source": "United States Mission to the United Nations (.gov)",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGW1CNgpt8C7vLgMporiLg70C1MhG6jm875e9UKaqhcxdyGsudOaw2bLxAzJ0"
+      },
+      {
+        "title": "UN Security Council renews mandate of peacekeeping mission in DR Congo for another year",
+        "source": "US Muslims",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdtqVN_Yub6NRy-4rEFRojW6FjpZAoEK0CVra7ei9Ssu4O-jEhlTmFpgXEgjA"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "58925d41c15dfbce",
+  "created_at": "2026-12-19T08:19:54.330702+05:30"
+}
