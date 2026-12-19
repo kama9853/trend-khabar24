@@ -1,0 +1,73 @@
+{
+  "title": "Cristiane deixa o Flamengo e encaminha acerto com o Cruzeiro",
+  "description": "A atacante Cristiane encerra sua passagem pelo Flamengo após três temporadas e está a caminho do Cruzeiro para reforçar o elenco feminino.",
+  "category": "Esportes",
+  "image_query": "Cristiane football player Flamengo Cruzeiro",
+  "keywords": [
+    "Cristiane Cruzeiro",
+    "Cristiane Flamengo",
+    "futebol feminino Cruzeiro",
+    "transferências futebol feminino"
+  ],
+  "paragraphs": [
+    "A atacante Cristiane está de saída do Flamengo após três temporadas no clube. A jogadora, que se despediu da equipe carioca, tem seu futuro encaminhado para o Cruzeiro, conforme noticiado por diversos veículos de imprensa.",
+    "O Flamengo confirmou a despedida da atleta, destacando sua importância durante o período em que vestiu a camisa rubro-negra. A transferência para o clube mineiro é dada como certa por fontes como ge, UOL e Terra."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ge - Flamengo se despede de Cristiane, que está a caminho do Cruzeiro: \"Simbologia perfeita da palavra legado\"",
+      "url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/18/flamengo-se-despede-de-cristiane-que-esta-a-caminho-do-cruzeiro-simbologia-perfeita-da-palavra-legado.ghtml"
+    },
+    {
+      "title": "UOL - Cristiane deixa o Flamengo após três temporadas e pode reforçar o Cruzeiro",
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/cristiane-deixa-o-flamengo-e-esta-perto-de-reforcar-o-cruzeiro.ghtm"
+    },
+    {
+      "title": "Terra - Atacante deixa o Flamengo e assina com o Cruzeiro",
+      "url": "https://www.terra.com.br/esportes/flamengo/atacante-deixa-o-flamengo-e-assina-com-o-cruzeiro,bfdc382761532fc691ba950773f5f994xlrmudhb.html"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cruzeiro",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 18 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbAM7F9hKxeS6IzqbfOd1WhBTC_1xNa7x9rXsLZZj8Q-WD9JwwuwhjHq6gBLQ",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Flamengo se despede de Cristiane, que está a caminho do Cruzeiro: \"Simbologia perfeita da palavra legado\"",
+        "source": "ge",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbAM7F9hKxeS6IzqbfOd1WhBTC_1xNa7x9rXsLZZj8Q-WD9JwwuwhjHq6gBLQ"
+      },
+      {
+        "title": "Cristiane deixa o Flamengo após três temporadas e pode reforçar o Cruzeiro",
+        "source": "UOL",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkRA1cCqe3MLaTTXftyxq1Xnm_IJBke3XOdkJ2n8tfEFQhC_EFdl-nN4T_q5A"
+      },
+      {
+        "title": "Atacante deixa o Flamengo e assina com o Cruzeiro",
+        "source": "Terra",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6Ox9ThOYlgYNgfBiTtA-nFX_UMVgDJW-p1jZx4NJ7445jkrWwmIPb_S45po4"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "31aad8fe2306058c",
+  "created_at": "2026-12-19T05:11:11.514314+05:30",
+  "image_retry_after": 1797660313,
+  "image_retry_version": 22
+}

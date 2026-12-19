@@ -1,0 +1,63 @@
+{
+  "title": "Carlos del Amor liderará el resumen del año en el Telediario de RTVE",
+  "description": "El periodista Carlos del Amor se pondrá al frente del especial de fin de año de RTVE, mientras reflexiona sobre su trayectoria profesional en la cadena.",
+  "category": "Televisión",
+  "image_query": "Carlos del Amor RTVE journalist",
+  "keywords": [
+    "Carlos del Amor",
+    "RTVE",
+    "Telediario resumen del año",
+    "programación Nochevieja RTVE"
+  ],
+  "paragraphs": [
+    "RTVE ha confirmado que el periodista Carlos del Amor será el encargado de conducir el resumen del año del 'Telediario' durante la próxima Nochevieja. Este especial forma parte de la programación navideña de la cadena pública.",
+    "En declaraciones recogidas por El Mundo, el comunicador ha reflexionado sobre su dilatada carrera en la corporación y su futuro profesional, señalando que actualmente no espera nada en particular de la televisión."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - Carlos del Amor, una vida en RTVE y una confesión sobre su futuro en televisión: \"Yo ya no espero nada\"",
+      "url": "https://www.elmundo.es/television/2026/12/16/6b2268aefc6c8316118b45a6.html"
+    },
+    {
+      "title": "El Televisero - RTVE desvela a los rostros que protagonizarán el resumen del año del 'Telediario', a cargo de Carlos del Amor, en Nochevieja",
+      "url": "https://eltelevisero.huffingtonpost.es/2026/12/rtve-desvela-a-los-aclamados-rostros-que-protagonizaran-el-resumen-del-ano-del-telediario-a-cargo-de-carlos-del-amor-en-nochevieja/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "carlos del amor",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWuDdhnd1nqr-pLb94t6qd1-mvWiuVREFCew8pkZjJ9SGVHXlDV-p6Xk4u_mU",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Carlos del Amor, una vida en RTVE y una confesión sobre su futuro en televisión: \"Yo ya no espero nada\"",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWuDdhnd1nqr-pLb94t6qd1-mvWiuVREFCew8pkZjJ9SGVHXlDV-p6Xk4u_mU"
+      },
+      {
+        "title": "RTVE desvela a los rostros que protagonizarán el resumen del año del 'Telediario', a cargo de Carlos del Amor, en Nochevieja",
+        "source": "El Televisero",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWm16b4d8MRCWlVvts-xHg6jmoHmiE5yk9_T2yCiAQqW0D72-Z-YfTHx3G4U4"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "62363496d9c51b90",
+  "created_at": "2026-12-19T05:19:30.657111+05:30",
+  "image_retry_after": 1797660058,
+  "image_retry_version": 22
+}

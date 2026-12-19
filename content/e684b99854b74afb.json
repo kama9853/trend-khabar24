@@ -1,0 +1,68 @@
+{
+  "title": "সেরি আ: লেচ্চের মাঠে ইন্টার মিলানের বড় জয়",
+  "description": "ইতালিয়ান সেরি আ লিগে লেচ্চের বিপক্ষে বড় জয় পেয়েছে ইন্টার মিলান। লা গাজেত্তা দেল্লো স্পোর্ত এবং আনসার প্রতিবেদন অনুযায়ী, এই ম্যাচে ইন্টারের হয়ে দুর্দান্ত পারফর্ম করেছেন বারেলা।",
+  "category": "Sports",
+  "image_query": "Inter Milan football match, Nicolo Barella, Serie A action",
+  "keywords": [
+    "সেরি আ",
+    "ইন্টার মিলান",
+    "লেচ্চে বনাম ইন্টার",
+    "ইতালিয়ান ফুটবল"
+  ],
+  "paragraphs": [
+    "ইতালিয়ান সেরি আ লিগের সাম্প্রতিক ম্যাচে লেচ্চের বিপক্ষে বড় জয় তুলে নিয়েছে ইন্টার মিলান। আনসার প্রতিবেদন অনুযায়ী, লাজিওর পয়েন্ট টেবিলের অবস্থানের বিপরীতে ইন্টার এই জয়ের মাধ্যমে নিজেদের শক্ত অবস্থান বজায় রেখেছে।",
+    "লা গাজেত্তা দেল্লো স্পোর্তের তথ্যমতে, এই ম্যাচে ইন্টারের খেলোয়াড় বারেলা জোড়া গোল করে দলের জয়ে গুরুত্বপূর্ণ ভূমিকা রেখেছেন। অন্যদিকে, লেচ্চের রক্ষণভাগের পারফরম্যান্স নিয়ে সমালোচনা হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Gazzetta dello Sport - Lecce-Inter, le pagelle: Barella doppietta da urlo, 8. Gaspar da film horror, 4",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/18-12-2026/lecce-inter-le-pagelle-i-voti-gazzetta.shtml"
+    },
+    {
+      "title": "ANSA - L'Inter risponde alla Lazio e strapazza il Lecce a domicilio",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/linter-risponde-alla-lazio-e-strapazza-il-lecce-a-domicilio_aaf9eb80-5076-4d3c-a534-0c82bfd92d36.html"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "serie a",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAo2EdMM2PJG9Ve-eKSfMjT1s4WNn4fV0Sjf0uHjixbxSlgzvjUg2Uwu3Ox2o",
+    "source": "La Gazzetta dello Sport",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Lecce-Inter, le pagelle: Barella doppietta da urlo, 8. Gaspar da film horror, 4",
+        "source": "La Gazzetta dello Sport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAo2EdMM2PJG9Ve-eKSfMjT1s4WNn4fV0Sjf0uHjixbxSlgzvjUg2Uwu3Ox2o"
+      },
+      {
+        "title": "Chivu: \"Si vede l'amore dei giocatori per questa squadra\"",
+        "source": "Inter.it",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAWHP8fSZcvFeI-ciGyuJZhf_lIeS5vGd15BER2kRidbXnXm76zf2hMUaPCl0"
+      },
+      {
+        "title": "L'Inter risponde alla Lazio e strapazza il Lecce a domicilio",
+        "source": "ANSA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQyJQuH54cXGE6WclZDxzclv8lhkWrUmidm1eTIfYRYl6YSAr7z1Zmzu3N5WA"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "e684b99854b74afb",
+  "created_at": "2026-12-19T05:20:05.577680+05:30",
+  "image_retry_after": 1797659965,
+  "image_retry_version": 22
+}

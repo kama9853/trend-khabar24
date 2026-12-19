@@ -1,0 +1,74 @@
+{
+  "title": "NBA：ゴールデンステート・ウォリアーズ対トロント・ラプターズ戦の展望と注目選手",
+  "description": "NBAのゴールデンステート・ウォリアーズとトロント・ラプターズの対戦に向け、両チームの怪我人情報や試合予想が報じられています。",
+  "category": "スポーツ",
+  "image_query": "Golden State Warriors vs Toronto Raptors NBA game",
+  "keywords": [
+    "ウォリアーズ",
+    "ラプターズ",
+    "NBA 試合予想",
+    "NBA 怪我人情報",
+    "バスケットボール"
+  ],
+  "paragraphs": [
+    "NBAのゴールデンステート・ウォリアーズとトロント・ラプターズの対戦を控え、両チームの怪我人情報が注目を集めています。Sports Illustratedによると、ステフィン・カリーやドレイモンド・グリーン、カワイ・レナードらを含む主要選手のコンディションが報告されており、試合展開に影響を与える可能性があります。",
+    "Sportsgamblerなどのメディアでは、両チームの対戦に向けた勝敗予想やオッズが公開されています。また、Yahoo Sportsはカワイ・レナードに関するニュース以降のラプターズの動向に注目しており、今後の試合展開が注目されます。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Sports - Golden State Blues: The Raptors play their first game since the Kawhi Leonard news",
+      "url": "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html"
+    },
+    {
+      "title": "Sportsgambler - Golden State Warriors vs Toronto Raptors Prediction, Picks & Odds | NBA Friday",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/"
+    },
+    {
+      "title": "Sports Illustrated - Steph Curry, Dray, Kawhi, Barnes Lead Loaded Warriors-Raptors Injury Report",
+      "url": "https://www.si.com/nba/warriors/onsi/steph-curry-dray-kawhi-barnes-lead-loaded-warriors-raptors-injury-report-01ma31v7g6je"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ラプターズ 対 ウォリアーズ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 18 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaI0RUyEgTO2rJ55rEavejzNFsLY0Gxt1UXOtgiHDmEDPwWvzuD5gbe61PteA",
+    "source": "Yahoo Sports",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Golden State Blues: The Raptors play their first game since the Kawhi Leonard news",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaI0RUyEgTO2rJ55rEavejzNFsLY0Gxt1UXOtgiHDmEDPwWvzuD5gbe61PteA"
+      },
+      {
+        "title": "Golden State Warriors vs Toronto Raptors Prediction, Picks & Odds | NBA Friday",
+        "source": "Sportsgambler",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXuRi3Ib-MEBlLwnqmu1vQ5v94tIKRi2_LWMdpxzdS3k9HsfxB7cguYvfAvwg"
+      },
+      {
+        "title": "Steph Curry, Dray, Kawhi, Barnes Lead Loaded Warriors-Raptors Injury Report",
+        "source": "Sports Illustrated",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbJiBUEDtdAGIR5TeCC8XM5JyUdjWhPl2WJsV2-jNHkgrqHgxKKz9gE2v1EJM"
+      }
+    ]
+  },
+  "date": "2026-12-19",
+  "slug": "376678334584c542",
+  "created_at": "2026-12-19T05:16:39.351945+05:30",
+  "image_retry_after": 1797660190,
+  "image_retry_version": 22
+}
