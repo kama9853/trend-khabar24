@@ -1,0 +1,66 @@
+{
+  "title": "Flughafen Paris-Charles-de-Gaulle: Änderungen und digitale Entwicklungen",
+  "description": "Der Flughafen Paris-Charles-de-Gaulle (CDG) steht vor strukturellen Veränderungen bei den Terminals und ist zudem Thema in der Flugsimulation.",
+  "category": "Reise & Technologie",
+  "image_query": "Paris Charles de Gaulle airport terminal, CDG airport signage",
+  "keywords": [
+    "Flughafen Paris-Charles-de-Gaulle",
+    "Roissy-CDG Terminals",
+    "CDG Flughafen Nachrichten",
+    "Microsoft Flight Simulator CDG"
+  ],
+  "paragraphs": [
+    "Der Flughafen Paris-Charles-de-Gaulle (CDG), auch bekannt als Roissy, steht laut Berichten von Paris Secret vor einer bedeutenden Umgestaltung seiner Terminal-Bezeichnungen, die seit Jahrzehnten unverändert geblieben sind.",
+    "Parallel dazu findet der Flughafen auch in der digitalen Welt Beachtung: Das Entwicklerstudio iniBuilds hat eine Umsetzung des Flughafens für den Microsoft Flight Simulator 2024 angekündigt, wie Univers-Simu.com berichtet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Paris Secret - Après des décennies sans changement, Roissy-CDG s’apprête à tourner une page importante de son histoire !",
+      "url": "https://parissecret.com/roissy-cdg-changement-noms-terminaux/"
+    },
+    {
+      "title": "Univers-Simu.com - Microsoft Flight Simulator 2024 : Roissy CDG par iniBuilds",
+      "url": "https://www.univers-simu.com/news/msfs-2024-roissy-cdg-inibuilds-236580/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cdg",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 19 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSyVbDSS8N-jo39AlgSAipJNC9025zqQ_X9DtW19IXhvm_dJEcGz7mQFRcenc",
+    "source": "Paris Secret",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Après des décennies sans changement, Roissy-CDG s’apprête à tourner une page importante de son histoire !",
+        "source": "Paris Secret",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSyVbDSS8N-jo39AlgSAipJNC9025zqQ_X9DtW19IXhvm_dJEcGz7mQFRcenc"
+      },
+      {
+        "title": "Microsoft Flight Simulator 2024 : Roissy CDG par iniBuilds",
+        "source": "Univers-Simu.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT62zmDNSgEzve28uGska3hryOe4Y4CYpKrOIlcXoU7ShOgdvB7Vy5pdMTGMx4"
+      },
+      {
+        "title": "BTEE SA confirme une cyberattaque chez son prestataire informatique, des aéroports concernés",
+        "source": "FrenchBreaches",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsKG4vv4z-gtkN3U0f6w42WOAPAH_aEw6HR8cfaMj3HjgnHpVkmBRlR8EcUso"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "f1bd858d9b2eff78",
+  "created_at": "2026-12-20T03:27:48.476513+05:30"
+}

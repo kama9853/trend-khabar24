@@ -1,0 +1,66 @@
+{
+  "title": "Joan García é substituído após choque durante partida",
+  "description": "O goleiro Joan García precisou ser substituído após sofrer um forte impacto no rosto durante confronto recente em La Liga.",
+  "category": "Esportes",
+  "image_query": "Joan Garcia goalkeeper match action",
+  "keywords": [
+    "Joan García",
+    "Joan García lesão",
+    "goleiro Joan García",
+    "La Liga"
+  ],
+  "paragraphs": [
+    "O goleiro Joan García foi substituído durante uma partida recente contra o Real Sociedad, válida pelo Campeonato Espanhol, após sofrer um forte golpe no rosto.",
+    "Segundo relatos do portal SPORT, o jogador precisou deixar o campo devido ao impacto sofrido durante o confronto, conforme repercutido também pelo 365Scores."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "SPORT - Susto en el Camp Nou: Joan Garcia, sustituido tras un fuerte golpe en la cara",
+      "url": "https://www.sport.es/es/noticias/barca/susto-camp-nou-joan-garcia-137677946"
+    },
+    {
+      "title": "365Scores - Qué pasó con Joan García vs Real Sociedad en La Liga",
+      "url": "https://www.365scores.com/es/news/que-paso-joan-garcia-vs-sociedad-hoy/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "joan garcía",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 19 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTRy2vAZwWFvfGpbI_4Ct22OewN2mwZMLCbpOCe6TukUOSC0cmntoqRLAt0rQ",
+    "source": "SPORT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Susto en el Camp Nou: Joan Garcia, sustituido tras un fuerte golpe en la cara",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTRy2vAZwWFvfGpbI_4Ct22OewN2mwZMLCbpOCe6TukUOSC0cmntoqRLAt0rQ"
+      },
+      {
+        "title": "Qué pasó con Joan García vs Real Sociedad en La Liga",
+        "source": "365Scores",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEuQVTHAkH9fom_UGlWg_BGPz3gPGHte8b2kiyme-6muxdpEyR-zEhBfEKt-A"
+      },
+      {
+        "title": "Lío con Livakovic en el Barça: en Croacia dicen que se plantearía irse",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_lQHNUAOtL08XY-u5GIxxP5cCF18OPzU1xwlCnYfVLBVTD8zfBrwUKTv9kz4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "f03a3218d2962416",
+  "created_at": "2026-12-20T03:31:44.789284+05:30"
+}

@@ -1,0 +1,77 @@
+{
+  "title": "北海道・三陸沖で後発地震注意情報が発表、気象庁が警戒を呼びかけ",
+  "description": "北海道での最大震度5強の地震を受け、気象庁は「北海道・三陸沖後発地震注意情報」を発表しました。巨大地震の可能性を考慮し、避難準備を呼びかけています。",
+  "category": "社会",
+  "image_query": "Japan Meteorological Agency, earthquake warning, disaster prevention",
+  "keywords": [
+    "気象庁",
+    "後発地震注意情報",
+    "北海道地震",
+    "地震情報",
+    "防災"
+  ],
+  "paragraphs": [
+    "北海道で最大震度5強を観測する地震が発生したことを受け、気象庁は「北海道・三陸沖後発地震注意情報」を発表しました。地震調査委員会は、今回の地震がプレート内部で発生したと評価しており、巨大地震につながる可能性を考慮して注意を呼びかけています。",
+    "気象庁および関係機関は、万が一の事態に備えて直ちに避難できる準備を整えるよう国民に求めています。なお、過去に同情報が発表された際、実際に後発地震が発生しなかった事例も報告されています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94390"
+    },
+    {
+      "title": "Yahoo!ニュース - 北海道 震度5強で臨時会合 地震調査委“プレート内部で発生”（FNNプライムオンライン（フジテレビ系））",
+      "url": "https://news.yahoo.co.jp/articles/03422768ec50d9c49cc6426fd937c7ef21cd6988"
+    },
+    {
+      "title": "ウェザーニュース - 北海道・三陸沖後発地震注意情報発表（気象庁）",
+      "url": "https://weathernews.jp/news/202612/190021/"
+    },
+    {
+      "title": "TBS NEWS DIG - 北海道での最大震度5強の地震うけ 気象庁･防災庁が注意を呼びかけ 地震調査委員会は巨大地震につながる可能性など評価【後発地震注意情報 発表中】 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KMFd3X0JXLXl2Sy1NaUJpVzhLU2pqWkdXbG9OWkpwZ3JzWUJKYmpQT0ZWb1NRMjZudUMzdUZJakY3MUt1QmNiQk9PMFZkVzcxZWlIcDlRRQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "気象庁",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Sat, 19 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjO5zA8qudYcMcKV3vHMpSp7mVSXUWXksbKM90hPoKvmw07ScPYJbB7bQuQaI",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjO5zA8qudYcMcKV3vHMpSp7mVSXUWXksbKM90hPoKvmw07ScPYJbB7bQuQaI"
+      },
+      {
+        "title": "北海道 震度5強で臨時会合 地震調査委“プレート内部で発生”（FNNプライムオンライン（フジテレビ系））",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLmkAW4OXfLLbapuaLk7y32F-d-ecfABjBXtYm-5-1wTqD20TXfwkAV2VtQf4"
+      },
+      {
+        "title": "北海道・三陸沖後発地震注意情報発表（気象庁）",
+        "source": "ウェザーニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAm7rvyUcBat0s0CC0kh3gsJx9AO66GDEbGllz23xmuRzYy9AjIF_910AwT3Y"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "9fa0caf234e69ff7",
+  "created_at": "2026-12-20T03:20:13.114373+05:30"
+}
