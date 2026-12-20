@@ -1,0 +1,71 @@
+{
+  "title": "SpaceX Starship Launch and Recovery Operations Update",
+  "description": "SpaceX prepares for upcoming Starship flight operations, including a scheduled launch and plans for rocket recovery maneuvers.",
+  "category": "Science & Technology",
+  "image_query": "SpaceX Starship rocket launch pad",
+  "keywords": [
+    "SpaceX Starship launch",
+    "Starship Flight 16",
+    "SpaceX rocket recovery",
+    "Starship Florida launch"
+  ],
+  "paragraphs": [
+    "SpaceX is preparing for the launch of its Starship megarocket, with Flight 16 scheduled for December 20, according to reports from Space.com. The mission is expected to be available for public viewing via live stream.",
+    "In addition to upcoming flight schedules, Yahoo Finance reports that SpaceX is planning a double rocket catch maneuver. Meanwhile, Ars Technica has outlined the roadmap for the first Starship flight to originate from Florida's Space Coast."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Space - SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+    },
+    {
+      "title": "Ars Technica - Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+    },
+    {
+      "title": "Yahoo Finance - SpaceX goes for first-ever Starship double rocket catch this weekend",
+      "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "starship",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 20 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw",
+    "source": "Space",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+        "source": "Space",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRc_bDI6O8qPlKY4V3WKmSutwSOQUEQkCZC1SXzsZr6g7UUpwDYgX7ISwv9Dzw"
+      },
+      {
+        "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+        "source": "Ars Technica",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE"
+      },
+      {
+        "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjJa4at7UmKDGDoX4UQY9Kj7MDhYK8CbM0-9HylM1oEn-cpcE1ukYhCY3C2qY"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "9b00e82591f49afe",
+  "created_at": "2026-12-20T16:31:36.849420+05:30"
+}

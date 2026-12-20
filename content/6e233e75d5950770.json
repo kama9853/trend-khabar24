@@ -1,38 +1,32 @@
 {
-  "title": "Raphaël Arnault sous pression : les réactions politiques",
-  "description": "Le député Raphaël Arnault fait l'objet d'appels à la démission suite à des révélations sur ses messages après l'agression de Quentin Deranque.",
+  "title": "Thibault de Montbrial : prises de position sur la fiscalité et la sécurité",
+  "description": "L'avocat Thibault de Montbrial s'exprime sur la taxation des indemnités de licenciement et alerte sur les risques de violences politiques en France.",
   "category": "Politique",
-  "image_query": "Raphaël Arnault French National Assembly",
+  "image_query": "Thibault de Montbrial, French lawyer, CNews studio",
   "keywords": [
-    "Raphaël Arnault",
-    "Affaire Quentin Deranque",
-    "LFI Raphaël Arnault",
-    "démission Raphaël Arnault"
+    "Thibault de Montbrial",
+    "taxation indemnités licenciement",
+    "sécurité France",
+    "actualité politique Thibault de Montbrial"
   ],
   "paragraphs": [
-    "Le député Raphaël Arnault est au cœur d'une polémique croissante suite à des révélations du Figaro concernant des messages envoyés après le lynchage de Quentin Deranque. Ces éléments ont déclenché des appels à la démission à l'encontre de l'élu.",
-    "Selon Le HuffPost et Orange Actualités, si les critiques se multiplient contre le député, le groupe La France Insoumise (LFI) a choisi de faire bloc autour de lui, alors que le débat sur la portée de ces appels à la démission se poursuit dans la sphère politique.",
-    "Il est à noter que le nom de Thibault de Montbrial n'apparaît dans aucune des sources fournies, rendant toute information le concernant non vérifiée dans ce contexte."
+    "L'avocat Thibault de Montbrial a vivement critiqué la mesure budgétaire visant à taxer les indemnités de licenciement, qualifiant cette disposition de « mesure dégueulasse » et « honteuse », selon des propos rapportés par Europe 1.",
+    "Par ailleurs, lors d'une intervention médiatique sur CNews le 20 décembre 2026, Thibault de Montbrial a exprimé ses inquiétudes concernant le climat politique, alertant sur la possibilité d'assassinats politiques en France dans les mois à venir."
   ],
-  "verified": true,
+  "verified": false,
   "requires_review": true,
   "source_ids": [
-    1,
     2,
-    3
+    5
   ],
   "sources": [
     {
-      "title": "Le HuffPost - Ce que disent (et ne disent pas) les appels à la démission visant Raphaël Arnault",
-      "url": "https://www.huffingtonpost.fr/politique/article/les-appels-a-la-demission-visant-raphael-arnault-se-multiplient-voici-ce-qu-ils-disent-et-ne-disent-pas_370889.html"
+      "title": "Europe 1 - Indemnités de licenciement taxées : Thibault de Montbrial dénonce une « mesure dégueulasse » et « honteuse »",
+      "url": "https://www.europe1.fr/politique/indemnites-de-licenciement-taxees-thibault-de-montbrial-denonce-une-mesure-degueulasse-et-honteuse-1262069"
     },
     {
-      "title": "Le Figaro - «C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque",
-      "url": "https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204"
-    },
-    {
-      "title": "Orange Actualités - Affaire Deranque : la pression monte sur Raphaël Arnault, LFI fait bloc",
-      "url": "https://actu.orange.fr/france/affaire-deranque-la-pression-monte-sur-raphael-arnault-lfi-fait-bloc-CNT000002ueZXk.html"
+      "title": "CNews - Présidentielle 2027 : «Je crains des assassinats politiques en France dans les mois qui viennent», alerte Thibault de Montbrial - CNews",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObjRZaVd3TFl4LWs2X1lMNnBCQ0RMVWJ5WFFXVEIwNlVsS3JnOFBld0VSLTZLc2Z2dnFKSzZleHFWSXJ3Wm9mbDBzNUdESWlCN2lwS2lfWGJmN2Vta1doelVJYUEyWEplNWNNZHotdDdSanhDeFNrLXJQNS1uNXdGOFVneFpOb0kyMW16WUkwbzRoZXBJQ1REaTNseXFPemQxaEZCUlpyeFpxVkhmQV9rX1BHWmdjYUNV?oc=5"
     }
   ],
   "published": false,
@@ -43,30 +37,30 @@
   "topic": "thibault de montbrial",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Mon, 7 Dec 2026 23:30:00 -0800",
+  "trend_date": "Sun, 20 Dec 2026 02:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS42G1yUjCbIgu11pzykbuacLwmy94Yjw2ZKPjkJ5RZtZmP7psFyLHHVJUCC-g",
-    "source": "Le HuffPost",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0UuyqUh3IMLaLS5ARALcEJaQycIIHRco7i6mIxdofe0Lx0SBDKY0yCq7CY6Q",
+    "source": "Capital.fr",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Ce que disent (et ne disent pas) les appels à la démission visant Raphaël Arnault",
+        "title": "Indemnités de rupture taxées «de manière rétroactive» : Agnès Pannier-Runacher saisit le Conseil constitutionnel",
+        "source": "Capital.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0UuyqUh3IMLaLS5ARALcEJaQycIIHRco7i6mIxdofe0Lx0SBDKY0yCq7CY6Q"
+      },
+      {
+        "title": "Indemnités de licenciement taxées : Thibault de Montbrial dénonce une « mesure dégueulasse » et « honteuse »",
+        "source": "Europe 1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpF0-mAlXNnmO4ndDLqEETfyN026O71KdSymHBAVlBgz9Q62FcoFnFj_E-TLs"
+      },
+      {
+        "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de s’y arrêter",
         "source": "Le HuffPost",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS42G1yUjCbIgu11pzykbuacLwmy94Yjw2ZKPjkJ5RZtZmP7psFyLHHVJUCC-g"
-      },
-      {
-        "title": "«C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque",
-        "source": "Le Figaro",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2vhqA7IbiVKGchcmQbKdrFgeRPHoP6KcDSLHfygAWiMSnAlO5GnP1o25wNGo"
-      },
-      {
-        "title": "Affaire Deranque : la pression monte sur Raphaël Arnault, LFI fait bloc",
-        "source": "Orange Actualités",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtJ8I6HZETZ9T-cXQNw9KAxtoZTGF-svmqjfHlVIlRebI4n03To-DdozH-JeQ"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF5MioaKEUXY68KcXUJLfAqQyqrqeuKZgYd5gtPgYi0C4lm2uO4YqY0Kd_020"
       }
     ]
   },
-  "date": "2026-12-08",
+  "date": "2026-12-20",
   "slug": "6e233e75d5950770",
-  "created_at": "2026-12-08T13:35:09.429619+05:30"
+  "created_at": "2026-12-20T17:07:52.032305+05:30"
 }

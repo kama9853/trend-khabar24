@@ -1,0 +1,81 @@
+{
+  "title": "Schwerer Unfall nahe Offenbacher Kreuz: Zwei Kinder schwer verletzt",
+  "description": "Bei einem schweren Verkehrsunfall auf der A661 in der Nähe des Offenbacher Kreuzes wurden zwei Kinder schwer verletzt. Mehrere Fahrzeuge waren an der Kollision beteiligt.",
+  "category": "Nachrichten",
+  "image_query": "A661 highway accident emergency services",
+  "keywords": [
+    "Offenbacher Kreuz Unfall",
+    "A661 Unfall heute",
+    "Verkehrsunfall Offenbach",
+    "A661 Vollsperrung"
+  ],
+  "paragraphs": [
+    "Auf der Autobahn A661 hat sich in der Nähe des Offenbacher Kreuzes ein schwerer Verkehrsunfall ereignet. Wie unter anderem die Tagesschau und die Süddeutsche Zeitung berichten, wurden bei der Kollision zwei Kinder schwer verletzt.",
+    "Nach Angaben der Frankfurter Rundschau und von op-online.de waren an dem Unfall drei Fahrzeuge beteiligt. Eine Person wurde dabei eingeklemmt, was zu einer Vollsperrung der Strecke führte. Die genauen Hintergründe des Vorfalls werden derzeit untersucht."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Hessen: Zwei Kinder bei Unfall auf A661 bei Offenbach schwer verletzt",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-mehrere-verletzte-bei-schwerem-unfall-auf-a661-bei-offenbach-behinderungen-im-feierabendverkehr-100.html"
+    },
+    {
+      "title": "SZ.de - Kurz vor Offenbacher Kreuz - Zwei Kinder bei Autounfall schwer verletzt - Panorama - SZ.de",
+      "url": "https://www.sueddeutsche.de/panorama/kurz-vor-offenbacher-kreuz-zwei-kinder-bei-autounfall-schwer-verletzt-dpa.urn-newsml-dpa-com-20090101-261220-930-176942"
+    },
+    {
+      "title": "Frankfurter Rundschau - Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt – Vollsperrung",
+      "url": "https://www.fr.de/hessen/unfall-auf-a661-bei-offenbach-drei-pkw-kollidiert-zr-94646741.html"
+    },
+    {
+      "title": "op-online.de - Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt – Vollsperrung - op-online.de",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSG4tSnhJUnVwc3VQZlNiREJ0R0NzU1dsblJGYVYzYy1fbUNnUHJrbFZVMkFWT1BialMxOGJPeDg1OXZuMTZybUMteXJvM2VrZ2hDNkRNQVRSUzB3WXNYMUZJX084SDI5UHgzTnN6Y1Y4Ukw0ampIVFpNRGhDdGI2bkprNmtSYmxNYUt2bnRBZHFxT3Mxbm5paTB4TU44eVE?oc=5"
+    },
+    {
+      "title": "hessenschau.de - Zwei Kinder bei Unfall auf A661 bei Offenbach schwer verletzt - hessenschau.de",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejBzMmdZRHBTTkQzbldBcG12NjBCOW9qd1VGNnZZS0pvMDBoQXE1ZHhGRGYxUkRMaGdreGVaNi01OGU2Skg4OVBRZDVSbnJEaGFLOUhXZ0c1SFVmeWVDUU9UY2ZSMFB3OGRUNUJEQy0zWElXMXNoMlpQNG96MnpTZHBGcHRYMER6eFg5ejhsck4yaFBQQnBFbkVacnJMRUt3aXBwTXl6Zy1DOWpNU1VSZHZTay1GNlE4ZVRkdWt3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "offenbacher kreuz",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOLQbHzeKkgOWjLYTZ4iRHeEyfGwep73rApLzZ3benl8OyVif0Bfj0ONb3p7w",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hessen: Zwei Kinder bei Unfall auf A661 bei Offenbach schwer verletzt",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOLQbHzeKkgOWjLYTZ4iRHeEyfGwep73rApLzZ3benl8OyVif0Bfj0ONb3p7w"
+      },
+      {
+        "title": "Kurz vor Offenbacher Kreuz - Zwei Kinder bei Autounfall schwer verletzt - Panorama - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDnpKqm6-F5Rxaz-EujK4WqQxJ8oav40Nq3QuNzittdqovTX9j31AB2Egpuic"
+      },
+      {
+        "title": "Schwerer Unfall auf der A661: Drei Autos kollidiert, Person eingeklemmt – Vollsperrung",
+        "source": "Frankfurter Rundschau",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkpEXjUn4I2uKHcd6hWl3WvD2QXmiqxpapIZkeag8nIEOcwI7p_Lxf2Yw01uE"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "30b743b6e87a4b81",
+  "created_at": "2026-12-20T17:02:24.236243+05:30"
+}

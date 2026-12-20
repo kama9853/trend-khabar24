@@ -1,0 +1,73 @@
+{
+  "title": "مواجهة بيرث سكورشرز وهوبارت هوريكانز في دوري بيغ باش للكريكت",
+  "description": "تغطية لمباراة بيرث سكورشرز ضد هوبارت هوريكانز ضمن منافسات دوري بيغ باش للكريكت لموسم 2026-27.",
+  "category": "رياضة",
+  "image_query": "Perth Scorchers vs Hobart Hurricanes cricket match",
+  "keywords": [
+    "بيرث سكورشرز",
+    "هوبارت هوريكانز",
+    "دوري بيغ باش للكريكت",
+    "مباريات الكريكت اليوم"
+  ],
+  "paragraphs": [
+    "يستعد فريق بيرث سكورشرز لمواجهة هوبارت هوريكانز في المباراة السابعة ضمن منافسات دوري بيغ باش للكريكت لموسم 2026-27، وفقاً لما أوردته تقارير رياضية متخصصة.",
+    "تتضمن التغطية الإعلامية تحليلات فنية وتوقعات حول أداء اللاعبين في هذه المواجهة، مع توفير معلومات حول تفاصيل المباراة والفرق المشاركة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "cricket.com.au - Perth Scorchers v Hobart Hurricanes: match preview",
+      "url": "https://www.cricket.com.au/news/4625926/copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+    },
+    {
+      "title": "Khel Now - SCO vs HUR Dream11 Prediction Today Match 7, Big Bash League 2026-27",
+      "url": "https://khelnow.com/cricket/sco-vs-hur-dream11-prediction-bbl-202612"
+    },
+    {
+      "title": "Cricbuzz - Cricket match player highlights | PRS vs HBH, 7th Match, Big Bash League 2026-27",
+      "url": "https://www.cricbuzz.com/player-match-highlights/167471/1/12338/batting"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hobart hurricanes vs perth scorchers",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 00:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUGxRNGPYJ6gKZpL_EOSPkgMlgfkZXN__GX3QSw_5zNXCC6uj6u8ok5481Xgs",
+    "source": "cricket.com.au",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Perth Scorchers v Hobart Hurricanes: match preview",
+        "source": "cricket.com.au",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUGxRNGPYJ6gKZpL_EOSPkgMlgfkZXN__GX3QSw_5zNXCC6uj6u8ok5481Xgs"
+      },
+      {
+        "title": "SCO vs HUR Dream11 Prediction Today Match 7, Big Bash League 2026-27",
+        "source": "Khel Now",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQva8VnCnNrgM-Ir0CNctNwf07dk-0qGqRcOVdRcttT4deF3pYtt61PuZztGyo"
+      },
+      {
+        "title": "Cricket match player highlights | PRS vs HBH, 7th Match, Big Bash League 2026-27",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhpX7aLMhVZRdvbdmonGY504ltSfyQ7tANGDtSSWckQpUgiojFSsdwNervRjM"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "5b68c1099d3dea75",
+  "created_at": "2026-12-20T16:56:10.346000+05:30",
+  "image_retry_after": 1797788518,
+  "image_retry_version": 22
+}

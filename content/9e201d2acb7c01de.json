@@ -1,0 +1,71 @@
+{
+  "title": "Israel protests against Netanyahu government turn violent",
+  "description": "Large-scale demonstrations against Benjamin Netanyahu's government have escalated, resulting in injuries to police and protesters amid rising political tensions.",
+  "category": "World News",
+  "image_query": "Benjamin Netanyahu, Israel protests, Tel Aviv demonstrations, police confrontation",
+  "keywords": [
+    "Israel protests",
+    "Netanyahu government protests",
+    "Tel Aviv demonstrations",
+    "Israel political unrest"
+  ],
+  "paragraphs": [
+    "Thousands of demonstrators have taken to the streets in Israel for what reports describe as the largest protest yet against Benjamin Netanyahu's government. The demonstrations have resulted in dozens of injuries, with reports indicating that police were among those hurt during the clashes.",
+    "The political atmosphere remains volatile, as Israel's security minister has accused Prime Minister Netanyahu of fueling 'violence and chaos.' Meanwhile, Gadi Eisenkot has stated that the government will not surrender in response to the ongoing civil unrest."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o"
+    },
+    {
+      "title": "The Guardian - Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+    },
+    {
+      "title": "Al Jazeera - Dozens injured at Israel’s biggest protest yet against new government",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "israel protests netanyahu",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSohd0ew8HYTJjKzlj5ePGhY0NPUfDx2_R7YuzSkpL3KGLUYz2xoU9W1MbFT5Y",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSohd0ew8HYTJjKzlj5ePGhY0NPUfDx2_R7YuzSkpL3KGLUYz2xoU9W1MbFT5Y"
+      },
+      {
+        "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTovprrS8fX_9rR-y_OY5woNW-1CVEb8_AZwRQM3KRUihU8P0aT_BAEq3vvReY"
+      },
+      {
+        "title": "Dozens injured at Israel’s biggest protest yet against new government",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR23gPTzjcT4hbnNl60aIxiiNJnVnvc1EZmFYs0sXFI5ljkTqU3eILWibLvS9I"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "9e201d2acb7c01de",
+  "created_at": "2026-12-20T16:44:16.613094+05:30"
+}

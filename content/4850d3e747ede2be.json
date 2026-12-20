@@ -1,0 +1,70 @@
+{
+  "title": "Jersey vs Italy Cricket Match Inquiry",
+  "description": "An investigation into reports regarding a cricket match between Jersey and Italy based on available sports news data.",
+  "category": "Sports",
+  "image_query": "cricket match, cricket ball, cricket pitch",
+  "keywords": [
+    "Jersey vs Italy cricket",
+    "Jersey cricket team",
+    "Italy cricket team"
+  ],
+  "paragraphs": [
+    "Recent sports reporting has focused on Big Bash League matches, specifically the victory of the Adelaide Strikers over the Sydney Thunder, and an upcoming Women's A Team Test match between India and England.",
+    "There is currently no information available in the provided sources to confirm a cricket match between Jersey and Italy. Consequently, the occurrence of such an event cannot be verified."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+      "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-thunder-vs-adelaide-strikers-3rd-match-1545500/match-report"
+    },
+    {
+      "title": "Cricbuzz - Short, Rauf set up Adelaide Strikers' narrow win",
+      "url": "https://www.cricbuzz.com/cricket-news/141318/matthew-short-haris-rauf-set-up-adelaide-strikers-narrow-win-over-sydney-thunder-cricbuzzcom"
+    },
+    {
+      "title": "Decrypt - Women's A Team Test: India A Women vs England A Women",
+      "url": "https://decrypt.co/predict/women-s-a-team-test-india-a-women-vs-england-a-women--px7df"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jersey vs italy",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 02:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlvvlhLQkMIDKPK9a9oAzdqD3tYX56HZ1VV17UB0fPFV92IhpLmzSxsxlvHkg",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlvvlhLQkMIDKPK9a9oAzdqD3tYX56HZ1VV17UB0fPFV92IhpLmzSxsxlvHkg"
+      },
+      {
+        "title": "Short, Rauf set up Adelaide Strikers' narrow win",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr1J4WpOOr9D2Cs9T4P9ewSQyZswe2cX5cVr2fL9hBdQUCgJ7i33LOlLHhH0w"
+      },
+      {
+        "title": "Women's A Team Test: India A Women vs England A Women",
+        "source": "Decrypt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7l-LvCSUYCyzStLe0lRGVufxEiXsHAmVJcD7PKzfC6lOk24RA1CyTFbKri0"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "4850d3e747ede2be",
+  "created_at": "2026-12-20T16:53:36.500253+05:30"
+}

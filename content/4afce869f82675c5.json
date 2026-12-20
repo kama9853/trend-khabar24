@@ -1,0 +1,68 @@
+{
+  "title": "فوز مثير لنادي برسيب باندونغ على أريما إف سي في الدوري الإندونيسي",
+  "description": "تقرير عن المواجهة الكروية المثيرة بين ناديي أريما إف سي وبرسيب باندونغ، والتي انتهت بانتصار درامي لصالح برسيب باندونغ بعد عودة قوية في النتيجة.",
+  "category": "الرياضة",
+  "image_query": "Arema FC vs Persib Bandung football match",
+  "keywords": [
+    "أريما إف سي",
+    "برسيب باندونغ",
+    "الدوري الإندونيسي",
+    "نتائج مباريات كرة القدم"
+  ],
+  "paragraphs": [
+    "شهدت المواجهة الكروية بين نادي أريما إف سي ونادي برسيب باندونغ أحداثاً مثيرة، حيث تمكن فريق برسيب باندونغ من تحقيق عودة قوية في المباراة التي أقيمت في مالانغ. ووفقاً لتقارير إعلامية، نجح برسيب باندونغ في تسجيل أربعة أهداف في غضون 22 دقيقة ليقلب تأخره أمام أريما إف سي ويحسم اللقاء لصالحه.",
+    "وأشارت المصادر إلى أن المباراة شهدت تنافساً كبيراً منذ الشوط الأول، حيث تبادل الفريقان تسجيل الأهداف قبل أن يفرض برسيب باندونغ سيطرته في اللحظات الحاسمة. وقد دخل برسيب باندونغ المباراة بتشكيلة مكتملة ضمت عدداً من اللاعبين الأساسيين، مما ساهم في تعزيز أدائهم الهجومي خلال اللقاء."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AFU.id - Hasil Babak Pertama Arema FC vs Persib 2-2: Maung Tak Sepele! Menalo dan Balsa Balas dua Gol Careca, Adam Alis Masuk Gantikan Loncar!",
+      "url": "https://afu.id/olahraga/hasil-babak-pertama-arema-fc-vs-persib-22-maung-tak-sepele-menalo-dan-balsa-balas-dua-gol-careca-adam-alis-masuk-gantikan-loncar"
+    },
+    {
+      "title": "Bola.com - Comeback Gila Persib! 3 Kali Tertinggal, 4 Gol dalam 22 Menit Bikin Arema FC Terkapar di Malang",
+      "url": "https://www.bola.com/indonesia/read/8357455/comeback-gila-persib-3-kali-tertinggal-4-gol-dalam-22-menit-bikin-arema-fc-terkapar-di-malang"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arema fc vs persib bandung",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQMgREFB98jVc4T1qvrTk3BYRVMCH8s3jJm-AEduJ3GjHlr_4HUcbfOyeIrvM",
+    "source": "AFU.id",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hasil Babak Pertama Arema FC vs Persib 2-2: Maung Tak Sepele! Menalo dan Balsa Balas dua Gol Careca, Adam Alis Masuk Gantikan Loncar!",
+        "source": "AFU.id",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQMgREFB98jVc4T1qvrTk3BYRVMCH8s3jJm-AEduJ3GjHlr_4HUcbfOyeIrvM"
+      },
+      {
+        "title": "Peralta dan Sandy Walsh Kembali Jadi Starter, Persib Turun dengan Mode Full Team",
+        "source": "Tribunjabar.id",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc-pAmHaI8Ccqn06BTYn1VNnwrTB9Mu4xYTMOwKpgYwaGfEnALRw3XkAE_yOs"
+      },
+      {
+        "title": "Comeback Gila Persib! 3 Kali Tertinggal, 4 Gol dalam 22 Menit Bikin Arema FC Terkapar di Malang",
+        "source": "Bola.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkr6Lwq4Or2JgSl7jWdKxJXZ0jYab2PrJa9W3KDUpPZpPcs26fYHSkLcTIaic"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "4afce869f82675c5",
+  "created_at": "2026-12-20T16:59:38.003577+05:30",
+  "image_retry_after": 1797788380,
+  "image_retry_version": 22
+}

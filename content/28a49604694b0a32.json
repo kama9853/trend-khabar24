@@ -1,0 +1,71 @@
+{
+  "title": "Schwerer Verkehrsunfall in Wuppertal: Ermittlungen zu möglichem illegalen Autorennen",
+  "description": "Nach einem schweren Verkehrsunfall in Wuppertal mit mehreren beteiligten Fahrzeugen und Verletzten prüft die Polizei den Verdacht auf ein illegales Autorennen.",
+  "category": "Panorama",
+  "image_query": "Wuppertal accident scene police car bus",
+  "keywords": [
+    "Unfall Wuppertal",
+    "illegales Autorennen Wuppertal",
+    "Verkehrsunfall Wuppertal heute",
+    "Polizei Wuppertal Ermittlungen"
+  ],
+  "paragraphs": [
+    "In Wuppertal kam es zu einem schweren Verkehrsunfall, an dem nach Angaben des WDR drei Autos und ein Linienbus beteiligt waren. Die Berichte über die Anzahl der Verletzten variieren dabei zwischen den Quellen: Während der Spiegel von zehn Verletzten berichtet, meldet Focus online acht verletzte Personen.",
+    "Die Polizei hat die Ermittlungen zum Unfallhergang aufgenommen. Dabei wird laut Spiegel und Focus online auch geprüft, ob ein illegales Autorennen ursächlich für den Zusammenstoß war."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Zehn Verletzte bei Unfall in Wuppertal – Polizei prüft Hinweise auf illegales Straßenrennen",
+      "url": "https://www.spiegel.de/panorama/wuppertal-zehn-verletzte-bei-unfall-illegales-strassenrennen-a-ff30912c-ea6b-407d-842a-2b24eb30a661"
+    },
+    {
+      "title": "WDR - Unfall mitten in Wuppertal: Drei Autos und ein Bus stoßen zusammen",
+      "url": "https://www1.wdr.de/nrw/bergisches-land/wuppertal/unfall-mit-linienbus-106.html"
+    },
+    {
+      "title": "FOCUS online - Verdacht auf illegales Autorennen: Acht Verletzte bei Unfall",
+      "url": "https://www.focus.de/panorama/welt/verdacht-auf-illegales-autorennen-acht-verletzte-bei-unfall_4f4543ac-cdab-43a4-bd11-7a36391e516a.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wuppertal",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdvGJPrmBSl9VZM63pJKG7y2fJFqkkyUYBBlDAnGTVXlrBD5GAEDI6bMvVsb4",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Zehn Verletzte bei Unfall in Wuppertal – Polizei prüft Hinweise auf illegales Straßenrennen",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdvGJPrmBSl9VZM63pJKG7y2fJFqkkyUYBBlDAnGTVXlrBD5GAEDI6bMvVsb4"
+      },
+      {
+        "title": "Unfall mitten in Wuppertal: Drei Autos und ein Bus stoßen zusammen",
+        "source": "WDR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAd4Nvrg1IkHiSDIjliAY2ey1-KDn94Gmf29sf5o6gkQnFdK42qafaWYuwZE"
+      },
+      {
+        "title": "Verdacht auf illegales Autorennen: Acht Verletzte bei Unfall",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOEn4p4Aoln3-6RWpBBu__cmhHkJwGLxOYiEdrTZ5pwUY-RZzKhw1D-erDemU"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "28a49604694b0a32",
+  "created_at": "2026-12-20T16:45:09.780551+05:30"
+}

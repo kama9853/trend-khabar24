@@ -1,0 +1,71 @@
+{
+  "title": "Preocupación por el uso de inteligencia artificial en la navegación aérea",
+  "description": "Un controlador aéreo ha alertado al Congreso de EE. UU. sobre los riesgos de seguridad que supone la implementación de herramientas de inteligencia artificial en la aviación.",
+  "category": "Tecnología y Seguridad Aérea",
+  "image_query": "air traffic controller, artificial intelligence in aviation, FAA technology",
+  "keywords": [
+    "inteligencia artificial aviación",
+    "seguridad aérea FAA",
+    "riesgos IA aviones",
+    "controlador aéreo IA"
+  ],
+  "paragraphs": [
+    "Un controlador aéreo ha trasladado al Congreso de Estados Unidos su preocupación ante la posible implementación de nuevas herramientas de inteligencia artificial por parte de la Administración Federal de Aviación (FAA). Según reportan 20 Minutos y Libertad Digital, el profesional ha calificado el uso de esta tecnología como un \"peligro sustancial y específico\" para la seguridad en los viajes en avión.",
+    "Paralelamente, diversas fuentes señalan que la FAA estaría estudiando permitir que sistemas de inteligencia artificial asuman el control de aeronaves con una intervención humana limitada. Esta tendencia tecnológica en el sector aéreo ha generado un intenso debate sobre los riesgos operativos y la supervisión necesaria en los vuelos comerciales."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "20 Minutos - Un controlador aéreo denuncia los riesgos al viajar en avión por una nueva herramienta de IA de Estados Unidos",
+      "url": "https://www.20minutos.es/internacional/un-controlador-aereo-denuncia-los-riesgos-viajar-avion-por-una-nueva-herramienta-ia-estados-unidos_7075803_0.html"
+    },
+    {
+      "title": "Libertad Digital - Un controlador aéreo, alerta al Congreso: la IA de la FAA es \"un peligro sustancial y específico\"",
+      "url": "https://www.libertaddigital.com/internacional/estados-unidos/2026-12-20/michael-rejent-controlador-aereo-alerta-al-congreso-la-ia-de-la-faa-es-un-peligro-sustancial-y-especifico-7507766/"
+    },
+    {
+      "title": "Investing.com España - La FAA estudia permitir que la IA dirija aeronaves con intervención humana limitada",
+      "url": "https://es.investing.com/news/economy-news/la-faa-estudia-permitir-que-la-ia-dirija-aeronaves-con-intervencion-humana-limitada-3970730"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "avión",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 02:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ytyEVC3jViDjNRr7MyBhFqmdm-Zem2NymIwHDfc2dG3oYoAYGyHS4ZvxG5M",
+    "source": "20 Minutos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un controlador aéreo denuncia los riesgos al viajar en avión por una nueva herramienta de IA de Estados Unidos",
+        "source": "20 Minutos",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8ytyEVC3jViDjNRr7MyBhFqmdm-Zem2NymIwHDfc2dG3oYoAYGyHS4ZvxG5M"
+      },
+      {
+        "title": "Un controlador aéreo, alerta al Congreso: la IA de la FAA es \"un peligro sustancial y específico\"",
+        "source": "Libertad Digital",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_--IE1dZ9Ja1SwT-Brnzb-Z0MbSnlNeMouwzChHIugDXDa99-neET9dH1uek"
+      },
+      {
+        "title": "La FAA estudia permitir que la IA dirija aeronaves con intervención humana limitada",
+        "source": "Investing.com España",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6PQBEvd91w4gJKEKBsmQoeDCaM0bAOKP0fjOkJ3W7Lx9vdlSbhc94zo7hUQo"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "2efb07be5e6bd674",
+  "created_at": "2026-12-20T16:57:48.259368+05:30"
+}

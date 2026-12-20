@@ -1,0 +1,71 @@
+{
+  "title": "Incendio de vehículos eléctricos en el Puerto de Gijón tras un temporal",
+  "description": "Un fuerte temporal ha provocado un incendio en el Puerto de Gijón, afectando a cientos de vehículos eléctricos de origen chino almacenados en sus instalaciones.",
+  "category": "Sucesos",
+  "image_query": "Gijon port, electric cars, fire, storm damage",
+  "keywords": [
+    "incendio puerto de Gijón",
+    "coches eléctricos Gijón",
+    "temporal puerto Gijón",
+    "vehículos dañados Gijón"
+  ],
+  "paragraphs": [
+    "Un fuerte temporal ha provocado un incendio en el Puerto de Gijón que ha afectado a cientos de vehículos eléctricos de fabricación china almacenados en el recinto. Según informan medios como La Nueva España y Xataka, el oleaje y las condiciones meteorológicas adversas han sido señalados como el origen del incidente.",
+    "Las cifras sobre el alcance de los daños varían según las fuentes consultadas, con reportes que oscilan entre los 200 y los 320 vehículos afectados. La Vanguardia también confirma el suceso, destacando el impacto del temporal en este hub logístico de automóviles eléctricos."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Nueva España - Cientos de coches eléctricos en el Puerto de Gijón arden por culpa del oleaje y el temporal",
+      "url": "https://www.lne.es/gijon/gijon-oeste/2026/12/20/cientos-coches-electricos-puerto-gijon-137680462.html"
+    },
+    {
+      "title": "Xataka - El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+      "url": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados"
+    },
+    {
+      "title": "La Vanguardia - Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+      "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "puerto de gijón",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sun, 20 Dec 2026 01:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwsazdKdrI3LGL3-23f_w7VCHtVsBIZavDE_v0Dod7AJ1sdNcMxDILYe87kvI",
+    "source": "La Nueva España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cientos de coches eléctricos en el Puerto de Gijón arden por culpa del oleaje y el temporal",
+        "source": "La Nueva España",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwsazdKdrI3LGL3-23f_w7VCHtVsBIZavDE_v0Dod7AJ1sdNcMxDILYe87kvI"
+      },
+      {
+        "title": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+        "source": "Xataka",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqL2TFnphp-mu64A9UmvGSlIRgx2ATIqIQTKyLn9nbDNEy1H7ycSuMBnO4cvI"
+      },
+      {
+        "title": "Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2RFmVCDxzmvZbD2MdQM_pr5fwm9JZjmbtaqJ0WqgqiduLlLeWbVGIstwduVw"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "15f5a3a426f006af",
+  "created_at": "2026-12-20T16:46:37.065674+05:30"
+}

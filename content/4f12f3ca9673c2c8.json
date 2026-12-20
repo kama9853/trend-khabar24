@@ -1,0 +1,73 @@
+{
+  "title": "Caixa antecipa sorteios das loterias previstos para domingo",
+  "description": "A Caixa Econômica Federal antecipou para o sábado, 19 de dezembro de 2026, os sorteios das loterias que estavam originalmente agendados para o domingo.",
+  "category": "Economia",
+  "image_query": "Caixa Economica Federal lottery logo, lottery draw machine",
+  "keywords": [
+    "loterias da caixa",
+    "sorteios caixa antecipados",
+    "resultado loterias caixa",
+    "lotofacil sorteio"
+  ],
+  "paragraphs": [
+    "A Caixa Econômica Federal realizou a antecipação dos sorteios de cinco modalidades de loterias que estavam programados para ocorrer no domingo, 20 de dezembro de 2026. A medida foi executada no sábado, dia 19 de dezembro, conforme noticiado por diversos veículos de imprensa, incluindo G1, InfoMoney e UOL.",
+    "A alteração no cronograma afetou modalidades como a Lotofácil e a Quina, entre outras. Os sorteios foram realizados na noite de sábado, consolidando as mudanças operacionais anunciadas pela instituição financeira para o período."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "G1 - Loterias: Caixa antecipa sorteios do domingo para este sábado",
+      "url": "https://g1.globo.com/loterias/noticia/2026/12/19/loterias-caixa-antecipa-sorteios-do-domingo-para-este-sabado.ghtml"
+    },
+    {
+      "title": "InfoMoney - Caixa antecipa sorteios da Lotofácil, da Quina e mais três para hoje (19), às 21h",
+      "url": "https://www.infomoney.com.br/consumo/caixa-antecipa-sorteios-da-lotofacil-da-quina-e-mais-tres-para-hoje-19-as-21h/"
+    },
+    {
+      "title": "UOL Notícias - Caixa antecipa para hoje à noite sorteios de loteria que seriam no domingo - UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHdXTEZuSmxBbkIwV2VSQlp3eWo5NHA0ZVZYTGhKSWUzdUx5OUJNQmdsVVpEbjVNWW43UG96Y2ZEdzdhMFEwOU5DeDljM1hMREJKRU54X1NXNmFZUHNxM1ZQRm5CS1Z5eHBZMDBhd1hLRGphWHBFNmpTaXl0eHk2ZS1sV3RiaGhYMFJXOTlwYk9FSkdtZHUzb3BUYUdTWXlDR0Y4eWZDUlZnM3JpSjFoeGVBbkg0ODI0QzJpeHAzS1dSNVBqS0ZpaGR0dFU4Zw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "loterias da caixa",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGBYiZEyanpEPQA92RVo2h1JRp_tc5hXbgBWZxF8DzkLw1Mi2TMGaXOSfz7Vs",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Loterias: Caixa antecipa sorteios do domingo para este sábado",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGBYiZEyanpEPQA92RVo2h1JRp_tc5hXbgBWZxF8DzkLw1Mi2TMGaXOSfz7Vs"
+      },
+      {
+        "title": "Veja as dezenas de hoje na Lotofácil, Quina, Timemania e mais",
+        "source": "Campo Grande News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ949hQD0K87cMqmuaI7q5Zsy89dto5D0jI47LKyQxMKSvp0opBVERsbq3ebeo"
+      },
+      {
+        "title": "Caixa antecipa sorteios da Lotofácil, da Quina e mais três para hoje (19), às 21h",
+        "source": "InfoMoney",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxBQq5K44szxF4gSK5OwMwYR1sAaxFNnxG3w5tcMO0qrk2gV0N5oV13_t78tU"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "4f12f3ca9673c2c8",
+  "created_at": "2026-12-20T17:02:50.320614+05:30",
+  "image_retry_after": 1797788353,
+  "image_retry_version": 22
+}

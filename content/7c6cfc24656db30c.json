@@ -1,0 +1,66 @@
+{
+  "title": "El Ministerio de Hacienda admite el incumplimiento de la regla de gasto en España",
+  "description": "El Ministerio de Hacienda ha confirmado que no cumple con la regla de gasto, mientras la AIReF advierte sobre riesgos presupuestarios en administraciones locales.",
+  "category": "Economía",
+  "image_query": "Spanish Ministry of Finance building Madrid, budget deficit concept",
+  "keywords": [
+    "regla de gasto",
+    "Ministerio de Hacienda",
+    "incumplimiento regla de gasto",
+    "AIReF gasto público"
+  ],
+  "paragraphs": [
+    "El Ministerio de Hacienda ha reconocido que no está cumpliendo con la regla de gasto, según informaciones publicadas por El Mundo tras el 29 de noviembre. Este incumplimiento por parte del propio departamento ministerial ha generado críticas sobre la gestión de las finanzas públicas en el contexto actual.",
+    "Por otro lado, la Autoridad Independiente de Responsabilidad Fiscal (AIReF) ha solicitado un seguimiento especial sobre el Consell de Mallorca ante el riesgo de que esta administración supere sus límites de gasto previstos para el ejercicio 2026, según reporta Ultima Hora."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+      "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html"
+    },
+    {
+      "title": "Ultima Hora - La AIReF pide vigilar al Consell de Mallorca por el riesgo de que se pase de gasto en 2026",
+      "url": "https://www.ultimahora.es/noticias/local/2026/12/19/2772897/airef-pide-vigilar-consell-mallorca-por-riesgo-pase-gasto-2026.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "regla de gasto",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 02:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_GNK4t2kbq5IoM3neXujWZnNqSPkRp3GpT-QIUVgY-naD6GjhfM_nSIqf8MY",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_GNK4t2kbq5IoM3neXujWZnNqSPkRp3GpT-QIUVgY-naD6GjhfM_nSIqf8MY"
+      },
+      {
+        "title": "La verdadera hipoteca sobre España",
+        "source": "El Español",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdEwEwxEEd6mtnAtvlYmJ-t2XzhVBAOn7TxrFtMpJDti8393NTzNEaEjVRSiQ"
+      },
+      {
+        "title": "La AIReF pide vigilar al Consell de Mallorca por el riesgo de que se pase de gasto en 2026",
+        "source": "Ultima Hora",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkCz_L_RT5jO1xEgdHjmXaIg4otz5Pz9MCnyIsxPiClSAOBLy35EQQtD6SiGg"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "7c6cfc24656db30c",
+  "created_at": "2026-12-20T17:06:18.374953+05:30"
+}

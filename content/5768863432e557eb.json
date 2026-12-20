@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "5768863432e557eb",
   "created_at": "2026-12-19T08:12:29.433254+05:30",
-  "image_retry_after": 1797692122,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Shohei_Otani_2024-01-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "https://commons.wikimedia.org/wiki/File:Shohei_Otani_2024-01-02.jpg",
+    "author": "Embassy of the United States in Japan",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Shohei Otani 2024-01-02.jpg",
+    "description": "US ambassador to Japan Rahm Emanuel with Shohei Otani, holding Ohtani’s Los Angeles Dodgers baseball jersey.",
+    "verification": "Two AI visual relevance checks; not independent event authentication",
+    "path": "images/5768863432e557eb-c7d5850192d5.jpg",
+    "upload_pending": true,
+    "alt": "Reference photo: 大谷翔平の日本復帰の可能性とドジャース内での人間関係に関する報道",
+    "fallback": false,
+    "image_version": 18,
+    "image_engine": 22,
+    "generated": false,
+    "modified": true
+  }
 }

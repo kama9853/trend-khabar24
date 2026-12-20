@@ -1,0 +1,73 @@
+{
+  "title": "Scientific study links excessive exercise to accelerated ageing",
+  "description": "New research suggests that extreme physical activity may trigger biological signals that accelerate the ageing process in the body.",
+  "category": "Health",
+  "image_query": "muscles, exercise, biological ageing, scientific research",
+  "keywords": [
+    "excessive exercise ageing",
+    "overexercising and ageing",
+    "signs of ageing",
+    "exercise health risks"
+  ],
+  "paragraphs": [
+    "Recent scientific research has indicated that engaging in excessive exercise may cause muscles to transmit signals that accelerate the ageing process throughout the body. Reports from Medical Xpress and HuffPost UK highlight that while physical activity is generally beneficial, extreme levels of exertion have been linked to faster biological ageing.",
+    "The findings, which have also been observed in studies involving mice, suggest that there is a threshold beyond which exercise may negatively impact the body's ageing markers. Experts emphasize that these effects are specifically associated with extreme or over-exertion rather than moderate physical activity."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Medical Xpress - Excessive exercise makes muscles send aging signals to organs across the body, study suggests",
+      "url": "https://medicalxpress.com/news/2026-12-excessive-muscles-aging-body.html"
+    },
+    {
+      "title": "HuffPost UK - Scientists Link Too Much Exercise To Faster Ageing",
+      "url": "https://www.huffingtonpost.co.uk/entry/overexercising-speeds-ageing_uk_6b22648ce4b06df78a8378cf"
+    },
+    {
+      "title": "Digg - Extreme exercise raised aging flags in mice. Emphasis on extreme.",
+      "url": "https://digg.com/science/dz1r5kxs"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ageing",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 02:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEPoaT8aiU6PQf8-rdF-vp6jpDfaucNqEh2CAsdTBImKQAWJgMgACqxgGqa0",
+    "source": "Medical Xpress",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Excessive exercise makes muscles send aging signals to organs across the body, study suggests",
+        "source": "Medical Xpress",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrEPoaT8aiU6PQf8-rdF-vp6jpDfaucNqEh2CAsdTBImKQAWJgMgACqxgGqa0"
+      },
+      {
+        "title": "Scientists Link Too Much Exercise To Faster Ageing",
+        "source": "HuffPost UK",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFN2nI7jbZiTz-s9XFaUqeJL8S84RGI834I3GIM34wXVwIBxc_gMmDqlSCBws"
+      },
+      {
+        "title": "Extreme exercise raised aging flags in mice. Emphasis on extreme.",
+        "source": "Digg",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_mqMiT42BP3Ubq-MILjqynTNpqfNrWGc5PeR4qa7UeaECwmqlnHrvSR9ifs"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "5386cd90820b5535",
+  "created_at": "2026-12-20T17:07:25.450248+05:30",
+  "image_retry_after": 1797788328,
+  "image_retry_version": 22
+}

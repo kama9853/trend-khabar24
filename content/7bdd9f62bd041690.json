@@ -1,0 +1,76 @@
+{
+  "title": "Motociclista é detido após agredir agente de trânsito em Campinas",
+  "description": "Um motociclista foi detido em Campinas após agredir um agente de trânsito com socos durante um desfile de Natal na cidade.",
+  "category": "Cidades",
+  "image_query": "traffic agent uniform, police intervention, Campinas city street",
+  "keywords": [
+    "agente de trânsito",
+    "agressão agente de trânsito",
+    "motociclista detido Campinas",
+    "notícias Campinas"
+  ],
+  "paragraphs": [
+    "Um motociclista foi detido em Campinas após agredir um agente de trânsito com socos. O incidente ocorreu durante um desfile de Natal realizado na cidade, conforme reportado por veículos de imprensa locais.",
+    "A ocorrência foi confirmada por múltiplos portais de notícias, incluindo o G1, ACidade ON e o Portal VV8, que registraram a detenção do autor da agressão contra o agente que atuava no evento."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "G1 - Motociclista é detido após agredir agente de trânsito com socos em Campinas",
+      "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/19/motociclista-e-detido-apos-agredir-agente-de-transito-com-socos-em-campinas.ghtml"
+    },
+    {
+      "title": "ACidade ON - Agente de trânsito é agredido durante desfile de Natal em Campinas",
+      "url": "https://www.acidadeon.com/campinas/cotidiano/agente-de-transito-e-agredido-durante-desfile-de-natal-em-campinas/"
+    },
+    {
+      "title": "Portal VV8 - Motociclista é detido por agredir agente de trânsito em Campinas",
+      "url": "https://portalvv8.com.br/noticia/93011/motociclista-e-detido-por-agredir-agente-de-transito-em-campinas"
+    },
+    {
+      "title": "redeutv.com.br - Motociclista é detido após agredir agente de trânsito com socos em Campinas - redeutv.com.br",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPajB5SzZSLWNvWTZMTDIyeXV6VWNmejhLNHRNMVRwTURPNVZiQVcyaGdBOXlGZnNLSmUtVXFfR3M3a3JnaEJ3cU9TVFNfcGh5dE1RM1lPS0ZlMkF3T2tjQkNPbk8xN0hGQlMzQTQ2Y3Z0OTR4WHJQaHQwUlBJSkRvNS1lODNEd1RBTFF6blZfNXFGeERYNWd5ajRzTVk5VG8?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "agente de trânsito",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 00:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0KM2fG6Y3hG2AlcWuiZsHgb0EMDVBe1dbagS7If6Eb4a33DmNI5n1gkF3x5w",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Motociclista é detido após agredir agente de trânsito com socos em Campinas",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0KM2fG6Y3hG2AlcWuiZsHgb0EMDVBe1dbagS7If6Eb4a33DmNI5n1gkF3x5w"
+      },
+      {
+        "title": "Agente de trânsito é agredido durante desfile de Natal em Campinas",
+        "source": "ACidade ON",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpmbxFftH4FCTCCmJrh-fm4gOLRWwE6htElPdJrB_vJC6iY4avLnSrAbYq234"
+      },
+      {
+        "title": "Motociclista é detido por agredir agente de trânsito em Campinas",
+        "source": "Portal VV8",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBRGZxHfJ0Yurr5wfO76BS_ja24zl0-clzqohmeSuay3VmvaKWco-WTimyvLs"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "7bdd9f62bd041690",
+  "created_at": "2026-12-20T17:08:12.464338+05:30"
+}

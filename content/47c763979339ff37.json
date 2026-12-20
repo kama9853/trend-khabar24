@@ -1,0 +1,66 @@
+{
+  "title": "Aktuelle Lage im Gazastreifen: Tödliche Angriffe und verstärkte Truppenpräsenz",
+  "description": "Berichte über anhaltende militärische Auseinandersetzungen im Gazastreifen, bei denen nach Angaben von Nachrichtenagenturen mehrere Menschen ums Leben kamen.",
+  "category": "Politik",
+  "image_query": "Gaza Strip conflict, military escalation, Middle East news",
+  "keywords": [
+    "Gaza Strip",
+    "Israelische Angriffe",
+    "Nahost-Konflikt",
+    "Aktuelle Nachrichten"
+  ],
+  "paragraphs": [
+    "Im Gazastreifen dauern die militärischen Auseinandersetzungen an. Wie Al Jazeera berichtet, kam es zu tödlichen Angriffen im Rahmen der anhaltenden Eskalation in der Region.",
+    "Die Nachrichtenagentur AP meldet zudem, dass bei israelischen Luftschlägen acht Menschen getötet wurden. Gleichzeitig verstärke die israelische Armee ihre Truppenpräsenz im Westjordanland."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera - Live: Deadly Israeli attacks on Gaza Strip as escalation continues",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+    },
+    {
+      "title": "AP News - Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+      "url": "https://apnews.com/article/yemen-houthis-saudis-iran-gaza-israel-december-19-2026-01e64230ab21398794be81725bae3c84"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "news today",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyLhKx0zceGGSGOyi48qmPOK3WU-SRc_dQQVX2dQx-F05t1oVMHO7sgjT93Bw",
+    "source": "Al Jazeera",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Live: Deadly Israeli attacks on Gaza Strip as escalation continues",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyLhKx0zceGGSGOyi48qmPOK3WU-SRc_dQQVX2dQx-F05t1oVMHO7sgjT93Bw"
+      },
+      {
+        "title": "Israeli strikes kill 8 in Gaza as army reinforces troops in West Bank, and other Mideast news",
+        "source": "AP News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWSELBw3G25kfWALQoNIGqkRSvLYaGVH4pc_aRTk63OS7j2hGL5oLFo4l41PI"
+      },
+      {
+        "title": "The Eisenkot government’s first Palestinian victims",
+        "source": "+972 Magazine",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxZXRGvG0GjiV8d4jhpAXCwo8BGRHaL6J13ITuQDxh2whF-rJXt574hgexQp4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "47c763979339ff37",
+  "created_at": "2026-12-20T17:05:55.883767+05:30"
+}

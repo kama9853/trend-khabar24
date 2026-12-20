@@ -63,5 +63,7 @@
   },
   "date": "2026-12-20",
   "slug": "ec2480dc902b0ecf",
-  "created_at": "2026-12-20T03:23:06.568100+05:30"
+  "created_at": "2026-12-20T03:23:06.568100+05:30",
+  "image_retry_after": 1797788997,
+  "image_retry_version": 22
 }

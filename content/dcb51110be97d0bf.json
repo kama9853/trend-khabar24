@@ -1,0 +1,73 @@
+{
+  "title": "Un hacker américain en fuite localisé en Russie",
+  "description": "Un ressortissant américain accusé de piratage informatique, porté disparu après sa condamnation, a été localisé en Russie selon plusieurs sources.",
+  "category": "Actualités internationales",
+  "image_query": "hacker computer security digital surveillance",
+  "keywords": [
+    "hacker américain",
+    "fugitif Russie",
+    "Andrew Mahn",
+    "piratage informatique"
+  ],
+  "paragraphs": [
+    "Un ressortissant américain, accusé d'avoir piraté Motorola et porté disparu après sa condamnation, a été localisé en Russie. Selon des informations rapportées par WIRED et Avi-Go, l'individu, identifié comme Andrew Mahn, aurait rejoint le territoire russe peu après avoir quitté le New Hampshire à bord d'un avion de location.",
+    "Le FBI a ouvert une enquête sur cette disparition et la fuite du suspect. La présence de l'homme en Russie a été confirmée par plusieurs sources médiatiques, marquant un nouveau développement dans cette affaire de cybercriminalité internationale."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WIRED - An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/"
+    },
+    {
+      "title": "Avi-Go - Fugitive Andrew Mahn Says He Reached Russia a Day After Leaving New Hampshire in Rented Plane; FBI Leads Probe",
+      "url": "https://avi-go.com/news/articles/fcc4ac252b5b5d9b15cb1c80b83372ab"
+    },
+    {
+      "title": "Modern Ghana - American hacker who went missing after conviction seen in Russia",
+      "url": "https://www.modernghana.com/videonews/abc/1/774733"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hacker",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 02:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZz3XxM1VLQbsyKTi6KWIkl_KjVc7Zy6QVj5HIAOqvXtzT6QBdKizEKz815p8",
+    "source": "WIRED",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+        "source": "WIRED",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZz3XxM1VLQbsyKTi6KWIkl_KjVc7Zy6QVj5HIAOqvXtzT6QBdKizEKz815p8"
+      },
+      {
+        "title": "Fugitive Andrew Mahn Says He Reached Russia a Day After Leaving New Hampshire in Rented Plane; FBI Leads Probe",
+        "source": "Avi-Go",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFrOMf4CgfYyderie9weIM_nYzrTW4v7N6WXljmEbWx0MF4GS1cWfJ0WnQKQA"
+      },
+      {
+        "title": "American hacker who went missing after conviction seen in Russia",
+        "source": "Modern Ghana",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuK69AXsSjt1lcgMAZ6_09DkvVhw0CGOdiHC-mY5jIk-1SOM6h07M2-JhdSkg"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "dcb51110be97d0bf",
+  "created_at": "2026-12-20T17:00:57.738803+05:30",
+  "image_retry_after": 1797788367,
+  "image_retry_version": 22
+}

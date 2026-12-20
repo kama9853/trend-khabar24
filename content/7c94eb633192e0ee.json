@@ -1,0 +1,68 @@
+{
+  "title": "Adelaide Weather Forecast: What to Expect for Sunday",
+  "description": "Get the latest weather outlook for Adelaide this Sunday, December 20th, with forecasts covering the city and surrounding areas.",
+  "category": "Weather",
+  "image_query": "Adelaide city skyline, weather forecast, sunny day in Adelaide",
+  "keywords": [
+    "Adelaide weather forecast",
+    "weather tomorrow Adelaide",
+    "Adelaide Sunday weather",
+    "Kensington Gardens weather"
+  ],
+  "paragraphs": [
+    "Residents in Adelaide are looking ahead to the weather forecast for Sunday, December 20th, as reported by Glam Adelaide. The outlook provides details on expected conditions for the city and the days following.",
+    "Local reports from Adelaide Now have also provided specific weather information for the Kensington Gardens area, offering residents a hyperlocal view of what to expect in the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Glam Adelaide - Adelaide weather forecast for Sunday December 20th and the days ahead",
+      "url": "https://glamadelaide.com.au/adelaide-weather-forecast-for-sunday-december-20th-and-the-days-ahead/"
+    },
+    {
+      "title": "Adelaide Now - Weather report for Kensington Gardens",
+      "url": "https://www.adelaidenow.com.au/messenger/east-hills/hyperlocal/heres-what-you-can-expect-with-todays-kensington-gardens-weather/news-story/e67fccc51bd59043f795cfa381c9c1ff"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather tomorrow",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Sun, 20 Dec 2026 02:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE9fOm90AKun5MpZqu_5-v8fVMYQTRQhjuHyo5U4zb-hCrqCUKt0NG_ViKDgU",
+    "source": "Glam Adelaide",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Adelaide weather forecast for Sunday December 20th and the days ahead",
+        "source": "Glam Adelaide",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE9fOm90AKun5MpZqu_5-v8fVMYQTRQhjuHyo5U4zb-hCrqCUKt0NG_ViKDgU"
+      },
+      {
+        "title": "Weather report for Kensington Gardens",
+        "source": "Adelaide Now",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdujBzKoFKDzfsvFI7fjEDy_uVl4Vbyacclfxc04BKnS1e04tOZCCDyAPq1ac"
+      },
+      {
+        "title": "Licensable picture: Hot Weather in Adelaide",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTByCrCW4BnL1ywPu5DvxkShhKGChXxHcbtZc9TgGTPa3a5-0Z9DYCcqTMoGRs"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "7c94eb633192e0ee",
+  "created_at": "2026-12-20T16:34:51.652749+05:30",
+  "image_retry_after": 1797788529,
+  "image_retry_version": 22
+}
