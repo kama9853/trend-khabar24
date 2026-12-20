@@ -1,0 +1,72 @@
+{
+  "title": "বার্সেলোনা ও মেসির ভাইয়ের বিরুদ্ধে কর ফাঁকির অভিযোগ",
+  "description": "স্প্যানিশ ক্লাব বার্সেলোনা এবং লিওনেল মেসির ভাইয়ের বিরুদ্ধে কর ফাঁকির অভিযোগে আইনি পদক্ষেপ নিয়েছে দেশটির সরকারি কৌঁসুলি।",
+  "category": "খেলাধুলা",
+  "image_query": "FC Barcelona logo, Lionel Messi, Spanish tax office building",
+  "keywords": [
+    "বার্সেলোনা কর ফাঁকি",
+    "লিওনেল মেসির ভাই",
+    "বার্সেলোনা আইনি সমস্যা",
+    "স্প্যানিশ ফুটবল সংবাদ"
+  ],
+  "paragraphs": [
+    "স্প্যানিশ ক্লাব বার্সেলোনা এবং লিওনেল মেসির ভাইয়ের বিরুদ্ধে কর ফাঁকির অভিযোগে মামলা দায়ের করেছে দেশটির সরকারি কৌঁসুলি। এল মুন্দোর প্রতিবেদন অনুযায়ী, দুই বছরে প্রায় ২.৭ মিলিয়ন ইউরো কর পরিশোধ না করার অভিযোগ উঠেছে তাদের বিরুদ্ধে।",
+    "ত্রিভুনা দে পালেন্সিয়ার তথ্যমতে, খেলোয়াড়দের চুক্তি ও নবায়ন সংক্রান্ত কমিশন বাবদ এই অর্থ নিয়ে কর কর্তৃপক্ষের নজরদারিতে রয়েছে ক্লাবটি। এছাড়া দিয়ারিও এএস জানিয়েছে, বর্তমান বোর্ড এই অনিয়মগুলো শনাক্ত করেছে।",
+    "এই বিষয়টি বর্তমানে আইনি প্রক্রিয়ার অধীনে থাকায় এর সত্যতা যাচাইয়ের জন্য অধিকতর পর্যালোচনার প্রয়োজন রয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+      "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
+    },
+    {
+      "title": "Tribuna de Palencia. - El Barça, bajo la lupa de Hacienda por 2,7 millones en comisiones de fichajes y renovaciones",
+      "url": "https://www.tribunapalencia.com/noticias/471050/el-barca-bajo-la-lupa-de-hacienda-por-2-7-millones-en-comisiones-de-fichajes-y-renovaciones"
+    },
+    {
+      "title": "Diario AS - La Junta actual detectó las irregularidades en las comisiones a representantes",
+      "url": "https://as.com/futbol/la-junta-actual-detecto-las-irregularidades-en-las-comisiones-a-representantes-f202612-n/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "messi barcelona",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrjzNwRlimAE1OcjaiLFV3V1zMAlC1DNpeutbO635fK9xrWfu80k7KkiWxATg",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrjzNwRlimAE1OcjaiLFV3V1zMAlC1DNpeutbO635fK9xrWfu80k7KkiWxATg"
+      },
+      {
+        "title": "El Barça, bajo la lupa de Hacienda por 2,7 millones en comisiones de fichajes y renovaciones",
+        "source": "Tribuna de Palencia.",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStk1wuaoHDKgIpFTH_SXN6_XlXUuN26hNh5L18hOJ6bJIWfvfF2h08EkLwMZ0"
+      },
+      {
+        "title": "La Junta actual detectó las irregularidades en las comisiones a representantes",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS74WAdKP-6OegPFIGEXks8ZJc5s5tZ0IzZBOVU4eejh4XxnHRfae2xB6OVid4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "f2fa8007d86092a8",
+  "created_at": "2026-12-20T11:11:02.071710+05:30"
+}

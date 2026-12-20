@@ -1,0 +1,77 @@
+{
+  "title": "Steigende Kosten und Versorgungsengpässe bei Lebensmitteln in Deutschland",
+  "description": "Aktuelle Berichte zeigen Herausforderungen bei der Lebensmittelversorgung, von steigenden Betriebsmittelkosten für Landwirte bis hin zu Aufnahmestopps bei Tafeln.",
+  "category": "Wirtschaft",
+  "image_query": "supermarket shelves, food supply, grocery shopping, agriculture",
+  "keywords": [
+    "Lebensmittelpreise",
+    "Landwirtschaft Kosten",
+    "Tafel Deutschland",
+    "Lebensmittelversorgung",
+    "Ernte 2027"
+  ],
+  "paragraphs": [
+    "Die deutsche Lebensmittelbranche steht vor verschiedenen Herausforderungen. Laut Berichten von agrarheute.com sehen sich Landwirte mit deutlich gestiegenen Kosten für Betriebsmittel wie Treibstoffe, Futter und Düngemittel konfrontiert. Gleichzeitig prognostiziert Capital.de für das Jahr 2027 Preissteigerungen bei bestimmten Lebensmitteln aufgrund von schlechten Ernten.",
+    "Die soziale Lage verschärft sich unterdessen: Wie die Tagesschau berichtet, verhängt mittlerweile jede fünfte Tafel in Deutschland einen Aufnahmestopp für neue Kunden. Währenddessen gibt es punktuelle Unterstützung, etwa durch Spendenaktionen wie die des Rotaryclubs Rottweil, der Lebensmittel an lokale Tafelläden lieferte."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Capital.de - Schlechte Ernten: Diese Lebensmittel werden 2027 teurer",
+      "url": "https://www.capital.de/wirtschaft-politik/schlechte-ernten--diese-lebensmittel-werden-2027-teurer-38670206.html"
+    },
+    {
+      "title": "agrarheute.com - Diesel, Futter, Düngemittel: Hier steigen die Kosten für Landwirte am stärksten",
+      "url": "https://www.agrarheute.com/management/betriebsfuehrung/betriebsmittelpreise-treibstoffe-kosten-40-prozent-mehr-jahr-644597"
+    },
+    {
+      "title": "tagesschau.de - Aufnahmestopp bei jeder 5. Tafel in Deutschland - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jQUhESUV1ME1lOUh4X1RtM1lNcm5pbTlzdXo2MkNMV0ROYWJIRkUwQzdaN1o0Y3VrTDhOUFpURk9NOGxWcFZtUnlfUXcxWlJYM1h4OXdlX3hJZXdxa2t3?oc=5"
+    },
+    {
+      "title": "NRWZ.de - Rotaryclub Rottweil liefert Lebensmittel im Wert von 2700 Euro an den Tafelladen - NRWZ.de",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc1kzcUhmWENKUm9hdkFva3lJeTVCSDBramlwVUd5WkdCY2Z2THVNWFFvSXI3aU1GQy1uZS03NWppTGpFeFA5QTViWGh0SG5ZcUQzQ2dNdDNKcmpnUVdyZDdydVJqSXdkdlpiSHlYOFg3OWdqMDJDekRlb0taRkFSbVFkQjB2U3NrSGEtODVUbWJCcDdvQWhYWExDOWg0cmxvSjBnXzBKVlg3a0Q1Z2Ytb1JNcEo5YzJJNTAyR3hFMnZwYnlaWEE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lebensmittel",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr0sYXxqnDVqbt18RN9XhIwqUQ9Bu8UciecsBhwUdnX3XupQJDN36XGmZEfcg",
+    "source": "Capital.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Schlechte Ernten: Diese Lebensmittel werden 2027 teurer",
+        "source": "Capital.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr0sYXxqnDVqbt18RN9XhIwqUQ9Bu8UciecsBhwUdnX3XupQJDN36XGmZEfcg"
+      },
+      {
+        "title": "Diesel, Futter, Düngemittel: Hier steigen die Kosten für Landwirte am stärksten",
+        "source": "agrarheute.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCjbb74oaOmGka28ptf2TR2Q7tPmKpS_9wswyA8EngJY1vnYwa6onDSzIveSE"
+      },
+      {
+        "title": "Eierpreise steigen um 4,7 Prozent – Hähnchenpreise geben im Oktober nach",
+        "source": "Geflügelnews",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOfJstuQBhHBykF7tEDxvEmvdxx5nMUf5IPTFqU_o-T2dHR01cxs-qcqJSqlk"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "ba0b361d927e499a",
+  "created_at": "2026-12-20T10:59:53.123628+05:30"
+}

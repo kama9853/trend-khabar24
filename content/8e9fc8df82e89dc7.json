@@ -1,0 +1,71 @@
+{
+  "title": "Migrant Launches Legal Action Against UK Over Channel Crossing Deaths",
+  "description": "A Somali migrant is suing the British government, alleging a failure to rescue passengers during a fatal small boat crossing in the English Channel.",
+  "category": "News",
+  "image_query": "English Channel small boat, UK border force patrol, migrant crisis",
+  "keywords": [
+    "migrant sues UK",
+    "Channel crossing rescue",
+    "small boat migrant",
+    "UK government legal action"
+  ],
+  "paragraphs": [
+    "A Somali migrant has initiated legal action against the United Kingdom, alleging that the government failed to rescue passengers during a fatal small boat crossing in the English Channel. According to reports from The Telegraph, The Times, and GB News, the claimant is seeking accountability for the deaths of 31 individuals who perished during the incident.",
+    "The legal challenge centers on claims regarding the state's responsibility to intervene and provide assistance to migrants in distress at sea. While separate reports indicate a recent maritime tragedy involving a dinghy off the coast of Lampedusa, Italy, the legal proceedings against the UK government specifically concern the incident in the English Channel."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Telegraph - Migrant sues Britain over small boat deaths",
+      "url": "https://www.telegraph.co.uk/news/2026/12/18/small-boat-migrant-suing-britain-dinghy/"
+    },
+    {
+      "title": "The Times - Somali migrant sues UK for not rescuing him after Channel disaster",
+      "url": "https://www.thetimes.com/uk/law/article/somali-migrant-sues-britain-small-boat-deaths-ddglx9jvm"
+    },
+    {
+      "title": "GB News - Small boat migrant sues Britain for failing to rescue 31 passengers killed in Channel crossing",
+      "url": "https://www.gbnews.com/news/migrant-crisis-somali-sues-britain-rescue-passengers-killed-channel"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dinghy",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9fBOyyb6v-t9g4_WLD3wD4_j4fQWB9Wf8cKqdGGwBWXXTwyGVmgtuCGRJDeY",
+    "source": "The Telegraph",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Migrant sues Britain over small boat deaths",
+        "source": "The Telegraph",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9fBOyyb6v-t9g4_WLD3wD4_j4fQWB9Wf8cKqdGGwBWXXTwyGVmgtuCGRJDeY"
+      },
+      {
+        "title": "Somali migrant sues UK for not rescuing him after Channel disaster",
+        "source": "The Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO3O5yBCuUAOdUR254_qC-_rmPZz4ZMb1JMhgmiC8BeqA2PGKSTlBvKhu7FSw"
+      },
+      {
+        "title": "Small boat migrant sues Britain for failing to rescue 31 passengers killed in Channel crossing",
+        "source": "GB News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvWibjwV9r55Y19dm2qKWCgNnsv9bykF14pg6R0rcZs3Xg7hyJ453hhmNFs9s"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "8e9fc8df82e89dc7",
+  "created_at": "2026-12-20T11:08:11.983778+05:30"
+}

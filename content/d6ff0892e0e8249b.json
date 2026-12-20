@@ -1,0 +1,66 @@
+{
+  "title": "NBA : Les Lakers s'imposent face aux Nuggets à Denver",
+  "description": "Les Los Angeles Lakers ont remporté leur confrontation face aux Denver Nuggets sur le score de 114 à 106, poursuivant ainsi leur dynamique positive.",
+  "category": "Sport",
+  "image_query": "Los Angeles Lakers vs Denver Nuggets basketball game",
+  "keywords": [
+    "Nuggets Lakers",
+    "résultat NBA",
+    "Lakers victoire",
+    "NBA Denver Los Angeles"
+  ],
+  "paragraphs": [
+    "Les Los Angeles Lakers ont battu les Denver Nuggets avec un score final de 114 à 106. Cette rencontre, qui s'est tenue dans le cadre du calendrier NBA, marquait une étape importante pour la franchise de Los Angeles qui visait une quatrième victoire consécutive.",
+    "Avant cette confrontation, les médias spécialisés soulignaient l'intégration de nouveaux joueurs au sein de l'effectif des Nuggets. De son côté, Austin Reaves a récemment été mis en avant pour ses performances individuelles, ayant notamment enregistré 27 points et huit passes décisives lors de ses précédentes sorties."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+      "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers"
+    },
+    {
+      "title": "RDS - Lakers 114 – Nuggets 106 - RDS",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjFCbmw4V0Q1bHdrRlN4eEdET0tMNWhwZ0dNN1JFaUVXdnI0R1VISW4xb3BELXJKcjdmZGtZQXdncjFNVml5ckcxS21aX2F3a0N6MHFYYm5INWN3bnh1cWtEZmNpUGEyX0E0eTEwaHhva24wWjN1TzN6THZ4RFoyLQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nuggets – lakers",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk"
+      },
+      {
+        "title": "Austin Reaves News: Scores 27 points with eight dimes",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNjXmF87wIrjBZJ3Kd40G9ZIhjmIFSc60lmtTZq-BXzPvBZ5QQ70_kyKKeRuc"
+      },
+      {
+        "title": "Nuggets vs. Lakers Preview: Los Angeles Brings Three-Game Win Streak to Denver",
+        "source": "Athlon Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWRc87gqzqtE4-AX5m59jPdaAj2oP0eG4NnPzKGtrAedrj1R20OB-eVTMsaoU"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "d6ff0892e0e8249b",
+  "created_at": "2026-12-20T11:01:42.318379+05:30"
+}

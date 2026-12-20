@@ -1,0 +1,66 @@
+{
+  "title": "沖縄100Kウルトラマラソン、悪天候により開催中止",
+  "description": "2026年12月20日に開催が予定されていた「沖縄100Kウルトラマラソン」は、悪天候のため中止となりました。",
+  "category": "スポーツ",
+  "image_query": "Okinawa marathon, running event, heavy rain, race cancellation",
+  "keywords": [
+    "沖縄100Kウルトラマラソン",
+    "マラソン中止",
+    "沖縄 マラソン",
+    "ウルトラマラソン"
+  ],
+  "paragraphs": [
+    "2026年12月20日に開催が予定されていた「沖縄100Kウルトラマラソン」が、悪天候の影響により中止となったことが報じられました。",
+    "同大会には3部門で計1497人の参加が予定されていましたが、琉球新報や47NEWSなどの報道によると、悪天候を理由に競技の中止が決定しました。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "琉球新報デジタル - 【速報】悪天候で競技中止、沖縄100Kウルトラマラソン",
+      "url": "https://ryukyushimpo.jp/news/entry-5645391.html"
+    },
+    {
+      "title": "47NEWS - 【速報】悪天候で競技中止、沖縄100Kウルトラマラソン",
+      "url": "https://www.47news.jp/15405169.html"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ウルトラマラソン",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 19 Dec 2026 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq325x56o4Wx_2qD1J_LUKYARpZxtoD02TGw0XlGJu-3_orSQieSpsTxnU3B8",
+    "source": "琉球新報デジタル",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【速報】悪天候で競技中止、沖縄100Kウルトラマラソン",
+        "source": "琉球新報デジタル",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq325x56o4Wx_2qD1J_LUKYARpZxtoD02TGw0XlGJu-3_orSQieSpsTxnU3B8"
+      },
+      {
+        "title": "【速報】悪天候で競技中止、沖縄100Kウルトラマラソン",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBrZa0FkEcQlm_Ak4j-R3W2xYSof68xtCtvhQ5nS_kjgRjS1z0o1Jkbm_uMIE"
+      },
+      {
+        "title": "沖縄100Kウルトラマラソン あす20日号砲、3部門に1497人参加 与那古浜公園周辺が一部規制【規制図あり】",
+        "source": "UQライフ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnmXgSSWIgm_zoOULcQcnc4rs2ci5kjbqtJ51Rw4a6HtdOji6iikpJyk0yQww"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "237d6b562acb28fc",
+  "created_at": "2026-12-20T11:14:00.054185+05:30"
+}

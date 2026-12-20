@@ -1,0 +1,81 @@
+{
+  "title": "UK Government Releases Data on Foreign National Convictions",
+  "description": "The UK government has published official statistics regarding convictions of foreign nationals following a legal challenge, sparking debate over crime figures.",
+  "category": "Politics",
+  "image_query": "UK government building, Westminster, legal documents, statistics",
+  "keywords": [
+    "government migrant crime data",
+    "foreign national conviction statistics",
+    "UK crime data",
+    "migrant crime figures"
+  ],
+  "paragraphs": [
+    "The UK government has published official data concerning convictions of foreign nationals following a legal challenge. The release of these statistics, which was confirmed by the BBC and the government's own fact sheet, provides information on the breakdown of convictions by nationality.",
+    "The publication of the data has drawn significant attention, with various outlets reporting differing interpretations of the figures. The Times and The Sun reported that foreign nationals accounted for more than one in four rape and sexual assault convictions, while The Telegraph cited figures suggesting foreign nationals were behind one in six sex crime convictions. The government's release follows sustained pressure regarding the transparency of these statistics."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "title": "BBC - Government publishes data on foreign national convictions after legal challenge",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o"
+    },
+    {
+      "title": "GOV.UK - Conviction data by nationality: fact sheet",
+      "url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet"
+    },
+    {
+      "title": "The Times - Crime data links foreign nationals to 1 in 4 rape convictions",
+      "url": "https://www.thetimes.com/uk/crime/article/foreign-nationals-crime-figures-rape-w0s32fgh6"
+    },
+    {
+      "title": "The Telegraph - Foreign nationals behind one in six sex crime convictions - The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1dmV2VqUzU4UHFsa0tDazg1anF2OWVxeUlCeUtSZG5iNUJRbEx2LW1Hc1IwcGdVTkUzVENTN1RBNnpoNnQ0Tmtva0FqUy00R2ZmQnZaeXQ5SERlMDVtZDFlRWx0MF8xMFUwYnd3QmFCcGFYQ2Q1UGhTQW1yVHc3aVpXRWYxNXZtMkVwdXZuN0hjS255LVUtQlNQYTh2NE5G?oc=5"
+    },
+    {
+      "title": "The Sun - Foreign nationals committed more than 1 in 4 rapes & sexual assaults last year - The Sun",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFQxNHhtSk9hbHpyb2hXVl9BelUyU2RfMVB5bHQtVXFQT1p4OHNNRVRFeTdtZm1Uakl5ODY1aU5vRlhKdThKby10OWZPbFB5dklFOUcwOThYREhTelR4MV81X2ozQXNRZEhuTkQxcy0xY29mMHRMeTktQm5VUTVuSE96MFh4VlE4bW13RWs2WnJXTnd1V3E3cQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "government migrant crime data",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPVjrYFd75q-PHQ13gwwjeDnShQiUiowJmDsiycFdHUxtUt82C4S4XSrCVzAI",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Government publishes data on foreign national convictions after legal challenge",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPVjrYFd75q-PHQ13gwwjeDnShQiUiowJmDsiycFdHUxtUt82C4S4XSrCVzAI"
+      },
+      {
+        "title": "Conviction data by nationality: fact sheet",
+        "source": "GOV.UK",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8fAMyhuoU56dU5w03gBAxykeO75ZLdVuvELiQ-BpegL7LjWwdC3tI9NPqjV4"
+      },
+      {
+        "title": "Crime data links foreign nationals to 1 in 4 rape convictions",
+        "source": "The Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6k2NEFAG82iLrMK0ZvHFNUQampEYXjvoFkb1v1LwZxW_eNwUQDwa-uk1Foq8"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "8c0b46f35bf36a7a",
+  "created_at": "2026-12-20T10:57:33.578051+05:30"
+}
