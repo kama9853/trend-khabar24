@@ -1,0 +1,73 @@
+{
+  "title": "এআই কোড যাচাইয়ের জন্য অ্যানথ্রপিকের নতুন প্রোগ্রামিং ভাষা 'র‍্যাটল'",
+  "description": "এআই-জেনারেটেড কোড যাচাই করার লক্ষ্যে অ্যানথ্রপিক 'র‍্যাটল' নামে একটি নতুন প্রোগ্রামিং ভাষা উন্মুক্ত করেছে, যা নিয়ে ডেভেলপারদের মধ্যে মিশ্র প্রতিক্রিয়া দেখা দিয়েছে।",
+  "category": "প্রযুক্তি",
+  "image_query": "Anthropic Rattle programming language code interface",
+  "keywords": [
+    "অ্যানথ্রপিক র‍্যাটল",
+    "Anthropic Rattle programming language",
+    "এআই কোড যাচাই",
+    "প্রোগ্রামিং ভাষা"
+  ],
+  "paragraphs": [
+    "কৃত্রিম বুদ্ধিমত্তা বা এআই দ্বারা তৈরি কোড যাচাই করার উদ্দেশ্যে অ্যানথ্রপিক 'র‍্যাটল' (Rattle) নামক একটি নতুন প্রোগ্রামিং ভাষা নিয়ে এসেছে। দ্য নিউ স্ট্যাকের প্রতিবেদন অনুযায়ী, এই ভাষাটি মূলত কোডের নির্ভুলতা নিশ্চিত করার জন্য তৈরি করা হয়েছে, তবে এর কার্যকারিতা নিয়ে কিছু সীমাবদ্ধতার কথাও উঠে এসেছে।",
+    "এমএলকিউ ডট এআই (MLQ.ai)-এর তথ্যমতে, র‍্যাটল ডেভেলপারদের মাঝে বেশ জনপ্রিয়তা পেয়েছে এবং গিটহাবে ১০ হাজারেরও বেশি স্টার অর্জন করেছে। তবে কিছু ডেভেলপার এই ভাষার পার্সারে ঘাটতি খুঁজে পেয়েছেন। এছাড়া ন্যাশিওনালের প্রতিবেদন অনুযায়ী, রিমান হাইপোথিসিসের প্রমাণ যাচাইয়ের ক্ষেত্রেও এই টুলটি ব্যবহৃত হয়েছে বলে দাবি করা হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The New Stack - Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+    },
+    {
+      "title": "MLQ.ai - Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+      "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/"
+    },
+    {
+      "title": "Nacionale - Did Anthropic's Rattle check the Riemann hypothesis proof? Yes, a second proof assistant accepted it",
+      "url": "https://www.nacionale.com/en/articles/did-anthropic-rattle-check-riemann-hypothesis-proof-antt-second-checker-explained"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "anthropic rattle programming language",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2K4C_vTp0vA0qbakYwD_Vv0qSYPt_IyjAt7w5H3HoGOfKpOEAWyPV9nIH6s",
+    "source": "The New Stack",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+        "source": "The New Stack",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2K4C_vTp0vA0qbakYwD_Vv0qSYPt_IyjAt7w5H3HoGOfKpOEAWyPV9nIH6s"
+      },
+      {
+        "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+        "source": "MLQ.ai",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR_Grfqu9S9od8CjmXQyXFWc3UHfsCxzjun-jnZUL3O7C97dMr1BO0iinaF4k"
+      },
+      {
+        "title": "Did Anthropic's Rattle check the Riemann hypothesis proof? Yes, a second proof assistant accepted it",
+        "source": "Nacionale",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsS_xgalx591EIpZzGGTFLzjoNLVYPITdqdpIZ8GHzWrh_dsXNFW0vw_WTRs4"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "04e27dfd226a7769",
+  "created_at": "2026-12-20T21:49:43.335221+05:30",
+  "image_retry_after": 1797805499,
+  "image_retry_version": 22
+}

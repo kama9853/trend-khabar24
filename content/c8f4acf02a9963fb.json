@@ -1,0 +1,73 @@
+{
+  "title": "Stéphane Bern conteste le remplacement des vitraux de Notre-Dame de Paris",
+  "description": "L'animateur et défenseur du patrimoine Stéphane Bern exprime son opposition au remplacement des vitraux historiques de la cathédrale Notre-Dame de Paris par des créations contemporaines.",
+  "category": "Culture",
+  "image_query": "Stéphane Bern Notre-Dame de Paris cathedral stained glass",
+  "keywords": [
+    "Stéphane Bern Notre-Dame",
+    "vitraux Notre-Dame de Paris",
+    "patrimoine Stéphane Bern",
+    "polémique vitraux Notre-Dame"
+  ],
+  "paragraphs": [
+    "Stéphane Bern a vivement critiqué la décision de remplacer les vitraux historiques de 1864 de la cathédrale Notre-Dame de Paris. L'animateur, figure engagée dans la préservation du patrimoine, a qualifié cette initiative de « fait du prince » et a affirmé, selon Le Figaro, que ces nouveaux vitraux seraient illégaux.",
+    "Dans ses déclarations relayées par plusieurs médias, dont Le Point et Gala, Stéphane Bern a également déploré une forme de contradiction de la part d'Emmanuel Macron concernant ce projet de restauration. Cette prise de position s'inscrit dans un contexte de débats plus larges portés par l'animateur sur la gestion du patrimoine français."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Point - Vitraux de Notre-Dame : Stéphane Bern déplore que Macron ait « oublié son propre mensonge »",
+      "url": "https://www.lepoint.fr/societe/vitraux-de-notre-dame-stephane-bern-deplore-que-macron-ait-oublie-son-propre-mensonge-FIK3Z6GNYRCQLJQ3U33MENMG7M/"
+    },
+    {
+      "title": "Gala - “Le fait du prince” : Stéphane Bern remonté contre Emmanuel Macron après le remplacement des vitraux historiques de 1864 à Notre-Dame de Paris",
+      "url": "https://www.gala.fr/politique/le-fait-du-prince-stephane-bern-remonte-contre-emmanuel-macron-apres-le-remplacement-des-vitraux-historiques-de-1864-a-notre-dame-de-paris-20261218"
+    },
+    {
+      "title": "Le Figaro - Stéphane Bern : « Les nouveaux vitraux de Notre-Dame de Paris sont illégaux ! »",
+      "url": "https://www.lefigaro.fr/culture/stephane-bern-les-nouveaux-vitraux-de-notre-dame-de-paris-sont-illegaux-20261217"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stéphane bern",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 07:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6NUo9yBPMaLWUSHzizVPIMGd6AiTPGpZIIrAstOrzbbtr1bpw_KDt5bzAlEQ",
+    "source": "Le Point",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Vitraux de Notre-Dame : Stéphane Bern déplore que Macron ait « oublié son propre mensonge »",
+        "source": "Le Point",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6NUo9yBPMaLWUSHzizVPIMGd6AiTPGpZIIrAstOrzbbtr1bpw_KDt5bzAlEQ"
+      },
+      {
+        "title": "“Le fait du prince” : Stéphane Bern remonté contre Emmanuel Macron après le remplacement des vitraux historiques de 1864 à Notre-Dame de Paris",
+        "source": "Gala",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPU_TR0qM1lTV0fzDskRehvqp6octJz1e0fw13do4bepJTsDwcflTWIoQ2ci8"
+      },
+      {
+        "title": "Stéphane Bern : « Les nouveaux vitraux de Notre-Dame de Paris sont illégaux ! »",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrdKgGp2CLj8bVi-JGCMCabSBITCipUuImrbM3zZdSLQOhOWiszptrqtLshg"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "c8f4acf02a9963fb",
+  "created_at": "2026-12-20T21:47:17.206997+05:30",
+  "image_retry_after": 1797805593,
+  "image_retry_version": 22
+}

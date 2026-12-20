@@ -1,0 +1,73 @@
+{
+  "title": "アーセナル対マンチェスター・ユナイテッド：プレミアリーグ注目の一戦",
+  "description": "プレミアリーグのアーセナル対マンチェスター・ユナイテッド戦の最新情報。両チームのスタメンや試合の展望をまとめました。",
+  "category": "スポーツ",
+  "image_query": "Arsenal vs Manchester United Premier League match",
+  "keywords": [
+    "アーセナル",
+    "マンチェスター・ユナイテッド",
+    "プレミアリーグ",
+    "サッカー試合速報"
+  ],
+  "paragraphs": [
+    "プレミアリーグのアーセナル対マンチェスター・ユナイテッド戦が開催され、注目を集めています。BBCおよびガーディアン紙が試合のライブ更新を行っています。",
+    "アーセナルの公式発表によると、守備陣にはコンサとヒンカピエが起用される見込みです。両チームの戦力や過去の対戦成績については、各メディアが詳細なプレビューを報じています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Arsenal.com - Team news: Konsa and Hincapie come into defence",
+      "url": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
+    },
+    {
+      "title": "The Guardian - Arsenal v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+    },
+    {
+      "title": "BBC - Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arsenal vs man utd",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxFXC0r0elXFiZN1QKxNhFb-NWaj9eiues3_WQQ7d75vEE60ASkrXdO-YXfic",
+    "source": "Arsenal.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Team news: Konsa and Hincapie come into defence",
+        "source": "Arsenal.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxFXC0r0elXFiZN1QKxNhFb-NWaj9eiues3_WQQ7d75vEE60ASkrXdO-YXfic"
+      },
+      {
+        "title": "Arsenal v Manchester United: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiGyDEVDEz0Zr9w3DnTvER0TbvhD0vdOIlEVpCl5bKF6HSb6pDRzbEf-Fu1iU"
+      },
+      {
+        "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "da7d074320e65ea3",
+  "created_at": "2026-12-20T21:45:02.781042+05:30",
+  "image_retry_after": 1797805598,
+  "image_retry_version": 22
+}

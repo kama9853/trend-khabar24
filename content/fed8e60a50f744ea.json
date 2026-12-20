@@ -1,0 +1,73 @@
+{
+  "title": "Arsenal gegen Manchester United: Premier-League-Duell im Fokus",
+  "description": "Informationen zum Premier-League-Spiel zwischen Arsenal und Manchester United sowie aktuelle Berichterstattung zur Lage bei den Red Devils.",
+  "category": "Sport",
+  "image_query": "Arsenal vs Manchester United football match, Emirates Stadium, Premier League",
+  "keywords": [
+    "Arsenal gegen Manchester United",
+    "Premier League heute",
+    "Arsenal Manchester United Vorschau",
+    "Fußball England aktuell"
+  ],
+  "paragraphs": [
+    "In der englischen Premier League steht die Begegnung zwischen Arsenal und Manchester United an. Die BBC und The Guardian begleiten das Aufeinandertreffen der beiden Traditionsvereine mit einer ausführlichen Berichterstattung, die neben Team-News auch statistische Daten und direkte Vergleiche umfasst.",
+    "Während der Fokus auf dem direkten Duell liegt, gibt es bei Manchester United auch abseits des Platzes Gesprächsstoff. Laut ESPN äußerte sich Matheus Cunha besorgt über die aktuelle Situation des Vereins und betonte, dass man vergessen habe, wofür Manchester United stehe, während das Thema Abstiegskampf in den Raum gestellt wurde."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+    },
+    {
+      "title": "The Guardian - Arsenal v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+    },
+    {
+      "title": "ESPN - Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
+      "url": "https://www.espn.co.uk/football/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arsenal vs man utd",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E"
+      },
+      {
+        "title": "Arsenal v Manchester United: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiGyDEVDEz0Zr9w3DnTvER0TbvhD0vdOIlEVpCl5bKF6HSb6pDRzbEf-Fu1iU"
+      },
+      {
+        "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGXCeI0x6euTkzs6p-TUB9XKUlp4QVgabDqKGpwNakU-faJUmrw25qJ1gTzMw"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "fed8e60a50f744ea",
+  "created_at": "2026-12-20T21:38:08.202277+05:30",
+  "image_retry_after": 1797805701,
+  "image_retry_version": 22
+}

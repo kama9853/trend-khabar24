@@ -1,0 +1,73 @@
+{
+  "title": "Jey Uso reivindica golpe icônico de The Rock na WWE",
+  "description": "O lutador Jey Uso declarou ser o novo dono do famoso golpe 'People's Elbow', anteriormente associado a The Rock, gerando repercussão no mundo do wrestling.",
+  "category": "Entretenimento",
+  "image_query": "Jey Uso WWE wrestling ring",
+  "keywords": [
+    "Jey Uso The Rock",
+    "People's Elbow WWE",
+    "golpe de The Rock",
+    "notícias WWE"
+  ],
+  "paragraphs": [
+    "O lutador da WWE Jey Uso afirmou ser o proprietário do 'People's Elbow', um dos golpes mais icônicos da carreira de Dwayne 'The Rock' Johnson. A declaração tem gerado discussões entre fãs e especialistas sobre a apropriação de movimentos clássicos dentro da organização.",
+    "A informação foi reportada por diversos veículos especializados, incluindo NewsBreak, TJR Wrestling e Athlon Sports, que destacam a reivindicação de Jey Uso sobre o movimento característico de The Rock."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NewsBreak: Local News & Alerts - Jey Uso Claims Ownership Of The Rock’s Signature Move, Trick Williams Loses His Cool",
+      "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5080512965827-jey-uso-claims-ownership-of-the-rock-s-signature-move-trick-williams-loses-his-cool"
+    },
+    {
+      "title": "TJR Wrestling - WWE Star Claims The Rock’s People’s Elbow As His Own",
+      "url": "https://tjrwrestling.net/news/wwe-star-claims-the-rocks-peoples-elbow-as-his-own/"
+    },
+    {
+      "title": "Athlon Sports - Jey Uso Claims The Rock’s Iconic Wrestling Move",
+      "url": "https://athlonsports.com/wrestling/jey-uso-claims-the-rocks-iconic-wrestling-move"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "the rock",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXNCacHMJTPK701phh4HDExDtM4XiuvPzxc998yh5rA5oPYevJPcPCWxTcseQ",
+    "source": "NewsBreak: Local News & Alerts",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jey Uso Claims Ownership Of The Rock’s Signature Move, Trick Williams Loses His Cool",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXNCacHMJTPK701phh4HDExDtM4XiuvPzxc998yh5rA5oPYevJPcPCWxTcseQ"
+      },
+      {
+        "title": "WWE Star Claims The Rock’s People’s Elbow As His Own",
+        "source": "TJR Wrestling",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsdbysxBm9exBOn2GBIU7kxkwSTKlU7_4nZUT-lnsxg1s6jMWW7jbAoKO7gdI"
+      },
+      {
+        "title": "Jey Uso Claims The Rock’s Iconic Wrestling Move",
+        "source": "Athlon Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0_8EdGn-YU5oIAeQUjIDTrbZRdELKkxP2I9int-Ur9Hg0XqybJMsDqqmaCGw"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "51691fe8cefeb89d",
+  "created_at": "2026-12-20T21:44:45.178607+05:30",
+  "image_retry_after": 1797805601,
+  "image_retry_version": 22
+}

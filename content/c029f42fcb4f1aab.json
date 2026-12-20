@@ -1,0 +1,76 @@
+{
+  "title": "Lyon : un chien attaque deux passants dans le quartier de la Guillotière",
+  "description": "Deux personnes ont été blessées par un chien dans le quartier de la Guillotière à Lyon, nécessitant l'intervention des forces de l'ordre qui ont ouvert le feu.",
+  "category": "Faits divers",
+  "image_query": "Lyon Guillotiere street police intervention",
+  "keywords": [
+    "Lyon Guillotière",
+    "attaque chien Lyon",
+    "police Lyon",
+    "faits divers Lyon"
+  ],
+  "paragraphs": [
+    "Une intervention policière a eu lieu dans le quartier de la Guillotière à Lyon après qu'un chien, décrit par plusieurs sources comme étant de type pitbull, a attaqué et blessé deux passants sur la voie publique.",
+    "Face à la dangerosité de l'animal, les policiers ont été contraints d'ouvrir le feu. Les circonstances précises de l'incident font l'objet d'une attention particulière suite aux signalements rapportés par Le Progrès, Actu.fr, Lyon Capitale et Radio SCOOP."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Le Progrès - Lyon. Un chien incontrôlable blesse deux passants à la Guillotière, la police ouvre le feu",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/20/un-chien-incontrolable-blesse-deux-passants-a-la-guillotiere-la-police-ouvre-le-feu"
+    },
+    {
+      "title": "Actu.fr - Un chien de type pitbull mord deux passants sur une place à Lyon, les policiers ouvrent le feu",
+      "url": "https://actu.fr/auvergne-rhone-alpes/lyon_69123/un-chien-de-type-pitbull-mord-deux-passants-sur-une-place-a-lyon-les-policiers-ouvrent-le-feu_65204203.html"
+    },
+    {
+      "title": "Lyon Capitale - Un chien attaque deux passants près de la Guillotière, la police ouvre le feu",
+      "url": "https://www.lyoncapitale.fr/actualite/un-chien-attaque-deux-passants-pres-de-la-guillotiere-la-police-ouvre-le-feu"
+    },
+    {
+      "title": "Radio SCOOP - Lyon : un chien attaque deux passants à la Guillotière, la police ouvre le feu - Radio SCOOP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBKOVFTU1FNMzFCZ0FZRjRiR0xvUThvWW5EWWRCRHRLeWlOeVpuV1VNWHJ4REF0TW0xdFhyOV8zMlZWZlVTUzVfcjhfZnFUZVIwenJTQ3FOUy01bXBXU3djR010Q1Nvdm84MmVqOXRoUkc0bUpPQjlDNjRrVlNlS1pETC13S0VOaVR2XzIzN3V1cVRSTnhjU1QtbjlmWTZvMGt6clhBay1PclNQSUtPR0xsZGU2UQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lyon",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3gF5h-99KvBkxu7aR5ptSbuw4UfjzZCMoYfYEEU1OBZvuJ3qEhG8wLhn5ERI",
+    "source": "Le Progrès",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Lyon. Un chien incontrôlable blesse deux passants à la Guillotière, la police ouvre le feu",
+        "source": "Le Progrès",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3gF5h-99KvBkxu7aR5ptSbuw4UfjzZCMoYfYEEU1OBZvuJ3qEhG8wLhn5ERI"
+      },
+      {
+        "title": "Un chien de type pitbull mord deux passants sur une place à Lyon, les policiers ouvrent le feu",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTagHjzEsLwC3o5VihcoAtlLMFkG6xJJLEyWMr5stjPWrE0uVpk9zpX9W699Nw"
+      },
+      {
+        "title": "Un chien attaque deux passants près de la Guillotière, la police ouvre le feu",
+        "source": "Lyon Capitale",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo0U3z2kLJJLqa8isN0FNk1kvQHtZuVxMCGQpTcKjZBDKU_uppTEFOQ5FdAOs"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "c029f42fcb4f1aab",
+  "created_at": "2026-12-20T21:38:17.089669+05:30"
+}

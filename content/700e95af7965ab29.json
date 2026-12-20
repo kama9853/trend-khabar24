@@ -1,0 +1,73 @@
+{
+  "title": "La crisis hídrica en el Amazonas cuestiona la dependencia de Brasil de la energía hidroeléctrica",
+  "description": "Una severa crisis de agua en la región amazónica pone en duda la estabilidad del suministro eléctrico brasileño ante el aumento de la demanda de los centros de datos.",
+  "category": "Medio ambiente",
+  "image_query": "Amazon river drought, Brazil hydropower dam, environmental crisis",
+  "keywords": [
+    "crisis hídrica Amazonas",
+    "energía hidroeléctrica Brasil",
+    "sequía Amazonas",
+    "impacto centros de datos Brasil"
+  ],
+  "paragraphs": [
+    "La región amazónica atraviesa una grave crisis hídrica que ha comenzado a cuestionar la dependencia de Brasil respecto a la energía hidroeléctrica. Según reportes de 'couriernews.com' y 'United News of Bangladesh', esta situación se ve agravada por la creciente demanda energética impulsada por la expansión de los centros de datos en el país.",
+    "Paralelamente, monitores comunitarios han advertido sobre los riesgos que los planes de gestión de agua, como los asociados a la central de Belo Monte, representan para las inundaciones estacionales vitales para el ecosistema, lo que añade una capa de preocupación sobre la sostenibilidad de la infraestructura hídrica actual."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Superpower Daily - Belo Monte water plan risks vital seasonal flooding, community monitors warn",
+      "url": "https://superpowerdaily.com/posts/belo-monte-water-plan-risks-vital-seasonal-flooding-community-monitors-warn"
+    },
+    {
+      "title": "United News of Bangladesh - Amazon water crisis raises questions over Brazil's hydropower reliance as data centre demand grows",
+      "url": "https://unb.com.bd/category/World/amazon-water-crisis-raises-questions-over-brazils-hydropower-reliance-as-data-centre-demand-grows/203223"
+    },
+    {
+      "title": "couriernews.com - A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+      "url": "https://www.couriernews.com/news/world/a-water-crisis-in-the-amazon-tests-brazil-s-reliance-on-hydropower-as-data-centers/article_c98df23c-9c65-51c3-bca8-b9a47bf0f99d.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "crisis",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS9b4_Knq31NUIvn2TwweFsK55GrADaRj9T8OWlAuLpaSvxs5ID2ts-bs8Lhk",
+    "source": "Superpower Daily",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Belo Monte water plan risks vital seasonal flooding, community monitors warn",
+        "source": "Superpower Daily",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRS9b4_Knq31NUIvn2TwweFsK55GrADaRj9T8OWlAuLpaSvxs5ID2ts-bs8Lhk"
+      },
+      {
+        "title": "Amazon water crisis raises questions over Brazil's hydropower reliance as data centre demand grows",
+        "source": "United News of Bangladesh",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfBlQ0ob86Lh-TdQjcqhFoueWnZ6vx9A4ej0gd8bFUtLYZGJIxnPkoq9UBCM4"
+      },
+      {
+        "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+        "source": "couriernews.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVS1WqPEOgIGkpAA6qULMKQzhfPy7yk778VULKie5Qc7BMt6jTdc6vEmhRxA"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "700e95af7965ab29",
+  "created_at": "2026-12-20T21:52:26.526105+05:30",
+  "image_retry_after": 1797805468,
+  "image_retry_version": 22
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Gasalarm in Meerane: Feuerwehr verhindert Explosion",
+  "description": "In Meerane konnte die Feuerwehr einen gefährlichen Gasaustritt rechtzeitig stoppen. Ein Funke hätte laut Einsatzkräften für eine Explosion ausgereicht.",
+  "category": "Nachrichten",
+  "image_query": "fire department gas leak emergency operation",
+  "keywords": [
+    "Gasalarm Meerane",
+    "Feuerwehreinsatz Meerane",
+    "Gasleck verhindert",
+    "Radio Zwickau Nachrichten"
+  ],
+  "paragraphs": [
+    "In Meerane kam es zu einem gefährlichen Zwischenfall, bei dem ein Gasaustritt die Einsatzkräfte forderte. Wie unter anderem Radio Zwickau und die Freie Presse berichten, konnte eine drohende Gasexplosion durch das schnelle Eingreifen der Feuerwehr verhindert werden.",
+    "Die Einsatzkräfte betonten laut TAG24, dass die Situation äußerst kritisch war und bereits ein einzelner Funke ausgereicht hätte, um eine Explosion auszulösen. Der Vorfall konnte glücklicherweise ohne weitere Schäden unter Kontrolle gebracht werden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Freie Presse - Gas-Explosion in Meerane verhindert: Ein Funke hätte genügt",
+      "url": "https://www.freiepresse.de/zwickau/glauchau/gas-explosion-in-meerane-verhindert-ein-funke-haette-genuegt-artikel14527497"
+    },
+    {
+      "title": "Radio Zwickau - Das war knapp!",
+      "url": "https://www.radiozwickau.de/beitrag/das-war-knapp-896922/"
+    },
+    {
+      "title": "TAG24 - Ein Funke hätte genügt! Feuerwehr rückt zu Gasalarm aus",
+      "url": "https://www.tag24.de/thema/feuerwehreinsatz-heute/ein-funke-haette-genuegt-feuerwehr-rueckt-zu-gasalarm-aus-3558876"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "radio zwickau",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2OVtK6KNqfG9-Q4SwGO8C9EV17FjSGaAL2nV2yCv1HW0HbtT7DLClxhR1CyM",
+    "source": "Freie Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Gas-Explosion in Meerane verhindert: Ein Funke hätte genügt",
+        "source": "Freie Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2OVtK6KNqfG9-Q4SwGO8C9EV17FjSGaAL2nV2yCv1HW0HbtT7DLClxhR1CyM"
+      },
+      {
+        "title": "Das war knapp!",
+        "source": "Radio Zwickau",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmcTUrO-rnODXN_jnnH6EvWi0k-MsoZbcF2j4W8vU1DvGf82WT8qSfUl-14OE"
+      },
+      {
+        "title": "Ein Funke hätte genügt! Feuerwehr rückt zu Gasalarm aus",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkl0FdGQXbQ2-HpihWyVmMa4j4w5zXAeZ1XqJDVzsu3MCdNfQ1R8DHP6poEXY"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "905f4b7865f2ae58",
+  "created_at": "2026-12-20T21:35:27.583385+05:30"
+}

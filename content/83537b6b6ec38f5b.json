@@ -1,0 +1,73 @@
+{
+  "title": "Arsenal vs Manchester United: Previa y seguimiento del duelo en la Premier League",
+  "description": "Sigue toda la información, noticias de los equipos y actualizaciones en directo del enfrentamiento entre el Arsenal y el Manchester United en la Premier League.",
+  "category": "Deportes",
+  "image_query": "Arsenal vs Manchester United football match Emirates Stadium",
+  "keywords": [
+    "Arsenal vs Manchester United",
+    "Premier League en directo",
+    "partido Arsenal Manchester United",
+    "fútbol inglés hoy"
+  ],
+  "paragraphs": [
+    "El encuentro entre el Arsenal y el Manchester United se presenta como uno de los choques destacados de la jornada en la Premier League. Medios como la BBC, The Guardian y Sky Sports han habilitado coberturas en directo para seguir el desarrollo del partido, incluyendo las últimas novedades sobre las alineaciones y el estado de las plantillas.",
+    "Los aficionados pueden consultar a través de estas plataformas los datos estadísticos, el historial de enfrentamientos directos y las opciones disponibles para seguir la retransmisión del encuentro en tiempo real."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+    },
+    {
+      "title": "The Guardian - Arsenal v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates"
+    },
+    {
+      "title": "Sky Sports - Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
+      "url": "https://www.skysports.com/football/live-blog/13610661/arsenal-vs-manchester-united-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arsenal - manchester united",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMt4pzTJRdICqbObpm-tbBLCIM0Ct9wQPJecrT2yBxFlABtgWnkeokKuBVj3E"
+      },
+      {
+        "title": "Arsenal v Manchester United: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiGyDEVDEz0Zr9w3DnTvER0TbvhD0vdOIlEVpCl5bKF6HSb6pDRzbEf-Fu1iU"
+      },
+      {
+        "title": "Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM4oCJ0d19YHRHxPJZv1Yr2TeEciLbyAwDvgw4v2eHsqLehLZRJ41ZDob7rQU"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "83537b6b6ec38f5b",
+  "created_at": "2026-12-20T21:31:06.603656+05:30",
+  "image_retry_after": 1797805830,
+  "image_retry_version": 22
+}
