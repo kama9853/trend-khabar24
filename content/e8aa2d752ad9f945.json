@@ -1,0 +1,77 @@
+{
+  "title": "住宅ローン金利上昇への対応、政府が固定・変動の変更柔軟化へ",
+  "description": "金利上昇局面における住宅ローン利用者の不安を受け、政府は固定金利と変動金利の変更を柔軟に行える仕組みの導入を検討しています。",
+  "category": "経済",
+  "image_query": "housing loan interest rate bank document",
+  "keywords": [
+    "住宅ローン",
+    "金利上昇",
+    "固定金利",
+    "変動金利",
+    "住宅金融支援機構"
+  ],
+  "paragraphs": [
+    "日本国内で金利上昇が続く中、住宅ローン利用者の間で金利タイプ選択への不安が高まっています。住宅金融支援機構の調査によると、借り入れ予定者の約54％が金利タイプの理解に不安を感じており、十分に理解していると回答した層は12.3％にとどまりました。",
+    "こうした状況を受け、政府は住宅ローン負担軽減策の拡充を表明しました。朝日新聞や毎日新聞などの報道によると、国交省は来秋までに、変動金利と固定金利の変更をより柔軟に行える仕組みの導入を目指す方針です。また、市場では利上げの影響による「5年ルール」や「125％ルール」の見直し議論も広がっており、今後の金利動向と住宅ローン戦略に注目が集まっています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    5,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【住宅金融支援機構の調査】住宅ローンを借りる予定の人の54.1％が金利タイプの理解に不安、十分に理解しているのは12.3％",
+      "url": "https://news.yahoo.co.jp/articles/36903c398356776b749e5cf940dd8f1e40849e26"
+    },
+    {
+      "title": "朝日新聞 - 住宅ローン金利「固定と変動の変更可能に」 政府、来秋までに導入へ - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQTBUeWVQM0otemw2TmRWOEg0VFdvNllnUXVyT3ZEdlFOSUU4VFpXcTNDZmJOMHlqQjM2NGl6YkhUaVM1UG9XMzhhV29BSmFQc0hnVnBjc3dnZU9uOUZ4NnhBQlFsTDA?oc=5"
+    },
+    {
+      "title": "毎日新聞 - 井林国交相、住宅ローン軽減の拡充表明 固定と変動切り替えへ - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LcUUwYTZ0Q3BVLTJvZnZtdzIzalVnUXFtWnJYSU9iVGl5MVlkUFVBa09zZFM4SElsam9uRWhvbGZsZ2xLalJNN2wwenRBLTNPTmM0MHE4MDJJcjEyZm8wVDc4TEJHZUh2?oc=5"
+    },
+    {
+      "title": "テレ朝NEWS - 住宅ローン金利上昇受け国交省が支援へ 変動と固定の変更柔軟化など目指す - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2OHl0T2hnTnJkaG1UMGVYaEFVV0hzYzRjcXBZWkxqQ3Z5bGxRdGhJT0l2SWtVLUdyZ2pheWEzNFRtTXcwLTZ3dHBNV2tuMnpJdWtSSXY3RVdocFRvWS10TnlXMVlFMGlfdzdmYzV6TkpmUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "住宅ローン",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ATtfvoyuiLP31X7eI07lM6n0WbWRSE8WLbt24emGmJu-j4l_ORlWsz5Yw10",
+    "source": "日本経済新聞",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "住宅ローン、日本の余力は2割減 「炭鉱のカナリア」世界で異変",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ATtfvoyuiLP31X7eI07lM6n0WbWRSE8WLbt24emGmJu-j4l_ORlWsz5Yw10"
+      },
+      {
+        "title": "【住宅金融支援機構の調査】住宅ローンを借りる予定の人の54.1％が金利タイプの理解に不安、十分に理解しているのは12.3％",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ62PjbAqMs17qv2WSttKj4IXqt8Fczq_tknoXn8ZRShfGsQkY08hgR9n8xrQ"
+      },
+      {
+        "title": "住宅ローン、固定型に注目集まる 利上げ年３回、変動型に警戒感",
+        "source": "時事ドットコム",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaRDF0U0_kA0-ZH8SPLKMkM6HJRNnfPxC_J2H6E7pivVg8JtdOe50svvueh4E"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "e8aa2d752ad9f945",
+  "created_at": "2026-12-20T05:54:53.517789+05:30"
+}

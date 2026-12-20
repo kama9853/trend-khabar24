@@ -1,0 +1,71 @@
+{
+  "title": "Homem morre após ser atingido por raio em Goiás",
+  "description": "Um homem de 26 anos faleceu após ser atingido por um raio em Goiás. O incidente também deixou sua esposa e filha feridas.",
+  "category": "Notícias",
+  "image_query": "lightning strike, storm, emergency services, weather safety",
+  "keywords": [
+    "raio em Goiás",
+    "homem morre atingido por raio",
+    "acidente com raio Goiás",
+    "família atingida por raio"
+  ],
+  "paragraphs": [
+    "Um homem de 26 anos morreu após ser atingido por um raio no estado de Goiás. De acordo com informações divulgadas por veículos de imprensa, o incidente também resultou em ferimentos na esposa e na filha da vítima, que estavam com ele no momento da descarga elétrica.",
+    "O caso foi reportado por diversos meios de comunicação, incluindo G1, R7 e iG Último Segundo, confirmando a fatalidade envolvendo a família. As autoridades locais não forneceram detalhes adicionais sobre o estado de saúde dos sobreviventes até o momento."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Homem morre após ser atingido por raio quando estava com a esposa e a filha",
+      "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/homem-morre-apos-ser-atingido-por-raio-quando-estava-com-a-esposa-e-a-filha-15345236.ghtml"
+    },
+    {
+      "title": "R7 - Família é atingida por raio e homem morre em Goiás #shorts #falabrasil",
+      "url": "https://record.r7.com/fala-brasil/familia-e-atingida-por-raio-e-homem-morre-em-goias-shorts-falabrasil-18122026/"
+    },
+    {
+      "title": "iG Último Segundo - Raio mata jovem de 26 anos e fere mulher e filha em Goiás",
+      "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-18/raio-mata-jovem-de-26-anos-e-fere-mulher-e-filha-em-goias.html"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "raio",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 19 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUYJ5jHtp9PVeAU0BsHe0NnJ0QpeKoDNH3p_e_cEUGi5LXW1bqNv7G_Z6SHvg",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Homem morre após ser atingido por raio quando estava com a esposa e a filha",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUYJ5jHtp9PVeAU0BsHe0NnJ0QpeKoDNH3p_e_cEUGi5LXW1bqNv7G_Z6SHvg"
+      },
+      {
+        "title": "Família é atingida por raio e homem morre em Goiás #shorts #falabrasil",
+        "source": "R7",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThHtw7fPjOexoADAjQhddTsl1OlUScbcT6d1GBA00sL8uj3MJs0Z2JEqcglpE"
+      },
+      {
+        "title": "Raio mata jovem de 26 anos e fere mulher e filha em Goiás",
+        "source": "iG Último Segundo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVUdJFGWSW2ZK361oXGGxNA8tsLDnkg_bfblfGQ7H0TymS2A6tOQEb0BFe-Qk"
+      }
+    ]
+  },
+  "date": "2026-12-20",
+  "slug": "a856e000742803ef",
+  "created_at": "2026-12-20T05:51:16.670890+05:30"
+}
