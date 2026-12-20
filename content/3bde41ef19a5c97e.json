@@ -1,0 +1,66 @@
+{
+  "title": "Desabamento de casa em Juiz de Fora deixa desaparecidos",
+  "description": "Uma casa desabou no bairro Granbery, em Juiz de Fora, após fortes chuvas. Equipes de resgate buscam por pessoas desaparecidas no local.",
+  "category": "Cidades",
+  "image_query": "collapsed house rescue operation Juiz de Fora firefighters",
+  "keywords": [
+    "desabamento casa Juiz de Fora",
+    "bairro Granbery Juiz de Fora",
+    "chuvas Juiz de Fora",
+    "resgate desabamento MG"
+  ],
+  "paragraphs": [
+    "Uma casa desabou no bairro Granbery, em Juiz de Fora, após o registro de fortes chuvas na região. Segundo o portal G1, uma jovem foi resgatada com vida pelos bombeiros, que continuam as buscas no local.",
+    "A Rádio Itatiaia informa que o imóvel atingido era um sobrado de três andares e que três pessoas seguem desaparecidas após o incidente. As autoridades locais permanecem mobilizadas na operação de resgate."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Jovem é resgatada com vida após casa desabar no bairro Granbery, em Juiz de Fora; Bombeiros seguem nas buscas",
+      "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/20/casa-desaba-no-bairro-granbery-apos-fortes-chuvas-em-juiz-de-fora.ghtml"
+    },
+    {
+      "title": "Rádio Itatiaia - Sobrado de três andares desaba em Juiz de Fora; três pessoas estão desaparecidas",
+      "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/sobrado-de-tres-andares-desaba-em-juiz-de-fora-tres-pessoas-estao-desaparecidas/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "casa",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdfjsb8RWlvDMz0gcj2wr0JcfIAgL4NZC5PDgA2An30XB8Mv7kK-bnk3ly92c",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jovem é resgatada com vida após casa desabar no bairro Granbery, em Juiz de Fora; Bombeiros seguem nas buscas",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdfjsb8RWlvDMz0gcj2wr0JcfIAgL4NZC5PDgA2An30XB8Mv7kK-bnk3ly92c"
+      },
+      {
+        "title": "Sobrado de três andares desaba em Juiz de Fora; três pessoas estão desaparecidas",
+        "source": "Rádio Itatiaia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSArerfARIo8XVywBaWzu7y0wQ0jhpHYJ52wATy9hyE7UX6rUgh14YUHXJkbrU"
+      },
+      {
+        "title": "Chuva alaga ruas em Juiz de Fora",
+        "source": "Estado de Minas",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwfxEmAv864jxuArK7nKfuy-I7LrfKsrP1-VY414X_HgkMo0siyAwpzWg_vmo"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "3bde41ef19a5c97e",
+  "created_at": "2026-12-21T04:31:40.355983+05:30"
+}

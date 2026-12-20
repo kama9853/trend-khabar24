@@ -1,0 +1,71 @@
+{
+  "title": "Liquidation judiciaire du BHV Marais : fin d'une institution parisienne",
+  "description": "Le BHV Marais s'apprête à fermer définitivement ses portes en janvier. La liquidation judiciaire entraîne le licenciement de près de 660 salariés.",
+  "category": "Économie",
+  "image_query": "BHV Marais department store Paris exterior",
+  "keywords": [
+    "liquidation judiciaire BHV Marais",
+    "fermeture BHV Paris",
+    "licenciements BHV",
+    "actualité BHV Marais"
+  ],
+  "paragraphs": [
+    "Le grand magasin historique BHV Marais, pilier du commerce parisien depuis 170 ans, se dirige vers une fermeture définitive. Selon Le Monde, l'enseigne sera placée en liquidation judiciaire en janvier, une décision qui entraîne le licenciement de près de 660 salariés.",
+    "À l'approche de cette échéance, le magasin présente un visage marqué par le vide. Le Parisien et France 3 Régions rapportent des rayons quasi déserts et des opérations de déstockage massif, suscitant une vive émotion et de la tristesse chez les clients comme parmi le personnel face à la disparition de cette institution."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Parisien - « Il n’y a plus rien » : rayons quasi vides et rabais jusqu’à 70 %, le BHV vit un Noël fantôme après 170 ans d’histoire",
+      "url": "https://www.leparisien.fr/paris-75/il-ny-a-plus-rien-rayons-quasi-vides-et-rabais-jusqua-70-le-bhv-vit-un-noel-fantome-apres-170-ans-dhistoire-20-12-2026-M3RLV7234VC5VBKGAQVKLWB45Q.php"
+    },
+    {
+      "title": "Le Monde.fr - Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html"
+    },
+    {
+      "title": "France 3 Régions - \"J'ai l'impression d'être un vautour. C'est tellement triste\" : la colère des clients et des salariés à l'approche de la liquidation judiciaire du BHV désormais presque vide",
+      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/j-ai-l-impression-d-etre-un-vautour-c-est-tellement-triste-la-colere-des-clients-et-des-salaries-a-l-approche-de-la-liquidation-judiciaire-du-bhv-desormais-presque-vide-3469328.html"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bhv marais liquidation judiciaire",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sun, 20 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8xPVbAj7O4-sxg9asgjTO2nofhuNs7zi_Ypsn9qxPFQRCJVMQWY9Jmuz0Evs",
+    "source": "Le Parisien",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Il n’y a plus rien » : rayons quasi vides et rabais jusqu’à 70 %, le BHV vit un Noël fantôme après 170 ans d’histoire",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8xPVbAj7O4-sxg9asgjTO2nofhuNs7zi_Ypsn9qxPFQRCJVMQWY9Jmuz0Evs"
+      },
+      {
+        "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAIZkzRI2495O9exnSst9uZ-Yu8LWie3i7gKNo9KlSslQQr6irfa5LdByMkVY"
+      },
+      {
+        "title": "\"J'ai l'impression d'être un vautour. C'est tellement triste\" : la colère des clients et des salariés à l'approche de la liquidation judiciaire du BHV désormais presque vide",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiOTcOmVbMfz6XDdKFPdmZsto-CG_WzHlh7bcEYHOsT_EbDRKTK1tCtGRSv4s"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "1f1f4124400df897",
+  "created_at": "2026-12-21T04:31:22.962955+05:30"
+}

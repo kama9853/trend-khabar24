@@ -1,0 +1,71 @@
+{
+  "title": "El Real Madrid llega a La Coruña para su enfrentamiento ante el Deportivo",
+  "description": "El Real Madrid ya se encuentra en La Coruña para disputar su próximo encuentro frente al Deportivo, con las alineaciones oficiales ya confirmadas.",
+  "category": "Deportes",
+  "image_query": "Real Madrid team arrival A Coruña, Deportivo La Coruna vs Real Madrid match",
+  "keywords": [
+    "Real Madrid Deportivo La Coruña",
+    "alineaciones Real Madrid Deportivo",
+    "partido Real Madrid hoy",
+    "noticias Real Madrid"
+  ],
+  "paragraphs": [
+    "La expedición del Real Madrid ha llegado a La Coruña para preparar su compromiso deportivo contra el Deportivo de La Coruña, según ha confirmado el club blanco a través de sus canales oficiales.",
+    "Por su parte, el portal Foot Mercato ha informado que las alineaciones oficiales para este encuentro ya han sido publicadas, mientras que Goal.com ha destacado la designación arbitral para el partido."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Real Madrid CF | Web Oficial - Le Real Madrid est déjà à La Corogne",
+      "url": "https://www.realmadrid.com/fr-FR/actualites/football/equipe-premiere/latest-news/el-real-madrid-ya-esta-en-la-coruna-20-12-2026"
+    },
+    {
+      "title": "Foot Mercato - Deportivo la Corogne-Real Madrid : les compositions officielles",
+      "url": "https://www.footmercato.net/a5565440006975286314-deportivo-la-corogne-real-madrid-les-compositions-officielles"
+    },
+    {
+      "title": "Goal.com - Une note impressionnante pour l'arbitre du match entre le Real Madrid et le Deportivo La Corogne",
+      "url": "https://www.goal.com/fr/news/une-note-impressionnante-pour-l-arbitre-du-match-entre-le-real-madrid-et-le-deportivo-la-corogne/blt67a4e304acf8090a"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement deportivo – real madrid",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSelkhDk_m2a3hG42s0ElQ5J5glqN-4_zXV0XkjTJit7YFagAiWAZjYvz0xqsA",
+    "source": "Real Madrid CF | Web Oficial",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Le Real Madrid est déjà à La Corogne",
+        "source": "Real Madrid CF | Web Oficial",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSelkhDk_m2a3hG42s0ElQ5J5glqN-4_zXV0XkjTJit7YFagAiWAZjYvz0xqsA"
+      },
+      {
+        "title": "Deportivo la Corogne-Real Madrid : les compositions officielles",
+        "source": "Foot Mercato",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4c7WB7PKIX_S5UMg8nbsSnxIH1N7BAZQ5zaVpDgAF6jFk9sKMaqc_yE8rby8"
+      },
+      {
+        "title": "Une note impressionnante pour l'arbitre du match entre le Real Madrid et le Deportivo La Corogne",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRwaQ4R0Yagq1MT_Ieq-85AwbCpzfEC0RqTxbUNk59F0jjiH8v0YvDXh3herU"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "88f6e1a2f87a1608",
+  "created_at": "2026-12-21T04:36:08.782235+05:30"
+}

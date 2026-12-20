@@ -1,0 +1,71 @@
+{
+  "title": "Anthropicの時価総額が2兆ドルを突破、AI関連銘柄として注目",
+  "description": "AI企業Anthropicの時価総額が初めて2兆ドルを超えました。ウォール街のアナリストによる評価や今後の投資価値に関する動向をまとめます。",
+  "category": "経済",
+  "image_query": "Anthropic logo, artificial intelligence technology, stock market graph",
+  "keywords": [
+    "Anthropic 時価総額",
+    "AI関連銘柄",
+    "Anthropic 株価",
+    "ウォール街 アナリスト"
+  ],
+  "paragraphs": [
+    "CNBCの報道によると、AI開発企業であるAnthropicの時価総額が初めて2兆ドルを突破しました。同社の市場評価は急速に上昇しており、投資家の注目を集めています。",
+    "Yahoo FinanceやThe Motley Foolなどの金融メディアによると、ウォール街のアナリストの間でもAnthropicはトップピックとして挙げられるなど、AI分野における同社の成長性や今後の投資価値について様々な分析がなされています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CNBC - Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "title": "The Motley Fool - Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/19/what-usd6500-investment-anthropic-stock-worth-over-18-months-wall-street/"
+    },
+    {
+      "title": "Yahoo Finance - 5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "銀行",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3iH039M_gBukAb4watPDQQhpXitSfNR16ifnI78KZQUYuXnozgQKhLBYEiCs",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3iH039M_gBukAb4watPDQQhpXitSfNR16ifnI78KZQUYuXnozgQKhLBYEiCs"
+      },
+      {
+        "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+        "source": "The Motley Fool",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSox8nQnUfN2KOkUUzYa-nlNnv4ananpw5baSYrtrUUFyNfeIyW6OhoVn_R9Ho"
+      },
+      {
+        "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcUPTAqbp92lvF_SG39Gv6Y-sZBCDs5yC4rWsoVDzaZUB53iNYz3Jm2Apkz_c"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "3b4273af996766bc",
+  "created_at": "2026-12-21T04:31:49.056400+05:30"
+}
