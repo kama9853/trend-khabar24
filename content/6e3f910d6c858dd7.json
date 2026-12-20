@@ -1,0 +1,88 @@
+{
+  "title": "Accidents sur les autoroutes A61 : deux événements distincts",
+  "description": "Deux incidents distincts ont marqué l'actualité routière sur l'A61 : un accident mortel impliquant un contresens en Allemagne et une collision avec un fourgon de patrouille en France.",
+  "category": "Actualités",
+  "image_query": "highway traffic accident emergency vehicles",
+  "keywords": [
+    "accident A61",
+    "A61 Allemagne contresens",
+    "accident Castelnaudary A61",
+    "VINCI Autoroutes accident"
+  ],
+  "paragraphs": [
+    "L'actualité routière a été marquée par deux événements distincts survenus sur des axes nommés A61. En Allemagne, près d'Alzey, un accident mortel a causé la perte de deux vies le 20 décembre 2026. Selon les médias allemands BILD, News.de et STERN, le drame a été provoqué par un conducteur âgé de 86 ans circulant à contresens, qui a percuté frontalement un autre véhicule.",
+    "Parallèlement, en France, un fourgon d'intervention de VINCI Autoroutes a été percuté près de Castelnaudary sur l'autoroute A61. D'après les informations rapportées par La Dépêche, L'Indépendant et Presse Agence, il s'agit du 44ème véhicule de ce type heurté dans ces circonstances. Bien que la patrouilleuse présente sur les lieux n'ait pas été blessée, l'incident a suscité une vive émotion, rappelant les dangers liés à l'inattention au volant pour les agents de sécurité autoroutière."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "BILD - Auf der A61: Zwei Tote! Geisterfahrer (86) rast frontal in Auto",
+      "url": "https://www.bild.de/regional/rheinland-pfalz/auf-der-a61-zwei-tote-geisterfahrer-86-rast-frontal-in-auto-6b28047d8046f03a1d38ed31"
+    },
+    {
+      "title": "News.de - Polizei-News A 61/Alzey, 20.12.26: Zwei Menschen verlieren bei schwerem Verkehrsunfall ihr Leben",
+      "url": "https://www.news.de/lokales/860286874/blaulicht-news-polizei-einsatz-a-61-alzey-20-12-26-unfall-und-brand-heute/1/"
+    },
+    {
+      "title": "STERN.de - Unfall: Falschfahrer-Unfall auf Autobahn bei Alzey - zwei Tote",
+      "url": "https://www.stern.de/gesellschaft/regional/hessen/unfall--falschfahrer-unfall-auf-autobahn-bei-alzey---zwei-tote-38726574.html"
+    },
+    {
+      "title": "ladepeche.fr - Un fourgon d’intervention percuté sur l’A61, près de Castelnaudary : la patrouilleuse sur place n’a pas été blessée mais reste très choquée - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSTZZTFBnSERpVEEtV0RNQlA5WkJzZU96V0NXUF96a0MzUWRlb1lqU3ZCdlFDZkZzT1BYd2s0aDI4LTltTHBOcGNHU2dycmxnenpzWnlBZi1HcUpyT19IRGppdFlWQlg0LVRPV1ZBTnJpWjdDMzZPWWNOa0xETUNIcnJxNjFRVGVETE1peXU4eVVaRVJ6OHRQbzFvckVBSmFPbzhDbFRiUFpIZW80TzBBTlVDTFBNa1FSa0pSWUNEUEhQdE5iakxzdmFvMDBQN1l0b3V4TmYwX1R4RlR4N2Zod25pdFF2dDdmVlgtVURseEc3T3pERzdMcFVlT1RzbDd3THJPMVJTV1pBaGV5TmFF?oc=5"
+    },
+    {
+      "title": "L'Indépendant - \"L’inattention au volant met en danger les femmes et les hommes en jaune qui veillent à la sécurité sur l'autoroute\" : un nouveau fourgon heurté sur l'A61 près de Castelnaudary, une patrouilleuse choquée - L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQ0FhSDhHVEIwTWlwcVNJam1keXI3OEN2bmRtLTNONW03Sng0VmZTa1lSelNJaEpLUUhQSDRVc3JGdXZFZUJ6M0FETU52MWtDNTlpLS0zNlBxYnpzcmRRT2kzb0hOQ3RiRkNkRl9Ha0lFdUw0TFF3TlBOUWFPUmZfRG9DLW41UlAzbDd6c3FuQ0pzVDdJeDc5d1gxaGJPWG03RWFFZmcwY3pKYS1fLWFnZWE3VUlJcEM1RHBHUFBoRzJNMnNhNURuaWhFMlI2dURWY0lLYUZ2VUxYcC0xRFZZTHBDNlZYYTE5NVMxeG5kOTBiLWZJeW9FbHdCZ3RENjd3R2xRZ3pfZEU2TGxXU2VVWXpZNXJnNjIzVjFfRjh3WG9BbnkyYWc?oc=5"
+    },
+    {
+      "title": "Presse Agence - A61 : 44ème fourgon VINCI Autoroutes percuté près de Castelnaudary - Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPXy1ySDBHemZtQkhnSHh4Y1k1eXJ3SUlDUlFHdzFVVldIWHNQSjUzaFpIaGNSWlg3X2pFMXlRd1VyWnNNeDNwRkh6WUNyVVB1ZnNQcVhOTklOc2VaZ2xYRkpMY1VQM21NQVNaWWpVclBBMWsta3EtMGgyd0tUNlFRU2l3aVV3SFQ3clRZaXU3NUw4VE9TbE9jZ01Wd1UxMm9yOEVhUDhRNnZvSWF5Ykg5X3FB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a61",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxj_-m7xX-UJN4H-ibm5My0PcodgtGz0QE7mLlmF5pcfRDWSCz-nheAz6XdVo",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Auf der A61: Zwei Tote! Geisterfahrer (86) rast frontal in Auto",
+        "source": "BILD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxj_-m7xX-UJN4H-ibm5My0PcodgtGz0QE7mLlmF5pcfRDWSCz-nheAz6XdVo"
+      },
+      {
+        "title": "Polizei-News A 61/Alzey, 20.12.26: Zwei Menschen verlieren bei schwerem Verkehrsunfall ihr Leben",
+        "source": "News.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxuALhweo-Hv29KVZVDuE-ang93iaxOK9S9t2dFxb5hubrRLW7x60lbg2Y-BA"
+      },
+      {
+        "title": "Unfall: Falschfahrer-Unfall auf Autobahn bei Alzey - zwei Tote",
+        "source": "STERN.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwOwh0AfEAWzKIN7mRTZ2W9SfihjqyIbHNaLQubTWhlholo8hJjHxwhvoWagQ"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "6e3f910d6c858dd7",
+  "created_at": "2026-12-21T01:37:20.755397+05:30",
+  "image_retry_after": 1797818905,
+  "image_retry_version": 22
+}

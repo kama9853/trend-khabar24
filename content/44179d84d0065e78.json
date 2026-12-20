@@ -1,0 +1,73 @@
+{
+  "title": "موناكو يتأهل إلى دور الـ 32 في كأس فرنسا بعد فوزه على ريفييرا",
+  "description": "تأهل نادي موناكو إلى دور الـ 32 من بطولة كأس فرنسا لكرة القدم عقب تحقيقه فوزاً على نادي ريفييرا في المباراة التي جمعت بينهما.",
+  "category": "الرياضة",
+  "image_query": "AS Monaco football match, Riviera FC vs AS Monaco, French Cup",
+  "keywords": [
+    "مباراة ريفييرا وموناكو",
+    "نتائج كأس فرنسا",
+    "نادي موناكو",
+    "كأس فرنسا 2026"
+  ],
+  "paragraphs": [
+    "نجح نادي موناكو في حجز مقعده في دور الـ 32 من بطولة كأس فرنسا، وذلك بعد تغلبه على نادي ريفييرا في المواجهة التي أقيمت بينهما يوم 20 ديسمبر 2026.",
+    "وأفادت تقارير إعلامية، منها موقع نادي موناكو الرسمي وOneFootball، بأن الفريق قدم أداءً حاسماً في المباراة التي شهدت مشاركة الحارس فيليب كون أساسياً، مما مكنه من تجاوز منافسه في هذه الجولة من البطولة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "OneFootball - Klare Verhältnisse im Nachbarschaftsduell! AS Monaco im Sechzehntelfinale | FC Riviera - AS Monaco",
+      "url": "https://onefootball.com/en/video/klare-verhaeltnisse-im-nachbarschaftsduell-as-monaco-im-sechzehntelfinale-fc-riviera-as-monaco-43998351"
+    },
+    {
+      "title": "AS Monaco - Clinical AS Monaco cruise past Riviera FC to reach the Round of 32",
+      "url": "https://www.asmonaco.com/en/news/clinical-as-monaco-cruise-past-riviera-fc-to-reach-the-round-of-32"
+    },
+    {
+      "title": "Tu Futbolero - Philipp Köhn starts in goal for Monaco against Riviera FC",
+      "url": "https://www.tufutbolero.com/en/news/philipp-kohn-starts-in-goal-for-monaco-against-riviera-fc-94766b"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "riviera fc vs monaco",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwQqpQhpvkBrkUS0g_PxGezySu4dPKtRjtP9hwmJdAFvVAa-IXrAP60NiJQDM",
+    "source": "OneFootball",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Klare Verhältnisse im Nachbarschaftsduell! AS Monaco im Sechzehntelfinale | FC Riviera - AS Monaco",
+        "source": "OneFootball",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwQqpQhpvkBrkUS0g_PxGezySu4dPKtRjtP9hwmJdAFvVAa-IXrAP60NiJQDM"
+      },
+      {
+        "title": "Clinical AS Monaco cruise past Riviera FC to reach the Round of 32",
+        "source": "AS Monaco",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI4x1wPH4WAOgIQkCxFX4CSA6NJSAoHeBu27BK8FMtWq6lPGyuYpKnE370y_M"
+      },
+      {
+        "title": "Philipp Köhn starts in goal for Monaco against Riviera FC",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX3P_SNC25wovfRf6uju84Er1VtgaSL7JuVoMwIy6D26ZCg_-0XFJmYLU2QhY"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "44179d84d0065e78",
+  "created_at": "2026-12-21T01:37:46.241637+05:30",
+  "image_retry_after": 1797818896,
+  "image_retry_version": 22
+}

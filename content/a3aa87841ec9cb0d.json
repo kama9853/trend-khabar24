@@ -1,0 +1,72 @@
+{
+  "title": "Starkoch Tim Raue lehnt Catering für AfD und Linke ab",
+  "description": "Der Berliner Sternekoch Tim Raue hat öffentlich erklärt, für welche politischen Parteien er keine Catering-Aufträge annehmen möchte.",
+  "category": "Politik",
+  "image_query": "Tim Raue chef portrait",
+  "keywords": [
+    "Tim Raue",
+    "Tim Raue Catering",
+    "Tim Raue AfD",
+    "Tim Raue Linke",
+    "Sternekoch Tim Raue"
+  ],
+  "paragraphs": [
+    "Der bekannte Berliner Sternekoch Tim Raue hat in einer aktuellen Äußerung klargestellt, dass er für bestimmte politische Parteien keine Catering-Dienstleistungen erbringen wird. Wie unter anderem T-Online und BILD berichten, schließt Raue Aufträge für die AfD sowie für die Partei Die Linke explizit aus.",
+    "Darüber hinaus äußerte sich Raue kritisch zu politischen Debatten über Remigration. In einem von Prisma zitierten Statement hinterfragte er die Konsequenzen solcher Forderungen für den Alltag, insbesondere in Bezug auf die kulinarische Vielfalt in Deutschland."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Prisma - Tim Raue: \"Willst du leben ohne Pizza, ohne Döner, weil du remigrierst? Wie bescheuert kann man sein?\"",
+      "url": "https://www.prisma.de/news/stars/Tim-Raue-Willst-du-leben-ohne-Pizza-ohne-Doener-weil-du-remigrierst-Wie-bescheuert-kann-man-sein,58637344"
+    },
+    {
+      "title": "T-Online - Starkoch: Für diese Parteien mache ich kein Catering",
+      "url": "https://www.t-online.de/unterhaltung/stars/id_101585136/starkoch-raue-will-nicht-fuer-afd-und-linke-kochen.html"
+    },
+    {
+      "title": "BILD - Sterne-Koch Tim Raue: Kein Catering für AfD und Linke!",
+      "url": "https://www.bild.de/politik/inland/tim-raue-kein-catering-fuer-afd-und-linke-6b2563088046f03a1d38ca7a"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tim raue",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDI3Yro-JNkt2kqxDJTE8K7KWlB_F8AdRZF7y7-yw_ANjQhAcRS97pU_2vlKw",
+    "source": "Prisma",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tim Raue: \"Willst du leben ohne Pizza, ohne Döner, weil du remigrierst? Wie bescheuert kann man sein?\"",
+        "source": "Prisma",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDI3Yro-JNkt2kqxDJTE8K7KWlB_F8AdRZF7y7-yw_ANjQhAcRS97pU_2vlKw"
+      },
+      {
+        "title": "Starkoch: Für diese Parteien mache ich kein Catering",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtJNUVVQV2Hd-p98sm8AFEkWSpadoFnehCWefSg7oVxVPXCKNQpteDJHvaY7A"
+      },
+      {
+        "title": "Sterne-Koch Tim Raue: Kein Catering für AfD und Linke!",
+        "source": "BILD",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDGxYFVQFyH_Sdz99xYR-SwQTYd-8mEdximCIx3hQny_dKpt9UlXaWkP1-Hcs"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "a3aa87841ec9cb0d",
+  "created_at": "2026-12-21T01:32:17.887285+05:30"
+}

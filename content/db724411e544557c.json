@@ -1,0 +1,70 @@
+{
+  "title": "চার্লি এক্সসিএক্স সংক্রান্ত তথ্যের সত্যতা যাচাই",
+  "description": "প্রদত্ত সংবাদ উৎসগুলোতে চার্লি এক্সসিএক্স সম্পর্কিত কোনো তথ্য পাওয়া যায়নি, তাই এই বিষয়ে কোনো প্রতিবেদন তৈরি করা সম্ভব হয়নি।",
+  "category": "বিনোদন",
+  "image_query": "Charli XCX music performance",
+  "keywords": [
+    "চার্লি এক্সসিএক্স",
+    "বিনোদন সংবাদ",
+    "সংগীত শিল্পী"
+  ],
+  "paragraphs": [
+    "প্রদত্ত সংবাদ উৎসগুলোতে টিমোথি শ্যালামে এবং স্যাটারডে নাইট লাইভ (এসএনএল) অনুষ্ঠান নিয়ে তথ্য থাকলেও, সেখানে চার্লি এক্সসিএক্স সম্পর্কে কোনো উল্লেখ নেই।",
+    "তথ্যসূত্রগুলোতে চার্লি এক্সসিএক্স-এর কোনো কার্যক্রম বা ঘটনার প্রমাণ না থাকায় এই বিষয়ে কোনো সংবাদ প্রতিবেদন তৈরি করা সম্ভব হয়নি।"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC News - Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+      "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
+    },
+    {
+      "title": "Variety - Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
+    },
+    {
+      "title": "NBC TV - Who Is SNL’s Host This Week on December 19? It's His Fourth Time in Studio 8H",
+      "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "charli xcx",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk4wc4fVpmYJatWbgrFHemAiNyFP7YqhtpoqZomznesITz74-g47IiCPFM1ic",
+    "source": "NBC News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+        "source": "NBC News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk4wc4fVpmYJatWbgrFHemAiNyFP7YqhtpoqZomznesITz74-g47IiCPFM1ic"
+      },
+      {
+        "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+        "source": "Variety",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53Zgd_7RExjMCXlKXx7fgkrz86b3jwBAn1-NIjPphdaL9OKRvfav9DFawqMU"
+      },
+      {
+        "title": "Who Is SNL’s Host This Week on December 19? It's His Fourth Time in Studio 8H",
+        "source": "NBC TV",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUJbXr6VaZu73ME2tM7fiOCv_NvVlvQktFOdf384VaNhBn1d0LavjrnIuH_RU"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "db724411e544557c",
+  "created_at": "2026-12-21T01:34:44.119781+05:30"
+}

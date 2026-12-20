@@ -1,0 +1,68 @@
+{
+  "title": "El Manchester United cae al último puesto tras su derrota ante el Arsenal",
+  "description": "El Manchester United se sitúa en la última posición de la clasificación de la Premier League tras perder su encuentro frente al Arsenal en el Emirates Stadium.",
+  "category": "Deportes",
+  "image_query": "Arsenal vs Manchester United match, Emirates Stadium, Premier League football",
+  "keywords": [
+    "clasificación Arsenal Manchester United",
+    "resultado Arsenal Manchester United",
+    "Manchester United último Premier League",
+    "Mikel Arteta declaraciones Manchester United"
+  ],
+  "paragraphs": [
+    "Tras su reciente derrota frente al Arsenal en el Emirates Stadium, el Manchester United ha quedado relegado al último lugar de la clasificación de la Premier League, según informa L'Équipe.",
+    "A pesar del resultado adverso para el equipo visitante, el entrenador del Arsenal, Mikel Arteta, ha salido en defensa del Manchester United, señalando que el conjunto dirigido por el club mancuniano merecía un mejor desenlace en el terreno de juego, de acuerdo con Foot Mercato."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Foot Mercato - « Ils auraient dû obtenir beaucoup mieux » : Mikel Arteta défend Manchester United",
+      "url": "https://www.footmercato.net/a2164191589000367502-ils-auraient-du-obtenir-beaucoup-mieux-mikel-arteta-defend-manchester-united"
+    },
+    {
+      "title": "L'Équipe - Manchester United est dernier du classement après avoir été battu par Arsenal | Foot - Premier League",
+      "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-est-dernier-du-classement-apres-avoir-ete-battu-par-arsenal/20248061"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement arsenal – man utd",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JRvmDFy8D2llmeHkHhhxvxXKQAkSPE5ELOstzsm28jzL1A-3_URbgf_F0Vg",
+    "source": "Foot Mercato",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Ils auraient dû obtenir beaucoup mieux » : Mikel Arteta défend Manchester United",
+        "source": "Foot Mercato",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JRvmDFy8D2llmeHkHhhxvxXKQAkSPE5ELOstzsm28jzL1A-3_URbgf_F0Vg"
+      },
+      {
+        "title": "Manchester United est dernier du classement après avoir été battu par Arsenal | Foot - Premier League",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAWkFFSfkd6B5F1Y16z4BxsJNdFHOV2eaARiPgCm0A__aF2e21qm49dDDlVxg"
+      },
+      {
+        "title": "Rashford titulaire à l'Emirates, United en quête d'un succès loin",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa5hgQnSTSetvyCliEgLTGwWw4aB836z4n_0JKUukChquYFVe7mvJQfkf7Ah8"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "4bc32f89fb976a92",
+  "created_at": "2026-12-21T01:37:29.115992+05:30",
+  "image_retry_after": 1797818903,
+  "image_retry_version": 22
+}

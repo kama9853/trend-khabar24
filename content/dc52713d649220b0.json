@@ -1,0 +1,51 @@
+{
+  "title": "関東甲信地方で降雪の影響　鉄道や高速道路など交通機関に乱れ",
+  "description": "2026年12月20日、関東甲信地方を中心とした降雪により、鉄道や高速道路、空の便など交通機関への影響が出ています。気象庁は21日朝にかけて交通への影響に注意を呼びかけています。",
+  "category": "社会",
+  "image_query": "heavy snow in Japan, train station snow, highway snow, transportation disruption",
+  "keywords": [
+    "運行情報",
+    "関東甲信地方",
+    "降雪",
+    "交通機関への影響",
+    "鉄道の運休"
+  ],
+  "paragraphs": [
+    "2026年12月20日、関東甲信地方で降雪が観測され、鉄道や高速道路、空の便などの交通機関に影響が出ています。日テレNEWS NNNやtenki.jpなどの報道によると、21日午前中にかけて交通への大きな影響が予想されており、車を利用する際は冬の装備が必要とされています。",
+    "鉄道各社においても運行情報への注意が呼びかけられており、利用者は最新の情報を確認することが推奨されています。なお、今回の降雪に伴う交通機関の乱れについては、複数のメディアが注意喚起を行っています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 関東甲信地方で雪 鉄道・高速道路・空の便に影響（日テレNEWS NNN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41ckRocFZBaW80cmYyUGRtY0t0aXB1elAxWFFuU21hY2ozbHlHejMzbXdzdk9wN3hqR21KbWVRSDBKcU5tVVhySGlEaHQwX2pfdy1IZmpjQzBQTmF6cFBITUk1ODB3bjBzcF9OUE9rVzlHNlJzWGVGVF9ncjN4SzA?oc=5"
+    },
+    {
+      "title": "tenki.jp - 関東で大雪のおそれ 今日20日から明日21日午前は交通への影響大 車は冬の装備を(気象予報士 堂本 幸代) - tenki.jp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42NnN3UWF0NHNpWnEyV3hkYTZJLWdEZkxPMlRhc0ZWaEFRVFBmUnM0Z242OHZtNlA5MzQxNHZ4czFUSnJ0eGpGUXNVbVJPQlRfOFFzSWRPU2hyWUZuMVc3TmROMm5Sd3N6OUJjWWUxbm8?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "運行情報",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-21",
+  "slug": "dc52713d649220b0",
+  "created_at": "2026-12-21T01:34:35.639304+05:30"
+}

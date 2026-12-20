@@ -1,0 +1,76 @@
+{
+  "title": "Actualités autour du terme sicario : entre faits divers et cinéma",
+  "description": "Le terme sicario fait l'actualité à travers des rapports sur le crime organisé en Espagne et des développements dans l'industrie cinématographique.",
+  "category": "Actualités",
+  "image_query": "Sicario movie poster, crime investigation, film production",
+  "keywords": [
+    "sicario",
+    "crime organisé",
+    "Benicio del Toro",
+    "faits divers"
+  ],
+  "paragraphs": [
+    "Le terme « sicario » est au cœur de plusieurs actualités distinctes. Selon le journal ABC, des réseaux criminels originaires de Ceuta étendraient leurs activités violentes jusqu'à la Costa del Sol en Espagne. Parallèlement, au Chili, Canal 9 Bío Bío Televisión rapporte le report de la préparation d'un procès impliquant des individus accusés d'avoir engagé un tueur à gages pour assassiner leur père.",
+    "Dans le domaine culturel, le sujet concerne également le cinéma. La Presse indique que l'acteur Benicio del Toro pourrait rejoindre une nouvelle production liée à la franchise cinématographique Sicario, tandis que d'autres sources comme IMDb documentent les aspects techniques et la cinématographie des films de cette série."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ABC - Los 'cachorros' sicarios de Ceuta llevan su guerra a la Costa del Sol: «Su vida es matar o morir»",
+      "url": "https://www.abc.es/espana/andalucia/malaga/escuela-sicarios-principe-ceuta-gradua-andalucia-vida-20261220115109-nts.html"
+    },
+    {
+      "title": "Canal 9 Bío Bío Televisión - Postergan preparación del juicio contra hermanos acusados de contratar sicario para matar a su padre",
+      "url": "https://www.canal9.cl/episodios/2026/12/20/postergan-preparacion-del-juicio-contra-hermanos-acusados-de-contratar-sicario-para-matar-a-su-padre"
+    },
+    {
+      "title": "IMDb - Cinematography in Sicario - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JZXZ5NDNVc0E3YmJtS21xdVVpR3M4ckFEMmZPWnc1Ny1adlJCX0NpV3VXLXRaeFkyY1R3N0ZPRFJ3SWVneUEzb3drcFc5eEczQ1hLNWhxd0wyNXd3dGZ6TlNYZ014WUU?oc=5"
+    },
+    {
+      "title": "La Presse - Benicio del Toro se joindrait à la production de Sicario - La Presse",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXk0YlNfdE16cmpEdUc3N0JlQklHSXBjVUkzS2pVd3c5ZWh2MVFkR0hNbXhJQ1V1VUJ3WnlyRGVCWl92QzlFeE1hZ0RkYzJ5VzMxZ21EdVo3LUwtWE9VYUhib1g0cTVpa2tBZ1o4cHpIaUg1MjllWDNOSUhQbW9TalZKMmRicFpLWWFYYWluUGVSZmQ1R215ZlF2LXRBUXR6dkhJNVZrdHI4T0o5WjVDcGNwX1FKUndzei1hN1ZpYw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sicario",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH1afxjnNjbEfhTrqgjzHPWNL1T2qa_EBOPMPgv9rtIvPahSTfpJ2bZDV0_cc",
+    "source": "ABC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Los 'cachorros' sicarios de Ceuta llevan su guerra a la Costa del Sol: «Su vida es matar o morir»",
+        "source": "ABC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH1afxjnNjbEfhTrqgjzHPWNL1T2qa_EBOPMPgv9rtIvPahSTfpJ2bZDV0_cc"
+      },
+      {
+        "title": "Postergan preparación del juicio contra hermanos acusados de contratar sicario para matar a su padre",
+        "source": "Canal 9 Bío Bío Televisión",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ9_EXi0ANBKLR7I7u80OSbbRzfyb-vx075xWNBOLeUFr_hGDBHMycVI8mQHM"
+      },
+      {
+        "title": "Ataca a agentes de la PNC y fallece en el intercambio de disparos",
+        "source": "Diario de Centro América",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSJwZpH0j-crWiHLOoOQo3iFc4zqL42FfR5t0KF5YbsTr8XgJimRHh8hBbec"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "2ed3fd43f16f9b9f",
+  "created_at": "2026-12-21T01:34:09.810921+05:30"
+}

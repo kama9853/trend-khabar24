@@ -1,31 +1,48 @@
 {
-  "title": "Stellantis avalia ajustes em operações no Brasil e parcerias estratégicas",
-  "description": "A montadora Stellantis enfrenta movimentações em suas unidades brasileiras, com relatos de redução em Pernambuco e estudos de novas parcerias com a chinesa Dongfeng.",
-  "category": "Economia",
-  "image_query": "Stellantis factory Brazil car manufacturing",
-  "paragraphs": [
-    "A Stellantis planeja realizar um enxugamento em suas operações localizadas em Pernambuco, conforme reportado pelo jornal O Globo. A medida sinaliza uma reestruturação da montadora em uma de suas principais bases produtivas no país.",
-    "Simultaneamente, a empresa avalia a ampliação de sua parceria com a chinesa Dongfeng para o mercado sul-americano, segundo a Istoé. Paralelamente, a Quatro Rodas aponta que a DFM, marca da Dongfeng, estuda a produção nacional e observa fábricas no Rio de Janeiro, incluindo unidades ligadas à Stellantis ou à Nissan."
+  "title": "Estratégia da Stellantis para o mercado automotivo e desafios globais",
+  "description": "A Stellantis busca integrar tecnologia chinesa para reduzir custos e impulsionar marcas como a Maserati, enquanto enfrenta desafios operacionais e financeiros.",
+  "category": "Negócios",
+  "image_query": "Stellantis factory production line electric vehicle",
+  "keywords": [
+    "Stellantis mercado automotivo",
+    "Stellantis tecnologia chinesa",
+    "Maserati Stellantis",
+    "Stellantis ações",
+    "Stellantis fábricas Brasil"
   ],
-  "verified": false,
+  "paragraphs": [
+    "A Stellantis tem buscado a adoção de tecnologias chinesas como parte de uma estratégia para reduzir custos operacionais e tentar recuperar o desempenho de marcas do grupo, como a Maserati, conforme reportado pela Bloomberg Línea Brasil. O movimento ocorre em um cenário onde a montadora enfrenta desafios financeiros, com suas ações atingindo mínimas históricas, segundo o Guru dos Carros.",
+    "Paralelamente, a empresa lida com pressões operacionais em diferentes regiões. Na Itália, fornecedores relataram atrasos em pagamentos de fim de ano, e o governo local tem cobrado esclarecimentos sobre os planos para fábricas e manutenção de empregos, enquanto a unidade de Melfi enfrenta paralisações temporárias. No Brasil, apesar da liderança em vendas, a companhia investe R$ 13 bilhões em Pernambuco com foco na produção de novos modelos, incluindo SUVs com tecnologia chinesa."
+  ],
+  "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
-    2,
-    3
+    4,
+    5,
+    6,
+    8,
+    12
   ],
   "sources": [
     {
-      "title": "O GLOBO - Stellantis vai enxugar operação em Pernambuco",
-      "url": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/stellantis-vai-enxugar-operacao-em-pernambuco.ghtml"
+      "title": "Bloomberg Línea Brasil - Stellantis busca tecnologia chinesa para reduzir custos e tentar recuperar a Maserati - Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmpyVHEzS1NxeFFnRWRybUN5ckZJRTd1YnktQVo3eXBwbDdfMUpvWXFwQXhDbkdQZEsxam9fanZzRHMtR3FjMjBtSjVWN2Jzb3ZBeFhrQjEySmtReXlYdXhmci04M0x1STVvSk9MUVZCMVltNloxVzFRRGNRcG5zd2dFRjVQalRFWDV6UEM4QnA4SXRacWFQSVVlRjRraUhFRVpEUWN3bEthS04xOEd2SFpxLXFHSkJEalg3cFA3RnoxVHUzSU5KWdIB3AFBVV95cUxOUmd4Ykx3aHZuLXFhUEp3UnE0MkdGNDh0aW1JVDNBeE81MllKX19BbjlzMVFNMUUzMzV1VFJPajNGS0VyM1B3eTdtMFBIT1pRakdJTXdjdHlnUGp5Q2t1clRpWkgtd0VCRUFvUmF6MTJ4cGpmODFTTHlaVmsyVThXR1FJRFZXWHNRMzVFbm1yR01WbjV3NWtJdC15ckVRRDM1VXdPRk1mU2NEVU5NcUlZNkh4Zi04TXJmYkItc2pMM25pcFhyeHpyeXZVUlZvY3JUbS1OcGRvOGlubnN3?oc=5"
     },
     {
-      "title": "ISTOÉ Independente - Stellantis estuda ampliar parceria com chinesa Dongfeng para a América do Sul",
-      "url": "https://istoe.com.br/stellantis-dongfeng-parceria-america-do-sul-brasil"
+      "title": "Notícias Automotivas - Governo cobra planos da Stellantis para fábricas e empregos enquanto fornecedores relatam atrasos em pagamentos de fim de ano na Itália - Notícias Automotivas",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUWdmVFczbTg4aEd4d0hHS2ZkMFNrWldfbW5ZWU1SZHo0TVFXT1R0QU12TVFBR1NTOWswQlZCbndLbmx3OEhOVkpkTkpOSnhpNy1OSC1ERXBCN0wxMjFxRlQ5ZTQ3WjJ2UElnNThHRDYzZ2ROSHBnNXhIT0tOWUlMWk1SOS1jYmVQbGVsNXJ1RWZlS1pmMDNrMGJ4OVd4TmppVHF0WHRoZERyV3p0dGxlUWVoZGpYM1Q3TlVwTXVPNjhNcjZLOWQ3ckxuSC13N2hzZTc1eDB4X3RnMTBJRWNGYlJaeVVXSHdiQWlRdmdwazgzamJPdjBMTXZ1bVlpblEwdHF6TFVn?oc=5"
     },
     {
-      "title": "Quatro Rodas - DFM confirma produção nacional e mira fábricas da Nissan ou Stellantis no Rio de Janeiro",
-      "url": "https://quatrorodas.abril.com.br/noticias/dfm-confirma-producao-nacional-e-mira-fabricas-da-nissan-ou-stellantis-no-rio-de-janeiro/"
+      "title": "Automação Industrial - Stellantis investe R$ 13 bilhões em Pernambuco e prepara fábrica para SUVs chineses - Automação Industrial",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQm56Sm44by1Ca3BSUEFFYjd1YVFsYkFuTFlUbVR4U1UzRlVpR2k4OW1LUXJUejltdXRrZEFMM0ZxZEZVd2VrVmJFR0pDRXdFNl9sU2hDeW5idTZ6c1dtRGkwcUkyZE9meThjSjNTc0t1Uy14czF0ZGRseW5HbEZlYjFmUmhyNXRGY3BfMjlkMWtQQml4RDlYMEZvcGRVaTdjLUhiaHVsMDNneTNub2NGbUl2bTBwZUNpVEpNWA?oc=5"
+    },
+    {
+      "title": "Guru dos Carros - Stellantis lidera vendas no Brasil, mas ações atingem mínima histórica - Guru dos Carros",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1JVeTFzUVVCc25HWmwwelZrbjJKQ0hiT0xWVHY3TXI3TG1ZclFobkpEWU9zMkdmTHAyOGVVMGFXa2xkcFZOQ3ltV2VwQ1ZTR1Z4V1BtTVhpNGY0YzBQSVE3a3hsMDRzcWVkQmEwMUtYVl96LXRRQ29GeC1MdUl6QlBxS2d2b2hWTDdKY2dqNFl1eG90Wkx1QjhGT2ZYaFA3OUtITUlSdmdvQ3R6M0Nr?oc=5"
+    },
+    {
+      "title": "AutoSport - Stellantis: Melfi pára quase dois meses - AutoSport",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ub2hfTWZBSVJLX2xBWG9keEZOek5VM1E0ZTJnRkJxaUZRYUJ5LXBtcEJYZ0VqYUJnWklMWjNiaEd6VGpHVTdJR2wyNmNrT2NVVk1MeEJhdVROaDJlTUg4YkVNOVhmMHY5NUVVdnV6RGJLcEZvcGRCU2xEbEFEZw?oc=5"
     }
   ],
   "published": false,
@@ -34,7 +51,32 @@
   "geo": "BR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "stellantis",
-  "date": "2026-12-04",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcVUwBv1KGwi-7AieBgD9naIi8ebftCvS86aPABn7595F5b_V8qKC2UZ5w4WE",
+    "source": "Canaltech",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fabricante chinesa que \"sumiu\" do Brasil prepara surpresa no mercado de elétricos",
+        "source": "Canaltech",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcVUwBv1KGwi-7AieBgD9naIi8ebftCvS86aPABn7595F5b_V8qKC2UZ5w4WE"
+      },
+      {
+        "title": "Maserati é mais uma marca que vai apelar a carros chineses para sobreviver",
+        "source": "Autoesporte",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnaNlR_h0R11bV_ajqJw5nfwJDg7SmeYaI9Gm6nxVkPxAQNNAz0hzjqZ6CNfY"
+      },
+      {
+        "title": "Maserati Tridente antecipa nova geração de modelos e a volta do V8",
+        "source": "Motor1.com Brasil",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAADdYHH30zVfGUxKim3kjOE7emKTXQtOFX0xP_kzOLGL2txyDHZj72oKTSlQ"
+      }
+    ]
+  },
+  "date": "2026-12-21",
   "slug": "2513333bdcfad980",
-  "created_at": "2026-12-04T20:02:02.187115+05:30"
+  "created_at": "2026-12-21T01:36:02.623245+05:30"
 }

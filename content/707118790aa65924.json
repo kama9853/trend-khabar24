@@ -1,0 +1,66 @@
+{
+  "title": "Météorite : entre découvertes scientifiques et questions d'assurance",
+  "description": "Découvrez les dernières actualités sur les météorites, de la découverte d'un fragment spatial ancien en Australie aux questions sur la couverture des assurances en cas de chute.",
+  "category": "Sciences",
+  "image_query": "meteorite fragment, space rock, astronomy, insurance concept",
+  "keywords": [
+    "météorite",
+    "chute de météorite assurance",
+    "fragment spatial",
+    "débris spatial"
+  ],
+  "paragraphs": [
+    "L'actualité récente met en lumière la fascination pour les météorites, qu'il s'agisse de découvertes scientifiques majeures ou de questions pratiques. En Australie, un homme a récemment découvert qu'une pierre qu'il pensait être une pépite d'or était en réalité un fragment rocheux plus ancien que notre système solaire, selon Science et Vie.",
+    "Parallèlement, la question de la responsabilité et de l'indemnisation se pose en cas de dommages causés par des objets célestes. Comme le rapportent 20 Minutes et d'autres sources, les propriétaires de biens immobiliers ou de véhicules s'interrogent sur la couverture des assurances face à la chute potentielle de débris spatiaux ou de météorites sur leurs propriétés."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Science et vie - Alors qu'il pensait avoir trouvé une énorme pépite d'or, un Australien tenait en réalité un fragment plus vieux que le système solaire",
+      "url": "https://www.science-et-vie.com/ciel-et-espace/pensait-avoir-une-enorme-pepite-dor-il-tenait-en-realite-un-fragment-plus-vieux-encore-que-notre-systeme-solaire-219810.html"
+    },
+    {
+      "title": "20 Minutes - Extraterrestres, météorites… Les assurances couvrent-elles les dégâts ?",
+      "url": "https://www.20minutes.fr/societe/4270015-20261219-extraterrestres-meteorites-debris-spatiaux-assurances-couvrent-elles-degats"
+    },
+    {
+      "title": "Hassan KOHEN - Débris spatial ou météorite tombé sur votre maison ou votre voiture : qui paie, et que doit votre assurance - Hassan KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBpbDBCSkpOdDBXNU44OHVQemF1VXR4NF8yVFFQNFJvb0I2VEFFYUFmcDZPV25iV3BUVG5Rbm11RXFBa1VTTzBIemE3ZXNMZjZkZkQtZDR4WFRmSVo3NTVoN0dFb294aG80NzJ0SEgwaGI0MmZRaGRUUmszZEsyZDNoVDZKaEJrU2puNFpCbW5RTlNy?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "météorite",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNbKiM22zBDlO4mCC12Ke9P1v7zmAoS4zbXftZsot5kKkWBDIVGCRBObEmj3I",
+    "source": "Science et vie",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Alors qu'il pensait avoir trouvé une énorme pépite d'or, un Australien tenait en réalité un fragment plus vieux que le système solaire",
+        "source": "Science et vie",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNbKiM22zBDlO4mCC12Ke9P1v7zmAoS4zbXftZsot5kKkWBDIVGCRBObEmj3I"
+      },
+      {
+        "title": "Extraterrestres, météorites… Les assurances couvrent-elles les dégâts ?",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP4mRitsY4PIGLwiSRnv6-TthyaOnJeZKtuCjmROZvh-tTiWaxRXmkBYstPnM"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "707118790aa65924",
+  "created_at": "2026-12-21T01:31:00.604870+05:30"
+}

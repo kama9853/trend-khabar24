@@ -1,0 +1,71 @@
+{
+  "title": "Spannungen in der finnischen Eishockey-Liga: SM-liiga vor Umbruch",
+  "description": "Berichte über eine mögliche Abspaltung von Spitzenvereinen sorgen für Unruhe in der finnischen Eishockey-Liga SM-liiga. Der Vorstand warnt vor rechtlichen Hürden.",
+  "category": "Sport",
+  "image_query": "Finnish ice hockey, SM-liiga logo, ice hockey arena, hockey players",
+  "keywords": [
+    "SM-liiga",
+    "finnisches Eishockey",
+    "Eishockey Liga Umbruch",
+    "SM-liiga Abspaltung"
+  ],
+  "paragraphs": [
+    "Die finnische Eishockey-Liga SM-liiga steht laut Medienberichten vor einer möglichen Zäsur. Wie unter anderem 'HS.fi' und 'Ilta-Sanomat' berichten, planen mehrere Spitzenvereine die Gründung einer neuen Liga, was zu einer Spaltung der Organisation führen könnte.",
+    "Der Vorsitzende der SM-liiga äußerte sich kritisch zu den Plänen. Laut 'mtvuutiset.fi' betonte er, dass ein Austritt der Vereine nach der aktuellen Gesellschaftervereinbarung rechtlich nicht möglich sei. Die Situation bleibt aufgrund der widersprüchlichen Positionen zwischen den Vereinen und der Liga-Führung angespannt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "mtvuutiset.fi - SM-liigan puheenjohtajalta kovaa tekstiä sarjasuunnitelmasta: Irtautuminen ei ole osakassopimuksen mukaan mahdollista",
+      "url": "https://www.mtvuutiset.fi/artikkeli/sm-liigan-puheenjohtajalta-kovaa-tekstia-sarjasuunnitelmasta-irtautuminen-ei-ole-osakassopimuksen-mukaan-mahdollista/9437882"
+    },
+    {
+      "title": "Ilta-Sanomat - Paljastus kulisseista: SM-liigan kaataja kyhättiin pikavauhtia – näin kaikki eteni",
+      "url": "https://www.is.fi/urheilu/art-2000012492533.html"
+    },
+    {
+      "title": "HS.fi - HS:n tiedot | Jääkiekon SM-liiga hajoaa: suurseurat perustavat uuden sarjan",
+      "url": "https://www.hs.fi/urheilu/art-2000012492240.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "liiga",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7g_eTBcqyJpewKsQaHgKQ3jz7NjqGfOtNshJaO19l_6b3ZnGhvQkQoWAuems",
+    "source": "mtvuutiset.fi",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SM-liigan puheenjohtajalta kovaa tekstiä sarjasuunnitelmasta: Irtautuminen ei ole osakassopimuksen mukaan mahdollista",
+        "source": "mtvuutiset.fi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7g_eTBcqyJpewKsQaHgKQ3jz7NjqGfOtNshJaO19l_6b3ZnGhvQkQoWAuems"
+      },
+      {
+        "title": "Paljastus kulisseista: SM-liigan kaataja kyhättiin pikavauhtia – näin kaikki eteni",
+        "source": "Ilta-Sanomat",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpDpYH5YkpqSmLByDbBQuZvIgxMizh-snvd_XgfPmJ1YCWNbvGt8D68QrBZ4"
+      },
+      {
+        "title": "HS:n tiedot | Jääkiekon SM-liiga hajoaa: suurseurat perustavat uuden sarjan",
+        "source": "HS.fi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4VKxpZFm8JCCpgYHynE_mddKQVXkiWDlSSsts6OrGqiypHH1gHtOeMiTv7qM"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "bcdb4a0807f3a9cc",
+  "created_at": "2026-12-21T01:34:01.067678+05:30"
+}
