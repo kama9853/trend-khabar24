@@ -104,7 +104,7 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("image_version") not in (13, 14, 15, 16, 17, 18):
+    if image.get("image_version") not in (13, 14, 15, 16, 17, 18, 23):
         return ""
 
     remote = str(image.get("remote_url", ""))
