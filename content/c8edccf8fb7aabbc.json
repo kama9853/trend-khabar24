@@ -74,17 +74,5 @@
   "date": "2026-12-21",
   "slug": "c8edccf8fb7aabbc",
   "created_at": "2026-12-21T13:48:25.883226+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/c8edccf8fb7aabbc-85a7ef145f3c.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: El sector del aceite de oliva en España alerta por la caída de precios y la rentabilidad",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

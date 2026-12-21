@@ -58,17 +58,5 @@
   "date": "2026-12-21",
   "slug": "35a6b143fd9fd338",
   "created_at": "2026-12-21T07:37:39.353941+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/35a6b143fd9fd338-5883146ec241.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Décoration intérieure : les objets H&M Home plébiscités pour leur style",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

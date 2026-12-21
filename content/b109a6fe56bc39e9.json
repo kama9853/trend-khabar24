@@ -73,17 +73,5 @@
   "date": "2026-12-21",
   "slug": "b109a6fe56bc39e9",
   "created_at": "2026-12-21T07:37:03.834621+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/b109a6fe56bc39e9-071b52c3ea79.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Christen Harper Shares Holiday Updates and Insights into Lions WAGs' Social Life",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -73,17 +73,5 @@
   "date": "2026-12-21",
   "slug": "6c62772ecf2ae0f1",
   "created_at": "2026-12-21T07:32:53.192327+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/6c62772ecf2ae0f1-bb38928fcf9b.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Los Angeles Rams Playoff Hopes Following Week 15 Matchup",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

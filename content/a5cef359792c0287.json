@@ -113,17 +113,5 @@
   "date": "2026-12-21",
   "slug": "a5cef359792c0287",
   "created_at": "2026-12-21T13:59:11.546004+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/a5cef359792c0287-b889c9b1658e.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Morre Frankie Valli, lendário vocalista do The Four Seasons, aos 92 anos",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

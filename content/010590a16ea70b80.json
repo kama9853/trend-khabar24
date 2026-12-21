@@ -62,16 +62,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/6J1LScy4/70879141a63a.jpg",
-    "alt": "AI-generated illustration: Pro D2 : L'AS Béziers Hérault face au défi briviste en pleine crise",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_version": 23,
   "image_retry_after": 1797883624
 }

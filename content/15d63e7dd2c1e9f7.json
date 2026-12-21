@@ -94,17 +94,5 @@
   "date": "2026-12-21",
   "slug": "15d63e7dd2c1e9f7",
   "created_at": "2026-12-21T07:31:52.393787+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/15d63e7dd2c1e9f7-d0b998d5a34e.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: NBA : Le match Hawks vs Thunder au cœur de l'actualité",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -73,17 +73,5 @@
   "date": "2026-12-21",
   "slug": "ef5fde5a5f708105",
   "created_at": "2026-12-21T13:42:52.002076+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/ef5fde5a5f708105-47e2597d58f2.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Winter Solstice 2026: Is today the shortest day of the year?",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

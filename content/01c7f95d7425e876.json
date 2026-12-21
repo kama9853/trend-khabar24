@@ -64,17 +64,5 @@
   "date": "2026-12-21",
   "slug": "01c7f95d7425e876",
   "created_at": "2026-12-21T14:12:27.105792+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/01c7f95d7425e876-e8101721f3c2.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Panini: lançamentos de colecionáveis e álbuns de figurinhas no Brasil",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

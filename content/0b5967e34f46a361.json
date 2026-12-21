@@ -68,17 +68,5 @@
   "date": "2026-12-21",
   "slug": "0b5967e34f46a361",
   "created_at": "2026-12-21T07:34:03.292906+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/0b5967e34f46a361-9813d380853e.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: आईपीएल नीलामी: केरल के खिलाड़ियों को मौका न मिलने पर श्रीसंत ने संजू सैमसन पर उठाए सवाल",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

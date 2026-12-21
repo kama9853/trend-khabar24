@@ -88,17 +88,5 @@
   "date": "2026-12-21",
   "slug": "bd4e2dda80a88c82",
   "created_at": "2026-12-21T14:09:03.780992+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/bd4e2dda80a88c82-ea619c656429.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: মুন্সীগঞ্জের গজারিয়ায় মহাসড়কে গাছ ফেলে অবরোধ, তীব্র যানজট",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

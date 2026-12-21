@@ -68,17 +68,5 @@
   "date": "2026-12-21",
   "slug": "e2f423f47bfea5f3",
   "created_at": "2026-12-21T07:38:05.190642+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/e2f423f47bfea5f3-d033a293097b.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: 中谷潤人vsラモン・カルデナス、2月14日の世界タイトルマッチが決定",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -74,17 +74,5 @@
   "date": "2026-12-21",
   "slug": "09d9581602a3a590",
   "created_at": "2026-12-21T14:05:15.014927+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/09d9581602a3a590-60a73f2c8eb9.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Florence Pugh alcança recorde histórico de bilheteria com 'Dunesday'",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

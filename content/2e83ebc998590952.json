@@ -42,16 +42,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/wrW2sMWG/3ed7bfb7df3f.jpg",
-    "alt": "AI-generated illustration: Helene Fischer als Stargast im Halbfinale von „The Voice of Germany“",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

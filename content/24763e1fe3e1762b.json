@@ -46,16 +46,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/bgLK3F57/c3a374f0935d.jpg",
-    "alt": "AI-generated illustration: ক্রোয়েশিয়াকে হারিয়ে কোয়ার্টার ফাইনালে আর্জেন্টিনা",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

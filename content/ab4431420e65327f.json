@@ -74,17 +74,5 @@
   "date": "2026-12-21",
   "slug": "ab4431420e65327f",
   "created_at": "2026-12-21T14:08:21.617971+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/ab4431420e65327f-404bd075d2c3.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Repsol ante la inestabilidad en Ormuz y sus perspectivas financieras para 2027",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

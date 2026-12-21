@@ -68,17 +68,5 @@
   "date": "2026-12-21",
   "slug": "dcb7681495c52fb6",
   "created_at": "2026-12-21T14:03:21.976690+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/dcb7681495c52fb6-b7532ce7633e.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: HMRC Confirms Early Child Benefit Payment Dates for Christmas",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -77,16 +77,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/WNWLctsS/7f4863d8d8fe.jpg",
-    "alt": "AI-generated illustration: マクドナルドのハッピーセットに「おさるのジョージ」と「マイメロディ＆クロミ」が登場",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

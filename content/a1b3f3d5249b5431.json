@@ -68,17 +68,5 @@
   "date": "2026-12-21",
   "slug": "a1b3f3d5249b5431",
   "created_at": "2026-12-21T14:00:27.784336+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/a1b3f3d5249b5431-5e1fa0e82651.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: विराट कोहली की तारीफ पर भड़के पूर्व पाकिस्तानी क्रिकेटर तनवीर अहमद",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

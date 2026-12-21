@@ -69,17 +69,5 @@
   "date": "2026-12-21",
   "slug": "83390dbaf8088deb",
   "created_at": "2026-12-21T07:39:31.019623+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/83390dbaf8088deb-3b49a76f5c6a.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: セルティックス対ピストンズ：ボストンが連勝記録の更新を目指す",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

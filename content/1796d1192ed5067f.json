@@ -56,16 +56,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/ynsL5rkx/04c78ad3109d.jpg",
-    "alt": "AI-generated illustration: حفظ شكوى نقابة التمريض ضد مسلسل «عنبر الموت»",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

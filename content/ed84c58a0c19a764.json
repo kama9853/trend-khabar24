@@ -99,17 +99,5 @@
   "date": "2026-12-21",
   "slug": "ed84c58a0c19a764",
   "created_at": "2026-12-21T13:51:48.994370+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/ed84c58a0c19a764-cd457d82d0c3.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: 公正取引委員会、ドラッグストア「クリエイト」に警告　取引先従業員の無償派遣で",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -69,17 +69,5 @@
   "date": "2026-12-21",
   "slug": "edd7af48056f8386",
   "created_at": "2026-12-21T14:05:06.099140+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/edd7af48056f8386-850d6167ebe0.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: El gobierno talibán elimina las restricciones a los retiros de efectivo en Afganistán",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

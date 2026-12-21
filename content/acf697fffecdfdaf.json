@@ -63,17 +63,5 @@
   "date": "2026-12-21",
   "slug": "acf697fffecdfdaf",
   "created_at": "2026-12-21T14:02:09.659915+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/acf697fffecdfdaf-6dbf445c1604.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Indiana Pacers vencem Los Angeles Clippers em partida de alta pontuação",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -94,17 +94,5 @@
   "date": "2026-12-21",
   "slug": "bf178082c7463c71",
   "created_at": "2026-12-21T14:01:36.896463+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/bf178082c7463c71-ef733b6cc482.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Union-Kapitän Christopher Trimmel nach 1:5-Pleite: Appell an die Mannschaft",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

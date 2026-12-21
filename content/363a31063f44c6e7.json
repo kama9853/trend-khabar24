@@ -46,16 +46,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/NggzVYPy/ce814aadaddc.jpg",
-    "alt": "AI-generated illustration: 国内男子ゴルフ最終戦「ゴルフ日本シリーズJTカップ」が開幕",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

@@ -57,16 +57,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/jvyMRPcN/6b1aa76b4ce7.jpg",
-    "alt": "AI-generated illustration: Netflix配信『ハニートラップ』が話題に、出演芸人らの裏話や反響が続々",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

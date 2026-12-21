@@ -41,16 +41,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/9HZ3GSzm/9ad3f71da66c.jpg",
-    "alt": "AI-generated illustration: बायर्न म्यूनिख ने युवा स्ट्राइकर नूह कोजो-एवोरा को मुख्य टीम में शामिल किया",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

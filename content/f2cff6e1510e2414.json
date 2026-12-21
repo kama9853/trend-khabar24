@@ -73,17 +73,5 @@
   "date": "2026-12-21",
   "slug": "f2cff6e1510e2414",
   "created_at": "2026-12-21T07:37:30.902507+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/f2cff6e1510e2414-bb994ba66d6f.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: Sophia Myles erhebt Vorwürfe gegen Kate Beckinsale bezüglich Underworld-Sequels",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }

@@ -57,16 +57,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/mF98tV2h/14f0562ed0dd.jpg",
-    "alt": "AI-generated illustration: 『スター・ウォーズ』最新情報：新作映像の反響からグッズ展開まで",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_version": 23,
   "image_retry_after": 1797883624
 }

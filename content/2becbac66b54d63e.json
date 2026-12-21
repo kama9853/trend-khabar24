@@ -57,16 +57,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/7Jnp9N68/b13ac64ee0f4.jpg",
-    "alt": "AI-generated illustration: Minnesota Wild Goalie Jesper Wallstedt Scores Goal in Win Over Los Angeles Kings",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

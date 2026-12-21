@@ -56,16 +56,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/zhKjNWmy/7e9b2d005b45.jpg",
-    "alt": "AI-generated illustration: すかいらーくグループが「半額クーポン祭り」を開催、ガストなど14ブランドで97品が対象",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

@@ -51,16 +51,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/Z6vVg9xD/b110e7311c49.jpg",
-    "alt": "AI-generated illustration: Prince Harry Denied Bid for Taxpayer-Funded Police Protection in UK",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

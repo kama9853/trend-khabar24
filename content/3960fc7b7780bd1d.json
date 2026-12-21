@@ -71,16 +71,6 @@
     "license_url": "",
     "fallback": true
   },
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "remote_url": "https://i.ibb.co/qMZsxv39/0852f1cc680f.jpg",
-    "alt": "AI-generated illustration: 日韓首脳会談、来年1月上旬に福井県で開催へ　両政府が調整",
-    "fallback": false,
-    "image_version": 17,
-    "generated": true,
-    "modified": true
-  },
   "image_retry_after": 1797883624,
   "image_retry_version": 23
 }

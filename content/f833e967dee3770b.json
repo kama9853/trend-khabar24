@@ -63,17 +63,5 @@
   "date": "2026-12-21",
   "slug": "f833e967dee3770b",
   "created_at": "2026-12-21T13:46:08.272805+05:30",
-  "image_retry_version": 22,
-  "image": {
-    "author": "Trend Khabar 24 / Cloudflare FLUX",
-    "license": "AI-generated illustration",
-    "path": "images/f833e967dee3770b-9b9362e90c74.jpg",
-    "upload_pending": true,
-    "alt": "AI-generated illustration: مركز الملك سلمان للإغاثة ينفذ مشروع نور السعودية الطبي في السنغال",
-    "fallback": false,
-    "image_version": 23,
-    "image_engine": 23,
-    "generated": true,
-    "modified": true
-  }
+  "image_retry_version": 22
 }
