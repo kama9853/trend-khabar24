@@ -80,22 +80,21 @@
   "slug": "9d8778f535880355",
   "created_at": "2026-12-19T05:15:01.758759+05:30",
   "image": {
-    "path": "images/9d8778f535880355-2c6ce087ac98.jpg",
-    "upload_pending": true,
+    "path": "images/9d8778f535880355.jpg",
+    "image_version": 18,
     "alt": "渡邊雄太選手らがデザインされたフードドライブ特別BOX、千葉県内のファミマで展開",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ69YWqsJf1EpNX656xLPKLR8vclXoSUG4NjZadH--ra1dEsh0suFSye7im0KQ",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

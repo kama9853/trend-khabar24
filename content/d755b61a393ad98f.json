@@ -70,22 +70,21 @@
   "slug": "d755b61a393ad98f",
   "created_at": "2026-12-17T08:38:46.863924+05:30",
   "image": {
-    "path": "images/d755b61a393ad98f-14360a479a9b.jpg",
-    "upload_pending": true,
+    "path": "images/d755b61a393ad98f.jpg",
+    "image_version": 18,
     "alt": "IPL 2027: शाई होप को सनराइजर्स हैदराबाद ने अपनी टीम में शामिल किया",
     "source": "AajTak",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcQEcmln8HSbFV4UnXHYeJkHFoi0mQvPulgskPYXxsIyRR1OkaGsf4jT_kiRo",
-    "title": "Google Trends photo",
-    "author": "AajTak",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -85,22 +85,21 @@
   "slug": "183ac687fa2eb376",
   "created_at": "2026-12-18T21:19:25.777308+05:30",
   "image": {
-    "path": "images/183ac687fa2eb376-bc0570b3c2e3.jpg",
-    "upload_pending": true,
+    "path": "images/183ac687fa2eb376.jpg",
+    "image_version": 18,
     "alt": "George Russell ante el futuro: Mercedes analiza su desempeño tras la temporada 2026",
     "source": "Autosport",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ97xD3F_GFrYaWif7rY0o6qDgqeNXDdRk_e80OIfWlc2YCyPtwYGl4p_X4Bc",
-    "title": "Google Trends photo",
-    "author": "Autosport",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

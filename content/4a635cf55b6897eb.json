@@ -69,22 +69,21 @@
   "slug": "4a635cf55b6897eb",
   "created_at": "2026-12-12T09:56:53.643298+05:30",
   "image": {
-    "path": "images/4a635cf55b6897eb-5e5f649b8049.jpg",
-    "upload_pending": true,
+    "path": "images/4a635cf55b6897eb.jpg",
+    "image_version": 18,
     "alt": "আইসিসি ক্রিকেট বিশ্বকাপ বাছাইপর্বে নেপাল বনাম জার্সি ম্যাচ",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVdM00qilmgsNmUWTKnCZZaYKF1qgPvUAN9eooI0BiZQgPi-KD6sRncKmtvSs",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

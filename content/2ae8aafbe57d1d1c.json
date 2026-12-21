@@ -73,22 +73,21 @@
   "slug": "2ae8aafbe57d1d1c",
   "created_at": "2026-12-20T05:53:05.237071+05:30",
   "image": {
-    "path": "images/2ae8aafbe57d1d1c-1f4968478bbe.jpg",
-    "upload_pending": true,
+    "path": "images/2ae8aafbe57d1d1c.jpg",
+    "image_version": 18,
     "alt": "Motorista confunde passarela com estacionamento e desce escadaria em Santos",
     "source": "G1",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuY_rKV8rIzZfY_RR3tgeIv9uubA-7xS9lwetYFLPfBGKUjcvxiwnr5mUmMQ0",
-    "title": "Google Trends photo",
-    "author": "G1",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

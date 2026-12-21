@@ -105,22 +105,21 @@
   "slug": "4e033cc77d7f515a",
   "created_at": "2026-12-09T21:10:17.291835+05:30",
   "image": {
-    "path": "images/4e033cc77d7f515a-7d49020340c6.jpg",
-    "upload_pending": true,
+    "path": "images/4e033cc77d7f515a.jpg",
+    "image_version": 18,
     "alt": "Vendas de ingressos para turnê de Chitãozinho & Xororó e Jorge & Mateus",
     "source": "VEJA",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNXukJcLHZqUk5r2EFydJK88yiprHuAI8FyI5Bv0c7OU3R73eMOqUCjjcdH6A",
-    "title": "Google Trends photo",
-    "author": "VEJA",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -64,22 +64,21 @@
   "slug": "77ca40683a36f7cc",
   "created_at": "2026-12-21T07:25:11.132636+05:30",
   "image": {
-    "path": "images/77ca40683a36f7cc-724be98e0492.jpg",
-    "upload_pending": true,
+    "path": "images/77ca40683a36f7cc.jpg",
+    "image_version": 18,
     "alt": "Barragem da Penha não causa inundações no Jardim Pantanal, afirma governo de SP",
     "source": "agenciasp.sp.gov.br",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyMxG2SjPaFAuO7lYkO3qWUbzNqsXrCU805L_y_SoI9KzIA8XsKIKj-8G8MEc",
-    "title": "Google Trends photo",
-    "author": "agenciasp.sp.gov.br",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

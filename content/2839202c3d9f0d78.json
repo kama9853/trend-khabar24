@@ -80,22 +80,21 @@
   "slug": "2839202c3d9f0d78",
   "created_at": "2026-12-21T01:33:26.850026+05:30",
   "image": {
-    "path": "images/2839202c3d9f0d78-bf4602428d09.jpg",
-    "upload_pending": true,
+    "path": "images/2839202c3d9f0d78.jpg",
+    "image_version": 18,
     "alt": "Atalanta vs Napoli: Serie A Matchday 16 Lineups and Preview",
     "source": "La Gazzetta dello Sport",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJqOxzhczAaMrH7rc1JiGcHLW_mRVvKCZAwPnUm-tNpr42jV90E_CRPm8S_Xs",
-    "title": "Google Trends photo",
-    "author": "La Gazzetta dello Sport",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 321,
+    "original_height": 157,
+    "output_width": 321,
+    "output_height": 157
   }
 }

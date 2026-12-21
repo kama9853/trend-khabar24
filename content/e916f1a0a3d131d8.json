@@ -80,22 +80,21 @@
   "slug": "e916f1a0a3d131d8",
   "created_at": "2026-12-18T05:11:56.846556+05:30",
   "image": {
-    "path": "images/e916f1a0a3d131d8-59923b197a28.jpg",
-    "upload_pending": true,
+    "path": "images/e916f1a0a3d131d8.jpg",
+    "image_version": 18,
     "alt": "Los Angeles Kings vs. Pittsburgh Penguins: Game Preview and How to Watch",
     "source": "LA Kings Insider",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzU9RumtcRnD0o26mufaWdMxRgzsbiG1u_dOxfgHlj7KfQeOyEO1I9xQTRk7U",
-    "title": "Google Trends photo",
-    "author": "LA Kings Insider",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 184,
+    "output_width": 275,
+    "output_height": 184
   }
 }

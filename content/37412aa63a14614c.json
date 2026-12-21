@@ -95,22 +95,21 @@
   "slug": "37412aa63a14614c",
   "created_at": "2026-12-16T21:00:34.087983+05:30",
   "image": {
-    "path": "images/37412aa63a14614c-24cfca113d0a.jpg",
-    "upload_pending": true,
+    "path": "images/37412aa63a14614c.jpg",
+    "image_version": 18,
     "alt": "काव्या मारन से शादी के एक महीने बाद ऋषिकेश पहुंचे अनिरुद्ध रविचंदर",
     "source": "India TV Hindi",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAs2w2XVWs1APY9F9eY7B1buFqyF6iy5Tdl_Jz6QSLIxYz_GTEJ9gZSRPHoMU",
-    "title": "Google Trends photo",
-    "author": "India TV Hindi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 294,
+    "original_height": 171,
+    "output_width": 294,
+    "output_height": 171
   }
 }

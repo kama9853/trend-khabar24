@@ -85,22 +85,21 @@
   "slug": "ad78e757a5c8daad",
   "created_at": "2026-12-20T05:48:35.329092+05:30",
   "image": {
-    "path": "images/ad78e757a5c8daad-00ddbb724357.jpg",
-    "upload_pending": true,
+    "path": "images/ad78e757a5c8daad.jpg",
+    "image_version": 18,
     "alt": "सीएम कमल योजना: आवेदन प्रक्रिया, जरूरी दस्तावेज और ताजा अपडेट",
     "source": "India TV Hindi",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHHQlsWZUNQ8Dm3b_etsAMos8HwJRwGrrTvfK00-ndNY969jYs-9lgHZb4zA4",
-    "title": "Google Trends photo",
-    "author": "India TV Hindi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

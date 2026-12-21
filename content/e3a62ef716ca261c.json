@@ -64,22 +64,21 @@
   "slug": "e3a62ef716ca261c",
   "created_at": "2026-12-21T04:40:36.163565+05:30",
   "image": {
-    "path": "images/e3a62ef716ca261c-8e36202d380d.jpg",
-    "upload_pending": true,
+    "path": "images/e3a62ef716ca261c.jpg",
+    "image_version": 18,
     "alt": "Arda Güler destaca en la victoria del Real Madrid ante el Deportivo",
     "source": "CNN Türk",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE1eZK8TSY4KT-yPaqIhYotLiTqfX29p6G9zHU5MmlFIvtxunY6u0EpBsqcGA",
-    "title": "Google Trends photo",
-    "author": "CNN Türk",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

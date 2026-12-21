@@ -70,22 +70,21 @@
   "slug": "21e82f0a81155eec",
   "created_at": "2026-12-12T10:52:02.499209+05:30",
   "image": {
-    "path": "images/21e82f0a81155eec-75a50daab4c0.jpg",
-    "upload_pending": true,
+    "path": "images/21e82f0a81155eec.jpg",
+    "image_version": 18,
     "alt": "香港スプリント2026：カーインライジングの3連覇と日本馬の挑戦",
     "source": "スポーツナビ",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnZuP0jSIJPGPe8v9iE0_TG1v7bFoY7rUNNGDhnUY5TmdEiZN8MVziIyDuQPg",
-    "title": "Google Trends photo",
-    "author": "スポーツナビ",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

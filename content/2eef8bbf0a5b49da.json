@@ -69,22 +69,21 @@
   "slug": "2eef8bbf0a5b49da",
   "created_at": "2026-12-17T21:45:03.326552+05:30",
   "image": {
-    "path": "images/2eef8bbf0a5b49da-bb3527d7f7f3.jpg",
-    "upload_pending": true,
+    "path": "images/2eef8bbf0a5b49da.jpg",
+    "image_version": 18,
     "alt": "Pablo Hernández de Cos appointed as new President of the European Central Bank",
     "source": "Interia Wydarzenia",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ9vT7gKUcHx3N6XmWkeCDNs1BoqY1oWJr57rD0RNmMbpc_6GYTKS2D6QkrEc",
-    "title": "Google Trends photo",
-    "author": "Interia Wydarzenia",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

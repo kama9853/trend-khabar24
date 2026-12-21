@@ -64,22 +64,21 @@
   "slug": "7eb6a3a415316f39",
   "created_at": "2026-12-14T05:24:26.659984+05:30",
   "image": {
-    "path": "images/7eb6a3a415316f39-28c657bb40d2.jpg",
-    "upload_pending": true,
+    "path": "images/7eb6a3a415316f39.jpg",
+    "image_version": 18,
     "alt": "जूड बेलिंगम की बर्मिंघम सिटी वापसी की चर्चा: क्या यह संभव है?",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWPX-U5LY4XcEMouMcz97QmeD3tERPEaIx8Z2JbVmyMEcZFrl5LUGQhcYuT_A",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

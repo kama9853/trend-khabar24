@@ -64,22 +64,21 @@
   "slug": "f284d733b5aff87e",
   "created_at": "2026-12-14T17:22:59.061248+05:30",
   "image": {
-    "path": "images/f284d733b5aff87e-3db3b909975a.jpg",
-    "upload_pending": true,
+    "path": "images/f284d733b5aff87e.jpg",
+    "image_version": 18,
     "alt": "BookTok star Luke Bateman cancels tour following $250 ticket backlash",
     "source": "SMH.com.au",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-f1QRKkWKigLohixBqishHLig86Q7N6Cz56sir0TneNSNWMAjxgIplpg4V5k",
-    "title": "Google Trends photo",
-    "author": "SMH.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

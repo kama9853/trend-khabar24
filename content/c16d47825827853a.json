@@ -109,22 +109,21 @@
   "slug": "c16d47825827853a",
   "created_at": "2026-12-20T21:43:25.349657+05:30",
   "image": {
-    "path": "images/c16d47825827853a-fd8dd0aa959b.jpg",
-    "upload_pending": true,
+    "path": "images/c16d47825827853a.jpg",
+    "image_version": 18,
     "alt": "বার্ধক্যে একসঙ্গে পান খাওয়ার পরিকল্পনা জানালেন শাবনূর ও মৌসুমী",
     "source": "Bhorer Kagoj",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShl8uw50tjWJc3yD3jJdqC8UHbW7LlFaiSNcjchKg_anS18evvvXG9UtL02_c",
-    "title": "Google Trends photo",
-    "author": "Bhorer Kagoj",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

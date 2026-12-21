@@ -75,22 +75,21 @@
   "slug": "3a1dad68b63e12d0",
   "created_at": "2026-12-17T14:47:48.759988+05:30",
   "image": {
-    "path": "images/3a1dad68b63e12d0-4ffb8472d01c.jpg",
-    "upload_pending": true,
+    "path": "images/3a1dad68b63e12d0.jpg",
+    "image_version": 18,
     "alt": "女子プロゴルファー後藤未有が結婚を発表「笑顔あふれる家庭を」",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2S8ldSntRYFe3lRW_yb3ZfZrew4dzSJSYLV0guh0WO0Wwo5u_JM-NN1meJR0",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -69,22 +69,21 @@
   "slug": "73210747febc7d29",
   "created_at": "2026-12-20T05:57:32.120015+05:30",
   "image": {
-    "path": "images/73210747febc7d29-b13e0cab68ee.jpg",
-    "upload_pending": true,
+    "path": "images/73210747febc7d29.jpg",
+    "image_version": 18,
     "alt": "Penélope Cruz: nuevos proyectos cinematográficos y anécdotas personales",
     "source": "AOL.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgHHmfCQ0mXQ1A4WMKE_oujGuwqcoiZXszkCV6tJ90utdUnXhEeRPhb0KHuk0",
-    "title": "Google Trends photo",
-    "author": "AOL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

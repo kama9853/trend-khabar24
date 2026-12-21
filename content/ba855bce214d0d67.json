@@ -69,22 +69,21 @@
   "slug": "ba855bce214d0d67",
   "created_at": "2026-12-09T08:26:06.714705+05:30",
   "image": {
-    "path": "images/ba855bce214d0d67-1ab0c682185e.jpg",
-    "upload_pending": true,
+    "path": "images/ba855bce214d0d67.jpg",
+    "image_version": 18,
     "alt": "Star Wars: Starfighter Reportedly Skipping Cannes Film Festival 2027",
     "source": "Deadline",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxSAuKSvpvehsk-Tx24Wm6OeuPDbeOXXZqG_pAGgdzfz5dsS1Q6Lrpo5R1VmM",
-    "title": "Google Trends photo",
-    "author": "Deadline",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

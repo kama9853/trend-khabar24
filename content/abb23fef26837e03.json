@@ -69,22 +69,21 @@
   "slug": "abb23fef26837e03",
   "created_at": "2026-12-18T05:21:32.043449+05:30",
   "image": {
-    "path": "images/abb23fef26837e03-21f7f823c3c8.jpg",
-    "upload_pending": true,
+    "path": "images/abb23fef26837e03.jpg",
+    "image_version": 18,
     "alt": "थियागो पिटार्च: जोस मोरिन्हो ने रियल मैड्रिड के युवा खिलाड़ी के ट्रांसफर पर क्या कहा?",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXc7DcM7qkXxkGIxa2sQJ3wxN9slhXBaSwnYI-FX0LtEedQZ-g1X0vRtP3dEk",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

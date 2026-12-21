@@ -80,22 +80,21 @@
   "slug": "03c8b7af2c0e23c4",
   "created_at": "2026-12-18T21:07:54.289665+05:30",
   "image": {
-    "path": "images/03c8b7af2c0e23c4-395d1c45251b.jpg",
-    "upload_pending": true,
+    "path": "images/03c8b7af2c0e23c4.jpg",
+    "image_version": 18,
     "alt": "Gerhard Schröder quitte ses fonctions dans une entreprise russe sous la pression des sanctions de l'UE",
     "source": "Spiegel",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX_WgtsvbNOu0O_fgLHclOsYO_TC6lUup73L2M9Fcjq6B_ioYG7cea2XaAqjc",
-    "title": "Google Trends photo",
-    "author": "Spiegel",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
   }
 }

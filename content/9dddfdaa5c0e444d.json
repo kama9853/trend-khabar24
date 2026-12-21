@@ -65,22 +65,21 @@
   "slug": "9dddfdaa5c0e444d",
   "created_at": "2026-12-14T05:25:09.716362+05:30",
   "image": {
-    "path": "images/9dddfdaa5c0e444d-784d25781ed6.jpg",
-    "upload_pending": true,
+    "path": "images/9dddfdaa5c0e444d.jpg",
+    "image_version": 18,
     "alt": "NBA : Tyrese Haliburton forfait pour le match Pacers vs Pistons",
     "source": "Sports Illustrated",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXBKgEym6WRe4exOml07Qq4QuU2-byV-UPpYECc39-g0jxQc9kdMtvMkWU0DM",
-    "title": "Google Trends photo",
-    "author": "Sports Illustrated",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

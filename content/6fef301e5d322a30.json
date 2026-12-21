@@ -69,22 +69,21 @@
   "slug": "6fef301e5d322a30",
   "created_at": "2026-12-17T14:49:04.025956+05:30",
   "image": {
-    "path": "images/6fef301e5d322a30-239a03cf4b9b.jpg",
-    "upload_pending": true,
+    "path": "images/6fef301e5d322a30.jpg",
+    "image_version": 18,
     "alt": "Sécurité informatique : des correctifs critiques pour la faille PHP attendus ce jeudi",
     "source": "MacGeneration",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHRgKqCHsqZd1ETObJgrDDfZ_2TQ_n-68rvsUlk4gCjHpEmTCrfAtU-mC_5iM",
-    "title": "Google Trends photo",
-    "author": "MacGeneration",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

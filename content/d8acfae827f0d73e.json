@@ -84,22 +84,21 @@
   "slug": "d8acfae827f0d73e",
   "created_at": "2026-12-18T14:21:54.268406+05:30",
   "image": {
-    "path": "images/d8acfae827f0d73e-09bdbf7ad7f5.jpg",
-    "upload_pending": true,
+    "path": "images/d8acfae827f0d73e.jpg",
+    "image_version": 18,
     "alt": "সার্বভৌম সমতার ভিত্তিতে ভারতের সঙ্গে সম্পর্ক এগিয়ে নিতে চায় বাংলাদেশ",
     "source": "প্রথম আলো",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJLI_Ra6VYIGBQCKxedkopRl_WX1fYnlpCS1GnMmHJYPFx1t2-jOzVM5aE_1U",
-    "title": "Google Trends photo",
-    "author": "প্রথম আলো",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
   }
 }

@@ -69,22 +69,21 @@
   "slug": "0f4c9d067f34fef7",
   "created_at": "2026-12-15T14:46:04.936256+05:30",
   "image": {
-    "path": "images/0f4c9d067f34fef7-ae4c15ea0fb0.jpg",
-    "upload_pending": true,
+    "path": "images/0f4c9d067f34fef7.jpg",
+    "image_version": 18,
     "alt": "تفاصيل التقديم على برنامج 'سي إم كمال يوجانا' في ولاية أوتار براديش",
     "source": "NDTV",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBRQ6J49BniEzmoS7Bpk87uo7iHA6YCAW00MAjpnc8w-rxHKSLL3iJvtjq9nQ",
-    "title": "Google Trends photo",
-    "author": "NDTV",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

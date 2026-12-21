@@ -84,22 +84,21 @@
   "slug": "ee0926b0d6b18568",
   "created_at": "2026-12-21T01:37:37.711192+05:30",
   "image": {
-    "path": "images/ee0926b0d6b18568-d14acd19b01d.jpg",
-    "upload_pending": true,
+    "path": "images/ee0926b0d6b18568.jpg",
+    "image_version": 18,
     "alt": "Brooklyn Nets x Washington Wizards: veja detalhes do confronto pela NBA",
     "source": "FOX Sports",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
-    "title": "Google Trends photo",
-    "author": "FOX Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -80,22 +80,21 @@
   "slug": "6a81c2e0c6131521",
   "created_at": "2026-12-15T14:30:00.547572+05:30",
   "image": {
-    "path": "images/6a81c2e0c6131521-333d20f523d4.jpg",
-    "upload_pending": true,
+    "path": "images/6a81c2e0c6131521.jpg",
+    "image_version": 18,
     "alt": "उत्तर भारत में कड़ाके की ठंड और घने कोहरे का अलर्ट",
     "source": "Navbharat Live",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0_xl9ThSCotwHb3eQ2uNU40R-9u2eKZ6v1gx4O6iYHN2VRm72CZH-rHJYbT4",
-    "title": "Google Trends photo",
-    "author": "Navbharat Live",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

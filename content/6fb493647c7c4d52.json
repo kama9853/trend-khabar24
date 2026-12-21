@@ -74,22 +74,21 @@
   "slug": "6fb493647c7c4d52",
   "created_at": "2026-12-11T03:30:40.696591+05:30",
   "image": {
-    "path": "images/6fb493647c7c4d52-090a5b0ccaa4.jpg",
-    "upload_pending": true,
+    "path": "images/6fb493647c7c4d52.jpg",
+    "image_version": 18,
     "alt": "Ligue Conférence : L'Ajax Amsterdam en déplacement face à Saint-Trond",
     "source": "Reuters Connect",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3CSEyBWt7_LVLytP13ruYf34LyVNZ0vMjQtxScY0Waq77JzAxjqON2n2KjNE",
-    "title": "Google Trends photo",
-    "author": "Reuters Connect",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 278,
+    "original_height": 181,
+    "output_width": 278,
+    "output_height": 181
   }
 }

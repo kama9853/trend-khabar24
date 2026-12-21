@@ -79,22 +79,21 @@
   "slug": "03dacd199d5aac05",
   "created_at": "2026-12-16T20:52:07.050486+05:30",
   "image": {
-    "path": "images/03dacd199d5aac05-839283d5e477.jpg",
-    "upload_pending": true,
+    "path": "images/03dacd199d5aac05.jpg",
+    "image_version": 18,
     "alt": "Finale de la Coupe intercontinentale : PSG - Mamelodi Sundowns",
     "source": "20 Minutes",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-5LnRsVsT9emOpH8eyDvLif1g747RbETIjAN9OWFG5pkKyAzcbWRJIbzZOUM",
-    "title": "Google Trends photo",
-    "author": "20 Minutes",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 281,
+    "original_height": 179,
+    "output_width": 281,
+    "output_height": 179
   }
 }

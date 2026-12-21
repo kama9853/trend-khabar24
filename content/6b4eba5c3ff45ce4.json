@@ -69,22 +69,21 @@
   "slug": "6b4eba5c3ff45ce4",
   "created_at": "2026-12-15T14:51:03.919036+05:30",
   "image": {
-    "path": "images/6b4eba5c3ff45ce4-2bade757c1d2.jpg",
-    "upload_pending": true,
+    "path": "images/6b4eba5c3ff45ce4.jpg",
+    "image_version": 18,
     "alt": "O papel de Thunderbolts no futuro do Universo Cinematográfico Marvel",
     "source": "Yahoo",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTr6IPyNn9K591hUa6gKrlg0T1QmNrg-7WrRmks_OUA52wlPMHJ9cq_jd1tZAE",
-    "title": "Google Trends photo",
-    "author": "Yahoo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

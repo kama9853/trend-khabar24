@@ -69,22 +69,21 @@
   "slug": "a1e0aa7980036ea5",
   "created_at": "2026-12-15T14:42:39.500973+05:30",
   "image": {
-    "path": "images/a1e0aa7980036ea5-db68e7df7cab.jpg",
-    "upload_pending": true,
+    "path": "images/a1e0aa7980036ea5.jpg",
+    "image_version": 18,
     "alt": "Chris Evans Discusses Steve Rogers' Evolution in Avengers: Doomsday",
     "source": "E! News",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhFQVKaURibAV9FT42xGbt9qvccxn1T-XxCjOtHoxX3HD4UC7gt1Bfhwm1i0",
-    "title": "Google Trends photo",
-    "author": "E! News",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 318,
+    "original_height": 159,
+    "output_width": 318,
+    "output_height": 159
   }
 }

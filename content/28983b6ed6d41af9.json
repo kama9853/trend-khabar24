@@ -65,22 +65,21 @@
   "slug": "28983b6ed6d41af9",
   "created_at": "2026-12-13T01:12:22.146642+05:30",
   "image": {
-    "path": "images/28983b6ed6d41af9-e28eed855aa8.jpg",
-    "upload_pending": true,
+    "path": "images/28983b6ed6d41af9.jpg",
+    "image_version": 18,
     "alt": "PSG Extends Ligue 1 Lead Following Derby Victory Over Paris FC",
     "source": "L'Équipe",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpaHJK44QG-OJ3Of2drW-YDptdAXLy1WsPwOCBBU7UNA-Sr4df9hVt5aTZLck",
-    "title": "Google Trends photo",
-    "author": "L'Équipe",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

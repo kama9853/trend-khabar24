@@ -71,22 +71,21 @@
   "slug": "a7ab5dd57b74ee39",
   "created_at": "2026-12-16T09:44:24.982199+05:30",
   "image": {
-    "path": "images/a7ab5dd57b74ee39-b5daf753f71a.jpg",
-    "upload_pending": true,
+    "path": "images/a7ab5dd57b74ee39.jpg",
+    "image_version": 18,
     "alt": "IPL 2027 Auction: নিলামের আগে বাংলাদেশের তিন ক্রিকেটারের অন্তর্ভুক্তি",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT72NdgxZKnRyZ9ixlFIltjGQUemJHYTcK2IdsjGaPKV9U-d3L-8bx1dogClgI",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

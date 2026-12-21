@@ -84,22 +84,21 @@
   "slug": "da7ab12e3b47b906",
   "created_at": "2026-12-10T11:53:09.146153+05:30",
   "image": {
-    "path": "images/da7ab12e3b47b906-7e6bfeefb196.jpg",
-    "upload_pending": true,
+    "path": "images/da7ab12e3b47b906.jpg",
+    "image_version": 18,
     "alt": "Les Feux de l'amour : actualités et programmation sur TF1",
     "source": "Programme TV Ouest-France",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTapiL3mIhuxrBEOkgHEp03B_kYQCi4dPi2iyxO0mq2gLrgINaFxhDhTerJcPE",
-    "title": "Google Trends photo",
-    "author": "Programme TV Ouest-France",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

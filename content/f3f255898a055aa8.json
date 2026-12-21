@@ -85,22 +85,21 @@
   "slug": "f3f255898a055aa8",
   "created_at": "2026-12-18T01:52:41.719093+05:30",
   "image": {
-    "path": "images/f3f255898a055aa8-39f4fb872d49.jpg",
-    "upload_pending": true,
+    "path": "images/f3f255898a055aa8.jpg",
+    "image_version": 18,
     "alt": "Sony afirma não ter pressa para o lançamento do PlayStation 6",
     "source": "Omelete",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQLE7ZewD661i0eko_D5s05_aWLaZEMf3HeflZYtBnNOLNo5wvPULNNh9AWlA",
-    "title": "Google Trends photo",
-    "author": "Omelete",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

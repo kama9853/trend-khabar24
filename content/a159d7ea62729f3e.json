@@ -70,22 +70,21 @@
   "slug": "a159d7ea62729f3e",
   "created_at": "2026-12-18T01:49:48.416863+05:30",
   "image": {
-    "path": "images/a159d7ea62729f3e-83f366fbb0b4.jpg",
-    "upload_pending": true,
+    "path": "images/a159d7ea62729f3e.jpg",
+    "image_version": 18,
     "alt": "কারাবাও কাপ কোয়ার্টার ফাইনালে মুখোমুখি ফ্লিটউড টাউন ও এভারটন",
     "source": "news.bet365.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVse2DqgBUQ--9_B2nDgpUdZv9YyeMDlRSouC3yAApstX79ezWffvjybHDVOU",
-    "title": "Google Trends photo",
-    "author": "news.bet365.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 328,
+    "original_height": 154,
+    "output_width": 328,
+    "output_height": 154
   }
 }

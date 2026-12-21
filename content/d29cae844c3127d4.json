@@ -80,22 +80,21 @@
   "slug": "d29cae844c3127d4",
   "created_at": "2026-12-16T09:56:05.058345+05:30",
   "image": {
-    "path": "images/d29cae844c3127d4-3d26ef2d2471.jpg",
-    "upload_pending": true,
+    "path": "images/d29cae844c3127d4.jpg",
+    "image_version": 18,
     "alt": "Cambios en el Nasdaq-100: Anthropic se incorpora y CoreWeave queda fuera",
     "source": "Yahoo Finance",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMMWhDqfyoIRMuAmvKhSCdth1gdNsoSvpOXn9UhFl478Xx3kETgjLdCjwOcA8",
-    "title": "Google Trends photo",
-    "author": "Yahoo Finance",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

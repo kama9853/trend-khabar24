@@ -74,22 +74,21 @@
   "slug": "f56b1882d063820c",
   "created_at": "2026-12-14T17:20:01.741331+05:30",
   "image": {
-    "path": "images/f56b1882d063820c-d4237092115d.jpg",
-    "upload_pending": true,
+    "path": "images/f56b1882d063820c.jpg",
+    "image_version": 18,
     "alt": "投資家を取り巻く環境の変化と市場の動向",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0QZpQ7ZFOwwqESv20iqpYRnUmDHreNjyvZNsd0Tbjn-WvktBcf6H4z9fDn98",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

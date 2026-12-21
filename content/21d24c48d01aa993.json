@@ -69,22 +69,21 @@
   "slug": "21d24c48d01aa993",
   "created_at": "2026-12-18T14:27:31.194905+05:30",
   "image": {
-    "path": "images/21d24c48d01aa993-27e882bdaf7b.jpg",
-    "upload_pending": true,
+    "path": "images/21d24c48d01aa993.jpg",
+    "image_version": 18,
     "alt": "辻陽太が2026年度プロレス大賞MVPを初受賞",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpwKfXivPHt1L_RZUnKw6d747TbJIKFwRF1TR-E1M6zqJi6FVS02jV5AJhw4",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

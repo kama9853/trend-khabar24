@@ -109,22 +109,21 @@
   "slug": "f13d3c855f50e6cf",
   "created_at": "2026-12-17T08:33:15.240629+05:30",
   "image": {
-    "path": "images/f13d3c855f50e6cf-d410af740c24.jpg",
-    "upload_pending": true,
+    "path": "images/f13d3c855f50e6cf.jpg",
+    "image_version": 18,
     "alt": "Simone Mendes celebra trajetória musical no especial Minhas Memórias na TV Globo",
     "source": "Globo",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSeTXfSUWRprWl07cOx6Knz22tnOfxHyxGu_q-s5igok1GEA_iPHPe_5W0TC4",
-    "title": "Google Trends photo",
-    "author": "Globo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 298,
+    "original_height": 169,
+    "output_width": 298,
+    "output_height": 169
   }
 }

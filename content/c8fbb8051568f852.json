@@ -74,22 +74,21 @@
   "slug": "c8fbb8051568f852",
   "created_at": "2026-12-18T21:21:06.005949+05:30",
   "image": {
-    "path": "images/c8fbb8051568f852-37de0e768ef7.jpg",
-    "upload_pending": true,
+    "path": "images/c8fbb8051568f852.jpg",
+    "image_version": 18,
     "alt": "L'OM sanctionné par l'UEFA : huis clos total en Ligue Europa",
     "source": "L'Équipe",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYa_fcO0p1Re3DWGll3mQgy2TjJCGRQ2sZaEycFs-hXrEybARGmoIozHBct7A",
-    "title": "Google Trends photo",
-    "author": "L'Équipe",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

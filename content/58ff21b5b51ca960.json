@@ -69,22 +69,21 @@
   "slug": "58ff21b5b51ca960",
   "created_at": "2026-12-17T08:23:03.204735+05:30",
   "image": {
-    "path": "images/58ff21b5b51ca960-c6450a036514.jpg",
-    "upload_pending": true,
+    "path": "images/58ff21b5b51ca960.jpg",
+    "image_version": 18,
     "alt": "Weather Forecast: Unseasonably Warm Temperatures Expected in France",
     "source": "La Chaîne Météo",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr45E8gyyhUdGffkR_FzqzmN24mfvzVwx-Gw2py-59CvUiBLqUL113K3lWaoI",
-    "title": "Google Trends photo",
-    "author": "La Chaîne Météo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

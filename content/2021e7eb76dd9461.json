@@ -69,22 +69,21 @@
   "slug": "2021e7eb76dd9461",
   "created_at": "2026-12-08T01:56:28.493191+05:30",
   "image": {
-    "path": "images/2021e7eb76dd9461-3d1db83e96ee.jpg",
-    "upload_pending": true,
+    "path": "images/2021e7eb76dd9461.jpg",
+    "image_version": 18,
     "alt": "Michelle Pfeiffer Receives Golden Globe Nomination for The Madison",
     "source": "Fort Worth Star-Telegram",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTmXPOTL0SZYsfXBp9KBUxdHJ94-PlJPeg1vYfXHtR0yiVDNbW42fFyc-m-FM",
-    "title": "Google Trends photo",
-    "author": "Fort Worth Star-Telegram",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

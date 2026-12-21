@@ -69,22 +69,21 @@
   "slug": "09d71c140d2c6906",
   "created_at": "2026-12-18T14:21:45.401339+05:30",
   "image": {
-    "path": "images/09d71c140d2c6906-d523055b0935.jpg",
-    "upload_pending": true,
+    "path": "images/09d71c140d2c6906.jpg",
+    "image_version": 18,
     "alt": "モンストと『五等分の花嫁』がクリスマスにコラボ！12月18日より開催",
     "source": "GameWith",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjLpJQ34SOAVR2zmkE0nCeSLlFutOJwoLC4N46GpaJUc6mBNhTuCO6pJAdf2o",
-    "title": "Google Trends photo",
-    "author": "GameWith",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

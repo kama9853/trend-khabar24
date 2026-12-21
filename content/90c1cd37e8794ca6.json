@@ -64,22 +64,21 @@
   "slug": "90c1cd37e8794ca6",
   "created_at": "2026-12-20T06:00:48.085930+05:30",
   "image": {
-    "path": "images/90c1cd37e8794ca6-bf54481c1969.jpg",
-    "upload_pending": true,
+    "path": "images/90c1cd37e8794ca6.jpg",
+    "image_version": 18,
     "alt": "جدل حول تدخل جيرارد مارتن في مباراة برشلونة وريال سوسيداد",
     "source": "Yahoo",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWbHBpsHA4zOLoUuCUv0zJ3ML8mLUTGO7iMwdu9YbRo_qTAlSIHHmgGMLCLeI",
-    "title": "Google Trends photo",
-    "author": "Yahoo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

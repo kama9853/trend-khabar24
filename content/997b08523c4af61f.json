@@ -69,22 +69,21 @@
   "slug": "997b08523c4af61f",
   "created_at": "2026-12-08T22:44:07.536385+05:30",
   "image": {
-    "path": "images/997b08523c4af61f-0d1701e685ad.jpg",
-    "upload_pending": true,
+    "path": "images/997b08523c4af61f.jpg",
+    "image_version": 18,
     "alt": "इंग्लैंड ए महिला क्रिकेट टीम का भारत दौरा 2026: मैच और शेड्यूल की जानकारी",
     "source": "BCCI",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb75dr7X3cZFuojl151pvOUG22GsfLYwLAqtNH0TcTs6c7C6ldkqeS_oKjoxU",
-    "title": "Google Trends photo",
-    "author": "BCCI",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

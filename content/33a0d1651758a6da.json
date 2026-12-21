@@ -76,22 +76,21 @@
   "slug": "33a0d1651758a6da",
   "created_at": "2026-12-10T11:25:13.329778+05:30",
   "image": {
-    "path": "images/33a0d1651758a6da-20a7384cc9f5.jpg",
-    "upload_pending": true,
+    "path": "images/33a0d1651758a6da.jpg",
+    "image_version": 18,
     "alt": "अनीश गावंडे का CJP में शामिल होना और 'प्रोजेक्ट 850' का शुभारंभ",
     "source": "Navbharat Live",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8yH6e0F0KepJ4D5NCaNGfLuxtenuI2CddGZBn5Kf5SWYJstsLPwxdb5kxNEg",
-    "title": "Google Trends photo",
-    "author": "Navbharat Live",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -75,22 +75,21 @@
   "slug": "8cc3a7544cb2147c",
   "created_at": "2026-12-17T08:37:19.258043+05:30",
   "image": {
-    "path": "images/8cc3a7544cb2147c-5111444801c8.jpg",
-    "upload_pending": true,
+    "path": "images/8cc3a7544cb2147c.jpg",
+    "image_version": 18,
     "alt": "Kelly Oubre Jr. Leads Pacers to Victory Over Warriors with 33-Point Performance",
     "source": "Lake Show Life",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUgvwgoOlAXvhfMpGWhC-RNbI7tH5mgOl9yLiZdMa-9DeupgIuYBq1Ta_BZEI",
-    "title": "Google Trends photo",
-    "author": "Lake Show Life",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

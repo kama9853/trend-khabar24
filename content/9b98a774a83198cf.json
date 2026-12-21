@@ -69,22 +69,21 @@
   "slug": "9b98a774a83198cf",
   "created_at": "2026-12-12T10:25:06.204711+05:30",
   "image": {
-    "path": "images/9b98a774a83198cf-8aeddaaf4e69.jpg",
-    "upload_pending": true,
+    "path": "images/9b98a774a83198cf.jpg",
+    "image_version": 18,
     "alt": "サンリオピューロランドで年末年始イベント「NEW YEAR PUROLAND 2027」開催決定",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyUPNxpSqrzata7Vo54zxVX7mfQ3K2EUV9QtH2KWfAmxHX5OwYddT9m4sPT4I",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

@@ -79,22 +79,21 @@
   "slug": "beff6ab8b6404764",
   "created_at": "2026-12-20T03:19:37.124056+05:30",
   "image": {
-    "path": "images/beff6ab8b6404764-b751feb42b3d.jpg",
-    "upload_pending": true,
+    "path": "images/beff6ab8b6404764.jpg",
+    "image_version": 18,
     "alt": "Hommage de Véronique Sanson à William Sheller après son décès",
     "source": "Le Monde.fr",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-bk4-8wsCrCn5DJsAL-ZLBtVFJxR60CoYi7zN61XnXhmuJIyZ1rtUP05vbEA",
-    "title": "Google Trends photo",
-    "author": "Le Monde.fr",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

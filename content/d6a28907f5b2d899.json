@@ -65,22 +65,21 @@
   "slug": "d6a28907f5b2d899",
   "created_at": "2026-12-17T08:33:23.930016+05:30",
   "image": {
-    "path": "images/d6a28907f5b2d899-f898ee2148d3.jpg",
-    "upload_pending": true,
+    "path": "images/d6a28907f5b2d899.jpg",
+    "image_version": 18,
     "alt": "ريال مدريد يعلن إصابة دين هويسين في الركبة وغيابه عن الملاعب",
     "source": "Kooora",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP-Lr17RQc05mFF9lbxEsVynCUUtD15tRsLYZm1XztmGzCe8IPac50pQBamZo",
-    "title": "Google Trends photo",
-    "author": "Kooora",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

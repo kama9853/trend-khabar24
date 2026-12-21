@@ -65,22 +65,21 @@
   "slug": "6e85405dce725bde",
   "created_at": "2026-12-19T08:19:10.339871+05:30",
   "image": {
-    "path": "images/6e85405dce725bde-6dc6c1029716.jpg",
-    "upload_pending": true,
+    "path": "images/6e85405dce725bde.jpg",
+    "image_version": 18,
     "alt": "IPL 2027: ऑस्ट्रेलिया में आईपीएल मैचों के आयोजन की संभावना, BCCI के फैसले का इंतजार",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU31HOuU8M3pLSiJyV9c0DTPP0zJLPwK2Tm3Gk_snXNEAhJjIL_Hq9wbOGXs0",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

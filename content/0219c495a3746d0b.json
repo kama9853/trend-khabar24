@@ -65,22 +65,21 @@
   "slug": "0219c495a3746d0b",
   "created_at": "2026-12-18T01:53:09.273131+05:30",
   "image": {
-    "path": "images/0219c495a3746d0b-3f4951ba78b5.jpg",
-    "upload_pending": true,
+    "path": "images/0219c495a3746d0b.jpg",
+    "image_version": 18,
     "alt": "আতালান্তা বনাম মিয়ালবি: উয়েফা কনফারেন্স লিগ ম্যাচের পূর্বলক্ষণ",
     "source": "Sports Mole",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxBrTFZZ5N1zQlyjqFafEREG_JPT-N9cDwk6hdw0nOL2wrVflzMerFU3RP-YQ",
-    "title": "Google Trends photo",
-    "author": "Sports Mole",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

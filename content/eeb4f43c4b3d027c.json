@@ -74,22 +74,21 @@
   "slug": "eeb4f43c4b3d027c",
   "created_at": "2026-12-13T13:42:06.410588+05:30",
   "image": {
-    "path": "images/eeb4f43c4b3d027c-675c9f11a1c6.jpg",
-    "upload_pending": true,
+    "path": "images/eeb4f43c4b3d027c.jpg",
+    "image_version": 18,
     "alt": "Emmerdale's Belle Dingle and Kammy Hadiq Split Confirmed",
     "source": "Digital Spy",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjW-ux_wnEYxxQJjUZs-ijy_8IiezQtAi1e17IykRCuXj-j1PzMMazGvPnkSo",
-    "title": "Google Trends photo",
-    "author": "Digital Spy",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -80,22 +80,21 @@
   "slug": "f3de5eaa7f8ff541",
   "created_at": "2026-12-09T08:25:23.015499+05:30",
   "image": {
-    "path": "images/f3de5eaa7f8ff541-22535a55c681.jpg",
-    "upload_pending": true,
+    "path": "images/f3de5eaa7f8ff541.jpg",
+    "image_version": 18,
     "alt": "শিক্ষা সংস্কার নিয়ে ববি হাজ্জাজের নতুন বই 'রিবিল্ডিং এডুকেশন' প্রকাশিত",
     "source": "Dhaka Mail",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmbtrifdFwX1u7CnKFQU7WkoTsEMHmzKEnGpp9cTp6Qt__wLoVuBtKNJozKB4",
-    "title": "Google Trends photo",
-    "author": "Dhaka Mail",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

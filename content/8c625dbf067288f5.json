@@ -64,22 +64,21 @@
   "slug": "8c625dbf067288f5",
   "created_at": "2026-12-20T11:04:25.793578+05:30",
   "image": {
-    "path": "images/8c625dbf067288f5-eff03f3101ba.jpg",
-    "upload_pending": true,
+    "path": "images/8c625dbf067288f5.jpg",
+    "image_version": 18,
     "alt": "South Korea Weather Forecast: Temperatures to Plummet Following Christmas",
     "source": "뉴시스",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqWwjrM6QY9ML48fs9tcyR3a3hwTvxfTC3QZ2CrPleavI0cYw8j8O-YYXhkAI",
-    "title": "Google Trends photo",
-    "author": "뉴시스",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

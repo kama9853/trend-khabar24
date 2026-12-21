@@ -70,22 +70,21 @@
   "slug": "553715b1763b5ffd",
   "created_at": "2026-12-20T16:30:46.813520+05:30",
   "image": {
-    "path": "images/553715b1763b5ffd-1ca34f891388.jpg",
-    "upload_pending": true,
+    "path": "images/553715b1763b5ffd.jpg",
+    "image_version": 18,
     "alt": "भारतीय क्रिकेट टीम: शुभमन गिल और विराट कोहली का शानदार प्रदर्शन",
     "source": "India TV Hindi",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvInonKVuofmBEunU0bYOg9QZd7OJRsigu9lprC_TZDqaYo_47tcEzTWzTQIA",
-    "title": "Google Trends photo",
-    "author": "India TV Hindi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

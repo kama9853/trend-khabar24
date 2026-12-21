@@ -114,22 +114,21 @@
   "slug": "2f7ac2f2df5a821b",
   "created_at": "2026-12-19T20:09:11.533440+05:30",
   "image": {
-    "path": "images/2f7ac2f2df5a821b-5785fefa8c36.jpg",
-    "upload_pending": true,
+    "path": "images/2f7ac2f2df5a821b.jpg",
+    "image_version": 18,
     "alt": "Uwe Ochsenknecht und Kiki Viebrock geben Trennung bekannt",
     "source": "WELT",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ90le7j4P7WpiBS6BOfKLPMvVWQRgGHoSlp30C8EI6w4UQDcfEVwD_K2PTC_I",
-    "title": "Google Trends photo",
-    "author": "WELT",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 325,
+    "original_height": 155,
+    "output_width": 325,
+    "output_height": 155
   }
 }

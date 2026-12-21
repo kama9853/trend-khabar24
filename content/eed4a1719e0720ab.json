@@ -74,22 +74,21 @@
   "slug": "eed4a1719e0720ab",
   "created_at": "2026-12-09T08:21:39.934248+05:30",
   "image": {
-    "path": "images/eed4a1719e0720ab-dea4c0711e59.jpg",
-    "upload_pending": true,
+    "path": "images/eed4a1719e0720ab.jpg",
+    "image_version": 18,
     "alt": "HBO Releases Final Trailer for Harry Potter Series Ahead of Premiere",
     "source": "Variety",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLktQkH0ZYpNXFe8OMGhQ_1FssVRVPPUC24C0ZzJSvLLIk6RGVrqIc4Mq19Q8",
-    "title": "Google Trends photo",
-    "author": "Variety",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -64,22 +64,21 @@
   "slug": "e6a3c445ac74e685",
   "created_at": "2026-12-17T04:31:55.272412+05:30",
   "image": {
-    "path": "images/e6a3c445ac74e685-6fb875050c1f.jpg",
-    "upload_pending": true,
+    "path": "images/e6a3c445ac74e685.jpg",
+    "image_version": 18,
     "alt": "PSV और Vitesse के बीच KNVB Beker फुटबॉल मुकाबला",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZJwayce51tC2oEde6NKg_M5gDl_21kaWxxieP6SRK5EGf43LEnKJ_AFy0K6Q",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

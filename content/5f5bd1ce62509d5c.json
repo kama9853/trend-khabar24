@@ -64,22 +64,21 @@
   "slug": "5f5bd1ce62509d5c",
   "created_at": "2026-12-21T07:36:13.123705+05:30",
   "image": {
-    "path": "images/5f5bd1ce62509d5c-2b29407ace8e.jpg",
-    "upload_pending": true,
+    "path": "images/5f5bd1ce62509d5c.jpg",
+    "image_version": 18,
     "alt": "NBA : Les Cleveland Cavaliers s'imposent face au Utah Jazz",
     "source": "SLC Dunk",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7RVUIDH2Zbj19hOzvK-oT-2MvrakTOHEV-ujD2834Art_YZOS9e-sQ204o0g",
-    "title": "Google Trends photo",
-    "author": "SLC Dunk",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 274,
+    "original_height": 184,
+    "output_width": 274,
+    "output_height": 184
   }
 }

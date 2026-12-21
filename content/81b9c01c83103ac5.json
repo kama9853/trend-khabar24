@@ -79,22 +79,21 @@
   "slug": "81b9c01c83103ac5",
   "created_at": "2026-12-18T01:54:40.408733+05:30",
   "image": {
-    "path": "images/81b9c01c83103ac5-38a19975d978.jpg",
-    "upload_pending": true,
+    "path": "images/81b9c01c83103ac5.jpg",
+    "image_version": 18,
     "alt": "توقعات مباراة باناثينايكوس وبرايتون في دوري المؤتمر الأوروبي",
     "source": "SussexWorld",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0ewSE0y-DcIpqa8-jZW2_ytXgDNRjNYy5LslBAlGY0AcYdENfysKSx5jNIfQ",
-    "title": "Google Trends photo",
-    "author": "SussexWorld",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

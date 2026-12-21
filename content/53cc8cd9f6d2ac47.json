@@ -64,22 +64,21 @@
   "slug": "53cc8cd9f6d2ac47",
   "created_at": "2026-12-16T09:57:05.297707+05:30",
   "image": {
-    "path": "images/53cc8cd9f6d2ac47-230b22b2548f.jpg",
-    "upload_pending": true,
+    "path": "images/53cc8cd9f6d2ac47.jpg",
+    "image_version": 18,
     "alt": "Gentle Mates Secure Unblemished Run at RLCS Club Championship 2027 Kick-Off",
     "source": "Field Level Media",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5x09AUJhwltqW3TT9G0bnaTd8Zo4Hh8TrpJTaoinrMXp3Yxtt0N10VpPqcJQ",
-    "title": "Google Trends photo",
-    "author": "Field Level Media",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

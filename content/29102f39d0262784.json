@@ -95,22 +95,21 @@
   "slug": "29102f39d0262784",
   "created_at": "2026-12-17T21:32:57.900323+05:30",
   "image": {
-    "path": "images/29102f39d0262784-e56cb84f44b7.jpg",
-    "upload_pending": true,
+    "path": "images/29102f39d0262784.jpg",
+    "image_version": 18,
     "alt": "مباراة الهلال وأبها في دوري روشن السعودي: الموعد والقنوات الناقلة",
     "source": "الشرق الأوسط",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYFS_oOge3GiEnWCSM8zVOyRg6TQsFSemyZbNS7Do4OKbPreO-JGUB3qNXUNI",
-    "title": "Google Trends photo",
-    "author": "الشرق الأوسط",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 306,
+    "original_height": 165,
+    "output_width": 306,
+    "output_height": 165
   }
 }

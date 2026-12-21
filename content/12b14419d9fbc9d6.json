@@ -69,22 +69,21 @@
   "slug": "12b14419d9fbc9d6",
   "created_at": "2026-12-17T14:38:32.605770+05:30",
   "image": {
-    "path": "images/12b14419d9fbc9d6-c009e19dec8b.jpg",
-    "upload_pending": true,
+    "path": "images/12b14419d9fbc9d6.jpg",
+    "image_version": 18,
     "alt": "Ex-Verkehrsminister Andreas Scheuer wegen Falschaussage verurteilt",
     "source": "Spiegel",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCPYSeDpof4lVrKeNk2MgZNxWkh7sDyX5nAOtOhrtYqI0XwurGghM3wR5LW8",
-    "title": "Google Trends photo",
-    "author": "Spiegel",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

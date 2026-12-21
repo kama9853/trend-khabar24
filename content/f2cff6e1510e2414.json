@@ -74,22 +74,21 @@
   "slug": "f2cff6e1510e2414",
   "created_at": "2026-12-21T07:37:30.902507+05:30",
   "image": {
-    "path": "images/f2cff6e1510e2414-5e04c694dd74.jpg",
-    "upload_pending": true,
+    "path": "images/f2cff6e1510e2414.jpg",
+    "image_version": 18,
     "alt": "Sophia Myles erhebt Vorwürfe gegen Kate Beckinsale bezüglich Underworld-Sequels",
     "source": "Entertainment Weekly",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxsy6o0ugBm_hDz3W7AXTWpfRdASo0giH_0vSSK1dclSfLUbGiK6eNKAnCF1Y",
-    "title": "Google Trends photo",
-    "author": "Entertainment Weekly",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

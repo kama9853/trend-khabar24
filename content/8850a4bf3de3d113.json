@@ -64,22 +64,21 @@
   "slug": "8850a4bf3de3d113",
   "created_at": "2026-12-10T11:37:09.356891+05:30",
   "image": {
-    "path": "images/8850a4bf3de3d113-d12fe493b162.jpg",
-    "upload_pending": true,
+    "path": "images/8850a4bf3de3d113.jpg",
+    "image_version": 18,
     "alt": "明治安田J3リーグ：レノファ山口FC対ロアッソ熊本の再開試合は山口が勝利",
     "source": "レノファ山口FC",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSl8UaIC0E77AM5qD0omXJwXvLH1gSF2wgmtxGYHtnafstRaWsTbaSydq_sjw",
-    "title": "Google Trends photo",
-    "author": "レノファ山口FC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -75,22 +75,21 @@
   "slug": "44480d834f5630f8",
   "created_at": "2026-12-20T21:33:50.910676+05:30",
   "image": {
-    "path": "images/44480d834f5630f8-679a060ca531.jpg",
-    "upload_pending": true,
+    "path": "images/44480d834f5630f8.jpg",
+    "image_version": 18,
     "alt": "Al-Nassr contre Al-Kholood : Le choc de la Supercoupe d'Arabie saoudite",
     "source": "Bolavip US",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfS0orOLe_1LMyy7mnAeYr05X_HHuI1fyk2tSG_f0zDTwP3sU2_jyI0KxGLRM",
-    "title": "Google Trends photo",
-    "author": "Bolavip US",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 286,
+    "original_height": 176,
+    "output_width": 286,
+    "output_height": 176
   }
 }

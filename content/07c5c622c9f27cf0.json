@@ -114,22 +114,21 @@
   "slug": "07c5c622c9f27cf0",
   "created_at": "2026-12-17T08:41:57.994316+05:30",
   "image": {
-    "path": "images/07c5c622c9f27cf0-b19af750f0ce.jpg",
-    "upload_pending": true,
+    "path": "images/07c5c622c9f27cf0.jpg",
+    "image_version": 18,
     "alt": "Marvel Studios pays tribute to Sir Patrick Stewart in Avengers: Doomsday",
     "source": "Digital Spy",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdr4_3ONMa5FUzzW4Um0TjwKv1ll_MLSl4JgtDxzcoffz4qTDYIJzr_LJIA3I",
-    "title": "Google Trends photo",
-    "author": "Digital Spy",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 334,
+    "original_height": 151,
+    "output_width": 334,
+    "output_height": 151
   }
 }

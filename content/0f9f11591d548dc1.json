@@ -69,22 +69,21 @@
   "slug": "0f9f11591d548dc1",
   "created_at": "2026-12-20T06:01:23.064471+05:30",
   "image": {
-    "path": "images/0f9f11591d548dc1-1b6f8a460c43.jpg",
-    "upload_pending": true,
+    "path": "images/0f9f11591d548dc1.jpg",
+    "image_version": 18,
     "alt": "KIOTI Players' Cup Playoff Schedule and Tournament Details",
     "source": "The Grand Slam of Curling",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjXYvqrEDm-UNADwEsvlgIpjcQgwnarGPTcU49KTxy3eWW4XcK86ZEPZnBpA8",
-    "title": "Google Trends photo",
-    "author": "The Grand Slam of Curling",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -75,22 +75,21 @@
   "slug": "7bb6499804719d0f",
   "created_at": "2026-12-09T08:23:48.160351+05:30",
   "image": {
-    "path": "images/7bb6499804719d0f-ea932883b401.jpg",
-    "upload_pending": true,
+    "path": "images/7bb6499804719d0f.jpg",
+    "image_version": 18,
     "alt": "Selling Sunset Season 10 Cast Updates and Returns",
     "source": "IMDb",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvx8DYl25pYNSFPugU4H1oJFvbqcey0GWl__N5hjCecjn770ciOqDc1md0ylg",
-    "title": "Google Trends photo",
-    "author": "IMDb",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

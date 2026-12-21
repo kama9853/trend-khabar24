@@ -74,22 +74,21 @@
   "slug": "3633638112d8b9c0",
   "created_at": "2026-12-17T08:21:11.286613+05:30",
   "image": {
-    "path": "images/3633638112d8b9c0-60ccac459daa.jpg",
-    "upload_pending": true,
+    "path": "images/3633638112d8b9c0.jpg",
+    "image_version": 18,
     "alt": "NSW HSC 2026: 54 Students Achieve Perfect 99.95 ATAR",
     "source": "SMH.com.au",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHmKp_V0Dtk1g7uZOIaSNBGOQREIb21e8NMcLjx6wLPYmOjwsf-KUAcqed51c",
-    "title": "Google Trends photo",
-    "author": "SMH.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

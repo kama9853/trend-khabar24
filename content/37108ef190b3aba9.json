@@ -89,22 +89,21 @@
   "slug": "37108ef190b3aba9",
   "created_at": "2026-12-17T14:44:07.744765+05:30",
   "image": {
-    "path": "images/37108ef190b3aba9-bb4c6f8ace8f.jpg",
-    "upload_pending": true,
+    "path": "images/37108ef190b3aba9.jpg",
+    "image_version": 18,
     "alt": "WPL 2027: वाराणसी के गंजारी स्टेडियम को मेजबानी नहीं, BCCI सचिव ने बताया IPL का सबसे बड़ा प्रतिद्वंद्वी",
     "source": "BCCI",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhrrgnzjEEChsVMZAO6Dg4QqrjEz7_CcLOFolYM6frOQHCwGKAkA1Q5SFX7Tg",
-    "title": "Google Trends photo",
-    "author": "BCCI",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

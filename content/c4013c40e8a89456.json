@@ -109,22 +109,21 @@
   "slug": "c4013c40e8a89456",
   "created_at": "2026-12-09T08:27:28.723707+05:30",
   "image": {
-    "path": "images/c4013c40e8a89456-98e0b6f55eaa.jpg",
-    "upload_pending": true,
+    "path": "images/c4013c40e8a89456.jpg",
+    "image_version": 18,
     "alt": "Researchers Tag Record-Breaking White Shark Magnus Off North Carolina Coast",
     "source": "CBS News",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5IqFbrY-5S4hzuYdjGBZBMvw-OWnRctR5yTJKr8rVFBd64zXGmQgjHR-p3Vc",
-    "title": "Google Trends photo",
-    "author": "CBS News",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

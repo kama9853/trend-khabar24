@@ -75,22 +75,21 @@
   "slug": "b2172345694a48e6",
   "created_at": "2026-12-20T21:51:07.263026+05:30",
   "image": {
-    "path": "images/b2172345694a48e6-995b6ffe6ded.jpg",
-    "upload_pending": true,
+    "path": "images/b2172345694a48e6.jpg",
+    "image_version": 18,
     "alt": "نهائي بطولة موانئ دبي العالمية للكريكيت ILT20 يجمع أبوظبي نايت رايدرز وجلف جاينتس",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRro4-XW3heys_djAMpc1FLMvnuwI4_FWFQOr6o02Ws4QhBCePaq1b_iI1KKf0",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

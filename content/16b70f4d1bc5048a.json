@@ -68,22 +68,21 @@
   "slug": "16b70f4d1bc5048a",
   "created_at": "2026-12-16T09:41:43.431409+05:30",
   "image": {
-    "path": "images/16b70f4d1bc5048a-bf44f570d29c.jpg",
-    "upload_pending": true,
+    "path": "images/16b70f4d1bc5048a.jpg",
+    "image_version": 18,
     "alt": "RED Cinemas anuncia reabertura em Greensboro após fechamento",
     "source": "wfmynews2.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNE5d59sRNLzQAn4RgmsKxad9aRjr5WGWHeuKTFr5joHaz3PjyLn-14cmfyns",
-    "title": "Google Trends photo",
-    "author": "wfmynews2.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

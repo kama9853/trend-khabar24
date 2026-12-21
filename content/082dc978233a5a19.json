@@ -79,22 +79,21 @@
   "slug": "082dc978233a5a19",
   "created_at": "2026-12-20T10:59:44.082272+05:30",
   "image": {
-    "path": "images/082dc978233a5a19-275f59ef9378.jpg",
-    "upload_pending": true,
+    "path": "images/082dc978233a5a19.jpg",
+    "image_version": 18,
     "alt": "Australia Women's Cricket Team Medical Staff Praised for Life-Saving Actions in Dambulla",
     "source": "cricket.com.au",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzsCT2qFwUrSjuec2UzZ5B573dV07hGs2-1FFbvIZ5yWd1z-WuN-EEP3EhSvg",
-    "title": "Google Trends photo",
-    "author": "cricket.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -105,22 +105,21 @@
   "slug": "2ebf0a52db448445",
   "created_at": "2026-12-14T05:18:52.921290+05:30",
   "image": {
-    "path": "images/2ebf0a52db448445-5fff46d0da94.jpg",
-    "upload_pending": true,
+    "path": "images/2ebf0a52db448445.jpg",
+    "image_version": 18,
     "alt": "المديرية العامة للجوازات تصدر أكثر من 21 ألف قرار إداري ضد مخالفي الأنظمة",
     "source": "صحيفة سبق الإلكترونية",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdrk0h2k51yoOzwUHH9AHo1V2DWosHNyDC20TPwydwg-uqSl5qJd4aoh-bHbA",
-    "title": "Google Trends photo",
-    "author": "صحيفة سبق الإلكترونية",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
   }
 }

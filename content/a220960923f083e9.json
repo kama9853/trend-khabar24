@@ -69,22 +69,21 @@
   "slug": "a220960923f083e9",
   "created_at": "2026-12-12T10:31:10.475654+05:30",
   "image": {
-    "path": "images/a220960923f083e9-675e41f20950.jpg",
-    "upload_pending": true,
+    "path": "images/a220960923f083e9.jpg",
+    "image_version": 18,
     "alt": "Ramadan 2027 : les préparatifs et prévisions pour le début du mois sacré",
     "source": "www.wam.ae",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFTdtiYIB8420_Ax2fxlZlee5oYjnhX_P-DlCXWE63FvkJcYADYN0n1-LH5U4",
-    "title": "Google Trends photo",
-    "author": "www.wam.ae",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

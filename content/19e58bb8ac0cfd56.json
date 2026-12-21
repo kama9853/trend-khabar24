@@ -75,22 +75,21 @@
   "slug": "19e58bb8ac0cfd56",
   "created_at": "2026-12-13T01:16:57.171040+05:30",
   "image": {
-    "path": "images/19e58bb8ac0cfd56-4797a96c6c93.jpg",
-    "upload_pending": true,
+    "path": "images/19e58bb8ac0cfd56.jpg",
+    "image_version": 18,
     "alt": "Futuro de Kaio César: jogador atrai interesse europeu em meio a negociações no Brasil",
     "source": "ge",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJOdFjn-E-TJOzk1OzQ2Ev-AuF8peF0BRIQHDANInMh1uqK6uSiAg2KF4ICnY",
-    "title": "Google Trends photo",
-    "author": "ge",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

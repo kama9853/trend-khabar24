@@ -64,22 +64,21 @@
   "slug": "daad50f3f4817668",
   "created_at": "2026-12-21T07:38:22.312115+05:30",
   "image": {
-    "path": "images/daad50f3f4817668-850577c832a7.jpg",
-    "upload_pending": true,
+    "path": "images/daad50f3f4817668.jpg",
+    "image_version": 18,
     "alt": "बांग्लादेश महिला बनाम न्यूजीलैंड महिला: दूसरे वनडे मैच का अपडेट",
     "source": "AajTak",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDO8QHxAoOq0ZqG8_nZ-p6F0vqA__4XfPvzH3yNehRD7Yl925wN9Daw7lI9y4",
-    "title": "Google Trends photo",
-    "author": "AajTak",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -64,22 +64,21 @@
   "slug": "f8213551179bcd59",
   "created_at": "2026-12-18T14:33:07.263314+05:30",
   "image": {
-    "path": "images/f8213551179bcd59-d2a4287d21b1.jpg",
-    "upload_pending": true,
+    "path": "images/f8213551179bcd59.jpg",
+    "image_version": 18,
     "alt": "Los Angeles Chargers Standings Update Following Loss to 49ers",
     "source": "NFL.com",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCkhWyYO-Li4A1EnhXNVOgYJA2qITgyD5f6SenaGVKKJfOPjKTCHCA-sO8fPw",
-    "title": "Google Trends photo",
-    "author": "NFL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

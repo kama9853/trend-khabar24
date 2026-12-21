@@ -69,22 +69,21 @@
   "slug": "9f3d9d4c7c7e0489",
   "created_at": "2026-12-20T11:09:13.907331+05:30",
   "image": {
-    "path": "images/9f3d9d4c7c7e0489-0cd9b4e8c1a8.jpg",
-    "upload_pending": true,
+    "path": "images/9f3d9d4c7c7e0489.jpg",
+    "image_version": 18,
     "alt": "千葉県内でエニタイムフィットネスが新規出店およびリニューアル",
     "source": "産経ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnM6caa2NBDLkjIfdFbp9N87oPjlxN2qSY-2YD0R6uBflWaWvi9bqxoK3yWjo",
-    "title": "Google Trends photo",
-    "author": "産経ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

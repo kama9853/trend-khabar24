@@ -65,22 +65,21 @@
   "slug": "16f9c2d760c07524",
   "created_at": "2026-12-19T05:15:19.821547+05:30",
   "image": {
-    "path": "images/16f9c2d760c07524-b23acd7a7d19.jpg",
-    "upload_pending": true,
+    "path": "images/16f9c2d760c07524.jpg",
+    "image_version": 18,
     "alt": "सुप्रीम कोर्ट ने दृष्टिबाधित लोगों के लिए eKYC प्रक्रिया को सरल बनाने का दिया निर्देश",
     "source": "ET Government",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUuojr_xjU8anyG8Q2PVHnO_4GuWIrwKuZEs2hEs_lhzD6IedGbLwFV-z63Zw",
-    "title": "Google Trends photo",
-    "author": "ET Government",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

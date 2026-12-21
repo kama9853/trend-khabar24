@@ -94,22 +94,21 @@
   "slug": "e5f29d142149724e",
   "created_at": "2026-12-16T09:54:20.688097+05:30",
   "image": {
-    "path": "images/e5f29d142149724e-421f5076d106.jpg",
-    "upload_pending": true,
+    "path": "images/e5f29d142149724e.jpg",
+    "image_version": 18,
     "alt": "ريلمي تكشف رسمياً عن هاتف realme 17 Ultra المخصص للألعاب",
     "source": "FoneArena.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRArx46GOAF2X5AJKE_cgz8e9u6BCPPflqlogigg-mxpMSx5cqRkL4WYO7HufA",
-    "title": "Google Trends photo",
-    "author": "FoneArena.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
   }
 }

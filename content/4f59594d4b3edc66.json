@@ -69,22 +69,21 @@
   "slug": "4f59594d4b3edc66",
   "created_at": "2026-12-19T20:09:02.825472+05:30",
   "image": {
-    "path": "images/4f59594d4b3edc66-15d6d7371e7d.jpg",
-    "upload_pending": true,
+    "path": "images/4f59594d4b3edc66.jpg",
+    "image_version": 18,
     "alt": "India Women Bat First Against South Africa in 2nd ODI",
     "source": "The Times of India",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShQbjToASackm3tsKMmkv1Ag32UJpW0-7hagLyoaettZ3GoB6mwtlsUNDG_zg",
-    "title": "Google Trends photo",
-    "author": "The Times of India",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

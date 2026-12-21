@@ -74,22 +74,21 @@
   "slug": "0557bfd9699ce171",
   "created_at": "2026-12-17T04:33:37.417084+05:30",
   "image": {
-    "path": "images/0557bfd9699ce171-856e7aa6ee44.jpg",
-    "upload_pending": true,
+    "path": "images/0557bfd9699ce171.jpg",
+    "image_version": 18,
     "alt": "مخرجو فيلم Avengers: Secret Wars يؤكدون ثبات مسار القصة رغم الانتقادات",
     "source": "ComicBook.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIILBSH_sViuTzGd3OvjweP9cS2LYACHXbqBz8OcGf3FIdXGbechvBFUL3YSE",
-    "title": "Google Trends photo",
-    "author": "ComicBook.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

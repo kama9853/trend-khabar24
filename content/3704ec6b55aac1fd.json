@@ -64,22 +64,21 @@
   "slug": "3704ec6b55aac1fd",
   "created_at": "2026-12-10T11:38:41.832782+05:30",
   "image": {
-    "path": "images/3704ec6b55aac1fd-58388cc9048a.jpg",
-    "upload_pending": true,
+    "path": "images/3704ec6b55aac1fd.jpg",
+    "image_version": 18,
     "alt": "El precio del aceite de oliva virgen extra cae ante una producción mundial récord",
     "source": "El Periódico",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-LarLp8WSFG4Ytrc-eVAXx8M5UBxguyIXPWx4LQtcB9yz08IURn5sj12W0vk",
-    "title": "Google Trends photo",
-    "author": "El Periódico",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

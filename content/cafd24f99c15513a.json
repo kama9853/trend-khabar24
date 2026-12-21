@@ -69,22 +69,21 @@
   "slug": "cafd24f99c15513a",
   "created_at": "2026-12-17T21:36:44.082295+05:30",
   "image": {
-    "path": "images/cafd24f99c15513a-e96642c282fb.jpg",
-    "upload_pending": true,
+    "path": "images/cafd24f99c15513a.jpg",
+    "image_version": 18,
     "alt": "ইন্টারন্যাশনাল লিগ টি২০: দুবাই ক্যাপিটালসকে হারিয়ে এমআই এমিরেটসের জয়",
     "source": "懂球帝",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlSNWVOcNOC2iOAOIWaGHuMC-AalNhXoYRPotZ4IK23bkvk4pDPUMYC7xvfKc",
-    "title": "Google Trends photo",
-    "author": "懂球帝",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

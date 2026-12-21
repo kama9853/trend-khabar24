@@ -74,22 +74,21 @@
   "slug": "32022210af3a8e51",
   "created_at": "2026-12-18T14:33:44.356778+05:30",
   "image": {
-    "path": "images/32022210af3a8e51-c7966dd2ce29.jpg",
-    "upload_pending": true,
+    "path": "images/32022210af3a8e51.jpg",
+    "image_version": 18,
     "alt": "Actualización de la pensión de viudedad en 2027: claves y subidas",
     "source": "Expansión",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJn3dq6R4tJdnqvDI0z3Nc2sPzm0fF1xuHkAtGoTPiB2GTANY1m2YYCZUc3Jw",
-    "title": "Google Trends photo",
-    "author": "Expansión",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

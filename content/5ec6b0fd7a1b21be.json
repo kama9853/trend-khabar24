@@ -89,22 +89,21 @@
   "slug": "5ec6b0fd7a1b21be",
   "created_at": "2026-12-17T14:53:02.054316+05:30",
   "image": {
-    "path": "images/5ec6b0fd7a1b21be-aaa3e13e1e16.jpg",
-    "upload_pending": true,
+    "path": "images/5ec6b0fd7a1b21be.jpg",
+    "image_version": 18,
     "alt": "Actualité des caricaturistes : entre hommages et commentaires politiques",
     "source": "QUB radio",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCU6ACI7sQhtEzZEh3BPAYr3bqytkajAxPK4hR3vsk9qmFU4zRPagsP7Nm7Ag",
-    "title": "Google Trends photo",
-    "author": "QUB radio",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 269,
+    "original_height": 187,
+    "output_width": 269,
+    "output_height": 187
   }
 }

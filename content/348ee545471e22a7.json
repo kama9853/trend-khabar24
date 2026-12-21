@@ -64,22 +64,21 @@
   "slug": "348ee545471e22a7",
   "created_at": "2026-12-20T11:09:58.649483+05:30",
   "image": {
-    "path": "images/348ee545471e22a7-d5b02cca8fa0.jpg",
-    "upload_pending": true,
+    "path": "images/348ee545471e22a7.jpg",
+    "image_version": 18,
     "alt": "Derrick Jones Jr. Joins Denver Nuggets Following Trade",
     "source": "The Denver Post",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStg-gMxUN520dJJPUWwpLPN0vw0KxcPwMVdCVi1kUsw0VBHgh0N4vHStv3LV0",
-    "title": "Google Trends photo",
-    "author": "The Denver Post",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

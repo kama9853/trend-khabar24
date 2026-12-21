@@ -65,22 +65,21 @@
   "slug": "dd583b80ae984617",
   "created_at": "2026-12-17T08:22:54.206910+05:30",
   "image": {
-    "path": "images/dd583b80ae984617-df7e53b4dad5.jpg",
-    "upload_pending": true,
+    "path": "images/dd583b80ae984617.jpg",
+    "image_version": 18,
     "alt": "उत्तर भारत में मौसम का मिजाज: वेस्टर्न डिस्टर्बेंस से बारिश और बर्फबारी की संभावना",
     "source": "Down To Earth",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGcezKXhQnpL7NeVGLPTT35xcUUn9j3YRuQTQyd7N7BzqOxi4c71hLqQIwigI",
-    "title": "Google Trends photo",
-    "author": "Down To Earth",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

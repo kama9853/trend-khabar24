@@ -79,22 +79,21 @@
   "slug": "5d204707b2931dc7",
   "created_at": "2026-12-08T01:43:52.722212+05:30",
   "image": {
-    "path": "images/5d204707b2931dc7-461c134b9802.jpg",
-    "upload_pending": true,
+    "path": "images/5d204707b2931dc7.jpg",
+    "image_version": 18,
     "alt": "Préférence nationale : une large opposition au sein de la population française",
     "source": "Le Monde.fr",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcA1d2RVFe8_dQYu-Hct9UQ8S70_JX7KoTz5-pdxRUvndD2mZdp1uJCVm7Sms",
-    "title": "Google Trends photo",
-    "author": "Le Monde.fr",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

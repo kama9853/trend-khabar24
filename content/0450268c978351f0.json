@@ -64,22 +64,21 @@
   "slug": "0450268c978351f0",
   "created_at": "2026-12-20T03:33:23.120029+05:30",
   "image": {
-    "path": "images/0450268c978351f0-32d98448bb5c.jpg",
-    "upload_pending": true,
+    "path": "images/0450268c978351f0.jpg",
+    "image_version": 18,
     "alt": "تأهل نادي ستاد بريست في كأس فرنسا بعد فوز صعب على شاتوبريان",
     "source": "ici.fr",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRZ4dZu7n6vKrlmLhA678eBayhChQEhYp-FFP787UoDhc86bVACDadTLed3_k",
-    "title": "Google Trends photo",
-    "author": "ici.fr",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 298,
+    "original_height": 169,
+    "output_width": 298,
+    "output_height": 169
   }
 }

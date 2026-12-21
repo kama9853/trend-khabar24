@@ -89,22 +89,21 @@
   "slug": "53bb17dff8b363f2",
   "created_at": "2026-12-15T14:47:19.318696+05:30",
   "image": {
-    "path": "images/53bb17dff8b363f2-3413b05000f3.jpg",
-    "upload_pending": true,
+    "path": "images/53bb17dff8b363f2.jpg",
+    "image_version": 18,
     "alt": "IPL 2027 Auction Set for December 16 in Goa",
     "source": "Olympics",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkH1aIEQyI9G3twyiZEQiO5rA2gB2DCI4oae7Zf6hmypq9AHPo5puF2GjghEU",
-    "title": "Google Trends photo",
-    "author": "Olympics",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

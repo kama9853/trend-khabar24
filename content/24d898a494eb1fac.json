@@ -79,22 +79,21 @@
   "slug": "24d898a494eb1fac",
   "created_at": "2026-12-10T11:38:54.374558+05:30",
   "image": {
-    "path": "images/24d898a494eb1fac-e9976ee5afd7.jpg",
-    "upload_pending": true,
+    "path": "images/24d898a494eb1fac.jpg",
+    "image_version": 18,
     "alt": "Estudo da Unesp indica que creatina não reduz colesterol ou triglicérides",
     "source": "InfoMoney",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReG9_-dU4jTT2mKuoUVHemqn9qOA0X8ZVGlLvtN0dS0RCg1Fk87IndjF23Uqg",
-    "title": "Google Trends photo",
-    "author": "InfoMoney",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

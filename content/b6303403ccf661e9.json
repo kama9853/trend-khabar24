@@ -70,22 +70,21 @@
   "slug": "b6303403ccf661e9",
   "created_at": "2026-12-14T05:31:38.494205+05:30",
   "image": {
-    "path": "images/b6303403ccf661e9-4af972f847ad.jpg",
-    "upload_pending": true,
+    "path": "images/b6303403ccf661e9.jpg",
+    "image_version": 18,
     "alt": "Penn State Advances to NCAA Women's Volleyball Final Four After Upsetting Nebraska",
     "source": "NCAA.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQey7v_UP6Q2F35hWfoFd-pPMVoP-2KZnGkfu9jrA0pAVd_dgk0UYb8f4DqE98",
-    "title": "Google Trends photo",
-    "author": "NCAA.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -74,22 +74,21 @@
   "slug": "d8ce41beb4205a8b",
   "created_at": "2026-12-20T21:52:35.207848+05:30",
   "image": {
-    "path": "images/d8ce41beb4205a8b-6ee02a7efe87.jpg",
-    "upload_pending": true,
+    "path": "images/d8ce41beb4205a8b.jpg",
+    "image_version": 18,
     "alt": "Luciano Huck manifesta desejo de ter Patricia Abravanel no Dança dos Famosos",
     "source": "UOL",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7wGtHSHXALd4kA56F0LIOMunhdHH_ipTtA40YFy51OKSBeHUEbeq8w0MdwW0",
-    "title": "Google Trends photo",
-    "author": "UOL",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

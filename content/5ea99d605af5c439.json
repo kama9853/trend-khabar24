@@ -79,22 +79,21 @@
   "slug": "5ea99d605af5c439",
   "created_at": "2026-12-17T21:45:37.882437+05:30",
   "image": {
-    "path": "images/5ea99d605af5c439-e172ea0dcc9a.jpg",
-    "upload_pending": true,
+    "path": "images/5ea99d605af5c439.jpg",
+    "image_version": 18,
     "alt": "MotoGP : Jorge Lorenzo analyse la saison 2027 et revient sur 2015",
     "source": "www.motogp.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjyClsVIQH9t1WVZCLOUMZpHTh8fem0lNA2P_uHqpzPTvpxjBy8GeHA9FgRHg",
-    "title": "Google Trends photo",
-    "author": "www.motogp.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

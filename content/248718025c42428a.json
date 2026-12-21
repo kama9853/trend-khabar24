@@ -66,5 +66,23 @@
   "slug": "248718025c42428a",
   "created_at": "2026-12-08T01:52:13.860252+05:30",
   "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image_retry_version": 23,
+  "image": {
+    "path": "images/248718025c42428a.jpg",
+    "image_version": 18,
+    "alt": "अभिनेता Eum Moon-suk ने मॉडल Kim Ha-yeon से सगाई की",
+    "source": "스포츠조선",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 193,
+    "original_height": 261,
+    "output_width": 193,
+    "output_height": 261
+  }
 }

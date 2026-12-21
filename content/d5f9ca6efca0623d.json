@@ -64,22 +64,21 @@
   "slug": "d5f9ca6efca0623d",
   "created_at": "2026-12-21T07:33:27.958366+05:30",
   "image": {
-    "path": "images/d5f9ca6efca0623d-dd611c034fcd.jpg",
-    "upload_pending": true,
+    "path": "images/d5f9ca6efca0623d.jpg",
+    "image_version": 18,
     "alt": "Los Cleveland Cavaliers vencen a los Utah Jazz en un ajustado encuentro",
     "source": "Sofascore",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn-9r6I_HziiYtDr4KQ9zOFkeEExozLS-Mmi2CJtwm6MNxTSfhpi17RrrmUa4",
-    "title": "Google Trends photo",
-    "author": "Sofascore",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -74,22 +74,21 @@
   "slug": "de0014c74452bc2b",
   "created_at": "2026-12-20T17:04:35.144033+05:30",
   "image": {
-    "path": "images/de0014c74452bc2b-0c12c6e4b42b.jpg",
-    "upload_pending": true,
+    "path": "images/de0014c74452bc2b.jpg",
+    "image_version": 18,
     "alt": "Valverde de Júcar decreta tres días de luto oficial por el fallecimiento de Ángela Rubio",
     "source": "ojornalismo",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZWFvw9nQjmOPOOSMjl6XzyYEzOLykdwwcUlf3XDA5tZombIeEwBgoDT3hXA",
-    "title": "Google Trends photo",
-    "author": "ojornalismo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

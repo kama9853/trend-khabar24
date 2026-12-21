@@ -74,22 +74,21 @@
   "slug": "88a4aecc4d630bff",
   "created_at": "2026-12-10T11:47:25.259932+05:30",
   "image": {
-    "path": "images/88a4aecc4d630bff-399f0bb0b5d8.jpg",
-    "upload_pending": true,
+    "path": "images/88a4aecc4d630bff.jpg",
+    "image_version": 18,
     "alt": "Daring squirrel leap takes top prize at 2026 Comedy Wildlife Photography Awards",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGWWfNo_TVSxfTrWCOff7FWPkLz5osSuj_VosUN8X1tSKm6jFsT7SgSlKkDlo",
-    "title": "Google Trends photo",
-    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

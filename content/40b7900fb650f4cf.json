@@ -64,22 +64,21 @@
   "slug": "40b7900fb650f4cf",
   "created_at": "2026-12-12T10:02:28.973300+05:30",
   "image": {
-    "path": "images/40b7900fb650f4cf-de8c724a67fd.jpg",
-    "upload_pending": true,
+    "path": "images/40b7900fb650f4cf.jpg",
+    "image_version": 18,
     "alt": "Robert Downey Jr. habla sobre su papel en Avengers: Doomsday",
     "source": "Variety",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrmC4BRNqbJIa6AIC41eZ8D81-etSXAYWTEN_BgMz7ER91W8YQCz3T4scQaXE",
-    "title": "Google Trends photo",
-    "author": "Variety",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

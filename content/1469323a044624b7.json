@@ -59,5 +59,23 @@
   "slug": "1469323a044624b7",
   "created_at": "2026-12-18T05:13:15.018981+05:30",
   "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image_retry_version": 23,
+  "image": {
+    "path": "images/1469323a044624b7.jpg",
+    "image_version": 18,
+    "alt": "アルビレックス新潟の寺川能人強化本部長が語る冬の補強戦略",
+    "source": "新潟日報",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 190,
+    "original_height": 265,
+    "output_width": 190,
+    "output_height": 265
+  }
 }

@@ -64,22 +64,21 @@
   "slug": "49492ca17ea3b501",
   "created_at": "2026-12-18T08:23:46.527954+05:30",
   "image": {
-    "path": "images/49492ca17ea3b501-b34be2ce8220.jpg",
-    "upload_pending": true,
+    "path": "images/49492ca17ea3b501.jpg",
+    "image_version": 18,
     "alt": "Reports Surface Regarding DeForest Buckner and the Raiders",
     "source": "Yahoo Sports",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy4rZ9JQuk31KhvZ5miCd3vbLSU1C7dBynUVRTjuq5-IBJEGHFgHxK-eR3gfs",
-    "title": "Google Trends photo",
-    "author": "Yahoo Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

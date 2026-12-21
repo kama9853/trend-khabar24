@@ -74,22 +74,21 @@
   "slug": "86bbe17777b06fa7",
   "created_at": "2026-12-18T05:13:51.960601+05:30",
   "image": {
-    "path": "images/86bbe17777b06fa7-daa3189ce9fb.jpg",
-    "upload_pending": true,
+    "path": "images/86bbe17777b06fa7.jpg",
+    "image_version": 18,
     "alt": "Real Madrid Manager Jose Mourinho Rules Out January Exit for Endrick",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-CwSl5Uy-qxIlo4w-1WrhvVx_4hWE2229tD4RWZ60ROsl7LCUx4di6Pihwa8",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

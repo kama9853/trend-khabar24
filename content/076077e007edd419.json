@@ -74,22 +74,21 @@
   "slug": "076077e007edd419",
   "created_at": "2026-12-11T03:24:43.416596+05:30",
   "image": {
-    "path": "images/076077e007edd419-c795b4f075bf.jpg",
-    "upload_pending": true,
+    "path": "images/076077e007edd419.jpg",
+    "image_version": 18,
     "alt": "Trader Joe's Announces Expansion Plans for New Stores in 2027",
     "source": "AL.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS7jdq-zrrs9LLdtJmssc5g3fVLfNW78RDNj-biStDEVpy6mCI3JWTtT0J-44",
-    "title": "Google Trends photo",
-    "author": "AL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

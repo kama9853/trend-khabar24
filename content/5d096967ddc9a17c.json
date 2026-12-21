@@ -89,22 +89,21 @@
   "slug": "5d096967ddc9a17c",
   "created_at": "2026-12-18T01:41:46.088145+05:30",
   "image": {
-    "path": "images/5d096967ddc9a17c-45183101f009.jpg",
-    "upload_pending": true,
+    "path": "images/5d096967ddc9a17c.jpg",
+    "image_version": 18,
     "alt": "Sky Sports Darts Commentator Wayne Mardle Faces Backlash Over Santa Remark",
     "source": "The Mirror",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiJfQ4tAHRi-VdYEKs9fvpO-7WYZ_88y6RzNNiKk1Y3ZhtrEvwziusAXB7qLE",
-    "title": "Google Trends photo",
-    "author": "The Mirror",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

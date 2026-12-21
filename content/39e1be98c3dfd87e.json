@@ -63,22 +63,21 @@
   "slug": "39e1be98c3dfd87e",
   "created_at": "2026-12-20T03:30:47.187627+05:30",
   "image": {
-    "path": "images/39e1be98c3dfd87e-7b6ce834774a.jpg",
-    "upload_pending": true,
+    "path": "images/39e1be98c3dfd87e.jpg",
+    "image_version": 18,
     "alt": "Reports Estimate Mariah Carey's Net Worth at $350 Million",
     "source": "AOL.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFxYFmDkvmHoe0oQdGq6A1yGSubC9vB5hLreBY8WFD1qwiZlcOkyLynhxe0uI",
-    "title": "Google Trends photo",
-    "author": "AOL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

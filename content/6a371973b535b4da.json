@@ -99,22 +99,21 @@
   "slug": "6a371973b535b4da",
   "created_at": "2026-12-18T21:19:46.266779+05:30",
   "image": {
-    "path": "images/6a371973b535b4da-4570f76df922.jpg",
-    "upload_pending": true,
+    "path": "images/6a371973b535b4da.jpg",
+    "image_version": 18,
     "alt": "مواجهة مرتقبة بين العين والسد في درع السوبر الإماراتي القطري",
     "source": "FilGoal",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQncEr-ym15RanpsBYqJC9oR1nbiZv3BI4cbNFR8SI2BNU_1GNjWAPAW87hdpY",
-    "title": "Google Trends photo",
-    "author": "FilGoal",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

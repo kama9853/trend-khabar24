@@ -90,22 +90,21 @@
   "slug": "56305bf59dc0b8ae",
   "created_at": "2026-12-20T17:02:41.548907+05:30",
   "image": {
-    "path": "images/56305bf59dc0b8ae-9318aca8f269.jpg",
-    "upload_pending": true,
+    "path": "images/56305bf59dc0b8ae.jpg",
+    "image_version": 18,
     "alt": "Masayoshi Yokoyama se disculpa tras sus polémicas declaraciones sobre las jugadoras de Yakuza",
     "source": "3DJuegos",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSuPU03VASyv1gXV07wgaNexjBEtYkI8WeNrp5YP5a_zArRVd62QrIILVdy64",
-    "title": "Google Trends photo",
-    "author": "3DJuegos",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

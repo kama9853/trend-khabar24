@@ -64,22 +64,21 @@
   "slug": "ea65ee2a2fe94889",
   "created_at": "2026-12-13T01:09:14.286051+05:30",
   "image": {
-    "path": "images/ea65ee2a2fe94889-a7d613d7fe95.jpg",
-    "upload_pending": true,
+    "path": "images/ea65ee2a2fe94889.jpg",
+    "image_version": 18,
     "alt": "فيرمين لوبيز يواصل تألقه التهديفي مع برشلونة في الدوري الإسباني",
     "source": "Kooora",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfXBNCHY8a6hCHxSoKOmBhuX93yipRvc27oVyd8514LUtx7nv95bA7ATELd1o",
-    "title": "Google Trends photo",
-    "author": "Kooora",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

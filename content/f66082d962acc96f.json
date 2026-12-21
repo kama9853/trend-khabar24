@@ -74,22 +74,21 @@
   "slug": "f66082d962acc96f",
   "created_at": "2026-12-19T20:22:57.652467+05:30",
   "image": {
-    "path": "images/f66082d962acc96f-15b61fd6a47d.jpg",
-    "upload_pending": true,
+    "path": "images/f66082d962acc96f.jpg",
+    "image_version": 18,
     "alt": "Valencia CF Faces RCD Espanyol in LaLiga Match at Mestalla",
     "source": "MARCA",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1C0yz4tGZ7pA4g6U-kMTC7yEQ3dabsgvvSD-6VmxiwDs7j5bqQMNj73rbqcc",
-    "title": "Google Trends photo",
-    "author": "MARCA",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

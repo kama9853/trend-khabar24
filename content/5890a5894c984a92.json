@@ -74,22 +74,21 @@
   "slug": "5890a5894c984a92",
   "created_at": "2026-12-19T08:24:41.377725+05:30",
   "image": {
-    "path": "images/5890a5894c984a92-20a11b386c63.jpg",
-    "upload_pending": true,
+    "path": "images/5890a5894c984a92.jpg",
+    "image_version": 18,
     "alt": "『信長の野望 真戦』新PKシーズン「四国定功」が12月19日に開幕",
     "source": "ニコニコニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQesE2Eg1XGKBLaru-Fcp_mRpm-0LmFMqEJ-REW8kkCEmj_aHcOlgIGKSjUfX4",
-    "title": "Google Trends photo",
-    "author": "ニコニコニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

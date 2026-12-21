@@ -69,22 +69,21 @@
   "slug": "4b57744940de6d0d",
   "created_at": "2026-12-14T17:27:14.764101+05:30",
   "image": {
-    "path": "images/4b57744940de6d0d-2f4286e7af42.jpg",
-    "upload_pending": true,
+    "path": "images/4b57744940de6d0d.jpg",
+    "image_version": 18,
     "alt": "Stephen Curry äußert sich zum möglichen Verlust seines NBA-Rekords",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwKahwthzuHlffY8Mqn_qqiX80UMWX_ELi0MLxwK0oeyoCyhC_Ut44vp9gVE4",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

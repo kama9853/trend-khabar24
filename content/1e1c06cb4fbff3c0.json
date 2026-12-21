@@ -84,22 +84,21 @@
   "slug": "1e1c06cb4fbff3c0",
   "created_at": "2026-12-17T14:45:04.516556+05:30",
   "image": {
-    "path": "images/1e1c06cb4fbff3c0-c8f9c2432326.jpg",
-    "upload_pending": true,
+    "path": "images/1e1c06cb4fbff3c0.jpg",
+    "image_version": 18,
     "alt": "Marie, nouvelle figure marquante de N'oubliez pas les paroles",
     "source": "Toutelatele",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0pKq6ebGxbl8cH5EG4e7SO2fGRZ63qGxZP5hWNypIYHZTFRWiZTNJNGbQNq8",
-    "title": "Google Trends photo",
-    "author": "Toutelatele",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 308,
+    "original_height": 164,
+    "output_width": 308,
+    "output_height": 164
   }
 }

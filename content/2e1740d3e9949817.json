@@ -69,22 +69,21 @@
   "slug": "2e1740d3e9949817",
   "created_at": "2026-12-17T04:24:24.165713+05:30",
   "image": {
-    "path": "images/2e1740d3e9949817-6b40e549a6cb.jpg",
-    "upload_pending": true,
+    "path": "images/2e1740d3e9949817.jpg",
+    "image_version": 18,
     "alt": "Mauricio Pochettino era begins at Manchester United with first striker signing",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj5XYutFwSXAzXEiOuZ2zdkFg12Co5qTe-KoTq3VN65MJ4PASx4FruOF336-4",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

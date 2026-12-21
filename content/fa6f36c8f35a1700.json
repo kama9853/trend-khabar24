@@ -64,22 +64,21 @@
   "slug": "fa6f36c8f35a1700",
   "created_at": "2026-12-12T11:00:25.508356+05:30",
   "image": {
-    "path": "images/fa6f36c8f35a1700-f1a5d62414ca.jpg",
-    "upload_pending": true,
+    "path": "images/fa6f36c8f35a1700.jpg",
+    "image_version": 18,
     "alt": "توم بلونديل في مواجهة أستراليا: أداء لافت في الكريكيت",
     "source": "Cricinfo",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8_ifXIU5ufhduaqH1I1QxeRBDxpDJynVypjI7SIe0KXCoic3eLDvXIt6lfF4",
-    "title": "Google Trends photo",
-    "author": "Cricinfo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

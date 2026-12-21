@@ -64,22 +64,21 @@
   "slug": "86e9e1fe16c4ab8e",
   "created_at": "2026-12-12T09:41:46.898917+05:30",
   "image": {
-    "path": "images/86e9e1fe16c4ab8e-8976eec64261.jpg",
-    "upload_pending": true,
+    "path": "images/86e9e1fe16c4ab8e.jpg",
+    "image_version": 18,
     "alt": "Eamonn Holmes Dies Aged 67: Tributes and Reflections",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyOZgf0txFcDn870c5D1cgCAL5Q0czhOv770_H0UOBHFsExBG1ChV-NUiZ7Fo",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

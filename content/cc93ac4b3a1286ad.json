@@ -69,22 +69,21 @@
   "slug": "cc93ac4b3a1286ad",
   "created_at": "2026-12-19T05:21:32.693436+05:30",
   "image": {
-    "path": "images/cc93ac4b3a1286ad-250b8cbc8fd5.jpg",
-    "upload_pending": true,
+    "path": "images/cc93ac4b3a1286ad.jpg",
+    "image_version": 18,
     "alt": "إنتر ميلان يتغلب على ليتشي ويواصل ملاحقة صدارة الدوري الإيطالي",
     "source": "La Gazzetta dello Sport",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAo2EdMM2PJG9Ve-eKSfMjT1s4WNn4fV0Sjf0uHjixbxSlgzvjUg2Uwu3Ox2o",
-    "title": "Google Trends photo",
-    "author": "La Gazzetta dello Sport",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 321,
+    "original_height": 157,
+    "output_width": 321,
+    "output_height": 157
   }
 }

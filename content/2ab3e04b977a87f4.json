@@ -74,22 +74,21 @@
   "slug": "2ab3e04b977a87f4",
   "created_at": "2026-12-21T07:33:10.349955+05:30",
   "image": {
-    "path": "images/2ab3e04b977a87f4-e51fe62d108d.jpg",
-    "upload_pending": true,
+    "path": "images/2ab3e04b977a87f4.jpg",
+    "image_version": 18,
     "alt": "Carlos Tevez: Abschiedsspiel in der Bombonera mit Fußball-Legenden",
     "source": "Tipico",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzHnU-eBsE3rIt1nz_Wk49-CuwrcJjFMhw0agXht2gJgiLHJrL42PS-ckQ3YE",
-    "title": "Google Trends photo",
-    "author": "Tipico",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 301,
+    "original_height": 168,
+    "output_width": 301,
+    "output_height": 168
   }
 }

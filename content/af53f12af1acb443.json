@@ -92,22 +92,21 @@
     "modified": true
   },
   "image": {
-    "path": "images/af53f12af1acb443-123067630e4c.jpg",
-    "upload_pending": true,
+    "path": "images/af53f12af1acb443.jpg",
+    "image_version": 18,
     "alt": "Voiture électrique : entre déploiement des bornes et défis de fiabilité",
     "source": "Caradisiac",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWx_MKddUTwm9plnsUR_jqJxzEsLePN4roZBdFocrJ87EABgfEVJ1bYbKpFrA",
-    "title": "Google Trends photo",
-    "author": "Caradisiac",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

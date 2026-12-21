@@ -75,22 +75,21 @@
   "slug": "33ae3689a164b083",
   "created_at": "2026-12-09T21:12:13.213986+05:30",
   "image": {
-    "path": "images/33ae3689a164b083-3ae8bd85b72c.jpg",
-    "upload_pending": true,
+    "path": "images/33ae3689a164b083.jpg",
+    "image_version": 18,
     "alt": "元中日ジャリエル・ロドリゲスの現在地：51億円契約後の苦境と「米国を出られない」状況",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtT3T7GcXFZBzM-0NKfkBz5QoPS4yhgCrb8YIPCLwB_vrFidgAuyPQ9fmUMTE",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

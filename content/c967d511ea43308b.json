@@ -95,22 +95,21 @@
   "slug": "c967d511ea43308b",
   "created_at": "2026-12-19T05:25:55.279729+05:30",
   "image": {
-    "path": "images/c967d511ea43308b-b53916908835.jpg",
-    "upload_pending": true,
+    "path": "images/c967d511ea43308b.jpg",
+    "image_version": 18,
     "alt": "Tom Hanks Returns as Commander Krause in Greyhound 2",
     "source": "Entertainment Weekly",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfSKHq1iS-DiySRzuQUbXzhBqg0eBFUy6sz01Z3aEqCYdfFDaZYDCIzf6enNE",
-    "title": "Google Trends photo",
-    "author": "Entertainment Weekly",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

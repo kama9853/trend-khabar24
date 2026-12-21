@@ -69,22 +69,21 @@
   "slug": "cdb7598c1edfbc80",
   "created_at": "2026-12-17T04:16:06.716743+05:30",
   "image": {
-    "path": "images/cdb7598c1edfbc80-4144c896e569.jpg",
-    "upload_pending": true,
+    "path": "images/cdb7598c1edfbc80.jpg",
+    "image_version": 18,
     "alt": "Fiorentina eliminates Napoli in Coppa Italia penalty shootout",
     "source": "La Gazzetta dello Sport",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8UDgkhgsLbylpRmYKlLBayz2WX-GeqCY_o610ko_gkQBfsbBrOuRaeTrwqxE",
-    "title": "Google Trends photo",
-    "author": "La Gazzetta dello Sport",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

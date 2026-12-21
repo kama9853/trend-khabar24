@@ -69,22 +69,21 @@
   "slug": "c2e7b667e96bf8ec",
   "created_at": "2026-12-18T08:27:10.763899+05:30",
   "image": {
-    "path": "images/c2e7b667e96bf8ec-523832e0daae.jpg",
-    "upload_pending": true,
+    "path": "images/c2e7b667e96bf8ec.jpg",
+    "image_version": 18,
     "alt": "Dallas Mavericks' Cooper Flagg Records First Career Triple-Double",
     "source": "NBA.com",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ28qVz6kBS8jQPSTBgXwKD8qAJH9tqg_QktqIs_3htPfSUQx2qldOlGNpf3YI",
-    "title": "Google Trends photo",
-    "author": "NBA.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -69,22 +69,21 @@
   "slug": "50ae9c3e38a33c87",
   "created_at": "2026-12-13T01:22:16.690262+05:30",
   "image": {
-    "path": "images/50ae9c3e38a33c87-429a62df005c.jpg",
-    "upload_pending": true,
+    "path": "images/50ae9c3e38a33c87.jpg",
+    "image_version": 18,
     "alt": "Educación cesa al inspector jefe de Huesca tras años de denuncias",
     "source": "El Diario de Huesca",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQACbmDpXAxAryJfz4x7sx9ciaVASY35Tof6AJ3avfsTOV5HQ2lhafKji6S_E",
-    "title": "Google Trends photo",
-    "author": "El Diario de Huesca",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 331,
+    "original_height": 152,
+    "output_width": 331,
+    "output_height": 152
   }
 }

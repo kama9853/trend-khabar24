@@ -75,22 +75,21 @@
   "slug": "fed0854bfef7262f",
   "created_at": "2026-12-08T01:56:50.628967+05:30",
   "image": {
-    "path": "images/fed0854bfef7262f-20c7730582d5.jpg",
-    "upload_pending": true,
+    "path": "images/fed0854bfef7262f.jpg",
+    "image_version": 18,
     "alt": "Tensions régionales et diplomatie : la position de la France sur la Lituanie et Kaliningrad",
     "source": "La Libre.be",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReCa_3fd8IFIJcc9sanflTKQSDwhStGmXpjXhhdXoH99D_vJvVYa19hpHvuOM",
-    "title": "Google Trends photo",
-    "author": "La Libre.be",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

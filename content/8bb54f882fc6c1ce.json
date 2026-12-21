@@ -79,22 +79,21 @@
   "slug": "8bb54f882fc6c1ce",
   "created_at": "2026-12-09T21:08:24.264046+05:30",
   "image": {
-    "path": "images/8bb54f882fc6c1ce-2d498e6b26e0.jpg",
-    "upload_pending": true,
+    "path": "images/8bb54f882fc6c1ce.jpg",
+    "image_version": 18,
     "alt": "União Europeia adia decisão sobre importação de frango do Brasil para 2027",
     "source": "G1",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsCQv3NGZJAXSUkv-RrY8bK5R5RleIAajmwqtYnFsyFTIaECSqAS8JSvGympQ",
-    "title": "Google Trends photo",
-    "author": "G1",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 297,
+    "original_height": 169,
+    "output_width": 297,
+    "output_height": 169
   }
 }

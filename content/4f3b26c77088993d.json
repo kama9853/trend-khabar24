@@ -69,22 +69,21 @@
   "slug": "4f3b26c77088993d",
   "created_at": "2026-12-20T16:57:28.158296+05:30",
   "image": {
-    "path": "images/4f3b26c77088993d-eeb96f31a8a2.jpg",
-    "upload_pending": true,
+    "path": "images/4f3b26c77088993d.jpg",
+    "image_version": 18,
     "alt": "Adi Hütter sorgt mit kurioser Aussage auf Pressekonferenz für Lacher",
     "source": "RevierSport online",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMgMaT902bYqnsJuwwYUX0XEAxSidPYECUXx61wB4Rv6rlXo-0ZcC19Q-hhhs",
-    "title": "Google Trends photo",
-    "author": "RevierSport online",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 279,
+    "original_height": 181,
+    "output_width": 279,
+    "output_height": 181
   }
 }

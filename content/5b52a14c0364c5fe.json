@@ -84,22 +84,21 @@
   "slug": "5b52a14c0364c5fe",
   "created_at": "2026-12-08T02:01:29.307004+05:30",
   "image": {
-    "path": "images/5b52a14c0364c5fe-dc67906977a1.jpg",
-    "upload_pending": true,
+    "path": "images/5b52a14c0364c5fe.jpg",
+    "image_version": 18,
     "alt": "বাংলাদেশের আকাশসীমায় ভারতীয় ৯টি ড্রোন: বিমান বাহিনীর তৎপরতায় প্রতিহত",
     "source": "প্রথম আলো",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQG-DE0JvGY5ARKZt7LjROdISD2MbtwrCF4fVrMx3_-HUKh6otNNtO3cSD4rdw",
-    "title": "Google Trends photo",
-    "author": "প্রথম আলো",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

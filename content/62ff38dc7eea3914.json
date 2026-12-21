@@ -70,22 +70,21 @@
   "slug": "62ff38dc7eea3914",
   "created_at": "2026-12-16T20:56:32.309485+05:30",
   "image": {
-    "path": "images/62ff38dc7eea3914-95f641230f65.jpg",
-    "upload_pending": true,
+    "path": "images/62ff38dc7eea3914.jpg",
+    "image_version": 18,
     "alt": "Alerta por tormentas y lluvias en diversas regiones de España",
     "source": "La Nación",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNS-hC5V9oGSo7-VgidUqh1r2HpLFyyit5ktYAV2Vdy_K5v8ZZklHU5Oifs8s",
-    "title": "Google Trends photo",
-    "author": "La Nación",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

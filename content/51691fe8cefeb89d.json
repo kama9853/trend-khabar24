@@ -69,22 +69,21 @@
   "slug": "51691fe8cefeb89d",
   "created_at": "2026-12-20T21:44:45.178607+05:30",
   "image": {
-    "path": "images/51691fe8cefeb89d-34840f335eab.jpg",
-    "upload_pending": true,
+    "path": "images/51691fe8cefeb89d.jpg",
+    "image_version": 18,
     "alt": "Jey Uso reivindica golpe icônico de The Rock na WWE",
     "source": "NewsBreak: Local News & Alerts",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXNCacHMJTPK701phh4HDExDtM4XiuvPzxc998yh5rA5oPYevJPcPCWxTcseQ",
-    "title": "Google Trends photo",
-    "author": "NewsBreak: Local News & Alerts",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

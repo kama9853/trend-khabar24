@@ -64,22 +64,21 @@
   "slug": "f03a3218d2962416",
   "created_at": "2026-12-20T03:31:44.789284+05:30",
   "image": {
-    "path": "images/f03a3218d2962416-ef5481f31671.jpg",
-    "upload_pending": true,
+    "path": "images/f03a3218d2962416.jpg",
+    "image_version": 18,
     "alt": "Joan García é substituído após choque durante partida",
     "source": "SPORT",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTRy2vAZwWFvfGpbI_4Ct22OewN2mwZMLCbpOCe6TukUOSC0cmntoqRLAt0rQ",
-    "title": "Google Trends photo",
-    "author": "SPORT",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -65,22 +65,21 @@
   "slug": "af4f3bf01fb7b24a",
   "created_at": "2026-12-20T17:05:02.942883+05:30",
   "image": {
-    "path": "images/af4f3bf01fb7b24a-76219e758aa8.jpg",
-    "upload_pending": true,
+    "path": "images/af4f3bf01fb7b24a.jpg",
+    "image_version": 18,
     "alt": "鉄腕DASHで26年目の米作りが完結、福島・浪江町へトレーラーハウスで恩返し",
     "source": "TVer",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFJ43_1K2C0W_xZe0wAv4gI5Phr3QP1QACZmeNAQY1cySXtjz8g6IKvswiwIE",
-    "title": "Google Trends photo",
-    "author": "TVer",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 169,
+    "output_width": 299,
+    "output_height": 169
   }
 }

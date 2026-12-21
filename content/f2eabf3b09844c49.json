@@ -75,22 +75,21 @@
   "slug": "f2eabf3b09844c49",
   "created_at": "2026-12-18T01:53:00.241967+05:30",
   "image": {
-    "path": "images/f2eabf3b09844c49-7b9c8bd858e4.jpg",
-    "upload_pending": true,
+    "path": "images/f2eabf3b09844c49.jpg",
+    "image_version": 18,
     "alt": "ブライトン公式の投稿写真にファン騒然、三笘薫の復帰時期に注目集まる",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg6wgFhoHFyCIrrVUeFAEEAOAQR-rWSPL-ARDD4UBBTXE4aqNCRdnNbNVfBtI",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

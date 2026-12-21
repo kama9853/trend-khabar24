@@ -79,22 +79,21 @@
   "slug": "39e2c25599ec8e0f",
   "created_at": "2026-12-20T16:59:20.810768+05:30",
   "image": {
-    "path": "images/39e2c25599ec8e0f-446ec8f002c8.jpg",
-    "upload_pending": true,
+    "path": "images/39e2c25599ec8e0f.jpg",
+    "image_version": 18,
     "alt": "Procès de la Duchère : Romain Guiddoum condamné à 30 ans de prison",
     "source": "Le Progrès",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFMIbZeyr9yc4xNXcm1h0KxbeZngmpMqJh7l30xT3YkKvwSzNtFK49YizlZJs",
-    "title": "Google Trends photo",
-    "author": "Le Progrès",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 267,
+    "original_height": 189,
+    "output_width": 267,
+    "output_height": 189
   }
 }

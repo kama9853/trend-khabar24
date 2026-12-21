@@ -90,22 +90,21 @@
   "slug": "ac9c9fcce6613831",
   "created_at": "2026-12-18T14:22:29.743221+05:30",
   "image": {
-    "path": "images/ac9c9fcce6613831-5a41fefcd8ea.jpg",
-    "upload_pending": true,
+    "path": "images/ac9c9fcce6613831.jpg",
+    "image_version": 18,
     "alt": "Dune: Part Three Makes Strong Box Office Debut Amid Critical Discussion",
     "source": "Deadline",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBhu9h7LlJ8f9_UBadImjSyoMyAc9AfRoQQ38c1W5mrzhF6_WaelQjjsjZlH4",
-    "title": "Google Trends photo",
-    "author": "Deadline",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -69,22 +69,21 @@
   "slug": "62c2fc6e0aecadfb",
   "created_at": "2026-12-17T04:23:56.895750+05:30",
   "image": {
-    "path": "images/62c2fc6e0aecadfb-ef4fcd66958d.jpg",
-    "upload_pending": true,
+    "path": "images/62c2fc6e0aecadfb.jpg",
+    "image_version": 18,
     "alt": "Victor Wembanyama's Status Headlines Spurs Injury Report Against Raptors",
     "source": "San Antonio Express-News",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFDbsaXmddkrhNeyXa_VFCHRc-VNMRhBLctAgtMWtJt9muKjGfkmyVP6kxH0",
-    "title": "Google Trends photo",
-    "author": "San Antonio Express-News",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -74,22 +74,21 @@
   "slug": "0984ddfa328162bf",
   "created_at": "2026-12-21T07:23:53.991561+05:30",
   "image": {
-    "path": "images/0984ddfa328162bf-baf4deb5fc5b.jpg",
-    "upload_pending": true,
+    "path": "images/0984ddfa328162bf.jpg",
+    "image_version": 18,
     "alt": "日経平均株価が6万1000円台に回復、米株高を追い風に上昇",
     "source": "株探",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTT5f1s3_SmvQ7hhPY4jJJHUZ_stVupiVmaJGRZy9nfuv7CPWlkAaNrDTrz4s",
-    "title": "Google Trends photo",
-    "author": "株探",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

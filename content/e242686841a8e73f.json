@@ -68,5 +68,23 @@
   "slug": "e242686841a8e73f",
   "created_at": "2026-12-20T00:27:54.676748+05:30",
   "image_retry_after": 1797883461,
-  "image_retry_version": 23
+  "image_retry_version": 23,
+  "image": {
+    "path": "images/e242686841a8e73f.jpg",
+    "image_version": 18,
+    "alt": "三浦春馬さんの生前出演ドラマ配信にファンから反響",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 194,
+    "original_height": 259,
+    "output_width": 194,
+    "output_height": 259
+  }
 }

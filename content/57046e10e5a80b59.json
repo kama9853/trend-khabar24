@@ -90,22 +90,21 @@
   "slug": "57046e10e5a80b59",
   "created_at": "2026-12-17T21:38:57.832951+05:30",
   "image": {
-    "path": "images/57046e10e5a80b59-cf4806bb4518.jpg",
-    "upload_pending": true,
+    "path": "images/57046e10e5a80b59.jpg",
+    "image_version": 18,
     "alt": "Florence Pugh Promotes Avengers: Doomsday and Dune: Part Three Amid Press Tour",
     "source": "Nine.com.au",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrt0aOS7z4A-mw1w0JgXaTrN6qKisVgprIHVzN6KlcrpKlsrvC9FRW-jDqj00",
-    "title": "Google Trends photo",
-    "author": "Nine.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

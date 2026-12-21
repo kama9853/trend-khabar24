@@ -84,22 +84,21 @@
   "slug": "6ecf25ef492c7d1d",
   "created_at": "2026-12-21T01:37:03.290699+05:30",
   "image": {
-    "path": "images/6ecf25ef492c7d1d-80662e0c2922.jpg",
-    "upload_pending": true,
+    "path": "images/6ecf25ef492c7d1d.jpg",
+    "image_version": 18,
     "alt": "Avengers: Doomsday Smashes Domestic Box Office Records in Opening Weekend",
     "source": "The Guardian",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdJxDRpVqjOojxP-T8g89yJf-HwLMBfM4QQnz936FdLbI_PhFgZpsFA4yX5LU",
-    "title": "Google Trends photo",
-    "author": "The Guardian",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
   }
 }

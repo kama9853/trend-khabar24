@@ -64,22 +64,21 @@
   "slug": "fc89a1e00b0afa6c",
   "created_at": "2026-12-10T11:28:45.662591+05:30",
   "image": {
-    "path": "images/fc89a1e00b0afa6c-e4741defb8aa.jpg",
-    "upload_pending": true,
+    "path": "images/fc89a1e00b0afa6c.jpg",
+    "image_version": 18,
     "alt": "National Lottery Lotto results for Wednesday 9 December",
     "source": "The Independent",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGhgYfSPEJvgraE6htQbHFiBNiHZTP9X1JBQnByzFDqJjRqxiuGjMz972KTMc",
-    "title": "Google Trends photo",
-    "author": "The Independent",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

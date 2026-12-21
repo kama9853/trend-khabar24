@@ -74,22 +74,21 @@
   "slug": "19c3fe963d5f3ae6",
   "created_at": "2026-12-16T09:49:00.603894+05:30",
   "image": {
-    "path": "images/19c3fe963d5f3ae6-cc68f4e56c05.jpg",
-    "upload_pending": true,
+    "path": "images/19c3fe963d5f3ae6.jpg",
+    "image_version": 18,
     "alt": "Speculation Grows Regarding George Springer's Future with Toronto Blue Jays",
     "source": "Sports Illustrated",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREpF1XCyvyvcl1CQbIGBUPfyzxtdXzkALjrbpxn9drY0wkdmrI0rkcT6wQiGA",
-    "title": "Google Trends photo",
-    "author": "Sports Illustrated",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

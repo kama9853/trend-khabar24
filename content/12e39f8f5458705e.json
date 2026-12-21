@@ -74,22 +74,21 @@
   "slug": "12e39f8f5458705e",
   "created_at": "2026-12-17T14:57:57.113375+05:30",
   "image": {
-    "path": "images/12e39f8f5458705e-962f1d8757d5.jpg",
-    "upload_pending": true,
+    "path": "images/12e39f8f5458705e.jpg",
+    "image_version": 18,
     "alt": "আফ্রিকার বাজারে বাংলাদেশের রফতানি সম্প্রসারণের নতুন সম্ভাবনা",
     "source": "Bangladesh Sangbad Sangstha (BSS)",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFWnmYW6b8VUUhhlp5VNzyLEA-MIY6QQ2NbBAemxKtZNp15WfKf8atFYHCtDU",
-    "title": "Google Trends photo",
-    "author": "Bangladesh Sangbad Sangstha (BSS)",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

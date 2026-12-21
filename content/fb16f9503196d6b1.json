@@ -94,22 +94,21 @@
   "slug": "fb16f9503196d6b1",
   "created_at": "2026-12-18T08:18:46.232027+05:30",
   "image": {
-    "path": "images/fb16f9503196d6b1-ddb2598c4150.jpg",
-    "upload_pending": true,
+    "path": "images/fb16f9503196d6b1.jpg",
+    "image_version": 18,
     "alt": "Reacciones políticas ante la exclusión de María Dolores de Cospedal en el caso Kitchen",
     "source": "ABC",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6BoS1DHEiHsL_AHyLtAvolA5LwhnebA6rwSOSOj7zD7BKn67Xt3AhqKMu-To",
-    "title": "Google Trends photo",
-    "author": "ABC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
   }
 }

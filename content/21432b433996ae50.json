@@ -65,22 +65,21 @@
   "slug": "21432b433996ae50",
   "created_at": "2026-12-13T01:20:34.526756+05:30",
   "image": {
-    "path": "images/21432b433996ae50-5d11463c9027.jpg",
-    "upload_pending": true,
+    "path": "images/21432b433996ae50.jpg",
+    "image_version": 18,
     "alt": "Manchester City e Chelsea empatam em jogo de seis gols pela Premier League",
     "source": "the Daily Briefing | Substack",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8IAS9NUSeuWD4BUgsu87QOh-o1BgPbWOK1LVHtOBELhBN8n6WcE5m_7gtxYk",
-    "title": "Google Trends photo",
-    "author": "the Daily Briefing | Substack",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 289,
+    "original_height": 174,
+    "output_width": 289,
+    "output_height": 174
   }
 }

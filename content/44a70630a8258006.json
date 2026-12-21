@@ -115,22 +115,21 @@
   "slug": "44a70630a8258006",
   "created_at": "2026-12-19T20:13:53.306291+05:30",
   "image": {
-    "path": "images/44a70630a8258006-ce72278a3439.jpg",
-    "upload_pending": true,
+    "path": "images/44a70630a8258006.jpg",
+    "image_version": 18,
     "alt": "FPL Gameweek 16: Strategic Insights and Transfer Advice",
     "source": "Premier League",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOiXsz7q6bdSLjCw916SF4PxYD-oZxZ7OUd01y0R6BW7gBRK-SxqLct74raEU",
-    "title": "Google Trends photo",
-    "author": "Premier League",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

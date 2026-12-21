@@ -100,22 +100,21 @@
   "slug": "8403dfef1dfa619f",
   "created_at": "2026-12-09T21:05:02.957373+05:30",
   "image": {
-    "path": "images/8403dfef1dfa619f-4c0cf5c61591.jpg",
-    "upload_pending": true,
+    "path": "images/8403dfef1dfa619f.jpg",
+    "image_version": 18,
     "alt": "Canada Launches 'North Star' Foreign Policy to Enhance Strategic Autonomy",
     "source": "Canada.ca",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwJ86i-SJxdY5NRi5PWUHMVYYMmi_u26jJ7XcZypluIWzmsBYDDYafWlf3npw",
-    "title": "Google Trends photo",
-    "author": "Canada.ca",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
   }
 }

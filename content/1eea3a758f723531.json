@@ -69,22 +69,21 @@
   "slug": "1eea3a758f723531",
   "created_at": "2026-12-18T01:55:10.841668+05:30",
   "image": {
-    "path": "images/1eea3a758f723531-aa83304533be.jpg",
-    "upload_pending": true,
+    "path": "images/1eea3a758f723531.jpg",
+    "image_version": 18,
     "alt": "वेस्टइंडीज बनाम पाकिस्तान महिला वनडे सीरीज 2026: ताजा अपडेट",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTY4I-OSX9w1tAWu3VeKPefjWyQeNH2Gw4I2hn_7bP1JtJ_ioawbJ7hZl1QXQ",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

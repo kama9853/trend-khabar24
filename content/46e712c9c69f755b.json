@@ -75,22 +75,21 @@
   "slug": "46e712c9c69f755b",
   "created_at": "2026-12-08T01:45:09.982289+05:30",
   "image": {
-    "path": "images/46e712c9c69f755b-ab4e7df0f7c9.jpg",
-    "upload_pending": true,
+    "path": "images/46e712c9c69f755b.jpg",
+    "image_version": 18,
     "alt": "सेविला बनाम मालागा: एंडालूशियन डर्बी के लिए तैयारी और विश्लेषण",
     "source": "OneFootball",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1Ki1w2PPEJLtyqMRZqK2dF_DKLwbxLv18NOpLm9_LWdCd0-l7ykVbN9JqxBc",
-    "title": "Google Trends photo",
-    "author": "OneFootball",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
   }
 }

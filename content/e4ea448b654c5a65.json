@@ -74,22 +74,21 @@
   "slug": "e4ea448b654c5a65",
   "created_at": "2026-12-10T11:40:54.055846+05:30",
   "image": {
-    "path": "images/e4ea448b654c5a65-f50a40d76545.jpg",
-    "upload_pending": true,
+    "path": "images/e4ea448b654c5a65.jpg",
+    "image_version": 18,
     "alt": "The Taste 2026: Wer ist raus und wer steht im Finale?",
     "source": "Joyn",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj4OTMEF1oF1obnNCmJVrVv6jJpFXcKXLpLW7cV5ytAAKTRn5tFngXNM8r6jQ",
-    "title": "Google Trends photo",
-    "author": "Joyn",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

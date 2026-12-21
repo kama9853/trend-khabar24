@@ -100,22 +100,21 @@
   "slug": "04e9128ee4cdebfa",
   "created_at": "2026-12-09T21:20:29.452150+05:30",
   "image": {
-    "path": "images/04e9128ee4cdebfa-20df4a3a2e3e.jpg",
-    "upload_pending": true,
+    "path": "images/04e9128ee4cdebfa.jpg",
+    "image_version": 18,
     "alt": "Bruna Takahashi e Hugo Calderano avançam à semifinal do WTT Finals",
     "source": "ge",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKBGJZGJ_GiV2HYa5b8wEOZ256_F8l0tBCWkxgy0CMw-DNDg2wADw0tRwOdMU",
-    "title": "Google Trends photo",
-    "author": "ge",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

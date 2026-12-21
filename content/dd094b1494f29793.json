@@ -70,22 +70,21 @@
   "slug": "dd094b1494f29793",
   "created_at": "2026-12-13T13:51:54.357184+05:30",
   "image": {
-    "path": "images/dd094b1494f29793-2ce75061ef31.jpg",
-    "upload_pending": true,
+    "path": "images/dd094b1494f29793.jpg",
+    "image_version": 18,
     "alt": "भारत में वाहन बीमा नियमों में बड़ा बदलाव: 15 दिसंबर से लागू होगा नया चार-स्तरीय ढांचा",
     "source": "Mathrubhumi",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsg5-bVpKlbRSA1-G43C8ebBoxdQYAnmzQA0zirWRl6ElZ2uYA-DHqxqahXek",
-    "title": "Google Trends photo",
-    "author": "Mathrubhumi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

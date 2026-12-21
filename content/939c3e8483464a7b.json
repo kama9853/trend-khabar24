@@ -70,22 +70,21 @@
   "slug": "939c3e8483464a7b",
   "created_at": "2026-12-18T01:51:43.832213+05:30",
   "image": {
-    "path": "images/939c3e8483464a7b-741891ce68b1.jpg",
-    "upload_pending": true,
+    "path": "images/939c3e8483464a7b.jpg",
+    "image_version": 18,
     "alt": "IPL 2027 ऑक्शन: मिनी नीलामी में 68 खिलाड़ियों पर लगी बोली, कई दिग्गज रहे अनसोल्ड",
     "source": "IPL",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDsGUNAHHWXCs5LGFAnK5UMQW9hK7CHsHDXb4g1Pm6r1Jiw9AeAxar7knlH0o",
-    "title": "Google Trends photo",
-    "author": "IPL",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

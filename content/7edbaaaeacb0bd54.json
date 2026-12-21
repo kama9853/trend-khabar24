@@ -85,22 +85,21 @@
   "slug": "7edbaaaeacb0bd54",
   "created_at": "2026-12-17T21:39:58.564853+05:30",
   "image": {
-    "path": "images/7edbaaaeacb0bd54-ac9b441e6d69.jpg",
-    "upload_pending": true,
+    "path": "images/7edbaaaeacb0bd54.jpg",
+    "image_version": 18,
     "alt": "Justiça bloqueia R$ 1,6 milhão do Sport em negociação de Zé Lucas com Cruzeiro",
     "source": "ge",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoXZcE6EHEZZjdklS7P5j6K4C32vbyYUeeDenwq-J4U-6czjJPkvevkx49IVM",
-    "title": "Google Trends photo",
-    "author": "ge",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

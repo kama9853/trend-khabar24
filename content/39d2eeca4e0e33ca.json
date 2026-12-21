@@ -75,22 +75,21 @@
   "slug": "39d2eeca4e0e33ca",
   "created_at": "2026-12-17T14:41:31.854230+05:30",
   "image": {
-    "path": "images/39d2eeca4e0e33ca-f1a61a44b061.jpg",
-    "upload_pending": true,
+    "path": "images/39d2eeca4e0e33ca.jpg",
+    "image_version": 18,
     "alt": "أشرف عبد الباقي يعلن عودة مسرح مصر بوجوه شابة جديدة",
     "source": "عكاظ",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZ8XUtPy6KJvIPlSuHJcDXt-hYQXG3NFyXyXmnqJ2WG55N5l8isCRfH4-k5A",
-    "title": "Google Trends photo",
-    "author": "عكاظ",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 327,
+    "original_height": 154,
+    "output_width": 327,
+    "output_height": 154
   }
 }

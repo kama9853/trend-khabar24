@@ -64,22 +64,21 @@
   "slug": "3c6260b6aaab7872",
   "created_at": "2026-12-13T13:59:43.548115+05:30",
   "image": {
-    "path": "images/3c6260b6aaab7872-a27f6519eea0.jpg",
-    "upload_pending": true,
+    "path": "images/3c6260b6aaab7872.jpg",
+    "image_version": 18,
     "alt": "California Lottery Winning Numbers for December 12, 2026",
     "source": "The Desert Sun",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDj3J2uCVgkPtWOGd5NAqNbrj13H_4VfEOk9oZuOMewWHc9KXAYTmEt3MGCWk",
-    "title": "Google Trends photo",
-    "author": "The Desert Sun",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
   }
 }

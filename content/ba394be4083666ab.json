@@ -64,22 +64,21 @@
   "slug": "ba394be4083666ab",
   "created_at": "2026-12-21T07:26:38.880063+05:30",
   "image": {
-    "path": "images/ba394be4083666ab-f4c4d39a35ce.jpg",
-    "upload_pending": true,
+    "path": "images/ba394be4083666ab.jpg",
+    "image_version": 18,
     "alt": "El coste laboral en España alcanza un máximo histórico de 3.219 euros",
     "source": "MARCA",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR0esv0p40DLgWkEbRZwrqhovpHMq0GzF-0RQtn1phtGPRhV6hMrOUdMR-xdk",
-    "title": "Google Trends photo",
-    "author": "MARCA",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

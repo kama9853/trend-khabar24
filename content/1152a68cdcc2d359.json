@@ -74,22 +74,21 @@
   "slug": "1152a68cdcc2d359",
   "created_at": "2026-12-17T21:20:42.863429+05:30",
   "image": {
-    "path": "images/1152a68cdcc2d359-b03431d7a418.jpg",
-    "upload_pending": true,
+    "path": "images/1152a68cdcc2d359.jpg",
+    "image_version": 18,
     "alt": "الهلال يستعد لمواجهة أبها في ختام الجولة الـ 16 من دوري روشن",
     "source": "الموقع الرسمي لنادي الهلال السعودي",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAE7Ee7mbYUAU2QT9rcEIQeETgTctPhjxiE4zbtdd__c2r-F3W69VZhCCtPzE",
-    "title": "Google Trends photo",
-    "author": "الموقع الرسمي لنادي الهلال السعودي",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

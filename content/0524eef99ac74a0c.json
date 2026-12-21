@@ -75,22 +75,21 @@
   "slug": "0524eef99ac74a0c",
   "created_at": "2026-12-15T14:44:10.061903+05:30",
   "image": {
-    "path": "images/0524eef99ac74a0c-d1e95957acd5.jpg",
-    "upload_pending": true,
+    "path": "images/0524eef99ac74a0c.jpg",
+    "image_version": 18,
     "alt": "SEBI का नया प्रस्ताव: निष्क्रिय डीमैट खातों के लिए कड़े नियम",
     "source": "Reuters",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlNLatiFMp3v2Lc3alzRYyNGi91pN_o2DmdzL446ve4NODqXzPjRXATcTBzkc",
-    "title": "Google Trends photo",
-    "author": "Reuters",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 280,
+    "original_height": 180,
+    "output_width": 280,
+    "output_height": 180
   }
 }

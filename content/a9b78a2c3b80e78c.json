@@ -64,22 +64,21 @@
   "slug": "a9b78a2c3b80e78c",
   "created_at": "2026-12-17T14:45:50.746749+05:30",
   "image": {
-    "path": "images/a9b78a2c3b80e78c-630e08415f0c.jpg",
-    "upload_pending": true,
+    "path": "images/a9b78a2c3b80e78c.jpg",
+    "image_version": 18,
     "alt": "世論調査の信頼性と手法：NHKが回答率と補正方針について説明",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuyHcF2CJow-FV8oXpbkpF5G9rE2xMynHSaVAFtfQcQN-e7yvcTy0Q_RxtlY",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

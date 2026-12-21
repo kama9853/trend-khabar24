@@ -84,22 +84,21 @@
   "slug": "1a154e7be10b847a",
   "created_at": "2026-12-08T13:17:34.382900+05:30",
   "image": {
-    "path": "images/1a154e7be10b847a-7eb7ee450407.jpg",
-    "upload_pending": true,
+    "path": "images/1a154e7be10b847a.jpg",
+    "image_version": 18,
     "alt": "Festivos en España: El puente de diciembre de 2026",
     "source": "ABC",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREjyFozq5VTukqF6nIiNirYCw6kSvRmipeMTw8iB_cCnkH1MdOWOYloGgLWYw",
-    "title": "Google Trends photo",
-    "author": "ABC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
   }
 }

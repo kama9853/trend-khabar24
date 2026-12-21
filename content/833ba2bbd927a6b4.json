@@ -65,22 +65,21 @@
   "slug": "833ba2bbd927a6b4",
   "created_at": "2026-12-17T14:43:31.752162+05:30",
   "image": {
-    "path": "images/833ba2bbd927a6b4-10ee607cec0e.jpg",
-    "upload_pending": true,
+    "path": "images/833ba2bbd927a6b4.jpg",
+    "image_version": 18,
     "alt": "إعادة تسمية مطاري حائل والأحساء بأسماء الأميرين مقرن بن عبدالعزيز وعبدالله بن جلوي",
     "source": "وكالة الأنباء السعودية",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHa7kyEJXAT95gcOrthLLbx0qnVZeLicbwUybXoE6RTMeEXUXJE_uY92IEkqE",
-    "title": "Google Trends photo",
-    "author": "وكالة الأنباء السعودية",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

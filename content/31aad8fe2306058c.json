@@ -69,22 +69,21 @@
   "slug": "31aad8fe2306058c",
   "created_at": "2026-12-19T05:11:11.514314+05:30",
   "image": {
-    "path": "images/31aad8fe2306058c-8f0c95065f0e.jpg",
-    "upload_pending": true,
+    "path": "images/31aad8fe2306058c.jpg",
+    "image_version": 18,
     "alt": "Cristiane deixa o Flamengo e encaminha acerto com o Cruzeiro",
     "source": "ge",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbAM7F9hKxeS6IzqbfOd1WhBTC_1xNa7x9rXsLZZj8Q-WD9JwwuwhjHq6gBLQ",
-    "title": "Google Trends photo",
-    "author": "ge",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

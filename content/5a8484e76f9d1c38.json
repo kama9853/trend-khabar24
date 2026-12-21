@@ -64,22 +64,21 @@
   "slug": "5a8484e76f9d1c38",
   "created_at": "2026-12-17T14:37:45.665674+05:30",
   "image": {
-    "path": "images/5a8484e76f9d1c38-78456db24d2d.jpg",
-    "upload_pending": true,
+    "path": "images/5a8484e76f9d1c38.jpg",
+    "image_version": 18,
     "alt": "पेट्रोल और डीजल की कीमतों में कटौती: जानें ताजा अपडेट",
     "source": "Inshorts",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvXAD2NCDUoaMTMICxboPyoepsnc5YN7poxnPFb1AJQhONpoF8X25u9AFZefw",
-    "title": "Google Trends photo",
-    "author": "Inshorts",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

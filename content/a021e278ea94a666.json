@@ -64,22 +64,21 @@
   "slug": "a021e278ea94a666",
   "created_at": "2026-12-17T08:25:46.107691+05:30",
   "image": {
-    "path": "images/a021e278ea94a666-c0a300aac36d.jpg",
-    "upload_pending": true,
+    "path": "images/a021e278ea94a666.jpg",
+    "image_version": 18,
     "alt": "世田谷ボロ市が開催、寒さの中でも代官餅に長蛇の列",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc59-HR6euOqLEEqwpU-xCDUv0eITu5lUYFRT8Rva6GG_BCO4PE3EzLtdVdMk",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

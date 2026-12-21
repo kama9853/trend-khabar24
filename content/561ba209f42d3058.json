@@ -105,22 +105,21 @@
   "slug": "561ba209f42d3058",
   "created_at": "2026-12-19T20:20:31.564276+05:30",
   "image": {
-    "path": "images/561ba209f42d3058-97a72182b7d8.jpg",
-    "upload_pending": true,
+    "path": "images/561ba209f42d3058.jpg",
+    "image_version": 18,
     "alt": "Chelsea Women Face Brighton in Women's Super League Matchup",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjtimK6gt1IMf3motxhOmZlvu3LT3_un9vKR5p8CuC__L8eTzMUfM4V-8SHj4",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

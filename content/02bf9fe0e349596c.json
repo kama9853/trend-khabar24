@@ -75,22 +75,21 @@
   "slug": "02bf9fe0e349596c",
   "created_at": "2026-12-21T07:30:14.371586+05:30",
   "image": {
-    "path": "images/02bf9fe0e349596c-bc2ad5d57cdb.jpg",
-    "upload_pending": true,
+    "path": "images/02bf9fe0e349596c.jpg",
+    "image_version": 18,
     "alt": "NBA : Milwaukee Bucks contre Golden State Warriors",
     "source": "VAVEL.com",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-SpTenABbePkkXUoxQ-qRTUevhhshN2v-ixNTZfpbBAAiL8F4qfwcFRaCBz0",
-    "title": "Google Trends photo",
-    "author": "VAVEL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

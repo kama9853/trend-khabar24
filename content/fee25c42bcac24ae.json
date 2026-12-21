@@ -75,22 +75,21 @@
   "slug": "fee25c42bcac24ae",
   "created_at": "2026-12-09T08:33:49.112981+05:30",
   "image": {
-    "path": "images/fee25c42bcac24ae-8a7670fbc3d1.jpg",
-    "upload_pending": true,
+    "path": "images/fee25c42bcac24ae.jpg",
+    "image_version": 18,
     "alt": "Bayern München in der Champions League: Niederlage gegen Slavia Prag",
     "source": "Sözcü Gazetesi",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBEQZXvQJltfocXvQexEsBJUO1qo4MrVJfioKjd7kSsjTnE2-VNnuoZin8q14",
-    "title": "Google Trends photo",
-    "author": "Sözcü Gazetesi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 308,
+    "original_height": 164,
+    "output_width": 308,
+    "output_height": 164
   }
 }

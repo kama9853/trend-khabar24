@@ -79,22 +79,21 @@
   "slug": "be231176cba1560e",
   "created_at": "2026-12-21T07:24:11.098098+05:30",
   "image": {
-    "path": "images/be231176cba1560e-c83d1a90d462.jpg",
-    "upload_pending": true,
+    "path": "images/be231176cba1560e.jpg",
+    "image_version": 18,
     "alt": "NFC North Playoff Race Intensifies as Vikings and Lions Battle for Position",
     "source": "NBC 5 Chicago",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy4RCTeiWANmsBfCt1JUdHt9AGWdL5b28mBu8iWcN5j1wv3T45ygqMEZs1Puk",
-    "title": "Google Trends photo",
-    "author": "NBC 5 Chicago",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

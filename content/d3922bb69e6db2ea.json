@@ -64,22 +64,21 @@
   "slug": "d3922bb69e6db2ea",
   "created_at": "2026-12-20T00:28:47.247565+05:30",
   "image": {
-    "path": "images/d3922bb69e6db2ea-e656372d5616.jpg",
-    "upload_pending": true,
+    "path": "images/d3922bb69e6db2ea.jpg",
+    "image_version": 18,
     "alt": "Wrexham Secure Victory Over QPR in EFL Championship Clash",
     "source": "Wrexham AFC",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGqrW1_IpMH_h_0eXt9LnuspW5t6PH_f_n95156vBNbfCYmYKweycxRUnRGlk",
-    "title": "Google Trends photo",
-    "author": "Wrexham AFC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -75,22 +75,21 @@
   "slug": "8920aea67502edbf",
   "created_at": "2026-12-09T08:08:47.349061+05:30",
   "image": {
-    "path": "images/8920aea67502edbf-d4ec02d8bd81.jpg",
-    "upload_pending": true,
+    "path": "images/8920aea67502edbf.jpg",
+    "image_version": 18,
     "alt": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: पर्थ टेस्ट के लिए ऑस्ट्रेलियाई टीम में बदलाव, दो खिलाड़ी करेंगे डेब्यू",
     "source": "India TV Hindi",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU659OUwxFsgtsIXySE_uA2Oz8CWPU-pJyJuLFzO0ZOB54rNcWhZFH0hf0vu8",
-    "title": "Google Trends photo",
-    "author": "India TV Hindi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

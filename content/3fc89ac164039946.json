@@ -90,22 +90,21 @@
   "slug": "3fc89ac164039946",
   "created_at": "2026-12-20T03:27:05.617496+05:30",
   "image": {
-    "path": "images/3fc89ac164039946-5ac87761a2f9.jpg",
-    "upload_pending": true,
+    "path": "images/3fc89ac164039946.jpg",
+    "image_version": 18,
     "alt": "Bigg Boss 20 Finale: काजी तौकीर के समर्थन में फैंस और हस्तियों का उत्साह, भाई के हादसे से मची हलचल",
     "source": "Telegraph India",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMc8ofhVEKl8Rpv2mC1HRbNkEEtg6uZhVcrYSi-GDN4Ui3fO0psgcIQcJkurs",
-    "title": "Google Trends photo",
-    "author": "Telegraph India",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

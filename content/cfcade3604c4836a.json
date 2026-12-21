@@ -69,22 +69,21 @@
   "slug": "cfcade3604c4836a",
   "created_at": "2026-12-16T20:56:03.097691+05:30",
   "image": {
-    "path": "images/cfcade3604c4836a-83b4cb0034fe.jpg",
-    "upload_pending": true,
+    "path": "images/cfcade3604c4836a.jpg",
+    "image_version": 18,
     "alt": "Adelaide 36ers Coach Trevor Gleeson Sacked Amidst Internal Tensions",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWJ11U6AUUzhTR2yiToCzIxly1ZFEj4eIWiU8P_G5dJZB3e8F2K2C1ARuzPWE",
-    "title": "Google Trends photo",
-    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -69,22 +69,21 @@
   "slug": "7747f58ddd0cdd34",
   "created_at": "2026-12-10T11:34:51.374035+05:30",
   "image": {
-    "path": "images/7747f58ddd0cdd34-d9ed33c06aa8.jpg",
-    "upload_pending": true,
+    "path": "images/7747f58ddd0cdd34.jpg",
+    "image_version": 18,
     "alt": "Corey Rocchiccioli makes Test cricket debut for Australia against New Zealand",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsgky_mz1VJ6jiv_UuwZtAxdZsD_qfBxMeTu--zjCy2bKAoOwgu4bSiaOOF2c",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

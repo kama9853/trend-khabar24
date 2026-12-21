@@ -70,22 +70,21 @@
   "slug": "32b99d7714a59452",
   "created_at": "2026-12-18T01:47:50.752089+05:30",
   "image": {
-    "path": "images/32b99d7714a59452-5c199589289e.jpg",
-    "upload_pending": true,
+    "path": "images/32b99d7714a59452.jpg",
+    "image_version": 18,
     "alt": "MCU『アベンジャーズ／シークレット・ウォーズ』撮影開始時期と今後の展望",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR9uld3AkBQGv77fJeDqXZVnnhyXnls5XQfCtep74ru6tAR7TARYw4GJcEHSA",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 315,
+    "original_height": 160,
+    "output_width": 315,
+    "output_height": 160
   }
 }

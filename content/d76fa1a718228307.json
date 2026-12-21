@@ -69,22 +69,21 @@
   "slug": "d76fa1a718228307",
   "created_at": "2026-12-17T21:17:03.135283+05:30",
   "image": {
-    "path": "images/d76fa1a718228307-a18d559a69f0.jpg",
-    "upload_pending": true,
+    "path": "images/d76fa1a718228307.jpg",
+    "image_version": 18,
     "alt": "LSU Tigers 2027 Football Schedule Officially Released",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYwZuZaOX57-ZDGjW0wEQ7iskFJRurikrtabemtmoaUoR-fhpupHvLHsKCTb4",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

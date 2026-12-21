@@ -59,22 +59,21 @@
   "slug": "3b3e338a095e2edb",
   "created_at": "2026-12-16T09:52:03.410451+05:30",
   "image": {
-    "path": "images/3b3e338a095e2edb-ff04199750e9.jpg",
-    "upload_pending": true,
+    "path": "images/3b3e338a095e2edb.jpg",
+    "image_version": 18,
     "alt": "Exército Brasileiro convoca reservistas para apresentação obrigatória",
     "source": "Midiamax",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7z5PQBfLjONYzyZHv5IPGP94ccr4bKPuww43HVh5rGhnOig5dJ_iiIZksUvk",
-    "title": "Google Trends photo",
-    "author": "Midiamax",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -74,22 +74,21 @@
   "slug": "3165f56216f5dd5b",
   "created_at": "2026-12-21T01:26:07.017852+05:30",
   "image": {
-    "path": "images/3165f56216f5dd5b-1bd1b73b5ed2.jpg",
-    "upload_pending": true,
+    "path": "images/3165f56216f5dd5b.jpg",
+    "image_version": 18,
     "alt": "Real Madrid Confirms Starting Lineup for La Liga Clash Against Deportivo",
     "source": "Sports Illustrated",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsga6WLD88wRfs3HZDP4laI3Zcc0upzZnG1ZUKD0TML7hQqs_40Gi_d5t9Y0",
-    "title": "Google Trends photo",
-    "author": "Sports Illustrated",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

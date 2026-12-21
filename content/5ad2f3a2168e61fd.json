@@ -85,22 +85,21 @@
   "slug": "5ad2f3a2168e61fd",
   "created_at": "2026-12-16T09:50:07.562583+05:30",
   "image": {
-    "path": "images/5ad2f3a2168e61fd-76ef329390b8.jpg",
-    "upload_pending": true,
+    "path": "images/5ad2f3a2168e61fd.jpg",
+    "image_version": 18,
     "alt": "Victor Wembanyama brilha em sequência de vitórias dos Spurs na NBA",
     "source": "Reuters Connect",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqcv35Y2fukVK9RjbsvQ_PIdu-Ruid5RwotBaAUHEtzzxWC_I7V0JK4yYuYeQ",
-    "title": "Google Trends photo",
-    "author": "Reuters Connect",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

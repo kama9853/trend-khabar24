@@ -89,22 +89,21 @@
   "slug": "6a959c4750656d80",
   "created_at": "2026-12-15T14:49:16.810295+05:30",
   "image": {
-    "path": "images/6a959c4750656d80-cc198b2ddb71.jpg",
-    "upload_pending": true,
+    "path": "images/6a959c4750656d80.jpg",
+    "image_version": 18,
     "alt": "महिला U19 एशिया कप: भारत ने पाकिस्तान को 99 रनों से हराकर सेमीफाइनल में बनाई जगह",
     "source": "Cricket World",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsTnONcLZQMp6v-KbPuizbz67_Rq2Sjm61PRapQFO-FUTYpvAWaOBlOB4OxZM",
-    "title": "Google Trends photo",
-    "author": "Cricket World",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

@@ -69,22 +69,21 @@
   "slug": "234890169e3cc9de",
   "created_at": "2026-12-13T01:18:36.270196+05:30",
   "image": {
-    "path": "images/234890169e3cc9de-43bdf6c115de.jpg",
-    "upload_pending": true,
+    "path": "images/234890169e3cc9de.jpg",
+    "image_version": 18,
     "alt": "Como y Bolonia se enfrentan en la jornada 15 de la Serie A",
     "source": "La Vanguardia",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_qBjs_BTsbXAqvSSkqacLXmv1EsRUfNiQ0q3r4VQwN-nmk_ro_1kjwEGf7s0",
-    "title": "Google Trends photo",
-    "author": "La Vanguardia",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

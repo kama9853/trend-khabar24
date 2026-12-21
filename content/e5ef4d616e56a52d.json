@@ -74,22 +74,21 @@
   "slug": "e5ef4d616e56a52d",
   "created_at": "2026-12-20T00:28:56.135840+05:30",
   "image": {
-    "path": "images/e5ef4d616e56a52d-55efb6926ba4.jpg",
-    "upload_pending": true,
+    "path": "images/e5ef4d616e56a52d.jpg",
+    "image_version": 18,
     "alt": "Librairies Gibert : un sursis de six mois pour trouver un repreneur",
     "source": "Franceinfo",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSAU612iZ4oYIenffWeMY1qUF1MpjTIOyupzZ8V-JBwL3jzfXL-0VMLdTuCUo",
-    "title": "Google Trends photo",
-    "author": "Franceinfo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

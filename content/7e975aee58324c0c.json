@@ -84,5 +84,23 @@
   "slug": "7e975aee58324c0c",
   "created_at": "2026-12-18T14:37:35.082900+05:30",
   "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image_retry_version": 23,
+  "image": {
+    "path": "images/7e975aee58324c0c.jpg",
+    "image_version": 18,
+    "alt": "「チャンピオンRED」で『名探偵マーニー』2年生編が連載開始へ",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 188,
+    "original_height": 269,
+    "output_width": 188,
+    "output_height": 269
+  }
 }

@@ -80,22 +80,21 @@
   "slug": "2749f9b17b3026ab",
   "created_at": "2026-12-21T01:28:50.196291+05:30",
   "image": {
-    "path": "images/2749f9b17b3026ab-aba0aa5050b2.jpg",
-    "upload_pending": true,
+    "path": "images/2749f9b17b3026ab.jpg",
+    "image_version": 18,
     "alt": "New York Giants Elevate Kicker Ben Sauls for Week 15 Matchup",
     "source": "CBS Sports",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo",
-    "title": "Google Trends photo",
-    "author": "CBS Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

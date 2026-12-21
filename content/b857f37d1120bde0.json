@@ -74,22 +74,21 @@
   "slug": "b857f37d1120bde0",
   "created_at": "2026-12-17T08:27:42.915207+05:30",
   "image": {
-    "path": "images/b857f37d1120bde0-9da302462a57.jpg",
-    "upload_pending": true,
+    "path": "images/b857f37d1120bde0.jpg",
+    "image_version": 18,
     "alt": "G20サミット閉幕、トランプ流の「大国重視」と多国間協調の軽視が鮮明に",
     "source": "読売新聞",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR6Ib7xx_ny8H_lk75GCU5dVLdPTh2WzCmHX9IUNHhazf93sE4Mj9XZPyp65g",
-    "title": "Google Trends photo",
-    "author": "読売新聞",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

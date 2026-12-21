@@ -65,22 +65,21 @@
   "slug": "9d9eb6e925bef66b",
   "created_at": "2026-12-20T21:51:33.762768+05:30",
   "image": {
-    "path": "images/9d9eb6e925bef66b-3d0eb0e2d5ad.jpg",
-    "upload_pending": true,
+    "path": "images/9d9eb6e925bef66b.jpg",
+    "image_version": 18,
     "alt": "भारतीय वायुसेना की HAL Tejas Mk2 के लिए बड़ी मांग, 160 से अधिक जेट्स की आवश्यकता",
     "source": "ThePrint",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmU-HYkDmfUI85JaVHtm5I_OTXfQDL-33H5S8R2oeH3WePhZhO2IVsX4v6mp8",
-    "title": "Google Trends photo",
-    "author": "ThePrint",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

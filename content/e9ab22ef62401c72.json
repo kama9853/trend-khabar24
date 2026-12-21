@@ -74,22 +74,21 @@
   "slug": "e9ab22ef62401c72",
   "created_at": "2026-12-19T08:21:44.697864+05:30",
   "image": {
-    "path": "images/e9ab22ef62401c72-08086d7ae616.jpg",
-    "upload_pending": true,
+    "path": "images/e9ab22ef62401c72.jpg",
+    "image_version": 18,
     "alt": "ফ্রসিনোনে বনাম লাজিও ম্যাচ: আলভিনি ও গাত্তুসোর প্রতিক্রিয়া",
     "source": "Fantamagazine",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvv_hApE8G5hgw1KtfPIi2iJFoRJrFE5bhJiv-dLW29cIZNpgTr1s5JRj41m4",
-    "title": "Google Trends photo",
-    "author": "Fantamagazine",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 266,
+    "original_height": 190,
+    "output_width": 266,
+    "output_height": 190
   }
 }

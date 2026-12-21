@@ -80,22 +80,21 @@
   "slug": "bf751dd48ff07039",
   "created_at": "2026-12-19T14:07:24.750358+05:30",
   "image": {
-    "path": "images/bf751dd48ff07039-8317d82e65b2.jpg",
-    "upload_pending": true,
+    "path": "images/bf751dd48ff07039.jpg",
+    "image_version": 18,
     "alt": "Dune 3 : l'avant-première annulée en Chine à cause d'une polémique sur un costume",
     "source": "Franceinfo",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFIS0fAsGF2nymiACT5VooB2svBKnUz9NHFweYD14zOwgB0gwC5uq1apl8lG4",
-    "title": "Google Trends photo",
-    "author": "Franceinfo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

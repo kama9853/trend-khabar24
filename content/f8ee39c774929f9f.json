@@ -65,22 +65,21 @@
   "slug": "f8ee39c774929f9f",
   "created_at": "2026-12-08T01:28:41.355925+05:30",
   "image": {
-    "path": "images/f8ee39c774929f9f-1f219cf3aa14.jpg",
-    "upload_pending": true,
+    "path": "images/f8ee39c774929f9f.jpg",
+    "image_version": 18,
     "alt": "केरल लॉटरी Samrudhi SM-84 रिजल्ट: विजेताओं की सूची और पुरस्कार की जानकारी",
     "source": "Onmanorama",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYn7AsNE9d7KJC7GnzDB0NGjmAbfai6cWtcj3cngty_7UHpD2fNgem15eUdRA",
-    "title": "Google Trends photo",
-    "author": "Onmanorama",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
   }
 }

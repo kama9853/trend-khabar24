@@ -69,22 +69,21 @@
   "slug": "14a002a829810367",
   "created_at": "2026-12-15T14:38:36.279699+05:30",
   "image": {
-    "path": "images/14a002a829810367-d4606fef5b5b.jpg",
-    "upload_pending": true,
+    "path": "images/14a002a829810367.jpg",
+    "image_version": 18,
     "alt": "Former Quebec Education Minister Jean-François Roberge Returns to Teaching",
     "source": "Journal de Québec",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWLnwPL_1eYqhxMTb8BypjS-0VaH9AXlEZGo0Omab4HvwfFDn4UPgd_UHNsOI",
-    "title": "Google Trends photo",
-    "author": "Journal de Québec",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 265,
+    "original_height": 190,
+    "output_width": 265,
+    "output_height": 190
   }
 }

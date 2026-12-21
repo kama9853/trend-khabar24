@@ -79,22 +79,21 @@
   "slug": "a3b6e341190ecf55",
   "created_at": "2026-12-17T08:32:23.952168+05:30",
   "image": {
-    "path": "images/a3b6e341190ecf55-82991317a085.jpg",
-    "upload_pending": true,
+    "path": "images/a3b6e341190ecf55.jpg",
+    "image_version": 18,
     "alt": "San Antonio Spurs vs Toronto Raptors Match Player Stats and Game Overview",
     "source": "NBA.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJl8ZhE15Iuzga42dsZO114m4s4Zfq1HCgteivlCoUdO7C060vDf1XG8hCh80",
-    "title": "Google Trends photo",
-    "author": "NBA.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

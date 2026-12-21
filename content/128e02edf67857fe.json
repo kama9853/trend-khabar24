@@ -74,22 +74,21 @@
   "slug": "128e02edf67857fe",
   "created_at": "2026-12-18T01:47:23.605669+05:30",
   "image": {
-    "path": "images/128e02edf67857fe-c4fa91d61003.jpg",
-    "upload_pending": true,
+    "path": "images/128e02edf67857fe.jpg",
+    "image_version": 18,
     "alt": "Coupe du Roi : Le Real Madrid affronte le Real Ávila en 16es de finale",
     "source": "L'Équipe",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuO2gsomxTzAR8YOslI-C88H50qQULljeI6wNZ-RoNbyUVB_xvPZEKnYiAk68",
-    "title": "Google Trends photo",
-    "author": "L'Équipe",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

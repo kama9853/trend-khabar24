@@ -114,22 +114,21 @@
   "slug": "6d8d1f018d12ff85",
   "created_at": "2026-12-18T01:54:21.741347+05:30",
   "image": {
-    "path": "images/6d8d1f018d12ff85-5b5228fae56e.jpg",
-    "upload_pending": true,
+    "path": "images/6d8d1f018d12ff85.jpg",
+    "image_version": 18,
     "alt": "Fleetwood Town vs Everton: Cuartos de final de la Carabao Cup",
     "source": "The Guardian",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiML5D-o_Ahnvx2YuwYVUPDF7ySfaZmPfr3ShyhpMo9xXsBW2joeLgBExTWYI",
-    "title": "Google Trends photo",
-    "author": "The Guardian",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
   }
 }

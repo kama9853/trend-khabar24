@@ -84,22 +84,21 @@
   "slug": "86ac5060d47e1a4e",
   "created_at": "2026-12-11T03:16:39.208664+05:30",
   "image": {
-    "path": "images/86ac5060d47e1a4e-fc3936d880aa.jpg",
-    "upload_pending": true,
+    "path": "images/86ac5060d47e1a4e.jpg",
+    "image_version": 18,
     "alt": "AFC Bournemouth vs Viktoria Plzen: Europa League Match Report",
     "source": "The Argus",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxuAfP8OxvSZ1TUHWcMatXkks9zrS6em33UfbWLE8bz558G7IbsYdHX4TxzKY",
-    "title": "Google Trends photo",
-    "author": "The Argus",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 284,
+    "original_height": 177,
+    "output_width": 284,
+    "output_height": 177
   }
 }

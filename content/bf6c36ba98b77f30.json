@@ -99,22 +99,21 @@
   "slug": "bf6c36ba98b77f30",
   "created_at": "2026-12-19T20:23:40.405934+05:30",
   "image": {
-    "path": "images/bf6c36ba98b77f30-4dc03b314902.jpg",
-    "upload_pending": true,
+    "path": "images/bf6c36ba98b77f30.jpg",
+    "image_version": 18,
     "alt": "Bundesliga : Le FSV Mayence 05 affronte le 1. FC Cologne",
     "source": "Sports Mole",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXgrJc9DK5tHdhyubazFljvolshdS0VISPgaEaQvbPjayhHFTUNFfgnG5cFBM",
-    "title": "Google Trends photo",
-    "author": "Sports Mole",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

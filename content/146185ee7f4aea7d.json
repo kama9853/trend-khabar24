@@ -64,22 +64,21 @@
   "slug": "146185ee7f4aea7d",
   "created_at": "2026-12-21T01:36:37.278653+05:30",
   "image": {
-    "path": "images/146185ee7f4aea7d-a0e8b11dcb45.jpg",
-    "upload_pending": true,
+    "path": "images/146185ee7f4aea7d.jpg",
+    "image_version": 18,
     "alt": "Miami Dolphins RB Jaylen Wright Returns to Game After Shoulder Injury",
     "source": "NBC Sports",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrPY8RqV7cg_VEDZ7D3YgrauYreh1rM54oWj_P1gG_7B_HIWrU2udkaL3Yoyc",
-    "title": "Google Trends photo",
-    "author": "NBC Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

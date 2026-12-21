@@ -79,22 +79,21 @@
   "slug": "bb4553ce17df2af4",
   "created_at": "2026-12-18T14:34:48.225012+05:30",
   "image": {
-    "path": "images/bb4553ce17df2af4-092adc8e680f.jpg",
-    "upload_pending": true,
+    "path": "images/bb4553ce17df2af4.jpg",
+    "image_version": 18,
     "alt": "Loki's Role in Avengers: Doomsday Sparks Fan Discussion",
     "source": "Collider",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSft07j_625nnib4_OyQ61qwuclkDyd8zOtFWWYalw9K3PrJfGx8fKlkwTKjiQ",
-    "title": "Google Trends photo",
-    "author": "Collider",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

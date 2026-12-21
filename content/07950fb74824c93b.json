@@ -94,22 +94,21 @@
   "slug": "07950fb74824c93b",
   "created_at": "2026-12-14T17:16:30.358890+05:30",
   "image": {
-    "path": "images/07950fb74824c93b-c5a18fdbc03a.jpg",
-    "upload_pending": true,
+    "path": "images/07950fb74824c93b.jpg",
+    "image_version": 18,
     "alt": "2026年「今年の漢字」は「嵐」に決定",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQCzbe5J7pdMZsOs3PzLKIoDKn8_5T8ziy1apc0e883FiMieDDzHtoG6tZ4fY",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

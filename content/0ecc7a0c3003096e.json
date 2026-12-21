@@ -74,22 +74,21 @@
   "slug": "0ecc7a0c3003096e",
   "created_at": "2026-12-18T01:52:01.497904+05:30",
   "image": {
-    "path": "images/0ecc7a0c3003096e-77cd85efab21.jpg",
-    "upload_pending": true,
+    "path": "images/0ecc7a0c3003096e.jpg",
+    "image_version": 18,
     "alt": "Steam Users Offered New Free Games as Winter Sale Begins",
     "source": "ScreenRant",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7CrCuoR5ChWRCMemkr4UQnWuLWv61vqsEX9rK99OP97Z7Afrt5hslCZ5Mjak",
-    "title": "Google Trends photo",
-    "author": "ScreenRant",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

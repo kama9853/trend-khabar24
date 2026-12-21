@@ -69,22 +69,21 @@
   "slug": "5a4c45caa754f3d5",
   "created_at": "2026-12-20T00:31:07.156867+05:30",
   "image": {
-    "path": "images/5a4c45caa754f3d5-eb8f71b5a47c.jpg",
-    "upload_pending": true,
+    "path": "images/5a4c45caa754f3d5.jpg",
+    "image_version": 18,
     "alt": "アーリング・ブラウト・ハーランドの近況と周囲の評価",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8jOwKYnVPL9VvfYeWzemEpAKn5Sl1LkNAUHTjuooegwGIRcE4skEXd7vfAog",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 264,
+    "original_height": 191,
+    "output_width": 264,
+    "output_height": 191
   }
 }

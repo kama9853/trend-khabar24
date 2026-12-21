@@ -114,22 +114,21 @@
   "slug": "5e66f2859915c76a",
   "created_at": "2026-12-14T17:15:59.890674+05:30",
   "image": {
-    "path": "images/5e66f2859915c76a-5f659eab7160.jpg",
-    "upload_pending": true,
+    "path": "images/5e66f2859915c76a.jpg",
+    "image_version": 18,
     "alt": "Silvia Intxaurrondo responde al segundo expediente de la Junta Electoral Central",
     "source": "elDiario.es",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQniAA6YUQLVoZXS49G0IGq635UTax0NHQLdPlKJHd4ZbSWjobjejSO_0JjeUA",
-    "title": "Google Trends photo",
-    "author": "elDiario.es",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

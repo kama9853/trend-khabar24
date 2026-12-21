@@ -75,22 +75,21 @@
   "slug": "3c9295a82ae53c4a",
   "created_at": "2026-12-20T06:03:51.449076+05:30",
   "image": {
-    "path": "images/3c9295a82ae53c4a-963127265d9e.jpg",
-    "upload_pending": true,
+    "path": "images/3c9295a82ae53c4a.jpg",
+    "image_version": 18,
     "alt": "ウィンターカップ2026が12月23日に開幕、各校が全国の舞台へ",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXqfIbF7hVS1d5CepUTwbS47qa0eje_CKJGoqCCJPAMtP3wPTWha8mKQ5GqkM",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

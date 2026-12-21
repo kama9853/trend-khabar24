@@ -74,22 +74,21 @@
   "slug": "7ba6624b37ffa0bc",
   "created_at": "2026-12-16T20:53:06.666550+05:30",
   "image": {
-    "path": "images/7ba6624b37ffa0bc-843ba1ce810c.jpg",
-    "upload_pending": true,
+    "path": "images/7ba6624b37ffa0bc.jpg",
+    "image_version": 18,
     "alt": "ইন্টারকন্টিনেন্টাল কাপের ফাইনালে পিএসজি বনাম মামেলোদি সানডাউনস",
     "source": "bdnews24.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDRinXkr7D5Kx3L3wxpV3RjZQFjUuZ6UMjL1xIM337f8EDzsJugpMyjq0YIEY",
-    "title": "Google Trends photo",
-    "author": "bdnews24.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

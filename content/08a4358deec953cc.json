@@ -63,22 +63,21 @@
   "slug": "08a4358deec953cc",
   "created_at": "2026-12-18T08:24:30.303964+05:30",
   "image": {
-    "path": "images/08a4358deec953cc-209343d60838.jpg",
-    "upload_pending": true,
+    "path": "images/08a4358deec953cc.jpg",
+    "image_version": 18,
     "alt": "Décès de l'entraîneur de kick-boxing Judex Jeannot",
     "source": "Gamer Social Club",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFBwdzINIgYY-mrV3VN-kItJIvhQFNacYJ7LHDOx27cig1sJ0ZaOOXZmKqh2U",
-    "title": "Google Trends photo",
-    "author": "Gamer Social Club",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

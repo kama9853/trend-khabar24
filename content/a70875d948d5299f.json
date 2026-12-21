@@ -89,22 +89,21 @@
   "slug": "a70875d948d5299f",
   "created_at": "2026-12-17T08:36:14.494696+05:30",
   "image": {
-    "path": "images/a70875d948d5299f-34c3d0cf42ed.jpg",
-    "upload_pending": true,
+    "path": "images/a70875d948d5299f.jpg",
+    "image_version": 18,
     "alt": "Texas State Basketball Hosts San Francisco in Home Matchup",
     "source": "Sportsgambler",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnTK4eFdPE1SvYEbvFwOHkLfEeQvcYAIDIiLh2O-A13r6dm0UAfdFBTQX-81M",
-    "title": "Google Trends photo",
-    "author": "Sportsgambler",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 337,
+    "original_height": 150,
+    "output_width": 337,
+    "output_height": 150
   }
 }

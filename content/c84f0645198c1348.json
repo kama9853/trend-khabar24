@@ -69,22 +69,21 @@
   "slug": "c84f0645198c1348",
   "created_at": "2026-12-08T01:41:46.447118+05:30",
   "image": {
-    "path": "images/c84f0645198c1348-03c6fcc82943.jpg",
-    "upload_pending": true,
+    "path": "images/c84f0645198c1348.jpg",
+    "image_version": 18,
     "alt": "バングラデシュ対南アフリカ：ODI第3戦でモハマド・ナイムが初世紀を記録",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqEWKfU_U5jNuh1mNSfi61nhA5Ssyg7sXx8TKkE4dz5TNvfda5fUne2QNrBDw",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

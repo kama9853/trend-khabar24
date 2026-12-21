@@ -74,22 +74,21 @@
   "slug": "cfe2fb3337a8e7fe",
   "created_at": "2026-12-10T11:35:22.813552+05:30",
   "image": {
-    "path": "images/cfe2fb3337a8e7fe-ce4c6ba9229f.jpg",
-    "upload_pending": true,
+    "path": "images/cfe2fb3337a8e7fe.jpg",
+    "image_version": 18,
     "alt": "Recent Developments in Australian Gold Mining and Exploration",
     "source": "Mining.com.au",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZKzxvFOLVo29eVEo-h3k_ymMYUxCkq8WftQfIq3M8C34pgDzrMzgs7CBEVGA",
-    "title": "Google Trends photo",
-    "author": "Mining.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

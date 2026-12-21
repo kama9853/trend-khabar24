@@ -75,22 +75,21 @@
   "slug": "90f0b9bbaff9dd31",
   "created_at": "2026-12-21T01:25:06.460656+05:30",
   "image": {
-    "path": "images/90f0b9bbaff9dd31-f62569fec8a6.jpg",
-    "upload_pending": true,
+    "path": "images/90f0b9bbaff9dd31.jpg",
+    "image_version": 18,
     "alt": "ريال مدريد يواجه ديبورتيفو لاكورونيا في الدوري الإسباني بتشكيلة يقودها مبابي",
     "source": "MARCA",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd4hjUWxbQXp0k2a42kP_n5NQFy8705ycdRvcvW-Z2EqFfcAIolcBMnpfB73o",
-    "title": "Google Trends photo",
-    "author": "MARCA",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 298,
+    "original_height": 169,
+    "output_width": 298,
+    "output_height": 169
   }
 }

@@ -84,22 +84,21 @@
   "slug": "02aec7e8ef3b63a5",
   "created_at": "2026-12-20T21:54:07.391431+05:30",
   "image": {
-    "path": "images/02aec7e8ef3b63a5-e300ca220efd.jpg",
-    "upload_pending": true,
+    "path": "images/02aec7e8ef3b63a5.jpg",
+    "image_version": 18,
     "alt": "কার্লোস তেভেজের ঐতিহাসিক বিদায়ী ম্যাচ: মাঠে থাকছেন মেসি ও বিশ্বসেরা তারকারা",
     "source": "Sports Illustrated",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXDRrH0znmTqZgTTDABh7f1y_XKZGf4RYFgLxmgIpg7DlBxTXLjKSbuM3EEU0",
-    "title": "Google Trends photo",
-    "author": "Sports Illustrated",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

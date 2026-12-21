@@ -64,22 +64,21 @@
   "slug": "3bc402a0176eb85c",
   "created_at": "2026-12-14T05:21:40.506572+05:30",
   "image": {
-    "path": "images/3bc402a0176eb85c-d90146ab6db3.jpg",
-    "upload_pending": true,
+    "path": "images/3bc402a0176eb85c.jpg",
+    "image_version": 18,
     "alt": "Recep İvedik 8: Aktueller Stand zur Veröffentlichung",
     "source": "Çanakkale Kalem Gazetesi",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkALTzXtqEzFZpgxQ2QjsZ5sqZxbBn5Ndz9Mkj6530ohJTyDWkBTsUFJVagEM",
-    "title": "Google Trends photo",
-    "author": "Çanakkale Kalem Gazetesi",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -79,22 +79,21 @@
   "slug": "f0dd8b6a6c51c70f",
   "created_at": "2026-12-13T13:52:24.154620+05:30",
   "image": {
-    "path": "images/f0dd8b6a6c51c70f-ade9ed58b871.jpg",
-    "upload_pending": true,
+    "path": "images/f0dd8b6a6c51c70f.jpg",
+    "image_version": 18,
     "alt": "Arman Tsarukyan Feared UFC Release Following UFC 311 Withdrawal",
     "source": "MMA Fighting",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGJiGciZ1gvj9pPwLUNyJitG6flD97YjLMIcNoHPh7jYHKcLQn7MJ7pxJjRKY",
-    "title": "Google Trends photo",
-    "author": "MMA Fighting",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

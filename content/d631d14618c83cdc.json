@@ -75,22 +75,21 @@
   "slug": "d631d14618c83cdc",
   "created_at": "2026-12-13T01:08:13.165181+05:30",
   "image": {
-    "path": "images/d631d14618c83cdc-c4728064fd5e.jpg",
-    "upload_pending": true,
+    "path": "images/d631d14618c83cdc.jpg",
+    "image_version": 18,
     "alt": "Montreal Canadiens Captain Nick Suzuki Maintains Scoring Momentum",
     "source": "NHL.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnezQBwiAJ31_vENugcr8KJLAhc48iOg5SKsT596BjfVg6TrCjdiKjZrH6lAo",
-    "title": "Google Trends photo",
-    "author": "NHL.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -64,22 +64,21 @@
   "slug": "8a93e86ceb0df746",
   "created_at": "2026-12-20T00:32:10.157537+05:30",
   "image": {
-    "path": "images/8a93e86ceb0df746-c259ab2751be.jpg",
-    "upload_pending": true,
+    "path": "images/8a93e86ceb0df746.jpg",
+    "image_version": 18,
     "alt": "Alberto Chicote aclara su retribución por las Campanadas junto a Cristina Pedroche",
     "source": "Diario AS",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjfhecFEnLVenEB8w-pb2-mMuM5MmdT9NbVBlzF7HGSyYAkws5S4JPFzymjhs",
-    "title": "Google Trends photo",
-    "author": "Diario AS",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

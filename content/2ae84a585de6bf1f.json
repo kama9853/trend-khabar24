@@ -80,22 +80,21 @@
   "slug": "2ae84a585de6bf1f",
   "created_at": "2026-12-20T03:24:08.275514+05:30",
   "image": {
-    "path": "images/2ae84a585de6bf1f-5797e33617fc.jpg",
-    "upload_pending": true,
+    "path": "images/2ae84a585de6bf1f.jpg",
+    "image_version": 18,
     "alt": "Steve McClaren appointed interim manager of Rotherham United",
     "source": "The Guardian",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWyTF3ZLfhmJpRrrigtVTQJJUSTg015O4n3HSV4-Q6G-7z1MB0NAn9ddLR6fw",
-    "title": "Google Trends photo",
-    "author": "The Guardian",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
   }
 }

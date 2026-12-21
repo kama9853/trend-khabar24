@@ -84,22 +84,21 @@
   "slug": "70dc44e425236003",
   "created_at": "2026-12-13T13:54:15.204851+05:30",
   "image": {
-    "path": "images/70dc44e425236003-45dcea3a20d9.jpg",
-    "upload_pending": true,
+    "path": "images/70dc44e425236003.jpg",
+    "image_version": 18,
     "alt": "Netflix Renews Spy Thriller Black Doves Starring Keira Knightley for Season 3",
     "source": "Netflix",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHCmu1ETO6vB6zvql_aKYvdQLFOV9BDAFQndsvNlnH55Jc2amT9AUvLc4-ehE",
-    "title": "Google Trends photo",
-    "author": "Netflix",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

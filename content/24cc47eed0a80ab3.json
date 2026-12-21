@@ -80,22 +80,21 @@
   "slug": "24cc47eed0a80ab3",
   "created_at": "2026-12-18T21:01:39.753502+05:30",
   "image": {
-    "path": "images/24cc47eed0a80ab3-a1670306d8df.jpg",
-    "upload_pending": true,
+    "path": "images/24cc47eed0a80ab3.jpg",
+    "image_version": 18,
     "alt": "Debatte um Beamtenbesoldung: Gewerkschaften fordern Anpassungen",
     "source": "Finanzverwaltung NRW",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1unrv4AlF65ume1X4lt2hb0mhDZliEFt2a0lLld904vN1yWPK5WtQTN2oeRY",
-    "title": "Google Trends photo",
-    "author": "Finanzverwaltung NRW",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

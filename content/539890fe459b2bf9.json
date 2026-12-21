@@ -74,22 +74,21 @@
   "slug": "539890fe459b2bf9",
   "created_at": "2026-12-09T08:16:12.187163+05:30",
   "image": {
-    "path": "images/539890fe459b2bf9-be89a1942b90.jpg",
-    "upload_pending": true,
+    "path": "images/539890fe459b2bf9.jpg",
+    "image_version": 18,
     "alt": "Alianza Lima vence a Universitario en la primera final de la Liga 1 2026",
     "source": "Diario AS",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfJBBYIFubWU0gyRi-q-6BzJFuSFKVLfez3yowan7YBfWTJEWT9Km6xCH4v5k",
-    "title": "Google Trends photo",
-    "author": "Diario AS",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

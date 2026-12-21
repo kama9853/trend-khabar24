@@ -69,22 +69,21 @@
   "slug": "234ddc94e2c1733b",
   "created_at": "2026-12-17T08:29:29.151911+05:30",
   "image": {
-    "path": "images/234ddc94e2c1733b-f7917ac0a05a.jpg",
-    "upload_pending": true,
+    "path": "images/234ddc94e2c1733b.jpg",
+    "image_version": 18,
     "alt": "Samsung amplia investimentos em chips no Texas para US$ 133 bilhões",
     "source": "CNBC",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDr89bzvp3j5zE-jw273E3eB2l6ogUXzm00mM0F0RsSh0oAa2VRBUsYhLDNUs",
-    "title": "Google Trends photo",
-    "author": "CNBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

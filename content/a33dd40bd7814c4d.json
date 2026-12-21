@@ -64,22 +64,21 @@
   "slug": "a33dd40bd7814c4d",
   "created_at": "2026-12-17T08:33:41.869010+05:30",
   "image": {
-    "path": "images/a33dd40bd7814c4d-901ae89d880c.jpg",
-    "upload_pending": true,
+    "path": "images/a33dd40bd7814c4d.jpg",
+    "image_version": 18,
     "alt": "ভারত ও আমেরিকার মধ্যে ৫০০ বিলিয়ন ডলারের বাণিজ্য চুক্তি",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0pgu1ShUWKlqXxypEm1EXEMQc-7zTJ7noOP3ZfnWhULp9T6IIfV11h4A6Ck0",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -64,22 +64,21 @@
   "slug": "4d1c8beb6967f611",
   "created_at": "2026-12-12T11:01:11.553792+05:30",
   "image": {
-    "path": "images/4d1c8beb6967f611-7085303dd631.jpg",
-    "upload_pending": true,
+    "path": "images/4d1c8beb6967f611.jpg",
+    "image_version": 18,
     "alt": "女優・川上麻衣子が還暦婚を発表　イベントプロデューサーと12日に婚姻届を提出",
     "source": "zakⅡ",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_caHuSQ4tTmK83iLSfYr1Z-3_I4XJg6WbGNbGzZfIfVg95LqLXAy1Qa4ndRM",
-    "title": "Google Trends photo",
-    "author": "zakⅡ",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

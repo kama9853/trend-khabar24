@@ -99,22 +99,21 @@
   "slug": "610e01b8fe5edc93",
   "created_at": "2026-12-20T21:30:18.063178+05:30",
   "image": {
-    "path": "images/610e01b8fe5edc93-4bae8f8ec3ca.jpg",
-    "upload_pending": true,
+    "path": "images/610e01b8fe5edc93.jpg",
+    "image_version": 18,
     "alt": "Chelsea Monitoring Everton Midfielder Harrison Armstrong Ahead of January Transfer Window",
     "source": "The Pride of London",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNxUfca4GDq3tJQyK-Zrje1Go-vwD0SVUQq-3o_bgPFy5uhl7MSId5_1TVsJY",
-    "title": "Google Trends photo",
-    "author": "The Pride of London",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

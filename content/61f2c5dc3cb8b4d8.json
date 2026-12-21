@@ -99,22 +99,21 @@
   "slug": "61f2c5dc3cb8b4d8",
   "created_at": "2026-12-08T01:54:38.785448+05:30",
   "image": {
-    "path": "images/61f2c5dc3cb8b4d8-0f71e426d4e4.jpg",
-    "upload_pending": true,
+    "path": "images/61f2c5dc3cb8b4d8.jpg",
+    "image_version": 18,
     "alt": "Governo federal planeja cobrar IOF sobre investimentos em LCI e LCA",
     "source": "Folha de S.Paulo",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbnj49CVpANM0fhsha2TP3QsOvKUMI51uykLDZT4Qn3qT4gRfWfIHgaFf6DCE",
-    "title": "Google Trends photo",
-    "author": "Folha de S.Paulo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

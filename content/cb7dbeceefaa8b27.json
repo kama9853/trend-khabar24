@@ -69,22 +69,21 @@
   "slug": "cb7dbeceefaa8b27",
   "created_at": "2026-12-18T01:51:06.970014+05:30",
   "image": {
-    "path": "images/cb7dbeceefaa8b27-1f4299e2e283.jpg",
-    "upload_pending": true,
+    "path": "images/cb7dbeceefaa8b27.jpg",
+    "image_version": 18,
     "alt": "Real Ávila x Real Madrid: escalações e como assistir ao jogo da Copa",
     "source": "news.bet365.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1IT43JEVZ915nD5Qvgj__baEVIZ8OLqDf4rVbAEDWskcubIklnYCOLG1jnsU",
-    "title": "Google Trends photo",
-    "author": "news.bet365.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 328,
+    "original_height": 154,
+    "output_width": 328,
+    "output_height": 154
   }
 }

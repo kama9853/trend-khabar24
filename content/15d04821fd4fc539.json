@@ -74,22 +74,21 @@
   "slug": "15d04821fd4fc539",
   "created_at": "2026-12-18T01:41:37.105479+05:30",
   "image": {
-    "path": "images/15d04821fd4fc539-0aea81282942.jpg",
-    "upload_pending": true,
+    "path": "images/15d04821fd4fc539.jpg",
+    "image_version": 18,
     "alt": "Real Ávila vs Real Madrid: 2026 Copa del Rey Round of 32 Matchup",
     "source": "MARCA",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX1-RyE6DxT9nbk-9-PSnOS8VnOihZKd415EFoZjkPwKxEUzeYEReqyNDCsjE",
-    "title": "Google Trends photo",
-    "author": "MARCA",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

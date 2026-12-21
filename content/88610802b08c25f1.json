@@ -69,22 +69,21 @@
   "slug": "88610802b08c25f1",
   "created_at": "2026-12-19T05:10:27.378505+05:30",
   "image": {
-    "path": "images/88610802b08c25f1-de389901b5da.jpg",
-    "upload_pending": true,
+    "path": "images/88610802b08c25f1.jpg",
+    "image_version": 18,
     "alt": "Golden State Warriors vs Toronto Raptors: Injury Updates and Game Preview for December 18",
     "source": "Sportsgambler",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXuRi3Ib-MEBlLwnqmu1vQ5v94tIKRi2_LWMdpxzdS3k9HsfxB7cguYvfAvwg",
-    "title": "Google Trends photo",
-    "author": "Sportsgambler",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

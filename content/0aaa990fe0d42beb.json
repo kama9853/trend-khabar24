@@ -74,22 +74,21 @@
   "slug": "0aaa990fe0d42beb",
   "created_at": "2026-12-21T07:26:55.743305+05:30",
   "image": {
-    "path": "images/0aaa990fe0d42beb-b43acf55c6fc.jpg",
-    "upload_pending": true,
+    "path": "images/0aaa990fe0d42beb.jpg",
+    "image_version": 18,
     "alt": "駐日ジョージア大使が「シュクメルリラーメン」を覆面調査、SNSで話題に",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0asfUJzPwlFJVn53f9wuJcxS4UgiT_qKx4_XWBemUkQP8jbV6zGb9hG3BBOI",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

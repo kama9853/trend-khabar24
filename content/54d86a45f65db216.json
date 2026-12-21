@@ -114,22 +114,21 @@
   "slug": "54d86a45f65db216",
   "created_at": "2026-12-18T08:24:13.050286+05:30",
   "image": {
-    "path": "images/54d86a45f65db216-97f485bdf1ee.jpg",
-    "upload_pending": true,
+    "path": "images/54d86a45f65db216.jpg",
+    "image_version": 18,
     "alt": "Benson Boone and Australian TikToker Kyra Pollard Confirm Relationship",
     "source": "Nine.com.au",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaRro4c1g_f1UTbgs1hXgUHy7EnQfsD8on2dmsRwdaHSaC7YH0ONFGGziURi8",
-    "title": "Google Trends photo",
-    "author": "Nine.com.au",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

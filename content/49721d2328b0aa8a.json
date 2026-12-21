@@ -69,22 +69,21 @@
   "slug": "49721d2328b0aa8a",
   "created_at": "2026-12-19T14:18:12.683787+05:30",
   "image": {
-    "path": "images/49721d2328b0aa8a-041f628d4774.jpg",
-    "upload_pending": true,
+    "path": "images/49721d2328b0aa8a.jpg",
+    "image_version": 18,
     "alt": "ロシアのフィギュアスケーター、クセニア・シニツィナが4回転トウループを成功させ話題に",
     "source": "the-ans.jp",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTVMKzJdV3wHR4gKe1JW5rF1Xc3KQphyKJZrRvNhYTh8QnENrz7nHhcfVceVk",
-    "title": "Google Trends photo",
-    "author": "the-ans.jp",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

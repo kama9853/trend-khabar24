@@ -64,22 +64,21 @@
   "slug": "1b3d0b68b6372c48",
   "created_at": "2026-12-19T14:13:04.421863+05:30",
   "image": {
-    "path": "images/1b3d0b68b6372c48-90bb3f97e998.jpg",
-    "upload_pending": true,
+    "path": "images/1b3d0b68b6372c48.jpg",
+    "image_version": 18,
     "alt": "الفنانة ماهيرا خان تلمح لاقتراب موعد ولادة طفلها الثاني",
     "source": "The Siasat Daily",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs3K8TAKhsclf89EJ93vTC4xIcxi_1zU48d2BLc3Fxwc28OVucBm-Z1uMm84A",
-    "title": "Google Trends photo",
-    "author": "The Siasat Daily",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

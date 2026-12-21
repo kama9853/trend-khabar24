@@ -63,22 +63,21 @@
   "slug": "ce5074b14ed430dd",
   "created_at": "2026-12-16T09:42:31.174799+05:30",
   "image": {
-    "path": "images/ce5074b14ed430dd-147d18c134d5.jpg",
-    "upload_pending": true,
+    "path": "images/ce5074b14ed430dd.jpg",
+    "image_version": 18,
     "alt": "San Antonio Spurs' Julian Champagnie Engages in Community Outreach",
     "source": "NBC Sports",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTE-OYoHm8yQ5fptJuaCUVd_eQFLlwa5dO1bZryM-QiETKVWGsLr8WGdhtL1IU",
-    "title": "Google Trends photo",
-    "author": "NBC Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 318,
+    "original_height": 159,
+    "output_width": 318,
+    "output_height": 159
   }
 }

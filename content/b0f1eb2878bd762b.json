@@ -69,22 +69,21 @@
   "slug": "b0f1eb2878bd762b",
   "created_at": "2026-12-15T14:32:30.138184+05:30",
   "image": {
-    "path": "images/b0f1eb2878bd762b-bf333b6adf9f.jpg",
-    "upload_pending": true,
+    "path": "images/b0f1eb2878bd762b.jpg",
+    "image_version": 18,
     "alt": "Chicago Records Latest First Snowfall in 126 Years",
     "source": "NBC 5 Chicago",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWlYiRQ97HiIAGDl8z6_wt2ACSWi1UTzNpze6xHhbLv6xQOeA3BXP-7jLlos0",
-    "title": "Google Trends photo",
-    "author": "NBC 5 Chicago",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

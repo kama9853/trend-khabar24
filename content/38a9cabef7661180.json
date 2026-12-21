@@ -74,22 +74,21 @@
   "slug": "38a9cabef7661180",
   "created_at": "2026-12-20T00:29:13.706174+05:30",
   "image": {
-    "path": "images/38a9cabef7661180-a476ca9838f6.jpg",
-    "upload_pending": true,
+    "path": "images/38a9cabef7661180.jpg",
+    "image_version": 18,
     "alt": "De Zerbi cobra maior personalidade de Mateus Fernandes no Tottenham",
     "source": "R7 Esportes",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI8FttDPTHSAm_C_JiNFkNRKY5knpzwVGHlhd2uYOQf9-IXqkVhipaiPnIo",
-    "title": "Google Trends photo",
-    "author": "R7 Esportes",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

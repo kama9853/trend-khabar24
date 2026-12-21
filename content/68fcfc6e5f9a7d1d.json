@@ -66,5 +66,6 @@
     "fallback": false
   },
   "image_retry_after": 1797883624,
-  "image_retry_version": 23
+  "image_retry_version": 23,
+  "image": {}
 }

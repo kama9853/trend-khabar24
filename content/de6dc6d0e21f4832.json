@@ -74,22 +74,21 @@
   "slug": "de6dc6d0e21f4832",
   "created_at": "2026-12-17T14:44:52.088790+05:30",
   "image": {
-    "path": "images/de6dc6d0e21f4832-373d872ca970.jpg",
-    "upload_pending": true,
+    "path": "images/de6dc6d0e21f4832.jpg",
+    "image_version": 18,
     "alt": "Aktuelle Entwicklungen zur Merz-Regierung und Kritik aus der Wirtschaft",
     "source": "FOCUS online",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq5-ZUE2YbvVUx2JrTa3c5QAx-0i9lsIHnufFlqU_YJ9A9K5zUZwhpvESmcjQ",
-    "title": "Google Trends photo",
-    "author": "FOCUS online",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -79,22 +79,21 @@
   "slug": "c518981bcf4616b4",
   "created_at": "2026-12-15T14:41:56.440733+05:30",
   "image": {
-    "path": "images/c518981bcf4616b4-97bcdb83d4e6.jpg",
-    "upload_pending": true,
+    "path": "images/c518981bcf4616b4.jpg",
+    "image_version": 18,
     "alt": "ওসাসুনার বিপক্ষে দুর্দান্ত পারফরম্যান্স: ভিনিসিউস জুনিয়রকে প্রশংসায় ভাসালেন মরিনহো",
     "source": "Get Spanish Football News",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfZ7CKBH72lCSPfOBIj1-xdj3hVRdo6dJDvutZ3K6EJUg7R6m9X6RxAD4JOEQ",
-    "title": "Google Trends photo",
-    "author": "Get Spanish Football News",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

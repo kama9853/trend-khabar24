@@ -69,22 +69,21 @@
   "slug": "dc5c5a9d975ed403",
   "created_at": "2026-12-19T14:19:05.645865+05:30",
   "image": {
-    "path": "images/dc5c5a9d975ed403-f03aa401ffac.jpg",
-    "upload_pending": true,
+    "path": "images/dc5c5a9d975ed403.jpg",
+    "image_version": 18,
     "alt": "Neuer Tante-Enso-Markt in Ströbeck: Nahversorgung mit Fahrdienst",
     "source": "MDR.de",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpQru4iqQqCapAmt5PswgEdouNnhUUeBIudDQNAmN0rvBcS4ADtSBe5Ga_39g",
-    "title": "Google Trends photo",
-    "author": "MDR.de",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

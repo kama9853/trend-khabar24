@@ -64,22 +64,21 @@
   "slug": "1c26736e4f09c590",
   "created_at": "2026-12-17T04:17:41.908392+05:30",
   "image": {
-    "path": "images/1c26736e4f09c590-494fb4e25ec7.jpg",
-    "upload_pending": true,
+    "path": "images/1c26736e4f09c590.jpg",
+    "image_version": 18,
     "alt": "Weather forecast for Astrakhan: Snow and icy conditions expected",
     "source": "АРБУЗ | Отборные астраханские новости",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtP7_qmQ77-ir83jhBJ7cvX86CNru0upmV6UWxS5OYvPl6MWWyEis-Vm2Yvpg",
-    "title": "Google Trends photo",
-    "author": "АРБУЗ | Отборные астраханские новости",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 282,
+    "original_height": 178,
+    "output_width": 282,
+    "output_height": 178
   }
 }

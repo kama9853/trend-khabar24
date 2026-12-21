@@ -69,22 +69,21 @@
   "slug": "46a6dac81dbad9ea",
   "created_at": "2026-12-10T11:32:22.643606+05:30",
   "image": {
-    "path": "images/46a6dac81dbad9ea-6de352758b3e.jpg",
-    "upload_pending": true,
+    "path": "images/46a6dac81dbad9ea.jpg",
+    "image_version": 18,
     "alt": "WWE Star Rhea Ripley Dismisses Online Pregnancy Rumors",
     "source": "Bleacher Report",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf9ruwnlKrZVteitFU0O2VX8UhxKofZG8YUrBrU7VmJLyjuKuJZR6JkrVMOBY",
-    "title": "Google Trends photo",
-    "author": "Bleacher Report",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

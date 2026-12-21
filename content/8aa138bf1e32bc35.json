@@ -70,22 +70,21 @@
   "slug": "8aa138bf1e32bc35",
   "created_at": "2026-12-14T05:22:16.788862+05:30",
   "image": {
-    "path": "images/8aa138bf1e32bc35-a336352abf13.jpg",
-    "upload_pending": true,
+    "path": "images/8aa138bf1e32bc35.jpg",
+    "image_version": 18,
     "alt": "نتائج مباريات الدوري الإسباني: ريال مدريد يتغلب على أوساسونا",
     "source": "Reuters Connect",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhuRbl2oFFqhj4fRwVuobMqFaTD4vILLuIqIzt_0B73ks6hSL474oXlCdTqxI",
-    "title": "Google Trends photo",
-    "author": "Reuters Connect",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

@@ -69,22 +69,21 @@
   "slug": "fd143e896bbb1638",
   "created_at": "2026-12-10T11:27:36.984185+05:30",
   "image": {
-    "path": "images/fd143e896bbb1638-8500282c4a7b.jpg",
-    "upload_pending": true,
+    "path": "images/fd143e896bbb1638.jpg",
+    "image_version": 18,
     "alt": "小池栄子がトレーニング再開を報告、40代女性芸能人ランキングでも上位に",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3xpWiHQ7et9-J3tE62mh7X9rr9lpanT9cR2MlzXF2xw2Zr-68rDa2z1KHohs",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

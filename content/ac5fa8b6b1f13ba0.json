@@ -75,22 +75,21 @@
   "slug": "ac5fa8b6b1f13ba0",
   "created_at": "2026-12-16T09:46:32.789880+05:30",
   "image": {
-    "path": "images/ac5fa8b6b1f13ba0-f7420d8cbdef.jpg",
-    "upload_pending": true,
+    "path": "images/ac5fa8b6b1f13ba0.jpg",
+    "image_version": 18,
     "alt": "যুক্তরাষ্ট্রের ভিসা আবেদনে সোশ্যাল মিডিয়া আইডি বাধ্যতামূলক",
     "source": "Ntvbd",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUtiPs9lB_CGPLWwv9pjKtd5oDip1HX9tyA-by95ivW8T1LTv9C_dis-G0GM0",
-    "title": "Google Trends photo",
-    "author": "Ntvbd",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

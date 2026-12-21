@@ -64,22 +64,21 @@
   "slug": "c6526c229b27290c",
   "created_at": "2026-12-19T14:12:21.345982+05:30",
   "image": {
-    "path": "images/c6526c229b27290c-68763ea662fe.jpg",
-    "upload_pending": true,
+    "path": "images/c6526c229b27290c.jpg",
+    "image_version": 18,
     "alt": "Heavy Rain Triggers Multiple Flood Alerts Across South West England",
     "source": "JW.ORG",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQv4gBsV0iBYRKPgYFTtmGltieO0XZPGBpYqGeeTXPNeIF63g3m0Z2ZG11hKUY",
-    "title": "Google Trends photo",
-    "author": "JW.ORG",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 318,
+    "original_height": 159,
+    "output_width": 318,
+    "output_height": 159
   }
 }

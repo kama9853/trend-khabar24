@@ -64,22 +64,21 @@
   "slug": "fef9f84a93f8bd2d",
   "created_at": "2026-12-09T08:14:03.692295+05:30",
   "image": {
-    "path": "images/fef9f84a93f8bd2d-fb3ee81afcb6.jpg",
-    "upload_pending": true,
+    "path": "images/fef9f84a93f8bd2d.jpg",
+    "image_version": 18,
     "alt": "Chris Rock Discusses Creative Process and Early Career Challenges",
     "source": "The Hollywood Reporter",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGal8HGiu-qtgi3qP2tAGcOdOwu5iHNKBgoxOo1VYWLhunmJJz57tZLD2_01s",
-    "title": "Google Trends photo",
-    "author": "The Hollywood Reporter",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

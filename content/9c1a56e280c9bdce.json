@@ -99,22 +99,21 @@
   "slug": "9c1a56e280c9bdce",
   "created_at": "2026-12-18T01:45:11.302510+05:30",
   "image": {
-    "path": "images/9c1a56e280c9bdce-1a67b5299c8e.jpg",
-    "upload_pending": true,
+    "path": "images/9c1a56e280c9bdce.jpg",
+    "image_version": 18,
     "alt": "Kawhi Leonard Undergoes Knee Surgery, Expected Out Two Months",
     "source": "NBC Sports",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFJNwSFkLLByxIcWZuGCZnon0YrT2DkkKkP8-_7XmOIrDN1C0OZRbCkqp8SN8",
-    "title": "Google Trends photo",
-    "author": "NBC Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

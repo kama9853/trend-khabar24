@@ -75,22 +75,21 @@
   "slug": "468911cf040ee950",
   "created_at": "2026-12-14T17:29:22.556062+05:30",
   "image": {
-    "path": "images/468911cf040ee950-8b5e2d459dc7.jpg",
-    "upload_pending": true,
+    "path": "images/468911cf040ee950.jpg",
+    "image_version": 18,
     "alt": "Karlsruher SC: Lukas Kwasniok als möglicher Nachfolger für Christian Eichner gehandelt",
     "source": "Badische Neueste Nachrichten",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAgIQIH0_nxnkFELHHNmKotfU1lSVeuR0soxYgBv88tJd6lcVSOjEKZSYMDDA",
-    "title": "Google Trends photo",
-    "author": "Badische Neueste Nachrichten",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

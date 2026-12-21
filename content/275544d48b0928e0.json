@@ -69,22 +69,21 @@
   "slug": "275544d48b0928e0",
   "created_at": "2026-12-12T10:10:20.028283+05:30",
   "image": {
-    "path": "images/275544d48b0928e0-75dabcf2756b.jpg",
-    "upload_pending": true,
+    "path": "images/275544d48b0928e0.jpg",
+    "image_version": 18,
     "alt": "Boxkampf: Martin Bakole besiegt Deontay Wilder durch K.o.",
     "source": "RFI",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpygI5wbX0_aTDTqRBTUk_ZC-SPJsCrzfow47GHzHYJWS2VophTo8QFFSDm-s",
-    "title": "Google Trends photo",
-    "author": "RFI",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

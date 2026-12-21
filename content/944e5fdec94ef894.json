@@ -94,22 +94,21 @@
   "slug": "944e5fdec94ef894",
   "created_at": "2026-12-19T14:19:41.782913+05:30",
   "image": {
-    "path": "images/944e5fdec94ef894-0077f2a9acb7.jpg",
-    "upload_pending": true,
+    "path": "images/944e5fdec94ef894.jpg",
+    "image_version": 18,
     "alt": "2026年朝日杯フューチュリティステークス予想：注目馬とデータ分析",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Ib2QE5LvGigsr-OsfdyjxbjPE9u7Y3SYj3lk0r3kElZiKmQu8GWsvrgUlmc",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

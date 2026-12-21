@@ -94,22 +94,21 @@
   "slug": "3f3ac8af5886842f",
   "created_at": "2026-12-20T00:23:43.889155+05:30",
   "image": {
-    "path": "images/3f3ac8af5886842f-cf7b0ebe436e.jpg",
-    "upload_pending": true,
+    "path": "images/3f3ac8af5886842f.jpg",
+    "image_version": 18,
     "alt": "Colis de Noël pour les seniors : une tradition municipale qui divise",
     "source": "Marianne",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZeno1W9jRob0hs0jhysnSx60STpB_yVGZvjf7bHCkFBB8UiVf6jH-Mej7paU",
-    "title": "Google Trends photo",
-    "author": "Marianne",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

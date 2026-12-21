@@ -79,22 +79,21 @@
   "slug": "03064e9479e987e2",
   "created_at": "2026-12-09T21:19:47.075231+05:30",
   "image": {
-    "path": "images/03064e9479e987e2-5433cba2f7d5.jpg",
-    "upload_pending": true,
+    "path": "images/03064e9479e987e2.jpg",
+    "image_version": 18,
     "alt": "Windy weather conditions reported across multiple regions",
     "source": "KELOLAND.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqhN1FfsLB1coplC3obuLoWKKiKyf3dVAbjCaz6hTm4z-uSmQp4GsYAUcQD5A",
-    "title": "Google Trends photo",
-    "author": "KELOLAND.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 304,
+    "original_height": 166,
+    "output_width": 304,
+    "output_height": 166
   }
 }

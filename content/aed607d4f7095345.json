@@ -114,22 +114,21 @@
   "slug": "aed607d4f7095345",
   "created_at": "2026-12-21T01:35:27.051562+05:30",
   "image": {
-    "path": "images/aed607d4f7095345-b1129e324306.jpg",
-    "upload_pending": true,
+    "path": "images/aed607d4f7095345.jpg",
+    "image_version": 18,
     "alt": "How to Watch the Giants vs. Browns Week 15 NFL Game",
     "source": "Cleveland Browns",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ9hGNi-B0rcVMlsOPCcc3sOtH6mLMaXlvpcZQTFhcYvwr99oFBx-ERAQRAYY",
-    "title": "Google Trends photo",
-    "author": "Cleveland Browns",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

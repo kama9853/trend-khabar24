@@ -91,22 +91,21 @@
   "slug": "e2b263fba58f7f4e",
   "created_at": "2026-12-09T08:11:12.397182+05:30",
   "image": {
-    "path": "images/e2b263fba58f7f4e-b84f03c79b4e.jpg",
-    "upload_pending": true,
+    "path": "images/e2b263fba58f7f4e.jpg",
+    "image_version": 18,
     "alt": "JR東日本の経営戦略：自動運転導入と夜行列車「ルナ・アズール」の運行開始",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq3ho9hNuK54Aq4luhTfUMV3PBhXPbx5HGZQ9ywauyF_XXhOS5bD9EnmeDCq8",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

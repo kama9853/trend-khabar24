@@ -104,22 +104,21 @@
   "slug": "9a852f34ea4bea55",
   "created_at": "2026-12-15T14:35:38.191082+05:30",
   "image": {
-    "path": "images/9a852f34ea4bea55-99bf3e618427.jpg",
-    "upload_pending": true,
+    "path": "images/9a852f34ea4bea55.jpg",
+    "image_version": 18,
     "alt": "Melania Trump : actualités sur ses engagements législatifs et diplomatiques",
     "source": "Traders Union",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPMVwX4_yyR73nuc7aDwDBJt7aMFNQt2N-gN77VhLtwnLhKdzyKKU95n9gtSg",
-    "title": "Google Trends photo",
-    "author": "Traders Union",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

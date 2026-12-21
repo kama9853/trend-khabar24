@@ -84,22 +84,21 @@
   "slug": "a73bce056a5d62fb",
   "created_at": "2026-12-13T13:42:24.512237+05:30",
   "image": {
-    "path": "images/a73bce056a5d62fb-aa434bd06c06.jpg",
-    "upload_pending": true,
+    "path": "images/a73bce056a5d62fb.jpg",
+    "image_version": 18,
     "alt": "Australian Boxer Liam Wilson Secures World Title Victory",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0PJ2gL8JhuAK1MGp_Y_tTM_Kl7E7qpmP4SEvC29hdO4HsgGO_1CesTpZwmR0",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

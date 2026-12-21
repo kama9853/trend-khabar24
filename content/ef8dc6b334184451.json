@@ -79,22 +79,21 @@
   "slug": "ef8dc6b334184451",
   "created_at": "2026-12-16T09:45:12.174465+05:30",
   "image": {
-    "path": "images/ef8dc6b334184451-4fdc33eaff37.jpg",
-    "upload_pending": true,
+    "path": "images/ef8dc6b334184451.jpg",
+    "image_version": 18,
     "alt": "Samoan international Deine Mariner signs with PNG Chiefs",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmvt2vPOLJ0w_9xRF6grrCtbZSKZvstGe1JD7bRgW4V65NgPtlq_eXF6gjyMA",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

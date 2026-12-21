@@ -74,22 +74,21 @@
   "slug": "2297a5718fd285ce",
   "created_at": "2026-12-13T01:09:32.377618+05:30",
   "image": {
-    "path": "images/2297a5718fd285ce-ba58a553e20e.jpg",
-    "upload_pending": true,
+    "path": "images/2297a5718fd285ce.jpg",
+    "image_version": 18,
     "alt": "কোমো বনাম বোলোগনা: সেরি এ ম্যাচে মুখোমুখি দুই দল",
     "source": "SportyTrader",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCZWzgOBl6_iGmnR0DhqsR4UGBWC6BpvzyvMSUJ1Dm-VdJFecr_TOgIx6BJo",
-    "title": "Google Trends photo",
-    "author": "SportyTrader",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

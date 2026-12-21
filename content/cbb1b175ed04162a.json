@@ -69,22 +69,21 @@
   "slug": "cbb1b175ed04162a",
   "created_at": "2026-12-18T01:49:39.765438+05:30",
   "image": {
-    "path": "images/cbb1b175ed04162a-ec63959e7505.jpg",
-    "upload_pending": true,
+    "path": "images/cbb1b175ed04162a.jpg",
+    "image_version": 18,
     "alt": "Epic Gamesストアでホリデーセール開催中、『きみのまち サンドロック』が期間限定で無料配布",
     "source": "AUTOMATON",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mfigDlmGUVeI2FyTByfiOX-ritBlhwqI74pyXi1ytA9V7CTWGyGCuqJxAME",
-    "title": "Google Trends photo",
-    "author": "AUTOMATON",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

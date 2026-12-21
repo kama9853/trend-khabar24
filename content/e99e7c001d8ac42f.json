@@ -59,22 +59,21 @@
   "slug": "e99e7c001d8ac42f",
   "created_at": "2026-12-21T04:39:00.671515+05:30",
   "image": {
-    "path": "images/e99e7c001d8ac42f-cdcf44e7cc2e.jpg",
-    "upload_pending": true,
+    "path": "images/e99e7c001d8ac42f.jpg",
+    "image_version": 18,
     "alt": "Sicario : La Guerre des cartels bientôt retiré des plateformes de streaming gratuites",
     "source": "MovieWeb",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLCnbyy-yvnqPoFDQ5IbV5_UkHDrztVD5-eUVai7lYWIejvl4xKALfFnVLD8",
-    "title": "Google Trends photo",
-    "author": "MovieWeb",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

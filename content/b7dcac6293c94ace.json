@@ -74,22 +74,21 @@
   "slug": "b7dcac6293c94ace",
   "created_at": "2026-12-20T17:00:12.594863+05:30",
   "image": {
-    "path": "images/b7dcac6293c94ace-8ba74c2ccbbd.jpg",
-    "upload_pending": true,
+    "path": "images/b7dcac6293c94ace.jpg",
+    "image_version": 18,
     "alt": "WNBA Star Angel Reese Navigates Contract Discussions and Community Outreach",
     "source": "Athlon Sports",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwdUeiyEP7FIOzbIxOmvgrM379h-F20d6FxhnmibvMy1auDoy6NzzeX9FWwYM",
-    "title": "Google Trends photo",
-    "author": "Athlon Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

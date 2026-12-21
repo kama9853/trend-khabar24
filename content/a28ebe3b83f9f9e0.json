@@ -69,22 +69,21 @@
   "slug": "a28ebe3b83f9f9e0",
   "created_at": "2026-12-14T05:29:26.578218+05:30",
   "image": {
-    "path": "images/a28ebe3b83f9f9e0-6b4d89ab3e88.jpg",
-    "upload_pending": true,
+    "path": "images/a28ebe3b83f9f9e0.jpg",
+    "image_version": 18,
     "alt": "কোপা দেল রে: রিয়াল জারাগোজার বিপক্ষে বার্সেলোনার ম্যাচ নিয়ে প্রস্তুতি",
     "source": "El Periódico de Aragón",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-RM5K3p-fVfKh99O3G2iS5x9Apkz3zaVP6WfL-b4HAopHG_TAPEr666reqcA",
-    "title": "Google Trends photo",
-    "author": "El Periódico de Aragón",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

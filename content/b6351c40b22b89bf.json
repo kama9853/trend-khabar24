@@ -65,22 +65,21 @@
   "slug": "b6351c40b22b89bf",
   "created_at": "2026-12-11T16:40:59.960595+05:30",
   "image": {
-    "path": "images/b6351c40b22b89bf-a8cb4fabafd8.jpg",
-    "upload_pending": true,
+    "path": "images/b6351c40b22b89bf.jpg",
+    "image_version": 18,
     "alt": "Kerala Lottery Suvarna Keralam SK-81 Result: ₹1 करोड़ का विजेता घोषित",
     "source": "Onmanorama",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPhce5Pkih1X-WPIhpbDu1q9G7YCUhUuJDBP66fcn_p90s-0058SnsORf_Z9w",
-    "title": "Google Trends photo",
-    "author": "Onmanorama",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
   }
 }

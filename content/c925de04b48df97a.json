@@ -75,22 +75,21 @@
   "slug": "c925de04b48df97a",
   "created_at": "2026-12-20T10:57:14.945153+05:30",
   "image": {
-    "path": "images/c925de04b48df97a-f755f73c02fa.jpg",
-    "upload_pending": true,
+    "path": "images/c925de04b48df97a.jpg",
+    "image_version": 18,
     "alt": "पश्चिमी विक्षोभ के कारण उत्तर भारत में मौसम में बदलाव और बारिश की संभावना",
     "source": "Navbharat Live",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1LF7o10O1ebuVB8VoNd0o7kyeuTwJvVOxP2glQmX_40__OvGO3cZnvPNmiU",
-    "title": "Google Trends photo",
-    "author": "Navbharat Live",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

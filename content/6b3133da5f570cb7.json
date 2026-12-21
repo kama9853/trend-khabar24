@@ -74,22 +74,21 @@
   "slug": "6b3133da5f570cb7",
   "created_at": "2026-12-21T04:34:42.891830+05:30",
   "image": {
-    "path": "images/6b3133da5f570cb7-ed103d822365.jpg",
-    "upload_pending": true,
+    "path": "images/6b3133da5f570cb7.jpg",
+    "image_version": 18,
     "alt": "Resultados y comprobación de La Quiniela en España",
     "source": "La Vanguardia",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaZS9x1pYZ6Wu5qIdb4KvT7AMAIqqavTIYjnkoUPUuweOiK4m0MaMh7JBMZzY",
-    "title": "Google Trends photo",
-    "author": "La Vanguardia",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

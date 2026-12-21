@@ -64,22 +64,21 @@
   "slug": "43420aa4caa2fc95",
   "created_at": "2026-12-21T04:35:34.453005+05:30",
   "image": {
-    "path": "images/43420aa4caa2fc95-2e465f59cb3a.jpg",
-    "upload_pending": true,
+    "path": "images/43420aa4caa2fc95.jpg",
+    "image_version": 18,
     "alt": "Utah Jazz Face Cleveland Cavaliers in Sunday NBA Matchup",
     "source": "Yahoo Sports",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_wPBd1H5by-9usP6W6fvar7Ucw-lcJy79aevZdKk5-n_Or4fho30_E1kPkmo",
-    "title": "Google Trends photo",
-    "author": "Yahoo Sports",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

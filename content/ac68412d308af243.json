@@ -115,22 +115,21 @@
   "slug": "ac68412d308af243",
   "created_at": "2026-12-19T14:20:00.328366+05:30",
   "image": {
-    "path": "images/ac68412d308af243-8fc3f38873a3.jpg",
-    "upload_pending": true,
+    "path": "images/ac68412d308af243.jpg",
+    "image_version": 18,
     "alt": "First Trailer Released for Horror Film Play House",
     "source": "Gizmodo",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNNiVMiZoHbJNAH3bl_d1F1abT4a9etp_4ECRUePxczA1Ed2HBB1vb5bIYlJY",
-    "title": "Google Trends photo",
-    "author": "Gizmodo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

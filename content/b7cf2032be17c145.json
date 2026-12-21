@@ -80,22 +80,21 @@
   "slug": "b7cf2032be17c145",
   "created_at": "2026-12-21T07:37:20.818143+05:30",
   "image": {
-    "path": "images/b7cf2032be17c145-9003b1318288.jpg",
-    "upload_pending": true,
+    "path": "images/b7cf2032be17c145.jpg",
+    "image_version": 18,
     "alt": "Sydney Roosters Captain James Tedesco Signs Contract Extension",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcn3VZmEhYomM54GC5ASv_yJu4hbgS_iZEO1RfJ1pbTr5cUEm4hnpjmPATy5Y",
-    "title": "Google Trends photo",
-    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

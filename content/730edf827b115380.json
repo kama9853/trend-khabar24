@@ -79,22 +79,21 @@
   "slug": "730edf827b115380",
   "created_at": "2026-12-13T01:22:04.261192+05:30",
   "image": {
-    "path": "images/730edf827b115380-459d8150f5c3.jpg",
-    "upload_pending": true,
+    "path": "images/730edf827b115380.jpg",
+    "image_version": 18,
     "alt": "Miss France 2027 : Ophélie Vitalbo, Miss Provence, en lice pour le titre",
     "source": "RTL",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTnidbtym72Po6ED4-tilK4XLv-d3n6eTM_ZUS-R-xST9sDkKrrw4uBjirKeo",
-    "title": "Google Trends photo",
-    "author": "RTL",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

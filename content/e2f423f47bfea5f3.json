@@ -69,22 +69,21 @@
   "slug": "e2f423f47bfea5f3",
   "created_at": "2026-12-21T07:38:05.190642+05:30",
   "image": {
-    "path": "images/e2f423f47bfea5f3-9e42ae20ddbb.jpg",
-    "upload_pending": true,
+    "path": "images/e2f423f47bfea5f3.jpg",
+    "image_version": 18,
     "alt": "中谷潤人vsラモン・カルデナス、2月14日の世界タイトルマッチが決定",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQss1nZ7K3bqoAoADCz0QyeK5rDZlGN7EEIZPLz2C5uRVw2sUsvIKoH0qIwcFM",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 301,
+    "original_height": 167,
+    "output_width": 301,
+    "output_height": 167
   }
 }

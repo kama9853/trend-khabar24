@@ -74,22 +74,21 @@
   "slug": "ecfc514f01d1cc3f",
   "created_at": "2026-12-18T05:12:49.086850+05:30",
   "image": {
-    "path": "images/ecfc514f01d1cc3f-e9bcf1cdd314.jpg",
-    "upload_pending": true,
+    "path": "images/ecfc514f01d1cc3f.jpg",
+    "image_version": 18,
     "alt": "Actividad reciente de Manu Sánchez en televisión y medios",
     "source": "El HuffPost",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQolpUNdf8kafq1NVgu3_Gix5Yh9c4zJnJ4gPc_0OKjO4UopOpAYU9S-iqtv58",
-    "title": "Google Trends photo",
-    "author": "El HuffPost",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

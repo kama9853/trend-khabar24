@@ -74,22 +74,21 @@
   "slug": "11bcbf4b20f37e17",
   "created_at": "2026-12-17T04:15:16.993945+05:30",
   "image": {
-    "path": "images/11bcbf4b20f37e17-3088cc72b078.jpg",
-    "upload_pending": true,
+    "path": "images/11bcbf4b20f37e17.jpg",
+    "image_version": 18,
     "alt": "Avengers: Doomsday का पोस्ट-क्रेडिट सीन: क्या आपको मिलेगा इसे देखने का मौका?",
     "source": "Telegraph India",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKodqKKeYIjAzDmJdfLXk5BlV5s8-7VVhUF6B1X6eBBMeMfDSdwymQuUjMwVM",
-    "title": "Google Trends photo",
-    "author": "Telegraph India",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

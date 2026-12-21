@@ -80,22 +80,21 @@
   "slug": "712c703ebf65585c",
   "created_at": "2026-12-20T17:02:59.127993+05:30",
   "image": {
-    "path": "images/712c703ebf65585c-50d709a543bb.jpg",
-    "upload_pending": true,
+    "path": "images/712c703ebf65585c.jpg",
+    "image_version": 18,
     "alt": "مستقبل أولي واتكينز مع الهلال في ظل اهتمام أندية إنجليزية",
     "source": "الشرق الأوسط",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcsV2YupMacenteKkal5E_nXbfdT5C08Tf5DAwXRGvPKRFHxdHX-R4d7kosZs",
-    "title": "Google Trends photo",
-    "author": "الشرق الأوسط",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -69,22 +69,21 @@
   "slug": "75b7297940b815c8",
   "created_at": "2026-12-18T14:36:59.464675+05:30",
   "image": {
-    "path": "images/75b7297940b815c8-b15a287d8c08.jpg",
-    "upload_pending": true,
+    "path": "images/75b7297940b815c8.jpg",
+    "image_version": 18,
     "alt": "La compagnie aérienne BeOnd annule ses vols au départ de Paris",
     "source": "TourMaG.com",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQARDn0O_Of14RXzD_OBd0NdPTh3hNJFpMQworw9WOnrMeDDl8i2NyvLO26hIs",
-    "title": "Google Trends photo",
-    "author": "TourMaG.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 262,
+    "original_height": 193,
+    "output_width": 262,
+    "output_height": 193
   }
 }

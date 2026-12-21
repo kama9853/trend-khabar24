@@ -75,22 +75,21 @@
   "slug": "dc8721f34da421dc",
   "created_at": "2026-12-20T00:23:17.629577+05:30",
   "image": {
-    "path": "images/dc8721f34da421dc-81c5736fcc11.jpg",
-    "upload_pending": true,
+    "path": "images/dc8721f34da421dc.jpg",
+    "image_version": 18,
     "alt": "Osasuna vs Villarreal: La Liga Match Preview and Team News",
     "source": "Sports Mole",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbZoJXXgqBGdF2gGbBmK1FBXBUrbsV-5SNNWd7MvqauS-W2sSgadDtFUL0uT0",
-    "title": "Google Trends photo",
-    "author": "Sports Mole",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

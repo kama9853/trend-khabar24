@@ -69,22 +69,21 @@
   "slug": "d76c5d097f429e00",
   "created_at": "2026-12-18T21:04:18.378174+05:30",
   "image": {
-    "path": "images/d76c5d097f429e00-25a866b2b3d9.jpg",
-    "upload_pending": true,
+    "path": "images/d76c5d097f429e00.jpg",
+    "image_version": 18,
     "alt": "مواجهة حاسمة بين الهند وسريلانكا في سلسلة الكريكيت الدولية",
     "source": "Cricinfo",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
-    "title": "Google Trends photo",
-    "author": "Cricinfo",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

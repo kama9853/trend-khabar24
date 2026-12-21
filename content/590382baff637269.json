@@ -79,22 +79,21 @@
   "slug": "590382baff637269",
   "created_at": "2026-12-20T03:27:22.553854+05:30",
   "image": {
-    "path": "images/590382baff637269-847e615af822.jpg",
-    "upload_pending": true,
+    "path": "images/590382baff637269.jpg",
+    "image_version": 18,
     "alt": "Ellie Leach reflects on life changes following Strictly Come Dancing win",
     "source": "Wales Online",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXDnR1GECl1vwQ5qq0hpftYB0jJ_06oCUsW8TXEle28GvmTu8RA4ZrEwJJl_M",
-    "title": "Google Trends photo",
-    "author": "Wales Online",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

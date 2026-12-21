@@ -64,22 +64,21 @@
   "slug": "dcb6f2887e02cae1",
   "created_at": "2026-12-17T21:25:14.334002+05:30",
   "image": {
-    "path": "images/dcb6f2887e02cae1-7624f8150b41.jpg",
-    "upload_pending": true,
+    "path": "images/dcb6f2887e02cae1.jpg",
+    "image_version": 18,
     "alt": "IPL 2027: टॉम करन आरसीबी (RCB) टीम में शामिल",
     "source": "Cricbuzz",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGTY4SXgzEJcTpVJFluZdYoLiBo_0JmLiR3-b1D4KdsJd47uXJWEI1KmBLMNQ",
-    "title": "Google Trends photo",
-    "author": "Cricbuzz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

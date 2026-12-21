@@ -70,22 +70,21 @@
   "slug": "b13f6596edbc54a4",
   "created_at": "2026-12-18T05:13:43.294434+05:30",
   "image": {
-    "path": "images/b13f6596edbc54a4-890b176df7d5.jpg",
-    "upload_pending": true,
+    "path": "images/b13f6596edbc54a4.jpg",
+    "image_version": 18,
     "alt": "Calgary Flames vs. Tampa Bay Lightning: NHL Game Preview and Player Updates",
     "source": "Raw Charge",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHJBJrK_U0Q6guzJgLtbqaJhu8o3aPT7gMDXfKt8d2n5sBtCWYhghfkS3Tr1U",
-    "title": "Google Trends photo",
-    "author": "Raw Charge",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

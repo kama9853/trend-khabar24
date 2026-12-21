@@ -75,22 +75,21 @@
   "slug": "0904549d299e4688",
   "created_at": "2026-12-18T05:08:45.888823+05:30",
   "image": {
-    "path": "images/0904549d299e4688-074578230a6c.jpg",
-    "upload_pending": true,
+    "path": "images/0904549d299e4688.jpg",
+    "image_version": 18,
     "alt": "St. Louis Blues vs. Boston Bruins: Game Preview and Lineup Updates",
     "source": "The Boston Globe",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvY3nHxHZeB-zQSDZwf_Y2KiQlM_IhtoJlO50Vz_juSaYlJM4gdCuY_F0Xoco",
-    "title": "Google Trends photo",
-    "author": "The Boston Globe",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 278,
+    "original_height": 181,
+    "output_width": 278,
+    "output_height": 181
   }
 }

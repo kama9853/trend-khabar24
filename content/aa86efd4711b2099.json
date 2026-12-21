@@ -65,22 +65,21 @@
   "slug": "aa86efd4711b2099",
   "created_at": "2026-12-16T09:43:23.408370+05:30",
   "image": {
-    "path": "images/aa86efd4711b2099-7914b2fc2df1.jpg",
-    "upload_pending": true,
+    "path": "images/aa86efd4711b2099.jpg",
+    "image_version": 18,
     "alt": "NBA-Duell: Cleveland Cavaliers gegen San Antonio Spurs",
     "source": "DAZN",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIkPhjd_Tmz0bdxvRXTPXwfqPonAzgAm4P2tlPjHBlNYunqNPASHTea-ky1QU",
-    "title": "Google Trends photo",
-    "author": "DAZN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

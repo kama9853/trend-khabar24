@@ -75,22 +75,21 @@
   "slug": "595d23a0ee801d69",
   "created_at": "2026-12-17T14:37:13.435261+05:30",
   "image": {
-    "path": "images/595d23a0ee801d69-2635e57dc9de.jpg",
-    "upload_pending": true,
+    "path": "images/595d23a0ee801d69.jpg",
+    "image_version": 18,
     "alt": "マクドナルド「とろ〜りオニオングラタン風グラコロ」が新登場",
     "source": "Yahoo!ニュース",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeA-8ZN8Svwi5xB3H4xTdvUtV7TVS3hG1dg98WBPGvINXtehpACw7istZAqTM",
-    "title": "Google Trends photo",
-    "author": "Yahoo!ニュース",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
   }
 }

@@ -84,22 +84,21 @@
   "slug": "050fb0b047b7a90a",
   "created_at": "2026-12-16T09:51:45.051761+05:30",
   "image": {
-    "path": "images/050fb0b047b7a90a-3ec967264824.jpg",
-    "upload_pending": true,
+    "path": "images/050fb0b047b7a90a.jpg",
+    "image_version": 18,
     "alt": "OpenAI lance Skydive : vers un contrôle de l'ordinateur par la voix",
     "source": "OpenAI",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQs9RkGmmHisc6WwmTapQJiIsh0kMTPJNvqkJnX9sFBcTYv8bG_xUDHZl0rY",
-    "title": "Google Trends photo",
-    "author": "OpenAI",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

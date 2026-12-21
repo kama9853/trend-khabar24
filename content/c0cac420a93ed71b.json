@@ -80,22 +80,21 @@
   "slug": "c0cac420a93ed71b",
   "created_at": "2026-12-18T21:11:18.677474+05:30",
   "image": {
-    "path": "images/c0cac420a93ed71b-70ca30021490.jpg",
-    "upload_pending": true,
+    "path": "images/c0cac420a93ed71b.jpg",
+    "image_version": 18,
     "alt": "REWE zieht Übernahmeantrag für 36 Feneberg-Märkte zurück",
     "source": "Lebensmittel Zeitung",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyfFvKv6UKGQ5P4NzeO_SPLwZQoJP_or2w5UydZSVhT1Ak4EN9OiHbvZLpZvI",
-    "title": "Google Trends photo",
-    "author": "Lebensmittel Zeitung",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

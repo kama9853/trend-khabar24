@@ -68,22 +68,21 @@
   "slug": "8aee840224b34584",
   "created_at": "2026-12-12T10:15:05.295291+05:30",
   "image": {
-    "path": "images/8aee840224b34584-902a8ba9ad1f.jpg",
-    "upload_pending": true,
+    "path": "images/8aee840224b34584.jpg",
+    "image_version": 18,
     "alt": "যুক্তরাষ্ট্রের কেনটাকিতে অস্থির আবহাওয়া ও ঝড়ের পূর্বাভাস",
     "source": "WDRB",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSntm5suXGhNmCQkkU-rUqJ61Vq84_I3v_RZkSCemoVWT9BblOe2WMfT6AvXU",
-    "title": "Google Trends photo",
-    "author": "WDRB",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

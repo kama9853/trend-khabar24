@@ -74,22 +74,21 @@
   "slug": "7e2c0fa90ad00805",
   "created_at": "2026-12-19T14:08:43.117964+05:30",
   "image": {
-    "path": "images/7e2c0fa90ad00805-cc396e36fb2e.jpg",
-    "upload_pending": true,
+    "path": "images/7e2c0fa90ad00805.jpg",
+    "image_version": 18,
     "alt": "BTS Expresses Condolences Following Death of Chef Jacky Liang",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMwL4cQHpD5DBgGxET5NvXAx3-di0sYlF_PxN1RQ6xNxlmowYj_GafqyI751Y",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -74,22 +74,21 @@
   "slug": "88e98437d162d7db",
   "created_at": "2026-12-18T21:06:21.071243+05:30",
   "image": {
-    "path": "images/88e98437d162d7db-457bb799b8f7.jpg",
-    "upload_pending": true,
+    "path": "images/88e98437d162d7db.jpg",
+    "image_version": 18,
     "alt": "Tubi Canada January 2027 Lineup and New Original Content",
     "source": "Black Girl Nerds",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr75y0Eur-OYg_tAJeslDf39E6UOxptDzpiqzvalfxCg5pHKNo3Z2IknIn4qg",
-    "title": "Google Trends photo",
-    "author": "Black Girl Nerds",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

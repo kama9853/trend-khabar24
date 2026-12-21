@@ -80,22 +80,21 @@
   "slug": "c2526952bb5007f4",
   "created_at": "2026-12-19T05:23:42.127686+05:30",
   "image": {
-    "path": "images/c2526952bb5007f4-904ad0f05ce3.jpg",
-    "upload_pending": true,
+    "path": "images/c2526952bb5007f4.jpg",
+    "image_version": 18,
     "alt": "उत्तर प्रदेश मतदाता सूची में त्रुटियों पर सवाल, 115 वर्ष से अधिक आयु के 122 मतदाता मिले",
     "source": "TheWire.in",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPbh4Q5T1kS7QXgOCdnXH73D2ZTHQ17hgy73vh32roKAcSyC3ddPeCi_B3AMM",
-    "title": "Google Trends photo",
-    "author": "TheWire.in",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

@@ -64,22 +64,21 @@
   "slug": "a680ee5bb079b6f5",
   "created_at": "2026-12-19T08:22:19.454720+05:30",
   "image": {
-    "path": "images/a680ee5bb079b6f5-34fa3ffacc34.jpg",
-    "upload_pending": true,
+    "path": "images/a680ee5bb079b6f5.jpg",
+    "image_version": 18,
     "alt": "Toronto Raptors Rookie Allen Graves Continues to See Significant Playing Time",
     "source": "Reuters Connect",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuXTMTumJnRhy0kGkFRv2lU9NYby5NMK24ftnZPxq88GcCFvYEMqIik7yNCvA",
-    "title": "Google Trends photo",
-    "author": "Reuters Connect",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 269,
+    "original_height": 188,
+    "output_width": 269,
+    "output_height": 188
   }
 }

@@ -79,22 +79,21 @@
   "slug": "6d0e2472896abc0c",
   "created_at": "2026-12-21T14:03:13.211339+05:30",
   "image": {
-    "path": "images/6d0e2472896abc0c-71e310461c5d.jpg",
-    "upload_pending": true,
+    "path": "images/6d0e2472896abc0c.jpg",
+    "image_version": 18,
     "alt": "Reports Suggest Absence of Galactus and Cosmic Beings in Avengers: Doomsday",
     "source": "ScreenRant",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNnKKhwiLUcZ0qEcaImwKA_fSRVyaQP9tD8ZLHNi4N2JjmrplpHEYigNd2q5A",
-    "title": "Google Trends photo",
-    "author": "ScreenRant",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -69,22 +69,21 @@
   "slug": "54ae84555960ed16",
   "created_at": "2026-12-18T21:01:13.195281+05:30",
   "image": {
-    "path": "images/54ae84555960ed16-50df7c94dfde.jpg",
-    "upload_pending": true,
+    "path": "images/54ae84555960ed16.jpg",
+    "image_version": 18,
     "alt": "Ruth Langsford attends funeral of Eamonn Holmes in Belfast",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8Pw2C8C3Cnz2tb6mzsmVEb7uwhq_yqgAUOnavdZ_H1naKfOwL-OtKZrpodEo",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

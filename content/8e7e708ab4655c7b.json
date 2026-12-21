@@ -74,22 +74,21 @@
   "slug": "8e7e708ab4655c7b",
   "created_at": "2026-12-18T05:19:15.777083+05:30",
   "image": {
-    "path": "images/8e7e708ab4655c7b-661ede8db75a.jpg",
-    "upload_pending": true,
+    "path": "images/8e7e708ab4655c7b.jpg",
+    "image_version": 18,
     "alt": "Oscar Naasei : le parcours atypique du jeune joueur convoqué avec le Real Madrid",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnSiY7VfBZpqblG9VMR8droQ7d14PXF92HziiQURAaJF2wolSMJXbnjijvdtc",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

@@ -109,22 +109,21 @@
   "slug": "c5a4635c890630ae",
   "created_at": "2026-12-11T16:41:42.644635+05:30",
   "image": {
-    "path": "images/c5a4635c890630ae-125a7f0bce10.jpg",
-    "upload_pending": true,
+    "path": "images/c5a4635c890630ae.jpg",
+    "image_version": 18,
     "alt": "US Stock Market Today: Stocks Fall Amid AI and Inflation Concerns",
     "source": "Yahoo Finance",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBn3n8O9s_n5hpI3gy-od8ypQN1azNm7qxwDpc5tb56eGxu--yfskL7vME8Fk",
-    "title": "Google Trends photo",
-    "author": "Yahoo Finance",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

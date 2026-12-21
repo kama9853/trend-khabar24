@@ -80,22 +80,21 @@
   "slug": "e69fe18143b784c5",
   "created_at": "2026-12-08T01:34:16.030992+05:30",
   "image": {
-    "path": "images/e69fe18143b784c5-b69a15d7aa81.jpg",
-    "upload_pending": true,
+    "path": "images/e69fe18143b784c5.jpg",
+    "image_version": 18,
     "alt": "Severe thunderstorms and heatwaves impact Australia",
     "source": "The Courier Mail",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs3kA3deGFN_Ysx5bX9ICNyDFThyD72rZ7d3q0OPSZM2foW93WZJPeqpYEkK4",
-    "title": "Google Trends photo",
-    "author": "The Courier Mail",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

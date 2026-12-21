@@ -70,22 +70,21 @@
   "slug": "27a81a6c48f65bae",
   "created_at": "2026-12-20T00:26:40.901447+05:30",
   "image": {
-    "path": "images/27a81a6c48f65bae-b077693963ff.jpg",
-    "upload_pending": true,
+    "path": "images/27a81a6c48f65bae.jpg",
+    "image_version": 18,
     "alt": "Taylor Sheridan's New Streaming Show 'Frisco King' Debuts",
     "source": "Slate",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoi9yapRwQmDeX4Vr_6dlwUbxLN-_-xpHWydEZ0Qea707u_DOQSYtj3Y77hsg",
-    "title": "Google Trends photo",
-    "author": "Slate",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

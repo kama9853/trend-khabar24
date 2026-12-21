@@ -69,22 +69,21 @@
   "slug": "a677b5cd14c0f843",
   "created_at": "2026-12-19T14:20:26.452377+05:30",
   "image": {
-    "path": "images/a677b5cd14c0f843-e664270fd57b.jpg",
-    "upload_pending": true,
+    "path": "images/a677b5cd14c0f843.jpg",
+    "image_version": 18,
     "alt": "Tennis Legend Lleyton Hewitt Honoured with Adelaide Centre Court Naming",
     "source": "The Courier Mail",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVFnqQCRE6077Km6xXLT1QlNa2y2-ObKA7zvUl-h3pI_R7O_kIpcforgc6UpM",
-    "title": "Google Trends photo",
-    "author": "The Courier Mail",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

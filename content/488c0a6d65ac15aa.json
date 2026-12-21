@@ -64,22 +64,21 @@
   "slug": "488c0a6d65ac15aa",
   "created_at": "2026-12-08T13:39:23.848120+05:30",
   "image": {
-    "path": "images/488c0a6d65ac15aa-f8776f53e5fd.jpg",
-    "upload_pending": true,
+    "path": "images/488c0a6d65ac15aa.jpg",
+    "image_version": 18,
     "alt": "তিব্বতের মানবাধিকার পরিস্থিতি নিয়ে ১৩টি দেশের উদ্বেগ",
     "source": "United States Mission to the United Nations (.gov)",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLiv2To7Br6FaEqPF9GB7Es452Y1olKviHuOWckQxiaHv2QHlVsJllN4vobHk",
-    "title": "Google Trends photo",
-    "author": "United States Mission to the United Nations (.gov)",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
   }
 }

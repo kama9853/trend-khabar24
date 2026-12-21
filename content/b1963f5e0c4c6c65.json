@@ -69,22 +69,21 @@
   "slug": "b1963f5e0c4c6c65",
   "created_at": "2026-12-14T17:21:08.034046+05:30",
   "image": {
-    "path": "images/b1963f5e0c4c6c65-d90c38276583.jpg",
-    "upload_pending": true,
+    "path": "images/b1963f5e0c4c6c65.jpg",
+    "image_version": 18,
     "alt": "Luca Waldschmidt: Trennung von Berater befeuert Wechselgerüchte beim 1. FC Köln",
     "source": "Express",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl6dZ8CvhpJnekn7e3FMs7cDxpvjIevth3Xb7aNQMzkMZLzhmnTA2lAtrjuZY",
-    "title": "Google Trends photo",
-    "author": "Express",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
   }
 }

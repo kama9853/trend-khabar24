@@ -99,22 +99,21 @@
   "slug": "4acd87135fef65cd",
   "created_at": "2026-12-20T21:48:00.662798+05:30",
   "image": {
-    "path": "images/4acd87135fef65cd-3e4db6ad790b.jpg",
-    "upload_pending": true,
+    "path": "images/4acd87135fef65cd.jpg",
+    "image_version": 18,
     "alt": "দুর্নীতি দমন কমিশনে (দুদক) তিন মহাপরিচালকের দপ্তর বদল",
     "source": "SAMAKAL",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvU4FrXc-auy_kuPqS388eOXOdVZ5xJgI5jCHVssy4urhjIcRupr0dyZMHdho",
-    "title": "Google Trends photo",
-    "author": "SAMAKAL",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

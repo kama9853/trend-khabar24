@@ -74,22 +74,21 @@
   "slug": "4ae1cdab56605415",
   "created_at": "2026-12-08T01:50:17.382368+05:30",
   "image": {
-    "path": "images/4ae1cdab56605415-d9e81e85c9de.jpg",
-    "upload_pending": true,
+    "path": "images/4ae1cdab56605415.jpg",
+    "image_version": 18,
     "alt": "Christopher Nolan's The Odyssey Leads 2027 Golden Globe Nominations",
     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWA3lH9ZStbmtSuqWdhWV5hLS5tCBwafObUSSSTd9Xstq80UAy8jhX8h8IcM8",
-    "title": "Google Trends photo",
-    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }

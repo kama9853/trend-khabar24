@@ -69,22 +69,21 @@
   "slug": "4535f761d806bf5a",
   "created_at": "2026-12-08T13:26:12.761361+05:30",
   "image": {
-    "path": "images/4535f761d806bf5a-1ce389360381.jpg",
-    "upload_pending": true,
+    "path": "images/4535f761d806bf5a.jpg",
+    "image_version": 18,
     "alt": "Selena Gomez films Only Murders in the Building season 6 in London",
     "source": "BBC",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjlVdz94_UoWMTR9U2Rrg6GjTnu5e1wdCT8xA1_D9f1iZkqQA8uISj4oU-hwI",
-    "title": "Google Trends photo",
-    "author": "BBC",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

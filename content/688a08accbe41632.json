@@ -69,22 +69,21 @@
   "slug": "688a08accbe41632",
   "created_at": "2026-12-20T05:55:02.937086+05:30",
   "image": {
-    "path": "images/688a08accbe41632-d2d5e351972e.jpg",
-    "upload_pending": true,
+    "path": "images/688a08accbe41632.jpg",
+    "image_version": 18,
     "alt": "दक्षिण कोरियाई रिटेल दिग्गज ई-मार्ट (E-Mart) का रियल एस्टेट विकास में विस्तार",
     "source": "Chosunbiz",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOMwQ3ukaSnU9vudErotvbSOn-pY9biuD3CUo8mkFtRD-6abMRnIZhOh8gwHM",
-    "title": "Google Trends photo",
-    "author": "Chosunbiz",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
   }
 }

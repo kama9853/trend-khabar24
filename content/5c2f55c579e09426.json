@@ -70,22 +70,21 @@
   "slug": "5c2f55c579e09426",
   "created_at": "2026-12-19T14:13:59.705229+05:30",
   "image": {
-    "path": "images/5c2f55c579e09426-86f730a9f49e.jpg",
-    "upload_pending": true,
+    "path": "images/5c2f55c579e09426.jpg",
+    "image_version": 18,
     "alt": "Canterbury-Bankstown Bulldogs target Wests Tigers forward Fonua Pole",
     "source": "Herald Sun",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0szy-alr-dOy95gty0dmcBxjZC4FY3feb-_wPD8rMrI0888xIk9g_7EdMKNc",
-    "title": "Google Trends photo",
-    "author": "Herald Sun",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

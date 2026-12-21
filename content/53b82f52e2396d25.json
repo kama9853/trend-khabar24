@@ -69,22 +69,21 @@
   "slug": "53b82f52e2396d25",
   "created_at": "2026-12-13T01:09:42.015950+05:30",
   "image": {
-    "path": "images/53b82f52e2396d25-622c31305d50.jpg",
-    "upload_pending": true,
+    "path": "images/53b82f52e2396d25.jpg",
+    "image_version": 18,
     "alt": "रियल बेटिस बनाम रेसिंग सैंटेंडर: ला लीगा मैच की जानकारी",
     "source": "Diario de Sevilla",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGXw039GLWJmIzooUCEzYoMPlBkyhkotEts_eE1doyhxA_1grmqm-0Mo17I_Q",
-    "title": "Google Trends photo",
-    "author": "Diario de Sevilla",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

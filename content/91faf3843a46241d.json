@@ -84,22 +84,21 @@
   "slug": "91faf3843a46241d",
   "created_at": "2026-12-20T05:49:11.353600+05:30",
   "image": {
-    "path": "images/91faf3843a46241d-6509bd343c24.jpg",
-    "upload_pending": true,
+    "path": "images/91faf3843a46241d.jpg",
+    "image_version": 18,
     "alt": "Star Academy 2026 : Mélina éliminée lors du prime du 19 décembre",
     "source": "TF1+",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6N0DKXcFUYVOvSEIOCgtdLLh_Tn_ZrBGL7jz9u4KDjR1b5Ynr3A9duueZwXg",
-    "title": "Google Trends photo",
-    "author": "TF1+",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

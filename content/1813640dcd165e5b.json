@@ -69,22 +69,21 @@
   "slug": "1813640dcd165e5b",
   "created_at": "2026-12-21T19:23:01.517355+05:30",
   "image": {
-    "path": "images/1813640dcd165e5b-88ea5c92492a.jpg",
-    "upload_pending": true,
+    "path": "images/1813640dcd165e5b.jpg",
+    "image_version": 18,
     "alt": "GTA 6: Spekulationen um Schneeeffekte und Weihnachts-Easter-Eggs",
     "source": "PC Games Hardware",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsLEc9DuJWUkPsZNULYHjLpylsOXn-26cGUdAj2tCYm5dV0_4f944zlj6yvPc",
-    "title": "Google Trends photo",
-    "author": "PC Games Hardware",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

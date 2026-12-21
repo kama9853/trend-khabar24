@@ -69,22 +69,21 @@
   "slug": "3b51a6d68d7a56a6",
   "created_at": "2026-12-19T20:27:26.244682+05:30",
   "image": {
-    "path": "images/3b51a6d68d7a56a6-a3f04f119325.jpg",
-    "upload_pending": true,
+    "path": "images/3b51a6d68d7a56a6.jpg",
+    "image_version": 18,
     "alt": "Suspendida la Cabalgaza de León 2026 por condiciones meteorológicas adversas",
     "source": "Leonoticias",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbbQ9QfEpZrYJL-cnOvbfaj9GHqL3DUO2VGSKKR2Fl2xxDEkIPHk642u46cQo",
-    "title": "Google Trends photo",
-    "author": "Leonoticias",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
   }
 }

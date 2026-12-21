@@ -64,22 +64,21 @@
   "slug": "7af1d04b2bd329b4",
   "created_at": "2026-12-17T21:28:09.308703+05:30",
   "image": {
-    "path": "images/7af1d04b2bd329b4-46df56d079d4.jpg",
-    "upload_pending": true,
+    "path": "images/7af1d04b2bd329b4.jpg",
+    "image_version": 18,
     "alt": "تحرك حكومي في مصر لكشف أسباب التصدعات الأرضية",
     "source": "العربية",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYhmACkmipm4-2V-oNVD1LoeVEH4Lk6pWmJy8Bx-A7LqZLw3nJr1Wpn2oogA8",
-    "title": "Google Trends photo",
-    "author": "العربية",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

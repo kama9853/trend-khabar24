@@ -74,22 +74,21 @@
   "slug": "017c77448a289c70",
   "created_at": "2026-12-19T14:09:26.192491+05:30",
   "image": {
-    "path": "images/017c77448a289c70-b9ff6e225f8e.jpg",
-    "upload_pending": true,
+    "path": "images/017c77448a289c70.jpg",
+    "image_version": 18,
     "alt": "توقعات بانخفاض درجات الحرارة وتشكل الصقيع في عدة مناطق بالمملكة",
     "source": "جريدة الرياض",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI2LJBav6qu3KwvK4EgtBOZ576bJRoB7Z5HMQXxiUJxL-SRplshKtRKKzvKIo",
-    "title": "Google Trends photo",
-    "author": "جريدة الرياض",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 184,
+    "output_width": 275,
+    "output_height": 184
   }
 }

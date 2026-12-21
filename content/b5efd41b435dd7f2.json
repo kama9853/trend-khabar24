@@ -74,22 +74,21 @@
   "slug": "b5efd41b435dd7f2",
   "created_at": "2026-12-14T05:27:41.638378+05:30",
   "image": {
-    "path": "images/b5efd41b435dd7f2-2173cc1c3787.jpg",
-    "upload_pending": true,
+    "path": "images/b5efd41b435dd7f2.jpg",
+    "image_version": 18,
     "alt": "৮৭ বছর বয়সে মারা গেলেন ‘দ্য সিক্স মিলিয়ন ডলার ম্যান’ খ্যাত অভিনেতা লি মেজরস",
     "source": "People.com",
-    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDh4kO8Cmu2fmYtPvrGKm1BG58xXUKu_PEvtfjJah714NZ_20e9tzwPTvIuq8",
-    "title": "Google Trends photo",
-    "author": "People.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
   }
 }

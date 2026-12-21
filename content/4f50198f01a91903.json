@@ -75,22 +75,21 @@
   "slug": "4f50198f01a91903",
   "created_at": "2026-12-08T01:36:10.316760+05:30",
   "image": {
-    "path": "images/4f50198f01a91903-4efe2cccbe52.jpg",
-    "upload_pending": true,
+    "path": "images/4f50198f01a91903.jpg",
+    "image_version": 18,
     "alt": "تغطية استعدادات مواجهة برشلونة ومانشستر سيتي في دوري أبطال أوروبا",
     "source": "CNN Arabic",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr1KVrfs-B1E6guMCkv81ofKXn-eP-s8GQdSAY1c33PDhr13g7rdffQnERDZU",
-    "title": "Google Trends photo",
-    "author": "CNN Arabic",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

@@ -110,22 +110,21 @@
   "slug": "10620b7cb88e789b",
   "created_at": "2026-12-17T04:14:41.360624+05:30",
   "image": {
-    "path": "images/10620b7cb88e789b-a0e20abfe93e.jpg",
-    "upload_pending": true,
+    "path": "images/10620b7cb88e789b.jpg",
+    "image_version": 18,
     "alt": "منصة إحكام تبدأ إصدار صكوك التملك العقاري للمستفيدين",
     "source": "صحيفة سبق الإلكترونية",
-    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsxHqJy_Orf7Dg4ut97qtKHFt4xN3XTbSlSDWrqn7LzfnWQpuBuhIUCMwRB-s",
-    "title": "Google Trends photo",
-    "author": "صحيفة سبق الإلكترونية",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 301,
+    "original_height": 167,
+    "output_width": 301,
+    "output_height": 167
   }
 }

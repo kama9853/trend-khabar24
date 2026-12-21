@@ -75,22 +75,21 @@
   "slug": "8e46d3b944994cfe",
   "created_at": "2026-12-20T00:30:22.718586+05:30",
   "image": {
-    "path": "images/8e46d3b944994cfe-495ffbdcf808.jpg",
-    "upload_pending": true,
+    "path": "images/8e46d3b944994cfe.jpg",
+    "image_version": 18,
     "alt": "RB Leipzig schließt Winter-Transfer von Antonio Nusa aus",
     "source": "Transfermarkt",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvesTN9clqAGhC5lP0CsnT5YClFjKZfMi9_e6sPE47SUF-lnEDDhOn8uKrXPQ",
-    "title": "Google Trends photo",
-    "author": "Transfermarkt",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

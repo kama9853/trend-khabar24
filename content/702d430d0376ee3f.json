@@ -75,22 +75,21 @@
   "slug": "702d430d0376ee3f",
   "created_at": "2026-12-14T17:30:51.784699+05:30",
   "image": {
-    "path": "images/702d430d0376ee3f-6cf851a4fb0b.jpg",
-    "upload_pending": true,
+    "path": "images/702d430d0376ee3f.jpg",
+    "image_version": 18,
     "alt": "Illinois Projected to Take No. 1 Spot in NCAA Basketball Rankings Following Houston Upset",
     "source": "ESPN",
-    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3wNB6HFb-oDh2uBOsKxZbz9bnMxubmLxWsZhMWfZDxJE3NY6LoZ5y313hlu0",
-    "title": "Google Trends photo",
-    "author": "ESPN",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
   }
 }

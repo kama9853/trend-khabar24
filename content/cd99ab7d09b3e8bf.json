@@ -69,22 +69,21 @@
   "slug": "cd99ab7d09b3e8bf",
   "created_at": "2026-12-18T01:54:31.723301+05:30",
   "image": {
-    "path": "images/cd99ab7d09b3e8bf-307f94109e89.jpg",
-    "upload_pending": true,
+    "path": "images/cd99ab7d09b3e8bf.jpg",
+    "image_version": 18,
     "alt": "Kauno Žalgiris x Freiburg: Onde assistir ao jogo da Liga Conferência",
     "source": "Goal.com",
-    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGTiMt5c6aQyCmMbveurSFzSBfNEXPHloxGQGG_f7jwaTP9nYlvkkE3iJ0RMs",
-    "title": "Google Trends photo",
-    "author": "Goal.com",
-    "license": "Original news-feed image; reuse rights not verified",
-    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
-    "feed_image": true,
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
     "fallback": false,
-    "image_version": 25,
-    "image_engine": 25,
     "generated": false,
     "graphic": false,
-    "contextual": false,
-    "modified": true
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
   }
 }
