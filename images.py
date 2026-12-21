@@ -5,8 +5,8 @@ import requests
 from PIL import Image, ImageOps, ImageStat, ImageDraw, ImageEnhance, ImageFilter
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'public'/'images'
-VERSION=23
-ENGINE=23
+VERSION=24
+ENGINE=24
 KEYS=[os.getenv('GEMINI_API_KEY'+('_'+str(i) if i>1 else ''),'').strip() for i in range(1,5)]
 KEYS=[k for k in KEYS if k]
 S=requests.Session(); S.headers['User-Agent']='TrendKhabar24/14 (news image attribution; github.com/kama9853/trend-khabar24)'
@@ -104,53 +104,29 @@ def save(im,a,meta,generated=False):
     return dict(meta,**storage,alt=('AI-generated illustration: ' if generated else 'Reference photo: ')+str(a['title']),fallback=False,image_version=VERSION,image_engine=ENGINE,generated=generated,modified=True)
 
 def create(a):
-    """Use only pictures delivered with the Google Trends news item.
-
-    No Commons/Openverse/stock-photo search is performed. The first choice is
-    the trend item's own picture, followed by pictures embedded in that same
-    trend RSS item's related news entries.
-    """
+    """Use only the real photo attached directly to this news item. No search or AI."""
     ref = a.get('trend_image_reference') or {}
-    candidates = []
-    if isinstance(ref, dict):
-        if ref.get('url'):
-            candidates.append({
-                'url': ref.get('url'),
-                'source': ref.get('source') or '',
-                'title': a.get('topic') or a.get('title') or 'Google Trends news image',
-                'author': ref.get('source') or '',
-                'license': 'Source-feed image; rights not verified',
-                'license_url': ''
-            })
-        related = ref.get('related') or []
-        if isinstance(related, list):
-            for item in related:
-                if not isinstance(item, dict) or not item.get('url'):
-                    continue
-                candidates.append({
-                    'url': item.get('url'),
-                    'source': item.get('source') or item.get('article_url') or '',
-                    'title': item.get('title') or a.get('title') or 'Related news image',
-                    'author': item.get('source') or '',
-                    'license': 'Source-feed image; rights not verified',
-                    'license_url': ''
-                })
-
-    seen = set()
-    for meta in candidates:
-        url = meta.get('url')
-        if not isinstance(url, str) or not url.startswith('https://') or url in seen:
-            continue
-        seen.add(url)
-        try:
-            im = picture(download(url))
-            # Keep the supplied image intact except for standard resize/format optimization.
-            meta['verification'] = 'Image URL supplied with this Google Trends news item; event identity not independently verified'
-            meta['feed_image'] = True
-            return save(im, a, meta)
-        except Exception as e:
-            print('FEED IMAGE UNAVAILABLE', type(e).__name__, flush=True)
-    return None
+    if not isinstance(ref, dict) or not ref.get('url'):
+        return None
+    url = ref.get('url')
+    if not isinstance(url, str) or not url.startswith('https://'):
+        return None
+    meta = {
+        'url': url,
+        'source': ref.get('source') or '',
+        'title': a.get('topic') or a.get('title') or 'News source photograph',
+        'author': ref.get('author') or ref.get('source') or '',
+        'license': ref.get('license') or 'Source-feed image; rights not verified',
+        'license_url': ref.get('license_url') or '',
+        'verification': 'Image supplied directly with this news item; event identity not independently verified',
+        'feed_image': True,
+    }
+    try:
+        im = picture(download(url))
+        return save(im, a, meta)
+    except Exception as e:
+        print('SOURCE PHOTO UNAVAILABLE', type(e).__name__, flush=True)
+        return None
 
 # Conservative metadata-only reference search, independent of Gemini.
 CONTEXTS = [
@@ -299,12 +275,7 @@ def cloudflare_image(a):
 
 def main():
     files=list((ROOT/'content').glob('*.json'))
-    vision_blocked=False
-    generation_blocked=False
-    cf_blocked=False
-    cf_attempts=0
     deadline=time.monotonic()+40*60
-    processed=0
     def priority(p):
         try:
             a=json.loads(p.read_text(encoding='utf-8'))
@@ -312,61 +283,29 @@ def main():
         except Exception: return ('','',0)
     for p in sorted(files,key=priority,reverse=True):
         if time.monotonic()>=deadline:
-            print("TIME BUDGET REACHED; remaining articles next run",flush=True); break
+            print('TIME BUDGET REACHED; remaining articles next run',flush=True); break
         try:
             a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
             if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
             old=a.get('image') or {}
-            if old.get('image_engine') == ENGINE and not old.get('generated') and not old.get('graphic') and not old.get('fallback') and (old.get('remote_url') or local_path(old)): continue
-            # Preserve existing approved images until a replacement succeeds.
-            if a.get('image_retry_version')==ENGINE and float(a.get('image_retry_after') or 0)>time.time(): continue
-            if vision_blocked and cf_blocked and generation_blocked:
-                print('::warning::All image providers deferred; remaining queue preserved',flush=True); break
-            processed+=1
-            new=None
-            try:
-                # 1) Use only the image attached to this Google Trends news item.
-                new=create(a)
-            except Deferred as e:
-                print('FEED IMAGE DEFERRED',str(e),flush=True)
-                if 'ImgBB' in str(e): raise
-            # 2) If the feed supplied no usable image, create a clearly labelled AI illustration.
-            if not new and not cf_blocked:
-                try:
-                    new=cloudflare_image(a)
-                except Deferred as e:
-                    print('CLOUDFLARE IMAGE DEFERRED',str(e),flush=True)
-                    cf_blocked=True
-            if not new and not generation_blocked:
-                try:
-                    context=json.dumps({k:a.get(k) for k in ('title','description','category','topic','country')},ensure_ascii=False)
-                    prompt=('Create a highly realistic-looking but clearly AI-generated editorial illustration for this news topic. '
-                            'Do not depict an identifiable real person, do not invent a specific real-world event, evidence, injury or crime scene. '
-                            'Use a plausible generic scene, natural photographic lighting, accurate contextual objects, landscape 16:9 composition. '
-                            'No text, logos, watermarks or agency marks. Topic: '+context)
-                    data=gemini(GEN,[{'text':prompt}],True)
-                    new=save(picture(data),a,dict(author='Trend Khabar 24 / AI',license='AI-generated illustration'),True)
-                except Deferred as e:
-                    print('AI IMAGE DEFERRED',str(e),flush=True)
-                    generation_blocked=True
+            if old.get('image_engine') == ENGINE and old.get('feed_image') and not old.get('generated') and not old.get('graphic') and (old.get('remote_url') or local_path(old)): continue
+            new=create(a)
             if not new:
-                a['image_retry_after']=int(time.time())+21600
-                a['image_retry_version']=ENGINE
-                write_article(p,a)
-                print('RETRY LATER',slug,flush=True)
+                if old.get('generated') or old.get('graphic') or old.get('contextual'):
+                    a.pop('image',None); write_article(p,a)
+                print('NO SOURCE PHOTO; image left blank:',slug,flush=True)
                 continue
             if old: a['previous_image']=old
-            a['image']=new; a.pop('image_retry_after',None); write_article(p,a)
-            print('IMAGE OK',slug,'GRAPHIC' if new.get('graphic') else 'ILLUSTRATION' if new.get('generated') else 'PHOTO',flush=True)
-        except Deferred as e:
-            print('PENDING',p.name,str(e),flush=True); break
-        except Exception as e: print('PENDING',p.name,type(e).__name__,flush=True)
-    # Retry hosting only after fresh images have been processed; never delete local copies.
+            a['image']=new; a.pop('image_retry_after',None); a.pop('image_retry_version',None)
+            write_article(p,a); print('SOURCE PHOTO OK',slug,flush=True)
+        except Exception as e:
+            print('IMAGE PROCESS ERROR',p.name,type(e).__name__,flush=True)
     if not HOST_BLOCKED:
         for p in sorted(files,key=priority,reverse=True):
             if time.monotonic()>=deadline: break
             try:
                 a=json.loads(p.read_text(encoding='utf-8')); m=a.get('image') or {}
+                if not m.get('feed_image') or m.get('generated') or m.get('graphic'): continue
                 f=local_path(m)
                 if not m.get('upload_pending') or not f: continue
                 m['remote_url']=upload_imgbb(f.read_bytes()); m.pop('upload_pending',None)
@@ -374,5 +313,5 @@ def main():
             except Deferred as e:
                 print('HOST SYNC DEFERRED',str(e),flush=True); break
             except Exception as e: print('HOST SYNC ERROR',type(e).__name__,flush=True)
-    print('Local cleanup disabled; original files retained',flush=True)
+    print('Image processing complete; AI and external photo search disabled.',flush=True)
 if __name__=='__main__': main()
