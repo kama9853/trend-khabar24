@@ -99,6 +99,17 @@
   "date": "2026-12-21",
   "slug": "951857000feb23af",
   "created_at": "2026-12-21T07:34:20.282386+05:30",
-  "image_retry_after": 1797865719,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/951857000feb23af-d3eba407e444.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: New Orleans Pelicans vs San Antonio Spurs: NBA Game Preview and Analysis",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

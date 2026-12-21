@@ -88,6 +88,17 @@
   "date": "2026-12-21",
   "slug": "9e47fd960e1e48e2",
   "created_at": "2026-12-21T14:09:42.662057+05:30",
-  "image_retry_after": 1797864406,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/9e47fd960e1e48e2-6712de1f4936.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: BBC Look East presenter Susie Fowler-Watt departs after 35-year career",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

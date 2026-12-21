@@ -84,6 +84,17 @@
   "date": "2026-12-21",
   "slug": "3a6e3a9290d84e64",
   "created_at": "2026-12-21T07:30:26.439745+05:30",
-  "image_retry_after": 1797865902,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/3a6e3a9290d84e64-0b640a2144e4.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Resultado del partido New Orleans Pelicans vs San Antonio Spurs",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

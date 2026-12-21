@@ -78,6 +78,17 @@
   "date": "2026-12-21",
   "slug": "0898f824107fd25b",
   "created_at": "2026-12-21T07:32:09.451169+05:30",
-  "image_retry_after": 1797865827,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/0898f824107fd25b-77be502e4c21.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Mulher dá à luz em via pública em Olinda com auxílio de bombeiros",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

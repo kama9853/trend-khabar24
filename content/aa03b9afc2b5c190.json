@@ -68,6 +68,17 @@
   "date": "2026-12-21",
   "slug": "aa03b9afc2b5c190",
   "created_at": "2026-12-21T07:34:11.827499+05:30",
-  "image_retry_after": 1797865722,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/aa03b9afc2b5c190-bcaaf8c72b52.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Minnesota Vikings Clear Myles Price for Week 15 Matchup Against Lions",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

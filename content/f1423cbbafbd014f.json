@@ -63,6 +63,17 @@
   "date": "2026-12-21",
   "slug": "f1423cbbafbd014f",
   "created_at": "2026-12-21T07:31:01.090320+05:30",
-  "image_retry_after": 1797865884,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/f1423cbbafbd014f-8d983cecf7bf.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: নিউজিল্যান্ডের কাছে ওয়ানডে সিরিজ হারল বাংলাদেশ নারী ক্রিকেট দল",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

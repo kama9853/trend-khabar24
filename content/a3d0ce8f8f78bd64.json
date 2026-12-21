@@ -79,6 +79,17 @@
   "date": "2026-12-21",
   "slug": "a3d0ce8f8f78bd64",
   "created_at": "2026-12-21T07:32:27.072235+05:30",
-  "image_retry_after": 1797865797,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/a3d0ce8f8f78bd64-2c2d977b94a1.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: বাংলাদেশে শৈত্যপ্রবাহ: পঞ্চগড়সহ বিভিন্ন জেলায় জনজীবন বিপর্যস্ত",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

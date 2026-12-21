@@ -62,6 +62,17 @@
   "date": "2026-12-21",
   "slug": "438e92352a1f726a",
   "created_at": "2026-12-21T13:52:58.112365+05:30",
-  "image_retry_after": 1797864491,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/438e92352a1f726a-29548cbf2088.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Weihnachtslieder: Gemeinsames Singen und Traditionen zur Festzeit",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

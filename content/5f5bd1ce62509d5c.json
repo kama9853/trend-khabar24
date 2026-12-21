@@ -63,6 +63,17 @@
   "date": "2026-12-21",
   "slug": "5f5bd1ce62509d5c",
   "created_at": "2026-12-21T07:36:13.123705+05:30",
-  "image_retry_after": 1797865304,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/5f5bd1ce62509d5c-01005424e05a.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: NBA : Les Cleveland Cavaliers s'imposent face au Utah Jazz",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

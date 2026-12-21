@@ -48,6 +48,17 @@
   "date": "2026-12-21",
   "slug": "09179e7eb9971a7f",
   "created_at": "2026-12-21T13:56:03.122249+05:30",
-  "image_retry_after": 1797864488,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/09179e7eb9971a7f-4676759d89ee.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: 中丸雄一の「よにのちゃんねる」復帰時期について二宮和也らが言及",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

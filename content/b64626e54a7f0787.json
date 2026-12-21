@@ -69,6 +69,17 @@
   "date": "2026-12-21",
   "slug": "b64626e54a7f0787",
   "created_at": "2026-12-21T07:32:00.900352+05:30",
-  "image_retry_after": 1797865829,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/b64626e54a7f0787-a1cccad1c232.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Atlanta Hawks vs. Oklahoma City Thunder: Previa del encuentro de la NBA",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

@@ -69,6 +69,17 @@
   "date": "2026-12-21",
   "slug": "a4d233aad10b0287",
   "created_at": "2026-12-21T07:33:45.916141+05:30",
-  "image_retry_after": 1797865739,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/a4d233aad10b0287-3ec98354a40a.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: 西武・甲斐野央がメジャー挑戦へ意欲、3年総額6.6億円で契約更改",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

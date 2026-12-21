@@ -73,6 +73,17 @@
   "date": "2026-12-21",
   "slug": "e6f337f42faa5c61",
   "created_at": "2026-12-21T13:52:09.792789+05:30",
-  "image_retry_after": 1797864495,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/e6f337f42faa5c61-a2cb85492f7e.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Marvel Comics Previews Daredevil #10 Ahead of December Release",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

@@ -108,6 +108,17 @@
   "date": "2026-12-21",
   "slug": "42f123b3c00d5339",
   "created_at": "2026-12-21T14:12:36.021706+05:30",
-  "image_retry_after": 1797864228,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/42f123b3c00d5339-feb80b178ce6.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: أيمن بهجت قمر يحذف مشاهد المنتصر بالله من كليب تكريم الفنانين ويعتذر لأسرته",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

@@ -58,7 +58,7 @@
   "date": "2026-12-09",
   "slug": "ffa771607122f193",
   "created_at": "2026-12-09T08:21:12.841266+05:30",
-  "image_retry_version": 22,
+  "image_retry_version": 23,
   "image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
     "source": "https://commons.wikimedia.org/w/index.php?curid=185703384",
@@ -76,5 +76,6 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883605
 }

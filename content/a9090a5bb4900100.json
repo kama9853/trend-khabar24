@@ -83,6 +83,17 @@
   "date": "2026-12-21",
   "slug": "a9090a5bb4900100",
   "created_at": "2026-12-21T07:32:35.755003+05:30",
-  "image_retry_after": 1797865792,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/a9090a5bb4900100-02187713ad5b.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Trey Wright Breaks Kyler Murray's Single-Season Yardage Record",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

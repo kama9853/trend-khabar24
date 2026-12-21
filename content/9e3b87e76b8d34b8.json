@@ -64,6 +64,17 @@
   "date": "2026-12-21",
   "slug": "9e3b87e76b8d34b8",
   "created_at": "2026-12-21T14:10:18.576881+05:30",
-  "image_retry_after": 1797864308,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/9e3b87e76b8d34b8-f2297036b07b.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Pierre Lemaitre interpelle les « boomers » en vue de la présidentielle 2027",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

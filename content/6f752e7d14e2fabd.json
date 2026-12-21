@@ -1,0 +1,71 @@
+{
+  "title": "Mutter und Tochter sitzen seit Wochen am Flughafen München fest",
+  "description": "Eine syrische Mutter und ihre vierjährige Tochter befinden sich seit mehreren Wochen im Transitbereich des Flughafens München, nachdem ihnen die Einreise verweigert wurde.",
+  "category": "Nachrichten",
+  "image_query": "Munich Airport terminal, transit area, airport security",
+  "keywords": [
+    "Mutter und Tochter Flughafen München",
+    "Einreise verweigert München",
+    "Transitbereich Flughafen München",
+    "syrische Mutter Tochter Flughafen"
+  ],
+  "paragraphs": [
+    "Eine syrische Mutter und ihre vierjährige Tochter harren laut Berichten von BR24, RTL und BILD seit mehreren Wochen im Transitbereich des Flughafens München aus. Den Berichten zufolge wurde den beiden Personen die Einreise nach Deutschland untersagt.",
+    "Wie unter anderem RTL und BILD berichten, ist das Ziel der beiden, zu dem in Deutschland lebenden Vater zu gelangen. Die Situation der beiden Reisenden dauert nach übereinstimmenden Medienberichten bereits seit mehreren Wochen an."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BR - Syrerin und Tochter verharren seit Wochen in Transitbereich | BR24",
+      "url": "https://www.br.de/nachrichten/bayern/syrerin-und-tochter-verharren-seit-wochen-in-transitbereich-am-muenchner-flughafen,Ve8ytOK"
+    },
+    {
+      "title": "RTL.de - Seit Wochen am Flughafen gefangen! Mutter und Tochter wollen zum Papa",
+      "url": "https://www.rtl.de/news/flughafen-muenchen-mutter-und-tochter-aus-syrien-sitzen-fest-id31668343.html"
+    },
+    {
+      "title": "BILD - Einreise untersagt: Mutter und Tochter (4) sitzen seit fünf Wochen am Flughafen",
+      "url": "https://www.bild.de/regional/muenchen/einreise-untersagt-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-6b27fa338046f03a1d38ec65"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mutter",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Mon, 21 Dec 2026 05:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZUF_m_aRaFab_SYfZqs5aYFQtOL4ElTIuETmjc3g9b4KkuvbQFa5WiAWcn3Y",
+    "source": "BR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Syrerin und Tochter verharren seit Wochen in Transitbereich | BR24",
+        "source": "BR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZUF_m_aRaFab_SYfZqs5aYFQtOL4ElTIuETmjc3g9b4KkuvbQFa5WiAWcn3Y"
+      },
+      {
+        "title": "Seit Wochen am Flughafen gefangen! Mutter und Tochter wollen zum Papa",
+        "source": "RTL.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIJDtWyc_wPSG8lpQTfRZlYp2g7vTBaF0eEvBCwPwaw5kg6Chl-ELfa40LfEY"
+      },
+      {
+        "title": "Einreise untersagt: Mutter und Tochter (4) sitzen seit fünf Wochen am Flughafen",
+        "source": "BILD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNC-fxEvnsMJfV0zxji58phe2lGKrf1IJdhcMPQ1fVyMVFFxql6dEortnD_Lw"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "6f752e7d14e2fabd",
+  "created_at": "2026-12-21T19:14:10.585340+05:30"
+}

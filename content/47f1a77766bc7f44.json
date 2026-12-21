@@ -79,6 +79,17 @@
   "date": "2026-12-21",
   "slug": "47f1a77766bc7f44",
   "created_at": "2026-12-21T07:34:29.111159+05:30",
-  "image_retry_after": 1797865668,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/47f1a77766bc7f44-439ccc727b20.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Samuel L. Jackson Questions Nick Fury's Absence from Avengers Films",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

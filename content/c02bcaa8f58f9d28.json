@@ -1,0 +1,78 @@
+{
+  "title": "ファミリーマートの新作スイーツとパンが話題に",
+  "description": "ファミリーマートで販売されている新作コラボスイーツやアイスがSNS等で注目を集めています。また、12月22日には新たなパン商品も発売されました。",
+  "category": "グルメ",
+  "image_query": "FamilyMart convenience store sweets bread",
+  "keywords": [
+    "ファミリーマート 新作スイーツ",
+    "ファミマ 新商品",
+    "ファミリーマート パン",
+    "ファミマ コラボスイーツ"
+  ],
+  "paragraphs": [
+    "ファミリーマートで展開されている新作コラボスイーツが、SNS上で「口溶けが最高」「リピートしている」といった声が上がるなど、高い人気を集めています。また、スイーツ通の間では、6層構造のアイスやスイーツの組み合わせも注目されています。",
+    "さらに、ファミリーマートでは2024年12月22日に新商品のパンが発売されました。「きなこクリームコロネ」や「クレームブリュレ風クイニーアマン」などがラインナップに加わっており、多様な新商品が展開されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 「母2個＋私6個買ってきた」 ファミマの“新作コラボスイーツ”が大人気 「めっちゃリピってる！」「柔らかめで口溶け最高」【実食レビュー】（ねとらぼ）",
+      "url": "https://news.yahoo.co.jp/articles/da8b616b864b4b07f88a6201242795f5a8cdd4e6"
+    },
+    {
+      "title": "ｄメニューニュース - 「相性ばっちり」「6層も重なってる」【ファミマ】スイーツ通おすすめ『新作アイス・スイーツ』",
+      "url": "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-3fc55329a89279458678cc63fc7a9733c6e7c99a"
+    },
+    {
+      "title": "えん食べ [グルメニュース] - 【12月22日発売】ファミリーマート 新商品パンまとめ「きなこクリームコロネ」「クレームブリュレ風クイニーアマン」など",
+      "url": "https://entabe.jp/62685/summary-familymart-december-22nd-new-release-bread"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ファミリーマート",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 21 Dec 2026 05:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2hWvNRTYdsGaTA-mvkBo6Zb2rSBj8gAUxJR-x6kll6WimndCPK1LAk0k4QnY",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "「母2個＋私6個買ってきた」 ファミマの“新作コラボスイーツ”が大人気 「めっちゃリピってる！」「柔らかめで口溶け最高」【実食レビュー】（ねとらぼ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2hWvNRTYdsGaTA-mvkBo6Zb2rSBj8gAUxJR-x6kll6WimndCPK1LAk0k4QnY"
+      },
+      {
+        "title": "【12月22日発売】ファミリーマート 新商品パンまとめ「きなこクリームコロネ」「クレームブリュレ風クイニーアマン」など",
+        "source": "えん食べ [グルメニュース]",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcFg0bgLe1XlZWMdY_IKahL7nLMiYN9fzK3kb12IkRN9jTn619VeDP8w9Pt1k"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "c02bcaa8f58f9d28",
+  "created_at": "2026-12-21T19:16:49.913934+05:30",
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/c02bcaa8f58f9d28-c70119accc5d.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: ファミリーマートの新作スイーツとパンが話題に",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
+}

@@ -63,7 +63,7 @@
   "date": "2026-12-19",
   "slug": "b585d99b27f2bea9",
   "created_at": "2026-12-19T14:15:11.175808+05:30",
-  "image_retry_version": 22,
+  "image_retry_version": 23,
   "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Waxing_Gibbous_%285837031188%29.jpg/1280px-Waxing_Gibbous_%285837031188%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Waxing_Gibbous_(5837031188).jpg",
@@ -81,5 +81,6 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883468
 }

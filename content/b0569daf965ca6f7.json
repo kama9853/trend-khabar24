@@ -1,0 +1,66 @@
+{
+  "title": "Onda de frio derruba temperaturas em 11 estados brasileiros",
+  "description": "Uma frente fria causa queda acentuada nas temperaturas em diversas regiões do Brasil, atingindo mínimas de 16°C em 11 estados.",
+  "category": "Clima",
+  "image_query": "weather map Brazil, cold front, thermometer, climate change",
+  "keywords": [
+    "onda de frio",
+    "previsão do tempo",
+    "queda de temperatura",
+    "clima no Brasil"
+  ],
+  "paragraphs": [
+    "Uma recente onda de frio tem impactado o território brasileiro, provocando uma queda significativa nas temperaturas. De acordo com informações do jornal O Tempo, o fenômeno climático levou os termômetros a registrarem mínimas de 16°C em 11 estados do país.",
+    "Enquanto diversas regiões enfrentam o resfriamento, a previsão do tempo para outras localidades, como São Caetano, em Pernambuco, indica condições distintas, com sol e presença de nuvens, sem previsão de chuva, conforme reportado pelo G1."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Previsão do tempo hoje para São Caetano (PE): Sol com algumas nuvens; não chove",
+      "url": "https://g1.globo.com/pe/caruaru-regiao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-caetano-pe-sol-com-algumas-nuvens-nao-chove.ghtml"
+    },
+    {
+      "title": "O Tempo - Onda de frio derruba termômetros e leva mínima a 16°C em 11 estados",
+      "url": "https://www.otempo.com.br/tempo/2026/12/21/onda-de-frio-derruba-termometros-e-leva-minima-a-16c-em-11-estados"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "onda de frio",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 21 Dec 2026 04:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-AU7W4hmL7KLnzPTYnB2jxVlbG0l70U2B7a0JjurLJF7oHM8NMXgCLxcC0x0",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para São Caetano (PE): Sol com algumas nuvens; não chove",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-AU7W4hmL7KLnzPTYnB2jxVlbG0l70U2B7a0JjurLJF7oHM8NMXgCLxcC0x0"
+      },
+      {
+        "title": "Onda de frio derruba termômetros e leva mínima a 16°C em 11 estados",
+        "source": "O Tempo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhg8K4mxw8BA5GwERiOw2s6OGCDKi1Q8l4WOVJbMtLOq0QSkcEKpaZfvnLRXs"
+      },
+      {
+        "title": "Previsão do tempo hoje para Iati (PE): Sol com algumas nuvens; não chove",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Tj6ZKBOm0_wxX6iuHEg9nMPxW3sDRALE67VtHGz5gBVi5puqxyjYznJL9L4"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "b0569daf965ca6f7",
+  "created_at": "2026-12-21T19:15:49.309931+05:30"
+}

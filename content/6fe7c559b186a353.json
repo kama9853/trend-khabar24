@@ -113,6 +113,17 @@
   "date": "2026-12-21",
   "slug": "6fe7c559b186a353",
   "created_at": "2026-12-21T07:36:21.808801+05:30",
-  "image_retry_after": 1797865302,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/6fe7c559b186a353-771a7a5dcf17.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Resultados del Sueldazo de la ONCE: sorteo del 20 de diciembre de 2026",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

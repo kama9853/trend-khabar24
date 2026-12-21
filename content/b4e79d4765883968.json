@@ -68,7 +68,7 @@
   "date": "2026-12-13",
   "slug": "b4e79d4765883968",
   "created_at": "2026-12-13T13:46:25.924427+05:30",
-  "image_retry_version": 22,
+  "image_retry_version": 23,
   "image": {
     "url": "https://live.staticflickr.com/65535/54517636644_a0294df142_b.jpg",
     "source": "https://www.flickr.com/photos/44124348109@N01/54517636644",
@@ -86,5 +86,6 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883561
 }

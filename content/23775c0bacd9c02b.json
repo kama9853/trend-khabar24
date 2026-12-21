@@ -63,6 +63,17 @@
   "date": "2026-12-21",
   "slug": "23775c0bacd9c02b",
   "created_at": "2026-12-21T13:58:20.931913+05:30",
-  "image_retry_after": 1797864481,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/23775c0bacd9c02b-421fdff50cb7.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Northern Lights Forecast: NOAA Issues Geomagnetic Storm Watch",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

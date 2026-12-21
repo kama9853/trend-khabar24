@@ -95,5 +95,7 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883535,
+  "image_retry_version": 23
 }

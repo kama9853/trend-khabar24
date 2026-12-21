@@ -63,6 +63,17 @@
   "date": "2026-12-21",
   "slug": "08b7236126170c5c",
   "created_at": "2026-12-21T13:58:45.432847+05:30",
-  "image_retry_after": 1797864478,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/08b7236126170c5c-204a1f58f415.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: ARD und ZDF: Programm-Neuordnung führt zu Sender-Einstellungen",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

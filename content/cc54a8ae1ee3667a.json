@@ -73,6 +73,17 @@
   "date": "2026-12-21",
   "slug": "cc54a8ae1ee3667a",
   "created_at": "2026-12-21T14:09:33.944455+05:30",
-  "image_retry_after": 1797864409,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/cc54a8ae1ee3667a-af2c09cfcb3b.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Is Thor Really Dead in Avengers: Doomsday? Current Reports Analyzed",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

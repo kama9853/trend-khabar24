@@ -88,6 +88,17 @@
   "date": "2026-12-21",
   "slug": "06652a83580e4d74",
   "created_at": "2026-12-21T14:02:40.493746+05:30",
-  "image_retry_after": 1797864464,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/06652a83580e4d74-76d9c0e3a8e6.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: ২০২৭ শিক্ষাবর্ষের প্রাথমিক বিদ্যালয়ের ক্লাস রুটিন প্রকাশিত",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }

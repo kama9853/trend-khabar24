@@ -79,7 +79,7 @@
   "date": "2026-12-19",
   "slug": "5768863432e557eb",
   "created_at": "2026-12-19T08:12:29.433254+05:30",
-  "image_retry_version": 22,
+  "image_retry_version": 23,
   "image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Shohei_Otani_2024-01-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "source": "https://commons.wikimedia.org/wiki/File:Shohei_Otani_2024-01-02.jpg",
@@ -97,5 +97,6 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883474
 }

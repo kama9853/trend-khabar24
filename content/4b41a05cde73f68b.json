@@ -74,7 +74,7 @@
   "date": "2026-12-11",
   "slug": "4b41a05cde73f68b",
   "created_at": "2026-12-11T03:17:05.838631+05:30",
-  "image_retry_version": 22,
+  "image_retry_version": 23,
   "image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped1).jpg",
@@ -92,5 +92,6 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  }
+  },
+  "image_retry_after": 1797883583
 }

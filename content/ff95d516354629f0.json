@@ -84,6 +84,17 @@
   "date": "2026-12-21",
   "slug": "ff95d516354629f0",
   "created_at": "2026-12-21T13:52:29.311466+05:30",
-  "image_retry_after": 1797864494,
-  "image_retry_version": 22
+  "image_retry_version": 22,
+  "image": {
+    "author": "Trend Khabar 24 / Cloudflare FLUX",
+    "license": "AI-generated illustration",
+    "path": "images/ff95d516354629f0-a21783eb67ea.jpg",
+    "upload_pending": true,
+    "alt": "AI-generated illustration: Winter Weather Impacts Across Metro Vancouver",
+    "fallback": false,
+    "image_version": 23,
+    "image_engine": 23,
+    "generated": true,
+    "modified": true
+  }
 }
