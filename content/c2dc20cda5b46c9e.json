@@ -1,35 +1,40 @@
 {
-  "title": "توقعات بتسارع نمو الاقتصاد السعودي إلى 7.3% في 2027",
-  "description": "توقعات إيجابية من وكالة ستاندرد آند بورز تشير إلى تسارع وتيرة نمو الاقتصاد السعودي بحلول عام 2027، مع استمرار التطورات في القطاعات التجارية والبنية التحتية.",
+  "title": "توقعات فيتش لنمو الاقتصاد السعودي في 2027",
+  "description": "رفعت وكالة فيتش توقعاتها لنمو الاقتصاد السعودي إلى 8.7% خلال عام 2027، وسط مؤشرات إيجابية في القطاعات المالية والتقنية بالمملكة.",
   "category": "اقتصاد",
-  "image_query": "Saudi Arabia economic growth skyline",
+  "image_query": "Saudi Arabia economy growth, financial district Riyadh",
   "keywords": [
     "نمو الاقتصاد السعودي",
-    "توقعات ستاندرد آند بورز",
-    "اقتصاد المملكة 2027",
-    "نمو السجلات التجارية"
+    "توقعات فيتش للاقتصاد",
+    "النمو الاقتصادي في السعودية",
+    "اقتصاد المملكة 2027"
   ],
   "paragraphs": [
-    "توقعت وكالة التصنيف الائتماني \"ستاندرد آند بورز\" أن يشهد الاقتصاد السعودي تسارعاً في معدلات النمو ليصل إلى 7.3% خلال عام 2027، وفقاً لما أوردته صحيفة الشرق الأوسط.",
-    "وفي سياق متصل بالنشاط الاقتصادي المحلي، أشارت جريدة الجزيرة إلى رصد نمو في السجلات التجارية الخاصة بأنشطة البنية التحتية في المملكة، مما يعكس حيوية القطاعات التنموية في البلاد."
+    "رفعت وكالة التصنيف الائتماني \"فيتش\" سقف توقعاتها لنمو الاقتصاد السعودي ليصل إلى 8.7% خلال عام 2027، وفقاً لما أوردته منصة \"مباشر\".",
+    "يأتي هذا في وقت يشهد فيه القطاع المالي في المملكة حراكاً لدعم نمو الاستثمارات، حيث ناقش وزير الاستثمار ورئيس مجلس هيئة السوق المالية سبل تعزيز هذا النمو، كما أشارت صحيفة \"الوطن\" إلى أن التمويل بالجملة يقود نمو الائتمان لدى أكبر 10 بنوك سعودية، بينما سجلت الأنشطة التقنية نمواً بنسبة 31% خلال عام 2026 مدفوعة بالذكاء الاصطناعي بحسب \"الشرق الأوسط\"."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    5,
-    7
+    8,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "الشرق الأوسط - «ستاندرد آند بورز» تتوقع تسارع نمو الاقتصاد السعودي إلى 7.3 % في 2027 - الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQV0ZBZ0Rrd1pHTlJqd1NkWGREcmZWTVpiSzBaenB0X3kxTVB5OHJITW9Fd0FhaTJmbXJyU0VSNUU2S0prVENULTMtazZQWVB1UjJtamgxTXYxTXF2Wkd3NHFodFRpMXFRSzN0dkYtaEI1TDhROVpzOFdrV3JJZWMxUUxxYXBJWlZPanZCb2RqQTFWbkxKbzl5aEhCQWh3eVdlNkNZWkRvNHJSbXY3ajR0bmtIR0I0bDFpdkdNSVE1REwtdkctaWtqWGNCMWdTaHlsekVHQXdDMnk4eWxVZXhsUkYzZTFEa2pTdDhFd2NiR3ZrLS1iSUhaV3JWU0FzRHFBemZ1SjVhQ2dkT09QZFRLOXZvTmJMVDhtRi1CMTV5V3lMc1Q1QmlDNURMTUdXNjVBbDFVVHpLbXExaGl5aEVHNXZ1M1FTN1pmRWFRZ0lxei1HeVZNWW9wUGJwd0VvTjc3T2RBNWNjOUdHaGdqUGVILUhfYnB2WnhnRVo1MWRxYTZEeERkejhUU2Q0b3hTYW5ieUdlYVV1UlRYWnBJQzRFdUtNc3pTUy1laEd3eE5pUTN0RkUwdWtnVjFWMl92OU12SHZWRW9ocjc1djZfUXpUbmpGZnRSMzNuTzhydE4zVDZVcHVzSzFmZjkxQUZGUkVBaVdzZ2FlcDY1ZDZJcTltT0cxY2FlMnN0RVNSZG5fcXQ?oc=5"
+      "title": "الشرق الأوسط - الذكاء الاصطناعي يقود نمو الأنشطة التقنية في السعودية بـ31 % خلال 2026 - الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQRWhJbnBmdnBMbDB5Vm5iRktCbUhSYmJ0OGp3RkVHU2h1RVNxaFRFMS1RM0FtYXFNS2VJb256LU1WblROOGt0OGhlYmVMTWozTllIa1pBUThTeldBbGxGTTJDeERrZFhqRTcySHNTVlRKR3RFTTM0R0xVRlVPSU1lX1RfV2o0ZURaZmM5LXhMU3JRdnJmMVBCeVQzamVTcFdkRXVzQktfRjlabW85b1UzNGZEc21xODVKck1TQy0zQzlFQnFXN1FWN2RfYUFRbHIwZVBsM1ZWdTB1N1hTdG1CeElwU1VySTFMSnFNS1NyQkJzb1dqblFNN180R0JUMzVyNHp3bE5aNTV4cFM3ZWM3TUljblNpdmptR05mdnZ0LXVhTTZSMDVRYzRmcVowdW5oQ3VRZ3BNM0FocnpYUHRnTnBZVktmYWw5Rk1PdkZDZzYzTF9fbHVGdC11a2k1N3JKc2psR1I0OXFEZ2I1ZnBEZDlUNnBsTFhPbzBWcnJwRTU2VnFuMDVUYXBKVkZiLWxtMGI2YURUWERXZFRVMzBHR1pOb0wzRUY2d0RBb2NZdERfV3plZTBGNks1THZNYzFwN3ZlSlRCaFZxUVZYUnF5WkxhNzBvZWNDdi1TMlhJekR1Z3MyZjhJMXA2alZkT0FLTkMwMzE1T2FnRkwxNGl1dExyOTVIZWFfWEJ5Qkt2Zm8xMVRlSENMb05Oc3RoVE9LelhaTkF1LXlWbXRtaWVPQ1JGWkQzS2s?oc=5"
     },
     {
-      "title": "جريدة الجزيرة - «التجارة»: نمو السجلات التجارية لأنشطة البنية التحتية - جريدة الجزيرة",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40WHg0aWNlUFprRDhfLW9SV3VwRnk5WmVyR2dncExEV2hYUU9KNUhMLS1Jck4wOTZxd2pVR3VScVhXcU9xeC1la0FhQ1VWb1lDZjg3WGxVWlp2WFc0?oc=5"
+      "title": "صحيفة الوطن - التمويل بالجملة يقود نمو الائتمان لدى أكبر 10 بنوك سعودية - صحيفة الوطن",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNTXhYWjUzMTZSOERYclNqZXZXNU9JYU1VbmZHa0VCTzlUN3l6TFA5VlczSWV1RjJJQW92WjluZlNpWnN3V3VYNWNfbGh1VHNqSkhIS19fdUYyb2Y3U0d2S0d4dnBsa1JRanhQZW9yaDN1YW1EbVZVam9mX0toUmhOR01SdEdNWUEtVmdtTlBlUTg5bEFrQV85TFV1a0Z4Z2tobEhmZmhJQlBmWldnbzNkMnRlWWlYWnJRWlBCRXVkS1FzZGZIWS1DNnRPYm1aZXBaT21STG9WbUJ0Zk9MZHNTdm5oTXBTVTh2Nm9jZmwzX0NnUncycmhxUFlIM2EwZ2x3Y0VuQWRNQUwyTVZYdVozZTloMWt1UEU0bmxSOEFGVjQxc3djVC16bXdTcWxFYzNfZnY0RVhRTzhoN1V3Sm5YMTFwbWNNVVNtc0ZBa1h4bGJ5WjJySEhGSFhwQlVuMlFwV2E1S1Z3TUJSUG5WRm1wQ1J6TUxNQVk?oc=5"
+    },
+    {
+      "title": "مباشر - \"فيتش\" ترفع سقف توقعاتها لنمو الاقتصاد السعودي إلى 8.7% في 2027 - مباشر",
+      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQaVEyejN0bVlPV29aZ2ZETEJzYVZCREJqYjNJZDVqRjM0VkxzRTdRclYwa2QtbG15M09wODdzRFZwMXJ4Z1RiWHJwU3R2S19jTVpOOGdqR2Y4eDhJQnQtLVRHbFp2dUJyREl4WmNpaW12RHVSWmJDM1JpZVBjQmx2Nkl3RlhwTFctMGt4a3FLMml0bzJZbDIwMHVqZ0dyNVVSa2kwU0xrbnRyS19Xb0JQSmdQRkJZYnRaYmhyOVNYMElJYjNEN1Q0cVgzZmZ3VXBsSXh4Nm1KX0hNUUlubmtaLVFjb2RlT083aGdMSjBfdzkzNmV0VDlNU0dCUWNlYVZXbDNKUjI3RlpBTzFRb3VpaGR4bm5OZS1xczFBUzVaQVRySXpJREV0SEFZYnR1cV9HWDVtTkNpSUhBdEdpc1VQVUtzSGF3WmtSNUZvRkJEb0s1Mmx1bUdLY0NMc0MwQkM5bTFwbVNuYjJUS3VwRElpWVVhekNOYWNjTHhpNTNVX1pMaE1HTm5OVEtzS0Rsdm9ZU1UyRWpNM1ItVzJfZEJmSTZMeEUwRDdRUk10UkpRX29JeVZLaFZRRkZJUlZJa3pG?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ar",
   "country": "Saudi Arabia",
   "geo": "SA",
@@ -37,30 +42,32 @@
   "topic": "نمو",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 12 Dec 2026 21:30:00 -0800",
+  "trend_date": "Sun, 20 Dec 2026 22:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5rbXsS0gA-Gp7E2C1EbltltoaDOjSIVEKjxKvhHWtI7OgsAa_j1TEgIBc4B0",
-    "source": "بوابة أخبار اليوم الإلكترونية",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEBXN513MXaXY7qLm9Lf8I9mZTqvxYSOQ40MD-fMt6R9nhnk_rQQjCRyloMm0",
+    "source": "جريدة الشرق",
     "publish_allowed": false,
     "related": [
       {
-        "title": "10.32 مليار دولار قيمة التبادل التجاري بين مصر ودول غرب أوروبا خلال 8 أشهر من 2026",
-        "source": "بوابة أخبار اليوم الإلكترونية",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5rbXsS0gA-Gp7E2C1EbltltoaDOjSIVEKjxKvhHWtI7OgsAa_j1TEgIBc4B0"
+        "title": "صندوق النقد الدولي يتوقع نمو الاقتصاد القطري 18.8 بالمئة في 2027",
+        "source": "جريدة الشرق",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEBXN513MXaXY7qLm9Lf8I9mZTqvxYSOQ40MD-fMt6R9nhnk_rQQjCRyloMm0"
       },
       {
-        "title": "شعبة المصدرين تكشف فرص المنتجات المصرية في الأسواق الأفريقية",
-        "source": "شبكة تواصل الإخبارية",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1t_zLASpQbSiUI9p3lYacc_gG_h8DkyJYsS8bF8a1wtR9ARfDR7F5dFZEMvc"
+        "title": "قطر تشد حزام الإنفاق في 2027",
+        "source": "زاد الاردن الاخباري",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkhgI7iccI-jQF6sHgK0kw-R2ho7XLHjN2QilGkZ_iNadcI76njXPmX56F5iU"
       },
       {
-        "title": "حزمة التسهيلات الضريبية الثانية تدعم الأنشطة التصديرية.. والضرائب تصدر دليلاً إرشادياً شاملاً للخدمات",
-        "source": "بوابة الأهرام",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDgvaManwaQGwPDFHfzkdRQcJyiDW1URD2GP8lyK2FU2s5nCzwMM1yvP6bVN8"
+        "title": "ضوء أخضر.. حصاد العام ليس مجرد قائمة من الأرقام",
+        "source": "جريدة الراية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnxHwLXK1NFRYvN_3Zwi1BCzpvL1B-oHehi0ay2_K_3lNogJV3_HeHX7E0Tks"
       }
     ]
   },
-  "date": "2026-12-13",
+  "date": "2026-12-21",
   "slug": "c2dc20cda5b46c9e",
-  "created_at": "2026-12-13T13:55:10.302024+05:30"
+  "created_at": "2026-12-21T14:08:41.232272+05:30",
+  "image_retry_after": 1797864421,
+  "image_retry_version": 22
 }

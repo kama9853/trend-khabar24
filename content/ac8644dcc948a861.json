@@ -1,0 +1,71 @@
+{
+  "title": "Le tribunal judiciaire de Saint-Étienne visé par des engins incendiaires",
+  "description": "Le tribunal judiciaire de Saint-Étienne a été la cible d'une attaque à l'aide d'engins incendiaires artisanaux, entraînant l'ouverture d'une enquête.",
+  "category": "Faits divers",
+  "image_query": "Saint-Etienne courthouse building",
+  "keywords": [
+    "tribunal de Saint-Étienne",
+    "attaque tribunal Saint-Étienne",
+    "engins incendiaires tribunal",
+    "faits divers Saint-Étienne"
+  ],
+  "paragraphs": [
+    "Le tribunal judiciaire de Saint-Étienne a été visé par plusieurs engins incendiaires artisanaux, selon des informations rapportées par plusieurs médias dont Franceinfo, Le Figaro et BFM. L'attaque a provoqué des dommages sur la façade de l'édifice.",
+    "Une enquête a été ouverte pour faire la lumière sur cet événement. À ce stade, les autorités n'ont pas communiqué sur d'éventuels suspects ou sur les motivations précises derrière cet acte visant l'institution judiciaire."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - Le tribunal de Saint-Etienne visé par cinq engins incendiaires artisanaux",
+      "url": "https://www.franceinfo.fr/faits-divers/le-tribunal-de-saint-etienne-vise-par-cinq-engins-incendiaires-artisanaux_8338224.html"
+    },
+    {
+      "title": "Le Figaro - Saint-Étienne : le tribunal judiciaire visé par des engins artisanaux",
+      "url": "https://www.lefigaro.fr/faits-divers/saint-etienne-le-tribunal-judiciaire-vise-par-des-engins-artisanaux-20261221"
+    },
+    {
+      "title": "BFM - Cinq engins incendiaires lancés sur le tribunal de Saint-Étienne, une enquête ouverte - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2VyR0lYZnl5OWNYQ3BveXdLUmZ3QThpTGp0bmNYY1VYb3FhMG83cGhGZzEyRHRkckV5b21qejhYVkhqQ3FKM3VNR21lVmlnSHR2Mjg2N1VSUVNMalMydjRnSjQ5cHc2RkpwLUR1NXBTQ2czQWZJUkNUT0g3ZnhFS0dOUXhaYnFRWFQ2ODVndDU5bkJoZTYyUG9VSmVpaHpOckU1Q29ldThjaDF6SkdYNmF0SjJFRFNwZFBPcjZNb1ozZXEzd2Vob2FHOENNYnRoZXJuOE1paDA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tribunal",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1q5or3zgd-N4QaueORcxJZ50DZ0AttbT2FK-k6jb17g5HfOdZk0nFlULGx2k",
+    "source": "franceinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Le tribunal de Saint-Etienne visé par cinq engins incendiaires artisanaux",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1q5or3zgd-N4QaueORcxJZ50DZ0AttbT2FK-k6jb17g5HfOdZk0nFlULGx2k"
+      },
+      {
+        "title": "Saint-Étienne : le tribunal judiciaire visé par des engins artisanaux",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUhgyFVq253QuM6X9HsGwt5APIPRF5yy22TwkJjQoLByQajZE8YvVsY11yfFI"
+      },
+      {
+        "title": "Actu Saint-Étienne - Saint-Étienne : le tribunal judiciaire visé par des engins artisanaux, ce qu'il s'est passé",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSTeXVW0KqtgqbOeurvRGtl_MCPADC3xGmGXhvPjAgvMkdLVvoS5ODfud7ALs"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "ac8644dcc948a861",
+  "created_at": "2026-12-21T13:53:10.383960+05:30"
+}

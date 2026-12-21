@@ -1,0 +1,68 @@
+{
+  "title": "Northern Lights Forecast: NOAA Issues Geomagnetic Storm Watch",
+  "description": "NOAA has issued a G1 geomagnetic storm watch as aurora forecasts remain uncertain for the weekend.",
+  "category": "Science and Environment",
+  "image_query": "aurora borealis night sky",
+  "keywords": [
+    "northern lights forecast",
+    "geomagnetic storm watch",
+    "aurora visibility",
+    "NOAA space weather"
+  ],
+  "paragraphs": [
+    "The National Oceanic and Atmospheric Administration (NOAA) has issued a G1 geomagnetic storm watch, according to reports from Peradaban.id and Nacionale. The alert, which covers the period from Sunday night into Monday, highlights the ongoing challenges in providing precise predictions for the northern lights.",
+    "While solar activity has recently driven increased aurora sightings, experts note that forecasting remains difficult due to factors such as the sun's magnetic blind spots. As reported by Space and Around Prague, scientists are exploring whether artificial intelligence could eventually improve the accuracy of these aurora forecasts."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Nacionale - Can you see the northern lights tonight? NOAA expects a minor storm Sunday night into Monday - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFgwX2gxQjU5ZDVIYmVwOG9wLU1yQmNjUGd0UTVRX2tTWkRtUTIzM3B3MFg0a21iLTE2WEN0RFBKRjEwV1JTLUxQQ1FVQ0JYYTRGb1NpRVNBVlhaSkU1ejRqb2ZjdFdXQ3k5bnpCUmxUMWdmX29BazJ2Vzl6XzVadl9rdmRBUGtZVkVoUlJacXphVW1DTVFOQ19UNVlGdzhmY2QwMmRWS3c2QQ?oc=5"
+    },
+    {
+      "title": "Peradaban.id - NOAA Issues G1 Geomagnetic Watch as Aurora Forecasts Remain Uncertain - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yb1FTTHRRUDZoWjhEWkxzZlFZU2g1a0VPS0hqMmdSU0k5NmJic2tPUDM0Sl9Uam9Ba1FrWk50SU94ZXVaa2VHOEF4ODdqUFFudUpQYVZsQm1SbFp1NGRMaE1qZlFoODA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "northern lights forecast",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 21:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwvmoA7ODa5ZS-mmjmaVLirBdoSzcm2EUQJ8SD0tv9anrt3nqo1JI9Y9oJ3_Y",
+    "source": "Forbes",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Northern Lights Forecast: Here’s Where Aurora Could Be Visible Sunday",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwvmoA7ODa5ZS-mmjmaVLirBdoSzcm2EUQJ8SD0tv9anrt3nqo1JI9Y9oJ3_Y"
+      },
+      {
+        "title": "G1 Watch for 20-21 December UTC-Days",
+        "source": "NOAA Space Weather Prediction Center (.gov)",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKsyWJhPYn0-E49rFvbNwMZShw7ck-eFCsStiuNOxjw_ctpysenx9rBm8aQOo"
+      },
+      {
+        "title": "Will we ever be able to accurately predict the northern lights?",
+        "source": "Space",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQt2R34LJZGpxqwArvyaIq4dSRnWtw28pHakybbwFlUP7YyetYDysGl1PYe3o"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "23775c0bacd9c02b",
+  "created_at": "2026-12-21T13:58:20.931913+05:30",
+  "image_retry_after": 1797864481,
+  "image_retry_version": 22
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Gironde : des boulangers cachent de l'or dans leurs galettes des Rois",
+  "description": "À l'approche de l'Épiphanie, plusieurs boulangeries de Gironde et de Dordogne ont décidé de cacher de l'or dans leurs galettes des Rois pour surprendre leurs clients.",
+  "category": "Actualités",
+  "image_query": "galette des rois, gold coin, bakery, Epiphany",
+  "keywords": [
+    "galette des rois Gironde",
+    "fève en or boulangerie",
+    "Épiphanie Gironde",
+    "boulangers Dordogne Gironde"
+  ],
+  "paragraphs": [
+    "La tradition de l'Épiphanie prend une tournure originale cette année dans le Sud-Ouest. Selon le journal Sud Ouest, huit boulangers répartis entre la Gironde et la Dordogne ont choisi de dissimuler de l'or à l'intérieur de leurs galettes des Rois.",
+    "Cette initiative vise à marquer l'événement avec une touche de prestige, une pratique similaire à celle observée dans d'autres régions françaises, comme près de Rennes où des fèves en or sont également proposées pour célébrer la fête des Rois."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Sud Ouest - De l’or caché dans les galettes des Rois chez huit boulangers de Dordogne et Gironde",
+      "url": "https://www.sudouest.fr/gironde/sainte-foy-la-grande/de-l-or-cache-dans-les-galettes-des-rois-chez-huit-boulangers-de-dordogne-et-gironde-31970102.php"
+    },
+    {
+      "title": "Ouest-France - Près de Rennes, cette boulangerie mise sur l’originalité avec des fèves en or pour l’Épiphanie",
+      "url": "https://www.ouest-france.fr/bretagne/cesson-sevigne-35510/pres-de-rennes-cette-boulangerie-mise-sur-loriginalite-avec-des-feves-en-or-pour-lepiphanie-4927eb8e-f806-11f1-aaa2-a0a3a7f8bdc8"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gironde",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 21 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFASPaqZC3FIDlwDAFDhHwcOtap1jX5wVG06v6VtManrzue7tOEJ4lslC9fc",
+    "source": "Actu.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "En Gironde, un homme meurt pendant une course à pied organisée l'approche des fêtes",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFASPaqZC3FIDlwDAFDhHwcOtap1jX5wVG06v6VtManrzue7tOEJ4lslC9fc"
+      },
+      {
+        "title": "De l’or caché dans les galettes des Rois chez huit boulangers de Dordogne et Gironde",
+        "source": "Sud Ouest",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ7uEJYdkPB7ySfnFFr0zu_6WAYaeEET3CgSLl6nb_oPmnf-ePWetpJmJ1v48"
+      },
+      {
+        "title": "Près de Rennes, cette boulangerie mise sur l’originalité avec des fèves en or pour l’Épiphanie",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRuDC49p8tZsmphGTjmHk1t1gPzZu14QauUxocRfhWi-2lGWkRVhsyypisRew"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "574718bbb81cee6f",
+  "created_at": "2026-12-21T13:51:03.827223+05:30",
+  "image_retry_after": 1797864649,
+  "image_retry_version": 22
+}

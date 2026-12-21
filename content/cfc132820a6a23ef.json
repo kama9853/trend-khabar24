@@ -1,0 +1,87 @@
+{
+  "title": "Aktuelle politische Debatten um AfD-Chefin Alice Weidel",
+  "description": "Alice Weidel steht aktuell wegen ihrer Kritik am Verfassungsschutz, Warnungen vor EU-Verträgen und Fragen zu ihrer politischen Einflussnahme in der öffentlichen Diskussion.",
+  "category": "Politik",
+  "image_query": "Alice Weidel AfD portrait",
+  "keywords": [
+    "Alice Weidel",
+    "AfD Verfassungsschutz",
+    "Weidel EU-Verträge",
+    "Alice Weidel Schweiz",
+    "AfD Politik"
+  ],
+  "paragraphs": [
+    "Die AfD-Parteivorsitzende Alice Weidel sorgt derzeit für kontroverse Schlagzeilen. Wie unter anderem der Tagesspiegel und WEB.DE berichten, erhebt Weidel schwere Vorwürfe gegen den Verfassungsschutz und behauptet, die Behörde überwache ihre gesamte private Korrespondenz sowie ihr Mobiltelefon.",
+    "Zudem äußert sich Weidel kritisch zu den EU-Verträgen und warnt insbesondere die Schweiz vor einer Annäherung, wie T-Online, Nau.ch und 20 Minuten melden. Unter dem Slogan „Man will an euer Geld“ warnt sie vor einer finanziellen Belastung durch die EU. Parallel dazu werfen Recherchen des BR Fragen zu Weidels geplanten China-Reisen und einer möglichen Einflussnahme auf, während sie sich in anderen Medienberichten mit ihrer politischen Vergangenheit und der Debatte um ein mögliches Parteiverbot auseinandersetzen muss."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Geplante China-Reisen von Alice Weidel: BR-Recherchen werfen Fragen zu möglicher Einflussnahme auf",
+      "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
+    },
+    {
+      "title": "Tagesspiegel - AfD-Chefin Weidel beklagt angebliche Überwachung „Verfassungsschutz hört meine gesamten privaten Korrespondenzen ab“",
+      "url": "https://www.tagesspiegel.de/politik/dpa-der-verfassungsschutz-hort-meine-gesamten-privaten-korrespondenzen-ab-16424266.html"
+    },
+    {
+      "title": "WEB.DE - Weidel attackiert Verfassungsschutz: \"Hört mein Handy ab\"",
+      "url": "https://web.de/magazine/politik/inland/weidel-attackiert-verfassungsschutz-hoert-handy-43065094"
+    },
+    {
+      "title": "T-Online - \"Man will an Euer Geld\": Alice Weidel warnt Nachbarland - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM2hJc192R0dHR0k0RHA5LTdxUXZIX0hvY3liaklZSE5qTnlITnlPbl9TT2F4d0Z1NktQQXd1ZHhWUFlWeDUxMTZjRUdBaDNlZ0lXblpjSTZMdTRrQ2hkb0RpZDF2R2F1ako0VFdmbVNYMUVWTC1vUjNBTG5qQlU0RW5WZC1LdTc1N0Uwd2JpYWJ6cGpacjRibTllR193MHUwVGtSSVB3NnJpOTgyTl9zcXFfMDB2anplSTZMNEc5Nkx0ZXZZcDN6Ykc1U3RtNmhqelBLdA?oc=5"
+    },
+    {
+      "title": "Nau.ch - Alice Weidel warnt vor den EU-Verträgen: «Man will an euer Geld» - Nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeU11Y3hfRWttRGRoMEhHUzE1ZU4ya2tBTG15M3ZlTXRyeEpSNzBLZnE1ei1NVzFmZVM4SWU1cGZXYzlxMDNQTG1td0hGWXdhRlkyeXV4a204TnV0YjlaRm00ZElrY0R4SkN3TGpqRTU2RVFUcHJ1dS10ZXBEckJFYzdmR0xXSkxNcmZpR2g1d3publ85MUtKaUUyTjhSOWdNTDl4YzVSTnlDeHBt?oc=5"
+    },
+    {
+      "title": "20 Minuten - «Man will Sie knebeln»: Alice Weidel warnt die Schweiz vor den EU-Verträgen - 20 Minuten",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1JaMzNsTkZ0c3A2dVJFb1V2aDg4UXRSY1VtVkswa2R2YV91UTd2MVQ2cUlveGx4VlZhUEVMWnlMNVo3amRTZW5KdFVKX01YUnRWNUFWcW1lc1BjeDhfOGFtM3d4dW1rRzdka3A1bGRJcmRGTnZERFctbmUxSFNSZmRNMHhIaEo4QXllaUpvcVUxNVJWYlhKWU9KelpsalhNNHc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "alice weidel",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 23:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3dqKyULT9BEXZBjwGrVIxEaDqXcDz42aptmAOc4c2n6tQosLehaq60sHQ1R0",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Geplante China-Reisen von Alice Weidel: BR-Recherchen werfen Fragen zu möglicher Einflussnahme auf",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3dqKyULT9BEXZBjwGrVIxEaDqXcDz42aptmAOc4c2n6tQosLehaq60sHQ1R0"
+      },
+      {
+        "title": "AfD-Chefin Weidel beklagt angebliche Überwachung „Verfassungsschutz hört meine gesamten privaten Korrespondenzen ab“",
+        "source": "Tagesspiegel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI9xQ2qrAbENcbFqAlePrPS0rJHrkxCg-Hau50wzUzWRaGshD6Bl3cfHfb8L8"
+      },
+      {
+        "title": "Weidel attackiert Verfassungsschutz: \"Hört mein Handy ab\"",
+        "source": "WEB.DE",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWjuQfXlfoXOfC_VJw7YJTfBPIdG6q7njGGPPwme8t7sfpEPK3bEuD85He0IU"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "cfc132820a6a23ef",
+  "created_at": "2026-12-21T13:44:31.006141+05:30"
+}

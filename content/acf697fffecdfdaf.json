@@ -1,0 +1,68 @@
+{
+  "title": "Indiana Pacers vencem Los Angeles Clippers em partida de alta pontuação",
+  "description": "O Indiana Pacers garantiu a vitória sobre o Los Angeles Clippers por 132 a 124, demonstrando uma estratégia eficaz em quadra.",
+  "category": "Esportes",
+  "image_query": "Indiana Pacers basketball game action",
+  "keywords": [
+    "Indiana Pacers",
+    "resultado Pacers vs Clippers",
+    "NBA placar",
+    "basquete NBA"
+  ],
+  "paragraphs": [
+    "O Indiana Pacers superou o Los Angeles Clippers com um placar de 132 a 124 em partida realizada no dia 20 de dezembro de 2026.",
+    "Segundo análises do IndyStar, a equipe do Indiana apresentou uma fórmula de jogo eficiente para garantir o resultado positivo contra o time de Los Angeles."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Pacers 132-124 Clippers (Dec 20, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910158"
+    },
+    {
+      "title": "IndyStar - Insider Dustin Dopirak on how the Pacers showed useful formula in win",
+      "url": "https://www.indystar.com/videos/sports/nba/pacers/2026/12/21/insider-dustin-dopirak-on-how-the-pacers-showed-useful-formula-in-win/93329084007/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "indiana pacers",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 20:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzOwVyz2RqN2SrHtymAq5TVkylIMtGqx0v0jCMWyDWVTygdAmwRIzVVgc_DN0",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pacers 132-124 Clippers (Dec 20, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzOwVyz2RqN2SrHtymAq5TVkylIMtGqx0v0jCMWyDWVTygdAmwRIzVVgc_DN0"
+      },
+      {
+        "title": "CLIPPERS POSTCAST: Nice start for Brandon Ingram but still no Aaron Gordon",
+        "source": "WCNC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcQflay6ydHxgHh1lATvMPX4_9f-sboUU0cDpAFRBwDB-GtmFuac-1ODMPLbg"
+      },
+      {
+        "title": "Insider Dustin Dopirak on how the Pacers showed useful formula in win",
+        "source": "IndyStar",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQllk19jfaDE6x1CKhBZVfyYXhjWmV3HbPJK88i0y02to1RleOfChxEuHyQg4Q"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "acf697fffecdfdaf",
+  "created_at": "2026-12-21T14:02:09.659915+05:30",
+  "image_retry_after": 1797864468,
+  "image_retry_version": 22
+}

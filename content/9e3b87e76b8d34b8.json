@@ -1,0 +1,69 @@
+{
+  "title": "Pierre Lemaitre interpelle les « boomers » en vue de la présidentielle 2027",
+  "description": "L'écrivain Pierre Lemaitre exhorte les générations plus âgées à prendre en compte les aspirations de la jeunesse lors du prochain scrutin présidentiel de 2027.",
+  "category": "Politique",
+  "image_query": "Pierre Lemaitre writer portrait",
+  "keywords": [
+    "Pierre Lemaitre",
+    "présidentielle 2027",
+    "vote des boomers",
+    "jeunesse et politique",
+    "appel Pierre Lemaitre"
+  ],
+  "paragraphs": [
+    "À l'approche de l'élection présidentielle de 2027, l'écrivain Pierre Lemaitre a adressé un message aux générations plus âgées, souvent qualifiées de « boomers ». Dans ses écrits relayés par Franceinfo et Le Monde, l'auteur souligne que la jeunesse exprime une profonde révolte face à l'état actuel du monde.",
+    "Pierre Lemaitre appelle ainsi les aînés à ne pas voter « contre » les intérêts des jeunes lors du prochain scrutin. Il encourage une réflexion sur le vote intergénérationnel, invitant les électeurs plus âgés à considérer les priorités et les préoccupations des nouvelles générations au moment de faire leur choix en 2027."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - L'écrivain Pierre Lemaitre appelle les \"boomers\" à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
+      "url": "https://www.franceinfo.fr/elections/l-ecrivain-pierre-lemaitre-appelle-les-boomers-a-ne-pas-voter-contre-les-jeunes-a-la-presidentielle-2027_8337825.html"
+    },
+    {
+      "title": "Le Monde.fr - Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pierre lemaitre",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOhCPVINyelbcYLvzzw8ZAJG2s4HhpE3DCXSkOur3pitJQ1iPTez4gSY-OP-E",
+    "source": "franceinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "L'écrivain Pierre Lemaitre appelle les \"boomers\" à ne pas voter \"contre\" les jeunes à la présidentielle 2027",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOhCPVINyelbcYLvzzw8ZAJG2s4HhpE3DCXSkOur3pitJQ1iPTez4gSY-OP-E"
+      },
+      {
+        "title": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLOk_UKx10n6qOycW3TF-9xasYsdiQEeUpVt6r0V-ZeawwY2z_4nXK6oJhek0"
+      },
+      {
+        "title": "Présidentielle 2027 : le vote intergénérationnel peut-il rapprocher les aînés des priorités des jeunes ?",
+        "source": "https://www.parlons-politique.fr/",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfWXXGYSRbNyWBIZNOfBbkWGPfbq5hqNsh92Z9jTEDPwJDmgbmZFTSZLy2yIM"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "9e3b87e76b8d34b8",
+  "created_at": "2026-12-21T14:10:18.576881+05:30",
+  "image_retry_after": 1797864308,
+  "image_retry_version": 22
+}

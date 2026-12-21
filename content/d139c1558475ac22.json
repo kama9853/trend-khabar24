@@ -1,0 +1,68 @@
+{
+  "title": "Memphis Judge Delivers Emotional Speech to Man Wrongfully Convicted",
+  "description": "A Memphis judge offered an emotional address to a man released from prison after nearly two decades following the dismissal of his murder conviction.",
+  "category": "News",
+  "image_query": "courtroom gavel, judge, legal justice",
+  "keywords": [
+    "Memphis judge",
+    "wrongful conviction",
+    "Andrew Hayes",
+    "legal news"
+  ],
+  "paragraphs": [
+    "A judge in Memphis has delivered an emotional speech to a man who was recently released from prison after serving nearly 20 years for a murder he did not commit. The man, identified as Andrew Hayes, had his conviction dismissed, leading to his freedom.",
+    "During the proceedings, the judge remarked on the significant passage of time, noting that the world the man is returning to is vastly different from the one he knew before his incarceration. The Guardian and Yahoo reported on the emotional nature of the judge's address as the man was cleared of the charges."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years"
+    },
+    {
+      "title": "Yahoo - ‘The world you knew when you entered is not the world you are returning to’: judge’s emotional speech to man freed after 19 years in prison for a murder he didn’t commit",
+      "url": "https://www.yahoo.com/news/us/article/the-world-you-knew-when-you-entered-is-not-the-world-you-are-returning-to-judges-emotional-speech-to-man-freed-after-19-years-in-prison-for-a-murder-he-didnt-commit-231001459.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "judge",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 20 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFnGvNyWRXu85lmoHiJhkExkmxjatXuV9asJfmMuu-A5NdCqO02KlKEZRyEY4",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFnGvNyWRXu85lmoHiJhkExkmxjatXuV9asJfmMuu-A5NdCqO02KlKEZRyEY4"
+      },
+      {
+        "title": "‘The world you knew when you entered is not the world you are returning to’: judge’s emotional speech to man freed after 19 years in prison for a murder he didn’t commit",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVmeMLimGhManeye2XOaYse1Q-rmkcx1hDE2UAmaCcd6g4Wid-8KITk5I_dwc"
+      },
+      {
+        "title": "Andrew Hayes released after murder conviction dismissed",
+        "source": "WREG.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_mtmwI3u5EKcMWa_jNsHphuS8mxhMsOav8KRjeVrDsXdM9KLdU9TG5CXhSrk"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "d139c1558475ac22",
+  "created_at": "2026-12-21T14:01:27.816599+05:30",
+  "image_retry_after": 1797864474,
+  "image_retry_version": 22
+}

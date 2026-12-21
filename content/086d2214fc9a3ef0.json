@@ -1,0 +1,71 @@
+{
+  "title": "Chauffage et sécurité : les risques liés au monoxyde de carbone en hiver",
+  "description": "Avec l'usage intensif du chauffage en hiver, les autorités rappellent les dangers du monoxyde de carbone et l'importance de la prévention.",
+  "category": "Société",
+  "image_query": "carbon monoxide detector home heating safety",
+  "keywords": [
+    "chauffage monoxyde de carbone",
+    "prévention intoxication gaz",
+    "sécurité chauffage domestique",
+    "risques chauffage hiver"
+  ],
+  "paragraphs": [
+    "L'utilisation fréquente du chauffage durant la période hivernale accroît les risques d'intoxication au monoxyde de carbone, un gaz incolore et inodore. Face à ce danger, l'Agence Régionale de Santé (ARS) insiste sur la nécessité d'adopter les bons gestes pour assurer la sécurité des foyers.",
+    "Bien que des dispositifs de détection puissent sauver des vies, la presse souligne que leur installation n'est pas encore rendue obligatoire en France. Des initiatives locales, telles que des campagnes de sensibilisation menées auprès des clients dans les centres commerciaux, visent à mieux informer le public sur ces risques invisibles."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Midi Libre - Avec l’utilisation fréquente du chauffage, le risque d’intoxication à ce gaz indolore augmente : l’ARS rappelle les bons gestes",
+      "url": "https://www.midilibre.fr/2026/12/21/avec-lutilisation-frequente-du-chauffage-le-risque-dintoxication-a-ce-gaz-indolore-augmente-lars-rappelle-les-bons-gestes-13696200.php"
+    },
+    {
+      "title": "Charente Libre - Monoxyde de carbone : cet appareil peut vous sauver la vie, pourtant il n’est toujours pas obligatoire en France",
+      "url": "https://www.charentelibre.fr/societe/monoxyde-de-carbone-cet-appareil-peut-vous-sauver-la-vie-pourtant-il-n-est-toujours-pas-obligatoire-en-france-31967994.php"
+    },
+    {
+      "title": "La Voix du Nord - « En tant que parent, c’est rassurant d’être informé » : les clients d’Auchan Englos sensibilisés aux risques du monoxyde de carbone",
+      "url": "https://www.lavoixdunord.fr/1764556/article/2026-12-17/en-tant-que-parent-c-est-rassurant-d-etre-informe-les-clients-d-auchan-englos"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chauffage",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_WVsHg9Tt_XejUtD1kuOiilAcipBgHKDJSBELpQdsnO1fnSCeDgYjm_GijQg",
+    "source": "Midi Libre",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Avec l’utilisation fréquente du chauffage, le risque d’intoxication à ce gaz indolore augmente : l’ARS rappelle les bons gestes",
+        "source": "Midi Libre",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_WVsHg9Tt_XejUtD1kuOiilAcipBgHKDJSBELpQdsnO1fnSCeDgYjm_GijQg"
+      },
+      {
+        "title": "Monoxyde de carbone : cet appareil peut vous sauver la vie, pourtant il n’est toujours pas obligatoire en France",
+        "source": "Charente Libre",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCTDSml0nIOpQ4UqIS0TUQSWoOpZ7VLzZuju0ve82at_f0zUg5VHDMdxlO-Mk"
+      },
+      {
+        "title": "« En tant que parent, c’est rassurant d’être informé » : les clients d’Auchan Englos sensibilisés aux risques du monoxyde de carbone",
+        "source": "La Voix du Nord",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ766ipoOQPlk0yYe9pnWPpywrabvYxZaVpkptqOY31hrGXNJf6g4IkAP6bNfI"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "086d2214fc9a3ef0",
+  "created_at": "2026-12-21T13:48:14.011324+05:30"
+}

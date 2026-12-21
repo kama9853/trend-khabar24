@@ -1,0 +1,74 @@
+{
+  "title": "Victorian Greens take opposition benches amid protests over Treaty plans",
+  "description": "The Victorian Greens have assumed the role of opposition in parliament as thousands rally against the state government's pledge to revoke the Indigenous Treaty.",
+  "category": "Politics",
+  "image_query": "Victorian Parliament protest, Victorian Greens, Indigenous Treaty rally",
+  "keywords": [
+    "Victorian Greens",
+    "Victorian Treaty",
+    "Victorian Parliament",
+    "Jess Wilson",
+    "Victorian politics"
+  ],
+  "paragraphs": [
+    "The Victorian Greens have officially taken up the opposition benches in the state parliament, a move occurring as the new government faces significant public backlash. According to reports from The Australian, the party has moved into the opposition position while Labor MPs have been relegated to the sidelines.",
+    "Simultaneously, thousands of protesters have gathered in Victoria to demonstrate against the Coalition government's pledge to scrap Australia's first treaty with Indigenous people. As reported by the ABC and The Guardian, Liberal Minister Jess Wilson has defended the government's vow to revoke the Treaty, despite the widespread public opposition and ongoing demonstrations."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+      "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656"
+    },
+    {
+      "title": "The Australian - Labor’s three MPs relegated to sidelines as Greens take opposition benches",
+      "url": "https://www.theaustralian.com.au/nation/national-cabinet-prepares-to-meet-over-cyber-hack-crisis/live-coverage/6ae63b316040317f30573fe98d62b054"
+    },
+    {
+      "title": "The Guardian - Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXJ6YkZyclU1WkliazNXbjhBTko0M3RUdU9TMm16b1dONnZrd05sR2ZKZGVqcHdpcTVocEVHbWdpeFZLVHpBNTM2RDRBUjk0YlF3emxUWHh2bjktODhvbUlKUXAtQmxKeWRhejlCS3kyNkllUEU4clNNT1g4VFdTN2MzVWxoYm9HQWNuMnZ2bWE5dkJ2ZEhsRUtrYXJmcXBDWHBV?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "victorian greens",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 23:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_M6yLSsO5HuSA_sQJaB4fCCpNT5gGB6Bn3jHlq618cZfwO-6j9rwyWZ8qDoc",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_M6yLSsO5HuSA_sQJaB4fCCpNT5gGB6Bn3jHlq618cZfwO-6j9rwyWZ8qDoc"
+      },
+      {
+        "title": "Thousands protest new premier’s pledge",
+        "source": "Brisbane Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6yDlmeP6zxl4XBC04Nfswb5KO-SXteRKunI9YFGNBgO_OYXBjikBcdzztQw4"
+      },
+      {
+        "title": "Labor’s three MPs relegated to sidelines as Greens take opposition benches",
+        "source": "The Australian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUW11hsM2xJ2B4geJ_mcI0RLWNd6CJTL2XTZEhOMH4UFimH6M0fI7V_iedwTw"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "ed6342eb27b36a55",
+  "created_at": "2026-12-21T14:11:50.893659+05:30",
+  "image_retry_after": 1797864252,
+  "image_retry_version": 22
+}

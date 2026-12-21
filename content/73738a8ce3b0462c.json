@@ -1,0 +1,66 @@
+{
+  "title": "El 'caso Montoro' se ralentiza ante la complejidad de los recursos judiciales",
+  "description": "La investigación judicial conocida como 'caso Montoro' enfrenta retrasos debido a la acumulación de recursos presentados por las defensas y dudas sobre la competencia jurisdiccional.",
+  "category": "Política",
+  "image_query": "Cristobal Montoro Spanish politics court building",
+  "keywords": [
+    "caso Montoro",
+    "Cristóbal Montoro investigación",
+    "recursos judiciales caso Montoro",
+    "actualidad política España"
+  ],
+  "paragraphs": [
+    "La instrucción del denominado 'caso Montoro' se encuentra actualmente ralentizada debido a una intensa actividad procesal. Según reportan medios como El País, la acumulación de recursos presentados por las defensas ha provocado un estancamiento en el avance de la causa, inundando el proceso de trámites burocráticos.",
+    "Paralelamente, el procedimiento judicial enfrenta una incertidumbre técnica respecto a la determinación de qué instancia debe asumir la competencia para investigar los hechos. De acuerdo con infoLibre, el caso se encuentra en una fase en la que se intenta despejar la incógnita sobre el órgano judicial encargado de liderar las diligencias."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado”",
+      "url": "https://elpais.com/espana/2026-12-21/el-papeleo-inunda-el-caso-montoro-las-defensas-lo-han-paralizado.html"
+    },
+    {
+      "title": "infoLibre - El 'caso Montoro' trata de despejar la incógnita sobre quién debe investigarlo",
+      "url": "https://www.infolibre.es/politica/caso-montoro-trata-despejar-incognita-debe-investigarlo_1_2242362.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cristóbal montoro",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 20 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9usximA4GBYdP8sSZqpSRP4eheLL4EfkUS6pXPekFk423NxZcJlN_0qsCQY",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado”",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9usximA4GBYdP8sSZqpSRP4eheLL4EfkUS6pXPekFk423NxZcJlN_0qsCQY"
+      },
+      {
+        "title": "El 'caso Montoro' trata de despejar la incógnita sobre quién debe investigarlo",
+        "source": "infoLibre",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp_219fxex5KuqtfdSW3RnH6U__PYokPJPBc7zRQ5hxdmoW7VBezVP1cjQ2_o"
+      },
+      {
+        "title": "No ha sido este el comienzo soñado por Feijóo",
+        "source": "Vozpopuli",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9vi3Oz2ey_IfOSvsTpf_niLMTX_HF6s2GJJM1jt1bFKiBvDHQGnXSQI0czlw"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "73738a8ce3b0462c",
+  "created_at": "2026-12-21T14:12:18.386404+05:30"
+}
