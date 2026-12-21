@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "660dbc7a95565186",
   "created_at": "2026-12-20T21:35:36.021130+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/660dbc7a95565186-b3b9c1691267.jpg",
+    "upload_pending": true,
+    "alt": "Laura Smet rend un hommage émouvant à sa mère Nathalie Baye",
+    "source": "Paris Match",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfUsN0Lo-iqtotPDFpAqfyMkOUTpK1t6hzWnLAIuI5lQroBfMfiKbqVQeVEb4",
+    "title": "Google Trends photo",
+    "author": "Paris Match",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

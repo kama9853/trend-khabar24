@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "611cb057b8e5dcff",
   "created_at": "2026-12-18T01:52:31.869282+05:30",
-  "image_retry_after": 1797883498,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/611cb057b8e5dcff-83c338002997.jpg",
+    "upload_pending": true,
+    "alt": "Real Madrid im Copa del Rey gegen Real Ávila: Kader-Entscheidungen von Mourinho",
+    "source": "RealMadryt.pl",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLagct0HJQY7_2THh6sYao391xN_PmRzmloNM5Cx6xSeCMdUv16j1QwA8XyTM",
+    "title": "Google Trends photo",
+    "author": "RealMadryt.pl",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

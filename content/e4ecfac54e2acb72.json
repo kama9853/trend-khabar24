@@ -79,6 +79,23 @@
   "date": "2026-12-18",
   "slug": "e4ecfac54e2acb72",
   "created_at": "2026-12-18T01:54:50.523549+05:30",
-  "image_retry_after": 1797883498,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e4ecfac54e2acb72-ef66a221a5b6.jpg",
+    "upload_pending": true,
+    "alt": "イオン、年末年始に向けPB商品34品目を最大31％値下げ",
+    "source": "沖縄タイムス社",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPRl7uBadfA-s1chtaUIA8FQAdsMD6bQjHKqRKnM2lglSNJXQIB2NqsUXUCXM",
+    "title": "■イオン、物価高でも値下げ",
+    "author": "沖縄タイムス社",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

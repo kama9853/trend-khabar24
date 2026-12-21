@@ -74,6 +74,23 @@
   "date": "2026-12-14",
   "slug": "b69d00c6cdadef84",
   "created_at": "2026-12-14T17:25:14.216143+05:30",
-  "image_retry_after": 1797883544,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b69d00c6cdadef84-cb1f7ae2c53d.jpg",
+    "upload_pending": true,
+    "alt": "Thyssenkrupp Nucera erhält Großauftrag für Elektrolyseure in Spanien",
+    "source": "Finanzen.net",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTy6xfCgYpZEi8xiG6Wb9DSeWMfVjCeZcs7dXWxWAFfIZYe4gtPvEor2DzUWWs",
+    "title": "Google Trends photo",
+    "author": "Finanzen.net",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

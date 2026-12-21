@@ -114,6 +114,23 @@
   "date": "2026-12-13",
   "slug": "ccaf1ded1555c13a",
   "created_at": "2026-12-13T01:17:06.804342+05:30",
-  "image_retry_after": 1797883566,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ccaf1ded1555c13a-bd0492d314d7.jpg",
+    "upload_pending": true,
+    "alt": "مواجهة مرتقبة بين بالميراس وصن داونز في نصف نهائي كأس القارات للأندية 2026",
+    "source": "Kooora",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRflo9rFaSoG2N_rSbQq0UWALMysInB6hg4Qa59a7ySAm5imtuXv65HLV1zgzg",
+    "title": "Google Trends photo",
+    "author": "Kooora",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

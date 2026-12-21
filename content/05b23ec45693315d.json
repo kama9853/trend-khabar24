@@ -88,6 +88,23 @@
   "date": "2026-12-20",
   "slug": "05b23ec45693315d",
   "created_at": "2026-12-20T21:35:53.105641+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/05b23ec45693315d-274b7eabc1f1.jpg",
+    "upload_pending": true,
+    "alt": "Trânsito na Ponte Rio-Niterói apresenta lentidão e bloqueios neste domingo",
+    "source": "UOL Notícias",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBd7ZOMcUFR9Mx0Og0Ma1Uwicm8hiOE0A0_N8Yv-MGq3lkRsWKRt-xtzceijc",
+    "title": "Google Trends photo",
+    "author": "UOL Notícias",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

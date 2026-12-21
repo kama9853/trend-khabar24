@@ -64,6 +64,23 @@
   "date": "2026-12-20",
   "slug": "f24ebe2e3e094c0f",
   "created_at": "2026-12-20T11:00:56.491431+05:30",
-  "image_retry_after": 1797883450,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f24ebe2e3e094c0f-fa327f6a03fe.jpg",
+    "upload_pending": true,
+    "alt": "Mahindra Beacon: महिंद्रा की नई 7-सीटर इलेक्ट्रिक SUV 11 जनवरी को होगी पेश",
+    "source": "Gaadiwaadi.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfBOWee2apL-IXp9XiHMl9UXyT_Uabciej7LPB72j1ys24BGWBHB2CRbzKDgY",
+    "title": "Google Trends photo",
+    "author": "Gaadiwaadi.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

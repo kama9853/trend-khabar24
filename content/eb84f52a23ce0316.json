@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "eb84f52a23ce0316",
   "created_at": "2026-12-20T03:33:14.380810+05:30",
-  "image_retry_after": 1797883455,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/eb84f52a23ce0316-7d5afbdee113.jpg",
+    "upload_pending": true,
+    "alt": "Dwayne Johnson e Kevin Hart sugerem fim da franquia Jumanji",
+    "source": "Variety",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3lx6EGntcSN49GI2EJT_LHOybjXhTBjP2OLCfSvWm27bGpNHLK5dfZdtA4tQ",
+    "title": "Google Trends photo",
+    "author": "Variety",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

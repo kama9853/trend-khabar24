@@ -78,6 +78,23 @@
   "date": "2026-12-16",
   "slug": "86e403779f1fbc39",
   "created_at": "2026-12-16T09:55:14.473100+05:30",
-  "image_retry_after": 1797883530,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/86e403779f1fbc39-25025137afcc.jpg",
+    "upload_pending": true,
+    "alt": "IPL 2027 Auction: Late Additions and Withdrawals Ahead of Mini-Auction",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXA7LO9S0jEj1w4CXMnNpwj-hz8h6M8JaHTHIUISm3LH5EADqJkSlPJCUZXjQ",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-13",
   "slug": "5de02ed053cc25e1",
   "created_at": "2026-12-13T13:55:01.496542+05:30",
-  "image_retry_after": 1797883558,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5de02ed053cc25e1-3506dd5ead3b.jpg",
+    "upload_pending": true,
+    "alt": "Falha técnica no Microsoft 365 afeta serviços no Brasil e no mundo",
+    "source": "Game News Plus",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdXIMfhm3Z3pa3QV3cCVXzBCI3M1McxfqXYgB24bqn1PLXpZfAfb097Stq16w",
+    "title": "Google Trends photo",
+    "author": "Game News Plus",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

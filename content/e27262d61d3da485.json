@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "e27262d61d3da485",
   "created_at": "2026-12-14T05:32:04.740624+05:30",
-  "image_retry_after": 1797883548,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e27262d61d3da485-51b45883efa0.jpg",
+    "upload_pending": true,
+    "alt": "Championnat du Portugal : Estoril s'impose face à Santa Clara",
+    "source": "Vietnam.vn",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj1Vxf9pDpCX46NGwFo9QznonUUQuVENBO6oNeWXkeWyGdE8gCd61PdTeDxe8",
+    "title": "Pronostic Estoril - Santa Clara : L'équipe à domicile cherchera à renouer avec la victoire.",
+    "author": "Vietnam.vn",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

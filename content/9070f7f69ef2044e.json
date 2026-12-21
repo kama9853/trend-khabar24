@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "9070f7f69ef2044e",
   "created_at": "2026-12-08T13:34:47.812877+05:30",
-  "image_retry_after": 1797883611,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9070f7f69ef2044e-42093bd827be.jpg",
+    "upload_pending": true,
+    "alt": "Singapore Authorities Fine Thousands of Travellers for Tax Evasion",
+    "source": "FOX 9 Minneapolis-St. Paul",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8-TN7JjJYHt1ppB13t2pNSSHuZT0xTgeBjf_4UjR-buiXgZnl9xf0YoPM5MA",
+    "title": "Google Trends photo",
+    "author": "FOX 9 Minneapolis-St. Paul",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

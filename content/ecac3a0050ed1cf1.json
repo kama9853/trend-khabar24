@@ -84,6 +84,23 @@
   "date": "2026-12-18",
   "slug": "ecac3a0050ed1cf1",
   "created_at": "2026-12-18T21:00:55.048218+05:30",
-  "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ecac3a0050ed1cf1-292a66c32cda.jpg",
+    "upload_pending": true,
+    "alt": "अलीगढ़ में गन्ना किसानों का प्रदर्शन समाप्त, योगी सरकार की नई योजनाओं पर चर्चा",
+    "source": "Jagran",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlsOu9_w08x7-fdG4hQdtVFwDGCtBJlCNJ3Kr0YCu0G1iHyA-XjGDZ-XLvTsE",
+    "title": "Google Trends photo",
+    "author": "Jagran",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

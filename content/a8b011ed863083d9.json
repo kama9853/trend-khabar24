@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "a8b011ed863083d9",
   "created_at": "2026-12-20T21:37:41.793420+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a8b011ed863083d9-441dc3f9a014.jpg",
+    "upload_pending": true,
+    "alt": "Beşiktaş vs Rizespor: Starting Lineups Announced for Süper Lig Clash",
+    "source": "Fotospor",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOS5COs5A8sXdJlbxIr2mU5i5DJb3iKPICIdD6IHxxFlIzd1q5NHfTspsUvas",
+    "title": "Google Trends photo",
+    "author": "Fotospor",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

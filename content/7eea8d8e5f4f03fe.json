@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "7eea8d8e5f4f03fe",
   "created_at": "2026-12-17T14:42:03.353153+05:30",
-  "image_retry_after": 1797883512,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7eea8d8e5f4f03fe-61ed8a5c1941.jpg",
+    "upload_pending": true,
+    "alt": "AILET 2027 परिणाम और फाइनल आंसर की जारी",
+    "source": "Shiksha.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSUhWYu75W4wyXEZ2P2WfS6byrwRoYLLRrakrPAOp3NYsX7oqecCtQF1NZjE4",
+    "title": "Google Trends photo",
+    "author": "Shiksha.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

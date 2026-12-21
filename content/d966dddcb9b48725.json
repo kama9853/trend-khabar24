@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "d966dddcb9b48725",
   "created_at": "2026-12-17T21:42:10.783020+05:30",
-  "image_retry_after": 1797883504,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d966dddcb9b48725-361fd979e8c7.jpg",
+    "upload_pending": true,
+    "alt": "Avengers: Doomsday Post-Credits Scene Exclusive to Infinity Vision Format",
+    "source": "The Verge",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqURQ3-ppOgFaudSeTDdJjKVdAqN2NrY0p9ddFzIRcSKROM9iHbj7UOhrtK0A",
+    "title": "Google Trends photo",
+    "author": "The Verge",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

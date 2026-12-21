@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "2927741b1705e6c0",
   "created_at": "2026-12-13T01:05:40.952743+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2927741b1705e6c0-548a9ad90939.jpg",
+    "upload_pending": true,
+    "alt": "プレミアリーグ第15節：マンチェスター・シティ対チェルシーの注目対決",
+    "source": "DAZN",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbkFR0difipcUPKY74tCIknOfe4mQ0xvJFu52iZnFsEdtyzpDGs1CdFV1w4MM",
+    "title": "Google Trends photo",
+    "author": "DAZN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

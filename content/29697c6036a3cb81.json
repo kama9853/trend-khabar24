@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "29697c6036a3cb81",
   "created_at": "2026-12-13T13:47:45.525080+05:30",
-  "image_retry_after": 1797883560,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/29697c6036a3cb81-f56fa252a4f8.jpg",
+    "upload_pending": true,
+    "alt": "ঢাকায় ঘন কুয়াশা: হেডলাইট জ্বালিয়ে গাড়ি চালানোর নির্দেশনা ডিএমপির",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7vBTTjgRp7dIjEanH5x3jHWJebQpoYy0MtBz64VvXvEkhx0UL2IHi59OGTL0",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

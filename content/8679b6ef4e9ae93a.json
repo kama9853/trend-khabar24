@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "8679b6ef4e9ae93a",
   "created_at": "2026-12-18T21:17:34.745880+05:30",
-  "image_retry_after": 1797883480,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8679b6ef4e9ae93a-fbdd675b7e91.jpg",
+    "upload_pending": true,
+    "alt": "La AIReF exige a Hacienda un plan económico ante el incumplimiento de la regla de gasto",
+    "source": "El Español",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL_UlJ_7SyiFb2J-sK7tWpgcLHoIIXXwAh_apRW3bpjBnBuiIX82WggIoExC0",
+    "title": "Google Trends photo",
+    "author": "El Español",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

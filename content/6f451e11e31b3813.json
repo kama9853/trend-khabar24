@@ -63,6 +63,23 @@
   "date": "2026-12-08",
   "slug": "6f451e11e31b3813",
   "created_at": "2026-12-08T13:42:46.130489+05:30",
-  "image_retry_after": 1797883609,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6f451e11e31b3813-a5a426472160.jpg",
+    "upload_pending": true,
+    "alt": "Bangladesh Bank Intervenes in Foreign Exchange Market to Stabilise Currency",
+    "source": "Guitar World",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8HWZ8XU3NdtNVWoNSj5m9MYm21XuKprTJAMQ7BoOf3xZAhaAt53wNNLfrOD4",
+    "title": "Google Trends photo",
+    "author": "Guitar World",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

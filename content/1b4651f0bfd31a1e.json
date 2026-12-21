@@ -113,6 +113,23 @@
   "date": "2026-12-18",
   "slug": "1b4651f0bfd31a1e",
   "created_at": "2026-12-18T21:03:05.749956+05:30",
-  "image_retry_after": 1797883483,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1b4651f0bfd31a1e-ff87350d1be5.jpg",
+    "upload_pending": true,
+    "alt": "Xbox Free Play Days: How to Access Games for Free This Weekend",
+    "source": "XBOX Wire",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexyxGiQ-ZQjl-lg9lUyR7byCQX5tJ2tmrlNWlbGfmzkflUPs7qUCjVoYUSx8",
+    "title": "Google Trends photo",
+    "author": "XBOX Wire",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

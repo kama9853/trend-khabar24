@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "4235d1f8419ad730",
   "created_at": "2026-12-12T10:09:29.141550+05:30",
-  "image_retry_after": 1797883575,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4235d1f8419ad730-13104c76a4cb.jpg",
+    "upload_pending": true,
+    "alt": "New Zealand fast bowler Matt Henry faces fitness test after disc injury",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAO87f1D-bNBMKCGeEY1gBIXSGpFXznavCQ7MyH50FoWpUAFC2SDhZX6Xsdmo",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

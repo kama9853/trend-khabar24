@@ -69,6 +69,23 @@
   "date": "2026-12-13",
   "slug": "05dff99564537287",
   "created_at": "2026-12-13T13:43:59.548090+05:30",
-  "image_retry_after": 1797883562,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/05dff99564537287-5ac0872b4439.jpg",
+    "upload_pending": true,
+    "alt": "SNL Cold Open Features Aziz Ansari and Colin Jost in White House Christmas Sketch",
+    "source": "Deadline",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV6-Xez4O7cOyA551kwkUriVlEwk_cElNuPQyIYBys1Fqtq48uvDN98R9TUVM",
+    "title": "Google Trends photo",
+    "author": "Deadline",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

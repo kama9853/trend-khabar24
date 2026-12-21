@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "34d443b16a65d37d",
   "created_at": "2026-12-13T01:13:59.158860+05:30",
-  "image_retry_after": 1797883567,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/34d443b16a65d37d-6b35c105fb35.jpg",
+    "upload_pending": true,
+    "alt": "Real Madrid Women Face Deportivo Alavés in Liga F Matchday 14",
+    "source": "Diario AS",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ZPj4xcWoFSf0rKmOMi_KQF3VFY9VWj4_wznYUnq-OLKTCAfn_FOoiS_q29k",
+    "title": "Google Trends photo",
+    "author": "Diario AS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

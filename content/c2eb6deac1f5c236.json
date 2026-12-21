@@ -79,6 +79,23 @@
   "date": "2026-12-11",
   "slug": "c2eb6deac1f5c236",
   "created_at": "2026-12-11T03:29:56.311922+05:30",
-  "image_retry_after": 1797883578,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c2eb6deac1f5c236-8b7685c3e4bb.jpg",
+    "upload_pending": true,
+    "alt": "Ajax Faces Sint-Truiden in Conference League Match",
+    "source": "De Telegraaf",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAam1HXoNcNLN2Sc1cw65JEHb8ObEDGlXdt1XBmg8gEMkSp_BCCE4YMHyE0Ec",
+    "title": "Google Trends photo",
+    "author": "De Telegraaf",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

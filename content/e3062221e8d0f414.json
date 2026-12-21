@@ -78,6 +78,23 @@
   "date": "2026-12-11",
   "slug": "e3062221e8d0f414",
   "created_at": "2026-12-11T03:20:18.383261+05:30",
-  "image_retry_after": 1797883582,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e3062221e8d0f414-abb011aaa1b2.jpg",
+    "upload_pending": true,
+    "alt": "Rob Ezell Emerges as Candidate for Alabama Offensive Coordinator Position",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkL8-4hZdyWle1ScgEaTlKGaoP8vz8wwP4W96j2eq-wl2HTrEc7VMkhZPHmiE",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

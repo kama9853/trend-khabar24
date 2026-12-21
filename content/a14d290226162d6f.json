@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "a14d290226162d6f",
   "created_at": "2026-12-18T21:12:34.717640+05:30",
-  "image_retry_after": 1797883481,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a14d290226162d6f-7b10ea52ac78.jpg",
+    "upload_pending": true,
+    "alt": "PlayStation 6 लॉन्च की जल्दबाजी में नहीं है सोनी, कंपनी ने बताई वजह",
+    "source": "Video Games Chronicle",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQCMdGf7TVnEntN19Sq-wuOkxnRXZQDwYE5Js8ZAokriP4QjZULd1HJkIlkeQ",
+    "title": "Google Trends photo",
+    "author": "Video Games Chronicle",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

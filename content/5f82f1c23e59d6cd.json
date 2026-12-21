@@ -63,6 +63,23 @@
   "date": "2026-12-11",
   "slug": "5f82f1c23e59d6cd",
   "created_at": "2026-12-11T03:27:29.269136+05:30",
-  "image_retry_after": 1797883579,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5f82f1c23e59d6cd-23597b8a6895.jpg",
+    "upload_pending": true,
+    "alt": "تأخر انطلاق مباراة باير ليفركوزن وبشكتاش في الدوري الأوروبي",
+    "source": "Kicker",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiaeRwWYr2yBGbcP1OdWIWt_iiv0o3DENyhf0P9O1sI_s-_8wGot9Wsb3n88c",
+    "title": "Google Trends photo",
+    "author": "Kicker",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

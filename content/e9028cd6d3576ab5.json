@@ -84,6 +84,23 @@
   "date": "2026-12-20",
   "slug": "e9028cd6d3576ab5",
   "created_at": "2026-12-20T05:49:29.086079+05:30",
-  "image_retry_after": 1797883454,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e9028cd6d3576ab5-811239f1d462.jpg",
+    "upload_pending": true,
+    "alt": "Série de Harry Potter estreia no Natal com novo elenco e ações promocionais no Brasil",
+    "source": "The New Yorker",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCjJ4-E8tKPeMj778TrO8Vbkap0RCyqqpL5IXG6rovOhdQaQHZDykwnTI7_M",
+    "title": "Google Trends photo",
+    "author": "The New Yorker",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

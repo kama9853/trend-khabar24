@@ -73,6 +73,23 @@
   "date": "2026-12-10",
   "slug": "0347e95d2d78da66",
   "created_at": "2026-12-10T11:51:06.186115+05:30",
-  "image_retry_after": 1797883586,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0347e95d2d78da66-2eb72a8090c1.jpg",
+    "upload_pending": true,
+    "alt": "استقبال جماهيري مثير للجدل لقائد المنتخب الأسترالي بات كامينز في بيرث",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaxBqCdArItCFnEIlEwSl-_-vNsjhl0ACUAcfgSyrZucW_lf1DoR_8btx4Qgw",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "9c689c86114c9938",
   "created_at": "2026-12-17T04:16:57.677365+05:30",
-  "image_retry_after": 1797883525,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9c689c86114c9938-70bf7f0ec3b0.jpg",
+    "upload_pending": true,
+    "alt": "فيورنتينا يقصي نابولي من كأس إيطاليا بركلات الترجيح",
+    "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTumjsx8XJFA8zaSWr5UtO0mOiYW9wwdm_YqmDZySb_DVdBmFdC_Fc7ZkGbOdU",
+    "title": "Google Trends photo",
+    "author": "قناة ومنصة المشهد - أخبار العالم اليوم",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

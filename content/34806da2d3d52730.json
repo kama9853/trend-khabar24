@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "34806da2d3d52730",
   "created_at": "2026-12-12T10:18:23.443707+05:30",
-  "image_retry_after": 1797883574,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/34806da2d3d52730-8875ad948c57.jpg",
+    "upload_pending": true,
+    "alt": "Mitchell Robinson's Impact on the Boston Celtics' NBA Cup Campaign",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPlWZQ0U_jfC6o64wU78VnEhzZIcpT2G4yce6dI005DHJNYgO0kRYCK6Iu0zU",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

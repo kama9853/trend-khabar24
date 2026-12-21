@@ -79,6 +79,23 @@
   "date": "2026-12-20",
   "slug": "6872df18a86c7432",
   "created_at": "2026-12-20T03:26:47.294614+05:30",
-  "image_retry_after": 1797883456,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6872df18a86c7432-3d23b4dd51f4.jpg",
+    "upload_pending": true,
+    "alt": "サン＝ピエール・ド・ミリザック対パリ・サンジェルマン：フランス杯の対戦情報",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

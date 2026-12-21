@@ -74,6 +74,23 @@
   "date": "2026-12-08",
   "slug": "7059e450fd593ef4",
   "created_at": "2026-12-08T13:29:02.185221+05:30",
-  "image_retry_after": 1797883613,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7059e450fd593ef4-623ca2b52666.jpg",
+    "upload_pending": true,
+    "alt": "महिला बिग बैश लीग (WBBL) में सोफी डिवाइन ने लिया संन्यास, सिडनी सिक्सर्स बनी चैंपियन",
+    "source": "India TV Hindi",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvcoBMd11Jwx7JwulvXjoHIL-i9fik-9uV_Si9GUwEoX86lsYbB6zSTY1xQ9E",
+    "title": "Google Trends photo",
+    "author": "India TV Hindi",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

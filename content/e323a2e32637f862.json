@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "e323a2e32637f862",
   "created_at": "2026-12-21T04:37:44.030566+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e323a2e32637f862-3b94c434d89b.jpg",
+    "upload_pending": true,
+    "alt": "Futuro de Cristian Olivera no Grêmio: negociações e incertezas",
+    "source": "ge",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaiARgAYv4W_ugO51YrBctTWBN2obVvPmmyvGC2mt2FRIyesXzuXn4QfqQ7f4",
+    "title": "Google Trends photo",
+    "author": "ge",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -79,6 +79,23 @@
   "date": "2026-12-08",
   "slug": "e5c7fb1eea7199d3",
   "created_at": "2026-12-08T13:32:56.120484+05:30",
-  "image_retry_after": 1797883612,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e5c7fb1eea7199d3-67ae40411ae0.jpg",
+    "upload_pending": true,
+    "alt": "La DANA provoca fuertes lluvias y granizo en Málaga",
+    "source": "El Mundo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiw2D1wy5XCPns7_TRYurlXQFkfes_xnapxhkO_Av-B-7-N92pYivHNA8qr6Y",
+    "title": "Google Trends photo",
+    "author": "El Mundo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

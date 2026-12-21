@@ -94,6 +94,23 @@
   "date": "2026-12-20",
   "slug": "25624beab71c2f28",
   "created_at": "2026-12-20T05:56:22.078444+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/25624beab71c2f28-11bde2624fcb.jpg",
+    "upload_pending": true,
+    "alt": "岡田准一とtimeleszが約1年ぶりに再会、昭和の名曲の裏話に迫る",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRwYtqY3cszPb4gVh6UGZUmFHDwG_K4JmGYeRRILiWvMu2ObdhSAIWaUZlET4",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

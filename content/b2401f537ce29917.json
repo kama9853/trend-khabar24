@@ -83,5 +83,23 @@
   "date": "2026-12-21",
   "slug": "b2401f537ce29917",
   "created_at": "2026-12-21T14:06:21.275094+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/b2401f537ce29917-f3c252e4720a.jpg",
+    "upload_pending": true,
+    "alt": "Krillion Online Trivia Game Gains Popularity Among Puzzle Enthusiasts",
+    "source": "The Globe and Mail",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm11BPVCFtyvIgsaI0j29Mjq237p06kFB9nIPCL7PEawm85u7r9k614L-uC0A",
+    "title": "Google Trends photo",
+    "author": "The Globe and Mail",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

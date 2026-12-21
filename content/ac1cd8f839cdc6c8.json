@@ -88,6 +88,23 @@
   "date": "2026-12-10",
   "slug": "ac1cd8f839cdc6c8",
   "created_at": "2026-12-10T11:30:07.069094+05:30",
-  "image_retry_after": 1797883592,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ac1cd8f839cdc6c8-566f54b4a43e.jpg",
+    "upload_pending": true,
+    "alt": "Movimentação da Rockstar na Steam gera especulações sobre GTA VI para PC",
+    "source": "TudoCelular.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2A9dPyJXSJlHEEhru_i8ospp2FyD5L7vbIzim6_T3aolXzRxODjKCPIYCzzI",
+    "title": "GTA 6 no PC: versões não oficiais pressionam Rockstar a antecipar lançamento",
+    "author": "TudoCelular.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

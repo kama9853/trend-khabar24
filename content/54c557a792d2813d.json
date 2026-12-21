@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "54c557a792d2813d",
   "created_at": "2026-12-18T21:19:55.150425+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/54c557a792d2813d-5fa1e71f2bed.jpg",
+    "upload_pending": true,
+    "alt": "Mリーグ速報：仲林圭が今期8勝目、瀬戸熊直樹は個人10勝目を達成",
+    "source": "ABEMA TIMES",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxJUBbHJD9wpnfvaHSR6UqERISPE4NM3lIexySZLHdjAggJxc_xl-hQFN5fzg",
+    "title": "Google Trends photo",
+    "author": "ABEMA TIMES",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "e2786b79f9f3df11",
   "created_at": "2026-12-19T14:04:47.117125+05:30",
-  "image_retry_after": 1797883470,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e2786b79f9f3df11-25a866b2b3d9.jpg",
+    "upload_pending": true,
+    "alt": "भारत बनाम श्रीलंका तीसरा वनडे: अहमदाबाद में सीरीज निर्णायक मुकाबले की तैयारी",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6lSFppLAxow8Ar52S6QfEnG1EyTTOHjZSsxNlecZz4gmt6k-ixTiIAhqmho",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-08",
   "slug": "4673948e16ae2520",
   "created_at": "2026-12-08T02:00:18.685543+05:30",
-  "image_retry_after": 1797883617,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4673948e16ae2520-148f30c947d1.jpg",
+    "upload_pending": true,
+    "alt": "Sarah Knafo et ses propositions sur les droits de succession",
+    "source": "Linternaute.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcu7dqlHKZPt_Otrwsgrhk89kYiZOGV8Z40x31Nx9rNJKFph0Vk12Bc2Fo5D0",
+    "title": "Google Trends photo",
+    "author": "Linternaute.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

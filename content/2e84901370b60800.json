@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "2e84901370b60800",
   "created_at": "2026-12-21T01:31:34.939534+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2e84901370b60800-9f86215c1295.jpg",
+    "upload_pending": true,
+    "alt": "৩৭ বছর বয়সেও দুর্দান্ত ফর্মের রহস্য জানালেন পিয়েরে-এমেরিক অবামেয়াং",
+    "source": "Foot-Africa.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKVlYswBwKNn_Cjn5mvFmlmFavBwarldu5YC9IHiXpLWLQ_1THtbIQakem788",
+    "title": "Google Trends photo",
+    "author": "Foot-Africa.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

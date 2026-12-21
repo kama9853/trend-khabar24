@@ -69,6 +69,23 @@
   "date": "2026-12-17",
   "slug": "082b5b8f70284320",
   "created_at": "2026-12-17T21:47:22.094874+05:30",
-  "image_retry_after": 1797883503,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/082b5b8f70284320-7acaf89fcf4d.jpg",
+    "upload_pending": true,
+    "alt": "भारत बनाम श्रीलंका: दूसरे वनडे में भारत की शानदार जीत, सीरीज 1-1 से बराबर",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFsMLTpvq8r8wBOjLduNMHo03xW1MmN5W3JCLdbTqJyShz_86leDDxXsonrzM",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-13",
   "slug": "3ea17ba0b3922230",
   "created_at": "2026-12-13T01:15:41.476179+05:30",
-  "image_retry_after": 1797883566,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3ea17ba0b3922230-93c8ba1fd911.jpg",
+    "upload_pending": true,
+    "alt": "১৩৪ বছরের রেকর্ড ভাঙার অপেক্ষায় বার্সেলোনা",
+    "source": "Barca Universal",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6KjWSyrZp7hEgNnTpyVUu_KlD57_tvV2cMpxPgyRcRc4nbEbNSLFWIfq26fQ",
+    "title": "Google Trends photo",
+    "author": "Barca Universal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

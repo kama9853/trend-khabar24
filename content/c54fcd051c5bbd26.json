@@ -83,6 +83,23 @@
   "date": "2026-12-17",
   "slug": "c54fcd051c5bbd26",
   "created_at": "2026-12-17T21:19:33.019064+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c54fcd051c5bbd26-be0164d9b76f.jpg",
+    "upload_pending": true,
+    "alt": "Al Riyadh vs Al Ittihad: Saudi Pro League Match Details",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

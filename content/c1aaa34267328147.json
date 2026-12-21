@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "c1aaa34267328147",
   "created_at": "2026-12-20T11:05:20.826749+05:30",
-  "image_retry_after": 1797883449,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c1aaa34267328147-dc5830e4e44c.jpg",
+    "upload_pending": true,
+    "alt": "Cooper Flagg brilla con 48 puntos en la victoria de los Mavericks ante los Bulls",
+    "source": "Dallas Hoops Journal",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYjTvMqa99YgZPuGkJvx27rUO7pgeev9WMMpZmceatdR9OK-v86iw0jAgO8qw",
+    "title": "Google Trends photo",
+    "author": "Dallas Hoops Journal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "2265890a1794d33c",
   "created_at": "2026-12-17T08:28:14.149229+05:30",
-  "image_retry_after": 1797883518,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2265890a1794d33c-d14acd19b01d.jpg",
+    "upload_pending": true,
+    "alt": "Victor Wembanyama and Dylan Harper Available for Spurs vs. Raptors Matchup",
+    "source": "FOX Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk",
+    "title": "Toronto takes on San Antonio, aims for 4th straight home win",
+    "author": "FOX Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

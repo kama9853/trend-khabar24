@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "c08ba74bdc9cfe84",
   "created_at": "2026-12-18T21:13:19.109878+05:30",
-  "image_retry_after": 1797883481,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c08ba74bdc9cfe84-e95d5db84efc.jpg",
+    "upload_pending": true,
+    "alt": "Chris Evans Discusses Fatherhood and Its Impact on His Avengers: Doomsday Role",
+    "source": "Parade Magazine",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQm81Zn4qWaa_oEaJSi2GQRDORsiab-ur_IU-GPBFtMbr4UFISwu3IkL5NFZ8",
+    "title": "Google Trends photo",
+    "author": "Parade Magazine",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

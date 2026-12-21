@@ -74,6 +74,23 @@
   "date": "2026-12-19",
   "slug": "0056b2b5cafee2d0",
   "created_at": "2026-12-19T05:21:58.576549+05:30",
-  "image_retry_after": 1797883476,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0056b2b5cafee2d0-7f3510c4152f.jpg",
+    "upload_pending": true,
+    "alt": "UIDAI ने मृत व्यक्तियों के 3 करोड़ से अधिक आधार नंबर निष्क्रिय किए",
+    "source": "NDTV",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR5lCUwxSok98TAYvoq2wYXxz4rKsSow-9PaiTsw9liD7xlro3pfyQij_tn84",
+    "title": "Google Trends photo",
+    "author": "NDTV",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

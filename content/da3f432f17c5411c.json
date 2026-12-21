@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "da3f432f17c5411c",
   "created_at": "2026-12-13T01:20:42.997280+05:30",
-  "image_retry_after": 1797883564,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/da3f432f17c5411c-12514bb74289.jpg",
+    "upload_pending": true,
+    "alt": "الهلال السوداني يعلن ترتيبات مواجهة بيراميدز في دوري أبطال أفريقيا",
+    "source": "FilGoal",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxfi8qso54_3U_V5fkJEh7SOmGPChxHPFY_bXSnu8_aW08Zgp5ijY7mEVFqoY",
+    "title": "Google Trends photo",
+    "author": "FilGoal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

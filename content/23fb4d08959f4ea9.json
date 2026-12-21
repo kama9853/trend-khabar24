@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "23fb4d08959f4ea9",
   "created_at": "2026-12-19T08:16:30.778423+05:30",
-  "image_retry_after": 1797883472,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/23fb4d08959f4ea9-c36c8f8bde65.jpg",
+    "upload_pending": true,
+    "alt": "Eurojackpot-Ziehung vom 18. Dezember 2026: Aktuelle Gewinnzahlen",
+    "source": "RND.de",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShY1JA3rAdVND64NCzhkP3IPuAVaAHz5n5BMVOL2BioDaxka8XqZPYJOII0sY",
+    "title": "Google Trends photo",
+    "author": "RND.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

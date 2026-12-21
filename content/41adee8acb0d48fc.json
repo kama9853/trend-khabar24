@@ -74,6 +74,23 @@
   "date": "2026-12-17",
   "slug": "41adee8acb0d48fc",
   "created_at": "2026-12-17T04:27:15.548426+05:30",
-  "image_retry_after": 1797883521,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/41adee8acb0d48fc-f3f547514e4f.jpg",
+    "upload_pending": true,
+    "alt": "Al-Shabab x NEOM SC: confronto pelo Campeonato Saudita",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoyExMSNIwxqY1X0Oj2SAK08c_pxPflrcH2X8nDVoZh8GQ80gGRgObO1TNaFE",
+    "title": "Galtier warns his players ahead of Al-Shabab clash: I watched them against Al-Nassr",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-20",
   "slug": "8270dfc39eb61447",
   "created_at": "2026-12-20T11:02:17.794242+05:30",
-  "image_retry_after": 1797883449,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8270dfc39eb61447-a779c997f343.jpg",
+    "upload_pending": true,
+    "alt": "Netflixの2027年1月配信ラインナップ発表：広瀬すず主演『フジヤマBOY』などが登場",
+    "source": "オリコンニュース",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT49hLRJgXZu60fViR2Z0jRhS5f16DXIxF4H6LOOmd-Wwv4ErezZkc-vcpmaLU",
+    "title": "一ノ瀬ワタル×広瀬すず『フジヤマBOY』追加キャスト発表 ラウールが“恋愛のミッション”授けるトリックスター役",
+    "author": "オリコンニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

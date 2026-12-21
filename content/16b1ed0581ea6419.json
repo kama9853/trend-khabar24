@@ -93,6 +93,23 @@
   "date": "2026-12-14",
   "slug": "16b1ed0581ea6419",
   "created_at": "2026-12-14T17:28:54.517424+05:30",
-  "image_retry_after": 1797883543,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/16b1ed0581ea6419-7ec47b19e7fd.jpg",
+    "upload_pending": true,
+    "alt": "Moses Itauma to Face Arslanbek Makhmudov at The O2 in February",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQtohfaNdOd3YAfeZuLRX-DmPhkoYKkdjiUXdPKhSf1ZivHnqrvKKHBL1aJFg",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

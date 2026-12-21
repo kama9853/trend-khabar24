@@ -58,8 +58,26 @@
   "date": "2026-12-09",
   "slug": "ffa771607122f193",
   "created_at": "2026-12-09T08:21:12.841266+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/ffa771607122f193-aec4a95747a8.jpg",
+    "upload_pending": true,
+    "alt": "NBAカップ準決勝：グリズリーズ対スパーズの対戦に向け両チームが意気込み",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVMHmJ4exbOZddII25w6EzKHubWOTlJzGr20pVb_u5DnDiP-l74WO3MMDhYqw",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup_%28cropped%29.jpg",
     "source": "https://commons.wikimedia.org/w/index.php?curid=185703384",
     "author": "Daiei Onoguchi",
@@ -76,6 +94,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883605
+  }
 }

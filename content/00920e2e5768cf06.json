@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "00920e2e5768cf06",
   "created_at": "2026-12-13T01:11:31.883454+05:30",
-  "image_retry_after": 1797883568,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/00920e2e5768cf06-bda09ab754f4.jpg",
+    "upload_pending": true,
+    "alt": "গ্যাব্রিয়েল জেসুসের অবসরের পরিকল্পনা নিয়ে মুখ খুললেন এজেন্ট",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwXR-pqbPtQ56A6VGplF7mDATmmNG7vBm9aGtNnzDFZATCGDcSrFKKNiI11So",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

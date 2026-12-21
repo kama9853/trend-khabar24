@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "1999102145a2fa8d",
   "created_at": "2026-12-20T05:50:59.012464+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1999102145a2fa8d-931722e9c4c9.jpg",
+    "upload_pending": true,
+    "alt": "Grande distribution : dynamique des parts de marché et enjeux du secteur",
+    "source": "LSA conso",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpU1-yiIb0yJsJXYZ0GLv-_MiJG7kAUQNI0n1tlecRdYFQmx_qdMWikxAclZE",
+    "title": "Google Trends photo",
+    "author": "LSA conso",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

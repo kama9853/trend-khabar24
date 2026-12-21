@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "24228020cf82febd",
   "created_at": "2026-12-17T08:30:48.595861+05:30",
-  "image_retry_after": 1797883517,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/24228020cf82febd-29fbdea21d83.jpg",
+    "upload_pending": true,
+    "alt": "Nicole Kidman Stars in Osgood Perkins' New Horror Film The Young People",
+    "source": "InStyle",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZCCggZJAprXwc8n8hCPixFdyK2p6vWpVVUudYv1aUohmslzno-ufWCp9z6GM",
+    "title": "Google Trends photo",
+    "author": "InStyle",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

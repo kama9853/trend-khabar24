@@ -73,5 +73,23 @@
   "date": "2026-12-21",
   "slug": "0efb7e7c2e97db45",
   "created_at": "2026-12-21T13:50:42.952914+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/0efb7e7c2e97db45-19bbe4fa8c5b.jpg",
+    "upload_pending": true,
+    "alt": "Carhartt Expands Retail Presence and Gains Attention for Upcycled Fashion",
+    "source": "Men's Journal",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5OonB5Uqtna3TlR0XJLuEqGQNT-l20ShL75du09RrlACsoKwiWZDWRe499Pc",
+    "title": "Google Trends photo",
+    "author": "Men's Journal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

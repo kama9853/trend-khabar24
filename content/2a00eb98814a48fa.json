@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "2a00eb98814a48fa",
   "created_at": "2026-12-14T17:16:20.786963+05:30",
-  "image_retry_after": 1797883547,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2a00eb98814a48fa-d3d5483882f7.jpg",
+    "upload_pending": true,
+    "alt": "الحكومة الإسرائيلية تقر تشكيل لجنة تحقيق رسمية في هجوم 7 أكتوبر",
+    "source": "CNN Arabic",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV5v7iNT_3w0JoFihru6h7LIi7DU4OHOfLtsIAl852YWZmXOzne_lptkHSXK0",
+    "title": "Google Trends photo",
+    "author": "CNN Arabic",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

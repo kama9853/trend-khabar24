@@ -88,6 +88,23 @@
   "date": "2026-12-20",
   "slug": "240689d78b5d38a6",
   "created_at": "2026-12-20T21:33:42.137453+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/240689d78b5d38a6-945f0b0780e4.jpg",
+    "upload_pending": true,
+    "alt": "Premier League: FC Arsenal gegen Manchester United am 20. Dezember 2026",
+    "source": "Metro.co.uk",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ3SYuNQZtbBTKchRgxa3XcM9lmJj0WOi39wR_vTilag2B76h3mRFcRU6g3T8",
+    "title": "Arsenal hold talks to sign £51m star ahead of Man Utd target in January",
+    "author": "Metro.co.uk",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

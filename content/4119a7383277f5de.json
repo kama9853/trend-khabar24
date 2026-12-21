@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "4119a7383277f5de",
   "created_at": "2026-12-18T08:26:17.944914+05:30",
-  "image_retry_after": 1797883488,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4119a7383277f5de-e68960c7afcd.jpg",
+    "upload_pending": true,
+    "alt": "Santi Aldama ganha destaque no Dallas Mavericks em início de temporada",
+    "source": "Dallas Hoops Journal",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj_qwQWdJBWAoYU8TFO3siWeznH-6Bb74Sh8x1YNOUElxT90Kt0QsJNUJfdMI",
+    "title": "Google Trends photo",
+    "author": "Dallas Hoops Journal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

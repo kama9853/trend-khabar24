@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "12e4a716387e91a8",
   "created_at": "2026-12-19T20:28:00.599924+05:30",
-  "image_retry_after": 1797883463,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/12e4a716387e91a8-9a7e37393ded.jpg",
+    "upload_pending": true,
+    "alt": "নিউক্যাসলের বিপক্ষে ম্যাচে লাল কার্ড দেখলেন কুইভিন কেলেহার",
+    "source": "The Independent",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR38yWC8vojsst1Z7ftPQPe_GoIPsZb7QD2MGvMwgnH-hfTWkHEu11iqauGpME",
+    "title": "Google Trends photo",
+    "author": "The Independent",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

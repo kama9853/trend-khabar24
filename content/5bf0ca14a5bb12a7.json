@@ -84,6 +84,23 @@
   "date": "2026-12-08",
   "slug": "5bf0ca14a5bb12a7",
   "created_at": "2026-12-08T13:26:22.162105+05:30",
-  "image_retry_after": 1797883613,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5bf0ca14a5bb12a7-ab0afcb783eb.jpg",
+    "upload_pending": true,
+    "alt": "Seattle Seahawks Playoff Picture Following Week 13 Victory",
+    "source": "Field Gulls",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxZTwxUOkISY592jP2Aw0x8BhzaiDhf6BUGX3O-f3vPckAw-lvN0qc4hwhHak",
+    "title": "Google Trends photo",
+    "author": "Field Gulls",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

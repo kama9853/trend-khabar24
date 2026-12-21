@@ -95,6 +95,23 @@
   "date": "2026-12-20",
   "slug": "d02ea08b316fc9e0",
   "created_at": "2026-12-20T03:34:54.079994+05:30",
-  "image_retry_after": 1797883454,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d02ea08b316fc9e0-e8fa4948c2ea.jpg",
+    "upload_pending": true,
+    "alt": "O conceito de resiliência em foco: dos investimentos climáticos ao comportamento humano",
+    "source": "Brasil 247",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUMNwgc52aFHwpZpRXNrdivFJzhZ2pb8h5G2sg6KwYZMzglU8wM-etNkkDkq4",
+    "title": "Google Trends photo",
+    "author": "Brasil 247",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

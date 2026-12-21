@@ -99,6 +99,23 @@
   "date": "2026-12-18",
   "slug": "2aa0b102118868d4",
   "created_at": "2026-12-18T01:50:40.219983+05:30",
-  "image_retry_after": 1797883499,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2aa0b102118868d4-ca3f8e904921.jpg",
+    "upload_pending": true,
+    "alt": "FK Kauno Žalgiris gegen SC Freiburg: Conference League Duell am 17. Dezember",
+    "source": "15min.lt",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAkO3XgQIg1phPrgqzrcy2WgElqqBj3PVpYBpONk5dJj2N9NjeYpM0suheFY4",
+    "title": "Google Trends photo",
+    "author": "15min.lt",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

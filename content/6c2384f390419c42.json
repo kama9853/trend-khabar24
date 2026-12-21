@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "6c2384f390419c42",
   "created_at": "2026-12-13T01:11:20.913826+05:30",
-  "image_retry_after": 1797883568,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6c2384f390419c42-63f799246c53.jpg",
+    "upload_pending": true,
+    "alt": "プレミアリーグ：マンチェスター・シティ対チェルシーは3-3の引き分け",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0N2R6xEaMzjtTPcnYmBBI2HQ0ObF7c6iW45FBO6uc9F5gHTa8GOZQDaYn_ts",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

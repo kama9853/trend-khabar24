@@ -69,6 +69,23 @@
   "date": "2026-12-17",
   "slug": "c843871c24c10f5c",
   "created_at": "2026-12-17T14:42:22.640614+05:30",
-  "image_retry_after": 1797883512,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c843871c24c10f5c-1ad30c48cd4d.jpg",
+    "upload_pending": true,
+    "alt": "talkSPORT Expands Cricket Coverage for England's South Africa Tour",
+    "source": "talkSPORT",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7ki00gHJddBSBx3wI_JzcKTgrgvYESfNd-olwVvnnGMS1ZwhNsTzNLUXGi5w",
+    "title": "Google Trends photo",
+    "author": "talkSPORT",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

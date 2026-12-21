@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "176bb1a0a631cfcc",
   "created_at": "2026-12-19T08:23:03.979899+05:30",
-  "image_retry_after": 1797883471,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/176bb1a0a631cfcc-e1afbd1044e8.jpg",
+    "upload_pending": true,
+    "alt": "Bilionária Lucy Guo realiza desejos de desconhecidos até o Natal",
+    "source": "Page Six",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjHXhvFL9dquGq_eObCE_q761XL3abscDd5IyKbiDtGW2RfaXXRAIA6CbEvNs",
+    "title": "Google Trends photo",
+    "author": "Page Six",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -83,6 +83,23 @@
   "date": "2026-12-16",
   "slug": "ce5996d1549fa950",
   "created_at": "2026-12-16T20:59:55.636679+05:30",
-  "image_retry_after": 1797883527,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ce5996d1549fa950-65f3d07aa08d.jpg",
+    "upload_pending": true,
+    "alt": "باريس سان جيرمان يواجه ماميلودي صن داونز في نهائي كأس الإنتركونتيننتال",
+    "source": "Arab News",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStFse3J8Zc84bJFM1byyFMSy-jBpo5my43C3LmadOAy5yj_BndAMYumccdu5w",
+    "title": "Google Trends photo",
+    "author": "Arab News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

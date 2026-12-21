@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "b1175e81673d54d9",
   "created_at": "2026-12-14T17:18:58.670770+05:30",
-  "image_retry_after": 1797883546,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b1175e81673d54d9-511a31c3c9fd.jpg",
+    "upload_pending": true,
+    "alt": "Canada and India Conclude Free Trade Negotiations and Sign Mobility Agreement",
+    "source": "CTV News",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwXe7hUV0vkclZEkdWZs6D98L5w1GZczkz0Nud5GLmwCnY_w-o4DqlG43u-30",
+    "title": "Google Trends photo",
+    "author": "CTV News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "ae8b322e829cfa6e",
   "created_at": "2026-12-21T01:22:56.878285+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ae8b322e829cfa6e-c9b77933fbf0.jpg",
+    "upload_pending": true,
+    "alt": "Steven Spielberg : actualités et célébrations pour ses 80 ans",
+    "source": "Cincinnati Enquirer",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI7NX4EqEKPWNR3NOslrnAHKpca_0olakZnDag7BvE2_ntKZjRMfQb5zK7mH0",
+    "title": "Google Trends photo",
+    "author": "Cincinnati Enquirer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -89,6 +89,23 @@
   "date": "2026-12-13",
   "slug": "309336d4fbb032f7",
   "created_at": "2026-12-13T13:58:19.083288+05:30",
-  "image_retry_after": 1797883557,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/309336d4fbb032f7-fbe24ff10bfc.jpg",
+    "upload_pending": true,
+    "alt": "Stade Lavallois : une erreur d'arbitrage marquante lors du match contre Dunkerque",
+    "source": "FC Nantes",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnnZyySKiXR3Jx9aha5u0dAFLUVX6VBam9G5CxdrXCca0lU0wQN6LILLjb1PA",
+    "title": "Google Trends photo",
+    "author": "FC Nantes",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

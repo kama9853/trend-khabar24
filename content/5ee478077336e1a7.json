@@ -68,6 +68,23 @@
   "date": "2026-12-09",
   "slug": "5ee478077336e1a7",
   "created_at": "2026-12-09T21:06:28.348707+05:30",
-  "image_retry_after": 1797883599,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5ee478077336e1a7-229863f5a908.jpg",
+    "upload_pending": true,
+    "alt": "म्यूचुअल फंड में नॉमिनी न होने पर क्या है नियम? जानिए निवेश की सुरक्षा से जुड़ी अहम जानकारी",
+    "source": "Moneycontrol Hindi",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGZx2UFvhFmZhiK2f0GAA3DGkTX_UT3P5mVysRtC1YRPVOEQvMd1ggB8bLvME",
+    "title": "Google Trends photo",
+    "author": "Moneycontrol Hindi",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

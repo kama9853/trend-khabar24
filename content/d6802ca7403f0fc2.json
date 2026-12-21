@@ -88,6 +88,23 @@
   "date": "2026-12-18",
   "slug": "d6802ca7403f0fc2",
   "created_at": "2026-12-18T14:32:47.671343+05:30",
-  "image_retry_after": 1797883485,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d6802ca7403f0fc2-15aeff635823.jpg",
+    "upload_pending": true,
+    "alt": "Hugh Jackman Joins Cast of Ridley Scott’s Treasure Island Adaptation",
+    "source": "Deadline",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYSWp2lrLdEkCgmEfsdj5O_Bgy3WDbFB7cnj3L8wOhdO59XpzFUEVR8Isz2n4",
+    "title": "Google Trends photo",
+    "author": "Deadline",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

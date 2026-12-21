@@ -78,8 +78,26 @@
   "date": "2026-12-18",
   "slug": "ab218641667ed9a4",
   "created_at": "2026-12-18T01:46:48.654927+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/ab218641667ed9a4-7d454c7f3913.jpg",
+    "upload_pending": true,
+    "alt": "David Luiz Claims Hearts Deserved Scottish Premiership Title",
+    "source": "The Scotsman",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9LgkQMBiZpE1u9ihoq_lbPrfHwLfHAyDG7BiD-uZbJ-0hAJJeHwjSveFVeuk",
+    "title": "Google Trends photo",
+    "author": "The Scotsman",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/David_Luiz_Moreira_Marinho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "source": "https://commons.wikimedia.org/wiki/File:David_Luiz_Moreira_Marinho.jpg",
     "author": "en:User:Lynchg",
@@ -96,6 +114,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883501
+  }
 }

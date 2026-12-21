@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "be7d99d8d8e6d6f9",
   "created_at": "2026-12-18T08:17:37.244618+05:30",
-  "image_retry_after": 1797883491,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/be7d99d8d8e6d6f9-0d5467ee90c6.jpg",
+    "upload_pending": true,
+    "alt": "日本銀行、金融政策決定会合で利上げを決定へ",
+    "source": "日本経済新聞",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMqcWMAQTeO9rNATPbiE2l2n4xL13PEa0a-zjuU0aGrWi2We90qV-Aa5ItQM0",
+    "title": "Google Trends photo",
+    "author": "日本経済新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

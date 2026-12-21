@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "77a053a7fb112865",
   "created_at": "2026-12-18T08:18:11.504726+05:30",
-  "image_retry_after": 1797883491,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/77a053a7fb112865-3718d8ba5f20.jpg",
+    "upload_pending": true,
+    "alt": "Philadelphia 76ers vs. Dallas Mavericks: Matchup Overview and Player Status",
+    "source": "PHLY Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHamF8r8ezo8VcP-JH7EpwbIMmvZItcMvWaLk7lORr1qhbW6aAx20qa4PPhIU",
+    "title": "Google Trends photo",
+    "author": "PHLY Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

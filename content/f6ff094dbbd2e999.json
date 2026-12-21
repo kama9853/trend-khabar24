@@ -103,6 +103,23 @@
   "date": "2026-12-08",
   "slug": "f6ff094dbbd2e999",
   "created_at": "2026-12-08T02:03:38.881409+05:30",
-  "image_retry_after": 1797883616,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f6ff094dbbd2e999-968f1b47eae8.jpg",
+    "upload_pending": true,
+    "alt": "新作アニメ『カードファイト!! ヴァンガード ベールリフト』2027年1月放送開始",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUM0Rc2KM7zIZwaaRr0y27ZtsSZWubUFIrpFjz1fDPi1lqqRl4IwZ7UvfAljw",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

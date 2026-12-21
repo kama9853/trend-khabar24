@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "26f2fb21f226c440",
   "created_at": "2026-12-19T20:10:56.804575+05:30",
-  "image_retry_after": 1797883466,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/26f2fb21f226c440-11aa82d54fa0.jpg",
+    "upload_pending": true,
+    "alt": "El Gobierno formaliza la prórroga del impuesto a la banca en España",
+    "source": "La Vanguardia",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqVTZVUhpcPxV-z1-oKqCnzTIkKHrr2X1UhbpesrpLA6SSJtV-rabOC3AHJPg",
+    "title": "Google Trends photo",
+    "author": "La Vanguardia",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

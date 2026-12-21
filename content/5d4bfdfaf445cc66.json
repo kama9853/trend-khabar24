@@ -78,6 +78,23 @@
   "date": "2026-12-08",
   "slug": "5d4bfdfaf445cc66",
   "created_at": "2026-12-08T02:03:08.570052+05:30",
-  "image_retry_after": 1797883616,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5d4bfdfaf445cc66-e1def3c04f91.jpg",
+    "upload_pending": true,
+    "alt": "Sorteo de la tercera ronda de la FA Cup: Chelsea y Manchester United se enfrentarán",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o0owfLOjimb03oQ8-CBdtNZ3YVf5JlwPCUmzauB-ggvpTiH1ccHpx-H2h0Q",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

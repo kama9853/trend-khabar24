@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "35cf90f08a4b2285",
   "created_at": "2026-12-20T05:59:44.842007+05:30",
-  "image_retry_after": 1797883451,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/35cf90f08a4b2285-aba0aa5050b2.jpg",
+    "upload_pending": true,
+    "alt": "Philadelphia Eagles' Jonathan Jones Cleared for Week 15 Action",
+    "source": "CBS Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQexRa8Hx2pyBcRXQyiO9IuI3sXxcQNc-vdCL5C--eX5-DsojU8VR8G9OHo9oo",
+    "title": "Google Trends photo",
+    "author": "CBS Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

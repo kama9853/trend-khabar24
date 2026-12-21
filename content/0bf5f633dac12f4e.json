@@ -53,6 +53,23 @@
   "date": "2026-12-18",
   "slug": "0bf5f633dac12f4e",
   "created_at": "2026-12-18T08:19:54.707114+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0bf5f633dac12f4e-da5a871a8f35.jpg",
+    "upload_pending": true,
+    "alt": "Jacob Duffy's Role in New Zealand Cricket Squads",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtJD8espj2Ogg2WQlYO4_udi-FfjTC7ZK_JoICG8NLJqAW7oKcI_BzeXOKa_A",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

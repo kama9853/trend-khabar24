@@ -88,6 +88,23 @@
   "date": "2026-12-10",
   "slug": "a14e87e20849c377",
   "created_at": "2026-12-10T11:52:50.950182+05:30",
-  "image_retry_after": 1797883585,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a14e87e20849c377-3523823502b4.jpg",
+    "upload_pending": true,
+    "alt": "Gwyneth Paltrow and Robert Downey Jr. Reflect on Past Encounters and Iron Man Filming",
+    "source": "Variety",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNfzLvvAVZwG01zm43j7GfCxx0u9nXwjwNr3xrAOTXH_DKhuvb11q8UUF-UUs",
+    "title": "Google Trends photo",
+    "author": "Variety",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

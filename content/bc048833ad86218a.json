@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "bc048833ad86218a",
   "created_at": "2026-12-12T10:29:10.142037+05:30",
-  "image_retry_after": 1797883573,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bc048833ad86218a-da7c0b0835ad.jpg",
+    "upload_pending": true,
+    "alt": "San Jose Sharks' Kiefer Sherwood Scores Power-Play Goal Against Kings",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzdwJQ947A4GX5mMTFKg91tdZvu13miOC7TuVTR_KoF22mCxW9WxIuzVX9SZg",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

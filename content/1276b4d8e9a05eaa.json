@@ -108,6 +108,23 @@
   "date": "2026-12-20",
   "slug": "1276b4d8e9a05eaa",
   "created_at": "2026-12-20T21:30:35.745726+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1276b4d8e9a05eaa-ac57f57aef1a.jpg",
+    "upload_pending": true,
+    "alt": "Sunderland vs Crystal Palace Match Details and Coverage",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLKIXq3BUW8mfsbD6Hp3DVVgguPG6c_IiEAtYB5hkJSS2U7e0N0wql0gZ_yGI",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

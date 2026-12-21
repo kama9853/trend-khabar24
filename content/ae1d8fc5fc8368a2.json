@@ -68,5 +68,23 @@
   "date": "2026-12-21",
   "slug": "ae1d8fc5fc8368a2",
   "created_at": "2026-12-21T13:42:42.878086+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/ae1d8fc5fc8368a2-11122bb2fdd2.jpg",
+    "upload_pending": true,
+    "alt": "Avengers: Doomsday Faces Mixed Critical Reception and Box Office Performance",
+    "source": "Rotten Tomatoes",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
+    "title": "Google Trends photo",
+    "author": "Rotten Tomatoes",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

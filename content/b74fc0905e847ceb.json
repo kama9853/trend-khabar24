@@ -78,6 +78,23 @@
   "date": "2026-12-08",
   "slug": "b74fc0905e847ceb",
   "created_at": "2026-12-08T02:00:36.747186+05:30",
-  "image_retry_after": 1797883616,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b74fc0905e847ceb-e6c73d962dbc.jpg",
+    "upload_pending": true,
+    "alt": "Un informático desarrolla un videojuego ambientado en Murcia",
+    "source": "3DJuegos",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_IWHjKA7e5LdHcGX1Y1r8w3ofOIYZy5KNGiT2mYvE8PW_ed6sZpYjGh8pTUY",
+    "title": "Google Trends photo",
+    "author": "3DJuegos",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "2405a2d37492fe69",
   "created_at": "2026-12-21T01:30:43.141469+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2405a2d37492fe69-f5e2bb994987.jpg",
+    "upload_pending": true,
+    "alt": "Manchester United Sinks to Bottom of Premier League Table",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdScKxpILeEXh9rseMaIYOOdqmXbCpPgLdoI26HUXPcjjHh4IALtxtHYIOtTM",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

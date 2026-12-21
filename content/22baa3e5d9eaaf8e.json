@@ -74,6 +74,23 @@
   "date": "2026-12-14",
   "slug": "22baa3e5d9eaaf8e",
   "created_at": "2026-12-14T05:21:50.444779+05:30",
-  "image_retry_after": 1797883553,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/22baa3e5d9eaaf8e-82a657614cdb.jpg",
+    "upload_pending": true,
+    "alt": "Ligue 1 : Marseille s'impose dans l'Olympico et conforte sa place de dauphin",
+    "source": "Maxifoot",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuXLwS54cXToyvfHPXsPM6HV-Vh_v2WiYa2i2VzBOcIs1rpBGQlxc_x8GduPI",
+    "title": "Google Trends photo",
+    "author": "Maxifoot",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

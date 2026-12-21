@@ -78,6 +78,23 @@
   "date": "2026-12-16",
   "slug": "3abcbed86d7349c8",
   "created_at": "2026-12-16T21:03:49.299459+05:30",
-  "image_retry_after": 1797883526,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3abcbed86d7349c8-c490a0179d6c.jpg",
+    "upload_pending": true,
+    "alt": "Taxe foncière : une hausse automatique de 3,1 % prévue en 2027",
+    "source": "La Tribune",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBKLubgQAsr_EoGyOqNIZ7KKqS6oNH7nI7bbMD08BrtpF_hxg9cE2lQe3hxwE",
+    "title": "Google Trends photo",
+    "author": "La Tribune",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

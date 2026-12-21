@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "a545f5acb528f40a",
   "created_at": "2026-12-17T21:25:05.869551+05:30",
-  "image_retry_after": 1797883507,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a545f5acb528f40a-0e8635be3d1b.jpg",
+    "upload_pending": true,
+    "alt": "আল-হিলাল বনাম আভা: ১৭ ডিসেম্বর ২০২৬ ফুটবল ম্যাচের বিস্তারিত",
+    "source": "OneFootball",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBMa1C8ZgohC2U4Dok9QliQj4sfhoZfi46Vf0O6xWBAkR6MVpcINaaU4QeJCA",
+    "title": "Google Trends photo",
+    "author": "OneFootball",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "c92b242e31fa87b7",
   "created_at": "2026-12-21T04:38:18.200439+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c92b242e31fa87b7-209213e2e07e.jpg",
+    "upload_pending": true,
+    "alt": "NFL Referee John Hussey Addresses Booing Panthers Fans During Bengals Game",
+    "source": "Fox News",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf53Y382rkVKPMLBKnzlcp39zTOXmkHAAvZE24ZhBufOTBOdEqlYbhlJFvdiA",
+    "title": "Google Trends photo",
+    "author": "Fox News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

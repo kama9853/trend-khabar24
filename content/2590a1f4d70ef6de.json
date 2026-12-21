@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "2590a1f4d70ef6de",
   "created_at": "2026-12-18T01:45:46.369796+05:30",
-  "image_retry_after": 1797883501,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2590a1f4d70ef6de-bb75b93ab5d1.jpg",
+    "upload_pending": true,
+    "alt": "Real Ávila - Real Madrid : Le choc de la Copa del Rey",
+    "source": "EL PAÍS",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8cz2ADpl2gGn7wDOf0OhRUr1CWNOOJmkRH690yZjUyRwelivreSd3P0vlUE",
+    "title": "Google Trends photo",
+    "author": "EL PAÍS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

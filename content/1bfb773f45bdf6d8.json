@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "1bfb773f45bdf6d8",
   "created_at": "2026-12-20T00:33:28.537755+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1bfb773f45bdf6d8-872bdf912f8c.jpg",
+    "upload_pending": true,
+    "alt": "AC Milan vs Como: Serie A Match Day 16 Preview and Lineups",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFMxGLFWImcWT9uAFPXnI_RerhaFRvQelrb3wD_08V1I8lXikGZCxHDwhCQh8",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

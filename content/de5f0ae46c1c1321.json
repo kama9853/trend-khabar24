@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "de5f0ae46c1c1321",
   "created_at": "2026-12-17T14:37:22.226363+05:30",
-  "image_retry_after": 1797883513,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/de5f0ae46c1c1321-5fdb2a96079a.jpg",
+    "upload_pending": true,
+    "alt": "দক্ষিণ আফ্রিকা বনাম ইংল্যান্ড: জোহানেসবার্গে শুরু হচ্ছে নতুন অধ্যায়",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gSctYaPmseElyW7L95ovYg05AiSpH5NXtHJqO8iq_nR5XKmJ3VQ4ykMD2TE",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

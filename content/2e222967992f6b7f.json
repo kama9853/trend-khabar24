@@ -68,6 +68,23 @@
   "date": "2026-12-09",
   "slug": "2e222967992f6b7f",
   "created_at": "2026-12-09T08:12:34.969613+05:30",
-  "image_retry_after": 1797883607,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2e222967992f6b7f-70be18e4e4bb.jpg",
+    "upload_pending": true,
+    "alt": "América de Cali y Atlético Bucaramanga definen su pase a la final de la Liga BetPlay",
+    "source": "Win Sports",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILYuUVtCwn8t7Z_nxyCdf3JPhzUwl-Ca1uOgZUsOtVG9XbyTSC_kmQ0SMASI",
+    "title": "Google Trends photo",
+    "author": "Win Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

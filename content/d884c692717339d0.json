@@ -109,6 +109,23 @@
   "date": "2026-12-18",
   "slug": "d884c692717339d0",
   "created_at": "2026-12-18T21:13:59.278019+05:30",
-  "image_retry_after": 1797883481,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d884c692717339d0-7f5a2e7c80b7.jpg",
+    "upload_pending": true,
+    "alt": "C6 Fest 2027 anuncia line-up com Alabama Shakes, Justice e James Blake",
+    "source": "Folha de S.Paulo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTg_ATWjTTbuJ7Fxjvupi6YxYQ6Bk-tqlp2polMbFwqriiRF3A_ctRQUHmylTk",
+    "title": "Google Trends photo",
+    "author": "Folha de S.Paulo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

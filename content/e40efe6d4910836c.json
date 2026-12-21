@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "e40efe6d4910836c",
   "created_at": "2026-12-12T09:54:36.656618+05:30",
-  "image_retry_after": 1797883576,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e40efe6d4910836c-cff6ff8b3028.jpg",
+    "upload_pending": true,
+    "alt": "Fallece Ethel Caterham, la persona más longeva del mundo a los 117 años",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuZ9ddKHVicjwD84Up5S-rnOaUevgXt52fYZhFqLViFeLYgaVWe7iy3_OEH6o",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

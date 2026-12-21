@@ -63,6 +63,23 @@
   "date": "2026-12-09",
   "slug": "ad8a3a453ad1bbda",
   "created_at": "2026-12-09T21:13:57.359960+05:30",
-  "image_retry_after": 1797883596,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ad8a3a453ad1bbda-454f72ced0a5.jpg",
+    "upload_pending": true,
+    "alt": "الكونغرس الأمريكي يحذف بنوداً لتعزيز التكامل العسكري مع إسرائيل من مشروع قانون الدفاع",
+    "source": "الجزيرة نت",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNemhdzPgPR70vEAevdiVHRefO4V3szKrFyym3NIFBBykN2-G52Y7_dEmuIxQ",
+    "title": "Google Trends photo",
+    "author": "الجزيرة نت",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

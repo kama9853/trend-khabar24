@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "9f80c8212701af2e",
   "created_at": "2026-12-20T03:18:53.160415+05:30",
-  "image_retry_after": 1797883458,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9f80c8212701af2e-21d0f9905fe1.jpg",
+    "upload_pending": true,
+    "alt": "Ferris State Football Faces Harding in NCAA Division II National Championship",
+    "source": "NCAA.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM",
+    "title": "Google Trends photo",
+    "author": "NCAA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

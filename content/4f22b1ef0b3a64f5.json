@@ -108,6 +108,23 @@
   "date": "2026-12-09",
   "slug": "4f22b1ef0b3a64f5",
   "created_at": "2026-12-09T21:06:45.876778+05:30",
-  "image_retry_after": 1797883599,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4f22b1ef0b3a64f5-b49eaa506a1d.jpg",
+    "upload_pending": true,
+    "alt": "World Darts Championship 2027: Schedule, Draw and Tournament Preview",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1q8KNa34NAM5GvVR17cKtlWZOGD_8z8d8PLcbY-H0zut2ps7NeJcZ79D8hWA",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

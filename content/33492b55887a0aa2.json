@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "33492b55887a0aa2",
   "created_at": "2026-12-20T11:03:03.591392+05:30",
-  "image_retry_after": 1797883449,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/33492b55887a0aa2-0266046cb49a.jpg",
+    "upload_pending": true,
+    "alt": "Quentin Grimes Leads Lakers to Victory Over Nuggets",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMlUoH3uT9ENVIUFprIN-7rgCIEoDgPspzs7ttt6YGUV3MhHx9lJ3ADkSZEYk",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

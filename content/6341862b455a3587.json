@@ -83,6 +83,23 @@
   "date": "2026-12-20",
   "slug": "6341862b455a3587",
   "created_at": "2026-12-20T03:24:43.252214+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6341862b455a3587-24a427a913eb.jpg",
+    "upload_pending": true,
+    "alt": "Star Academy 2026 : Maud sous le feu des projecteurs entre critiques et émotions",
+    "source": "TF1+",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbVmNgLpV4x0hGdNPmK143jzpkO37aj8zNR1UnXBlAWWCF0xXflCn5c8FhuLU",
+    "title": "Google Trends photo",
+    "author": "TF1+",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

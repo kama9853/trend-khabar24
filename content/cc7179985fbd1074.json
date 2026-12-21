@@ -84,6 +84,23 @@
   "date": "2026-12-18",
   "slug": "cc7179985fbd1074",
   "created_at": "2026-12-18T05:15:55.367523+05:30",
-  "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cc7179985fbd1074-c1e677fd2917.jpg",
+    "upload_pending": true,
+    "alt": "Dune 3 Kritik: Das große Finale der Sci-Fi-Saga im Kino",
+    "source": "ARD Mediathek",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqcNaA6fNMS59ZCnukzjQL5YJJFLk-DCaSHgqg0lJu1eUMdF3YPM_63iqbyG4",
+    "title": "\"Dunesday\": Zwei Hollywood-Blockbuster starten im Kino",
+    "author": "ARD Mediathek",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

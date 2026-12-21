@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "966e5ff10146fc87",
   "created_at": "2026-12-18T14:26:01.837538+05:30",
-  "image_retry_after": 1797883487,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/966e5ff10146fc87-53f5cc66ff9c.jpg",
+    "upload_pending": true,
+    "alt": "অ্যাডিলেড টেস্ট: ট্রাভিস হেডের ব্যাটে ঘুরে দাঁড়ানোর চেষ্টা অস্ট্রেলিয়ার",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCX9v_vY77ER32TAY-bZdssLXlp8RzrXaqOdbb6sjv4VnaXV7urXz_hMXpdeo",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-09",
   "slug": "9b6d5456004c73bb",
   "created_at": "2026-12-09T21:11:38.285722+05:30",
-  "image_retry_after": 1797883597,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9b6d5456004c73bb-c29822480df1.jpg",
+    "upload_pending": true,
+    "alt": "Energiewende: Koalition plant neue Regeln für Ökostrom-Förderung",
+    "source": "WELT",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBiJEIihuJp6743MMrIa1BBNU-o-pbag6042-4hsEWoGrgJ7pICVjflF2siJU",
+    "title": "Google Trends photo",
+    "author": "WELT",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

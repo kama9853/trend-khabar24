@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "29ac9423a0e81df7",
   "created_at": "2026-12-17T08:34:45.203710+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/29ac9423a0e81df7-99f121270033.jpg",
+    "upload_pending": true,
+    "alt": "Leonardo DiCaprio trauert um den verstorbenen Umweltaktivisten Raoni Metuktire",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP_t0VVHoNmOa_D0E0j51qWnzWk4x9C8i05Piki2Rw-D-XzjfKcKWr8pICP4s",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

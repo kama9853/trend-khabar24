@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "dab3f7ff16a3c18e",
   "created_at": "2026-12-18T01:46:31.348611+05:30",
-  "image_retry_after": 1797883501,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dab3f7ff16a3c18e-5cac37e5d10f.jpg",
+    "upload_pending": true,
+    "alt": "Panathinaikos vs Brighton: कॉन्फ्रेंस लीग मुकाबले के लिए टीम की तैयारी",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2tk4osd2CBOA5Wq8oxQSf05pkYE1AIctRJHsWikhw12zKk9KbkmsQgLfKmY",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -64,6 +64,23 @@
   "date": "2026-12-11",
   "slug": "80dcfcbc73ba8ff4",
   "created_at": "2026-12-11T03:12:26.670589+05:30",
-  "image_retry_after": 1797883585,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/80dcfcbc73ba8ff4-03444f7d108d.jpg",
+    "upload_pending": true,
+    "alt": "Gadi Eisenkot Sworn In as Israel's 15th Prime Minister",
+    "source": "CBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyLJRcxUSUmh8w_9SwhwEfmq34it9gttpByR3iQcbieoRCS2MuM_Q7yQ4gFIE",
+    "title": "Google Trends photo",
+    "author": "CBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-21",
   "slug": "4f3a75dcfe6159ed",
   "created_at": "2026-12-21T01:35:18.147118+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4f3a75dcfe6159ed-2877460b607b.jpg",
+    "upload_pending": true,
+    "alt": "Xenia Schwaller Wins First Grand Slam Title at KIOTI Players' Cup",
+    "source": "The Grand Slam of Curling",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBGx-dnuDe2XNeqXqPUN08QFyq2UO6WjddRlIRPAWM10XXrpSQ11_bst4YJG0",
+    "title": "Google Trends photo",
+    "author": "The Grand Slam of Curling",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

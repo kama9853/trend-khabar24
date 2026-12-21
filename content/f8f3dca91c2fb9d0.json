@@ -74,6 +74,23 @@
   "date": "2026-12-21",
   "slug": "f8f3dca91c2fb9d0",
   "created_at": "2026-12-21T07:24:44.905791+05:30",
-  "image_retry_after": 1797883434,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f8f3dca91c2fb9d0-15e120e929be.jpg",
+    "upload_pending": true,
+    "alt": "NHL-Spiel: Edmonton Oilers gegen Anaheim Ducks",
+    "source": "Oilers Nation",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkSR4x-2DywfLkL2SreLPh_MWUREsY3tLDyakyTfhjVhZiZTkaa_ydWsx7dPs",
+    "title": "Google Trends photo",
+    "author": "Oilers Nation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

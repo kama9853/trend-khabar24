@@ -89,6 +89,23 @@
   "date": "2026-12-10",
   "slug": "24d9c9ca3a588f83",
   "created_at": "2026-12-10T11:51:53.347529+05:30",
-  "image_retry_after": 1797883585,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/24d9c9ca3a588f83-96289ba4aaf5.jpg",
+    "upload_pending": true,
+    "alt": "Atomberg Technologies IPO: 11 दिसंबर से खुलेगा आईपीओ, जानें प्राइस बैंड और पूरी डिटेल",
+    "source": "The Ken",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb2MUF18KwP6OHVeMeUKP8rXmLNKEZFYtjiDUMSnK5CNzwh51hwwXEIHbCHnc",
+    "title": "Google Trends photo",
+    "author": "The Ken",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

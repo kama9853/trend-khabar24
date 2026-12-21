@@ -73,6 +73,23 @@
   "date": "2026-12-13",
   "slug": "4213e9960971d0f0",
   "created_at": "2026-12-13T13:56:30.435661+05:30",
-  "image_retry_after": 1797883558,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4213e9960971d0f0-11e2004f3b59.jpg",
+    "upload_pending": true,
+    "alt": "Deco y la gestión deportiva del FC Barcelona: entre la planificación y el mercado",
+    "source": "Midi Libre",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlRyuAEIvpCsZnbF7nqL95yQ3_YEvYlABk5nkj8jKsoI2XLLgX5IR7FNCiO9c",
+    "title": "Google Trends photo",
+    "author": "Midi Libre",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

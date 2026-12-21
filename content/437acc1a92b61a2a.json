@@ -84,6 +84,23 @@
   "date": "2026-12-10",
   "slug": "437acc1a92b61a2a",
   "created_at": "2026-12-10T11:48:21.668287+05:30",
-  "image_retry_after": 1797883587,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/437acc1a92b61a2a-de3edee0cdcf.jpg",
+    "upload_pending": true,
+    "alt": "El gobernador del Banco de España, José Luis Escrivá, aboga por la consolidación fiscal y la inmigración laboral",
+    "source": "EL PAÍS",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeKfq9gkU7nzJiUUCHHv05cd8CMIp31mt2HoTvCTMO3KsSC-DT9uuKgHfKlGY",
+    "title": "Google Trends photo",
+    "author": "EL PAÍS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

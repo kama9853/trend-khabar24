@@ -88,6 +88,23 @@
   "date": "2026-12-18",
   "slug": "8bc90a26a4403162",
   "created_at": "2026-12-18T21:18:58.129055+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8bc90a26a4403162-c7f86d99789a.jpg",
+    "upload_pending": true,
+    "alt": "ONE Championship Fight Night 50 and Friday Fights 183 Updates",
+    "source": "ONE Championship",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYOHE-g32t_YUFJZqY7qJO66tL3Zbh-TH4mEAVgZQIZlsJCUT0bhpLN1-gSJM",
+    "title": "Google Trends photo",
+    "author": "ONE Championship",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-11",
   "slug": "c6e28e626cda468b",
   "created_at": "2026-12-11T03:17:58.358585+05:30",
-  "image_retry_after": 1797883583,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c6e28e626cda468b-af105f67f05a.jpg",
+    "upload_pending": true,
+    "alt": "বেনফিকা বনাম ওএফআই: উয়েফা ইউরোপা লিগের ম্যাচের তথ্য",
+    "source": "WhoScored.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTXl9yj1U-lkWjost2bI7Qpq6BhLbGEX77NwTTLBRSFf-rFk6XL-7-Lrt95DU",
+    "title": "Benfica vs OFI Crete Confirmed Lineups",
+    "author": "WhoScored.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

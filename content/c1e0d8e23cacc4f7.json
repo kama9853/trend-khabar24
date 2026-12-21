@@ -114,6 +114,23 @@
   "date": "2026-12-16",
   "slug": "c1e0d8e23cacc4f7",
   "created_at": "2026-12-16T09:58:20.146651+05:30",
-  "image_retry_after": 1797883529,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c1e0d8e23cacc4f7-08b52de75217.jpg",
+    "upload_pending": true,
+    "alt": "渡辺謙主演のNHK正月時代劇「復讐の追憶」が元日に放送決定",
+    "source": "NHK",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNAAy68lSiAvfgQ_z3O-SFBoorg3gArL41OJycurrPHJW9Ts5aCguQYtJiJDE",
+    "title": "主演・渡辺謙、柿澤勇人 中村勘九郎 出演 正月時代劇「復讐の追憶」場面写真解禁！",
+    "author": "NHK",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

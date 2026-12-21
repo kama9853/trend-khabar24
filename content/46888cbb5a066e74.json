@@ -78,6 +78,23 @@
   "date": "2026-12-15",
   "slug": "46888cbb5a066e74",
   "created_at": "2026-12-15T14:30:31.180209+05:30",
-  "image_retry_after": 1797883541,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/46888cbb5a066e74-67751f505f76.jpg",
+    "upload_pending": true,
+    "alt": "Katie Price's mother Amy dies aged 74",
+    "source": "Yahoo News UK",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw9CoPHdvUsJkAht4vlXwbpz_lLTOgCzbwhwVaV9sBLDgDJkWGwmZ_V19LnDM",
+    "title": "Katie Price's mom Amy receiving 'end-of-life care' in hospice amid incurable lung condition",
+    "author": "Yahoo News UK",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

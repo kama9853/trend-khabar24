@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "9df0761ffb4d6822",
   "created_at": "2026-12-20T00:30:57.766592+05:30",
-  "image_retry_after": 1797883460,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9df0761ffb4d6822-4cae9cc527fd.jpg",
+    "upload_pending": true,
+    "alt": "مواجهة مرتقبة بين لايبزيغ وبوروسيا دورتموند في الدوري الألماني",
+    "source": "DerWesten",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR351vKD3cziMISxKeLattgvN9JEXTXFLx6466UeSwP_Bj4pjIlE-8iB5L9SEg",
+    "title": "Google Trends photo",
+    "author": "DerWesten",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-19",
   "slug": "ac64eeb2c568a80c",
   "created_at": "2026-12-19T20:09:29.218650+05:30",
-  "image_retry_after": 1797883467,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ac64eeb2c568a80c-1bf2db924c9a.jpg",
+    "upload_pending": true,
+    "alt": "Valencia CF - RCD Espanyol: Alineaciones y dónde ver el partido de LaLiga",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF2U50pzBRU5kBSRa_cSw4C8TZDXFfCjCvk1f5MrZwbNavUCrzs3mwjCTEyR4",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-14",
   "slug": "e749a78daa1002e1",
   "created_at": "2026-12-14T05:26:04.728049+05:30",
-  "image_retry_after": 1797883551,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e749a78daa1002e1-d494e5821180.jpg",
+    "upload_pending": true,
+    "alt": "Microsoft Outage: इंडिगो की सेवाएं प्रभावित, तकनीकी खराबी से यात्रियों को परेशानी",
+    "source": "The Register",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQXzEVasJ22diNBMJsWiN4zYY6DOo7RAxjlSC_oMIDmjpeoF7qA5UEPZFLhiI",
+    "title": "Google Trends photo",
+    "author": "The Register",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

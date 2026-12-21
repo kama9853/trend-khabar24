@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "336edba568b05d6e",
   "created_at": "2026-12-18T01:54:03.958951+05:30",
-  "image_retry_after": 1797883498,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/336edba568b05d6e-ca528b2f29ef.jpg",
+    "upload_pending": true,
+    "alt": "Real Ávila gegen Real Madrid: Copa del Rey Begegnung am 17. Dezember 2026",
+    "source": "https://www.championat.ru/",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0iZg9mlHQsl0Go-LgsNKscC5hdlN0KgM7gQRI5DQTkQvB-fV-xA9pluDjMFI",
+    "title": "Google Trends photo",
+    "author": "https://www.championat.ru/",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

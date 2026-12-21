@@ -73,6 +73,23 @@
   "date": "2026-12-13",
   "slug": "0fbabaf0e62aec2d",
   "created_at": "2026-12-13T01:18:00.041545+05:30",
-  "image_retry_after": 1797883565,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0fbabaf0e62aec2d-cd8e2089c0fd.jpg",
+    "upload_pending": true,
+    "alt": "King Green Faces Jared Gordon at UFC 335",
+    "source": "Sportsnet.ca",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsXMZzd48EBzuLk3DZ0L56ToXZ7f9a8UgLRM1PcUCbQblWXah9_qifCr9_bxc",
+    "title": "Google Trends photo",
+    "author": "Sportsnet.ca",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "84650a4c75d933a2",
   "created_at": "2026-12-19T05:23:07.567168+05:30",
-  "image_retry_after": 1797883476,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/84650a4c75d933a2-a78dac4cde30.jpg",
+    "upload_pending": true,
+    "alt": "Washington Wizards x New York Knicks: Onde assistir e prévia da partida da NBA",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfI22thm1U0H29Eu6lPZcvXlswNSOZO3jfUmqneNC0IYiRGHZzyUmNYKI9b-M",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

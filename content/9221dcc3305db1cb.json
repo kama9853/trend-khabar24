@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "9221dcc3305db1cb",
   "created_at": "2026-12-21T01:27:15.973462+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9221dcc3305db1cb-98aae0f6b9ba.jpg",
+    "upload_pending": true,
+    "alt": "Nico Collins Outlook and Performance Analysis Ahead of Week 15 Matchup",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgeBub0kANjeRfOL4LXMh3l1QBFSX0c1PCRw-ICS9KdGOb8DTpN2cCDWBNU4E",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

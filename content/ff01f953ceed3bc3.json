@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "ff01f953ceed3bc3",
   "created_at": "2026-12-21T04:29:51.610698+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ff01f953ceed3bc3-22690a86eb74.jpg",
+    "upload_pending": true,
+    "alt": "Liga : Le Real Madrid s'impose face au Deportivo La Corogne",
+    "source": "L'Équipe",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwIx-VSwk2Oe1n5_N1b1q1GgCnE3nVwhGULxhxav2_NIzmDJF3kOSdCU5Wrng",
+    "title": "Google Trends photo",
+    "author": "L'Équipe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

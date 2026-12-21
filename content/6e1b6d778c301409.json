@@ -114,6 +114,23 @@
   "date": "2026-12-17",
   "slug": "6e1b6d778c301409",
   "created_at": "2026-12-17T08:22:11.546654+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6e1b6d778c301409-9ca1f1a9ddce.jpg",
+    "upload_pending": true,
+    "alt": "استهداف محطة توليد الكهرباء في جازان بمقذوف حوثي",
+    "source": "وكالة الأنباء السعودية",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgIjtd7YGL2QpuumAzf9WFRRxtPexRpHrD6KnadYtvv23CHJPVN-UvjYs7n9g",
+    "title": "Google Trends photo",
+    "author": "وكالة الأنباء السعودية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-09",
   "slug": "a0e16c018d5bb148",
   "created_at": "2026-12-09T21:02:43.620958+05:30",
-  "image_retry_after": 1797883600,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a0e16c018d5bb148-535d391d3b18.jpg",
+    "upload_pending": true,
+    "alt": "नेपाल इंफ्रास्ट्रक्चर समिट 2026: नितिन गडकरी ने भारत के तकनीकी सहयोग का दिया आश्वासन",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDECgkhcy_V-5NrZHFXUxein2zfjHYrlOzPJJHM9FOo_z-LlsyEqGkMEX-wnA",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

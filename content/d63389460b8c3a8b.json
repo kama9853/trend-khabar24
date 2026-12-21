@@ -108,8 +108,26 @@
   "date": "2026-12-11",
   "slug": "d63389460b8c3a8b",
   "created_at": "2026-12-11T03:12:05.285691+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/d63389460b8c3a8b-ba2bd7427369.jpg",
+    "upload_pending": true,
+    "alt": "Don McLean, Singer-Songwriter of 'American Pie,' Dies at 81",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Tm22AP11WNOj9IUvZVx0f5ovXq1TFkPF0n9_tY5pYlu6Vr-2-Wf8m3aXg54",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Don_McLean_in_2012.jpg/1280px-Don_McLean_in_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Don_McLean_in_2012.jpg",
     "author": "Egghead06",
@@ -126,6 +144,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883585
+  }
 }

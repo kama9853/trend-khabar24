@@ -78,6 +78,23 @@
   "date": "2026-12-14",
   "slug": "c9b7dc74169ed194",
   "created_at": "2026-12-14T17:33:12.749435+05:30",
-  "image_retry_after": 1797883542,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c9b7dc74169ed194-0d6bf399a47c.jpg",
+    "upload_pending": true,
+    "alt": "Leeds United Progresses £1bn Elland Road Redevelopment Plans",
+    "source": "The Sun",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhXPLuYdslUY3AyF4Fr0Bhfb7BgD3yfX7feeZC27lmhq-XzTjT3uSH66d4uM8",
+    "title": "Google Trends photo",
+    "author": "The Sun",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

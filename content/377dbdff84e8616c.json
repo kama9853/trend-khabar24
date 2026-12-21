@@ -69,6 +69,23 @@
   "date": "2026-12-10",
   "slug": "377dbdff84e8616c",
   "created_at": "2026-12-10T11:42:43.577953+05:30",
-  "image_retry_after": 1797883588,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/377dbdff84e8616c-5b2c0ab4b87e.jpg",
+    "upload_pending": true,
+    "alt": "आंध्र प्रदेश में नंदी पुरस्कारों की वापसी और टॉलीवुड विकास पर चर्चा",
+    "source": "Eenadu",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2M2MDRtQ7YJNWsKh1Qyb9KPZ2d8sLs2G3wcqICKIrtAIDmE8OZT8AXqfSyiQ",
+    "title": "Google Trends photo",
+    "author": "Eenadu",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

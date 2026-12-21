@@ -74,6 +74,23 @@
   "date": "2026-12-08",
   "slug": "b6b97848e4e0161a",
   "created_at": "2026-12-08T13:28:25.325561+05:30",
-  "image_retry_after": 1797883613,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b6b97848e4e0161a-af3e3e79fa14.jpg",
+    "upload_pending": true,
+    "alt": "徳山競艇G1徳山クラウン争奪戦：優勝戦に向けた各選手の動向",
+    "source": "スポーツナビ",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbLZsAdtJM6OpAKjUYP_uSeKJ4YU3aPAcmdD9Mavm1wICcYdzAQxdN3f-YBNc",
+    "title": "Google Trends photo",
+    "author": "スポーツナビ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

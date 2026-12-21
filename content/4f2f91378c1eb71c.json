@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "4f2f91378c1eb71c",
   "created_at": "2026-12-12T09:49:55.467477+05:30",
-  "image_retry_after": 1797883576,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4f2f91378c1eb71c-235b93f861a6.jpg",
+    "upload_pending": true,
+    "alt": "Mike Conley Jr. Reflects on Return to Hinkle Fieldhouse",
+    "source": "IndyStar",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpiyhXvxidZ7M1P1Va9Q5D0EM9X6OxloeHH7r8CcJs-MpFtI-SywIDKt2KY6g",
+    "title": "Google Trends photo",
+    "author": "IndyStar",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

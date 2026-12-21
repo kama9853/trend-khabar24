@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "096235d778406489",
   "created_at": "2026-12-18T05:15:20.217441+05:30",
-  "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/096235d778406489-ff435831edd9.jpg",
+    "upload_pending": true,
+    "alt": "Seattle Kraken vs. Columbus Blue Jackets: Game Preview and Coaching Update",
+    "source": "PickDawgz",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6VERprfxRRjtIzRu515PVdsPVUnhDVRqpTel8JuJVAM3CYXcAFxPEJfYlKRg",
+    "title": "Kraken vs Blue Jackets Prediction 12/17/2026 Today’s NHL Picks",
+    "author": "PickDawgz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

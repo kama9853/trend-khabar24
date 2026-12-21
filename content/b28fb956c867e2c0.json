@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "b28fb956c867e2c0",
   "created_at": "2026-12-17T21:24:33.186779+05:30",
-  "image_retry_after": 1797883507,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b28fb956c867e2c0-4acb021e96e3.jpg",
+    "upload_pending": true,
+    "alt": "Antônio Fagundes tem retorno confirmado para cenas finais de 'Quem Ama Cuida'",
+    "source": "UOL",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsRuVfnUz1HjxjJ4Y8ALQ_munMQx4MVlJEQCQnbo1BH5Q6rT_xPc1GNd8CKw4",
+    "title": "Google Trends photo",
+    "author": "UOL",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-15",
   "slug": "c2d8b3ca89d7d53e",
   "created_at": "2026-12-15T14:32:07.196687+05:30",
-  "image_retry_after": 1797883540,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c2d8b3ca89d7d53e-1115ef87d644.jpg",
+    "upload_pending": true,
+    "alt": "বিগ ব্যাশ লিগে মুখোমুখি সিডনি সিক্সার্স ও ব্রিসবেন হিট",
+    "source": "Cricket World",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSIxQu-uTEbj4H6Nn1nVo7agILgPxGxYhzc-wg0MI5cIXeOizTA9U6YaeZD94",
+    "title": "Google Trends photo",
+    "author": "Cricket World",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

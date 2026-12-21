@@ -84,6 +84,23 @@
   "date": "2026-12-09",
   "slug": "690c72e983971ed0",
   "created_at": "2026-12-09T21:14:25.263295+05:30",
-  "image_retry_after": 1797883596,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/690c72e983971ed0-22d51eef3a00.jpg",
+    "upload_pending": true,
+    "alt": "रक्षा मंत्रालय ने भारतीय तटरक्षक बल के 32 डोर्नियर विमानों के अपग्रेड के लिए HAL के साथ ₹650 करोड़ का अनुबंध किया",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5HVWYPek4xEq_IEWFMB2OipVvZBMwWL9tUmIHLnq_fIl_AZGl8aM9wbj1RSc",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

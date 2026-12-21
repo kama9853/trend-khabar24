@@ -84,5 +84,23 @@
   "date": "2026-12-21",
   "slug": "3a6e3a9290d84e64",
   "created_at": "2026-12-21T07:30:26.439745+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/3a6e3a9290d84e64-88b0d0bfa6d3.jpg",
+    "upload_pending": true,
+    "alt": "Resultado del partido New Orleans Pelicans vs San Antonio Spurs",
+    "source": "NBAmaniacs",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXubzD74eLuRk05JL6M7TJR73M8PJmTUuk1NIxouhkZTPD2uJevBUQvO22yHA",
+    "title": "Google Trends photo",
+    "author": "NBAmaniacs",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

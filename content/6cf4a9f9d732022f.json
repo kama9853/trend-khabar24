@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "6cf4a9f9d732022f",
   "created_at": "2026-12-13T01:11:51.218878+05:30",
-  "image_retry_after": 1797883568,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6cf4a9f9d732022f-e83d94d9e3c7.jpg",
+    "upload_pending": true,
+    "alt": "Como vs. Bologna: Serie A Match Details and Lineups",
+    "source": "ESPN Deportes",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwInbJALG8gC04gtKaIonb5ic18HEKVfB4rDVV63Oslb2FMk4Slrr6k7Wfig",
+    "title": "Google Trends photo",
+    "author": "ESPN Deportes",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

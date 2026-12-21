@@ -63,6 +63,23 @@
   "date": "2026-12-16",
   "slug": "b0c9b2fc21311b8a",
   "created_at": "2026-12-16T09:55:34.723107+05:30",
-  "image_retry_after": 1797883530,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b0c9b2fc21311b8a-8386fa45511f.jpg",
+    "upload_pending": true,
+    "alt": "San Antonio Spurs Secure Victory Over Cleveland Cavaliers",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL73QNV8Bve0tJABeObtHvMk6q36I0tDPtFL4AtI5JeHFJYdD21psdr_ctfDU",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

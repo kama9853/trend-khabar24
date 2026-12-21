@@ -64,6 +64,25 @@
   "slug": "d092542a97443fa9",
   "created_at": "2026-12-12T10:05:30.900219+05:30",
   "image": {
+    "path": "images/d092542a97443fa9-862f286a0e3e.jpg",
+    "upload_pending": true,
+    "alt": "নিউজিল্যান্ডের ক্রিকেট দলের আত্মবিশ্বাস নিয়ে নাথান স্মিথের মন্তব্য",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekOt6vYJGDbS53MWZDs4e3PqKUIbpdXKK97VbGNgOahY5yRCgeNXLs-WUOcQ",
+    "title": "Google Trends photo",
+    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nathan_Smith_%28New_Zealand%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203552543",
     "author": "JaumeBG",
@@ -80,7 +99,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883575,
-  "image_retry_version": 23
+  }
 }

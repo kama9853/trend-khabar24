@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "688ff7ea37a84409",
   "created_at": "2026-12-19T08:16:22.072918+05:30",
-  "image_retry_after": 1797883472,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/688ff7ea37a84409-7866154fd648.jpg",
+    "upload_pending": true,
+    "alt": "Stephen Curry Cleared to Play for Golden State Warriors Despite Elbow Injury",
+    "source": "Bleacher Report",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPEWbfe1Z1b0y79KMBtNz5pKduaZ_eFvVEPoJKAbUyS_PLv79qb1M1IMgegig",
+    "title": "Google Trends photo",
+    "author": "Bleacher Report",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

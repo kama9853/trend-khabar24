@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "998ece50d1d42ab8",
   "created_at": "2026-12-18T14:36:00.098897+05:30",
-  "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/998ece50d1d42ab8-c91f399d5894.jpg",
+    "upload_pending": true,
+    "alt": "केएल राहुल बने दिल्ली कैपिटल्स के नए कप्तान",
+    "source": "Asianet News Kannada",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTPSimgmUdhlxkywIDnYMKgw6SUpz4SL49zqxyFlc9xhDnQpZEHF5Pl42K8MM",
+    "title": "Google Trends photo",
+    "author": "Asianet News Kannada",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

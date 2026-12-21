@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "37d8081d2d686635",
   "created_at": "2026-12-17T14:55:56.529905+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/37d8081d2d686635-e72728ed67a6.jpg",
+    "upload_pending": true,
+    "alt": "IPL 2027: स्पेंसर जॉनसन को जन्मदिन पर मिला 2 करोड़ रुपये का करार",
+    "source": "Inshorts",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8VCDEicip2b-esANwsHvu1m9gfylPgYdWP1cWaDKLVITVeANKIO4kEMLiTaw",
+    "title": "Spencer Johnson gets ₹2-crore IPL deal on his 31st birthday | To follow the auction live | Inshorts",
+    "author": "Inshorts",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

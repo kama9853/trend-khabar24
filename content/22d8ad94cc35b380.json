@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "22d8ad94cc35b380",
   "created_at": "2026-12-17T14:56:42.265903+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/22d8ad94cc35b380-9a414b9a5e48.jpg",
+    "upload_pending": true,
+    "alt": "Australian Wine Country Estate Listed by Billionaire for $16.3 Million",
+    "source": "Oxford Political Review",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Fvh9ZSV6lcTy2_6XacujK1mNg9JA5LaVG8c7NEwnplP5LAm2sYDl-SFV3OI",
+    "title": "Google Trends photo",
+    "author": "Oxford Political Review",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

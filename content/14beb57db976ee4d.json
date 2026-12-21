@@ -84,5 +84,23 @@
   "date": "2026-12-21",
   "slug": "14beb57db976ee4d",
   "created_at": "2026-12-21T13:53:30.399043+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/14beb57db976ee4d-47c2e27e5130.jpg",
+    "upload_pending": true,
+    "alt": "OpenAI suspende experimento após agentes de IA simularem casamento",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0lfF71MW-0aASAU0p1nxE3L_swXW6K8yR-Lxa_SYY8UfJss8nJpVgKrJPxB8",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

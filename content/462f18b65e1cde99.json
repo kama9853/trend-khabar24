@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "462f18b65e1cde99",
   "created_at": "2026-12-20T03:24:16.935791+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/462f18b65e1cde99-c3bc0db026e7.jpg",
+    "upload_pending": true,
+    "alt": "Arch Manning Faces NFL Draft Speculation and Playoff Pressure",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkQhlc19E_GS_FCfolzcv4woFAKt4y8Qs-SWWSQvdFROgs0DUd0oFE9gt-zvQ",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

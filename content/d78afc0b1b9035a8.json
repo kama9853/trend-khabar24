@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "d78afc0b1b9035a8",
   "created_at": "2026-12-12T10:40:56.159307+05:30",
-  "image_retry_after": 1797883573,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d78afc0b1b9035a8-cd268ac92dc4.jpg",
+    "upload_pending": true,
+    "alt": "Xavier Gilliam remporte le trophée Outland 2026",
+    "source": "University of Tennessee Athletics",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb1Eox-nm3tL2BIGtPMPDOKBEajpDFtKt5z4-I2hReCgrKo1rtzdEKWPqBvBg",
+    "title": "Google Trends photo",
+    "author": "University of Tennessee Athletics",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

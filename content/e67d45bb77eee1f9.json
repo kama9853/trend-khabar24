@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "e67d45bb77eee1f9",
   "created_at": "2026-12-13T01:17:15.533962+05:30",
-  "image_retry_after": 1797883565,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e67d45bb77eee1f9-c9df8d487dbb.jpg",
+    "upload_pending": true,
+    "alt": "クリケット南アフリカ対バングラデシュ：第2回T20Iはフェレイラの活躍で南アフリカが優勢に",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-P4ZnhuVQt41hQfO3nV2vB0vIMZZwtVv-y3fgo_romlStORRwlwieIxcjbTE",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-15",
   "slug": "9bc9d1f2ac9697c8",
   "created_at": "2026-12-15T14:39:20.151998+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9bc9d1f2ac9697c8-402965df4959.jpg",
+    "upload_pending": true,
+    "alt": "Paulo Tavares é eleito novo presidente do Esporte Clube Bahia",
+    "source": "ESPN Brasil",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL096z8Vrq5rvbetxXkj7pvuuQRBRa2izPbXvs2FvkPy0mr0hvWZizy_ZR9bI",
+    "title": "Por que Bahia abandonou 'plano Europa' para pré-temporada e o que Rogério Ceni espera para 2027",
+    "author": "ESPN Brasil",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

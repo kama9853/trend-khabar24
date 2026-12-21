@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "02c27a979c78c5cc",
   "created_at": "2026-12-21T01:34:52.472626+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/02c27a979c78c5cc-e7dd36965a8a.jpg",
+    "upload_pending": true,
+    "alt": "अन्या टेलर-जॉय का एसएनएल (SNL) लुक चर्चा में",
+    "source": "InStyle",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpaOQTcNUuF083qwvXbIxGpe6jxKrE8S1D-IxPDgUMKW7fd5n9vH64dxj856Y",
+    "title": "Google Trends photo",
+    "author": "InStyle",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

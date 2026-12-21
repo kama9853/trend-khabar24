@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "9c45e02e57924547",
   "created_at": "2026-12-20T16:41:03.799834+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9c45e02e57924547-1f219cf3aa14.jpg",
+    "upload_pending": true,
+    "alt": "केरल लॉटरी करुणा KR-780 परिणाम: 1 करोड़ रुपये का प्रथम पुरस्कार घोषित",
+    "source": "Onmanorama",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYn7AsNE9d7KJC7GnzDB0NGjmAbfai6cWtcj3cngty_7UHpD2fNgem15eUdRA",
+    "title": "Google Trends photo",
+    "author": "Onmanorama",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

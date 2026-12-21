@@ -64,6 +64,23 @@
   "date": "2026-12-20",
   "slug": "93747acf4154d078",
   "created_at": "2026-12-20T05:53:23.334335+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/93747acf4154d078-8f79e535e074.jpg",
+    "upload_pending": true,
+    "alt": "落合博満氏がセ・パMVP選出を評価「文句の付けようがない」",
+    "source": "スポニチ Sponichi Annex",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDayI4PR9-Z492pX8vnn90Gf3lzy6xNIRfZE7fvRX7UDSiCmMKLtot3JlA-Ek",
+    "title": "2026年タイトル受賞者を祝福！【おめでとみつ】",
+    "author": "スポニチ Sponichi Annex",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

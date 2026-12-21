@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "0b3a40c2bf0aca48",
   "created_at": "2026-12-08T01:15:50.968438+05:30",
-  "image_retry_after": 1797883624,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0b3a40c2bf0aca48-af616ca4f069.jpg",
+    "upload_pending": true,
+    "alt": "Wettervorhersage für NFL-Spiele: Regen und Wind beeinflussen Spielplan",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_D3_Ofc3jrsVdB1mMgbj4Zd-B-IGyKeY3nRfGDs3klF3BwM6n-0Nph9QgcHw",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

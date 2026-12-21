@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "2cbcef0555c10401",
   "created_at": "2026-12-19T08:17:49.622372+05:30",
-  "image_retry_after": 1797883472,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2cbcef0555c10401-223ce9786da6.jpg",
+    "upload_pending": true,
+    "alt": "Philadelphia Flyers' Denver Barkey Continues Strong Performance During Winning Streak",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6_Jx7WHEq_zIGVwcVMh9-l5u5pyDr1GiuBYqXCaQF48WBeR02vvfNTU8h8tg",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

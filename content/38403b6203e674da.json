@@ -58,6 +58,23 @@
   "date": "2026-12-09",
   "slug": "38403b6203e674da",
   "created_at": "2026-12-09T08:14:21.495144+05:30",
-  "image_retry_after": 1797883606,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/38403b6203e674da-ca50de483f15.jpg",
+    "upload_pending": true,
+    "alt": "Ursula Andress Recognized Among Iconic James Bond Figures",
+    "source": "EL PAÍS English",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc7QbFA-RZ8rJwrdoey6QNI8Z4P_AFw_TsEU7kH40VwKRn5daR3cMkHPL4P4c",
+    "title": "Google Trends photo",
+    "author": "EL PAÍS English",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

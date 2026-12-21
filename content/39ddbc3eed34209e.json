@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "39ddbc3eed34209e",
   "created_at": "2026-12-17T04:25:18.558641+05:30",
-  "image_retry_after": 1797883522,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/39ddbc3eed34209e-cb9aba418610.jpg",
+    "upload_pending": true,
+    "alt": "ريال مدريد يتصدر مجموعته في دوري أبطال أوروبا للسيدات بعد فوزه على روما",
+    "source": "Reuters Connect",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF48VPG0-cg6oUDft_4WwASwLpnD3y3g7X_iU2hq4KoCY8c6ogjp2-Elvq954",
+    "title": "Google Trends photo",
+    "author": "Reuters Connect",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -67,5 +67,24 @@
   },
   "date": "2026-12-21",
   "slug": "e8e03bc499cb4acd",
-  "created_at": "2026-12-21T19:13:12.069529+05:30"
+  "created_at": "2026-12-21T19:13:12.069529+05:30",
+  "image": {
+    "path": "images/e8e03bc499cb4acd-cbaf85805a60.jpg",
+    "upload_pending": true,
+    "alt": "Prince William and Kate Middleton Release New Christmas Card Photos",
+    "source": "TODAY.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjFaonc4dS0lAtjfaFpFIY2EfBn0GT1krOau_7UVmI0kBSutmuq9tFiSdMjWI",
+    "title": "See William and Kate’s Unconventional Christmas Card",
+    "author": "TODAY.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "d2c58e45dfce708f",
   "created_at": "2026-12-17T04:30:30.155339+05:30",
-  "image_retry_after": 1797883520,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d2c58e45dfce708f-99a0d2cc2f9f.jpg",
+    "upload_pending": true,
+    "alt": "PSV Eindhoven Advances in KNVB Beker Following Match Against Vitesse",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFATtbr3AoVVOSVU3e4f2IiL-bB6B7HWRdzk9mTTX_2VMNgKprEHMEgp6z5DI",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

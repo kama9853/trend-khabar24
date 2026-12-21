@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "d0c8952aecf7f2b8",
   "created_at": "2026-12-13T13:51:03.091451+05:30",
-  "image_retry_after": 1797883559,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d0c8952aecf7f2b8-a91764962197.jpg",
+    "upload_pending": true,
+    "alt": "Actualizaciones sobre el salario mínimo y condiciones laborales en España para 2027",
+    "source": "Diario de Cádiz",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgH4DPzvoDp4RKtyzdBFEHT6nR33bLKWgSYBLeh3O2M9VhR5cy2bILba1Ch-I",
+    "title": "Google Trends photo",
+    "author": "Diario de Cádiz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

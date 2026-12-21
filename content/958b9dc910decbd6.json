@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "958b9dc910decbd6",
   "created_at": "2026-12-20T06:01:49.485274+05:30",
-  "image_retry_after": 1797883451,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/958b9dc910decbd6-4055042ab608.jpg",
+    "upload_pending": true,
+    "alt": "La Cage : Franck Gastambide et les changements de casting de la saison 2",
+    "source": "Télé-Loisirs",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5ikBmHkEuxXIUzowUHvLLpOYqLdxThyxHep6SYm4je70u9a3rT4TCrKJVep8",
+    "title": "Google Trends photo",
+    "author": "Télé-Loisirs",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

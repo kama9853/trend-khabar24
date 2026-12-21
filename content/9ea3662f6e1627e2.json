@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "9ea3662f6e1627e2",
   "created_at": "2026-12-19T08:17:23.602039+05:30",
-  "image_retry_after": 1797883472,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9ea3662f6e1627e2-b0a64d14e9c6.jpg",
+    "upload_pending": true,
+    "alt": "मोहम्मद सिराज के प्रदर्शन पर ईशान किशन का बड़ा बयान",
+    "source": "News18 Telugu",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUDsghnhopkdUQ2thpL2XR-l8Gxo9mx4z7qzBs32ffyi5snb0O99ZS27xFaPk",
+    "title": "Google Trends photo",
+    "author": "News18 Telugu",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

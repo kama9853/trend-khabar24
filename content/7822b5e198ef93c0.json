@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "7822b5e198ef93c0",
   "created_at": "2026-12-20T21:40:33.811479+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7822b5e198ef93c0-5f0819890932.jpg",
+    "upload_pending": true,
+    "alt": "Go Ahead Eagles vs Ajax: Eredivisie Match Preview and Team News",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq5Bsxqo9idKKrNKrIfMICY-VFB2WB5Vqo8KwaKU0vPPOLeFH-ECG83lwnvaI",
+    "title": "Preview: Go Ahead Eagles vs. Ajax - prediction, team news, lineups",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

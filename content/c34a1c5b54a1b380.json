@@ -64,6 +64,23 @@
   "date": "2026-12-19",
   "slug": "c34a1c5b54a1b380",
   "created_at": "2026-12-19T20:12:07.458531+05:30",
-  "image_retry_after": 1797883466,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c34a1c5b54a1b380-5512d25f3874.jpg",
+    "upload_pending": true,
+    "alt": "Manchester City vs Hull City: Premier League Match Details and Lineups",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtknbz9LYOs67BnU8gR6D2yv2oQxaS-OPX3pcB_U7rOBi0hJPlHhNFs685uM0",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -94,6 +94,23 @@
   "date": "2026-12-19",
   "slug": "8028f6c8178d92ae",
   "created_at": "2026-12-19T08:17:32.411433+05:30",
-  "image_retry_after": 1797883472,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8028f6c8178d92ae-a70304e3c631.jpg",
+    "upload_pending": true,
+    "alt": "Nocturne Episode 9 Recap: Tensions Rise Ahead of Season Finale",
+    "source": "A.V. Club",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt929uaKQU8B4EEbRi7qNsT8OvUaxkqZhalUhyvaCY7uIQhw3Bpk25AG98o-I",
+    "title": "Google Trends photo",
+    "author": "A.V. Club",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

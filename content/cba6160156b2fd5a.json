@@ -79,6 +79,23 @@
   "date": "2026-12-17",
   "slug": "cba6160156b2fd5a",
   "created_at": "2026-12-17T08:23:12.332246+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cba6160156b2fd5a-7d30ba20ed7a.jpg",
+    "upload_pending": true,
+    "alt": "Australia and New Zealand face lineup changes for second Test in Adelaide",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUfDN2C7EFnsQ9ba--YSJKif5ANzn7eXCBI_9B0X-elMMLJfYzvuCrVzV6j6o",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-21",
   "slug": "e2567b2c93217a98",
   "created_at": "2026-12-21T01:23:14.603800+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e2567b2c93217a98-7e08470115db.jpg",
+    "upload_pending": true,
+    "alt": "Defesa Civil do Rio Grande do Sul emite alertas de temporais e inundações",
+    "source": "Portal do Estado do Rio Grande do Sul",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsWtSNtggEZ66vjEXb--CkR1ScZsajdQcjZARCuJcgJ57Z5ZS-fR6oATwWsZ0",
+    "title": "Defesa Civil estadual alerta para risco muito alto de inundação do Rio Uruguai no município de Uruguaiana",
+    "author": "Portal do Estado do Rio Grande do Sul",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

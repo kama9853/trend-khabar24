@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "bad4a5dec719a861",
   "created_at": "2026-12-18T14:36:41.371029+05:30",
-  "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bad4a5dec719a861-221752c8d6cf.jpg",
+    "upload_pending": true,
+    "alt": "Ash Barty to make return at United Cup in Perth",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaZE2ws9nqGSOqr05bzHRnf8K6C6vvB2Cgo0GwxEP_2cZxY-sHNtfNfmQ8hNI",
+    "title": "Ashleigh Barty set to participate in ‘legends match’ tennis event alongside Mark Philippoussis",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

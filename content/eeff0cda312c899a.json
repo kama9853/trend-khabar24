@@ -63,6 +63,23 @@
   "date": "2026-12-16",
   "slug": "eeff0cda312c899a",
   "created_at": "2026-12-16T09:44:33.778980+05:30",
-  "image_retry_after": 1797883534,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/eeff0cda312c899a-70285d380c0e.jpg",
+    "upload_pending": true,
+    "alt": "विजय हजारे ट्रॉफी: उत्तर प्रदेश बनाम केरल मैच का लाइव अपडेट",
+    "source": "NDTV Sports",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmSkBb8xz2jJE2u_M_ptyqb6LSwcSm5VA5cUpZzTlXDlkTGXXR9MqjoYPkthY",
+    "title": "Google Trends photo",
+    "author": "NDTV Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

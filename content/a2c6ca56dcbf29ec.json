@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "a2c6ca56dcbf29ec",
   "created_at": "2026-12-20T03:25:10.525216+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a2c6ca56dcbf29ec-dca6857c5f01.jpg",
+    "upload_pending": true,
+    "alt": "বুন্দেসলিগায় আরবি লাইপজিগের কাছে বরুশিয়া ডর্টমুন্ডের হার",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu167IHbHOd91T0Idz8iPuSrIiQfWAhrXXY_YWcKoRKzpPx_3xoqqWcoZ4q40",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "575eb76b7242c9b4",
   "created_at": "2026-12-18T21:15:20.490145+05:30",
-  "image_retry_after": 1797883481,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/575eb76b7242c9b4-3f9ed24af681.jpg",
+    "upload_pending": true,
+    "alt": "Deutsche Eishockey Liga: Grizzlys Wolfsburg in der Krise",
+    "source": "NDR.de",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeMMaZpvbbT6BLStEBJZ8_pqxccPyTkFZeRqXYk72KLKKeN80eigb3GKYluto",
+    "title": "Google Trends photo",
+    "author": "NDR.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

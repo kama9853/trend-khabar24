@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "ab6fe75059ea9eea",
   "created_at": "2026-12-19T14:09:08.683374+05:30",
-  "image_retry_after": 1797883469,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ab6fe75059ea9eea-708b7f49278d.jpg",
+    "upload_pending": true,
+    "alt": "Alex Corretja analyse les chances de Novak Djokovic en Grand Chelem",
+    "source": "TennisTemple",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHX7piyiXAj3mJnkHjw_20bo-bd3wD_i7hi2tZmuKN2H1uGBOazhJNIKP3Zw",
+    "title": "Google Trends photo",
+    "author": "TennisTemple",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

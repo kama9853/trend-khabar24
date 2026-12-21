@@ -89,6 +89,23 @@
   "date": "2026-12-19",
   "slug": "9c15b7f12be9a413",
   "created_at": "2026-12-19T08:13:35.906728+05:30",
-  "image_retry_after": 1797883474,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9c15b7f12be9a413-b0170bd368c2.jpg",
+    "upload_pending": true,
+    "alt": "Golden State Warriors enfrentam o Toronto Raptors na NBA",
+    "source": "Reuters Connect",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkfsM7fcxqGnFZakXru_Xm0402CZWsC6QJGa30cuhqpiNohedpau-pdqKVRR8",
+    "title": "Google Trends photo",
+    "author": "Reuters Connect",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-09",
   "slug": "6bec7c1f7e414b81",
   "created_at": "2026-12-09T08:14:12.715247+05:30",
-  "image_retry_after": 1797883606,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6bec7c1f7e414b81-7f94e575cceb.jpg",
+    "upload_pending": true,
+    "alt": "UK Regulator Updates and Regulatory Actions",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB9X7rWBd74K9M1TwZbGKVTg0rkyFbs-I_hXWi62CyMSoUx3MhTK_k7H7rJqE",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

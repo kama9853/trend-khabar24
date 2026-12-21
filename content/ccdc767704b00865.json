@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "ccdc767704b00865",
   "created_at": "2026-12-18T08:21:55.660846+05:30",
-  "image_retry_after": 1797883489,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ccdc767704b00865-94e87a5edd4e.jpg",
+    "upload_pending": true,
+    "alt": "कोलकाता इंटरनेशनल फिल्म फेस्टिवल में अनुपम खेर ने साझा किया अपने संघर्ष का अनुभव",
+    "source": "Anandabazar Patrika",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB_q1yDp1whQS--VryouLwno_4rRC3iEXM2QGS_SKYRJFc9iJIHSKH0-NR2P0",
+    "title": "Google Trends photo",
+    "author": "Anandabazar Patrika",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

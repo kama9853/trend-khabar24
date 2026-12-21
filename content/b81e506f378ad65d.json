@@ -94,6 +94,23 @@
   "date": "2026-12-18",
   "slug": "b81e506f378ad65d",
   "created_at": "2026-12-18T21:02:47.922015+05:30",
-  "image_retry_after": 1797883483,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b81e506f378ad65d-ae488660235b.jpg",
+    "upload_pending": true,
+    "alt": "भारतीय वायुसेना में शामिल होने को तैयार तेजस Mk1A लड़ाकू विमान",
+    "source": "Inshorts",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4Iu_ZPonNvrKRvQok4_CsBMAlNBMgVIWzXmZSQTKd6X6yThzYPoPnwNVAaf0",
+    "title": "Google Trends photo",
+    "author": "Inshorts",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

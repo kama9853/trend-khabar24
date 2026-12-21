@@ -78,6 +78,23 @@
   "date": "2026-12-08",
   "slug": "b5f6402b3ef88cf4",
   "created_at": "2026-12-08T13:22:54.022312+05:30",
-  "image_retry_after": 1797883614,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b5f6402b3ef88cf4-2bc247044078.jpg",
+    "upload_pending": true,
+    "alt": "Ski alpin : Cyprien Sarrazin signe un retour réussi à Beaver Creek",
+    "source": "Eurosport",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEalsZhnA6hEZRPG6ka8v0LsOECf21Q_NRPJeVjNdd8hsBYhV-0Go1VCiFgCg",
+    "title": "Coupe du monde de ski alpin - Le géant et une 7e victoire à Beaver Creek pour Odermatt : sa course en vidéo",
+    "author": "Eurosport",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

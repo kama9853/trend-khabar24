@@ -73,6 +73,23 @@
   "date": "2026-12-10",
   "slug": "4b6058f2a6ca9bd3",
   "created_at": "2026-12-10T11:25:56.960645+05:30",
-  "image_retry_after": 1797883593,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4b6058f2a6ca9bd3-e3c07f90c32f.jpg",
+    "upload_pending": true,
+    "alt": "Marco Rubio Suggests No Canada-U.S. Trade Agreement Expected Before 2027",
+    "source": "La Presse",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnj1vS-jJIBSaFTdUPisLekWUEkckoq6I64_7tfo2pnn8Nk4G5hqPWSJv3-68",
+    "title": "Google Trends photo",
+    "author": "La Presse",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

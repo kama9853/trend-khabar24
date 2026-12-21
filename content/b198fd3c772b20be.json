@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "b198fd3c772b20be",
   "created_at": "2026-12-18T05:17:05.065935+05:30",
-  "image_retry_after": 1797883494,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b198fd3c772b20be-e648ca7ef10a.jpg",
+    "upload_pending": true,
+    "alt": "Lauren Boebert Departs Congress Following 2026 Election Cycle",
+    "source": "NBC News",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA-84ftLC9S4MUfoDmDtErRixiuH6u1k-9I8pZCm8Vn8ZSYcFWriCdaBWwlIs",
+    "title": "Google Trends photo",
+    "author": "NBC News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -89,6 +89,23 @@
   "date": "2026-12-11",
   "slug": "bfcba650b6eb5fc3",
   "created_at": "2026-12-11T03:25:35.615306+05:30",
-  "image_retry_after": 1797883580,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bfcba650b6eb5fc3-f49e261758c6.jpg",
+    "upload_pending": true,
+    "alt": "Paloma González abandona GH VIP 9 tras una semana de conflictos",
+    "source": "El Confidencial",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsrGEU3qlnGEFM-mFf_BwoJcLteLgVTw0ur9XmYja7CvpEkB7RJTdaN8KgRk8",
+    "title": "Google Trends photo",
+    "author": "El Confidencial",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

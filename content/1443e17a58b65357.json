@@ -103,6 +103,23 @@
   "date": "2026-12-13",
   "slug": "1443e17a58b65357",
   "created_at": "2026-12-13T14:01:10.841296+05:30",
-  "image_retry_after": 1797883556,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1443e17a58b65357-2f2b8c0ff07e.jpg",
+    "upload_pending": true,
+    "alt": "বাজেট নিয়ে মতবিরোধ: পদত্যাগ করলেন বেলজিয়ামের প্রধানমন্ত্রী",
+    "source": "bdnews24.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrRwbMtHlS1VMTcMUuf1Rk5X1lFMmlJErj7oSDTGoMh1pl0UuXjRDINAR8WCI",
+    "title": "Google Trends photo",
+    "author": "bdnews24.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

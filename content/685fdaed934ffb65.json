@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "685fdaed934ffb65",
   "created_at": "2026-12-20T00:31:44.152246+05:30",
-  "image_retry_after": 1797883460,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/685fdaed934ffb65-a20f5e66b6df.jpg",
+    "upload_pending": true,
+    "alt": "2026 PNC Championship Underway in Orlando",
+    "source": "PGA Tour",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvQkN5iKSm2a7_VXAMG4SCcNDarV72vP-MOq6khwxd6_2FUyPyuZrgTZm-ZY",
+    "title": "Google Trends photo",
+    "author": "PGA Tour",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

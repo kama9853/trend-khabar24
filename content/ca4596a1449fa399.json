@@ -83,6 +83,23 @@
   "date": "2026-12-17",
   "slug": "ca4596a1449fa399",
   "created_at": "2026-12-17T04:14:29.232395+05:30",
-  "image_retry_after": 1797883525,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ca4596a1449fa399-2b660fd7bd79.jpg",
+    "upload_pending": true,
+    "alt": "Juiz federal Kleiton Ferreira pede exoneração para retornar à advocacia",
+    "source": "Migalhas",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmTasvxNsqapurk09cuchxnQfUTZtsXp9pY9ov_A8FIAH-jR4U-SJC5N4m6iI",
+    "title": "Google Trends photo",
+    "author": "Migalhas",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

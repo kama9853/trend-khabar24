@@ -89,6 +89,23 @@
   "date": "2026-12-21",
   "slug": "1350a2e6d18ba905",
   "created_at": "2026-12-21T01:36:11.407234+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1350a2e6d18ba905-843540241c0f.jpg",
+    "upload_pending": true,
+    "alt": "توقيع اتفاقيات لتأهيل وتوظيف أكثر من 5 آلاف باحث عن عمل في القصيم",
+    "source": "وكالة الأنباء السعودية",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqFANa6m6Pia_KskAtvagdJi1JJZ6ge-sRF2iecwAebsbHbrj1RJiy87bMR2w",
+    "title": "Google Trends photo",
+    "author": "وكالة الأنباء السعودية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

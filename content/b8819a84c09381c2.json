@@ -80,6 +80,23 @@
   "date": "2026-12-14",
   "slug": "b8819a84c09381c2",
   "created_at": "2026-12-14T05:22:43.635179+05:30",
-  "image_retry_after": 1797883553,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b8819a84c09381c2-2bd7367db692.jpg",
+    "upload_pending": true,
+    "alt": "दिल्ली में तापमान में गिरावट और कड़ाके की ठंड की संभावना",
+    "source": "The Hindu",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1NhmJX2UB-rMeKIX1CkFrU6i7FlReNm7AOzevhAnxPD9OpuIMC2Fv7pYcFwM",
+    "title": "Google Trends photo",
+    "author": "The Hindu",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-20",
   "slug": "ead5be2c405fa771",
   "created_at": "2026-12-20T03:24:34.427624+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ead5be2c405fa771-02f6cb9a74eb.jpg",
+    "upload_pending": true,
+    "alt": "Artemis II: Vorbereitungen und Wasserung der Mondmission",
+    "source": "Winnipeg Free Press",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRN3Rb21JpQiXSuWyVSiVPIu1KmkaWqvPCpgkhbzui4TPWnhXrOpdxrSUt_0ck",
+    "title": "Google Trends photo",
+    "author": "Winnipeg Free Press",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

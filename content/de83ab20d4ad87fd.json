@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "de83ab20d4ad87fd",
   "created_at": "2026-12-12T09:41:03.027586+05:30",
-  "image_retry_after": 1797883576,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/de83ab20d4ad87fd-e966e1ede6b6.jpg",
+    "upload_pending": true,
+    "alt": "NBA Commissioner Adam Silver Discusses League Expansion Plans",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdcvlkLGyh_56C49eJnGl5uihJPHLSdx3o8hXtMpnp_73QsPJ68RO952q5J8I",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

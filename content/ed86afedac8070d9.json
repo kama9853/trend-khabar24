@@ -89,6 +89,23 @@
   "date": "2026-12-18",
   "slug": "ed86afedac8070d9",
   "created_at": "2026-12-18T05:08:02.039862+05:30",
-  "image_retry_after": 1797883497,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ed86afedac8070d9-89bc69264460.jpg",
+    "upload_pending": true,
+    "alt": "Endrick tem futuro incerto no Real Madrid após especulações de transferência",
+    "source": "ESPN Brasil",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJst1QPeGXkWQeWhrVacIM-N7tE9n7ATyeb-wPHqkdT-T1gPLQohIwuuD0Jw",
+    "title": "Jornal 'cobra' Endrick: 'Não dá para jogar no Real Madrid com essa atitude'",
+    "author": "ESPN Brasil",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -84,6 +84,23 @@
   "date": "2026-12-19",
   "slug": "f30d58b66ffbebce",
   "created_at": "2026-12-19T14:20:44.251345+05:30",
-  "image_retry_after": 1797883467,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f30d58b66ffbebce-99b3f3e093b6.jpg",
+    "upload_pending": true,
+    "alt": "Romelu Lukaku, ofrecido al Celta de Vigo en el mercado invernal",
+    "source": "Diario AS",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm_meelolkJzYPi59QcsdiwVwgpStkFJfLa6zXGGm7mw4tP-JsIoTCVonkSPQ",
+    "title": "Google Trends photo",
+    "author": "Diario AS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

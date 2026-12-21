@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "3dbe0ddd45bfa120",
   "created_at": "2026-12-19T05:24:43.552675+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3dbe0ddd45bfa120-d4c79066a9fa.jpg",
+    "upload_pending": true,
+    "alt": "Google lanza Gemini Helium: el nuevo modelo de IA para optimizar costes",
+    "source": "CNBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
+    "title": "Google Trends photo",
+    "author": "CNBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

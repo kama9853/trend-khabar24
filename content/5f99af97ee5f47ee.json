@@ -63,6 +63,23 @@
   "date": "2026-12-15",
   "slug": "5f99af97ee5f47ee",
   "created_at": "2026-12-15T14:30:21.038457+05:30",
-  "image_retry_after": 1797883541,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5f99af97ee5f47ee-9ce85805efd0.jpg",
+    "upload_pending": true,
+    "alt": "Gen Z Prioritizes Long-Term Health Through Strength Training",
+    "source": "Runlovers",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd_M0zU4ojyMDbA8SECBkdSS9G2UYbQIS1zUC4Fb2I9dus4kF-CypsaoCzVJ8",
+    "title": "Google Trends photo",
+    "author": "Runlovers",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

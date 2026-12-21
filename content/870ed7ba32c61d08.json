@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "870ed7ba32c61d08",
   "created_at": "2026-12-09T08:35:42.445966+05:30",
-  "image_retry_after": 1797883601,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/870ed7ba32c61d08-e452213e6d81.jpg",
+    "upload_pending": true,
+    "alt": "Paulo Vieira comenta relação com a Globo e nega medo de demissão",
+    "source": "UOL",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThwFF3VKnvd9A8Affiir1plPjN6gY5SLeGJJa2diMkEeYhFTjYLaIcpdSfBdk",
+    "title": "Google Trends photo",
+    "author": "UOL",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

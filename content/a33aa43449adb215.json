@@ -78,6 +78,23 @@
   "date": "2026-12-09",
   "slug": "a33aa43449adb215",
   "created_at": "2026-12-09T08:25:32.006097+05:30",
-  "image_retry_after": 1797883603,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a33aa43449adb215-72c9b07310f7.jpg",
+    "upload_pending": true,
+    "alt": "सुनील गावस्कर का 'ज्यादा गंभीर न हों' वाला बयान वायरल",
+    "source": "NDTV Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJZrJs-4D_7pwZCiw8qx9zkKQqprgSFCT0-h8315PBPXOz-x3gopjG3Nu0zdI",
+    "title": "Google Trends photo",
+    "author": "NDTV Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

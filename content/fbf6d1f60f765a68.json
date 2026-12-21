@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "fbf6d1f60f765a68",
   "created_at": "2026-12-09T21:12:39.890547+05:30",
-  "image_retry_after": 1797883597,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fbf6d1f60f765a68-3544e114b11d.jpg",
+    "upload_pending": true,
+    "alt": "Omaha Weather Forecast: Rain Chances Increase Wednesday Night",
+    "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw",
+    "title": "Google Trends photo",
+    "author": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

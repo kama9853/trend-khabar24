@@ -63,6 +63,23 @@
   "date": "2026-12-12",
   "slug": "b7c908d5f800fcfa",
   "created_at": "2026-12-12T10:30:29.338608+05:30",
-  "image_retry_after": 1797883573,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b7c908d5f800fcfa-9b64cc1a3bbd.jpg",
+    "upload_pending": true,
+    "alt": "Boston Celtics besiegen San Antonio Spurs mit 94:84",
+    "source": "NBA.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE",
+    "title": "Google Trends photo",
+    "author": "NBA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

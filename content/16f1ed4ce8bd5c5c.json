@@ -88,6 +88,23 @@
   "date": "2026-12-13",
   "slug": "16f1ed4ce8bd5c5c",
   "created_at": "2026-12-13T01:17:33.297006+05:30",
-  "image_retry_after": 1797883565,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/16f1ed4ce8bd5c5c-0120ddf6a467.jpg",
+    "upload_pending": true,
+    "alt": "Bigg Boss 20: काजी तौकीर बने पहले फाइनलिस्ट, टिकट टू फिनाले टास्क में मारी बाजी",
+    "source": "Telegraph India",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmAbyC9opsdkos-IDfJpO4yzzWZkCV767RQktSW3tH0wRjkuAWqxeolNHKYxs",
+    "title": "Google Trends photo",
+    "author": "Telegraph India",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

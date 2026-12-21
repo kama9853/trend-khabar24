@@ -63,5 +63,23 @@
   "date": "2026-12-21",
   "slug": "84b9298d01912108",
   "created_at": "2026-12-21T07:31:35.137038+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/84b9298d01912108-356b7bde45d2.jpg",
+    "upload_pending": true,
+    "alt": "Edmonton Oilers Recall and Return Matt Savoie: Latest Roster Updates",
+    "source": "Oilers Nation",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBlom-HQXKhWDC5wt2ozOIeqVn49_SIXwnBhasO7mJ9XURFmRrQcOnTJaI2vM",
+    "title": "Google Trends photo",
+    "author": "Oilers Nation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-11",
   "slug": "796ed971e272dd88",
   "created_at": "2026-12-11T03:27:47.351078+05:30",
-  "image_retry_after": 1797883579,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/796ed971e272dd88-aa0c0a7ce266.jpg",
+    "upload_pending": true,
+    "alt": "ঘূর্ণিঝড় কানি: মালদ্বীপে আঘাতের আশঙ্কা, বাংলাদেশে নেই শঙ্কা",
+    "source": "Dhakatimes24",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSew3Uz2T6xzQ_uQhf3Vui4WMPv2S5N945YiaAYu8qw83g7EYc4kfRX0OSOyas",
+    "title": "Google Trends photo",
+    "author": "Dhakatimes24",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

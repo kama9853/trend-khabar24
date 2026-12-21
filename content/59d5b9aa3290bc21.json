@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "59d5b9aa3290bc21",
   "created_at": "2026-12-19T05:18:26.729527+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/59d5b9aa3290bc21-17393ea3ca3d.jpg",
+    "upload_pending": true,
+    "alt": "米国株式市場、Nasdaqなど主要3指数が3日続伸",
+    "source": "朝日新聞",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhQz2LLDP7aP-n1XUHnMBWkRbcd3sGWHgoV-xJfmwVHJDZcvKfJRP1jjrj7Og",
+    "title": "Google Trends photo",
+    "author": "朝日新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -84,5 +84,23 @@
   "date": "2026-12-21",
   "slug": "5bc1438081888e09",
   "created_at": "2026-12-21T14:11:59.845646+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/5bc1438081888e09-0f443299495b.jpg",
+    "upload_pending": true,
+    "alt": "Jump Festa 2027: Die wichtigsten Anime-Ankündigungen im Überblick",
+    "source": "Crunchyroll",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJnaJstS0qjJSUhSlwUvcDJWakoxgjn9DGlMJ-XXqbyFjWDGuC8dlW4OIs2qA",
+    "title": "Google Trends photo",
+    "author": "Crunchyroll",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

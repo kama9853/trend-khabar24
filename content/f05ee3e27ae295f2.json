@@ -83,5 +83,23 @@
   "date": "2026-12-21",
   "slug": "f05ee3e27ae295f2",
   "created_at": "2026-12-21T13:46:37.751481+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/f05ee3e27ae295f2-2a39c15cc3b9.jpg",
+    "upload_pending": true,
+    "alt": "संसद का शीतकालीन सत्र 2026: हंगामे के बीच कार्यवाही शुरू, पीएम मोदी ने विपक्ष पर साधा निशाना",
+    "source": "Telegraph India",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqoPxpCfU0vN8VAJn95mlKPMe-OAZVpblz-7q-tE2o3-2P9fvOqXgMEWTjVbU",
+    "title": "Google Trends photo",
+    "author": "Telegraph India",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

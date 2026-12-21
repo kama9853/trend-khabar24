@@ -79,6 +79,23 @@
   "date": "2026-12-21",
   "slug": "912ab29dc77c7ca4",
   "created_at": "2026-12-21T04:42:11.275082+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/912ab29dc77c7ca4-23c511001dee.jpg",
+    "upload_pending": true,
+    "alt": "テスラの経営戦略と市場動向：ロボット企業への転換とサイバートラックの希少価値",
+    "source": "日本経済新聞",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdEr5KnOcfdEC94vtI5U_Tb9TG8n7S0PxS30aASueRWqB0NQSDpig8D0B3eE0",
+    "title": "Google Trends photo",
+    "author": "日本経済新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

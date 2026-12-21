@@ -52,6 +52,23 @@
   "date": "2026-12-08",
   "slug": "01320f99cbca1b13",
   "created_at": "2026-12-08T01:32:42.414661+05:30",
-  "image_retry_after": 1797883623,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/01320f99cbca1b13-c8f0e5f0d341.jpg",
+    "upload_pending": true,
+    "alt": "Stephen Mulhern reflects on career and Simon Cowell encounter",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnNhVyuj35dzNc18CRuDOHVxDsRpY-Ntc0NXpzG182VZwpLlGSBgMn77ybw_s",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

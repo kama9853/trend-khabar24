@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "3b5799a3af0bdaf3",
   "created_at": "2026-12-20T03:31:36.166366+05:30",
-  "image_retry_after": 1797883455,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3b5799a3af0bdaf3-cd32ec5d6713.jpg",
+    "upload_pending": true,
+    "alt": "El proyecto de Sydney Sweeney sobre Gundam genera debate entre los seguidores",
+    "source": "Comic Book Resources",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLJkRj0ZXYK3ytUzN-5JZAWEvpn88qtuHjxr4aHQFjNRl1kHmERcSg0iAZh0c",
+    "title": "Google Trends photo",
+    "author": "Comic Book Resources",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

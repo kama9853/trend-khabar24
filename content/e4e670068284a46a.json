@@ -63,6 +63,23 @@
   "date": "2026-12-09",
   "slug": "e4e670068284a46a",
   "created_at": "2026-12-09T21:17:56.302379+05:30",
-  "image_retry_after": 1797883595,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e4e670068284a46a-1f27d1dff546.jpg",
+    "upload_pending": true,
+    "alt": "ऑस्ट्रेलियाई कप्तान पैट कमिंस ने टेस्ट क्रिकेट में बनाया अनोखा रिकॉर्ड",
+    "source": "Daily Thanthi",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMkb7yugZX1JApj5Jjy33DAPnEQc794A7pze67nzD_00KhEySisIg1ldwOPwQ",
+    "title": "Google Trends photo",
+    "author": "Daily Thanthi",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "3052c333971ea70d",
   "created_at": "2026-12-14T05:19:19.705384+05:30",
-  "image_retry_after": 1797883554,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3052c333971ea70d-194707c9f95b.jpg",
+    "upload_pending": true,
+    "alt": "सैटरडे नाइट लाइव (SNL) के 'कोल्ड ओपन' में दिखा व्हाइट हाउस क्रिसमस पार्टी का नजारा",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiF9g6cm3jjXEJF4bSrrlDJBqvKJFvXv9CfuTq5wIi8LAfZ1I9rPoSq2cakjA",
+    "title": "Google Trends photo",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

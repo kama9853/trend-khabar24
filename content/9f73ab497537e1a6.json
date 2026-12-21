@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "9f73ab497537e1a6",
   "created_at": "2026-12-09T08:33:23.952545+05:30",
-  "image_retry_after": 1797883601,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9f73ab497537e1a6-3dde6960e25b.jpg",
+    "upload_pending": true,
+    "alt": "South Africa completes ODI series sweep against Bangladesh",
+    "source": "The Canberra Times",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFXP19eIQ0_OqrntSWrcfaPegj6s0uMpOEOVDe7azdT-gs1a0OhiQ8otEtKs",
+    "title": "Google Trends photo",
+    "author": "The Canberra Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

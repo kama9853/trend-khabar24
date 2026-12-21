@@ -63,6 +63,23 @@
   "date": "2026-12-08",
   "slug": "2c602d2e108e7ff5",
   "created_at": "2026-12-08T01:48:19.809349+05:30",
-  "image_retry_after": 1797883620,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2c602d2e108e7ff5-0736e91e8232.jpg",
+    "upload_pending": true,
+    "alt": "Sergio Mur participa como invitado en el programa Pasapalabra",
+    "source": "LOS40",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPIBjqKG30Ihd0PVzKZIptA-EnMVnnfy0g02L5iNCubgT9Lzqj9bttCuwv5aM",
+    "title": "Google Trends photo",
+    "author": "LOS40",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

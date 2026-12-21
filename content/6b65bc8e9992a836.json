@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "6b65bc8e9992a836",
   "created_at": "2026-12-17T21:45:47.415858+05:30",
-  "image_retry_after": 1797883504,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6b65bc8e9992a836-2b261d31781a.jpg",
+    "upload_pending": true,
+    "alt": "Gad Elmaleh expande su presencia en el mundo de la comedia con nuevos clubes",
+    "source": "Closer",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR03KXKFp8T4d1Yg68RDWfRNmTuBaJPZAPXsn9kh4NWUkwLOCMrNtk5bEBO9K0",
+    "title": "Google Trends photo",
+    "author": "Closer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -113,5 +113,23 @@
   "date": "2026-12-21",
   "slug": "a5cef359792c0287",
   "created_at": "2026-12-21T13:59:11.546004+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/a5cef359792c0287-d77824a53769.jpg",
+    "upload_pending": true,
+    "alt": "Morre Frankie Valli, lendário vocalista do The Four Seasons, aos 92 anos",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThqd4WIiAIDZ1E7LfreqOfRziAATBZ2ToSKwB1Q3omAFaod9J2_nqHB-aMtcs",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

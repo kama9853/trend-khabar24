@@ -78,6 +78,23 @@
   "date": "2026-12-18",
   "slug": "72d7a2a0663fedec",
   "created_at": "2026-12-18T21:18:38.354768+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/72d7a2a0663fedec-83cb58f7ee63.jpg",
+    "upload_pending": true,
+    "alt": "Benjamin Tahirovic explains decision to reject Old Firm transfer offers",
+    "source": "67 Hail Hail",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwgazuCk7YYTAI-cVwiXLPqXUavz8D4YLtZl_fS5TMDN_4D0ZZyjnM02ltEww",
+    "title": "Celtic midfield target Benjamin Tahirovic reveals he opted against Parkhead move to join Genk",
+    "author": "67 Hail Hail",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

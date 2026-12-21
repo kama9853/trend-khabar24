@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "f4d1a9930259525f",
   "created_at": "2026-12-14T17:17:19.000588+05:30",
-  "image_retry_after": 1797883547,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f4d1a9930259525f-7a54b6ce9eba.jpg",
+    "upload_pending": true,
+    "alt": "President Trump Hosts G20 Summit in South Florida Amid International Tensions",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmHAdTJmK2M-qQYb-3MWCQysvAJH5kOxsKSDqONQ0Ul4he-qY3v7ivTm4sgk",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

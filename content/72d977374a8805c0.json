@@ -78,6 +78,23 @@
   "date": "2026-12-13",
   "slug": "72d977374a8805c0",
   "created_at": "2026-12-13T01:16:07.916964+05:30",
-  "image_retry_after": 1797883566,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/72d977374a8805c0-4062fff81c25.jpg",
+    "upload_pending": true,
+    "alt": "Real Madrid Emerge as Frontrunners for Ruben Dias Amid Manchester City Uncertainty",
+    "source": "LiveScore",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScv-H_Ix-azMpEGZDBiEeW0EPhl_Szb5Ij4-5reYo_FK-Hmb2GC6NwelxX9Ro",
+    "title": "Google Trends photo",
+    "author": "LiveScore",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

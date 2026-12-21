@@ -73,6 +73,23 @@
   "date": "2026-12-08",
   "slug": "6b9bdd2f8e32a1eb",
   "created_at": "2026-12-08T01:52:42.121371+05:30",
-  "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6b9bdd2f8e32a1eb-6d2738af307f.jpg",
+    "upload_pending": true,
+    "alt": "FA Cup Third Round Draw Pairs Manchester United with Chelsea",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZtDaj1KzWNvvrowwX6VcpAxnL0M_4FEgV5xEqnmbcGpZ9gomCS8BVa5DXgFY",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

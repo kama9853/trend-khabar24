@@ -69,6 +69,23 @@
   "date": "2026-12-17",
   "slug": "06e10d4923d0e8a0",
   "created_at": "2026-12-17T08:35:36.427147+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/06e10d4923d0e8a0-fbdb0eff5539.jpg",
+    "upload_pending": true,
+    "alt": "NBA：ボストン・セルティックス対ワシントン・ウィザーズの試合結果と動向",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3OQYc7XIxGh3krSv9HvPeaDRRVYhy4DH_ItHCj_K_h8-suKYgO_Avn-YSW_4",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

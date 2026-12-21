@@ -79,6 +79,23 @@
   "date": "2026-12-17",
   "slug": "b53a6932d3ff960b",
   "created_at": "2026-12-17T04:29:32.168602+05:30",
-  "image_retry_after": 1797883521,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b53a6932d3ff960b-7a3df19243bb.jpg",
+    "upload_pending": true,
+    "alt": "مسلسل عنبر الموت: تفاصيل العمل الدرامي وتصدره نسب المشاهدة",
+    "source": "بوابة الشروق",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkFYAAl6UoGcng0Hqiqe7ONjMXRUICxzFeNr7n85iRDLQI0sLVGqJgO0L3J6g",
+    "title": "Google Trends photo",
+    "author": "بوابة الشروق",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

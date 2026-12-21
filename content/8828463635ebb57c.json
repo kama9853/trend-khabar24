@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "8828463635ebb57c",
   "created_at": "2026-12-20T11:13:33.673756+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8828463635ebb57c-4a9f636cd0a7.jpg",
+    "upload_pending": true,
+    "alt": "Nicole Kidman: actualidad sobre su carrera y vida personal",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMQeIZpksXJ9fl0KeDmpZZ_mu2ZBBf_tmBWBlh3MFEyAwvOTPrfmiGmleoBFE",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

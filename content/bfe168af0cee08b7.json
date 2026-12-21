@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "bfe168af0cee08b7",
   "created_at": "2026-12-21T01:26:50.338630+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bfe168af0cee08b7-ce7278fd4e6a.jpg",
+    "upload_pending": true,
+    "alt": "プレミアリーグ順位とマンチェスター・Uの低迷：降格圏脱出に向けた動き",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUHa_Z4-GrxXE0h6pyHmp011v19ts0pA8ZVku8robaXgVFWJeBmU0cSdOVfrM",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

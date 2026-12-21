@@ -58,5 +58,23 @@
   "date": "2026-12-21",
   "slug": "35a6b143fd9fd338",
   "created_at": "2026-12-21T07:37:39.353941+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/35a6b143fd9fd338-91e078cd6e25.jpg",
+    "upload_pending": true,
+    "alt": "Décoration intérieure : les objets H&M Home plébiscités pour leur style",
+    "source": "Dengarden",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6fGaQvTxdQtz8JwT8Of9GJ0gFDHJxRQINi8epiQpU7jq7WptVvh-J7rNQrGk",
+    "title": "Google Trends photo",
+    "author": "Dengarden",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "55b9bbce7c1c784a",
   "created_at": "2026-12-14T17:15:01.780697+05:30",
-  "image_retry_after": 1797883548,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/55b9bbce7c1c784a-034c3c71c514.jpg",
+    "upload_pending": true,
+    "alt": "Weather Forecast for New York and Rochester on December 14, 2026",
+    "source": "La Nación",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
+    "title": "Google Trends photo",
+    "author": "La Nación",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

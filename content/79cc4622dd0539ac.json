@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "79cc4622dd0539ac",
   "created_at": "2026-12-19T08:13:18.282633+05:30",
-  "image_retry_after": 1797883474,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/79cc4622dd0539ac-c48ead0aee7b.jpg",
+    "upload_pending": true,
+    "alt": "2026 College Football Playoff First Round: Schedule and Viewing Guide",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xqbpmyv08wu7rtConjyD5FfweyFXuWWswswSDzNwI8UOe_s2NzBgXdSvLCc",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

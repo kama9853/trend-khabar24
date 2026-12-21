@@ -113,6 +113,23 @@
   "date": "2026-12-21",
   "slug": "bb56c796bfffc964",
   "created_at": "2026-12-21T01:35:53.853296+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bb56c796bfffc964-94f69be72513.jpg",
+    "upload_pending": true,
+    "alt": "Union Berlin vs Hoffenheim: Alineaciones y detalles del partido de la Bundesliga",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPLgdkKpI4nsuXgp8XhP1UncJyF5HNsFlLWDVxV05Xfc18ggsORGSdNTFDzQ",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

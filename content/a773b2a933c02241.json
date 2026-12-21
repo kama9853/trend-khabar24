@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "a773b2a933c02241",
   "created_at": "2026-12-14T05:21:31.790814+05:30",
-  "image_retry_after": 1797883553,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a773b2a933c02241-ed3356d93e34.jpg",
+    "upload_pending": true,
+    "alt": "Meghan, Duchess of Sussex and Prince Harry Make Rare Joint UK Appearance",
+    "source": "News24",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1dXaoGmlTlFTA2cs1AmKfKkiqYMSJfx7DHiyAjGxj56ruCDlN5CCBdnkXA2g",
+    "title": "Google Trends photo",
+    "author": "News24",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

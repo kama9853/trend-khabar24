@@ -68,6 +68,23 @@
   "date": "2026-12-09",
   "slug": "6bee43cc90f8153d",
   "created_at": "2026-12-09T08:31:01.475115+05:30",
-  "image_retry_after": 1797883602,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6bee43cc90f8153d-6fae01c3bd7a.jpg",
+    "upload_pending": true,
+    "alt": "Adin Hill Starts in Net for Vegas Golden Knights Against Montreal Canadiens",
+    "source": "CBS Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjinRbPlT7O5JxkbDnER3YpftYWIP_NO3YgZOgwuqBg4SGojoEiWVfygQyDds",
+    "title": "Google Trends photo",
+    "author": "CBS Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -69,6 +69,23 @@
   "date": "2026-12-19",
   "slug": "0a40ed56da7a9f1f",
   "created_at": "2026-12-19T05:21:41.326234+05:30",
-  "image_retry_after": 1797883476,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0a40ed56da7a9f1f-a48001f0e054.jpg",
+    "upload_pending": true,
+    "alt": "『さよなら銀河鉄道999 アンドロメダ終着駅』4Kリマスター版が全国でリバイバル上映",
+    "source": "映画.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh92chVf8xwnQDEYC234v3Ea8ppPy6JCcvRMp-B4h1QdiNEkhednNZCB9akck",
+    "title": "Google Trends photo",
+    "author": "映画.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

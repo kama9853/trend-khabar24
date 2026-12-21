@@ -88,6 +88,23 @@
   "date": "2026-12-18",
   "slug": "324a022263eda1e4",
   "created_at": "2026-12-18T21:20:21.699171+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/324a022263eda1e4-735c9d99e69a.jpg",
+    "upload_pending": true,
+    "alt": "College and High School Basketball Schedules Update for December 18, 2026",
+    "source": "Battle Creek Enquirer",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRin7f80g94wUw4nZ0FtwWTz3EGm7up-VFJMS-VdLZ4HbYHJXIWmEWjyXUiBFE",
+    "title": "Google Trends photo",
+    "author": "Battle Creek Enquirer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

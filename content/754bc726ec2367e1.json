@@ -73,6 +73,23 @@
   "date": "2026-12-15",
   "slug": "754bc726ec2367e1",
   "created_at": "2026-12-15T14:32:49.716737+05:30",
-  "image_retry_after": 1797883540,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/754bc726ec2367e1-5cb79e1417f0.jpg",
+    "upload_pending": true,
+    "alt": "Power Restored to Northern Vancouver Island Following Multi-Day Outage",
+    "source": "CHEK News",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQoGm3lZYbCBxF4X0ORDAK6U_hDsq1JnNYdjAZq8aH2GsgwCg4VGxdIp2KnDk",
+    "title": "Google Trends photo",
+    "author": "CHEK News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

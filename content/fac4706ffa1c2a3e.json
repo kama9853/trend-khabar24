@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "fac4706ffa1c2a3e",
   "created_at": "2026-12-12T10:41:40.511972+05:30",
-  "image_retry_after": 1797883573,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fac4706ffa1c2a3e-41974822cc5d.jpg",
+    "upload_pending": true,
+    "alt": "Derrick White é alvo de rumores de troca no Boston Celtics",
+    "source": "roundtable.io",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLpLZMUlTAzilIO9okWD5v70GaONerJ-tm7xl4ZeikR_8FjNE93-_lZxCBnvM",
+    "title": "Google Trends photo",
+    "author": "roundtable.io",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-11",
   "slug": "19f3b880ed481ce7",
   "created_at": "2026-12-11T03:24:07.996914+05:30",
-  "image_retry_after": 1797883580,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/19f3b880ed481ce7-08e0211a0128.jpg",
+    "upload_pending": true,
+    "alt": "بورنموث يواجه فيكتوريا بلزن في الدوري الأوروبي",
+    "source": "Reuters Connect",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgHwvp48CQWVzqNT6wz8yckodHLVuojqFEW-FjyAc0UD-mLGU9i0_8En5aRRc",
+    "title": "Google Trends photo",
+    "author": "Reuters Connect",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

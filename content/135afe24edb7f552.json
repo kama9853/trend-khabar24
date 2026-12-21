@@ -64,6 +64,23 @@
   "date": "2026-12-17",
   "slug": "135afe24edb7f552",
   "created_at": "2026-12-17T04:21:12.669683+05:30",
-  "image_retry_after": 1797883523,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/135afe24edb7f552-87ed474aeefc.jpg",
+    "upload_pending": true,
+    "alt": "برشلونة يواجه بايرن ميونخ في دوري أبطال أوروبا للسيدات لحسم الصدارة",
+    "source": "Mundo Deportivo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbgok3ZgdJN1BRC9dr2U3zFPKYdzZ5wl1BTVXOng2AXyCaIG5nC1C8BG2Meu8",
+    "title": "Google Trends photo",
+    "author": "Mundo Deportivo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

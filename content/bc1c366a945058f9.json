@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "bc1c366a945058f9",
   "created_at": "2026-12-21T01:26:24.005791+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bc1c366a945058f9-bf190e15b7b2.jpg",
+    "upload_pending": true,
+    "alt": "Steven Spielberg à l'honneur dans l'émission 20h30 le dimanche",
+    "source": "3DVF",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3yTIt015yLG_718OfYRBZuYBUtbfJkw3ZSswknEiL_HCoigHZMMOa6ky67Xc",
+    "title": "Google Trends photo",
+    "author": "3DVF",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

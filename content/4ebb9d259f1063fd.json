@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "4ebb9d259f1063fd",
   "created_at": "2026-12-19T05:10:44.675240+05:30",
-  "image_retry_after": 1797883478,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4ebb9d259f1063fd-d482d1e30730.jpg",
+    "upload_pending": true,
+    "alt": "Gäste beim Kölner Treff: Aktuelle Informationen zur WDR-Talkshow",
+    "source": "ARD Mediathek",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2nbYotU5zhN3XuwP7eZnaQi8IvIXyvvr-PqrjKWECw0o0nOFg7xbqIWnH6ow",
+    "title": "Google Trends photo",
+    "author": "ARD Mediathek",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

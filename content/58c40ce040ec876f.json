@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "58c40ce040ec876f",
   "created_at": "2026-12-18T21:10:26.754852+05:30",
-  "image_retry_after": 1797883482,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/58c40ce040ec876f-ce24fc655642.jpg",
+    "upload_pending": true,
+    "alt": "আসছে নুবিয়া জেড৯০ আল্ট্রা: ফাঁস হওয়া স্পেসিফিকেশন ও সম্ভাব্য লঞ্চের তথ্য",
+    "source": "Notebookcheck",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS35uvEEtmgEYXmx8DsR4SvXNA007dhlXQxYWSbLvaQE5bDQlqBiSsrlMoTnoc",
+    "title": "Rumor: Nubia Z90 may launch soon with 200 MP camera, 7,100 mAh battery and Snapdragon 8 Elite Gen 5",
+    "author": "Notebookcheck",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

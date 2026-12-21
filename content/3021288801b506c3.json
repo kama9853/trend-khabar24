@@ -83,6 +83,23 @@
   "date": "2026-12-08",
   "slug": "3021288801b506c3",
   "created_at": "2026-12-08T13:18:37.086107+05:30",
-  "image_retry_after": 1797883615,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3021288801b506c3-26a1fa2c2f8a.jpg",
+    "upload_pending": true,
+    "alt": "रेणुकास्वामी हत्याकांड: पवित्रा गौड़ा को भाई की शादी के लिए मिली 5 दिन की अंतरिम जमानत",
+    "source": "Vijay Karnataka",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtqrcr0Ncnkbz5eJFBuzELt0BNITO5_dG9DaCAIHcwuuc2roJ5NfUm9mwYk6M",
+    "title": "Google Trends photo",
+    "author": "Vijay Karnataka",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

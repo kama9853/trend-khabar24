@@ -88,6 +88,23 @@
   "date": "2026-12-18",
   "slug": "efbc3c8a83b1fe79",
   "created_at": "2026-12-18T14:33:25.379045+05:30",
-  "image_retry_after": 1797883485,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/efbc3c8a83b1fe79-5db20d5ac2f9.jpg",
+    "upload_pending": true,
+    "alt": "Bundestag beschließt nachträglichen Rentenausgleich nach Scheidung",
+    "source": "Deutschlandfunk",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0jqyEvsb_q9xZkuUW6SPvDx_E3e8WQLjhVpWYXi15orYslk4PFCKoBK4vey0",
+    "title": "Bundestag - Nach Scheidung nachträglicher Ausgleich bei Renten möglich",
+    "author": "Deutschlandfunk",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

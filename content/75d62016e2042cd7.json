@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "75d62016e2042cd7",
   "created_at": "2026-12-18T21:18:11.486868+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/75d62016e2042cd7-b3953989e21b.jpg",
+    "upload_pending": true,
+    "alt": "ইন্টারন্যাশনাল লিগ টি২০ ২০২৬: দ্বিতীয় কোয়ালিফায়ারে মুখোমুখি গালফ জায়ান্টস ও দুবাই ক্যাপিটালস",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTojWy527UsCw-Bp87a6llYrUbqzhsx7LFcuq9XcOtUPs_c_tFtV6q7BmKkKfE",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -103,6 +103,23 @@
   "date": "2026-12-13",
   "slug": "717933769d2f63aa",
   "created_at": "2026-12-13T01:15:24.163732+05:30",
-  "image_retry_after": 1797883566,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/717933769d2f63aa-142665dccfc9.jpg",
+    "upload_pending": true,
+    "alt": "وفاة شقيقة الفنانة نجلاء فتحي بعد صراع مع المرض",
+    "source": "عكاظ",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLK7Y49lIQIJj2T6BhruQZVH0IXpse2cc7l-ZOXpvAgaFUjZkDdzp9IAXmmO0",
+    "title": "Google Trends photo",
+    "author": "عكاظ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -109,6 +109,23 @@
   "date": "2026-12-14",
   "slug": "f199a881072716a3",
   "created_at": "2026-12-14T05:19:10.970662+05:30",
-  "image_retry_after": 1797883554,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f199a881072716a3-f021717a14a5.jpg",
+    "upload_pending": true,
+    "alt": "বাংলাদেশে অকাল বৃষ্টি ও ঘন কুয়াশার প্রভাব: আবহাওয়া অফিসের পূর্বাভাস",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQCVV6OjSCgwg6AJot961hmWnAcTTgh3_SZF9qsfKJ-vKkLU6FVErK5RXF_ak",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

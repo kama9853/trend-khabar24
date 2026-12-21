@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "f7a2969c8caa3c4c",
   "created_at": "2026-12-21T01:22:13.443956+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f7a2969c8caa3c4c-dcb379f0e5c6.jpg",
+    "upload_pending": true,
+    "alt": "डेपोर्टिवो ला कोरुना बनाम रियल मैड्रिड: रियाज़ोर में होने वाले मुकाबले की तैयारी",
+    "source": "OneFootball",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrEvHj-qP1O1BIAUO9Mo78BFkybzfWSVi2260WZkDh5z3rIOjXdW3Rkc-6OcY",
+    "title": "Google Trends photo",
+    "author": "OneFootball",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

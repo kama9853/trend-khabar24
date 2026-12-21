@@ -63,6 +63,23 @@
   "date": "2026-12-14",
   "slug": "6e763f808428bdd7",
   "created_at": "2026-12-14T17:24:20.248957+05:30",
-  "image_retry_after": 1797883544,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6e763f808428bdd7-5edf61edcb9d.jpg",
+    "upload_pending": true,
+    "alt": "कोरटाला शिवा और बालकृष्ण की आगामी फिल्म: शूटिंग और कास्टिंग पर अपडेट",
+    "source": "Namasthe Telangana",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzsPb0kt5bKaa2gn3bin7fuG40wGlf94LzvEG6izYKpuScdBsGNuudUPkMCA8",
+    "title": "Google Trends photo",
+    "author": "Namasthe Telangana",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

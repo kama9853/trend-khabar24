@@ -74,6 +74,23 @@
   "date": "2026-12-17",
   "slug": "cd8251a7d7642a0f",
   "created_at": "2026-12-17T08:35:16.916452+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cd8251a7d7642a0f-d18a591b8ee9.jpg",
+    "upload_pending": true,
+    "alt": "Previsão do tempo em Belo Horizonte: alerta de chuvas e calor intenso",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0kQC0GxPOzQatcXYjEp8Z8pgMO41fPo5TcvjTRkse3CyFalVLxTzeDwZtMwM",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-10",
   "slug": "89587d8ded9a7d3b",
   "created_at": "2026-12-10T11:53:00.054367+05:30",
-  "image_retry_after": 1797883585,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/89587d8ded9a7d3b-718364882cf3.jpg",
+    "upload_pending": true,
+    "alt": "Wetterumschwung in Nordvietnam: Kaltfront beendet Hitzewelle",
+    "source": "VnExpress",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQODgUX8GcYnMLIoyBH-Ow_pcXXSeuIf6QbPyWq0tRc4BrF6Zvzgx_5N2pg004",
+    "title": "Google Trends photo",
+    "author": "VnExpress",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

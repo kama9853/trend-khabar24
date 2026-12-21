@@ -95,6 +95,23 @@
   "date": "2026-12-13",
   "slug": "e006f44425989d32",
   "created_at": "2026-12-13T01:21:55.547573+05:30",
-  "image_retry_after": 1797883563,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e006f44425989d32-a56e1ddab9b1.jpg",
+    "upload_pending": true,
+    "alt": "Smillas Gespür für Schnee: Mystery-Thrillerserie in der ARD",
+    "source": "ARD Mediathek",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMtMxFtgR44v9ep46GVn1UDKebQ2pAQP0ePvDAcNdN1Yp0krJtp3Tbo0U_Irg",
+    "title": "Google Trends photo",
+    "author": "ARD Mediathek",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

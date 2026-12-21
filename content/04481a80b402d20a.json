@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "04481a80b402d20a",
   "created_at": "2026-12-19T08:11:17.143750+05:30",
-  "image_retry_after": 1797883474,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/04481a80b402d20a-b2931b5d8afb.jpg",
+    "upload_pending": true,
+    "alt": "फिलीपींस बनाम सिंगापुर: थाईलैंड टी20 ट्राई-सीरीज का मुकाबला",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZLlTIvn3FU24BThHf5OBKdkm715p-sj4W1hIjFAdNtgHaQ21hVYPRP9OVB-s",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

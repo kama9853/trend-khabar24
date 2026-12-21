@@ -89,6 +89,23 @@
   "date": "2026-12-19",
   "slug": "5a1a51c9ba472b1f",
   "created_at": "2026-12-19T08:10:33.983723+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5a1a51c9ba472b1f-651329f17ba0.jpg",
+    "upload_pending": true,
+    "alt": "NBA : Les San Antonio Spurs affrontent les Chicago Bulls",
+    "source": "VAVEL.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF3AAUpKSRUkA0q-718w7w5JTatAdaSSUvzyZsn4MyFlrqgWT8BCUIwWjCEHE",
+    "title": "Bulls vs Spurs LIVE, Score Updates, Stats and NBA Play-by-Play (46-50)",
+    "author": "VAVEL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "9dcb3ce59d5a6cde",
   "created_at": "2026-12-13T01:18:27.669083+05:30",
-  "image_retry_after": 1797883565,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9dcb3ce59d5a6cde-54ea360a2ffb.jpg",
+    "upload_pending": true,
+    "alt": "Perrine Laffont : un début de saison marqué par une quatrième place à Ruka",
+    "source": "L'Équipe",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQVCm933xcOyeXcNJUd0wM76-JrFmDhhHoMl1rxfnW98z604ALUIjpK2tH64w",
+    "title": "Google Trends photo",
+    "author": "L'Équipe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

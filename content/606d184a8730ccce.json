@@ -73,6 +73,23 @@
   "date": "2026-12-15",
   "slug": "606d184a8730ccce",
   "created_at": "2026-12-15T14:40:36.354583+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/606d184a8730ccce-8462eb4a527f.jpg",
+    "upload_pending": true,
+    "alt": "Brisbane Heat and Sydney Sixers Face Off in BBL 2026-27 Season Opener",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGkXaVpkSm0F5Ww4qAitA-5GwPut4473fVRtpBUWP2ESzqDZrO6dCWtuE9L2Q",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

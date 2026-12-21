@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "16a2bdc7c47e7393",
   "created_at": "2026-12-20T03:22:40.088759+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/16a2bdc7c47e7393-75565703fc50.jpg",
+    "upload_pending": true,
+    "alt": "UN to Appoint Caretaker Leader Following Secretary-General Selection Deadlock",
+    "source": "The Globe and Mail",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3l-T_Cti2yTmM9RUH3MWPbbc_lfdexCccDBlHWD7FAaVmvUK2nod1QpG18r8",
+    "title": "Google Trends photo",
+    "author": "The Globe and Mail",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

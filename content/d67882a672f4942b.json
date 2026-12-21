@@ -89,6 +89,23 @@
   "date": "2026-12-20",
   "slug": "d67882a672f4942b",
   "created_at": "2026-12-20T03:29:09.125631+05:30",
-  "image_retry_after": 1797883456,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d67882a672f4942b-2c3b89917f96.jpg",
+    "upload_pending": true,
+    "alt": "Kirk Ferentz Leads Iowa to Historic First-Ever CFP Win",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHGBDG4TScxxZokSkifMPbB5DK1eYKhAJFZljQ07v_yskc81FHgM0w4eSYJ9s",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

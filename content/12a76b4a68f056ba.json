@@ -64,6 +64,23 @@
   "date": "2026-12-09",
   "slug": "12a76b4a68f056ba",
   "created_at": "2026-12-09T08:24:06.289825+05:30",
-  "image_retry_after": 1797883604,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/12a76b4a68f056ba-961a5c5db3da.jpg",
+    "upload_pending": true,
+    "alt": "Matthew Tkachuk Faces Scrutiny Following Physical Play Against Lane Hutson",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtIoNozKuBWiKVfQe2lWXb7Bv0OjP7L2PsiVYLYmSaR-9nvKHLznlViohaXvE",
+    "title": "Google Trends photo",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

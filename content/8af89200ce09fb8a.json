@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "8af89200ce09fb8a",
   "created_at": "2026-12-21T01:30:51.809370+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8af89200ce09fb8a-3182718b804e.jpg",
+    "upload_pending": true,
+    "alt": "Deportivo La Coruña gegen Real Madrid: Vorschau auf das La-Liga-Spiel",
+    "source": "Ставка ТВ",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs-vk9w7XfViSXGeDQFrZCOV_7xJm_T2rcjjQKrCILqxYYHz_cnOQTYlgau_s",
+    "title": "Google Trends photo",
+    "author": "Ставка ТВ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

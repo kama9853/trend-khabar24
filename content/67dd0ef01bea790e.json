@@ -89,6 +89,23 @@
   "date": "2026-12-18",
   "slug": "67dd0ef01bea790e",
   "created_at": "2026-12-18T05:19:25.347026+05:30",
-  "image_retry_after": 1797883494,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/67dd0ef01bea790e-53089a632f21.jpg",
+    "upload_pending": true,
+    "alt": "La Real Sociedad ratifica su gestión y consolida su salud financiera",
+    "source": "El Diario Vasco",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkx6_JmbE7e0fZppwnO-hmqn1GyB6GLUNLEeSVN0DsU34RZQQHxYhtJizws7o",
+    "title": "Google Trends photo",
+    "author": "El Diario Vasco",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

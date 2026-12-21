@@ -93,6 +93,23 @@
   "date": "2026-12-17",
   "slug": "b29cf4a0d9e26e8c",
   "created_at": "2026-12-17T21:48:15.824572+05:30",
-  "image_retry_after": 1797883503,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b29cf4a0d9e26e8c-16586b10e846.jpg",
+    "upload_pending": true,
+    "alt": "HBO’s Harry Potter TV Series Holds World Premiere Amid High Expectations",
+    "source": "Toowoomba Chronicle",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5Z4ioNdm58kv-cdwNsza4j_gA6e5op2kLTQIoEFSOgaEYVGcn2j3irkV9WQk",
+    "title": "HBO boss admits the streamer is betting 'a lot of money' on its Harry Potter series being a success",
+    "author": "Toowoomba Chronicle",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

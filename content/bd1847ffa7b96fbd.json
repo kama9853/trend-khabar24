@@ -84,6 +84,23 @@
   "date": "2026-12-18",
   "slug": "bd1847ffa7b96fbd",
   "created_at": "2026-12-18T01:56:43.093828+05:30",
-  "image_retry_after": 1797883497,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bd1847ffa7b96fbd-e16b8e3016c0.jpg",
+    "upload_pending": true,
+    "alt": "ドラマ『ダウト -15年目の復讐-』最終回に向けた展開と反響",
+    "source": "TVer",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-5-QLqJBWsKvGqMdZh-VnCf7GVYSzi3eAM9_DU5pVm5AfhQj63LvOMA1DVSE",
+    "title": "Google Trends photo",
+    "author": "TVer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

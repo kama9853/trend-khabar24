@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "76ce8dfeb7702532",
   "created_at": "2026-12-13T01:20:17.225777+05:30",
-  "image_retry_after": 1797883564,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/76ce8dfeb7702532-4eee30309daa.jpg",
+    "upload_pending": true,
+    "alt": "Dmitry Bivol conserve ses titres mondiaux face à Callum Smith",
+    "source": "Sports Illustrated",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALc7bm-AU7FVfvT55YgQ2zNPj1au7pe5TxFIej8cHT1Of0AuOwPM0BzmOTsc",
+    "title": "Google Trends photo",
+    "author": "Sports Illustrated",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

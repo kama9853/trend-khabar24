@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "5023eb4d129ffc04",
   "created_at": "2026-12-19T05:25:27.141449+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5023eb4d129ffc04-6c2213c10e4b.jpg",
+    "upload_pending": true,
+    "alt": "Avengers: Doomsday में स्टीव रोजर्स की वापसी और 'नोमैड' की भूमिका पर चर्चा",
+    "source": "Nerdist",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTilzTvTaRWv7MY81QeCf3hJlK9dxzAzjjfq4NDCcEf8bX8jWZ6YtgpDEYAU6c",
+    "title": "Google Trends photo",
+    "author": "Nerdist",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

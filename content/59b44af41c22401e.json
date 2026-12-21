@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "59b44af41c22401e",
   "created_at": "2026-12-20T17:04:13.308319+05:30",
-  "image_retry_after": 1797883445,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/59b44af41c22401e-25cba50ebe91.jpg",
+    "upload_pending": true,
+    "alt": "Christian Anderson Jr.: NBA-Rookie wird Ziel eines Streichs der Charlotte Hornets",
+    "source": "NBA.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPatcvkZmnkHOyI2cxF_Pou6MtK0D0S3ACqrxZMRSHVMcS5Y8ZETq8DlU7l7M",
+    "title": "Google Trends photo",
+    "author": "NBA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

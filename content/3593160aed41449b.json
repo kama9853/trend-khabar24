@@ -88,6 +88,23 @@
   "date": "2026-12-17",
   "slug": "3593160aed41449b",
   "created_at": "2026-12-17T08:32:57.080000+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3593160aed41449b-2aed4cd4a14f.jpg",
+    "upload_pending": true,
+    "alt": "Star Academy : découvrez les élèves nominés pour le prime du 19 décembre",
+    "source": "TF1+",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvj0moCX5ScHdFucBkQzDfklxqZChjtNtmWzAjfQXEEDKIRWhQ0AUCDhoKp2o",
+    "title": "Google Trends photo",
+    "author": "TF1+",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

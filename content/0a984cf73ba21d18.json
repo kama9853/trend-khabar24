@@ -89,5 +89,23 @@
   "date": "2026-12-21",
   "slug": "0a984cf73ba21d18",
   "created_at": "2026-12-21T14:09:51.890158+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/0a984cf73ba21d18-968531da0251.jpg",
+    "upload_pending": true,
+    "alt": "Canadians Embrace Festive Spirit with Elaborate Christmas Lights Displays",
+    "source": "Fox News",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfqYrgB-CmSBNcGoeSPsmOHLuS1YMHsa_ZXjDwWqcrqFmUFLySw6WrG3JbLEA",
+    "title": "Google Trends photo",
+    "author": "Fox News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

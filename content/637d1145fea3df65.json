@@ -69,6 +69,23 @@
   "date": "2026-12-15",
   "slug": "637d1145fea3df65",
   "created_at": "2026-12-15T14:46:47.674661+05:30",
-  "image_retry_after": 1797883536,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/637d1145fea3df65-be0164d9b76f.jpg",
+    "upload_pending": true,
+    "alt": "Adelaide United vs Brisbane Roar: ए-लीग मुकाबले पर कोचों पर बढ़ता दबाव",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

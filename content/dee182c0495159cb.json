@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "dee182c0495159cb",
   "created_at": "2026-12-13T01:06:15.407752+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dee182c0495159cb-ba58a553e20e.jpg",
+    "upload_pending": true,
+    "alt": "Como vs Bologna: Serie A Match Preview and Team News",
+    "source": "SportyTrader",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLCZWzgOBl6_iGmnR0DhqsR4UGBWC6BpvzyvMSUJ1Dm-VdJFecr_TOgIx6BJo",
+    "title": "Google Trends photo",
+    "author": "SportyTrader",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

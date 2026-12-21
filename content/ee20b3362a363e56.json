@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "ee20b3362a363e56",
   "created_at": "2026-12-20T11:12:04.682449+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ee20b3362a363e56-e0667657d5bb.jpg",
+    "upload_pending": true,
+    "alt": "Jamal Murray pode ser negociado pelo Denver Nuggets",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMWZsHpB6v_fCw06UJ_UqawA3LDA7wk0cG8XCBzVDAuQLHN0mPxdC1GI7OD8",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

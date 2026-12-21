@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "ccb213c233cf5845",
   "created_at": "2026-12-18T14:22:57.988008+05:30",
-  "image_retry_after": 1797883487,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ccb213c233cf5845-bb294178eb82.jpg",
+    "upload_pending": true,
+    "alt": "Énergie solaire : l'État prévoit de supprimer les tarifs de rachat préférentiels dès 2027",
+    "source": "franceinfo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS-W3cp535AJny4B0dpg6lg7tJYzkT1z_DIOI_ARvGxUN_OCx1QCYNQE88f3U",
+    "title": "Google Trends photo",
+    "author": "franceinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

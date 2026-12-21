@@ -64,6 +64,23 @@
   "date": "2026-12-11",
   "slug": "62e111c7dbbfbed2",
   "created_at": "2026-12-11T03:20:09.650936+05:30",
-  "image_retry_after": 1797883582,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/62e111c7dbbfbed2-65e72761a0a0.jpg",
+    "upload_pending": true,
+    "alt": "JSW Group MG Motor India में अपनी हिस्सेदारी बढ़ाकर 47.5% करेगा",
+    "source": "Team-BHP",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNaR6lrahvrunvQ2XqzGNVzj69mAQMxxPOx0b4hT4BwJcMaKxQQxnrgYxF3ZM",
+    "title": "Google Trends photo",
+    "author": "Team-BHP",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

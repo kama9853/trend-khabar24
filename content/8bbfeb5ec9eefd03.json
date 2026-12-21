@@ -64,6 +64,23 @@
   "date": "2026-12-13",
   "slug": "8bbfeb5ec9eefd03",
   "created_at": "2026-12-13T13:48:39.742365+05:30",
-  "image_retry_after": 1797883560,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8bbfeb5ec9eefd03-457f4bc07440.jpg",
+    "upload_pending": true,
+    "alt": "Wetter in Frankfurt: Regnerisches Wochenende und Glättegefahr",
+    "source": "WELT",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE2YUErfjyuSFbfUWxMfjpBqYnr2BJv19g4X21lZj8l-iLVZHqoykSm0DW6TA",
+    "title": "Google Trends photo",
+    "author": "WELT",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -114,6 +114,23 @@
   "date": "2026-12-20",
   "slug": "5d8c867bffd73f9c",
   "created_at": "2026-12-20T10:58:57.054592+05:30",
-  "image_retry_after": 1797883450,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5d8c867bffd73f9c-2fdf2497dfb8.jpg",
+    "upload_pending": true,
+    "alt": "মহাকাশ থেকে রংপুরের নদীর রূপালি দৃশ্য ক্যামেরাবন্দি করলেন নাসার নভোচারী ডন পেটিট",
+    "source": "The Business Standard",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBTTvZ6u4leLHSIaUCLJJNadur-lSOrrtASEV2pl5jpxEDRUwVfwqmXBvuxQ4",
+    "title": "Google Trends photo",
+    "author": "The Business Standard",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -83,6 +83,23 @@
   "date": "2026-12-17",
   "slug": "08a51c834c166136",
   "created_at": "2026-12-17T21:45:29.200684+05:30",
-  "image_retry_after": 1797883504,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/08a51c834c166136-d58b0ba52a03.jpg",
+    "upload_pending": true,
+    "alt": "Javokhir Sindarov: Neuer Schachweltmeister fordert Magnus Carlsen heraus",
+    "source": "ChessBase",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqVwB8SsGs1-Eyt9xf9eE-D16EBdlwZpVQ3D9gIKwSBmR1KyUYWXXY-CPY6AQ",
+    "title": "Google Trends photo",
+    "author": "ChessBase",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

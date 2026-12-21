@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "89dd9b955509775f",
   "created_at": "2026-12-20T03:24:51.875786+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/89dd9b955509775f-a1bd4d9d8f87.jpg",
+    "upload_pending": true,
+    "alt": "Marcos Mion renova contrato com a Globo e celebra conquista da filha",
+    "source": "Gshow",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk7xa3lYP-tTS7m-dDiO5IdxCAJxcUbkDYxHedQ-7MqqzyyFyBZlKD8eYjZEo",
+    "title": "Google Trends photo",
+    "author": "Gshow",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

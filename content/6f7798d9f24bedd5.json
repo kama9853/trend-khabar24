@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "6f7798d9f24bedd5",
   "created_at": "2026-12-21T04:32:06.550239+05:30",
-  "image_retry_after": 1797883437,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6f7798d9f24bedd5-632d35c561e8.jpg",
+    "upload_pending": true,
+    "alt": "वेस्टइंडीज बनाम पाकिस्तान महिला वनडे: हेली मैथ्यूज और टीम की तैयारी",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQzK2jcXkZODck8uuQ7-Hluk8Qv197-UEQrZvPmqJtdvmUWOBhrbVT6HbM-cU",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

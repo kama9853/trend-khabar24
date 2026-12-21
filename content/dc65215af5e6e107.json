@@ -78,6 +78,23 @@
   "date": "2026-12-14",
   "slug": "dc65215af5e6e107",
   "created_at": "2026-12-14T17:18:49.721443+05:30",
-  "image_retry_after": 1797883546,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dc65215af5e6e107-581869d93782.jpg",
+    "upload_pending": true,
+    "alt": "Funeral of broadcaster Eamonn Holmes held in Belfast",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhDw9GUi9_KlkcJtRx7IUiTnvkonmMQuv7WMli4GjXGdTxQ7uvQ6brRAqikrY",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

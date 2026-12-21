@@ -83,6 +83,23 @@
   "date": "2026-12-20",
   "slug": "5ee8d0c922d03982",
   "created_at": "2026-12-20T21:34:26.196840+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5ee8d0c922d03982-e8886ee87b1e.jpg",
+    "upload_pending": true,
+    "alt": "GACKTが「芸能人格付けチェック」で波乱の予感？2027年正月特番に注目",
+    "source": "オリコンニュース",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT16Zdowc6vo7g_1X_xFNNYQPuiWFkXejJjP8UDCmAmUdoztuyGi7qp0UqzutU",
+    "title": "2児の母・北川景子、“入学準備”で手作りトート&マスコット披露 圧巻の裁縫スキルに反響「もう入学だなんて!」",
+    "author": "オリコンニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "2cec99bcd31f2148",
   "created_at": "2026-12-17T14:46:22.454176+05:30",
-  "image_retry_after": 1797883510,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2cec99bcd31f2148-782725a5b57a.jpg",
+    "upload_pending": true,
+    "alt": "Production Wraps on Final Season of Sci-Fi Horror Series From",
+    "source": "Digital Boom",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzBaqZbuABMV6tnKrMPQm90XSpjQI4iqNn9ozTuc7xIC5e1bflfUgWx39NPts",
+    "title": "Google Trends photo",
+    "author": "Digital Boom",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "88f6e1a2f87a1608",
   "created_at": "2026-12-21T04:36:08.782235+05:30",
-  "image_retry_after": 1797883437,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/88f6e1a2f87a1608-f14a54d6bf32.jpg",
+    "upload_pending": true,
+    "alt": "El Real Madrid llega a La Coruña para su enfrentamiento ante el Deportivo",
+    "source": "Real Madrid CF | Web Oficial",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSelkhDk_m2a3hG42s0ElQ5J5glqN-4_zXV0XkjTJit7YFagAiWAZjYvz0xqsA",
+    "title": "Google Trends photo",
+    "author": "Real Madrid CF | Web Oficial",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

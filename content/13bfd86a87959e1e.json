@@ -84,6 +84,23 @@
   "date": "2026-12-10",
   "slug": "13bfd86a87959e1e",
   "created_at": "2026-12-10T11:41:26.479320+05:30",
-  "image_retry_after": 1797883589,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/13bfd86a87959e1e-87c17e368081.jpg",
+    "upload_pending": true,
+    "alt": "Actualités maritimes : divers incidents et découvertes impliquant des navires",
+    "source": "Midi Libre",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwhFb_xugrtsN_cWLTqUk-Ki60OXqP9xURrNXoBcT4eBPzuBAy-OKnu4di9es",
+    "title": "Google Trends photo",
+    "author": "Midi Libre",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

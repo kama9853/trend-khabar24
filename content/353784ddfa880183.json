@@ -68,8 +68,26 @@
   "date": "2026-12-08",
   "slug": "353784ddfa880183",
   "created_at": "2026-12-08T13:31:23.224786+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/353784ddfa880183-137de279ccfd.jpg",
+    "upload_pending": true,
+    "alt": "নর্দার্ন লাইটস দেখার সেরা গন্তব্য ও ভ্রমণ পরিকল্পনা",
+    "source": "The Times",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0VtR1BDFCZXbCoc5K55tjkX2FrdfUftbuGIUTarm_JpK5D_PdSJaa4fbg2o8",
+    "title": "Google Trends photo",
+    "author": "The Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://live.staticflickr.com/4666/39468089355_478feb574f_b.jpg",
     "source": "https://www.flickr.com/photos/87690240@N03/39468089355",
     "author": "Giuseppe Milo (www.pixael.com)",
@@ -86,6 +104,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883612
+  }
 }

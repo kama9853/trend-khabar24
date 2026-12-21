@@ -68,6 +68,23 @@
   "date": "2026-12-11",
   "slug": "bb79f8c0bcfa9617",
   "created_at": "2026-12-11T03:22:16.995614+05:30",
-  "image_retry_after": 1797883581,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bb79f8c0bcfa9617-5a02b255de0b.jpg",
+    "upload_pending": true,
+    "alt": "برايتون يواجه موناكو في قمة دوري المؤتمر الأوروبي",
+    "source": "الشرق الأوسط",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxBDcspz7u-WLcVVcymOSYbncVCUVtjAfNn7030SRr0lObJ63eF1Eh1VbkaRA",
+    "title": "Google Trends photo",
+    "author": "الشرق الأوسط",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

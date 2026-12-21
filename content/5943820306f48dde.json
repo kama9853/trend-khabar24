@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "5943820306f48dde",
   "created_at": "2026-12-18T14:34:38.999549+05:30",
-  "image_retry_after": 1797883485,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5943820306f48dde-b7ff8698c014.jpg",
+    "upload_pending": true,
+    "alt": "Azerbaijan and Armenia Record Over $24 Million in Bilateral Trade",
+    "source": "caspiannews.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyGqBw2BHEqz0h1bI2YNoCZngWVf_xnkiXSNmo6IPzl7FCSWqnXFAJLsiZXaQ",
+    "title": "Google Trends photo",
+    "author": "caspiannews.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

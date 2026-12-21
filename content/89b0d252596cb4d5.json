@@ -63,6 +63,23 @@
   "date": "2026-12-10",
   "slug": "89b0d252596cb4d5",
   "created_at": "2026-12-10T11:49:07.335963+05:30",
-  "image_retry_after": 1797883586,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/89b0d252596cb4d5-badde5bd21cf.jpg",
+    "upload_pending": true,
+    "alt": "बिग बॉस कन्नड़ सीजन 13: टिकट टू फिनाले की दौड़ और नॉमिनेशन की हलचल",
+    "source": "Vijay Karnataka",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ50Pe4k39pnUC-0MCtnRXbAG9T6m-99-P6NfFBZ9JmNC6Y1WQ_6ANclZC2EQ0",
+    "title": "Google Trends photo",
+    "author": "Vijay Karnataka",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

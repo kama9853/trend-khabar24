@@ -69,6 +69,23 @@
   "date": "2026-12-11",
   "slug": "04ced2c16f37372e",
   "created_at": "2026-12-11T03:23:18.064594+05:30",
-  "image_retry_after": 1797883581,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/04ced2c16f37372e-757508d24399.jpg",
+    "upload_pending": true,
+    "alt": "Economic Outlook: Analysts Warn of Continued Financial Pressure Despite Interest Rate Expectations",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4Gbx2HWSBisXG5RTUVZLY7FJ3XiDD-skYGWDv9ie52TCyfUVu0b0MMZtGeI",
+    "title": "Google Trends photo",
+    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

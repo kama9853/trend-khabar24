@@ -64,5 +64,23 @@
   "date": "2026-12-21",
   "slug": "437d808f7e8cb0e0",
   "created_at": "2026-12-21T07:31:26.583217+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/437d808f7e8cb0e0-d2d67fe48a0a.jpg",
+    "upload_pending": true,
+    "alt": "Detroit Lions and Minnesota Vikings Face Off in Sunday Night Football Showdown",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDMT02dyARJ0QPfFPRQLuw-CEA6YMgA4MBciXcPyH5kz4sVOG7354ZfkU2rVM",
+    "title": "Google Trends photo",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

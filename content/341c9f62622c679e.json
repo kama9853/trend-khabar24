@@ -63,6 +63,23 @@
   "date": "2026-12-15",
   "slug": "341c9f62622c679e",
   "created_at": "2026-12-15T14:49:25.934021+05:30",
-  "image_retry_after": 1797883536,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/341c9f62622c679e-7557f6451405.jpg",
+    "upload_pending": true,
+    "alt": "Streamer xQc Deletes AI-Generated Snowboarding Game Project",
+    "source": "X",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7starkCzLXq4sTSoBKtecnDvKD-3waflhY963pF9XiSK9Q_N-jFmsfME-X1U",
+    "title": "Google Trends photo",
+    "author": "X",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

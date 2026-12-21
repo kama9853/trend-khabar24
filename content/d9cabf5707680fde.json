@@ -64,6 +64,23 @@
   "date": "2026-12-21",
   "slug": "d9cabf5707680fde",
   "created_at": "2026-12-21T04:42:28.465032+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d9cabf5707680fde-1929afcacd63.jpg",
+    "upload_pending": true,
+    "alt": "Atalanta and Napoli Draw 2-2 in Serie A Matchup",
+    "source": "la Repubblica",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmQU0f3O-BTbo_w5Ppkyza56D6B3kmYC6i7mfUD6YmaT0doomYY6X6s6plpss",
+    "title": "Google Trends photo",
+    "author": "la Repubblica",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

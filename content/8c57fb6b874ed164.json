@@ -83,6 +83,23 @@
   "date": "2026-12-19",
   "slug": "8c57fb6b874ed164",
   "created_at": "2026-12-19T05:19:39.760432+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8c57fb6b874ed164-d67a82225f9b.jpg",
+    "upload_pending": true,
+    "alt": "Reta final de Quem Ama Cuida: conflitos e reviravoltas marcam a trama",
+    "source": "Gshow",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQboQa4-M1wQlKFz2V_lyuQRHwQkCnDypxBPPUgTObilnsDTQvw3M0bGUmZbbQ",
+    "title": "Google Trends photo",
+    "author": "Gshow",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

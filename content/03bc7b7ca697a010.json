@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "03bc7b7ca697a010",
   "created_at": "2026-12-19T08:14:10.248762+05:30",
-  "image_retry_after": 1797883473,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/03bc7b7ca697a010-cca2103ad815.jpg",
+    "upload_pending": true,
+    "alt": "Oklahoma City Thunder Star Shai Gilgeous-Alexander Hosts Holiday Youth Basketball Camp",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJKwLjHyCGXKNvlshZaEIlJ3psLKa-s_8grNhQRlm1IupnziYMH7vsTLjwsUk",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

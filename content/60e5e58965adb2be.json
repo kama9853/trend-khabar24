@@ -114,6 +114,23 @@
   "date": "2026-12-19",
   "slug": "60e5e58965adb2be",
   "created_at": "2026-12-19T05:12:18.142246+05:30",
-  "image_retry_after": 1797883478,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/60e5e58965adb2be-b4d38edf3f22.jpg",
+    "upload_pending": true,
+    "alt": "Epic Games Removes Palworld and Cancels Fortnite Collaboration",
+    "source": "PC Gamer",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3HlONJ7Jpd2wSASp0QFxcOfJ8z9P3mmrQu5rczNDrTsI5qI7DX9qwwhziUtM",
+    "title": "Google Trends photo",
+    "author": "PC Gamer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "9b01aa627eb76aef",
   "created_at": "2026-12-17T21:18:25.590057+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9b01aa627eb76aef-33ffb507b13b.jpg",
+    "upload_pending": true,
+    "alt": "Al-Hilal x Abha: Saiba onde assistir e detalhes do confronto pelo Campeonato Saudita",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyiZK_ncqvGSMu2D7lDRdlOTvbtakYBS_J5WNCCaeQoFSdroJ84V4eHmI3m4M",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

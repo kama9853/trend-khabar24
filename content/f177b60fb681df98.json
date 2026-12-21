@@ -113,6 +113,23 @@
   "date": "2026-12-20",
   "slug": "f177b60fb681df98",
   "created_at": "2026-12-20T00:22:23.471949+05:30",
-  "image_retry_after": 1797883462,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f177b60fb681df98-dbda092f7d87.jpg",
+    "upload_pending": true,
+    "alt": "ليفربول يواجه توتنهام في الدوري الإنجليزي الممتاز",
+    "source": "صحيفة الرياضية",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1LXUHtggScvGdLaAOTyzPszae9IUPhFlSI7fNeh8TfOQlAR90u0eCX-WFsGE",
+    "title": "Google Trends photo",
+    "author": "صحيفة الرياضية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

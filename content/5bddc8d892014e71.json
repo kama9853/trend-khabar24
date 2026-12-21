@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "5bddc8d892014e71",
   "created_at": "2026-12-19T08:09:50.644618+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5bddc8d892014e71-bcb00bd4eee1.jpg",
+    "upload_pending": true,
+    "alt": "UIDAI ने 3 करोड़ से अधिक आधार कार्ड किए निष्क्रिय, जानें प्रक्रिया",
+    "source": "NDTV Profit",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3Fe1AhdZz36Lq7WvUTCYvZ9m1FR85RfRo-ke3wDRYEhzMC5S-BXBQR1vUsY4",
+    "title": "Google Trends photo",
+    "author": "NDTV Profit",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

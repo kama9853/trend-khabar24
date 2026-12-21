@@ -93,6 +93,23 @@
   "date": "2026-12-14",
   "slug": "7b5dfbbe2cd2ba61",
   "created_at": "2026-12-14T17:28:08.729429+05:30",
-  "image_retry_after": 1797883543,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7b5dfbbe2cd2ba61-ad7654fbebad.jpg",
+    "upload_pending": true,
+    "alt": "太川陽介出演の「バス旅」に新たな動き、番組出演者や過去の共演者への言及が話題に",
+    "source": "テレビ東京",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe9mPBW3q8YUCO7FZErOFSdkvauaj1VSoC8UvATA0-0pdAPEv115xKQ_iYuwY",
+    "title": "Google Trends photo",
+    "author": "テレビ東京",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

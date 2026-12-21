@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "1fdb8a5c201a5f45",
   "created_at": "2026-12-21T04:38:43.703186+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1fdb8a5c201a5f45-febdfe18d263.jpg",
+    "upload_pending": true,
+    "alt": "Ipswich Town Sacks Manager Gary O'Neil Following 4-0 Defeat to Brighton",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKJqI_QRsuvTBcMxcCAu66UzCgreMg9fwmAq90OER1FwVpZ1a2pAPCLfCYNnY",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

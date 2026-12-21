@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "5fb0b57ded77fadc",
   "created_at": "2026-12-18T21:19:16.584561+05:30",
-  "image_retry_after": 1797883479,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5fb0b57ded77fadc-6c6eabc43ef7.jpg",
+    "upload_pending": true,
+    "alt": "Cyclisme : Tadej Pogacar dévoile ses objectifs majeurs pour la saison 2027",
+    "source": "L'Équipe",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJL7DhR0ZSwYioJX2qylpjWpWGHDAVjVqCmSp0t-1mfUhBawlWSxcX9khfIcg",
+    "title": "Google Trends photo",
+    "author": "L'Équipe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

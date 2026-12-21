@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "e2b88be4fc287f90",
   "created_at": "2026-12-13T01:07:00.227219+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e2b88be4fc287f90-8728ea7ecbf7.jpg",
+    "upload_pending": true,
+    "alt": "Karim Adeyemi destaca en la goleada del Barcelona ante el Málaga",
+    "source": "SPORT",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLy3ksanz6h9niNfJBudUFog-ibg9JPM_L1RdSAjiPGvWNmAV4eEP_Gk6iheU",
+    "title": "Google Trends photo",
+    "author": "SPORT",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

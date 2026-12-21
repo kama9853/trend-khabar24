@@ -74,5 +74,23 @@
   "date": "2026-12-21",
   "slug": "09d9581602a3a590",
   "created_at": "2026-12-21T14:05:15.014927+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/09d9581602a3a590-b09b9805fced.jpg",
+    "upload_pending": true,
+    "alt": "Florence Pugh alcança recorde histórico de bilheteria com 'Dunesday'",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2UGy5tkxMM5L5QmD1q03r1U3zlrx1vRP6j0b9G3QBWsyX6OUK4vlkJU0WFDA",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

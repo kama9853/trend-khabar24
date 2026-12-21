@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "07bfc7fece9228ae",
   "created_at": "2026-12-21T04:28:58.924742+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/07bfc7fece9228ae-45dbb99170ed.jpg",
+    "upload_pending": true,
+    "alt": "डेपोर्टिवो ला कोरुना बनाम रियल मैड्रिड: ला लीगा स्टैंडिंग और हालिया मुकाबले",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZSjgg2cxYDXbG0GTDDzSMVjXCPvl5XtDTL0-2lazTgrzhK3SColRain0f56w",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

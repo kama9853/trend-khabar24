@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "d2fa00c06142b66a",
   "created_at": "2026-12-20T05:52:19.868956+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d2fa00c06142b66a-aa0d5229ea17.jpg",
+    "upload_pending": true,
+    "alt": "Jaxon Smith-Njigba Sets Seahawks Single-Season Receiving Touchdown Record",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx6MrPrbZLpP0nOGJLKryTFzUChnB2zaO7HjY7YY8sid-lfV0tUP1uJcLodDU",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

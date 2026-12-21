@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "edf2ae453f23b6e5",
   "created_at": "2026-12-13T01:19:23.310369+05:30",
-  "image_retry_after": 1797883564,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/edf2ae453f23b6e5-009266358e28.jpg",
+    "upload_pending": true,
+    "alt": "Rei Sakamoto और Martin Landaluce के बीच Next Gen ATP Finals सेमीफाइनल मुकाबला",
+    "source": "Sofascore",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQObb8XLd9BI2AefANk1KmhqnzmEyoQBgjYiiGY5SHpRBp_fDSNfzb1A_GthpM",
+    "title": "Google Trends photo",
+    "author": "Sofascore",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

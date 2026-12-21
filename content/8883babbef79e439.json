@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "8883babbef79e439",
   "created_at": "2026-12-18T08:19:46.292775+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8883babbef79e439-c76ddd49a765.jpg",
+    "upload_pending": true,
+    "alt": "Kaiden Guhle Joins Montreal Canadiens on Three-Game Road Trip",
+    "source": "Pro Hockey Rumors",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVmsHCtOxkvKcVgPz6KPw3E0ERsUUblNIDPLDk4EG9AW4AEW8tnMHK-StMOSA",
+    "title": "Google Trends photo",
+    "author": "Pro Hockey Rumors",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

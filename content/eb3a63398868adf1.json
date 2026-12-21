@@ -73,5 +73,23 @@
   "date": "2026-12-21",
   "slug": "eb3a63398868adf1",
   "created_at": "2026-12-21T13:48:05.151256+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/eb3a63398868adf1-ad95faefe458.jpg",
+    "upload_pending": true,
+    "alt": "Horoskop heute: Was die Sterne am 21. Dezember 2026 bereithalten",
+    "source": "MOPO",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS24GJLuVDwvRLD3BjGtI1SWvzz8opTBDMeK-dMHDbaHfYf93z0cCbGzQt6wjM",
+    "title": "Google Trends photo",
+    "author": "MOPO",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

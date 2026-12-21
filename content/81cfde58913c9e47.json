@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "81cfde58913c9e47",
   "created_at": "2026-12-17T08:42:37.601976+05:30",
-  "image_retry_after": 1797883514,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/81cfde58913c9e47-14837940729b.jpg",
+    "upload_pending": true,
+    "alt": "Chris Evans évoque son rôle dans Avengers: Doomsday",
+    "source": "NewsNation",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGboZ_KCbJ2dqh-H4ioi12hYMU0AaQpeMh-T42AJIk8mTqow9oceWNQM2Fvc0",
+    "title": "Chris Hemsworth, Chris Evans revel in fatherhood ahead of Doomsday release",
+    "author": "NewsNation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "7712b459c521f54f",
   "created_at": "2026-12-18T01:46:12.995025+05:30",
-  "image_retry_after": 1797883501,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7712b459c521f54f-83db067086aa.jpg",
+    "upload_pending": true,
+    "alt": "مواجهة النجم الأحمر وطرابزون سبور في دوري المؤتمر الأوروبي",
+    "source": "OneFootball",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV0b2OF53cYYIAoizgClGlHnaKgutMYSPkm_PNafHxi2IBOWpOTJLTElqcct0",
+    "title": "FK Crvena Zvezda vs Trabzonspor - Prediction, where to watch, kick-off time and line-ups 17-12-2026",
+    "author": "OneFootball",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

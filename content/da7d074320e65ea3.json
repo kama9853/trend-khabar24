@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "da7d074320e65ea3",
   "created_at": "2026-12-20T21:45:02.781042+05:30",
-  "image_retry_after": 1797883442,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/da7d074320e65ea3-529c2ff5f0fa.jpg",
+    "upload_pending": true,
+    "alt": "アーセナル対マンチェスター・ユナイテッド：プレミアリーグ注目の一戦",
+    "source": "Arsenal.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxFXC0r0elXFiZN1QKxNhFb-NWaj9eiues3_WQQ7d75vEE60ASkrXdO-YXfic",
+    "title": "Google Trends photo",
+    "author": "Arsenal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

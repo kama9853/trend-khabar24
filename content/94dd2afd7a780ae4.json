@@ -74,6 +74,23 @@
   "date": "2026-12-17",
   "slug": "94dd2afd7a780ae4",
   "created_at": "2026-12-17T08:21:25.119650+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/94dd2afd7a780ae4-b1608cd5b1c3.jpg",
+    "upload_pending": true,
+    "alt": "FC Bayern München Frauen sichern sich Viertelfinal-Einzug gegen Barcelona",
+    "source": "ZDF",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTjfVjh51LuaAWp52zYtavmIUDENI9DDSx7x9PQkKcitedV7ZDmpKV22-dftg",
+    "title": "Google Trends photo",
+    "author": "ZDF",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

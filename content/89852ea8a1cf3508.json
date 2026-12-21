@@ -84,6 +84,23 @@
   "date": "2026-12-18",
   "slug": "89852ea8a1cf3508",
   "created_at": "2026-12-18T01:55:56.578258+05:30",
-  "image_retry_after": 1797883497,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/89852ea8a1cf3508-c37b3c26afbb.jpg",
+    "upload_pending": true,
+    "alt": "Tim Allen: Aktuelle Projekte und anhaltende Popularität des Weihnachts-Klassikers",
+    "source": "TVLine",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfysyvYE2yo5-xalVXW-c7h38q6L9yXCO7CK2647klwS69i7H6CZn3Ch8D97w",
+    "title": "Google Trends photo",
+    "author": "TVLine",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

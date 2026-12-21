@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "6f3e1db715fb7243",
   "created_at": "2026-12-18T14:20:25.532575+05:30",
-  "image_retry_after": 1797883488,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6f3e1db715fb7243-bf4fb5d33648.jpg",
+    "upload_pending": true,
+    "alt": "Florence Pugh Reflects on MCU Role and Upcoming Avengers: Doomsday Projects",
+    "source": "Collider",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHzCOTeSKuY2Zm7lP20nFs1c3k52G1p3fjds9_lGClFQGZk06ymU3ZCrvuxzc",
+    "title": "Google Trends photo",
+    "author": "Collider",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

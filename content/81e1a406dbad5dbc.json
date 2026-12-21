@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "81e1a406dbad5dbc",
   "created_at": "2026-12-19T08:21:01.444433+05:30",
-  "image_retry_after": 1797883471,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/81e1a406dbad5dbc-83bd5c058c15.jpg",
+    "upload_pending": true,
+    "alt": "Bre Tiesi Discusses Honesty Rules in Relationship with Nick Cannon",
+    "source": "People.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWvvaDXA_5feqOL-lGVMdL-g0KSPiw4CFnXnhEZYUTv8eqQIo1xfm5aw6naA0",
+    "title": "Google Trends photo",
+    "author": "People.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

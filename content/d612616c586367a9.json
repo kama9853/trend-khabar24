@@ -88,6 +88,23 @@
   "date": "2026-12-17",
   "slug": "d612616c586367a9",
   "created_at": "2026-12-17T21:34:45.157752+05:30",
-  "image_retry_after": 1797883505,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d612616c586367a9-ce3672a2cc82.jpg",
+    "upload_pending": true,
+    "alt": "Enquête sur des gilets pare-balles défectueux vendus à l'Ukraine : saisies immobilières en France",
+    "source": "Ouest-France",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQijXbnW0Rxuvk_1wVMmmmVPba68q4Ham6uuAz5HYeZgkoEFAWSv-2JBa3e83g",
+    "title": "Google Trends photo",
+    "author": "Ouest-France",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

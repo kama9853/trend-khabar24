@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "2f379f3a3d6a31ce",
   "created_at": "2026-12-09T21:09:41.386246+05:30",
-  "image_retry_after": 1797883598,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2f379f3a3d6a31ce-9b0e427f13c1.jpg",
+    "upload_pending": true,
+    "alt": "Perth power outages reported amid record-breaking heatwave",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQztUjlcELcxFoCsF6NV7ZC9tsSlMb8mN6dTBKBrVqr0G6nyok0GVMUbz_Ctx8",
+    "title": "Google Trends photo",
+    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

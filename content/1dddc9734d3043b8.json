@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "1dddc9734d3043b8",
   "created_at": "2026-12-20T17:05:16.202779+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1dddc9734d3043b8-dbea87347c39.jpg",
+    "upload_pending": true,
+    "alt": "নতুন গান 'হট ইন ডিসেম্বর' নিয়ে কাইলি মিনোগ",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQp49DUy3Ajw3tWo8LMp9JbTYHY-5oiOsOwv9W3N8GfDLfegQT4_Sr598ViRc",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

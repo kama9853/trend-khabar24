@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "e9bd812aea9b8091",
   "created_at": "2026-12-20T21:32:10.056842+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e9bd812aea9b8091-d07b243dd7d6.jpg",
+    "upload_pending": true,
+    "alt": "Crystal Palace sign Brennan Johnson in club-record transfer deal",
+    "source": "Football Insider",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScs4EYXtGnu5kOvc9b_jXKwL4sPyKBvy7NBu4G2WfJpOCKGZkkPYqZfsDQQyw",
+    "title": "Google Trends photo",
+    "author": "Football Insider",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "fe906249c77974de",
   "created_at": "2026-12-18T08:20:20.614844+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fe906249c77974de-4f63ba50a296.jpg",
+    "upload_pending": true,
+    "alt": "ルッソ兄弟監督『アベンジャーズ：ドゥームズデイ』、賛否両論の中でも続編方針を維持",
+    "source": "Sortir à Paris",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60ByzeR_2GXUrPj9-uXA9rcaThqOM99kjU1klzib4FOI8vTJiCpe8ZWYw2C0",
+    "title": "『アベンジャーズ／エンドゲーム Extended』、12月22日にTF1で放送――ルッソ兄弟作の評価@endsection",
+    "author": "Sortir à Paris",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "07080e493dd7c9ae",
   "created_at": "2026-12-19T20:21:24.044541+05:30",
-  "image_retry_after": 1797883464,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/07080e493dd7c9ae-a1919f337bdc.jpg",
+    "upload_pending": true,
+    "alt": "ボーンマス対コベントリーの試合情報と注目ポイント",
+    "source": "DAZN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS--AIAYGPQZevKe6G_DX1wmI4FmOHm2_U6BfgR7jIALToTV9nR6RYYGzX61Q0",
+    "title": "Google Trends photo",
+    "author": "DAZN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

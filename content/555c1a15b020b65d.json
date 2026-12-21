@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "555c1a15b020b65d",
   "created_at": "2026-12-19T20:16:20.702371+05:30",
-  "image_retry_after": 1797883465,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/555c1a15b020b65d-a79a6b25ab40.jpg",
+    "upload_pending": true,
+    "alt": "Coupe de France : le derby du Loiret entre Saint-Pryvé Saint-Hilaire et l'US Orléans",
+    "source": "La République du Centre",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnyKcZFPVAvKkuQqx_lAADYQZf6IqKf8_mxLRp8oYBJxev51BTqP9_kbUuxzc",
+    "title": "Coupe de France : suivez le 32e de finale Saint-Pryvé/Saint-Hilaire - US Orléans en direct commenté",
+    "author": "La République du Centre",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

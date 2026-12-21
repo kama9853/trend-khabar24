@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "ec73b22216626bf5",
   "created_at": "2026-12-21T01:25:32.604210+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ec73b22216626bf5-9f86215c1295.jpg",
+    "upload_pending": true,
+    "alt": "पियरे-एमरिक ऑबामेयांग ने अपनी फिटनेस और लंबी उम्र का राज साझा किया",
+    "source": "Foot-Africa.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKVlYswBwKNn_Cjn5mvFmlmFavBwarldu5YC9IHiXpLWLQ_1THtbIQakem788",
+    "title": "Google Trends photo",
+    "author": "Foot-Africa.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

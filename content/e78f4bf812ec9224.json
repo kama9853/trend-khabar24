@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "e78f4bf812ec9224",
   "created_at": "2026-12-14T05:16:47.992804+05:30",
-  "image_retry_after": 1797883555,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e78f4bf812ec9224-47f425f3495b.jpg",
+    "upload_pending": true,
+    "alt": "Le FC Porto s'impose face à l'Estrela Amadora en Liga Portugal",
+    "source": "Tu Futbolero",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO449lQ1p0gEULF3dj4S_JzBSDK1hEDTQuE2pz9NEgOcRMHN5Te8H0n5Mxkas",
+    "title": "Google Trends photo",
+    "author": "Tu Futbolero",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

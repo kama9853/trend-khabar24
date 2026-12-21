@@ -63,6 +63,23 @@
   "date": "2026-12-08",
   "slug": "2d2a1086721f7610",
   "created_at": "2026-12-08T02:02:47.336862+05:30",
-  "image_retry_after": 1797883616,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2d2a1086721f7610-409085622ec5.jpg",
+    "upload_pending": true,
+    "alt": "NBA-Legende Larry Bird feiert seinen 70. Geburtstag",
+    "source": "NBA.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3LHr-2c0M0xIJrQ0k5JdI6WsU7boWdVoqnmQQbIhhQfkjR6KmOFox3PDcD14",
+    "title": "Google Trends photo",
+    "author": "NBA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

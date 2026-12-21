@@ -69,6 +69,23 @@
   "date": "2026-12-17",
   "slug": "166ce5deae6fea3a",
   "created_at": "2026-12-17T14:46:13.750133+05:30",
-  "image_retry_after": 1797883510,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/166ce5deae6fea3a-6bae7512ffb8.jpg",
+    "upload_pending": true,
+    "alt": "एक दिवसीय अंतर्राष्ट्रीय क्रिकेट में सर्वाधिक शतक लगाने वाले शीर्ष बल्लेबाज",
+    "source": "India TV Hindi",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7h5yraZjLkAaEVhecRzRiAB7rCRqxWJEjCJjXJbLZfV9LSi4z17OZRv2-_qU",
+    "title": "Google Trends photo",
+    "author": "India TV Hindi",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

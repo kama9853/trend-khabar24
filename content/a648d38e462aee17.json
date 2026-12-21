@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "a648d38e462aee17",
   "created_at": "2026-12-21T07:25:54.436591+05:30",
-  "image_retry_after": 1797883434,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a648d38e462aee17-80f22380e35e.jpg",
+    "upload_pending": true,
+    "alt": "Dallas Cowboys Eliminated From NFL Playoff Contention After Loss to Rams",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFytjsunTR5k-gLvWIXwI5unm6B09XUEzu-z6AUx2tGFu_FXdgiDaNrrCDlWo",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

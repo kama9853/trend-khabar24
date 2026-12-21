@@ -113,6 +113,23 @@
   "date": "2026-12-17",
   "slug": "61525913a50ecef0",
   "created_at": "2026-12-17T21:45:56.835678+05:30",
-  "image_retry_after": 1797883504,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/61525913a50ecef0-65b968afb898.jpg",
+    "upload_pending": true,
+    "alt": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9MzopV6p_z-bQld2rsgRlWxFlfJj2BgkKzbT7YFY-sx_vLKyFY4Zy0bDOf2M",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

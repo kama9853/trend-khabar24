@@ -68,6 +68,23 @@
   "date": "2026-12-15",
   "slug": "69e5a5c948b9f358",
   "created_at": "2026-12-15T14:49:05.913996+05:30",
-  "image_retry_after": 1797883536,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/69e5a5c948b9f358-0caf025452e5.jpg",
+    "upload_pending": true,
+    "alt": "অ্যাভেঞ্জার্স: ডুমসডে সিনেমার ওয়ার্ল্ড প্রিমিয়ার অনুষ্ঠিত",
+    "source": "Marvel.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR56WAEmwWXbI2qsg-k87S6ALRCYtpLyVfS-PEAXkIJIwSFuWcmaspxAtD5r4E",
+    "title": "Google Trends photo",
+    "author": "Marvel.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

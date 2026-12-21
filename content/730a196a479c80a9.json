@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "730a196a479c80a9",
   "created_at": "2026-12-19T05:13:42.081356+05:30",
-  "image_retry_after": 1797883478,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/730a196a479c80a9-f2ee72c576f1.jpg",
+    "upload_pending": true,
+    "alt": "उत्तर प्रदेश में 'CM कमल योजना' के लिए आवेदनों की बाढ़, वेबसाइट हैक करने की कोशिश का दावा",
+    "source": "Autocar India",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH0u9k1uB42cChexEgJJy5N60s8PDTp2HG-_VX-P-bv66eYJjroapjSGsNZC8",
+    "title": "Google Trends photo",
+    "author": "Autocar India",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

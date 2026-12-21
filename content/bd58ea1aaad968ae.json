@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "bd58ea1aaad968ae",
   "created_at": "2026-12-20T00:32:45.552496+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bd58ea1aaad968ae-8c4b5c763674.jpg",
+    "upload_pending": true,
+    "alt": "এসি মিলানে যোগ দেওয়ার গুঞ্জন: রিয়াল মাদ্রিদ ছাড়তে চান এন্দ্রিক",
+    "source": "FootballPredictions.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsWpsZkWg9qL2-BGLvUlK75okRgmfJhT4P84GWRd1szk8B7XTa3bjSGKrvkUk",
+    "title": "Google Trends photo",
+    "author": "FootballPredictions.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

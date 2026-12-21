@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "8de976a2565546b2",
   "created_at": "2026-12-18T05:14:36.888632+05:30",
-  "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8de976a2565546b2-a6429e0d032b.jpg",
+    "upload_pending": true,
+    "alt": "La ministra Diana Morant, hospitalizada en Valencia por un problema digestivo",
+    "source": "Levante-EMV",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjng8ZD-0RUVYb_dXzD__Qm1SckfOz7G1JIFun7pFHdu0P5U2yoE_jXpadUqs",
+    "title": "Google Trends photo",
+    "author": "Levante-EMV",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-10",
   "slug": "252865e638b1d5c7",
   "created_at": "2026-12-10T11:29:37.716790+05:30",
-  "image_retry_after": 1797883592,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/252865e638b1d5c7-1e4a1209592f.jpg",
+    "upload_pending": true,
+    "alt": "Météo à Eskişehir : chute des températures et prévisions pour le 10 décembre",
+    "source": "Haber 26",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPQSlJMvjD6LCcHYEjLWs1O1aA4tSdN4RatHWiVzE3I081vpyjPzhysi2urk",
+    "title": "Google Trends photo",
+    "author": "Haber 26",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

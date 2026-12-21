@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "c45498ca9553fbfe",
   "created_at": "2026-12-20T03:18:44.370790+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c45498ca9553fbfe-51fa3e98b4f3.jpg",
+    "upload_pending": true,
+    "alt": "महिला चैंपियंस लीग: बायर्न म्यूनिख ने बार्सिलोना को 4-2 से हराया",
+    "source": "FC Barcelona",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs5iiLt2ncKSMVVPto0TGDGKzpOg4G9Un4KuCzlpMCXfhfidyGweVhaj5tjvw",
+    "title": "Google Trends photo",
+    "author": "FC Barcelona",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

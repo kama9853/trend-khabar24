@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "6cd31ad1917ad639",
   "created_at": "2026-12-17T04:22:49.811768+05:30",
-  "image_retry_after": 1797883523,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6cd31ad1917ad639-dc6e8c8b419d.jpg",
+    "upload_pending": true,
+    "alt": "Janiah Barker se une al Valencia Basket para reforzar la plantilla femenina",
+    "source": "Valencia Basket",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBUGhhaZMkdMJNStFtVzk_rSn8i3vGeCl9rV4EvWcufOwpsfgR0oKInDs7Hs4",
+    "title": "Google Trends photo",
+    "author": "Valencia Basket",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

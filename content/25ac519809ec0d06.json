@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "25ac519809ec0d06",
   "created_at": "2026-12-18T05:18:32.617345+05:30",
-  "image_retry_after": 1797883494,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/25ac519809ec0d06-37c5f46b19db.jpg",
+    "upload_pending": true,
+    "alt": "सोने-चांदी की कीमतों में उछाल: जानें आज के ताजा भाव",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8BfQ9inGVBkCwoudFfsivxZY6qQwOCcfyUOIxRC-EkfI3GL1qFDk9EwUhuIA",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

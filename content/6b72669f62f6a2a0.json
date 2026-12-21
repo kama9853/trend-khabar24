@@ -109,6 +109,23 @@
   "date": "2026-12-18",
   "slug": "6b72669f62f6a2a0",
   "created_at": "2026-12-18T08:14:24.608622+05:30",
-  "image_retry_after": 1797883492,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6b72669f62f6a2a0-8cee31df3e70.jpg",
+    "upload_pending": true,
+    "alt": "Steam Winter Sale 2026: Top Game Deals and Event Details",
+    "source": "Notebookcheck",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzNMlfgNUwKKG7DuQqKTF-Ku7k1XwpNE6FdCsGJ5E0m-NbL6_Sj5GSqVAbng4",
+    "title": "Google Trends photo",
+    "author": "Notebookcheck",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

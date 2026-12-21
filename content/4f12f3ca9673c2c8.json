@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "4f12f3ca9673c2c8",
   "created_at": "2026-12-20T17:02:50.320614+05:30",
-  "image_retry_after": 1797883445,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4f12f3ca9673c2c8-006af01decf8.jpg",
+    "upload_pending": true,
+    "alt": "Caixa antecipa sorteios das loterias previstos para domingo",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGBYiZEyanpEPQA92RVo2h1JRp_tc5hXbgBWZxF8DzkLw1Mi2TMGaXOSfz7Vs",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

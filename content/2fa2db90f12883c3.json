@@ -93,6 +93,23 @@
   "date": "2026-12-18",
   "slug": "2fa2db90f12883c3",
   "created_at": "2026-12-18T08:20:46.628935+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2fa2db90f12883c3-508677d50b6c.jpg",
+    "upload_pending": true,
+    "alt": "Oronde Gadsden II Enters Week 15 Following Recent Touchdown Performance",
+    "source": "San Diego Sports 760",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzdS8WkxVbNPFV6e6cvw490Vf9X0eMK9vatDfQ3njPz7fgZ3GzTChTwkQ_uN4",
+    "title": "Oronde Gadsden II Week 15 Preview vs. the 49ers",
+    "author": "San Diego Sports 760",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

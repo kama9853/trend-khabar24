@@ -78,6 +78,23 @@
   "date": "2026-12-18",
   "slug": "0c70a19499ad6e7d",
   "created_at": "2026-12-18T08:19:37.858559+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0c70a19499ad6e7d-7871ae32d4c6.jpg",
+    "upload_pending": true,
+    "alt": "Anthropic Launches Claude Conjectures to Advance Biological Research",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUDMP4ZVbA8NA_p88j1bwTYyAaM8Bvzd5M0Uvib91hoW0Wa0aiVxRbbf--lWM",
+    "title": "Google Trends photo",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,5 +74,23 @@
   "date": "2026-12-21",
   "slug": "5e978826e82b8c28",
   "created_at": "2026-12-21T07:32:18.366284+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/5e978826e82b8c28-4c1e52a78be4.jpg",
+    "upload_pending": true,
+    "alt": "「小遣い」をめぐる家庭のリアル：役職定年による減額から夫婦の価値観の相違まで",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCnlWp8amSG1KNu1K-j9qE76RZRzQu_mTABlUj3el5f-jPBEo9NAMdo5TGqYo",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

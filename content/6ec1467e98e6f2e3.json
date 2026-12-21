@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "6ec1467e98e6f2e3",
   "created_at": "2026-12-20T05:50:40.823989+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6ec1467e98e6f2e3-e4066b65b624.jpg",
+    "upload_pending": true,
+    "alt": "Delta Goodrem Reflects on Strictly Come Dancing 2026 Final Performance",
+    "source": "Nine.com.au",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStgq7CmI_lj0rp203U5iP50mbniYJrWaz2t4QlNiDI21P07TcZ7E15RFWkKiU",
+    "title": "Google Trends photo",
+    "author": "Nine.com.au",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

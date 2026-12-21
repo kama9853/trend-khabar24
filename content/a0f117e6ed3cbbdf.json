@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "a0f117e6ed3cbbdf",
   "created_at": "2026-12-17T14:46:04.895285+05:30",
-  "image_retry_after": 1797883510,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a0f117e6ed3cbbdf-6d01cd96e4a9.jpg",
+    "upload_pending": true,
+    "alt": "আইপিএল নিলাম ২০২৭: ৯ কোটি রুপিতে কেকেআরে যোগ দিলেন ড্যান লরেন্স",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwAduYaOAktf3oycJ6NnVcc1og14w3X0S0TGwGxC-2VoqZvWBIPVrajTHmEVg",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

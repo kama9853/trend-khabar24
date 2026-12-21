@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "6321730682d172e0",
   "created_at": "2026-12-21T04:37:17.966120+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6321730682d172e0-03a1e3920398.jpg",
+    "upload_pending": true,
+    "alt": "Franziska van Almsick reflektiert über ihre Jugend als Schwimmstar",
+    "source": "Joyn",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIMG5eB6GsGrOQmzr9P-DgI4A9KVtCmxOS3v-5McxtNtaY3Lh_ArB6B-AD4Do",
+    "title": "Google Trends photo",
+    "author": "Joyn",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

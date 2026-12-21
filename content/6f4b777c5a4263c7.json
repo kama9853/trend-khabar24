@@ -98,6 +98,23 @@
   "date": "2026-12-20",
   "slug": "6f4b777c5a4263c7",
   "created_at": "2026-12-20T11:06:19.644124+05:30",
-  "image_retry_after": 1797883449,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6f4b777c5a4263c7-e99291ac2d12.jpg",
+    "upload_pending": true,
+    "alt": "AEW Worlds End 2026: Results and Continental Classic Highlights",
+    "source": "AEW",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5jcJuKJXUz4LilhZPHIN58aEkr61l7GU1UfJK5Kn2o07iYrwH_AZG0bIRlXY",
+    "title": "Google Trends photo",
+    "author": "AEW",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

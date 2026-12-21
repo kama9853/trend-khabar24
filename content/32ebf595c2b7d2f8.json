@@ -67,6 +67,23 @@
   "date": "2026-12-20",
   "slug": "32ebf595c2b7d2f8",
   "created_at": "2026-12-20T00:19:42.132245+05:30",
-  "image_retry_after": 1797883463,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/32ebf595c2b7d2f8-38198c0a0074.jpg",
+    "upload_pending": true,
+    "alt": "Olly Murs booed by crowd at World Darts Championship",
+    "source": "Daily Express",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcJcMvun4mY6xjmAb5ORl5ykkufkdJPKYWUMh0f8jm37BpJXn2R0d23B-ohXY",
+    "title": "Olly Murs booed by World Darts Championship crowd as fans make feelings clear",
+    "author": "Daily Express",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

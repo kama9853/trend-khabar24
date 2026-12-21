@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "e5bd1649add000cd",
   "created_at": "2026-12-17T21:18:51.105136+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e5bd1649add000cd-f400589a9abd.jpg",
+    "upload_pending": true,
+    "alt": "第2164回ロト6当選番号速報：12月17日抽選結果",
+    "source": "福井新聞社",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWkrkpDOTS6-vLJrdyM8CtphnM9WijL1HULI_XOE7tq1Bdl4e1kA3sKEELJNI",
+    "title": "Google Trends photo",
+    "author": "福井新聞社",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

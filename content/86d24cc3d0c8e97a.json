@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "86d24cc3d0c8e97a",
   "created_at": "2026-12-08T01:53:10.768264+05:30",
-  "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/86d24cc3d0c8e97a-1c504d3c84dd.jpg",
+    "upload_pending": true,
+    "alt": "Euro féminin de handball : la France affronte les îles Féroé",
+    "source": "franceinfo",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvNL2cXOg-YKiP_ubyNSsPZfCNAB2CQkgd-c6Q-uAzq0mhvlVmM5olGENY6io",
+    "title": "Google Trends photo",
+    "author": "franceinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

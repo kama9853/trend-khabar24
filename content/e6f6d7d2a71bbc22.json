@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "e6f6d7d2a71bbc22",
   "created_at": "2026-12-21T01:23:48.848441+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e6f6d7d2a71bbc22-65a48609b023.jpg",
+    "upload_pending": true,
+    "alt": "अटलांटा बनाम नेपोली: सीरी ए मुकाबले पर एक नजर",
+    "source": "Virgilio",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBttTXxPmFHAy1-ft6NQZ7FMoBbb7YCYtqFz1bw4wB1YessSWwBFax5vrXPVA",
+    "title": "Google Trends photo",
+    "author": "Virgilio",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

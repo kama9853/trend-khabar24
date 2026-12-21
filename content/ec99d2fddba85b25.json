@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "ec99d2fddba85b25",
   "created_at": "2026-12-08T01:52:03.475979+05:30",
-  "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ec99d2fddba85b25-aa83d96eabc5.jpg",
+    "upload_pending": true,
+    "alt": "iPhone 20 Pro এর সম্ভাব্য ফিচার ও ডিজাইন নিয়ে জল্পনা",
+    "source": "iPhone Mania",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSun53jHlTwqxufNO6RM0uzXTh56tdtFbQDxL356F7JLC0GevcL--NKsv3HVm0",
+    "title": "Google Trends photo",
+    "author": "iPhone Mania",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

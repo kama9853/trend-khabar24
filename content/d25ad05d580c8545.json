@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "d25ad05d580c8545",
   "created_at": "2026-12-18T05:22:59.763376+05:30",
-  "image_retry_after": 1797883492,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d25ad05d580c8545-cb4e31802642.jpg",
+    "upload_pending": true,
+    "alt": "UEFAカンファレンスリーグ2026-27：リーグフェーズが終了し決勝トーナメント進出クラブが決定",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvZtALCL1QQK9Z8SNH-pyWwPncE-oCLTt0XUGciYxUtareDmjuBHFEDX9gwTA",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

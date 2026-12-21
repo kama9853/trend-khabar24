@@ -88,6 +88,23 @@
   "date": "2026-12-17",
   "slug": "520e037ef5440b90",
   "created_at": "2026-12-17T21:32:36.932181+05:30",
-  "image_retry_after": 1797883506,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/520e037ef5440b90-921fb28b2f25.jpg",
+    "upload_pending": true,
+    "alt": "Morre a jornalista portuguesa Judite Sousa aos 66 anos",
+    "source": "Público",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-GX4itzocpsV-_DHusZTAKRlNx_cFakjp_L2Vkry6KvB0ng8Prrs7h_n-HlA",
+    "title": "Google Trends photo",
+    "author": "Público",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

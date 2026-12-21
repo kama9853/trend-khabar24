@@ -78,6 +78,23 @@
   "date": "2026-12-08",
   "slug": "04ecb2b3d357429a",
   "created_at": "2026-12-08T02:00:45.818813+05:30",
-  "image_retry_after": 1797883616,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/04ecb2b3d357429a-2e807a7ba6da.jpg",
+    "upload_pending": true,
+    "alt": "China utiliza canhão de água contra navio filipino no Mar do Sul da China",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRciyPuPV8uEKIXNJsQSM_QYQYLpz28CS2ZYcUg3ELZuG2TLGmeyZPDP3vps0c",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

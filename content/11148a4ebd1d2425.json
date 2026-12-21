@@ -74,6 +74,23 @@
   "date": "2026-12-19",
   "slug": "11148a4ebd1d2425",
   "created_at": "2026-12-19T20:10:39.373276+05:30",
-  "image_retry_after": 1797883466,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/11148a4ebd1d2425-1c4cea9acb00.jpg",
+    "upload_pending": true,
+    "alt": "Birmingham City vs West Ham United: Championship Match Day Coverage",
+    "source": "Hammers News",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT99jlN2-8aEjYBR7bYRrorh3itPQueg0lFqXkQ_NVAZCM3RVsr4e7KHoBMBw0",
+    "title": "Google Trends photo",
+    "author": "Hammers News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-14",
   "slug": "1c81f114ebddc9ce",
   "created_at": "2026-12-14T05:17:15.788783+05:30",
-  "image_retry_after": 1797883555,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1c81f114ebddc9ce-4c5c8ea57cf2.jpg",
+    "upload_pending": true,
+    "alt": "ريال مدريد يكتسح أوساسونا بخماسية في الدوري الإسباني",
+    "source": "annahar.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT96__q0dh5In6upr04vDkL-7mT0mJtGaxQuNe4e1dbuvVoyd0YURVV-MdDxDU",
+    "title": "Google Trends photo",
+    "author": "annahar.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

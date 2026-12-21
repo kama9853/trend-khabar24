@@ -64,6 +64,23 @@
   "date": "2026-12-15",
   "slug": "305e5f212ee5cb67",
   "created_at": "2026-12-15T14:45:06.988932+05:30",
-  "image_retry_after": 1797883537,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/305e5f212ee5cb67-45e437f24e54.jpg",
+    "upload_pending": true,
+    "alt": "Tim Seifert Returns to Sydney Sixers Squad for BBL16 Opener",
+    "source": "cricket.com.au",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS4aPR0E05xU5qgHuTMckFcZz3K61B6evKs8VhdvIPT-ofkM4276qYzoX7m3k",
+    "title": "Google Trends photo",
+    "author": "cricket.com.au",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

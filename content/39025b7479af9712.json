@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "39025b7479af9712",
   "created_at": "2026-12-20T21:51:43.006580+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/39025b7479af9712-f9bea60da317.jpg",
+    "upload_pending": true,
+    "alt": "Paris FC Women's Team Secures Victory Against Lens",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ZcZDEpX8VtR8xUoaxbyg-oUdAs-IYwLevd2VYk_Yvb6X81J2W5r8NMbCKEY",
+    "title": "Wouter Goes: 'This is not normal'",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

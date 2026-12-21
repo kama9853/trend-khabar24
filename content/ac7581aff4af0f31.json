@@ -79,6 +79,23 @@
   "date": "2026-12-09",
   "slug": "ac7581aff4af0f31",
   "created_at": "2026-12-09T08:13:54.704025+05:30",
-  "image_retry_after": 1797883607,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ac7581aff4af0f31-91c2f082b320.jpg",
+    "upload_pending": true,
+    "alt": "सनी देओल के लिए दोहरी खबर: पिता धर्मेंद्र का जन्मदिन और फिल्म 'सूर्या' पर कानूनी रोक",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLeaM4idt8MWSVvEAex3Hdi-PGgtessb6jT7GdjejvzTnTora3z_1icq_qCKw",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

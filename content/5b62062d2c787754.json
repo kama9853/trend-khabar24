@@ -69,6 +69,23 @@
   "date": "2026-12-16",
   "slug": "5b62062d2c787754",
   "created_at": "2026-12-16T09:53:54.923957+05:30",
-  "image_retry_after": 1797883531,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5b62062d2c787754-30fd4ef25f38.jpg",
+    "upload_pending": true,
+    "alt": "Donovan Mitchell permanece no Cleveland Cavaliers em meio a rumores de troca",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRy3uNlKRuI86OpOtA1cELTB06FzM3aYpf6aWS4ReK7dePu2A6JmGvTZ6T0lno",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

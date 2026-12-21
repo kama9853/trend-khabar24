@@ -84,6 +84,23 @@
   "date": "2026-12-17",
   "slug": "c2e635ca9c80a3da",
   "created_at": "2026-12-17T14:48:45.902615+05:30",
-  "image_retry_after": 1797883510,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c2e635ca9c80a3da-d641385ae58d.jpg",
+    "upload_pending": true,
+    "alt": "Asa Tribe Makes England Test Cricket Debut Against South Africa",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzD2yzxwoZsM8KzYjJWwYlPiaLIpSFOyuwGbdv0qS5WpOrqPjraG8fIdq-seo",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

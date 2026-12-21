@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "a68c5033eb91784f",
   "created_at": "2026-12-21T04:41:36.080512+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a68c5033eb91784f-bd2b9f41e18a.jpg",
+    "upload_pending": true,
+    "alt": "Louis Kleemeyer als Special Olympics Sportler des Jahres 2026 ausgezeichnet",
+    "source": "BILD",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm-iGqgKXgg_HK_8U59wZGeR39AB8S1oDDi6GvewFQmf7DJFyHjIdBotGMB_8",
+    "title": "Google Trends photo",
+    "author": "BILD",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

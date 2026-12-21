@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "d0f624677143bb3e",
   "created_at": "2026-12-19T14:14:08.525901+05:30",
-  "image_retry_after": 1797883468,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d0f624677143bb3e-bfce01039809.jpg",
+    "upload_pending": true,
+    "alt": "Bayer-Aktie im Fokus: Analysten optimistisch für das kommende Jahr",
+    "source": "Finanzen.net",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZ5UUksuC5lSitW6Ol4PHIKiwpa-zPmf_spqh22saZMVH7S385XrlA-YKk8g",
+    "title": "Google Trends photo",
+    "author": "Finanzen.net",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -89,6 +89,23 @@
   "date": "2026-12-17",
   "slug": "ea7abe91f613a6da",
   "created_at": "2026-12-17T04:16:48.752240+05:30",
-  "image_retry_after": 1797883525,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ea7abe91f613a6da-9d1bb0f694a6.jpg",
+    "upload_pending": true,
+    "alt": "Linha 7-Rubi tem circulação afetada por alagamentos e deslizamentos em SP",
+    "source": "Metrô CPTM",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2hwVWF2cjHjRvWlLI1ZX4Li3EMfFMNANSwdU_LvmfCsptacXf0lY_OPOIwEo",
+    "title": "Google Trends photo",
+    "author": "Metrô CPTM",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

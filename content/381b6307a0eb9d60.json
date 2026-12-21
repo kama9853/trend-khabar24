@@ -68,6 +68,23 @@
   "date": "2026-12-16",
   "slug": "381b6307a0eb9d60",
   "created_at": "2026-12-16T09:42:10.719104+05:30",
-  "image_retry_after": 1797883534,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/381b6307a0eb9d60-175225175c32.jpg",
+    "upload_pending": true,
+    "alt": "পিলখানায় 'সীমান্ত গৌরব' স্মৃতিস্তম্ভে স্বরাষ্ট্রমন্ত্রীর শ্রদ্ধা নিবেদন",
+    "source": "thenews24.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwT22pC9ZeN1WoQQS8ZzmUYYzQ7znx28DXy80CejryRNtO3bBbht6-ALFl014",
+    "title": "মুক্তিযুদ্ধের আড়ালে থাকা ইতিহাসের উন্মোচন, পিলখানায় পতাকা উত্তোলনকারী ১০ বীর ইপিআর সদস্যকে স্বীকৃতি",
+    "author": "thenews24.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

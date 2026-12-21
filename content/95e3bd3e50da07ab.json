@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "95e3bd3e50da07ab",
   "created_at": "2026-12-20T00:24:41.989275+05:30",
-  "image_retry_after": 1797883461,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/95e3bd3e50da07ab-4b1f3afd6291.jpg",
+    "upload_pending": true,
+    "alt": "क्रिश्चियन पुलिसिक ने एसी मिलान के लिए अपना 50वां गोल दागा",
+    "source": "OneFootball",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHCNI-y_Dw8NHIr1xieoaexZn3gEibUwKwj3ClpgpwJnDGuM3HO6C3dAJiv78",
+    "title": "Google Trends photo",
+    "author": "OneFootball",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

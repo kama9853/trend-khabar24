@@ -74,5 +74,23 @@
   "date": "2026-12-21",
   "slug": "ab4431420e65327f",
   "created_at": "2026-12-21T14:08:21.617971+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/ab4431420e65327f-8582736d5951.jpg",
+    "upload_pending": true,
+    "alt": "Repsol ante la inestabilidad en Ormuz y sus perspectivas financieras para 2027",
+    "source": "elDiario.es",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqxtOiz41lAXz_S6p1Qoh9YJdnP4jT6CfUbWBrUpcb_PN7evNYuoyqVmc-rb8",
+    "title": "Google Trends photo",
+    "author": "elDiario.es",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

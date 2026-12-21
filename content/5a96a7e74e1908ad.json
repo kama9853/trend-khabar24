@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "5a96a7e74e1908ad",
   "created_at": "2026-12-18T05:16:04.073445+05:30",
-  "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5a96a7e74e1908ad-63c41b853667.jpg",
+    "upload_pending": true,
+    "alt": "NBA : Kawhi Leonard éloigné des parquets après une nouvelle opération du genou",
+    "source": "France 24",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSby33uAtfFGf4QNSERcR4jUrZ8eBpo6FJRkTFPwOCmnbr4LQuYaerNg3Giq6Q",
+    "title": "Google Trends photo",
+    "author": "France 24",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

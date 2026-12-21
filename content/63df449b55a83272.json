@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "63df449b55a83272",
   "created_at": "2026-12-18T05:17:40.418436+05:30",
-  "image_retry_after": 1797883494,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/63df449b55a83272-1dad38389a08.jpg",
+    "upload_pending": true,
+    "alt": "Sylvester Stallone: Zusammenarbeit mit Samuel L. Jackson bei Frisco King",
+    "source": "Fox News",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEf7v45KcEw7PSsHKQqHWiF2vCilmPCeUrNFb62zpYiRcERglg5g38J4SS7fI",
+    "title": "Google Trends photo",
+    "author": "Fox News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

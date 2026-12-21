@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "d950bb18c1b2c7c2",
   "created_at": "2026-12-20T00:35:04.536921+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d950bb18c1b2c7c2-a77b888a9ec0.jpg",
+    "upload_pending": true,
+    "alt": "Grouse Grind Closed Due to Hazardous Winter Conditions",
+    "source": "Daily Hive",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi8UhDwOong0YtpyppyOW9D9cU-W7iEUbFlpQmU50TD--OHj28z-qIhrDGOII",
+    "title": "Google Trends photo",
+    "author": "Daily Hive",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

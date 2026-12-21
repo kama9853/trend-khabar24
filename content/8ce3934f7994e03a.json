@@ -68,6 +68,23 @@
   "date": "2026-12-16",
   "slug": "8ce3934f7994e03a",
   "created_at": "2026-12-16T20:55:08.962852+05:30",
-  "image_retry_after": 1797883528,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8ce3934f7994e03a-f059d22e4b1e.jpg",
+    "upload_pending": true,
+    "alt": "আইসিসি ওয়ানডে র‍্যাঙ্কিংয়ে উন্নতি করলেন পবন রত্নায়েকে",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3cdkvSNSb7xyjG9z6-LCwWJGaanwUOc6SPI8MJKji6yLXUJhMw_WFdwerypk",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

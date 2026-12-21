@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "84e852147fc41139",
   "created_at": "2026-12-17T08:40:43.828029+05:30",
-  "image_retry_after": 1797883514,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/84e852147fc41139-d958ebb4b8b2.jpg",
+    "upload_pending": true,
+    "alt": "Le Seigneur des Anneaux : La Traque de Gollum dévoile ses premières images",
+    "source": "Le Figaro",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQO0Qu90cnRcFbx3QXC3E0ICFXD3nBUTKVBugpceoOisXgbMbGoQb9jYC7zBc",
+    "title": "Google Trends photo",
+    "author": "Le Figaro",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-14",
   "slug": "446f28515feb966e",
   "created_at": "2026-12-14T05:31:29.411887+05:30",
-  "image_retry_after": 1797883548,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/446f28515feb966e-fb1a18e9520a.jpg",
+    "upload_pending": true,
+    "alt": "Penn State Advances to NCAA Volleyball Final Four After Defeating Nebraska",
+    "source": "Milwaukee Journal Sentinel",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCOqwMDy5G6aafyI5EQC0DJIp403oN-ZgrerfY6_zhKcTllCQkmEPCbnWAQlg",
+    "title": "Google Trends photo",
+    "author": "Milwaukee Journal Sentinel",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

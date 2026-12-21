@@ -73,6 +73,23 @@
   "date": "2026-12-15",
   "slug": "e9b9d9757185c2c8",
   "created_at": "2026-12-15T14:48:06.240833+05:30",
-  "image_retry_after": 1797883536,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e9b9d9757185c2c8-fdbc6e233617.jpg",
+    "upload_pending": true,
+    "alt": "La Generalitat Valenciana lanza ayudas al alquiler con un presupuesto récord de 67 millones",
+    "source": "Comunica GVA",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvE-XGXxqTYSzSDeBWeLd8UxyhQ2wtrollMa2yrF2L6-Qk-QwDvaLH3S9js_I",
+    "title": "Google Trends photo",
+    "author": "Comunica GVA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

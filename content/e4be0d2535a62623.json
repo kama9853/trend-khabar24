@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "e4be0d2535a62623",
   "created_at": "2026-12-14T17:34:20.910966+05:30",
-  "image_retry_after": 1797883541,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e4be0d2535a62623-c01fd53bc778.jpg",
+    "upload_pending": true,
+    "alt": "Flamengo define nova estrutura de futebol para 2027 e confirma elenco principal no Carioca",
+    "source": "ESPN Brasil",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQqfu-8bOBe7gf5hPbgOPAuBl2mMjQUz3tzsmXdGaon_KFOH8PJy8DNuyvbN8",
+    "title": "Cortando custos, Flamengo não vai buscar substituto para Boto e define dupla que vai dividir função do português",
+    "author": "ESPN Brasil",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

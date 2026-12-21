@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "87f45175b1c9a44c",
   "created_at": "2026-12-17T21:17:27.686467+05:30",
-  "image_retry_after": 1797883508,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/87f45175b1c9a44c-dfb07d88a322.jpg",
+    "upload_pending": true,
+    "alt": "Meteorological Models Signal Potential Polar Vortex Disruption for January 2027",
+    "source": "Severe Weather Europe",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpGqY-GI0X4piDFP5L2kDSsSpum2J-ASZ7x2nkclfZNYKV0PvtdLMMrRzdKlM",
+    "title": "Google Trends photo",
+    "author": "Severe Weather Europe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

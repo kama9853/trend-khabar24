@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "27f21e487986a9bc",
   "created_at": "2026-12-20T17:01:15.329547+05:30",
-  "image_retry_after": 1797883445,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/27f21e487986a9bc-ca6a551ebf53.jpg",
+    "upload_pending": true,
+    "alt": "Vingadores: Doutor Destino e a conexão com Tony Stark no MCU",
+    "source": "AdoroCinema",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRySvVSvGK5pm0spKRpkRBAvxaHNA9RnUsroeEAd84Imtf2BmgYRIcnyF4rYDw",
+    "title": "Google Trends photo",
+    "author": "AdoroCinema",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -83,6 +83,23 @@
   "date": "2026-12-09",
   "slug": "e7a38381bc00327f",
   "created_at": "2026-12-09T21:12:31.212519+05:30",
-  "image_retry_after": 1797883597,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e7a38381bc00327f-f7cf1a41c2c1.jpg",
+    "upload_pending": true,
+    "alt": "Moto G Power 2027: नए डिजाइन और 50MP कैमरे के साथ स्मार्टफोन की जानकारी सामने आई",
+    "source": "Notebookcheck",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJJXxyHWLmd54OtjxU_XWmykCIunTaIXauMxsGsIKsb9WI9N99SOYcZasX9Oc",
+    "title": "Motorola Moto G Power (2027): Leak reveals fresh design with fabric back",
+    "author": "Notebookcheck",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -94,5 +94,23 @@
   "date": "2026-12-21",
   "slug": "bf178082c7463c71",
   "created_at": "2026-12-21T14:01:36.896463+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/bf178082c7463c71-cd9339363140.jpg",
+    "upload_pending": true,
+    "alt": "Union-Kapitän Christopher Trimmel nach 1:5-Pleite: Appell an die Mannschaft",
+    "source": "SPORT1",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL1zd7IcyhIkkfHaMEQYwzo-os66b3bW-isAIgrqabV-_wlaWfsBmUTCorUQ0",
+    "title": "Trimmel schlägt Alarm: Klassenerhalt \"wird uns nicht geschenkt\"",
+    "author": "SPORT1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

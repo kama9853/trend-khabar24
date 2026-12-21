@@ -79,6 +79,23 @@
   "date": "2026-12-17",
   "slug": "f4c0195b70fe43dc",
   "created_at": "2026-12-17T04:27:06.518870+05:30",
-  "image_retry_after": 1797883521,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f4c0195b70fe43dc-d46ad3c7748c.jpg",
+    "upload_pending": true,
+    "alt": "La Fiorentina elimina al Nápoles en la Copa Italia tras una tanda de penaltis",
+    "source": "Diario AS",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRotK_OwJvRaDyxAO-q3yzBYt0fk7nxxjfWxgzzI64gHcFaqKO5_VSkHennN6M",
+    "title": "Google Trends photo",
+    "author": "Diario AS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

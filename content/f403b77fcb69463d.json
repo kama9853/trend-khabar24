@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "f403b77fcb69463d",
   "created_at": "2026-12-19T14:14:26.423990+05:30",
-  "image_retry_after": 1797883468,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f403b77fcb69463d-5b65b1ecdcc2.jpg",
+    "upload_pending": true,
+    "alt": "Novedades y rumores sobre el contenido futuro de GTA 6 de Rockstar Games",
+    "source": "GamesRadar+",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbx2sZrXt-u-1iX7V6dqREK33o99MvoQ06I0NNyR-A7KEo9QK-01k6tlCM5Xs",
+    "title": "Google Trends photo",
+    "author": "GamesRadar+",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

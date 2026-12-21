@@ -114,6 +114,23 @@
   "date": "2026-12-20",
   "slug": "88ae1337d2609132",
   "created_at": "2026-12-20T03:19:10.458698+05:30",
-  "image_retry_after": 1797883458,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/88ae1337d2609132-06371b04b520.jpg",
+    "upload_pending": true,
+    "alt": "Seahawks vs Eagles: Week 15 NFL Matchup Preview",
+    "source": "Seattle Seahawks",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIJyppDY5L-jy8F_yKLf3R-DoQbxX8UW-vhovLAnngaOua8KUplqSae2UM5YU",
+    "title": "Google Trends photo",
+    "author": "Seattle Seahawks",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

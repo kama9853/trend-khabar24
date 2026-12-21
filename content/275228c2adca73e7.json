@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "275228c2adca73e7",
   "created_at": "2026-12-19T14:20:17.771904+05:30",
-  "image_retry_after": 1797883467,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/275228c2adca73e7-70ead124a3e7.jpg",
+    "upload_pending": true,
+    "alt": "Matthew Schaefer Named to 2027 NHL All-Star Skills Competition",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRChzVigv-5TxX0sQ0J-XAbrVbWusO4iRk0SXnqFauMhdnTwEDwQXBTeTxQ904",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -89,6 +89,23 @@
   "date": "2026-12-20",
   "slug": "92724d2dd11c3d55",
   "created_at": "2026-12-20T06:03:33.911026+05:30",
-  "image_retry_after": 1797883451,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/92724d2dd11c3d55-dc47e69df8a6.jpg",
+    "upload_pending": true,
+    "alt": "Glen Powell: 'Chad Powers' concluirá en su tercera temporada y nuevos proyectos en marcha",
+    "source": "ScreenRant",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcpYq9ZBNhreI9Gn3j1wfCx3PEzAycB-vn1gHDY-oE0WGTBydT4SLdUr8vrTI",
+    "title": "Google Trends photo",
+    "author": "ScreenRant",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

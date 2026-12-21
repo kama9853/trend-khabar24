@@ -94,5 +94,23 @@
   "date": "2026-12-21",
   "slug": "15d63e7dd2c1e9f7",
   "created_at": "2026-12-21T07:31:52.393787+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/15d63e7dd2c1e9f7-8d87839d658f.jpg",
+    "upload_pending": true,
+    "alt": "NBA : Le match Hawks vs Thunder au cœur de l'actualité",
+    "source": "VAVEL.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNI71akDJvjXsSrHR26lBnR0djeZlUd8cU4aFZmyu_yykZyR-V3snA_cgJZaU",
+    "title": "Google Trends photo",
+    "author": "VAVEL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

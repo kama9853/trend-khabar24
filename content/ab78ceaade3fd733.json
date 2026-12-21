@@ -84,6 +84,23 @@
   "date": "2026-12-13",
   "slug": "ab78ceaade3fd733",
   "created_at": "2026-12-13T01:19:03.370914+05:30",
-  "image_retry_after": 1797883565,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ab78ceaade3fd733-036e371ba9de.jpg",
+    "upload_pending": true,
+    "alt": "バルセロナのハフィーニャがラ・リーガで躍動、得点ランキング首位を快走",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvJ3ZU98qI-XNgrXdc6i55JODRxO0leScuig3KWpsUa_VCut8QVCswg4C-acE",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

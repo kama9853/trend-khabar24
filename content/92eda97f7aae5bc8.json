@@ -68,5 +68,23 @@
   "date": "2026-12-21",
   "slug": "92eda97f7aae5bc8",
   "created_at": "2026-12-21T07:33:37.216420+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/92eda97f7aae5bc8-58c77df4e774.jpg",
+    "upload_pending": true,
+    "alt": "Goleiro Otávio entra na mira de clubes europeus e Cruzeiro define valor de venda",
+    "source": "ESPN Brasil",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0JO0r1UBUyuw8Vh2XnE2jlLkP0qDn49se4hhQLeiU1ZcX6yFwma3ujoxCeoY",
+    "title": "Google Trends photo",
+    "author": "ESPN Brasil",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

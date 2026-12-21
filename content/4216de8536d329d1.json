@@ -78,6 +78,23 @@
   "date": "2026-12-10",
   "slug": "4216de8536d329d1",
   "created_at": "2026-12-10T11:48:31.697452+05:30",
-  "image_retry_after": 1797883587,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4216de8536d329d1-4aebe406d100.jpg",
+    "upload_pending": true,
+    "alt": "Tom Holland revela rivalidade esportiva na família de Zendaya",
+    "source": "People.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8Ax8PV80hI4OJTlt1lcgSYPNHu02xE3oGe2MMnJRiy3LjnuKEj0hv7DEWoxY",
+    "title": "Google Trends photo",
+    "author": "People.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

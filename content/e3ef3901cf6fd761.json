@@ -84,6 +84,23 @@
   "date": "2026-12-14",
   "slug": "e3ef3901cf6fd761",
   "created_at": "2026-12-14T17:24:02.557561+05:30",
-  "image_retry_after": 1797883544,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e3ef3901cf6fd761-9a24b75fcc8b.jpg",
+    "upload_pending": true,
+    "alt": "イーロン・マスク氏を巡る近況：AI活用による経済危機への警鐘と事業戦略",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSByysegAH61mrADfvmBA_-gS5TXcWqac3ZRDm1dqpn2kPxYFi9JqBrkGwFTVE",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

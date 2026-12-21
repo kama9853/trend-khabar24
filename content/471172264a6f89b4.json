@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "471172264a6f89b4",
   "created_at": "2026-12-17T21:25:57.697824+05:30",
-  "image_retry_after": 1797883507,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/471172264a6f89b4-7223a5d71d7e.jpg",
+    "upload_pending": true,
+    "alt": "Marvel Fans Revisit Thunderbolts Ahead of Avengers: Doomsday",
+    "source": "ComicBook.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmvpYJC4VLAE4FEsReZJbCCLh3JRWbdBPMc_y6SirK0Jbs7_UlMlQCcq9qblE",
+    "title": "Google Trends photo",
+    "author": "ComicBook.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

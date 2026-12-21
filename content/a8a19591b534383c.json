@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "a8a19591b534383c",
   "created_at": "2026-12-09T21:06:37.050047+05:30",
-  "image_retry_after": 1797883599,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a8a19591b534383c-90122845c132.jpg",
+    "upload_pending": true,
+    "alt": "West Virginia Football Targets Matt Brock for Defensive Coordinator Role",
+    "source": "Sports Illustrated",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
+    "title": "Google Trends photo",
+    "author": "Sports Illustrated",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

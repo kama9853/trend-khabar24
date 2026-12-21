@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "c965a1cbb069e344",
   "created_at": "2026-12-18T14:25:18.058809+05:30",
-  "image_retry_after": 1797883487,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c965a1cbb069e344-eef0c59521c2.jpg",
+    "upload_pending": true,
+    "alt": "Philippe Caverivière : entre chroniques médiatiques et projets de scène",
+    "source": "M6+",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbe-EmR5JtQXpbqtGqr2_AAtYuKaL5snhZC1rVmrpCiw-wSUFTI7iBjAGWzFM",
+    "title": "Google Trends photo",
+    "author": "M6+",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

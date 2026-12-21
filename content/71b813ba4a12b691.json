@@ -78,6 +78,23 @@
   "date": "2026-12-11",
   "slug": "71b813ba4a12b691",
   "created_at": "2026-12-11T03:22:34.481972+05:30",
-  "image_retry_after": 1797883581,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/71b813ba4a12b691-c66cc12e23ca.jpg",
+    "upload_pending": true,
+    "alt": "রিয়াল সোসিয়েদাদ বনাম তোরেন্সে: উয়েফা ইউরোপা লিগের আসন্ন ম্যাচ",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQotLLHxNhIGwXE4U9oNQPa25LRggYy4eCmFdW2gGKP5bl_Lr2XE9fYZbxDUms",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

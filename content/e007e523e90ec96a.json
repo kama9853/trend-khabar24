@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "e007e523e90ec96a",
   "created_at": "2026-12-17T08:34:36.235511+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e007e523e90ec96a-e0d4a1f6708f.jpg",
+    "upload_pending": true,
+    "alt": "Indiana Pacers star Tyrese Haliburton exits game against Warriors with leg injury",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfDrLL2-hbJVK1t5tvABAa4c7KnmmUzuHPm7zuEUmNpvlsGG21RnyFXp6zBA",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "ae4a1f36616524ff",
   "created_at": "2026-12-17T08:30:30.208900+05:30",
-  "image_retry_after": 1797883517,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ae4a1f36616524ff-45ee63e5d64b.jpg",
+    "upload_pending": true,
+    "alt": "Australia and New Zealand Test Cricket Squad Updates",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzVNIW8iiS7o0II6c9htJahPsmB1e8wPSw3fjEJAOtjoB2BbfAPhCpCCm6QOs",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -79,6 +79,23 @@
   "date": "2026-12-21",
   "slug": "6215750f07d89ff7",
   "created_at": "2026-12-21T04:41:27.814565+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6215750f07d89ff7-355cb724ac21.jpg",
+    "upload_pending": true,
+    "alt": "Winnipeg Jets Recall Goaltender Isaac Poulter Amid Roster Adjustments",
+    "source": "Pro Hockey Rumors",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU7gFgoDvSXuayO3Z8jtv9zpudSi1Ial4VmhQUh0q5dEVGOS_UFJ6m3JOfIOk",
+    "title": "Google Trends photo",
+    "author": "Pro Hockey Rumors",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

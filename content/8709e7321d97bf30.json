@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "8709e7321d97bf30",
   "created_at": "2026-12-19T08:22:10.975297+05:30",
-  "image_retry_after": 1797883471,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8709e7321d97bf30-e18adcffd2de.jpg",
+    "upload_pending": true,
+    "alt": "Loki's Fate in Avengers: Doomsday Sparks Fan Debate",
+    "source": "ComicBook.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDmgEE0aaM23zA-3d1NWsameyjc1wg0zxTI4DmQ1dyHsxuFW2XJmBd6LcvSo",
+    "title": "Google Trends photo",
+    "author": "ComicBook.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

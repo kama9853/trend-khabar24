@@ -83,6 +83,23 @@
   "date": "2026-12-21",
   "slug": "4bf52e2a6e6cadf1",
   "created_at": "2026-12-21T01:36:54.399556+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4bf52e2a6e6cadf1-c30f9026c2f9.jpg",
+    "upload_pending": true,
+    "alt": "2026 PNC Championship: Prize Purse and Final Round Updates",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR851-7UX9dePJPNLj5_X_oHt9Pr7Y4q9AR7ws_K8TCNlaCFU0-NCOceNnT5WQ",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

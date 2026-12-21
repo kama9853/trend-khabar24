@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "5190cb2615e6257b",
   "created_at": "2026-12-17T04:33:27.492049+05:30",
-  "image_retry_after": 1797883520,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5190cb2615e6257b-696c38d0d710.jpg",
+    "upload_pending": true,
+    "alt": "Valencia CF enfrenta o Sant Andreu na Copa do Rei",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKFymg0Qcn8B1d247yRuRmyvcNdyetn8whAEMfA1g3jY3srmXUCn7DrDEOKVE",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

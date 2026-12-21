@@ -88,6 +88,23 @@
   "date": "2026-12-09",
   "slug": "285d3107847b3480",
   "created_at": "2026-12-09T08:09:07.501266+05:30",
-  "image_retry_after": 1797883608,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/285d3107847b3480-0d6808249f81.jpg",
+    "upload_pending": true,
+    "alt": "Cyberpunk 2077 Patch 2.51 Released with Performance Updates and Mod Support",
+    "source": "cyberpunk.net",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9jNXBCMmb12d-rTRJ4-8KShks_I2qV-orjB_epSWgyBbmv8h0nbZnuGf_FPo",
+    "title": "Google Trends photo",
+    "author": "cyberpunk.net",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

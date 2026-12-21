@@ -74,6 +74,23 @@
   "date": "2026-12-14",
   "slug": "f29f9a77539bbcc5",
   "created_at": "2026-12-14T17:20:21.163756+05:30",
-  "image_retry_after": 1797883546,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f29f9a77539bbcc5-9e30572f8ca1.jpg",
+    "upload_pending": true,
+    "alt": "14-20 दिसंबर के बीच ओटीटी पर रिलीज होने वाली नई फिल्में और वेब सीरीज",
+    "source": "Dadasaheb Phalke International Film Festival | DPIFF",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHeR6ve8B2khqMetI4liLViIq1qQg7mTaoM4azeB1hypzT4WOh-VQ9ocGn2J0",
+    "title": "8 New OTT Releases This Weekend: Prahaar, Bad Day, DNK and More",
+    "author": "Dadasaheb Phalke International Film Festival | DPIFF",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

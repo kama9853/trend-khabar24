@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "f353362970233186",
   "created_at": "2026-12-14T17:34:00.309432+05:30",
-  "image_retry_after": 1797883542,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f353362970233186-c5d337d04120.jpg",
+    "upload_pending": true,
+    "alt": "Actualités des championnats du monde de vitesse moto",
+    "source": "Le Mag Sport Auto",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmc_udwJG7--6R-FBhEIEaH5nx4KwWE8-2sNCEKBxgEl2K4ZHHIwp_7VzPiHM",
+    "title": "Google Trends photo",
+    "author": "Le Mag Sport Auto",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

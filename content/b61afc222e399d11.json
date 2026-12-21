@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "b61afc222e399d11",
   "created_at": "2026-12-18T05:15:28.999386+05:30",
-  "image_retry_after": 1797883495,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b61afc222e399d11-07a8871c9069.jpg",
+    "upload_pending": true,
+    "alt": "Avengers: Doomsday Sets International Box Office Records",
+    "source": "Screen Daily",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8sB4BmDR41vui_ar50dscC3SQh0vmQ6jKBehHbTVfhuEuAzdbeIIwrs5Dbcw",
+    "title": "Google Trends photo",
+    "author": "Screen Daily",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

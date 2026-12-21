@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "1ce9b784f2aab729",
   "created_at": "2026-12-19T14:12:55.801692+05:30",
-  "image_retry_after": 1797883469,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1ce9b784f2aab729-30af9e7a55ab.jpg",
+    "upload_pending": true,
+    "alt": "Justiça encerra a recuperação judicial do Vasco da Gama",
+    "source": "ge",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmz2RlDcjKNn16jQerwOIFiLwBqL93jwVr70u2SM15RIr4U_0W4kqMZbmVnj0",
+    "title": "Google Trends photo",
+    "author": "ge",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

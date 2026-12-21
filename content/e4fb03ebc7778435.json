@@ -84,6 +84,23 @@
   "date": "2026-12-16",
   "slug": "e4fb03ebc7778435",
   "created_at": "2026-12-16T09:50:16.752393+05:30",
-  "image_retry_after": 1797883532,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e4fb03ebc7778435-8125bdcb3cfe.jpg",
+    "upload_pending": true,
+    "alt": "تذبذب أسعار النفط العالمية وسط مخاوف المعروض وتراجع المخزونات الأمريكية",
+    "source": "العربية",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS33Xl6jerPGDNNg1RVH5wsyrNd2YeY9t12sO8PQU_WBY-8R8qR7Oji1qpqYLY",
+    "title": "Google Trends photo",
+    "author": "العربية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

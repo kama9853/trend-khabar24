@@ -108,6 +108,23 @@
   "date": "2026-12-13",
   "slug": "ed13ff5ca3f808a2",
   "created_at": "2026-12-13T13:42:42.935239+05:30",
-  "image_retry_after": 1797883562,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ed13ff5ca3f808a2-710694c98704.jpg",
+    "upload_pending": true,
+    "alt": "Hausse des tarifs des péages : Vinci demande des augmentations significatives pour 2027",
+    "source": "Le HuffPost",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxfvIRTRXOyLmQEBh-6WPKH0JabiE8ZV-Q4ei4YDIysJXuz9pZrAy7mRFgPXk",
+    "title": "Google Trends photo",
+    "author": "Le HuffPost",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

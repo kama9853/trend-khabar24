@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "09726f9a4fe7168a",
   "created_at": "2026-12-18T01:49:12.342132+05:30",
-  "image_retry_after": 1797883500,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/09726f9a4fe7168a-ee364d58c6a8.jpg",
+    "upload_pending": true,
+    "alt": "El temps demà a Catalunya: previsió de pluges, tempestes i neu",
+    "source": "El Periódico de Catalunya",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVLNopP9GCNs0TL-m-BNDIx6yuDKE6xYEFwGp_U6jE2mi72X5YOsPcchfN2sI",
+    "title": "Google Trends photo",
+    "author": "El Periódico de Catalunya",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

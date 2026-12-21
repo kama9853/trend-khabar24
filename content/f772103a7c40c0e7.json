@@ -63,6 +63,23 @@
   "date": "2026-12-12",
   "slug": "f772103a7c40c0e7",
   "created_at": "2026-12-12T11:03:36.157841+05:30",
-  "image_retry_after": 1797883571,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f772103a7c40c0e7-677e61ce2b03.jpg",
+    "upload_pending": true,
+    "alt": "SDSU Basketball Prepares to Host Montana State at Viejas Arena",
+    "source": "East Village Times",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJafxslnqbsyLO6UigMPVb1yA68MfnRwIJMPQeCH6f_hQMx7yU43ZIY6h9pr0",
+    "title": "Google Trends photo",
+    "author": "East Village Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

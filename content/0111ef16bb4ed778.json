@@ -73,6 +73,23 @@
   "date": "2026-12-08",
   "slug": "0111ef16bb4ed778",
   "created_at": "2026-12-08T13:36:58.950531+05:30",
-  "image_retry_after": 1797883610,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0111ef16bb4ed778-256d43a80f13.jpg",
+    "upload_pending": true,
+    "alt": "বিশ্ব দাবা চ্যাম্পিয়নশিপে সিনদারভকে হারিয়ে প্রথম জয় গুকেশের",
+    "source": "ESPN India",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYsyRb2IqR58GK11TDo5g2crsDijCTYXJETNmQ0j0arN3RaugoRLyCdFMrpos",
+    "title": "Google Trends photo",
+    "author": "ESPN India",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

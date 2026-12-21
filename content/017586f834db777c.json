@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "017586f834db777c",
   "created_at": "2026-12-19T14:11:13.816361+05:30",
-  "image_retry_after": 1797883469,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/017586f834db777c-8848c19f7918.jpg",
+    "upload_pending": true,
+    "alt": "Witz des Tages: Humorvolle Unterhaltung in deutschen Medien",
+    "source": "Berliner Kurier",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRZVh2t_KTeucZhrDaXC0NGOWOOIitfjixtRQ63jItmr-xSLgf28I8EziA_2M",
+    "title": "Google Trends photo",
+    "author": "Berliner Kurier",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

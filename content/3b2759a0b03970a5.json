@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "3b2759a0b03970a5",
   "created_at": "2026-12-18T21:09:20.097543+05:30",
-  "image_retry_after": 1797883482,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3b2759a0b03970a5-c33bd6d9da4e.jpg",
+    "upload_pending": true,
+    "alt": "Nick Cannon's Family Life and Reality Series Raising the Cannons",
+    "source": "People.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQno2sY9o0clyLQmFK8EDL3e-tyztS-M1a2g9Dy8GKpSZLf2wygGz8-15PJOkc",
+    "title": "Google Trends photo",
+    "author": "People.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

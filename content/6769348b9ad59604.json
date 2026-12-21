@@ -73,6 +73,23 @@
   "date": "2026-12-11",
   "slug": "6769348b9ad59604",
   "created_at": "2026-12-11T03:20:00.976580+05:30",
-  "image_retry_after": 1797883582,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6769348b9ad59604-7baccf951b0c.jpg",
+    "upload_pending": true,
+    "alt": "ব্রাইটন বনাম মোনাকো: উয়েফা কনফারেন্স লিগের হাইভোল্টেজ লড়াই",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEKp5qCciPagBNqtGwT01gx-j4lyBX4WCJ3bIFXsCLypbeNi3D9t7eX5hl3so",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-08",
   "slug": "f4f20054ece19a18",
   "created_at": "2026-12-08T01:41:19.398568+05:30",
-  "image_retry_after": 1797883622,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f4f20054ece19a18-67d1e63c0f00.jpg",
+    "upload_pending": true,
+    "alt": "Carmen Lomana: Estilo invernal y declaraciones sobre Naty Abascal",
+    "source": "Woman Madame Figaro",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFh4F6g6K9DBYT9SMJnBYKbz6sWLAydQhOhe3v6AA6M4BO0tTLj0l_qHQoLqs",
+    "title": "La chaqueta animal print de Carmen Lomana es la favorita de las mujeres +50 para vestir los días de frío",
+    "author": "Woman Madame Figaro",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

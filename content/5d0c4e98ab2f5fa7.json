@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "5d0c4e98ab2f5fa7",
   "created_at": "2026-12-21T04:40:44.856526+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5d0c4e98ab2f5fa7-5e948fb50723.jpg",
+    "upload_pending": true,
+    "alt": "Apostador de Campo Grande retira prêmio milionário da Mega-Sena",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU5x-JxtO0z0CSZPEVDfMJyEDjQK5fZjznAmvFzfxw_JbWrRhHlsqKJ8Qy-wk",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

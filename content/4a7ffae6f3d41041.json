@@ -68,8 +68,26 @@
   "date": "2026-12-08",
   "slug": "4a7ffae6f3d41041",
   "created_at": "2026-12-08T13:37:26.842524+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/4a7ffae6f3d41041-992d46c28922.jpg",
+    "upload_pending": true,
+    "alt": "PlayStation Plus Essential and Online Multiplayer Promotions",
+    "source": "Yahoo Tech",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMFqaAY5aQWtyhe1NoTfJRsvhcY0K_RGB_FMC8YdMljs_xuUSEe-wkXVkvACk",
+    "title": "Google Trends photo",
+    "author": "Yahoo Tech",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/InclusiveGameLab_Current_Console_Generation_CC-BY-SA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "source": "https://commons.wikimedia.org/w/index.php?curid=184840685",
     "author": "InclusiveGameLab",
@@ -86,6 +104,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883610
+  }
 }

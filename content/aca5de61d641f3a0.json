@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "aca5de61d641f3a0",
   "created_at": "2026-12-18T01:43:08.106028+05:30",
-  "image_retry_after": 1797883502,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/aca5de61d641f3a0-bb75b93ab5d1.jpg",
+    "upload_pending": true,
+    "alt": "কোপা দেল রে: রিয়াল আভিলা বনাম রিয়াল মাদ্রিদ ম্যাচ নিয়ে উত্তেজনা",
+    "source": "EL PAÍS",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8cz2ADpl2gGn7wDOf0OhRUr1CWNOOJmkRH690yZjUyRwelivreSd3P0vlUE",
+    "title": "Google Trends photo",
+    "author": "EL PAÍS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

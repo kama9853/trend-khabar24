@@ -69,6 +69,23 @@
   "date": "2026-12-20",
   "slug": "063f765efeaea40c",
   "created_at": "2026-12-20T03:32:39.402583+05:30",
-  "image_retry_after": 1797883455,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/063f765efeaea40c-0f854745ac28.jpg",
+    "upload_pending": true,
+    "alt": "Devin Haney vs Liam Paro: Australian contender eyes major boxing upset",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWi0hIIVSlKwPLbQ2n_IxuyGCeKccFWPYi0V_tcKoSCVxFtXA3Kn5fegiNN0M",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

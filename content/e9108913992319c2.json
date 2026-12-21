@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "e9108913992319c2",
   "created_at": "2026-12-13T01:07:29.584565+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e9108913992319c2-db71da034344.jpg",
+    "upload_pending": true,
+    "alt": "ラ・リーガ：マラガ対バルセロナの試合情報と展望",
+    "source": "Diario AS",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8P16pYk2TaXISS7NKx9j-cjsLvrkm6AmD2dHmC24-NRJZU7e1bs18y84wZX8",
+    "title": "Google Trends photo",
+    "author": "Diario AS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

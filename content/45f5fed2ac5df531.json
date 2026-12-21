@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "45f5fed2ac5df531",
   "created_at": "2026-12-18T01:48:45.205779+05:30",
-  "image_retry_after": 1797883500,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/45f5fed2ac5df531-547a148dc30f.jpg",
+    "upload_pending": true,
+    "alt": "Panathinaikos vs Brighton: Conference League Matchday 6 Coverage",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNxPxzv1ZkPLBoTgX3pQInIYYhSrBaAbHbHOKEBfNdub2IYLN51_Sw4Yv6lJo",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "d6d1f44bc8487ff3",
   "created_at": "2026-12-20T06:02:24.177385+05:30",
-  "image_retry_after": 1797883451,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d6d1f44bc8487ff3-8234f7a3a6e5.jpg",
+    "upload_pending": true,
+    "alt": "江戸東京博物館でリニューアル記念特別展「江戸オシャレー町を染めた美意識」が開催へ",
+    "source": "オリコンニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNqDzSHu52BQ7TXPFGkPIGOERYnBdvgSCWf3m_eIXh7oC_9OissbtjHuI8ndQ",
+    "title": "27年大河ドラマ『逆賊の幕臣』、主人公・小栗上野介忠順とは?「真の武士をめざしていた人」菩提寺の住職、“忘れられた偉人”の再発見に期待",
+    "author": "オリコンニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

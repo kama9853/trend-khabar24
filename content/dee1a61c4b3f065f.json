@@ -69,6 +69,23 @@
   "date": "2026-12-13",
   "slug": "dee1a61c4b3f065f",
   "created_at": "2026-12-13T13:50:51.776818+05:30",
-  "image_retry_after": 1797883560,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dee1a61c4b3f065f-70fbd7de13cf.jpg",
+    "upload_pending": true,
+    "alt": "Santé mentale : faut-il décrocher de l'actualité ?",
+    "source": "Courrier international",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfUwA2x0Q5eR8cAOOariIabu9MB9dUutDWnOKVAVA0GWV4DS4QgAemNsUdJZI",
+    "title": "Google Trends photo",
+    "author": "Courrier international",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

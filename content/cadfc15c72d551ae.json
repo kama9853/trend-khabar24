@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "cadfc15c72d551ae",
   "created_at": "2026-12-17T14:48:37.095944+05:30",
-  "image_retry_after": 1797883510,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cadfc15c72d551ae-e9ae87e11b84.jpg",
+    "upload_pending": true,
+    "alt": "Vanessa Kirby Discusses Sue Storm and Future of Fantastic Four in MCU",
+    "source": "ScreenRant",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLy_qBLGf-6ADvXfpazc_CDrIUzwtr3HhnclPsUBhdjSX4qFOkBE88RtITIbQ",
+    "title": "Google Trends photo",
+    "author": "ScreenRant",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

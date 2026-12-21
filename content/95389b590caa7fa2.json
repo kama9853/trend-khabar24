@@ -84,6 +84,23 @@
   "date": "2026-12-18",
   "slug": "95389b590caa7fa2",
   "created_at": "2026-12-18T08:17:10.782044+05:30",
-  "image_retry_after": 1797883491,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/95389b590caa7fa2-a4f23b429e16.jpg",
+    "upload_pending": true,
+    "alt": "NHL-Duell: Edmonton Oilers treffen auf Dallas Stars",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZMJguanZQejx2wtyldwn9v44JkAsMO3wdJVv9nMwg6k6UlelpJNdGtlF5Mb0",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

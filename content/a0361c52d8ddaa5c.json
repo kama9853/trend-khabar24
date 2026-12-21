@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "a0361c52d8ddaa5c",
   "created_at": "2026-12-17T08:35:07.622051+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a0361c52d8ddaa5c-270b533748a6.jpg",
+    "upload_pending": true,
+    "alt": "El diario íntimo del papa Francisco: revelaciones sobre su espiritualidad",
+    "source": "Aceprensa",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNbflh2tARgkI5oRVtC0KTDPh7EhnaHsn7cMAs0frv3L8hbhGkMMMtQahfGl4",
+    "title": "Google Trends photo",
+    "author": "Aceprensa",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

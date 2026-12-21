@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "6935d4a3f0fa2b2a",
   "created_at": "2026-12-20T00:33:37.195717+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6935d4a3f0fa2b2a-9f99cf37feef.jpg",
+    "upload_pending": true,
+    "alt": "Senne Lynen kritisiert Werder-Leistung nach Niederlage gegen Bayern",
+    "source": "Werder Bremen",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoATH5eRotFLKY0lPPwc7ClfQ_zxxJOr-__XlTc5HDGQff1TSOT7w9B1ldyqU",
+    "title": "Google Trends photo",
+    "author": "Werder Bremen",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

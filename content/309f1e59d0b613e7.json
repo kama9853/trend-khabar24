@@ -78,6 +78,23 @@
   "date": "2026-12-14",
   "slug": "309f1e59d0b613e7",
   "created_at": "2026-12-14T05:23:00.535468+05:30",
-  "image_retry_after": 1797883552,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/309f1e59d0b613e7-444d0e51d2fb.jpg",
+    "upload_pending": true,
+    "alt": "Tonya Harding returns to the ice for sold-out Vancouver exhibition",
+    "source": "OregonLive.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQFTc4tqOGKVuqpcDgH1-S6h3HnpOu2lozoYZyrhETjyjrIxPF6cdYlsq0zjo",
+    "title": "Google Trends photo",
+    "author": "OregonLive.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

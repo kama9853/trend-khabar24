@@ -63,6 +63,23 @@
   "date": "2026-12-16",
   "slug": "cbfc62c2c2ad662d",
   "created_at": "2026-12-16T09:57:22.352014+05:30",
-  "image_retry_after": 1797883529,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cbfc62c2c2ad662d-752f14f885a4.jpg",
+    "upload_pending": true,
+    "alt": "San Antonio Spurs vs Cleveland Cavaliers Match Player Stats and Game Details",
+    "source": "NBA.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvYlXyFF5WACN5DPWpktYw4kh1yfpyf-WF1O33Jvg-08eG0mbpziTmzobC9y8",
+    "title": "Google Trends photo",
+    "author": "NBA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

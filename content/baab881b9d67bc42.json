@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "baab881b9d67bc42",
   "created_at": "2026-12-20T16:35:38.044813+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/baab881b9d67bc42-e6aca57a9f76.jpg",
+    "upload_pending": true,
+    "alt": "Bayer Leverkusen gegen Eintracht Frankfurt: Analyse und Schiedsrichter-Kritik",
+    "source": "hessenschau.de",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRurzq42IKOEnWxMJaSpNlSueW6gsNop6WFOf7hLiEOPDDgerJ6gRvvOOHU5Gc",
+    "title": "Eintracht-Analyse nach Leverkusen-Spiel: Eine Niederlage, die die Richtung vorgibt",
+    "author": "hessenschau.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -64,6 +64,23 @@
   "date": "2026-12-17",
   "slug": "0f07efc1cb57de27",
   "created_at": "2026-12-17T08:24:12.879557+05:30",
-  "image_retry_after": 1797883518,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0f07efc1cb57de27-6985db72e650.jpg",
+    "upload_pending": true,
+    "alt": "Portales inmobiliarios como idealista vinculan la caída de compraventas a los precios y la financiación",
+    "source": "Idealista",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStSoaOXRjc8yS3zo-wrnZgPKwd87EmhLMPDskvYRso9S3ugF3S54yPPdR0pZA",
+    "title": "Google Trends photo",
+    "author": "Idealista",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

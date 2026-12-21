@@ -63,6 +63,23 @@
   "date": "2026-12-12",
   "slug": "21fc89dffe7e1cfc",
   "created_at": "2026-12-12T10:20:32.188301+05:30",
-  "image_retry_after": 1797883574,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/21fc89dffe7e1cfc-e874f2f058f6.jpg",
+    "upload_pending": true,
+    "alt": "Jason Statham und Rosie Huntington-Whiteley: Öffentlicher Auftritt beim Boxkampf",
+    "source": "AOL.co.uk",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkBl42-qQvnhFiEh044ZbjOEN94_MywdEPZb3YjNg9ui6-X96o9OWa-SNqdMc",
+    "title": "Google Trends photo",
+    "author": "AOL.co.uk",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

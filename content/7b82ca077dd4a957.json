@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "7b82ca077dd4a957",
   "created_at": "2026-12-20T11:00:12.326214+05:30",
-  "image_retry_after": 1797883450,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7b82ca077dd4a957-fabf87e96307.jpg",
+    "upload_pending": true,
+    "alt": "El absentismo laboral en España se acerca al 8% en un contexto de costes récord",
+    "source": "Libertad Digital",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa2KHJKBXrkh9zD3vMbE4YL-WC1iWotzL0r7ABYmBbgrCnpjDwCcu3vwxniEg",
+    "title": "Google Trends photo",
+    "author": "Libertad Digital",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

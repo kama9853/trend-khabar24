@@ -74,6 +74,23 @@
   "date": "2026-12-14",
   "slug": "6d811243dcbb21b2",
   "created_at": "2026-12-14T17:17:56.282919+05:30",
-  "image_retry_after": 1797883547,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6d811243dcbb21b2-9f6f77b6e608.jpg",
+    "upload_pending": true,
+    "alt": "Frédéric Vasseur dimite como jefe de equipo de Ferrari",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_eN_Qc102cZb1giHc6DnTgbBUZz6Yt_UzW7HkjCv6Oihc9pyvqRmPn6QXmY",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

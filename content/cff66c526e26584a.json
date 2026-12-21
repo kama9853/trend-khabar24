@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "cff66c526e26584a",
   "created_at": "2026-12-20T03:34:35.253073+05:30",
-  "image_retry_after": 1797883454,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cff66c526e26584a-a7af4f4d9416.jpg",
+    "upload_pending": true,
+    "alt": "Star Academy 2026 : Félix et Mélina en lice pour le prime du 19 décembre",
+    "source": "TF1 Info",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRieqQQn_d49ydWGZxt74mlfIp6y0A6Lw0lFNvGIqwYRFeOWgr7FXXAiqKXudU",
+    "title": "Google Trends photo",
+    "author": "TF1 Info",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

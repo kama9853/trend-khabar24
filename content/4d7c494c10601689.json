@@ -78,6 +78,23 @@
   "date": "2026-12-13",
   "slug": "4d7c494c10601689",
   "created_at": "2026-12-13T01:08:45.763159+05:30",
-  "image_retry_after": 1797883569,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4d7c494c10601689-db63d6f7d06f.jpg",
+    "upload_pending": true,
+    "alt": "Challenge Cup : Le Castres Olympique se déplace à Newcastle",
+    "source": "Castres Olympique",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD-1AWIuM1279cqlE7hUYPYIdA3StGPuxJh5p5_SVBLZhicIGa3o59YSSpJ1g",
+    "title": "Google Trends photo",
+    "author": "Castres Olympique",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

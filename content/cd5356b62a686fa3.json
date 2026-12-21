@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "cd5356b62a686fa3",
   "created_at": "2026-12-21T01:33:01.465176+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cd5356b62a686fa3-087c3d1a2b3a.jpg",
+    "upload_pending": true,
+    "alt": "ブライトン対イプスウィッチ・タウン：ブライトンが4-0で快勝",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8xFS-bnl30Q77_H2TTYyJh7T3gLzq5pYmkYCavr8fZ5ZCQ7A-k0GD1TCPoU0",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

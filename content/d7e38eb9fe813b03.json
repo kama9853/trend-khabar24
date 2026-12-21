@@ -84,6 +84,23 @@
   "date": "2026-12-20",
   "slug": "d7e38eb9fe813b03",
   "created_at": "2026-12-20T03:35:12.883213+05:30",
-  "image_retry_after": 1797883454,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d7e38eb9fe813b03-4dd150743cf0.jpg",
+    "upload_pending": true,
+    "alt": "ラ・リーガ第17節：バルセロナ対レアル・ソシエダ戦の展望と注目点",
+    "source": "Idaho State Journal",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ9WotTZ-yWl8RMwVt199TINO0M_6nyH1NQo4_vbR0ZKFUhapiy4DOjWgwvqA",
+    "title": "Google Trends photo",
+    "author": "Idaho State Journal",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

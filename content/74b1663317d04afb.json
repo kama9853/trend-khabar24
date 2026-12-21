@@ -69,6 +69,23 @@
   "date": "2026-12-18",
   "slug": "74b1663317d04afb",
   "created_at": "2026-12-18T05:08:19.540944+05:30",
-  "image_retry_after": 1797883496,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/74b1663317d04afb-cafb9ec2a26c.jpg",
+    "upload_pending": true,
+    "alt": "「好きな男性アナウンサーランキング」2026年版、赤荻歩アナが初の1位を獲得",
+    "source": "TVer",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpHrlkJeLFBmJf-OkvWLaPlduky90nTix5vnwFOSjoowkqCkBjwSRGruncWrs",
+    "title": "小栗旬＆兵頭功海！大橋和也＆せいや参戦★好きな男性アナランキング発表",
+    "author": "TVer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

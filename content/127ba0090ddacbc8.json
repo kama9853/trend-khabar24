@@ -75,6 +75,25 @@
   "slug": "127ba0090ddacbc8",
   "created_at": "2026-12-10T11:36:52.921147+05:30",
   "image": {
+    "path": "images/127ba0090ddacbc8-72f109563ff7.jpg",
+    "upload_pending": true,
+    "alt": "ناسا تكشف عن الصور الأولى لتلسكوب نانسي غريس رومان الفضائي",
+    "source": "العربية",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVrVOF-4Bt-cMXypLAf07AB90iNoSxBvDtMBWHFIwQawd74vsse-v5cB-DCEQ",
+    "title": "Google Trends photo",
+    "author": "العربية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Fornax_A%2C_NGC_1316%2C_NGC_1317_-_Nancy_Grace_Roman_Space_Telescope_-_7_December_2026.jpg/1280px-Fornax_A%2C_NGC_1316%2C_NGC_1317_-_Nancy_Grace_Roman_Space_Telescope_-_7_December_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Fornax_A,_NGC_1316,_NGC_1317_-_Nancy_Grace_Roman_Space_Telescope_-_7_December_2026.jpg",
     "author": "Image: NASA, STScI, Caltech/IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
@@ -91,7 +110,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883590,
-  "image_retry_version": 23
+  }
 }

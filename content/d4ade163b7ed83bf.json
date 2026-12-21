@@ -94,6 +94,23 @@
   "date": "2026-12-09",
   "slug": "d4ade163b7ed83bf",
   "created_at": "2026-12-09T08:23:09.028398+05:30",
-  "image_retry_after": 1797883604,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d4ade163b7ed83bf-584c055e0a00.jpg",
+    "upload_pending": true,
+    "alt": "GTA 6 recebe atualização para corrigir bugs e ganha suporte em Smart TVs Samsung",
+    "source": "XBOX Wire",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvJLazt_Gsd3aeWuXVyrWhlKRLr91217yAereMatpXKK7e8M1yddYhftApbAk",
+    "title": "Google Trends photo",
+    "author": "XBOX Wire",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

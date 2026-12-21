@@ -74,6 +74,23 @@
   "date": "2026-12-16",
   "slug": "fd4e638dda44c53d",
   "created_at": "2026-12-16T20:56:41.198737+05:30",
-  "image_retry_after": 1797883527,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fd4e638dda44c53d-b82fac633c31.jpg",
+    "upload_pending": true,
+    "alt": "Corrida Tardezinha 2027: Circuito terá seis etapas em capitais brasileiras",
+    "source": "Esportividade",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4J7UA5GUciP5h2lZeo3NHmxPBm7X1i4nFoyx0lz5KQI-981zLjnrB-xqMk6s",
+    "title": "Google Trends photo",
+    "author": "Esportividade",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

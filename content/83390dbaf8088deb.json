@@ -69,5 +69,23 @@
   "date": "2026-12-21",
   "slug": "83390dbaf8088deb",
   "created_at": "2026-12-21T07:39:31.019623+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/83390dbaf8088deb-2469aa9ac737.jpg",
+    "upload_pending": true,
+    "alt": "セルティックス対ピストンズ：ボストンが連勝記録の更新を目指す",
+    "source": "The Boston Globe",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkLpFY4bBWcv2exDsx_MS2mmfQPruve04XAIGt0VlkOYKmnM5P-f4yfY47nvE",
+    "title": "Google Trends photo",
+    "author": "The Boston Globe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -64,6 +64,23 @@
   "date": "2026-12-08",
   "slug": "26ec5d6b3cbdae3b",
   "created_at": "2026-12-08T13:28:49.530434+05:30",
-  "image_retry_after": 1797883613,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/26ec5d6b3cbdae3b-17e2f539e882.jpg",
+    "upload_pending": true,
+    "alt": "বঙ্গোপসাগরে গভীর নিম্নচাপ: ঘূর্ণিঝড়ে রূপ নেওয়ার আশঙ্কা ও বৃষ্টির পূর্বাভাস",
+    "source": "Dainik Shiksha",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTye8iazU9x8RQcW0IBZh8un1JAiKRkEUePIS7whrPT3A4QTgNYcMQB4cUoXXk",
+    "title": "Google Trends photo",
+    "author": "Dainik Shiksha",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

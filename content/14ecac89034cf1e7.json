@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "14ecac89034cf1e7",
   "created_at": "2026-12-18T08:14:15.705951+05:30",
-  "image_retry_after": 1797883492,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/14ecac89034cf1e7-21bde4cb082d.jpg",
+    "upload_pending": true,
+    "alt": "Carabao Cup semi-final draw: Manchester City to face Everton and Liverpool to meet Crystal Palace",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJh7fLStlDoB3AtZlP4Vrl0eUCra9gi4uswIbTYNSJfu3XKeHZCC9RD8NibSk",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

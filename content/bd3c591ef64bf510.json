@@ -113,6 +113,23 @@
   "date": "2026-12-09",
   "slug": "bd3c591ef64bf510",
   "created_at": "2026-12-09T21:23:38.073167+05:30",
-  "image_retry_after": 1797883594,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bd3c591ef64bf510-6ad4f9124fc3.jpg",
+    "upload_pending": true,
+    "alt": "Morre Estrela Barros, ex-vereadora de Fortaleza, aos 54 anos",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcr_MFU2Wvz-QDgkcDTJT6XOYRF36QS590J-RUCEPcDuNv1QBTKcV0sQed7j8",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

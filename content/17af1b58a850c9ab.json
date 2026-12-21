@@ -69,6 +69,23 @@
   "date": "2026-12-19",
   "slug": "17af1b58a850c9ab",
   "created_at": "2026-12-19T05:25:18.454930+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/17af1b58a850c9ab-aebc5133a871.jpg",
+    "upload_pending": true,
+    "alt": "ওটিটি প্ল্যাটফর্মে মুক্তি পেল আয়ুষ্মান খুরানা ও সারা আলী খানের 'উড়তা তীর'",
+    "source": "Gadgets 360",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL17Et5RMMruHJJiZ5IGKq7Yvb6sozCsT7qUdUtcu4WTbKoENt0RCuGUvX5dg",
+    "title": "Google Trends photo",
+    "author": "Gadgets 360",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

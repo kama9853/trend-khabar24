@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "c362662a9803ca61",
   "created_at": "2026-12-17T08:38:29.038938+05:30",
-  "image_retry_after": 1797883515,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c362662a9803ca61-61d92abf44be.jpg",
+    "upload_pending": true,
+    "alt": "NBA：デトロイト・ピストンズ対フェニックス・サンズの試合情報",
+    "source": "Detroit Bad Boys",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3idzvYcK4VLccnZa0QgVf6L-m9WkxQ9oglmLCXnfnB2r_me0G4YJPVYcLRMY",
+    "title": "Google Trends photo",
+    "author": "Detroit Bad Boys",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

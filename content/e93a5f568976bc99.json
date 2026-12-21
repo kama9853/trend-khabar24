@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "e93a5f568976bc99",
   "created_at": "2026-12-21T04:41:02.482815+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e93a5f568976bc99-770c6a33616d.jpg",
+    "upload_pending": true,
+    "alt": "रियल मैड्रिड बनाम डेपोर्टिवो ला कोरुना: किलियन एम्बाप्पे का शानदार प्रदर्शन",
+    "source": "Tu Futbolero",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZhedQOrW3mhk70LRoVfa6-90jWS0QyBA_NhmrypY2TE7LxWXBz6yM1-Jx2_Q",
+    "title": "Google Trends photo",
+    "author": "Tu Futbolero",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

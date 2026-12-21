@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "a72bc952b5de6753",
   "created_at": "2026-12-19T05:21:06.439266+05:30",
-  "image_retry_after": 1797883476,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a72bc952b5de6753-cdc2f83d963d.jpg",
+    "upload_pending": true,
+    "alt": "Actualités du bowling : réouvertures, projets locaux et développement professionnel",
+    "source": "Your Sports Network",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDsXDjS1siW1ySltK_TVivZVELF70itlesnvsx_GQKykQ0OMVMroeHqATkCLw",
+    "title": "Google Trends photo",
+    "author": "Your Sports Network",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

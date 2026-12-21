@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "6a4ba00417ed1dcf",
   "created_at": "2026-12-13T01:04:56.016510+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6a4ba00417ed1dcf-5fc331433727.jpg",
+    "upload_pending": true,
+    "alt": "Stefan Raab und Barbara Schöneberger: Neue Folgen von „Wer weiß wie wann was war?“",
+    "source": "RTL.de",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqsjoEN0E1F4cR65H2_tJd6zo3_x5RGB0sODBNNVBKCee4uTKZqNM-yfzp_Wc",
+    "title": "Google Trends photo",
+    "author": "RTL.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "fe02de2f9df2960a",
   "created_at": "2026-12-20T03:29:17.999624+05:30",
-  "image_retry_after": 1797883456,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fe02de2f9df2960a-b818445d3691.jpg",
+    "upload_pending": true,
+    "alt": "Texas Longhorns Face Boise State Broncos in College Football Playoff First Round",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZJ8Db-kQwAi3lhntd04SJesX5y1W-OlnWaubo2o9Rn0DQy7E_mGenUGVtxmQ",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

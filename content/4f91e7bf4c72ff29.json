@@ -74,6 +74,23 @@
   "date": "2026-12-13",
   "slug": "4f91e7bf4c72ff29",
   "created_at": "2026-12-13T01:04:46.361968+05:30",
-  "image_retry_after": 1797883571,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4f91e7bf4c72ff29-d713afd35a18.jpg",
+    "upload_pending": true,
+    "alt": "Manchester City vs Chelsea: Premier League Match Updates and Lineups",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ64NY93oBvkSfM_wy2uk8m5PieNvfac3MFOHbAHfmCBClw1kNXXqAxKRK6mwc",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

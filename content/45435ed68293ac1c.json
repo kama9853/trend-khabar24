@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "45435ed68293ac1c",
   "created_at": "2026-12-19T05:14:25.736733+05:30",
-  "image_retry_after": 1797883478,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/45435ed68293ac1c-033ed0db41bd.jpg",
+    "upload_pending": true,
+    "alt": "NBA : Le match entre les Toronto Raptors et les Golden State Warriors",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE9qrHI9ok5Jj1HJPZ0rw26QsvCg6ajVYZs1FxaQl7ghXKDMMDUr2mcYLrGdM",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

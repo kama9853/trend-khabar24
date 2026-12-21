@@ -74,5 +74,23 @@
   "date": "2026-12-21",
   "slug": "6986736316d94847",
   "created_at": "2026-12-21T07:37:12.260218+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/6986736316d94847-837ea3ab8e56.jpg",
+    "upload_pending": true,
+    "alt": "Chase Reid Named Captain of U.S. National Junior Team for 2027 IIHF World Juniors",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQQVU82Tweb1264-eYyZ4kF64K71nVQo1YlrW9JNZ0HdLt99tJatdty7qF_wQ",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

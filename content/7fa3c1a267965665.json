@@ -78,6 +78,23 @@
   "date": "2026-12-14",
   "slug": "7fa3c1a267965665",
   "created_at": "2026-12-14T17:27:03.238896+05:30",
-  "image_retry_after": 1797883543,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7fa3c1a267965665-a8dca0fa214f.jpg",
+    "upload_pending": true,
+    "alt": "Ben Affleck and Jennifer Garner Continue Family Holiday Traditions",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcgCz8uiP41y4TBix8hplcCNC0SpKny9sgXOn8NPGSskjNGeTdoZM6lzOjVFc",
+    "title": "Jennifer Garner Would ‘Welcome’ Boyfriend John Miller to Spend Holidays With Her and Ex Ben Affleck",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

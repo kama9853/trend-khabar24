@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "98ce09508dcb89cb",
   "created_at": "2026-12-17T08:23:51.896201+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/98ce09508dcb89cb-db99e61cb822.jpg",
+    "upload_pending": true,
+    "alt": "The Taste Finale 2026: Alex Schidlo gewinnt die Kochshow",
+    "source": "RND.de",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB5vtyw4e2Pn8elxVGWlTMZjsl1otSfiaXmo0wHkFjP7-KaKKdaLH8hhyjigk",
+    "title": "Google Trends photo",
+    "author": "RND.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

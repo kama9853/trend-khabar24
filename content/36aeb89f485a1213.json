@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "36aeb89f485a1213",
   "created_at": "2026-12-20T10:58:20.575973+05:30",
-  "image_retry_after": 1797883450,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/36aeb89f485a1213-d3a5938ae7a3.jpg",
+    "upload_pending": true,
+    "alt": "El Real Zaragoza cierra 2026 con una contundente goleada ante el Hércules CF",
+    "source": "Heraldo de Aragón",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_JrARmBjl8Rju_F-OFhyykEYUqyJEylzaa5QjFjbM2ihH5vKa0eyDkYEEavo",
+    "title": "Google Trends photo",
+    "author": "Heraldo de Aragón",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

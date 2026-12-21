@@ -74,8 +74,26 @@
   "date": "2026-12-11",
   "slug": "4b41a05cde73f68b",
   "created_at": "2026-12-11T03:17:05.838631+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/4b41a05cde73f68b-fca151d39766.jpg",
+    "upload_pending": true,
+    "alt": "Gadi Eisenkot ist neuer Ministerpräsident von Israel",
+    "source": "CNN",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE3XA33-p8qADHdEII8GfO16IHjH8s5Yggs1oCqMilSVGBijWJMJjsPbfAVfo",
+    "title": "Google Trends photo",
+    "author": "CNN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Gadi_Eisenkot_2_%28cropped1%29.jpg/1280px-Gadi_Eisenkot_2_%28cropped1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped1).jpg",
     "author": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
@@ -92,6 +110,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883583
+  }
 }

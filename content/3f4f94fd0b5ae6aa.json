@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "3f4f94fd0b5ae6aa",
   "created_at": "2026-12-12T10:22:34.830325+05:30",
-  "image_retry_after": 1797883574,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3f4f94fd0b5ae6aa-6c99522b025b.jpg",
+    "upload_pending": true,
+    "alt": "La cadena neerlandesa Action acelera su expansión de supermercados en España",
+    "source": "Diario AS",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrnHcVgcJ9uvmtDOJQGEiBd4kPHAJfAohJ95pJa8YYHIoe1jwWTD7p5RZOYZk",
+    "title": "Google Trends photo",
+    "author": "Diario AS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

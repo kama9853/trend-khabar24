@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "c5706dc4acecc4df",
   "created_at": "2026-12-20T21:30:53.771046+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c5706dc4acecc4df-2549f0562b6e.jpg",
+    "upload_pending": true,
+    "alt": "Premier League : Arsenal affronte Manchester United ce dimanche",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiGyDEVDEz0Zr9w3DnTvER0TbvhD0vdOIlEVpCl5bKF6HSb6pDRzbEf-Fu1iU",
+    "title": "Arsenal v Manchester United: Premier League – live",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

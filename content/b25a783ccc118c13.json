@@ -63,6 +63,23 @@
   "date": "2026-12-10",
   "slug": "b25a783ccc118c13",
   "created_at": "2026-12-10T11:39:08.031445+05:30",
-  "image_retry_after": 1797883589,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b25a783ccc118c13-bcec0518308b.jpg",
+    "upload_pending": true,
+    "alt": "استقرار أسعار الذهب عالمياً وسط ترقب قرارات الاحتياطي الفيدرالي",
+    "source": "ASHARQ AL-AWSAT English",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCPj_pZvjFoKS3DKlWKMhAPRWPUGpB-r37Kelh84BRndp2AbG18Oz4k6dktiU",
+    "title": "Google Trends photo",
+    "author": "ASHARQ AL-AWSAT English",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

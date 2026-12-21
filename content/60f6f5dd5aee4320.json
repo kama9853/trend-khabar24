@@ -79,6 +79,23 @@
   "date": "2026-12-14",
   "slug": "60f6f5dd5aee4320",
   "created_at": "2026-12-14T17:15:18.976769+05:30",
-  "image_retry_after": 1797883547,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/60f6f5dd5aee4320-16c393ee70a9.jpg",
+    "upload_pending": true,
+    "alt": "Meta Services Including Facebook, Instagram and WhatsApp Experience Global Outage",
+    "source": "CNN",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQshk7_t4p3kMDmO14ddWq-4gR3qBKMTbDi2Nq0TyrcSc_jWWN0EqeE8n3Nvm0",
+    "title": "Google Trends photo",
+    "author": "CNN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

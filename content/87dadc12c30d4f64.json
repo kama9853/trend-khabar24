@@ -83,6 +83,23 @@
   "date": "2026-12-08",
   "slug": "87dadc12c30d4f64",
   "created_at": "2026-12-08T13:19:55.680369+05:30",
-  "image_retry_after": 1797883615,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/87dadc12c30d4f64-3631a3d02184.jpg",
+    "upload_pending": true,
+    "alt": "Kritik an Bill Kaulitz nach Moderation bei „Wetten, dass..?“",
+    "source": "Rolling Stone",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ3X2_MM7x6ks0xXcRTbrqYFf8BrYgyic8olqcgoL-xNjWrIpU96HytnyIzW4",
+    "title": "Google Trends photo",
+    "author": "Rolling Stone",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

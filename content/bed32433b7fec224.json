@@ -74,6 +74,23 @@
   "date": "2026-12-21",
   "slug": "bed32433b7fec224",
   "created_at": "2026-12-21T01:33:35.332674+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bed32433b7fec224-eda6129b7853.jpg",
+    "upload_pending": true,
+    "alt": "PSV Eindhoven News: Eredivisie Performance and Stadium Expansion Plans",
+    "source": "NU",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdxaGB3AbuvgFrF2ULjMGU3MzNXCDqKPV1f90OX162wkqyFECq0ViDJv3jrBI",
+    "title": "Google Trends photo",
+    "author": "NU",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -58,6 +58,23 @@
   "date": "2026-12-17",
   "slug": "d8907846fb7e1ad0",
   "created_at": "2026-12-17T08:33:57.628730+05:30",
-  "image_retry_after": 1797883516,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d8907846fb7e1ad0-d427c5d76fc9.jpg",
+    "upload_pending": true,
+    "alt": "पारंपरिक ऊथा मछली पकड़ने का उत्सव: तीन साल बाद हुआ आयोजन",
+    "source": "DinaMani",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBEKZ324WFo0OjbdfrWDBHF74VdRhM872BdxqB7XF5X9WhrRfnSl_uHbm3t1g",
+    "title": "Google Trends photo",
+    "author": "DinaMani",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

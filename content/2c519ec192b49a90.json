@@ -69,6 +69,23 @@
   "date": "2026-12-08",
   "slug": "2c519ec192b49a90",
   "created_at": "2026-12-08T13:15:09.632814+05:30",
-  "image_retry_after": 1797883615,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2c519ec192b49a90-3a1a24c0de00.jpg",
+    "upload_pending": true,
+    "alt": "Tyson Fury vs Anthony Joshua: UK Fight Time and Viewing Details",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5fERuTcXDcVUHHLW-N-q9EsO61kMZfYG3TCERMyB1Nr-AW3TSLw7IE1cHA6w",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

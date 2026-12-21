@@ -63,6 +63,23 @@
   "date": "2026-12-09",
   "slug": "0c8f97818201eb82",
   "created_at": "2026-12-09T08:20:55.074039+05:30",
-  "image_retry_after": 1797883605,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0c8f97818201eb82-d53f7ad2ab18.jpg",
+    "upload_pending": true,
+    "alt": "América de Cali e Atlético Bucaramanga empatam sem gols pelo Campeonato Colombiano",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGKvNaM70ZkcdPqcv7ZFyc9GQMxGHELnrUWO7XfAONIonF4jpKLG6_gRurEQ",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

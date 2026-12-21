@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "e815475d6a022485",
   "created_at": "2026-12-20T03:23:51.184894+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e815475d6a022485-e9e52b9b8a94.jpg",
+    "upload_pending": true,
+    "alt": "डोमिनिक लिवाकोविच के बार्सिलोना छोड़ने की खबरों पर एजेंट ने दी प्रतिक्रिया",
+    "source": "Barca Blaugranes",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxnOytF3tSocw1cUcEK4kPkc0PdWIykWmftGq269-8bkBZo__UhVeFrjqSCUY",
+    "title": "Google Trends photo",
+    "author": "Barca Blaugranes",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "ce5d201e19b2cf9a",
   "created_at": "2026-12-20T00:34:56.198077+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ce5d201e19b2cf9a-49146d25cbf9.jpg",
+    "upload_pending": true,
+    "alt": "Jamie Redknapp Praises Rising Liverpool Talent Trey Nyoni",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMxqa4tXDZBMWANMZcJLYw7yLL1V13DC1gTZLSgp_t1f9GOw9r7bglOu8xzfM",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

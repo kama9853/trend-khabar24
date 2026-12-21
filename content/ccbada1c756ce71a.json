@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "ccbada1c756ce71a",
   "created_at": "2026-12-21T07:28:26.063448+05:30",
-  "image_retry_after": 1797883434,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ccbada1c756ce71a-49074474147e.jpg",
+    "upload_pending": true,
+    "alt": "Iowa Women's Basketball Faces Northern Illinois in Non-Conference Finale",
+    "source": "Hawkeyes Wire",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwUU2vztpXIBxccRrFt6yvH6XJG78nuKB1S0vteWqaVofe5Y68kd5zeasZ9ts",
+    "title": "Google Trends photo",
+    "author": "Hawkeyes Wire",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "ad74e946a50b0d3c",
   "created_at": "2026-12-19T08:13:44.554671+05:30",
-  "image_retry_after": 1797883473,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ad74e946a50b0d3c-1621fd8693d0.jpg",
+    "upload_pending": true,
+    "alt": "野々村友紀子の活動と出演番組の話題まとめ",
+    "source": "WEBザテレビジョン",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc7sBi05IdLj5W3d7iNJFuVZJ5pLDH9qchMP5Thb976hCtPLg_RWg2EwOjajc",
+    "title": "Google Trends photo",
+    "author": "WEBザテレビジョン",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

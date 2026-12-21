@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "a853d7930f40f145",
   "created_at": "2026-12-08T13:21:41.676898+05:30",
-  "image_retry_after": 1797883614,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a853d7930f40f145-8a45e406e8ea.jpg",
+    "upload_pending": true,
+    "alt": "HDFC बैंक के वरिष्ठ प्रबंधन से राकेश सिंह ने दिया इस्तीफा",
+    "source": "www.marketscreener.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRh78shOGeXrQaD0DFxVHPi-6BWzDeYTf12gbAGozPqesj6GeKDyN-0S4jzyzs",
+    "title": "Google Trends photo",
+    "author": "www.marketscreener.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

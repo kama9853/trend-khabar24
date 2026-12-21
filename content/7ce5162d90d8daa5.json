@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "7ce5162d90d8daa5",
   "created_at": "2026-12-20T03:20:39.010820+05:30",
-  "image_retry_after": 1797883458,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7ce5162d90d8daa5-11243d76cff6.jpg",
+    "upload_pending": true,
+    "alt": "Cam Young Shares Details on Feedback from Jack Nicklaus",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTybbhOmdWCzwXrGUtVTdXoBblM3nX_Hk-kcEBzqNGOyHuqJKE0D7apH2KrArg",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

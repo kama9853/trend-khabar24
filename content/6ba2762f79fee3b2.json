@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "6ba2762f79fee3b2",
   "created_at": "2026-12-20T06:01:40.856092+05:30",
-  "image_retry_after": 1797883451,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6ba2762f79fee3b2-6ba042636cfa.jpg",
+    "upload_pending": true,
+    "alt": "WM der Lateinformationen 2026: Grün-Gold-Club Bremen holt Titel",
+    "source": "buten un binnen",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtNPWxVcKKaVsIo9h6jebuTezKGXhBW2pcfIjZO2bhGKrIwOnw00N0EkcN76k",
+    "title": "Google Trends photo",
+    "author": "buten un binnen",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

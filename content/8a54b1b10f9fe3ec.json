@@ -93,6 +93,23 @@
   "date": "2026-12-18",
   "slug": "8a54b1b10f9fe3ec",
   "created_at": "2026-12-18T14:35:15.172313+05:30",
-  "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8a54b1b10f9fe3ec-d45b76a013de.jpg",
+    "upload_pending": true,
+    "alt": "MotoGP : Raúl Fernández rejoint Ducati pour 2027",
+    "source": "France 24",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbgONoH0cwMyJxTvEEKwKxRpmtbpgfO-LaLg0ax77Bx-kLbAc0FCcuMT35Y3E",
+    "title": "Google Trends photo",
+    "author": "France 24",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

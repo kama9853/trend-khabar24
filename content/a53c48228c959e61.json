@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "a53c48228c959e61",
   "created_at": "2026-12-19T08:24:50.240721+05:30",
-  "image_retry_after": 1797883470,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a53c48228c959e61-6039766783f3.jpg",
+    "upload_pending": true,
+    "alt": "বাংলাদেশে শৈত্যপ্রবাহের প্রকোপ: তাপমাত্রা ৮.৮ ডিগ্রিতে",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLS1rj2YZAGMA_5kc9uCEeAr4QhqPcja6twAnU16_6-2mXvCoVW01PPq8GTWE",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

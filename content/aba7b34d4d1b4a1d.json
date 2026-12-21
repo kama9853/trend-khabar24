@@ -69,6 +69,23 @@
   "date": "2026-12-08",
   "slug": "aba7b34d4d1b4a1d",
   "created_at": "2026-12-08T01:49:08.590048+05:30",
-  "image_retry_after": 1797883620,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/aba7b34d4d1b4a1d-ae0e8ec03709.jpg",
+    "upload_pending": true,
+    "alt": "সেভিয়া বনাম মালাগা: আন্দালুসিয়ান ডার্বির লাইনআপ ও আপডেট",
+    "source": "101TV",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCj81ALKh_-YtzDSYtJIA78S2pa2P2gNa3LcqjykpVi7FP2n1P2Di0VEI66ZM",
+    "title": "Google Trends photo",
+    "author": "101TV",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

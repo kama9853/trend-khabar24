@@ -64,6 +64,23 @@
   "date": "2026-12-20",
   "slug": "02dd883169eb0f81",
   "created_at": "2026-12-20T21:30:09.324622+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/02dd883169eb0f81-26f9d005db11.jpg",
+    "upload_pending": true,
+    "alt": "Arsenal vs Manchester United: Confirmed Lineups and Match Details",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcaozNmheMGt0GY7MN7OWjEP8FFEgo-3IRzB5disysScoxmqGw-zCZiTe2QY4",
+    "title": "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

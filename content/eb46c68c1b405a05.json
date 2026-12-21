@@ -113,6 +113,23 @@
   "date": "2026-12-17",
   "slug": "eb46c68c1b405a05",
   "created_at": "2026-12-17T14:40:28.254720+05:30",
-  "image_retry_after": 1797883512,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/eb46c68c1b405a05-dc713240cd02.jpg",
+    "upload_pending": true,
+    "alt": "Trump vetoes Epstein files disclosure bill",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS1BUrSQNy3blBVGiSHVtDVUDinVYRI7a8BA2onTOC3e6w4Ird2sG-D3o2-V0",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

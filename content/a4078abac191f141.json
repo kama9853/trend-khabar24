@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "a4078abac191f141",
   "created_at": "2026-12-19T20:24:53.126848+05:30",
-  "image_retry_after": 1797883464,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a4078abac191f141-17bfc9820501.jpg",
+    "upload_pending": true,
+    "alt": "Bromley vs Bradford City: League One Match Preview",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp8NGSXdb14LmfWEnHALqczqBvPz1t3prhbXYR4lDO9S0JZV-yPWm0-AxOewA",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -80,6 +80,23 @@
   "date": "2026-12-17",
   "slug": "6cedd983de0bdb43",
   "created_at": "2026-12-17T08:20:25.766914+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6cedd983de0bdb43-0bf58c07d51a.jpg",
+    "upload_pending": true,
+    "alt": "उत्तर भारत में घना कोहरा और शीतलहर का प्रकोप, जनजीवन प्रभावित",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2P3AI2ZmqH4RB3jhciVxKizx0k1x0cwW4qYMfp6XtyouNAuPzk06W-0agI5o",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

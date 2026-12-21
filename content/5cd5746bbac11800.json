@@ -98,6 +98,23 @@
   "date": "2026-12-19",
   "slug": "5cd5746bbac11800",
   "created_at": "2026-12-19T08:14:46.430344+05:30",
-  "image_retry_after": 1797883473,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5cd5746bbac11800-7db7ea34ed87.jpg",
+    "upload_pending": true,
+    "alt": "MLS-Cup-Finale: Thomas Müller und Vancouver Whitecaps vor entscheidendem Spiel",
+    "source": "OneFootball",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2Yla-OdLbnDWywCpLkwo9CqR1qbfa3rLoM3FcyXhKYUer4j-zfPRwmOhJzzo",
+    "title": "Google Trends photo",
+    "author": "OneFootball",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

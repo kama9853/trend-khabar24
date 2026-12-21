@@ -83,6 +83,23 @@
   "date": "2026-12-10",
   "slug": "67d75864e246ed20",
   "created_at": "2026-12-10T11:31:35.288095+05:30",
-  "image_retry_after": 1797883591,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/67d75864e246ed20-ff1ce1c1e23b.jpg",
+    "upload_pending": true,
+    "alt": "Alex Pereira and Sergei Pavlovich Prepare for UFC 335 Showdown",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB-VaSWWep_LLj_Bqdl1XtjwAr5zDW3QARImR0AQg-3e3dEP1aGI0ikVoOrcY",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

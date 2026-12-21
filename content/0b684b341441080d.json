@@ -63,6 +63,23 @@
   "date": "2026-12-13",
   "slug": "0b684b341441080d",
   "created_at": "2026-12-13T13:43:39.494075+05:30",
-  "image_retry_after": 1797883562,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0b684b341441080d-be9ab1f72c1e.jpg",
+    "upload_pending": true,
+    "alt": "বাংলাদেশ বনাম সাউথ আফ্রিকা ক্রিকেট: বোলারদের ব্যর্থতায় কঠিন পরিস্থিতিতে টাইগাররা",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6V4CCXkN10N6K-_0qqzew8L5wXzTObSt9QCOfYgTHzyo87Sep-_BFZ8CV1IU",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

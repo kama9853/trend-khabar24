@@ -113,6 +113,23 @@
   "date": "2026-12-20",
   "slug": "bc577b8036835f7b",
   "created_at": "2026-12-20T00:24:50.804977+05:30",
-  "image_retry_after": 1797883461,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bc577b8036835f7b-df74ef3fee64.jpg",
+    "upload_pending": true,
+    "alt": "South Carolina vs. Maryland Men's Basketball Preview",
+    "source": "247Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREutVZxuYvVyqmx4cFA0UdM_azY8fiP4PUCiNxv5m6leSWkjZDspe9zvXrank",
+    "title": "Google Trends photo",
+    "author": "247Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

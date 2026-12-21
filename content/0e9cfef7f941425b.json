@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "0e9cfef7f941425b",
   "created_at": "2026-12-19T20:27:34.664200+05:30",
-  "image_retry_after": 1797883463,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0e9cfef7f941425b-6371ddb865fa.jpg",
+    "upload_pending": true,
+    "alt": "Assessora da vereadora Aava Santiago morre em acidente em Senador Canedo",
+    "source": "Jornal Opção",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG6PWKZAWtD8Es7mvNyEPywjHHbBdY1UwWOm6KzhbZxdCSq61AIWab_F_JBas",
+    "title": "Google Trends photo",
+    "author": "Jornal Opção",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

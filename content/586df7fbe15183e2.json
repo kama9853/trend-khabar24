@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "586df7fbe15183e2",
   "created_at": "2026-12-17T08:20:57.713221+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/586df7fbe15183e2-9f31882483b0.jpg",
+    "upload_pending": true,
+    "alt": "NBA Expansion Plans Involve Owners Linked to Former Vancouver Grizzlies",
+    "source": "Sportsnet.ca",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNfWVRRwB8fXJYRRroOZ_lIuA0ICTJHCJDrd5jtFv0SLYCcq2WdX-W-leOHPQ",
+    "title": "Google Trends photo",
+    "author": "Sportsnet.ca",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

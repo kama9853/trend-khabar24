@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "cbda229c97f60f89",
   "created_at": "2026-12-17T08:23:24.914100+05:30",
-  "image_retry_after": 1797883519,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cbda229c97f60f89-c68c530fc9c4.jpg",
+    "upload_pending": true,
+    "alt": "Toronto Raptors Star Scottie Barnes Exits Game Against Spurs with Knee Injury",
+    "source": "TSN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQheh5Paihbnd0dVMj8uwZ09oJh5I3inMK_QubfuJBrT1AdHpsbw5IKGelVCa4",
+    "title": "Google Trends photo",
+    "author": "TSN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

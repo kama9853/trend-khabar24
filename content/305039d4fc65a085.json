@@ -74,6 +74,23 @@
   "date": "2026-12-19",
   "slug": "305039d4fc65a085",
   "created_at": "2026-12-19T08:15:56.385566+05:30",
-  "image_retry_after": 1797883473,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/305039d4fc65a085-724f463a3fb4.jpg",
+    "upload_pending": true,
+    "alt": "Landman Season 3 First Look Photos and Casting Updates",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRk1gPRqHJDoDqIIMsDJ3yjQ7Qf18NkhdPjrMt3IBgr1ZoE1f7QJMmeke1tzk",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

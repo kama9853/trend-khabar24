@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "894e5c848e859d87",
   "created_at": "2026-12-19T08:10:25.433991+05:30",
-  "image_retry_after": 1797883475,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/894e5c848e859d87-aa8f11f8cfe9.jpg",
+    "upload_pending": true,
+    "alt": "Travis Head Century Keeps Australia and New Zealand Evenly Poised in Adelaide Test",
+    "source": "cricket.com.au",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-QI-i0afe2Ndb3ySE8neiSIJ0yegkXFAudpUSaCO32KDQjDziYjp4Daq0cJw",
+    "title": "Google Trends photo",
+    "author": "cricket.com.au",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

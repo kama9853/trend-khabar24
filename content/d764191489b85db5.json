@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "d764191489b85db5",
   "created_at": "2026-12-09T08:23:56.997270+05:30",
-  "image_retry_after": 1797883604,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d764191489b85db5-cb80701f4a43.jpg",
+    "upload_pending": true,
+    "alt": "UK Government Announces Social Media Ban for Under-16s",
+    "source": "Demokratis.co.id",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmIy4DBhMCxpJ4zCy_fmlqI33Y-T0P7WeXG-xpu_7FKydZMlOsdGWHBHHrXHg",
+    "title": "Google Trends photo",
+    "author": "Demokratis.co.id",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

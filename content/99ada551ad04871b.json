@@ -93,6 +93,23 @@
   "date": "2026-12-17",
   "slug": "99ada551ad04871b",
   "created_at": "2026-12-17T04:21:59.856488+05:30",
-  "image_retry_after": 1797883523,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/99ada551ad04871b-b58619080d06.jpg",
+    "upload_pending": true,
+    "alt": "Carabao Cup Semi-Final Draw: Details and Schedule",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShSsqZQvoLC8sUhlEMFFaGi9OA3MmZ6NA7z3ls8iz2AjyRPb3uePped9Ir1aM",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

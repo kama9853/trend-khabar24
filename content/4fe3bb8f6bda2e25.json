@@ -73,6 +73,23 @@
   "date": "2026-12-10",
   "slug": "4fe3bb8f6bda2e25",
   "created_at": "2026-12-10T11:54:15.100143+05:30",
-  "image_retry_after": 1797883585,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4fe3bb8f6bda2e25-8031e898310f.jpg",
+    "upload_pending": true,
+    "alt": "এবিজি মিডিয়া কাপ ফুটবল: টানা চার জয়ে শেষ ষোলোতে সমকাল",
+    "source": "SAMAKAL",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvp8J7m5lVyKAVq7-Ijyx_f5S6ZO4l1EDQXbjRNpyrydOvWEPeIfNSzRak6GM",
+    "title": "Google Trends photo",
+    "author": "SAMAKAL",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

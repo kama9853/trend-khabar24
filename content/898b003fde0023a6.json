@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "898b003fde0023a6",
   "created_at": "2026-12-18T01:57:20.913655+05:30",
-  "image_retry_after": 1797883497,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/898b003fde0023a6-9c81de9b8d5b.jpg",
+    "upload_pending": true,
+    "alt": "Is Coronation Street on tonight? ITV schedule changes explained",
+    "source": "Digital Spy",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSumwkQm7-62Psk6VOCAMPI21w-jO5NRnM8nsmv1Akv07_KO9FQqgsaJ2erevs",
+    "title": "Google Trends photo",
+    "author": "Digital Spy",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

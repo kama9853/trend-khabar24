@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "3a631aaea2a4d3b7",
   "created_at": "2026-12-20T16:58:16.029579+05:30",
-  "image_retry_after": 1797883446,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3a631aaea2a4d3b7-472a3c7aefa6.jpg",
+    "upload_pending": true,
+    "alt": "দেশের বাজারে স্বর্ণের দাম কমল: ভরিতে ৩ হাজার ১৫০ টাকা হ্রাস",
+    "source": "The Daily Ittefaq",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2l_2VKGCi2oILJUNmpx9zgS5iZrUZNJEwR7yP5O6HsbWSQ_Az88a4Ifpw55Q",
+    "title": "Google Trends photo",
+    "author": "The Daily Ittefaq",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-18",
   "slug": "cae6f58cce2c5b2c",
   "created_at": "2026-12-18T21:17:52.618084+05:30",
-  "image_retry_after": 1797883480,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cae6f58cce2c5b2c-1a665270a257.jpg",
+    "upload_pending": true,
+    "alt": "ارتفاع صادرات الصين من الوقود المكرر بنسبة 12% في نوفمبر",
+    "source": "العربية",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST8GJPGBZKPTUnFkpaKBUcUDdZ9yNTlJid5rUSjl2fS_v4ERzQ5C72J6P06wY",
+    "title": "Google Trends photo",
+    "author": "العربية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

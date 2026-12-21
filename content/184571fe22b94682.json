@@ -64,6 +64,23 @@
   "date": "2026-12-20",
   "slug": "184571fe22b94682",
   "created_at": "2026-12-20T05:51:25.334447+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/184571fe22b94682-03824b47965b.jpg",
+    "upload_pending": true,
+    "alt": "مواجهة روما ويوفنتوس في الدوري الإيطالي: تفاصيل اللقاء والنتائج",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSszyP64ip_ALDjzn88KdZYaPZQ3EEJ4Mpu39eMCkDl9FdPokBNZp8TqwpBUI",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

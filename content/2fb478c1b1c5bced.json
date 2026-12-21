@@ -68,6 +68,23 @@
   "date": "2026-12-09",
   "slug": "2fb478c1b1c5bced",
   "created_at": "2026-12-09T08:11:31.598044+05:30",
-  "image_retry_after": 1797883608,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2fb478c1b1c5bced-14cb9239a07a.jpg",
+    "upload_pending": true,
+    "alt": "सबरीमाला मंदिर में भारी भीड़: स्पॉट बुकिंग पर रोक और दर्शन व्यवस्था में बदलाव की मांग",
+    "source": "Asianet News Malayalam",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR60H0JQrr8wEuLxwIhzALiGXZvhsmAeEyoSugKw1l-9gpfq79Xv6z6W6XoRv8",
+    "title": "Google Trends photo",
+    "author": "Asianet News Malayalam",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

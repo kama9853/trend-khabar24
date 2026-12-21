@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "7652a33f21f86468",
   "created_at": "2026-12-18T08:14:07.152248+05:30",
-  "image_retry_after": 1797883492,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7652a33f21f86468-d1193daf2fda.jpg",
+    "upload_pending": true,
+    "alt": "San Francisco 49ers Tackle Trent Williams Rejects 'Unstoppable' Label",
+    "source": "NBC Sports Bay Area & California",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLueK5tbUmj_JiTHGnJ3mIoU-wOc9trvTlyleHZ0c6CZ1YslTNFd9A194n4fs",
+    "title": "49ers overreactions: Is prime-time matchup vs. struggling Chargers a trap game?",
+    "author": "NBC Sports Bay Area & California",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

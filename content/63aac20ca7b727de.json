@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "63aac20ca7b727de",
   "created_at": "2026-12-21T01:30:08.805835+05:30",
-  "image_retry_after": 1797883439,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/63aac20ca7b727de-de643e76bce0.jpg",
+    "upload_pending": true,
+    "alt": "ইউনিয়ন সেন্ট-গিলোইস বনাম ক্লাব ব্রুগ: হাইভোল্টেজ ম্যাচের লড়াই",
+    "source": "Goal.com",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTw1T5jxYVE1mWFaQC-OFR00X2pHBcMIilU6XrO8qxoeK4whJYoPRz2HjekV3g",
+    "title": "Google Trends photo",
+    "author": "Goal.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

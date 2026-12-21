@@ -113,6 +113,23 @@
   "date": "2026-12-11",
   "slug": "ca70f8e5ed2f7cef",
   "created_at": "2026-12-11T03:13:07.704638+05:30",
-  "image_retry_after": 1797883584,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ca70f8e5ed2f7cef-c23da9776b29.jpg",
+    "upload_pending": true,
+    "alt": "Resultados del sorteo de la Bonoloto del 10 de diciembre de 2026",
+    "source": "EL PAÍS",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0Kem73BLKljA-RJjch4UXM8N44FWB0p2lDfiCJSOHPg5--Q_HOdd73EY55Bs",
+    "title": "Bonoloto: comprobar sorteo del jueves 10 de diciembre",
+    "author": "EL PAÍS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

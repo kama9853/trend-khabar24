@@ -83,6 +83,23 @@
   "date": "2026-12-16",
   "slug": "0ffa2a0277a85a6b",
   "created_at": "2026-12-16T21:05:18.617006+05:30",
-  "image_retry_after": 1797883526,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0ffa2a0277a85a6b-924f86483538.jpg",
+    "upload_pending": true,
+    "alt": "পিএসএলে চুক্তিবদ্ধ হলেও আইপিএল নিলামে থাকছেন পাথুম নিশাঙ্কা",
+    "source": "NDTV Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIzKXQS35fYR_fsVjZoqfxIKSMohfb5l-L045cecMFKO9CH6N3Zw_IhO696w8",
+    "title": "Google Trends photo",
+    "author": "NDTV Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

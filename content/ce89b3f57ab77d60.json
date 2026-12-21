@@ -63,6 +63,23 @@
   "date": "2026-12-17",
   "slug": "ce89b3f57ab77d60",
   "created_at": "2026-12-17T14:38:59.889665+05:30",
-  "image_retry_after": 1797883513,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ce89b3f57ab77d60-7051d607ebaf.jpg",
+    "upload_pending": true,
+    "alt": "Previsão do tempo em SP: quinta-feira segue com instabilidade",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2SVtxbA93dWu9VzQ0Asz9aVh7NoVQvwkL3JJbpBzXdZUnyNeNTUNxp8Y0lx8",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

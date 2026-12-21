@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "7942a0eb4eeb06b8",
   "created_at": "2026-12-12T10:16:43.123897+05:30",
-  "image_retry_after": 1797883574,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7942a0eb4eeb06b8-c153a16a3b4d.jpg",
+    "upload_pending": true,
+    "alt": "Jaylen Brown Remains Sidelined Following NBA Cup Break",
+    "source": "PhillyVoice",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC1QhnDLn9f4YhZN6c8yZhfgEL8LlZstqk--9r626VycitYan9omNh7svaREY",
+    "title": "Google Trends photo",
+    "author": "PhillyVoice",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

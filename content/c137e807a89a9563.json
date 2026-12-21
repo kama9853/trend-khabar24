@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "c137e807a89a9563",
   "created_at": "2026-12-14T05:17:24.667012+05:30",
-  "image_retry_after": 1797883555,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c137e807a89a9563-afb348b710a1.jpg",
+    "upload_pending": true,
+    "alt": "マクドナルドと「鬼滅の刃」がコラボ！クルー姿のフィギュアが抽選販売へ",
+    "source": "毎日新聞",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7IZr06YsA8pfQY9UsrkZO7fCbAhkTAYaKCI47GPjrbv5sTJU__tNInYgfVy8",
+    "title": "オリコンニュース：マクドナルド×『鬼滅の刃』コラボ 新CMに炭治郎＆善逸＆伊之助＆煉獄ら登場",
+    "author": "毎日新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

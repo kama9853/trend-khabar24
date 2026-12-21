@@ -114,6 +114,23 @@
   "date": "2026-12-14",
   "slug": "419ca23816767742",
   "created_at": "2026-12-14T17:27:59.090753+05:30",
-  "image_retry_after": 1797883543,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/419ca23816767742-fabf180ac9b9.jpg",
+    "upload_pending": true,
+    "alt": "إيفانكا ترامب ترفض عرض والدها لتولي منصب سفيرة واشنطن لدى الأمم المتحدة",
+    "source": "العربية",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb8CuTbQd2MThMRrEwSzexLu0LoF-1Wi7PrJ2WYHEkqVisNKbN8AMdP6Zy_S8",
+    "title": "Google Trends photo",
+    "author": "العربية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

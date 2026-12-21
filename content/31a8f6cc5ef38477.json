@@ -79,6 +79,23 @@
   "date": "2026-12-09",
   "slug": "31a8f6cc5ef38477",
   "created_at": "2026-12-09T21:10:08.294560+05:30",
-  "image_retry_after": 1797883598,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/31a8f6cc5ef38477-89bbae25c17a.jpg",
+    "upload_pending": true,
+    "alt": "Stellantis Vigo negocia un ERTE de 85 días para 2027 ante la crisis de producción",
+    "source": "20 Minutos",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPn-ng_Bulp4psiubWBBzbWs4lZ8qklrj33ApvrANGu3NeXjYk55yxVmvQHA",
+    "title": "Google Trends photo",
+    "author": "20 Minutos",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

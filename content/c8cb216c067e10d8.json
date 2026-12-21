@@ -88,6 +88,23 @@
   "date": "2026-12-16",
   "slug": "c8cb216c067e10d8",
   "created_at": "2026-12-16T09:54:30.277602+05:30",
-  "image_retry_after": 1797883531,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c8cb216c067e10d8-585061be8ad2.jpg",
+    "upload_pending": true,
+    "alt": "第105回全国高校サッカー選手権：組み合わせと注目校の動向",
+    "source": "Olympic Channel",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr9CJ0IbI0eoIPZ8QktMu020ftcfhn2INozgI3KdGSKCvhDxbWlVMTxNe5rm8",
+    "title": "Google Trends photo",
+    "author": "Olympic Channel",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

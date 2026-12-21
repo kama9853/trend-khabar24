@@ -79,6 +79,25 @@
   "slug": "cfc91845b24a4a83",
   "created_at": "2026-12-17T04:24:37.557934+05:30",
   "image": {
+    "path": "images/cfc91845b24a4a83-1c8d8a803573.jpg",
+    "upload_pending": true,
+    "alt": "Kegelrobben auf Helgoland: NDR startet Livestream aus der Kinderstube",
+    "source": "NDR.de",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTqDoFjyezlVAnD6pygupAW203kG-M1lhV7ykgrkFNNRS0WOwSCq34_sU4YhE",
+    "title": "Google Trends photo",
+    "author": "NDR.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Halichoerus-grypus-Helgoland-1-Maseltov.jpg",
     "source": "https://commons.wikimedia.org/w/index.php?curid=47157182",
     "author": "Maseltov",
@@ -95,7 +114,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883522,
-  "image_retry_version": 23
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "0b7b31a1d67930e9",
   "created_at": "2026-12-20T05:58:33.076354+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0b7b31a1d67930e9-b5da404ca155.jpg",
+    "upload_pending": true,
+    "alt": "Josh Jobe ruled out for Seahawks vs. Eagles Week 15 clash",
+    "source": "AOL.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnig1fljVldW0RzdpEk6SSWmGp8Y_RtxSO9agzK2rz8V2v3KELwbe2x1kZC4c",
+    "title": "Google Trends photo",
+    "author": "AOL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,6 +74,23 @@
   "date": "2026-12-10",
   "slug": "64a6786eddbf5f07",
   "created_at": "2026-12-10T11:49:37.358924+05:30",
-  "image_retry_after": 1797883586,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/64a6786eddbf5f07-ba738166e06f.jpg",
+    "upload_pending": true,
+    "alt": "Gold Price Today: Markets React to Federal Reserve Interest Rate Outlook",
+    "source": "TradingView",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
+    "title": "Google Trends photo",
+    "author": "TradingView",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

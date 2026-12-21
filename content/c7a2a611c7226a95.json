@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "c7a2a611c7226a95",
   "created_at": "2026-12-19T14:18:04.098740+05:30",
-  "image_retry_after": 1797883468,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c7a2a611c7226a95-fd0b1169cf49.jpg",
+    "upload_pending": true,
+    "alt": "نيللي كريم تواجه مضايقات من شبيهتها في عيد ميلادها",
+    "source": "العربية",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLZ1af0tIX9_fr_ZzPmCs3wEVjEIjdN1mu0XmFYyClbBHsOGC4R3Rl9ASa8vg",
+    "title": "Google Trends photo",
+    "author": "العربية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

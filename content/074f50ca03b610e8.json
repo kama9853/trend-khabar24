@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "074f50ca03b610e8",
   "created_at": "2026-12-20T00:22:41.298181+05:30",
-  "image_retry_after": 1797883462,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/074f50ca03b610e8-d32ee098bc9d.jpg",
+    "upload_pending": true,
+    "alt": "এএফসি বোর্নমাউথ বনাম কভেন্ট্রি সিটি: ১-১ গোলে ড্র",
+    "source": "Sky Sports",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwwqhFNzcjf4lVsSuGi3X2LbtqFM8NuhZye2PwSKynUmJYIpV8euXRZyX3KUM",
+    "title": "Bournemouth 1-1 Coventry: Tatsuhiro Sakamoto's late header earns Sky Blues first away point of season",
+    "author": "Sky Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

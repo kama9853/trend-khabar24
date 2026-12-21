@@ -73,6 +73,23 @@
   "date": "2026-12-19",
   "slug": "722e4b4349f048ca",
   "created_at": "2026-12-19T08:11:52.940698+05:30",
-  "image_retry_after": 1797883474,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/722e4b4349f048ca-501d06a0065f.jpg",
+    "upload_pending": true,
+    "alt": "Harry Grant NRL future: Gold Coast Titans linked to major contract offer",
+    "source": "The Courier Mail",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5WhXO3YbZV6r_mFg2VsjfUH_lfuktwdhbjt1gGQXsdtCAzW4X36xLXMXvxb0",
+    "title": "Google Trends photo",
+    "author": "The Courier Mail",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

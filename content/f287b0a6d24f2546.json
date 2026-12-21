@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "f287b0a6d24f2546",
   "created_at": "2026-12-18T08:23:38.218444+05:30",
-  "image_retry_after": 1797883489,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f287b0a6d24f2546-6e1905787338.jpg",
+    "upload_pending": true,
+    "alt": "पंजाब किंग्स मार्को जानसेन के खिलाफ कानूनी कार्रवाई की तैयारी में",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtVT3ZR2Lnog7GKvgm5UEMyvUQys8SCTvIjOebsJ7tSjCBVsO7PeNiejssRHM",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

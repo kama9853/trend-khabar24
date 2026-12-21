@@ -83,6 +83,23 @@
   "date": "2026-12-13",
   "slug": "9ed74aa1215989b3",
   "created_at": "2026-12-13T01:14:21.829213+05:30",
-  "image_retry_after": 1797883567,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9ed74aa1215989b3-955cb92b10fa.jpg",
+    "upload_pending": true,
+    "alt": "Amber Holland Advances to Gold Medal Match at 2026 Canadian Senior Curling Championships",
+    "source": "Curling Canada",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTONLquB5N-6Nm2nkYBBncxZCS4GSUot-tYY-a5ibVYO84bvtqUbd5fsOGFHEM",
+    "title": "Google Trends photo",
+    "author": "Curling Canada",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

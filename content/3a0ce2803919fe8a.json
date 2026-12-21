@@ -70,6 +70,23 @@
   "date": "2026-12-20",
   "slug": "3a0ce2803919fe8a",
   "created_at": "2026-12-20T05:57:58.308500+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3a0ce2803919fe8a-27f960526785.jpg",
+    "upload_pending": true,
+    "alt": "SA20 2027: जॉबर्ग सुपर किंग्स के लिए बड़े बदलाव, जेम्स विंस बने कप्तान और डुआन यानसन बाहर",
+    "source": "Sportstar",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSt6kh18isUExsOAs6Ld92ZIuAcQCXZ-sHlJGzFUs9uAOUKeqQRvo5VPrS6sA",
+    "title": "Google Trends photo",
+    "author": "Sportstar",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

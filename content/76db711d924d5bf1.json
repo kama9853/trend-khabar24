@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "76db711d924d5bf1",
   "created_at": "2026-12-21T01:36:45.727362+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/76db711d924d5bf1-73cd33c03a47.jpg",
+    "upload_pending": true,
+    "alt": "Getafe Secure Victory Against Levante in LaLiga Clash",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThjS_-257R9jzkKsuY-BcHd4r5HmbVMsg0m2bKWkQ84kDaTkeji1NIeXhHQ68",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

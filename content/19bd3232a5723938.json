@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "19bd3232a5723938",
   "created_at": "2026-12-13T01:05:49.435961+05:30",
-  "image_retry_after": 1797883570,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/19bd3232a5723938-1415049b309b.jpg",
+    "upload_pending": true,
+    "alt": "শ্রেয়াস আইয়ারের ফর্ম ও ভবিষ্যৎ নিয়ে ক্রিকেট মহলে আলোচনা",
+    "source": "Cricbuzz",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFazS44BPwe1Cqgel0GsUwEbuIZaKyWShQTqoWxCPe5omFlF4IAOR5d-5Rgx4",
+    "title": "Google Trends photo",
+    "author": "Cricbuzz",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "a946582a9c1b5291",
   "created_at": "2026-12-19T20:26:31.668842+05:30",
-  "image_retry_after": 1797883463,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a946582a9c1b5291-778a6d4ca6c5.jpg",
+    "upload_pending": true,
+    "alt": "Matias Fernandez-Pardo's Performance and Future at Newcastle United",
+    "source": "Yahoo Sports",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsGhMpzhX_brvFClaIQdipnQ37RUE3XQaU9PFbeWnRzTpu3ywNzNznAwHEluQ",
+    "title": "Google Trends photo",
+    "author": "Yahoo Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

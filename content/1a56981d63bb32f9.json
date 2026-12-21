@@ -68,6 +68,23 @@
   "date": "2026-12-15",
   "slug": "1a56981d63bb32f9",
   "created_at": "2026-12-15T14:31:32.577571+05:30",
-  "image_retry_after": 1797883540,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1a56981d63bb32f9-2e65341e90c9.jpg",
+    "upload_pending": true,
+    "alt": "Lakers vencem New Orleans Pelicans com destaque para contra-ataques",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInVvn8HWCrNH4dTTeTGPzD82QxjcXGbaET3Xuy43P8rrFT7KxqYJOGjBdEj0",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

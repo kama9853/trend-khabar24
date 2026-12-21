@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "c7bc007429d1e727",
   "created_at": "2026-12-17T14:41:11.965943+05:30",
-  "image_retry_after": 1797883512,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c7bc007429d1e727-05a2b1a46342.jpg",
+    "upload_pending": true,
+    "alt": "Kiko Rivera confirma que pasará la Nochebuena con Isabel Pantoja",
+    "source": "Novamas",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhZCXItDGkDYTLKK-CsRtrBJtR6TFx0B7dWrhXLM_Ui-kSkrXQo2t9DquUjZA",
+    "title": "Así pasarán la Navidad Isa Pantoja y Kiko Rivera: planes separados pese a su reconciliación",
+    "author": "Novamas",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

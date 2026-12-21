@@ -84,6 +84,23 @@
   "date": "2026-12-08",
   "slug": "0cc12485d4a52b5c",
   "created_at": "2026-12-08T01:48:01.352103+05:30",
-  "image_retry_after": 1797883620,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0cc12485d4a52b5c-46ce277f414a.jpg",
+    "upload_pending": true,
+    "alt": "ETF-Anlage: Aktuelle Entwicklungen und Tipps für Anleger",
+    "source": "WELT",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfKO4pQwVO3eJ0OvAupWe1GN_tF39-DQ87HxIwOxhr-s-Wg1TNh2zTl3Ltw_U",
+    "title": "Google Trends photo",
+    "author": "WELT",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "28ca03843dc9b52c",
   "created_at": "2026-12-20T00:29:30.940883+05:30",
-  "image_retry_after": 1797883460,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/28ca03843dc9b52c-e5ad15b209e8.jpg",
+    "upload_pending": true,
+    "alt": "RBライプツィヒ対ドルトムント：ブンデスリーガ第14節の注目対決",
+    "source": "ライブドアニュース",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3HakKKWt2yrYEbQa3s8UxmNdEM9TDIwSVIgWPoDRi4GhmN4uovh0SU0oPQoA",
+    "title": "Google Trends photo",
+    "author": "ライブドアニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -88,6 +88,23 @@
   "date": "2026-12-08",
   "slug": "451b340797df762b",
   "created_at": "2026-12-08T01:51:01.445251+05:30",
-  "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/451b340797df762b-dec69dae5381.jpg",
+    "upload_pending": true,
+    "alt": "Fiorentina y Cagliari empatan en la jornada 14 de la Serie A",
+    "source": "La Gazzetta dello Sport",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdd67oYFhdA_3Bx46InP_N17KsjpGe2d4rBraAsxQ5mS222H4CHDPMCwSs6L0",
+    "title": "Google Trends photo",
+    "author": "La Gazzetta dello Sport",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

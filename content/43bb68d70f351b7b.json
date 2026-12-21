@@ -84,6 +84,23 @@
   "date": "2026-12-11",
   "slug": "43bb68d70f351b7b",
   "created_at": "2026-12-11T03:19:39.019500+05:30",
-  "image_retry_after": 1797883582,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/43bb68d70f351b7b-da537c5cf069.jpg",
+    "upload_pending": true,
+    "alt": "الكنيست يمنح الثقة لحكومة غادي آيزنكوت منهياً حقبة نتنياهو",
+    "source": "الجزيرة نت",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMfAhEUnoRtyJ32Q31N3o-J7Dcto8F5lVEx7M2LG501KGh3C8960_h35AzCXQ",
+    "title": "Google Trends photo",
+    "author": "الجزيرة نت",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

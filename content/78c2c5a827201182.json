@@ -84,6 +84,23 @@
   "date": "2026-12-14",
   "slug": "78c2c5a827201182",
   "created_at": "2026-12-14T05:16:57.135752+05:30",
-  "image_retry_after": 1797883555,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/78c2c5a827201182-9a41e927d3f7.jpg",
+    "upload_pending": true,
+    "alt": "El Bayern de Múnich entra en crisis tras una nueva derrota en la Bundesliga",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI6E6wqxUsGn6typhjmX5WAxJCYLd6NGEOonhz7LoPg-K8PeAP0Le1_QUzolw",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

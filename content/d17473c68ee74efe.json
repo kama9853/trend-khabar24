@@ -78,6 +78,23 @@
   "date": "2026-12-13",
   "slug": "d17473c68ee74efe",
   "created_at": "2026-12-13T13:56:02.296682+05:30",
-  "image_retry_after": 1797883558,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d17473c68ee74efe-f80798d2a893.jpg",
+    "upload_pending": true,
+    "alt": "Alex Laferriere Records Two Points in Recent Los Angeles Kings Matchup",
+    "source": "NHL.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKddULmUKXdtxUhbc-JDIN9osclkzRGqnjRTfb0FKgF6s953SLMQalvr8LxK4",
+    "title": "Google Trends photo",
+    "author": "NHL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

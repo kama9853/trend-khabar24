@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "e3da07b680ed1098",
   "created_at": "2026-12-19T05:15:46.673893+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e3da07b680ed1098-206d1e1d6511.jpg",
+    "upload_pending": true,
+    "alt": "AEMC Approves $133 Million National Rollout of 14,000 EV Chargers",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREhftmnBmgI8Pf6DWs2q-93EqtNxCQW-T9TTPA0FWjoNcAPZrRyuQDGRW67YI",
+    "title": "Google Trends photo",
+    "author": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

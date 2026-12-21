@@ -88,6 +88,23 @@
   "date": "2026-12-14",
   "slug": "9de6e91eb7969d13",
   "created_at": "2026-12-14T17:26:42.367449+05:30",
-  "image_retry_after": 1797883544,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9de6e91eb7969d13-a9c439883751.jpg",
+    "upload_pending": true,
+    "alt": "Prime Video Unveils Vought Rising Prequel Featuring Soldier Boy",
+    "source": "Ars Technica",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm26RaUEdmDHGXPNJ0h_9v2i01nQ_KDIGbgf-3AKcG_3ThJptCOVuLi39KN88",
+    "title": "Google Trends photo",
+    "author": "Ars Technica",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

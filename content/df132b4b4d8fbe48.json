@@ -69,5 +69,23 @@
   "date": "2026-12-21",
   "slug": "df132b4b4d8fbe48",
   "created_at": "2026-12-21T13:56:12.784749+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/df132b4b4d8fbe48-560f012590a4.jpg",
+    "upload_pending": true,
+    "alt": "বাংলাদেশি টাকার বিপরীতে বিভিন্ন বৈদেশিক মুদ্রার বিনিময় হার বৃদ্ধি",
+    "source": "Ntvbd",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbTXBgX7ywu60KeTF8xSJxhsfzWCCQ2jxo75y7j5RuxAKqkCmeAxYmJgN4tVg",
+    "title": "Google Trends photo",
+    "author": "Ntvbd",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

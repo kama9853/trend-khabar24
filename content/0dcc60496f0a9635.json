@@ -62,6 +62,23 @@
   "date": "2026-12-16",
   "slug": "0dcc60496f0a9635",
   "created_at": "2026-12-16T09:48:32.953335+05:30",
-  "image_retry_after": 1797883532,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0dcc60496f0a9635-eb4f18f5550b.jpg",
+    "upload_pending": true,
+    "alt": "বুধবার রাজধানীর যেসব মার্কেট বন্ধ",
+    "source": "The Business Standard",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDm78bRMfZXkgaiXN4d0qDbwGcCnOq8KW7mekKWTtoTyUMs3qGBAmgypW0LQ4",
+    "title": "Google Trends photo",
+    "author": "The Business Standard",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

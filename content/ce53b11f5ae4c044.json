@@ -63,6 +63,23 @@
   "date": "2026-12-12",
   "slug": "ce53b11f5ae4c044",
   "created_at": "2026-12-12T10:24:17.628771+05:30",
-  "image_retry_after": 1797883574,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ce53b11f5ae4c044-9b64cc1a3bbd.jpg",
+    "upload_pending": true,
+    "alt": "بوسطن سيلتيكس يتغلب على سان أنطونيو سبيرز في دوري كرة السلة الأمريكي",
+    "source": "NBA.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStG1vPJ9x457wqKcVnzJSj8Or37MJ5PK16saRvEe4-zVgZ5YwiG1U2YTTVRBE",
+    "title": "Google Trends photo",
+    "author": "NBA.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

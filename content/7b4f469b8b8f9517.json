@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "7b4f469b8b8f9517",
   "created_at": "2026-12-18T14:27:03.649104+05:30",
-  "image_retry_after": 1797883486,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7b4f469b8b8f9517-070687d7716c.jpg",
+    "upload_pending": true,
+    "alt": "El Banco de Japón eleva los tipos de interés al 1,5% ante el repunte de la inflación",
+    "source": "EL PAÍS",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWPidCU6XqDyqM9iCLQfiahtQFA3WZOr2tYvgSJauJ0yJJy7_wAY7rMQEn8Rs",
+    "title": "Google Trends photo",
+    "author": "EL PAÍS",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

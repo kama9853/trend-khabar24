@@ -73,6 +73,23 @@
   "date": "2026-12-18",
   "slug": "dc67be3f29d06525",
   "created_at": "2026-12-18T08:18:20.033142+05:30",
-  "image_retry_after": 1797883491,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dc67be3f29d06525-abb69ccb685a.jpg",
+    "upload_pending": true,
+    "alt": "Kaelon Black Scores Touchdown for San Francisco 49ers in Thursday Night Football",
+    "source": "Touchdown Wire",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyWuy9nogfI4xOLRLfqFf4554cJXULLbP2kloYqDzLZPYkcvfx0Lfa63fjkxc",
+    "title": "Google Trends photo",
+    "author": "Touchdown Wire",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

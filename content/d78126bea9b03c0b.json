@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "d78126bea9b03c0b",
   "created_at": "2026-12-20T16:38:44.511368+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d78126bea9b03c0b-5c557a746d79.jpg",
+    "upload_pending": true,
+    "alt": "القنصلية السودانية في جدة توضح ضوابط الترحيل الطوعي للمواطنين",
+    "source": "CNN Arabic",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQn_R6vnvvtVjAKqlo1fGQgzImleY_h68pLe70hqmJTQFHW63EtqEv9El2pw",
+    "title": "Google Trends photo",
+    "author": "CNN Arabic",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

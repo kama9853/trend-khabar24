@@ -88,6 +88,23 @@
   "date": "2026-12-19",
   "slug": "b1b2dbac81baac82",
   "created_at": "2026-12-19T05:16:21.993413+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b1b2dbac81baac82-73661953772c.jpg",
+    "upload_pending": true,
+    "alt": "Virginia Fonseca curte passeio de luxo em iate e recebe buquê gigante em Dubai",
+    "source": "Globo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTICLHr8mbelaLyxofKls1tpBsRwSHN57G7-Mo5S4l4RMm-TBKa0NTB2f_A2Rw",
+    "title": "Google Trends photo",
+    "author": "Globo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

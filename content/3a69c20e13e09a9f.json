@@ -78,6 +78,23 @@
   "date": "2026-12-21",
   "slug": "3a69c20e13e09a9f",
   "created_at": "2026-12-21T04:34:08.426238+05:30",
-  "image_retry_after": 1797883437,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3a69c20e13e09a9f-baa87ff463e9.jpg",
+    "upload_pending": true,
+    "alt": "Sacramento Kings Face Miami Heat in December 20 NBA Matchup",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTshLfn1l3Lf_lY2YzYYyLQN8r7pbI-wUFCxNCQMd61Kqh7g86AOULBjs22QWw",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

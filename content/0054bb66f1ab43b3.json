@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "0054bb66f1ab43b3",
   "created_at": "2026-12-18T08:19:29.160462+05:30",
-  "image_retry_after": 1797883490,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0054bb66f1ab43b3-5c0f0eacb563.jpg",
+    "upload_pending": true,
+    "alt": "Pitt Volleyball Star Izzy Starck Earns AVCA All-American Honors",
+    "source": "ESPN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_2rI0fnWz6jA4h1_8mPG55gU77JBQjccanxGv46t950S9aHM5lSLcGHPrJNM",
+    "title": "Google Trends photo",
+    "author": "ESPN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

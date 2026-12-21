@@ -108,6 +108,23 @@
   "date": "2026-12-17",
   "slug": "683967afc61f5d4e",
   "created_at": "2026-12-17T21:46:41.891857+05:30",
-  "image_retry_after": 1797883504,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/683967afc61f5d4e-1c5833ceed99.jpg",
+    "upload_pending": true,
+    "alt": "ولي العهد يتسلم أول نسخة من الجنيه العربي السعودي المصنوع من الذهب البنفسجي",
+    "source": "عكاظ",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrl1HDBvLXL2Zmk7lSnZPfHQEE63eafnK7eRSpuGafmp40niv62SOABal-dUM",
+    "title": "Google Trends photo",
+    "author": "عكاظ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

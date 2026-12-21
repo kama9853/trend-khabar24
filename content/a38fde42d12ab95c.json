@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "a38fde42d12ab95c",
   "created_at": "2026-12-17T21:22:51.722737+05:30",
-  "image_retry_after": 1797883507,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a38fde42d12ab95c-8f0e3d526cf3.jpg",
+    "upload_pending": true,
+    "alt": "Marvel Studios Confirms Production Underway for Avengers: Secret Wars",
+    "source": "Lifestyle Asia Hong Kong",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuxRjWmKqKAs9KJRgyOzzqn4IExGis3ls9DQrTWp3ch0Z1dlzcPpLBP8dZVY0",
+    "title": "Google Trends photo",
+    "author": "Lifestyle Asia Hong Kong",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

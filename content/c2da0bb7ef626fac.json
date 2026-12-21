@@ -103,6 +103,23 @@
   "date": "2026-12-09",
   "slug": "c2da0bb7ef626fac",
   "created_at": "2026-12-09T21:20:10.365729+05:30",
-  "image_retry_after": 1797883594,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c2da0bb7ef626fac-fa4074d3c2fb.jpg",
+    "upload_pending": true,
+    "alt": "Jennifer Lopez en concert à la Plenitude Arena : les détails de la prévente",
+    "source": "Ouest-France",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3iT4cgdVo3ivW93wTEEnTjrzeQRLqGCGq6ggq8nqR6TGgtQhzOONVOQzHlAw",
+    "title": "Jennifer Lopez en concert à la Plenitude Arena près de Paris : la prévente de ce show unique aura lieu ce mercredi",
+    "author": "Ouest-France",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

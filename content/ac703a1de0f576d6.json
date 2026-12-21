@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "ac703a1de0f576d6",
   "created_at": "2026-12-20T05:52:10.663453+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ac703a1de0f576d6-ae4e5d74cbbe.jpg",
+    "upload_pending": true,
+    "alt": "NFL Week 15: Playoff Races Intensify as Teams Clinch Berths",
+    "source": "Bleeding Green Nation",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK3GdD0nKdMjucTAroQ18xeANhOb0Og-ENmJ6fe1dOFRV5wBByZ9AFyAP6q_c",
+    "title": "Google Trends photo",
+    "author": "Bleeding Green Nation",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

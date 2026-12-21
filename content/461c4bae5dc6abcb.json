@@ -83,6 +83,23 @@
   "date": "2026-12-16",
   "slug": "461c4bae5dc6abcb",
   "created_at": "2026-12-16T09:54:39.299096+05:30",
-  "image_retry_after": 1797883530,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/461c4bae5dc6abcb-01ada2e5515b.jpg",
+    "upload_pending": true,
+    "alt": "কোপা দেল রে: জারাগোজাকে হারিয়ে শেষ ষোলোয় বার্সেলোনা",
+    "source": "bdnews24.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Wx_U_5N3OxHx_x-27_xMeedS_NdPILrUC4O3_3nrLD9SkTRcSjebGBNM4Wc",
+    "title": "Google Trends photo",
+    "author": "bdnews24.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

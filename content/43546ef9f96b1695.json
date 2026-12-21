@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "43546ef9f96b1695",
   "created_at": "2026-12-12T10:32:00.285875+05:30",
-  "image_retry_after": 1797883573,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/43546ef9f96b1695-a01bd1aadb58.jpg",
+    "upload_pending": true,
+    "alt": "Martin Bakole derrota a Deontay Wilder en un combate decisivo",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpfWaBOtR7AjPgr444WrlsW3OTAOeInWqPS_xUyQCdMKkGh5AjVH7SF7q4fGg",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

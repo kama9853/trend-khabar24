@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "a2b78be22f6d9c2f",
   "created_at": "2026-12-20T21:50:38.307470+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a2b78be22f6d9c2f-fe7e590ff3fe.jpg",
+    "upload_pending": true,
+    "alt": "Coupe de France : L'Olympique Lyonnais élimine Nancy aux tirs au but",
+    "source": "Foot Mercato",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgO-sLJq9g55iUR0Ke0mUCmldKQSrLPAMRA9LOmtvDLs1et9vZZA1PtTkDoyQ",
+    "title": "Google Trends photo",
+    "author": "Foot Mercato",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

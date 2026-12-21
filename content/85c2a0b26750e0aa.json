@@ -69,6 +69,23 @@
   "date": "2026-12-15",
   "slug": "85c2a0b26750e0aa",
   "created_at": "2026-12-15T14:40:47.111009+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/85c2a0b26750e0aa-af62a4b93495.jpg",
+    "upload_pending": true,
+    "alt": "Benfica Lissabon besiegt Sporting Braga: Später Siegtreffer durch Palhinha",
+    "source": "SPORT1",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSovUv60XyIJ5ZK_I4WrwUXCIzwYrpLEJXjOioxFOq7lvP54g4JUNUX9Hjj97s",
+    "title": "Google Trends photo",
+    "author": "SPORT1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

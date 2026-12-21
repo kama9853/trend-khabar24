@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "6d58fdb7dab3dfe4",
   "created_at": "2026-12-19T14:21:19.607390+05:30",
-  "image_retry_after": 1797883467,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6d58fdb7dab3dfe4-1c60e5178214.jpg",
+    "upload_pending": true,
+    "alt": "OnePlus Turbo 7: ১০,০০০ mAh ব্যাটারি নিয়ে চীনে লঞ্চ হলো নতুন স্মার্টফোন",
+    "source": "Notebookcheck",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8OiEvRsmp-u6eaGo9BfvEcrHlUvEmN1C8upXTv2IDvT1XuQFa7mkZy6x4FsM",
+    "title": "OnePlus launches smartphone with 200 MP camera, large 9,000 mAh battery and 185 Hz display",
+    "author": "Notebookcheck",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

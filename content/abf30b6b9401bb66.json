@@ -63,6 +63,23 @@
   "date": "2026-12-16",
   "slug": "abf30b6b9401bb66",
   "created_at": "2026-12-16T09:55:54.902292+05:30",
-  "image_retry_after": 1797883530,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/abf30b6b9401bb66-446142e49023.jpg",
+    "upload_pending": true,
+    "alt": "Changements dans les services d'adhésion des cinémas MOVIX",
+    "source": "松竹マルチプレックスシアターズ",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkAjlJUjGNkb4gf2Zk-ZR0cgYV2TFvsnOyM7F439vLX1NVByyspzWVTsFfRtA",
+    "title": "新有料会員制度導入に伴う、営業時間・先売券の販売スケジュールの変更について｜MOVIX日吉津",
+    "author": "松竹マルチプレックスシアターズ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

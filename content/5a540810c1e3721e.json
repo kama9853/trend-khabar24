@@ -88,6 +88,23 @@
   "date": "2026-12-17",
   "slug": "5a540810c1e3721e",
   "created_at": "2026-12-17T21:23:09.994359+05:30",
-  "image_retry_after": 1797883507,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5a540810c1e3721e-7a14be6a3717.jpg",
+    "upload_pending": true,
+    "alt": "Le cours du pétrole en hausse suite aux tensions au Moyen-Orient",
+    "source": "Yahoo Finance France",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbstey1BwOCWIB8Q_60jnzwkMOtkqlpPjTwOP3PUXhVv3KnsyGjSL1KEWrXtw",
+    "title": "Google Trends photo",
+    "author": "Yahoo Finance France",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

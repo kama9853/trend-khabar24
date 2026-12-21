@@ -103,6 +103,23 @@
   "date": "2026-12-16",
   "slug": "62ea8d2acf2a990b",
   "created_at": "2026-12-16T09:49:57.101142+05:30",
-  "image_retry_after": 1797883532,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/62ea8d2acf2a990b-47cdfc829cdb.jpg",
+    "upload_pending": true,
+    "alt": "La serie 'En tierra lejana' lidera las audiencias en España",
+    "source": "Antena 3",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDt0keyJDxNP4J7gAeGxX9S6-EUwtgEy3TPHiVd2TfvIAL8yfbGWrB3VTBVWE",
+    "title": "El lunes y el martes, en En tierra lejana: Boran se alía con Sadakat para recuperar a Alya, ¿conseguirán separarla de Cihan?",
+    "author": "Antena 3",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

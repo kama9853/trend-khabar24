@@ -73,6 +73,23 @@
   "date": "2026-12-15",
   "slug": "bed0cf48117a65cc",
   "created_at": "2026-12-15T14:42:58.776289+05:30",
-  "image_retry_after": 1797883537,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bed0cf48117a65cc-b9559f36a52c.jpg",
+    "upload_pending": true,
+    "alt": "The Walking Dead: Dead City annulée, de nouveaux projets en développement",
+    "source": "Deadline",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYIZlCc9B5odJSDI_cPIicYl5I9oPJdVQQmPZ5ncVjK8NMAgyLkP-2hKxs7hc",
+    "title": "Google Trends photo",
+    "author": "Deadline",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,5 +68,23 @@
   "date": "2026-12-21",
   "slug": "f7d511cbbf5b88fa",
   "created_at": "2026-12-21T14:09:25.239940+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/f7d511cbbf5b88fa-373199522bce.jpg",
+    "upload_pending": true,
+    "alt": "21 दिसंबर 2026 का दैनिक राशिफल: ज्योतिषीय भविष्यवाणियां",
+    "source": "Vijay Karnataka",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-yM-mA3-Lcqa5zHUkoF9ghmdQe18NJgj91u_PuoOx3NqqOvReUIaCkZTp3YI",
+    "title": "Google Trends photo",
+    "author": "Vijay Karnataka",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

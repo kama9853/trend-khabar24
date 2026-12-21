@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "8daf127354dc7015",
   "created_at": "2026-12-17T14:43:54.181204+05:30",
-  "image_retry_after": 1797883511,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8daf127354dc7015-0af906f50a80.jpg",
+    "upload_pending": true,
+    "alt": "দক্ষিণ আফ্রিকা সফরের প্রস্তুতি ম্যাচে চোট পেলেন এমিলিও গে",
+    "source": "Sky Sports",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwVBykz4uUHViFxZPjOxzgqtYTaajaYiLlyAh01ICZpELa9xHCEcEYtUNwGMM",
+    "title": "Google Trends photo",
+    "author": "Sky Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

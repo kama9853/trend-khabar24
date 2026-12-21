@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "a908cdf24111dddc",
   "created_at": "2026-12-20T17:01:41.175265+05:30",
-  "image_retry_after": 1797883445,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a908cdf24111dddc-be62fa5962a5.jpg",
+    "upload_pending": true,
+    "alt": "হাতের আঙুলে চোট: দক্ষিণ আফ্রিকার সিরিজ থেকে ছিটকে গেলেন লুয়ান-দ্রে প্রিটোরিয়াস",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkSPRIF1U16ZhtkuKoRYAarTILSeeZTy7kfKouDZ9KdQF2usU2fq2mnxw08So",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

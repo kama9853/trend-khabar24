@@ -64,6 +64,23 @@
   "date": "2026-12-20",
   "slug": "5863b702d6ec805e",
   "created_at": "2026-12-20T21:34:17.173676+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5863b702d6ec805e-d6871ab2536a.jpg",
+    "upload_pending": true,
+    "alt": "تذاكر مباراة النصر والخلود في كأس السوبر السعودي تنفد قبل المواجهة المرتقبة",
+    "source": "صحيفة الرياضية",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuWk2LlKsYrOLjhdmP4On12A3MbTv_ng-x-iOEPLCgpzEM4GrJTLV7N5LmRI0",
+    "title": "Google Trends photo",
+    "author": "صحيفة الرياضية",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

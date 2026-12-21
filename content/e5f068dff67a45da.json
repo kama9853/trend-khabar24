@@ -73,6 +73,23 @@
   "date": "2026-12-14",
   "slug": "e5f068dff67a45da",
   "created_at": "2026-12-14T17:25:04.136682+05:30",
-  "image_retry_after": 1797883544,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e5f068dff67a45da-cd1ab015de2a.jpg",
+    "upload_pending": true,
+    "alt": "Namibia and Nepal Lead Contenders in ICC Cricket World Cup Qualifier Play-off 2026",
+    "source": "Cricket World",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKGHOD0uI4bgCAQWQQ95V-_5ZC2qie_TcQ4ycUeMoH6lSLQ67-3wLkyH7a_hI",
+    "title": "Google Trends photo",
+    "author": "Cricket World",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

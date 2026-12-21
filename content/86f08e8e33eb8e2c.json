@@ -69,6 +69,23 @@
   "date": "2026-12-14",
   "slug": "86f08e8e33eb8e2c",
   "created_at": "2026-12-14T05:24:52.473754+05:30",
-  "image_retry_after": 1797883552,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/86f08e8e33eb8e2c-4964b26d88a2.jpg",
+    "upload_pending": true,
+    "alt": "Western Bulldogs football staff targeted by Gold Coast Suns",
+    "source": "Fox Sports",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa94HK-8ybB8jYvZYnxTlrr-SI_xK63AJgv_xGcKOn9J_CJ9eaJrGebsRjNbc",
+    "title": "Google Trends photo",
+    "author": "Fox Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

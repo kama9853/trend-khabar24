@@ -58,6 +58,23 @@
   "date": "2026-12-17",
   "slug": "87eea5376aa12dce",
   "created_at": "2026-12-17T21:48:46.898253+05:30",
-  "image_retry_after": 1797883503,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/87eea5376aa12dce-404fac17d268.jpg",
+    "upload_pending": true,
+    "alt": "Beneficios de los pasatiempos para la salud cognitiva en adultos mayores",
+    "source": "OkDiario",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaxI-6DsmV4zFmLYaFbyXoL45nfKjt4N63NPYsHtyxJfOn32677YNfrCOUD5k",
+    "title": "Google Trends photo",
+    "author": "OkDiario",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

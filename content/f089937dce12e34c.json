@@ -73,6 +73,23 @@
   "date": "2026-12-17",
   "slug": "f089937dce12e34c",
   "created_at": "2026-12-17T04:19:28.134955+05:30",
-  "image_retry_after": 1797883524,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f089937dce12e34c-b37a4531c6ba.jpg",
+    "upload_pending": true,
+    "alt": "Avengers: Secret Wars और The Hunt for Gollum के बीच 2027 में होगा बॉक्स ऑफिस मुकाबला",
+    "source": "GeekTyrant",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk4jfHmF5HCP_XobYIAeO1Uoclxk_J5U6yH1nxbA6f57G5Z-L-2hXNvQmWF7s",
+    "title": "Google Trends photo",
+    "author": "GeekTyrant",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

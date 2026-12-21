@@ -69,6 +69,23 @@
   "date": "2026-12-13",
   "slug": "df9d37a9f73733a4",
   "created_at": "2026-12-13T01:09:23.923415+05:30",
-  "image_retry_after": 1797883569,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/df9d37a9f73733a4-22a3006f9005.jpg",
+    "upload_pending": true,
+    "alt": "マンチェスター・シティ対チェルシー：プレミアリーグ注目の対戦",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF7fT44jRY8dZwVzGSNpTj54f0L1W9njbmKMVumT1lBXLrJIxQMfyd-8hrOA4",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

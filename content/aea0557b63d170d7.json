@@ -93,6 +93,23 @@
   "date": "2026-12-14",
   "slug": "aea0557b63d170d7",
   "created_at": "2026-12-14T17:28:21.081335+05:30",
-  "image_retry_after": 1797883543,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/aea0557b63d170d7-cd7fc7a79c41.jpg",
+    "upload_pending": true,
+    "alt": "২০২৬ সালে ইউটিউবে সর্বাধিক ভিউ পাওয়া নাটক ও নাট্যাঙ্গনের হালচাল",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq5n1n5-hdb2sI5o1LwKDBSn2T2YVL64_OR43uAJ6obUJTwtn71drEQNLlL1c",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

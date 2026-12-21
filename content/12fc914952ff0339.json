@@ -64,6 +64,23 @@
   "date": "2026-12-21",
   "slug": "12fc914952ff0339",
   "created_at": "2026-12-21T01:22:39.520494+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/12fc914952ff0339-5fbe3864d329.jpg",
+    "upload_pending": true,
+    "alt": "Houston Rockets vs. Toronto Raptors NBA Game: December 20, 2026",
+    "source": "Raptors HQ",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBFvYpI8cQmR01mxoV3xvMIrNHWXe3zFWM1dByVlvOm47Tw_uR84bkpcLBl9E",
+    "title": "Google Trends photo",
+    "author": "Raptors HQ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

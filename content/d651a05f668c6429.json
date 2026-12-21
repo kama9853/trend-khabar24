@@ -68,6 +68,23 @@
   "date": "2026-12-15",
   "slug": "d651a05f668c6429",
   "created_at": "2026-12-15T14:40:24.227338+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d651a05f668c6429-61484921b625.jpg",
+    "upload_pending": true,
+    "alt": "Taiwan Weather Forecast: Cold Front Expected to Bring Temperatures Down to 12°C",
+    "source": "公視新聞",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsEUBh7Bmy1U9a7W4VKsG8OcZv1oAL2pFqk33TM5HrJDj7UHu7wVig7sZu7-4",
+    "title": "Google Trends photo",
+    "author": "公視新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -98,6 +98,23 @@
   "date": "2026-12-20",
   "slug": "6d9b5fa48d3d91d0",
   "created_at": "2026-12-20T11:12:31.269326+05:30",
-  "image_retry_after": 1797883447,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/6d9b5fa48d3d91d0-deea1ab8c2fe.jpg",
+    "upload_pending": true,
+    "alt": "সুনামগঞ্জে অনির্দিষ্টকালের পরিবহন ধর্মঘট: চরম ভোগান্তিতে যাত্রীরা",
+    "source": "The Daily Ittefaq",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-TIVxYLZ4vKrpsTh36GUhfhkXtZHOeVthVHLIrtJmVSN3TAg-BREQc8bw9wU",
+    "title": "Google Trends photo",
+    "author": "The Daily Ittefaq",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

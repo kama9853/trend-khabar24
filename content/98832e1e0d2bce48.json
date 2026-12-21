@@ -74,6 +74,23 @@
   "date": "2026-12-18",
   "slug": "98832e1e0d2bce48",
   "created_at": "2026-12-18T01:44:09.632583+05:30",
-  "image_retry_after": 1797883502,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/98832e1e0d2bce48-d9f2877e68a6.jpg",
+    "upload_pending": true,
+    "alt": "Météo France : un épisode méditerranéen et la tempête Diane touchent le pays",
+    "source": "La Chaîne Météo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGOurCjQpCSOzAGmma1Ttyf6Z2XoFQEVRrN3Y57lYyr7rX8cP9Qxic5pnzsqs",
+    "title": "Google Trends photo",
+    "author": "La Chaîne Météo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

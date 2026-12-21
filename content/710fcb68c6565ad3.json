@@ -84,6 +84,23 @@
   "date": "2026-12-20",
   "slug": "710fcb68c6565ad3",
   "created_at": "2026-12-20T10:57:24.697840+05:30",
-  "image_retry_after": 1797883450,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/710fcb68c6565ad3-e14b906e079b.jpg",
+    "upload_pending": true,
+    "alt": "Howard Lutnick Faces Senate Scrutiny and SNL Satire Following Congressional Testimony",
+    "source": "TheWrap",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr6konEo5hsQLVY3bUMQ1XgnRK0dNmsmiAXyr97N-zc6S8jv_cCiL_XeVmbVg",
+    "title": "Google Trends photo",
+    "author": "TheWrap",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "b4d44912491eddf0",
   "created_at": "2026-12-18T08:24:47.831178+05:30",
-  "image_retry_after": 1797883489,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b4d44912491eddf0-a624a05167c0.jpg",
+    "upload_pending": true,
+    "alt": "Resultado da Lotofácil 3857: Três apostas dividem prêmio de R$ 2 milhões",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKrbC5RyROMQ7A6Ue1a4UVYWHCEwOK4Q9qLUyG9eUxMaeEwXQ88W5wxFyMoi4",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

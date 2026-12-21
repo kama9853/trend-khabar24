@@ -73,6 +73,23 @@
   "date": "2026-12-11",
   "slug": "c802dccd222df8f9",
   "created_at": "2026-12-11T03:24:34.535819+05:30",
-  "image_retry_after": 1797883580,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c802dccd222df8f9-37165d33897b.jpg",
+    "upload_pending": true,
+    "alt": "Dune: Part Three की पहली समीक्षाएं: फिल्म को बताया गया 'शानदार' और 'महाकाव्य'",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTkAps1nsD7q3CUcNvsf9Uwv_O9cvL8xaUiodySTvXAXVCq1ngubHgtn6OGG0",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

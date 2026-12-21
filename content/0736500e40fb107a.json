@@ -78,6 +78,23 @@
   "date": "2026-12-18",
   "slug": "0736500e40fb107a",
   "created_at": "2026-12-18T05:19:33.926337+05:30",
-  "image_retry_after": 1797883493,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/0736500e40fb107a-463bd472e162.jpg",
+    "upload_pending": true,
+    "alt": "Henry Cavill estrela Squadron 42 com lançamento confirmado para 2027",
+    "source": "UOL",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ05zcY3E-FBFl1nWHeRz4eZ0dgdIF_75FufjZ_DK3ORCPKFsFAbKSxjg-7v3U",
+    "title": "Google Trends photo",
+    "author": "UOL",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -84,6 +84,25 @@
   "slug": "5fecbd3d4886ef05",
   "created_at": "2026-12-10T11:43:06.585355+05:30",
   "image": {
+    "path": "images/5fecbd3d4886ef05-aa6449d7e86b.jpg",
+    "upload_pending": true,
+    "alt": "Local Christmas Concerts and Festive Music Events Across the UK",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc1KTJs_4hfE4H1Nq24X6xMbRXjJ6VwIvf0VoqruC_zYOw781GM90_wLHkRi4",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://live.staticflickr.com/7026/6568295457_3384d5946e_b.jpg",
     "source": "https://www.flickr.com/photos/29057345@N04/6568295457",
     "author": "It's No Game",
@@ -100,7 +119,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883588,
-  "image_retry_version": 23
+  }
 }

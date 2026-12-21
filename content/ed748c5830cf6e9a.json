@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "ed748c5830cf6e9a",
   "created_at": "2026-12-19T08:13:26.944603+05:30",
-  "image_retry_after": 1797883474,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ed748c5830cf6e9a-40e0c9f40ba5.jpg",
+    "upload_pending": true,
+    "alt": "Los Charlotte Hornets vencen a los Oklahoma City Thunder en la NBA",
+    "source": "MARCA",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVcJ0ag0jfsfZ5ius11FfHLgpxwuIbxbPT1MC5bKTkE19qAZLjEs8iB3xTTRk",
+    "title": "Google Trends photo",
+    "author": "MARCA",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

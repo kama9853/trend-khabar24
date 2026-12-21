@@ -68,6 +68,23 @@
   "date": "2026-12-17",
   "slug": "9a264a4c17cb1b4e",
   "created_at": "2026-12-17T14:37:04.639200+05:30",
-  "image_retry_after": 1797883513,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9a264a4c17cb1b4e-e9817be62cfb.jpg",
+    "upload_pending": true,
+    "alt": "الهند تعادل السلسلة أمام سريلانكا بقيادة روهيت شارما",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueunXp1nk8lwJpaA9kdTDzd8Nck8mIbKKtF1XQ9p1jDbXPHhZ_k95ODdaY1A",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

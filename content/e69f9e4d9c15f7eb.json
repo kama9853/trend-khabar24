@@ -73,6 +73,23 @@
   "date": "2026-12-20",
   "slug": "e69f9e4d9c15f7eb",
   "created_at": "2026-12-20T05:52:56.296173+05:30",
-  "image_retry_after": 1797883453,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e69f9e4d9c15f7eb-76deedbdac1a.jpg",
+    "upload_pending": true,
+    "alt": "Polémica por la escena post-créditos de 'Vengadores: Doomsday' y su exclusividad",
+    "source": "SensaCine.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnO6em4DXn-Wxsu_0esQsNEiF9FsfcyKgSDU3rk-kfAyivzvQ2EXugdb6f0iM",
+    "title": "Google Trends photo",
+    "author": "SensaCine.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

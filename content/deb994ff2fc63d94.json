@@ -93,6 +93,23 @@
   "date": "2026-12-16",
   "slug": "deb994ff2fc63d94",
   "created_at": "2026-12-16T21:01:58.514836+05:30",
-  "image_retry_after": 1797883526,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/deb994ff2fc63d94-57265e8712da.jpg",
+    "upload_pending": true,
+    "alt": "First Look at Michelle Keegan in New Harlan Coben Netflix Thriller The Woods",
+    "source": "Digital Spy",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzIwhl4ETsNscp6O6iLRrz6lcaPRAlB7t83ItsMaMWRfVFX7G8NmPEsyzvkKE",
+    "title": "Google Trends photo",
+    "author": "Digital Spy",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

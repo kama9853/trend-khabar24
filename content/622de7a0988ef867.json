@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "622de7a0988ef867",
   "created_at": "2026-12-19T20:11:32.930441+05:30",
-  "image_retry_after": 1797883466,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/622de7a0988ef867-dd252ef239e6.jpg",
+    "upload_pending": true,
+    "alt": "23 साल की उम्र में करोड़पति बनी महिला ने साझा किया अपना अनुभव",
+    "source": "Business Insider",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr74nrgYK1KqQci0nss0GQKDZHRqGffffI-tw28aKNOvSTTitaz4KgAS_S9Lo",
+    "title": "Google Trends photo",
+    "author": "Business Insider",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

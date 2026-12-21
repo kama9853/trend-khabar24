@@ -78,6 +78,23 @@
   "date": "2026-12-20",
   "slug": "dfd5877f7345c88f",
   "created_at": "2026-12-20T05:55:55.510102+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/dfd5877f7345c88f-5966daedff0e.jpg",
+    "upload_pending": true,
+    "alt": "NFL : Les enjeux et prédictions de la 15e semaine",
+    "source": "NFL.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXQPjcEftaGX9WO04P_4wRVDlPSEBvrTXN5Uj9aQPKyCT49172yNrilH3SGTA",
+    "title": "Google Trends photo",
+    "author": "NFL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

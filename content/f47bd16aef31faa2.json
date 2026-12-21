@@ -68,6 +68,23 @@
   "date": "2026-12-12",
   "slug": "f47bd16aef31faa2",
   "created_at": "2026-12-12T09:40:19.851576+05:30",
-  "image_retry_after": 1797883577,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f47bd16aef31faa2-a72ca63644c4.jpg",
+    "upload_pending": true,
+    "alt": "दक्षिण बंगाल में बारिश का पूर्वानुमान: तापमान में बदलाव की संभावना",
+    "source": "Anandabazar Patrika",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSprisk0F_-LMvOyl8KjTT1fRT_NY7qBaHevly_3DKKFmBiKBnL8miwV5PzFGc",
+    "title": "Google Trends photo",
+    "author": "Anandabazar Patrika",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

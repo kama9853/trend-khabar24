@@ -69,6 +69,23 @@
   "date": "2026-12-19",
   "slug": "1b3db486d2ca5c4f",
   "created_at": "2026-12-19T14:09:35.461272+05:30",
-  "image_retry_after": 1797883469,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1b3db486d2ca5c4f-9558261c1f37.jpg",
+    "upload_pending": true,
+    "alt": "多様化するサブスクリプションサービス：旅行から家事、音楽配信まで",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVLtlIhW0uEcmfDMW0wMe_1PU0rRc7K-IWFtBNB7BkNZo2s7O18W_J8O6KIIA",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-19",
   "slug": "8d0899fbc5e84e3a",
   "created_at": "2026-12-19T20:21:32.563285+05:30",
-  "image_retry_after": 1797883464,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8d0899fbc5e84e3a-672f7280767e.jpg",
+    "upload_pending": true,
+    "alt": "ভ্যালেন্সিয়া বনাম এস্পানিওল: লা লিগার লড়াইয়ের আগে দলের খবর",
+    "source": "Sports Mole",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzeSBUccz0eCSmYgLdQXChT5i7gKReHNSg4KsizgJTrfnFpmbFhLVcLgIgVwo",
+    "title": "Google Trends photo",
+    "author": "Sports Mole",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

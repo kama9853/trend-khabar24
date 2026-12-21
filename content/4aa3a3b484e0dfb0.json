@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "4aa3a3b484e0dfb0",
   "created_at": "2026-12-19T20:16:55.980777+05:30",
-  "image_retry_after": 1797883465,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4aa3a3b484e0dfb0-4e1a6f2bbfce.jpg",
+    "upload_pending": true,
+    "alt": "寺脇康文、『相棒 season25』で亀山薫役としての物語が完結",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7FogWic0WNI9JNg1dyiTupKjqBS-WVZctEHrXQk1y-Gts3ZR5BHwTIVf4uQ",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

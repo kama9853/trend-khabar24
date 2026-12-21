@@ -63,6 +63,23 @@
   "date": "2026-12-10",
   "slug": "d564b258f428d88c",
   "created_at": "2026-12-10T11:31:04.795478+05:30",
-  "image_retry_after": 1797883591,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d564b258f428d88c-d77568a0c25b.jpg",
+    "upload_pending": true,
+    "alt": "নিউজিল্যান্ডের বিপক্ষে প্রথম টেস্টে মাঠে মিচেল স্টার্ক",
+    "source": "Cricinfo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO1w_VCqD9_o27O3Q6Ke2NQCdlIX9zAvO37GFe6zq5PSLDetld26zS5zrUt7c",
+    "title": "Google Trends photo",
+    "author": "Cricinfo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

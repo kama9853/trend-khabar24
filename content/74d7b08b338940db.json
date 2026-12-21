@@ -98,6 +98,23 @@
   "date": "2026-12-20",
   "slug": "74d7b08b338940db",
   "created_at": "2026-12-20T03:23:15.553081+05:30",
-  "image_retry_after": 1797883457,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/74d7b08b338940db-16b27d1e89bd.jpg",
+    "upload_pending": true,
+    "alt": "Resultados del sorteo de la Bonoloto del 19 de diciembre de 2026",
+    "source": "Las Provincias",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTUxiwIYWSK-0_bUVzwpwFcHcIF2mZPdHzO7xs7yL8sZkiMiSV5T2W7p4DJ2w",
+    "title": "Resultado de La Primitiva de hoy sábado, 19 de diciembre",
+    "author": "Las Provincias",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

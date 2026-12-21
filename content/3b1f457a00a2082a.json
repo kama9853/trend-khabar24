@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "3b1f457a00a2082a",
   "created_at": "2026-12-20T21:52:00.128147+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3b1f457a00a2082a-fa56692c5493.jpg",
+    "upload_pending": true,
+    "alt": "Aaron Gordon Ruled Out for LA Clippers Debut Following Trade",
+    "source": "BetMGM US",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQcgPnzkJT-VbO-9pDymCFUduCjm2lDxdzPp8qEreClVpE6l2kgKUfDDYHJQs",
+    "title": "Google Trends photo",
+    "author": "BetMGM US",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

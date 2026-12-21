@@ -84,6 +84,23 @@
   "date": "2026-12-19",
   "slug": "1d5452c25184d337",
   "created_at": "2026-12-19T05:16:58.377941+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1d5452c25184d337-f390366fe02b.jpg",
+    "upload_pending": true,
+    "alt": "उत्तर भारत में कड़ाके की ठंड और कोहरे का अलर्ट, तापमान में गिरावट जारी",
+    "source": "fundsforNGOs",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRefB7qU7jnKQD1vRayAXFgLZe6TKROkbTnWw2VLKME_p4P13bCJ5JbxQX_RZY",
+    "title": "Google Trends photo",
+    "author": "fundsforNGOs",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-14",
   "slug": "d15a7b747cf4fe0b",
   "created_at": "2026-12-14T05:16:13.503263+05:30",
-  "image_retry_after": 1797883555,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/d15a7b747cf4fe0b-c2a2dc890e25.jpg",
+    "upload_pending": true,
+    "alt": "FC Porto Secures 3-2 Victory Over Estrela da Amadora",
+    "source": "A Bola",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-JwaV3wYdxnmpReBRyRa_njb4J9VNc4ULdijRaU2vq9WCR8MjH-eG_14v72k",
+    "title": "Google Trends photo",
+    "author": "A Bola",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

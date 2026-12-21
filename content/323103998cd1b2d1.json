@@ -78,6 +78,23 @@
   "date": "2026-12-19",
   "slug": "323103998cd1b2d1",
   "created_at": "2026-12-19T05:16:13.146849+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/323103998cd1b2d1-c519b43d8139.jpg",
+    "upload_pending": true,
+    "alt": "Terelu Campos aborda su conflicto familiar en una entrevista televisiva",
+    "source": "Diez Minutos ES",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR__DsnyaTFGzgzzTGqrBQPybXOT1OxXE6eeGNOyT5Pm3Dd46abGxjg_32Yiw0",
+    "title": "Google Trends photo",
+    "author": "Diez Minutos ES",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

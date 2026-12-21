@@ -83,6 +83,23 @@
   "date": "2026-12-15",
   "slug": "91ff414e59d7b348",
   "created_at": "2026-12-15T14:34:42.334410+05:30",
-  "image_retry_after": 1797883540,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/91ff414e59d7b348-5b9715858543.jpg",
+    "upload_pending": true,
+    "alt": "Spectrum SportsNet to Shut Down, Ending Lakers Broadcast Partnership",
+    "source": "Moneycontrol.com",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkFyeSaBelC2SQiPMIe8wYy8-hBxSEblTNSw7GkRAOAkmB2lf5L_Iq8BzX1kg",
+    "title": "‘In 42 hours, the internet will shut down’: Viral X post sparks memes after Microsoft, Meta outages",
+    "author": "Moneycontrol.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

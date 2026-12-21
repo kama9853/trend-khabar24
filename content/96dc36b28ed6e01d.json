@@ -63,6 +63,23 @@
   "date": "2026-12-08",
   "slug": "96dc36b28ed6e01d",
   "created_at": "2026-12-08T01:53:01.564986+05:30",
-  "image_retry_after": 1797883619,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/96dc36b28ed6e01d-f2f6798b277a.jpg",
+    "upload_pending": true,
+    "alt": "Emily Blunt und Matt Damon im Gespräch über Christopher Nolan",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGj61BizyC-gcXMIOlgI8QsNvZT2ZaO2v4rZEmOC-qK5hxYpBiSYZozPHYJYg",
+    "title": "Emily Blunt Crowns Christopher Nolan as Certified Gossip King",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

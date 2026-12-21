@@ -104,6 +104,23 @@
   "date": "2026-12-20",
   "slug": "3c51e89495ea333b",
   "created_at": "2026-12-20T00:26:15.147997+05:30",
-  "image_retry_after": 1797883461,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3c51e89495ea333b-f6e81747dcc3.jpg",
+    "upload_pending": true,
+    "alt": "FODでダンススタジアムやimaseワンマンライブなど多彩なコンテンツを配信",
+    "source": "FOD INFO",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfh7KKok0FuBWzlklXNoDD5eHZitN15WNshxdXftU_lS9tcAIc_QgU_CJS_-M",
+    "title": "Google Trends photo",
+    "author": "FOD INFO",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

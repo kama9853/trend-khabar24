@@ -69,6 +69,23 @@
   "date": "2026-12-21",
   "slug": "ac23c7699514e453",
   "created_at": "2026-12-21T07:22:27.656777+05:30",
-  "image_retry_after": 1797883435,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/ac23c7699514e453-bda04e6840b0.jpg",
+    "upload_pending": true,
+    "alt": "अंडर-19 महिला एशिया कप जीत के बाद सूर्यकुमार यादव की प्रतिक्रिया",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfysdSJ-jTS0puLnY9N3NbHL8kiLikxz0wb5v2uVXeqxxA-yhmSMXPrsDRxkE",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

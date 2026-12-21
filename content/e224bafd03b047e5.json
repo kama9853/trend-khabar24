@@ -74,6 +74,23 @@
   "date": "2026-12-20",
   "slug": "e224bafd03b047e5",
   "created_at": "2026-12-20T00:21:38.491506+05:30",
-  "image_retry_after": 1797883462,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e224bafd03b047e5-70417ce8535f.jpg",
+    "upload_pending": true,
+    "alt": "Liverpool vs Tottenham: Premier League Match Details and Confirmed Line-ups",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzORjYMy1WO8X3nsFQYQs9_eWQVDV4W6FKLvFqULCYA7vaTgriE2AVnJY6_XI",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

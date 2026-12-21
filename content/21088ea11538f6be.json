@@ -94,6 +94,23 @@
   "date": "2026-12-17",
   "slug": "21088ea11538f6be",
   "created_at": "2026-12-17T04:28:28.413662+05:30",
-  "image_retry_after": 1797883521,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/21088ea11538f6be-b347e0231724.jpg",
+    "upload_pending": true,
+    "alt": "Beast Games Season 3 Premiere and Elimination City Twist Revealed",
+    "source": "CBS News",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcL4iVki-FQo_ogMn-wZ6bvUcFIWAXly-KuJnXxMeMTiFjXkkmp5BVRCoL4K4",
+    "title": "Google Trends photo",
+    "author": "CBS News",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

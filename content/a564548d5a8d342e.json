@@ -88,6 +88,23 @@
   "date": "2026-12-17",
   "slug": "a564548d5a8d342e",
   "created_at": "2026-12-17T04:14:01.051191+05:30",
-  "image_retry_after": 1797883525,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a564548d5a8d342e-09773a2e6cda.jpg",
+    "upload_pending": true,
+    "alt": "Markus Lanz heute: Gäste und Themen der Sendung am 16. Dezember 2026",
+    "source": "STERN.de",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZT5wsqGKRdic4Qztcw98tmIG17Yns4ytnURCsjgV3TmTHSiuweMMxG9zn5Ko",
+    "title": "Google Trends photo",
+    "author": "STERN.de",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

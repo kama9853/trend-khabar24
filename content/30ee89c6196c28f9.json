@@ -84,6 +84,23 @@
   "date": "2026-12-14",
   "slug": "30ee89c6196c28f9",
   "created_at": "2026-12-14T05:24:43.846664+05:30",
-  "image_retry_after": 1797883552,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/30ee89c6196c28f9-ea2d8f457ab7.jpg",
+    "upload_pending": true,
+    "alt": "RJ Barrett Returns to Toronto Raptors Lineup Amidst Recent Schedule",
+    "source": "Sportsnet.ca",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZZwWprpJ0-jg71O8iFRR6Yoqn8JQ1SiW_1vt5xsX3LJWiwKYqObpG4h9L_4I",
+    "title": "Google Trends photo",
+    "author": "Sportsnet.ca",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

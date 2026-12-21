@@ -63,6 +63,23 @@
   "date": "2026-12-19",
   "slug": "bb77b19d6c6ded0b",
   "created_at": "2026-12-19T05:21:23.975950+05:30",
-  "image_retry_after": 1797883476,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/bb77b19d6c6ded0b-f7dab9533c12.jpg",
+    "upload_pending": true,
+    "alt": "Vina é oferecido ao Botafogo de Futebol e Regatas para a próxima temporada",
+    "source": "LANCE!",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq59pNnVCgkEok26YuoRsHf3gt7X3Ty3Vc2qs9cgYMK1AZFT2G5u-ALyuBTcc",
+    "title": "Quase reforço no passado, Vina é oferecido e sonha em atuar pelo Botafogo",
+    "author": "LANCE!",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

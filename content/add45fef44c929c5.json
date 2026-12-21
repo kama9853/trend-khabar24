@@ -98,6 +98,23 @@
   "date": "2026-12-20",
   "slug": "add45fef44c929c5",
   "created_at": "2026-12-20T17:04:44.140920+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/add45fef44c929c5-72d5cfc07528.jpg",
+    "upload_pending": true,
+    "alt": "Wanessa Camargo participa de Concerto de Natal em João Pessoa",
+    "source": "R7 Entretenimento",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1bEPqtVgjK92HntLcGW4vqu2vo9A9nMg0ETLwlXkMmed_wVVPQdsCpg99oMA",
+    "title": "Wanessa Camargo curte passeio romântico de lancha com o namorado, Bruno Bevan",
+    "author": "R7 Entretenimento",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

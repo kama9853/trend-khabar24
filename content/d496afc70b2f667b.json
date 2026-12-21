@@ -79,5 +79,23 @@
   "date": "2026-12-21",
   "slug": "d496afc70b2f667b",
   "created_at": "2026-12-21T14:12:56.450122+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/d496afc70b2f667b-01f70f866f95.jpg",
+    "upload_pending": true,
+    "alt": "চ্যাটজিপিটিতে যুক্ত হলো লাইভ ভিডিও ও স্ক্রিন শেয়ারিং সুবিধা",
+    "source": "bd-pratidin.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQybdut0HKVTIeZAps2OCGan82HSx8WKpQj9PGUj5B4hL5qV_5QpDMrI4y51X4",
+    "title": "Google Trends photo",
+    "author": "bd-pratidin.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

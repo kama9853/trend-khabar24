@@ -73,6 +73,23 @@
   "date": "2026-12-21",
   "slug": "26c5cd515157e979",
   "created_at": "2026-12-21T01:25:49.843846+05:30",
-  "image_retry_after": 1797883440,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/26c5cd515157e979-1139a965a983.jpg",
+    "upload_pending": true,
+    "alt": "Andrew Garfield and Jude Law Formed Close Bond During Wild Things Filming",
+    "source": "The Independent",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb0zsayf5tebPM6nnEieS2kG8c_cC3cV6MpaTICYbtE7qPzvrvrSCyh1_dFl8",
+    "title": "Google Trends photo",
+    "author": "The Independent",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

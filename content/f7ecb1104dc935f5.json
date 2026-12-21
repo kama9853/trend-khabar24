@@ -74,6 +74,23 @@
   "date": "2026-12-11",
   "slug": "f7ecb1104dc935f5",
   "created_at": "2026-12-11T03:16:57.109984+05:30",
-  "image_retry_after": 1797883583,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/f7ecb1104dc935f5-ba2bd7427369.jpg",
+    "upload_pending": true,
+    "alt": "Don McLean, legendary singer-songwriter of 'American Pie', dies aged 81",
+    "source": "Yahoo",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Tm22AP11WNOj9IUvZVx0f5ovXq1TFkPF0n9_tY5pYlu6Vr-2-Wf8m3aXg54",
+    "title": "Google Trends photo",
+    "author": "Yahoo",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

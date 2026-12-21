@@ -109,6 +109,23 @@
   "date": "2026-12-20",
   "slug": "1cbe122a260adc29",
   "created_at": "2026-12-20T05:56:13.105507+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1cbe122a260adc29-ebfa228a65a0.jpg",
+    "upload_pending": true,
+    "alt": "Temporal causa danos estruturais e derruba torre de iluminação em São Januário",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV1NPduHd7emXwyM43q0dE5pV64qN_mTZ0zu6M1u528XqOgg9LNlKudE1lrN4",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

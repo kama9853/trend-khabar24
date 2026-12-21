@@ -89,6 +89,23 @@
   "date": "2026-12-20",
   "slug": "8c980717b672b0ca",
   "created_at": "2026-12-20T21:42:44.835180+05:30",
-  "image_retry_after": 1797883442,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/8c980717b672b0ca-7b8b1d45eb5f.jpg",
+    "upload_pending": true,
+    "alt": "مباراة النصر والخلود في نصف نهائي كأس السوبر السعودي",
+    "source": "ASHARQ AL-AWSAT English",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBt0Qvf6LEGw1JhTJMOf8fsiaV9Ec5G9_R-P26ZwCD8TQBzPmZ34_s2yRXclc",
+    "title": "Google Trends photo",
+    "author": "ASHARQ AL-AWSAT English",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -79,6 +79,23 @@
   "date": "2026-12-15",
   "slug": "997bf78f2a28163c",
   "created_at": "2026-12-15T14:45:31.271805+05:30",
-  "image_retry_after": 1797883537,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/997bf78f2a28163c-51fcdd35c0cf.jpg",
+    "upload_pending": true,
+    "alt": "NBA : Le Magic d'Orlando domine largement les 76ers de Philadelphie",
+    "source": "L'Équipe",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1XJuE7K-pZFYLBa_-wyfW1WBzStKEPNe3VDIv4g3_8m_bAu6YnbqGN0JuwL4",
+    "title": "Google Trends photo",
+    "author": "L'Équipe",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

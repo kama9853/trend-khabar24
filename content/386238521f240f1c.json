@@ -73,6 +73,23 @@
   "date": "2026-12-09",
   "slug": "386238521f240f1c",
   "created_at": "2026-12-09T08:10:01.637469+05:30",
-  "image_retry_after": 1797883608,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/386238521f240f1c-a15c5f4fb561.jpg",
+    "upload_pending": true,
+    "alt": "Millonarios y Deportivo Cali se enfrentan en la Liga BetPlay 2026",
+    "source": "Win Sports",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaU0TSDMGwyHbvPPHjfe-8Ebqqe1pYm4Z6E_mHuvaukzDpIyrOQqzmA5Pz184",
+    "title": "¡A reventar! El Campín respondió para el clásico añejo",
+    "author": "Win Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

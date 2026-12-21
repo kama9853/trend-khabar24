@@ -68,6 +68,23 @@
   "date": "2026-12-13",
   "slug": "54050791c59506f2",
   "created_at": "2026-12-13T01:08:56.846633+05:30",
-  "image_retry_after": 1797883569,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/54050791c59506f2-a6ec3ea12367.jpg",
+    "upload_pending": true,
+    "alt": "Río Breogán y Real Madrid se enfrentan en un duelo de alta anotación en la Liga Endesa",
+    "source": "Real Madrid CF | Web Oficial",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjbqB50bn-gz_CGC_k-Wz6J0VxVoSZB5bieBZTVQkNDfRwWD00oe02eKhQgGE",
+    "title": "Google Trends photo",
+    "author": "Real Madrid CF | Web Oficial",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

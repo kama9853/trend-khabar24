@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "3d5a6a077d6dc84a",
   "created_at": "2026-12-20T21:40:42.368199+05:30",
-  "image_retry_after": 1797883443,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3d5a6a077d6dc84a-49d3cea2d228.jpg",
+    "upload_pending": true,
+    "alt": "Classic Sugar Cookie Recipe Remains a Holiday Staple",
+    "source": "CNN",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFFEJ9AR2bbcZO6JTQYylUuf4qfMtxQgmBUmwnNomOFIqoVhYDFlxPsFymKFE",
+    "title": "Google Trends photo",
+    "author": "CNN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

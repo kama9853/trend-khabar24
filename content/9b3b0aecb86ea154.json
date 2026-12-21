@@ -68,8 +68,26 @@
   "date": "2026-12-19",
   "slug": "9b3b0aecb86ea154",
   "created_at": "2026-12-19T14:14:53.330852+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/9b3b0aecb86ea154-0e18ebdc1067.jpg",
+    "upload_pending": true,
+    "alt": "クリスティアーノ・ロナウドの通算1000得点達成を巡る議論と現状",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQfiJxljF69HT9dpFs1Y9Lt8e2ZedZ6U7Q0tKjyrGIrCuWSVCzdygYaX3gVI4",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/C%C3%A9l%C3%A9bration_de_C.Ronaldo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "source": "https://commons.wikimedia.org/wiki/File:C%C3%A9l%C3%A9bration_de_C.Ronaldo.jpg",
     "author": "Jan S0L0",
@@ -86,6 +104,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883468
+  }
 }

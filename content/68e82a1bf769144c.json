@@ -93,6 +93,23 @@
   "date": "2026-12-08",
   "slug": "68e82a1bf769144c",
   "created_at": "2026-12-08T13:39:53.457273+05:30",
-  "image_retry_after": 1797883610,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/68e82a1bf769144c-47cf500bdd39.jpg",
+    "upload_pending": true,
+    "alt": "Michelle Yeoh to Feature in Where Winds Meet Collaboration",
+    "source": "IGN",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBuRLlUxngL5y_9aL6xId7kaecU2Ac6l2FW2m7kVafN8d-kz_tIsppWXWIhY",
+    "title": "Google Trends photo",
+    "author": "IGN",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -74,5 +74,23 @@
   "date": "2026-12-21",
   "slug": "485bc5d977d6847b",
   "created_at": "2026-12-21T14:12:45.826939+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/485bc5d977d6847b-096e9ecbff28.jpg",
+    "upload_pending": true,
+    "alt": "警視庁が都内のアミューズメントカジノ店に一斉立ち入り、多数の違反を確認",
+    "source": "朝日新聞",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM-4SSvba9VLGq7Rw1DcSCSYbWJJbxff-qynBvKIPT9tsKqF9nBP8XHloPlcY",
+    "title": "歌舞伎町でぼったくり急増、警視庁が立ち入り 新宿署管内4億円被害 [東京都]",
+    "author": "朝日新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

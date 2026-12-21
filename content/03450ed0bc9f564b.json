@@ -78,6 +78,23 @@
   "date": "2026-12-14",
   "slug": "03450ed0bc9f564b",
   "created_at": "2026-12-14T05:28:59.838772+05:30",
-  "image_retry_after": 1797883550,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/03450ed0bc9f564b-702300b3536b.jpg",
+    "upload_pending": true,
+    "alt": "Pista de acesso ao estacionamento do Shopping Barra é interditada após afundamento de piso",
+    "source": "G1",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScAZYtZChk8cI0zR2bkm5yZxgEPaGxV9VG2jCZH7HzK8NKn2CivvTI6RUtnis",
+    "title": "Google Trends photo",
+    "author": "G1",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

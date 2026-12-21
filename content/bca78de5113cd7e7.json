@@ -73,5 +73,23 @@
   "date": "2026-12-21",
   "slug": "bca78de5113cd7e7",
   "created_at": "2026-12-21T14:06:00.846644+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/bca78de5113cd7e7-e31b03358381.jpg",
+    "upload_pending": true,
+    "alt": "Iman Vellani Reprises Ms. Marvel Role in Avengers: Doomsday",
+    "source": "CBC",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_NFCJ_pDF5Wh18OqdNaWY4OpG8HZLjAuUIRf9z68j0U-3EX2V3z8U36gA94Q",
+    "title": "Google Trends photo",
+    "author": "CBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

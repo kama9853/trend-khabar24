@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "b2ae772c1bd006a9",
   "created_at": "2026-12-21T04:38:52.315925+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/b2ae772c1bd006a9-58e960e2f178.jpg",
+    "upload_pending": true,
+    "alt": "DOSB-Präsident Michael Mronz wirbt für Olympia in München",
+    "source": "ZDF",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbUXeg89m7UKJWuk_qTYXbz3C1A9kZ0zDm8-JmtsKecrZ9l5ieTI3-3URmGSM",
+    "title": "Google Trends photo",
+    "author": "ZDF",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

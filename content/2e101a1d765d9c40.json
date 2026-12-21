@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "2e101a1d765d9c40",
   "created_at": "2026-12-19T08:15:47.753173+05:30",
-  "image_retry_after": 1797883473,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/2e101a1d765d9c40-99f325c13ae5.jpg",
+    "upload_pending": true,
+    "alt": "भारतीय वायुसेना में स्वदेशी तेजस मार्क-1ए लड़ाकू विमानों को शामिल करने की मंजूरी",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdG8lm7EWeYVG19-Ed1wlyMB5dhZvyF7ewhlpSdq_v9ySIAF9ebnyGhJ_dSPs",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

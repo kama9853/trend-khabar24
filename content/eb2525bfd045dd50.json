@@ -89,6 +89,23 @@
   "date": "2026-12-20",
   "slug": "eb2525bfd045dd50",
   "created_at": "2026-12-20T17:08:21.475706+05:30",
-  "image_retry_after": 1797883444,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/eb2525bfd045dd50-b1cd194d5672.jpg",
+    "upload_pending": true,
+    "alt": "宮崎県知事選挙の情勢：東国原氏が一歩リード、現職の河野氏が追う展開",
+    "source": "TVer",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJayELVBkbCCJgnQjTQPhuZcP-kch6wppHVsESTde4T6IBrylXfCf05eUR17c",
+    "title": "宮崎市のイオンモール宮崎で 宮崎県知事選挙にむけた啓発活動",
+    "author": "TVer",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

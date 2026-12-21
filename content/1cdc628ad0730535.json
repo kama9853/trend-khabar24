@@ -89,6 +89,23 @@
   "date": "2026-12-14",
   "slug": "1cdc628ad0730535",
   "created_at": "2026-12-14T17:21:54.854095+05:30",
-  "image_retry_after": 1797883545,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1cdc628ad0730535-e81bde4bf0aa.jpg",
+    "upload_pending": true,
+    "alt": "みちょぱ、生後4カ月の長男との親子ショットを公開し反響",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjG2S0OFRadod_hrAbuNtuN0WgZHSG8NUAQzqew5d3yp23wTZscZQHI_fmfT4",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

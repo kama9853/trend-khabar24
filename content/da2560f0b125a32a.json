@@ -69,6 +69,23 @@
   "date": "2026-12-12",
   "slug": "da2560f0b125a32a",
   "created_at": "2026-12-12T09:48:26.277528+05:30",
-  "image_retry_after": 1797883576,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/da2560f0b125a32a-0682ad111ea5.jpg",
+    "upload_pending": true,
+    "alt": "দেশের বিভিন্ন অঞ্চলে বৃষ্টির পূর্বাভাস ও শীত বাড়ার সম্ভাবনা",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVWAaQEDvrzcGCM8fgR5bzowiVVFoFLO8kjhXUKkeV284Jh0kSO8hA3t7EEfA",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

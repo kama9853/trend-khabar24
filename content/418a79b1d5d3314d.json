@@ -59,5 +59,23 @@
   "date": "2026-12-21",
   "slug": "418a79b1d5d3314d",
   "created_at": "2026-12-21T13:49:20.186037+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/418a79b1d5d3314d-5053415a1cec.jpg",
+    "upload_pending": true,
+    "alt": "Local Public Facilities Face Challenges During Remodeling Projects",
+    "source": "Aberdeen Insider",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgbfuz32xMscRGMSNsGG_BLkRRFUzuGNtcObQOvEkfsptVy3563DPFnRMH_A",
+    "title": "Google Trends photo",
+    "author": "Aberdeen Insider",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

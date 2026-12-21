@@ -78,8 +78,26 @@
   "date": "2026-12-16",
   "slug": "8522faeb430dbd85",
   "created_at": "2026-12-16T20:56:22.582125+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/8522faeb430dbd85-a88694eabf1a.jpg",
+    "upload_pending": true,
+    "alt": "Rafael Nadal : influence sur les jeunes talents et réflexions sur sa vie privée",
+    "source": "TennisTemple",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPDFKlfmtTzFW_6QE_6KmALJznWdn4mMKfAciLofH-ouZWwhPmzSFRHE36VOQ",
+    "title": "Google Trends photo",
+    "author": "TennisTemple",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://live.staticflickr.com/84/235442861_a0b135aff0_b.jpg",
     "source": "https://www.flickr.com/photos/75449583@N00/235442861",
     "author": "upabreak.com",
@@ -96,6 +114,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883528
+  }
 }

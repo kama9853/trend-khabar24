@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "28d50f770c95dacd",
   "created_at": "2026-12-20T00:32:53.977817+05:30",
-  "image_retry_after": 1797883459,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/28d50f770c95dacd-8f0194dba8ac.jpg",
+    "upload_pending": true,
+    "alt": "टोटेनहम में माटेउस फर्नांडीस के प्रदर्शन पर कोच की प्रतिक्रिया",
+    "source": "Notícias ao Minuto",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG9CSWjKjDbBeMpXJwEk6JNl9R1LzUXqUBMaY_oI3gtSWKwpAzANYfsN-c7iQ",
+    "title": "Google Trends photo",
+    "author": "Notícias ao Minuto",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

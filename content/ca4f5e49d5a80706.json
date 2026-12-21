@@ -73,8 +73,26 @@
   "date": "2026-12-11",
   "slug": "ca4f5e49d5a80706",
   "created_at": "2026-12-11T03:25:44.622597+05:30",
-  "image_retry_version": 23,
   "image": {
+    "path": "images/ca4f5e49d5a80706-3d23b4dd51f4.jpg",
+    "upload_pending": true,
+    "alt": "استعدادات بنفيكا لمواجهة أوفي كريت في الدوري الأوروبي",
+    "source": "BBC",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+    "title": "Google Trends photo",
+    "author": "BBC",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  },
+  "previous_image": {
     "url": "https://live.staticflickr.com/196/513336847_89924bf9f0_b.jpg",
     "source": "https://www.flickr.com/photos/90973553@N00/513336847",
     "author": "anna pickard",
@@ -91,6 +109,5 @@
     "image_engine": 22,
     "generated": false,
     "modified": true
-  },
-  "image_retry_after": 1797883580
+  }
 }

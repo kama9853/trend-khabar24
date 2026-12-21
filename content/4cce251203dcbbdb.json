@@ -88,6 +88,23 @@
   "date": "2026-12-20",
   "slug": "4cce251203dcbbdb",
   "created_at": "2026-12-20T05:56:04.212956+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/4cce251203dcbbdb-76a1fb935865.jpg",
+    "upload_pending": true,
+    "alt": "Fallece el cantante ecuatoriano Daniel Betancourth a los 46 años",
+    "source": "Teleamazonas",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKoVxt-jXPZPYFFHsI305a75iSde93d0q7_Su80keZukdRaMf-boqLLbT4-4E",
+    "title": "Google Trends photo",
+    "author": "Teleamazonas",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

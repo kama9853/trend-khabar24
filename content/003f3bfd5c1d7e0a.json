@@ -104,6 +104,23 @@
   "date": "2026-12-15",
   "slug": "003f3bfd5c1d7e0a",
   "created_at": "2026-12-15T14:39:42.613966+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/003f3bfd5c1d7e0a-99248c69d680.jpg",
+    "upload_pending": true,
+    "alt": "パーク24、タイムズカーの個人情報流出で西川社長が引責辞任",
+    "source": "Yahoo!ニュース",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCzWuS4X0rfA4dR7eo87yOlRgN0ok0Ri6QF40RsIIwu4nOemCpfzxCINI29Y",
+    "title": "Google Trends photo",
+    "author": "Yahoo!ニュース",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

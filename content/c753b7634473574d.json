@@ -63,6 +63,23 @@
   "date": "2026-12-21",
   "slug": "c753b7634473574d",
   "created_at": "2026-12-21T01:22:21.857736+05:30",
-  "image_retry_after": 1797883441,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/c753b7634473574d-cc96234ad5ac.jpg",
+    "upload_pending": true,
+    "alt": "Tennessee Titans Build Lead Against Indianapolis Colts in Week 15 Matchup",
+    "source": "NBC Sports",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeyWpMrHnvlAz7Izko4VLSZcMTH7ww2NtmpkifheQJ1m5y2qlgFF_fbuk3iCg",
+    "title": "Google Trends photo",
+    "author": "NBC Sports",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

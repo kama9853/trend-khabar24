@@ -68,6 +68,23 @@
   "date": "2026-12-18",
   "slug": "e0b437822e4b5b08",
   "created_at": "2026-12-18T14:37:17.615483+05:30",
-  "image_retry_after": 1797883484,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e0b437822e4b5b08-de0aeb7977d2.jpg",
+    "upload_pending": true,
+    "alt": "Setor de apostas e varejo travam disputa judicial sobre impacto nas vendas",
+    "source": "Poder360",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvm_s7NeW5vJwVsNSyVVr5W7zKrCFh8We1mCDn4NDBcNp7K225GJmuNfpYQlY",
+    "title": "Google Trends photo",
+    "author": "Poder360",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -88,6 +88,23 @@
   "date": "2026-12-09",
   "slug": "059991fc38cdca53",
   "created_at": "2026-12-09T21:20:38.659714+05:30",
-  "image_retry_after": 1797883594,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/059991fc38cdca53-9b2ac6a812f0.jpg",
+    "upload_pending": true,
+    "alt": "2026年冬のボーナス支給状況：企業や自治体で広がる格差",
+    "source": "帝国データバンク",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScxt9wuQ5QQ1Eg7A2uiyiDgCIWtSYu91fMRkh_q0C-8EREMpw-UvpFpfuJnMA",
+    "title": "Google Trends photo",
+    "author": "帝国データバンク",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

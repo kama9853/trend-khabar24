@@ -68,6 +68,23 @@
   "date": "2026-12-08",
   "slug": "a983c1218e0503a4",
   "created_at": "2026-12-08T01:38:52.302583+05:30",
-  "image_retry_after": 1797883622,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a983c1218e0503a4-99829bfefaa1.jpg",
+    "upload_pending": true,
+    "alt": "Wordle Today: Hints and Clues for Puzzle #1997 on December 7",
+    "source": "The New York Times",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs",
+    "title": "Google Trends photo",
+    "author": "The New York Times",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

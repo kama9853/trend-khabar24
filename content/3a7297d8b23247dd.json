@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "3a7297d8b23247dd",
   "created_at": "2026-12-18T14:22:38.504869+05:30",
-  "image_retry_after": 1797883487,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/3a7297d8b23247dd-335c8c898bb9.jpg",
+    "upload_pending": true,
+    "alt": "Sydney FC and Perth Glory Face Off in A-League Clash",
+    "source": "Perth Glory",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC55EkCorh-mQ_yogZq_pjHQ7OHPW5bMM1VyTr2bKjuw3BX-8RbV6rG_eqUy8",
+    "title": "Google Trends photo",
+    "author": "Perth Glory",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -79,6 +79,23 @@
   "date": "2026-12-19",
   "slug": "081efdb6c6cf70c9",
   "created_at": "2026-12-19T05:16:30.809575+05:30",
-  "image_retry_after": 1797883477,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/081efdb6c6cf70c9-60832d5f18e2.jpg",
+    "upload_pending": true,
+    "alt": "ناسا تختبر تقنية متطورة لرصد المحيطات على الكواكب البعيدة",
+    "source": "عكاظ",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs1C1wmJsSX0Ate20XlwYi_8AFa0Sx2U_KbtwtekNNaVqy5DRZNQwlVVOXGq4",
+    "title": "Google Trends photo",
+    "author": "عكاظ",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

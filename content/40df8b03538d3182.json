@@ -78,6 +78,23 @@
   "date": "2026-12-11",
   "slug": "40df8b03538d3182",
   "created_at": "2026-12-11T03:14:53.580543+05:30",
-  "image_retry_after": 1797883584,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/40df8b03538d3182-f2a4618d8435.jpg",
+    "upload_pending": true,
+    "alt": "Javokhir Sindarov Crowned 19th World Chess Champion",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZZMChpjPUFJeyS2OAhQ2hKwYOSKeGKIM9YZ7iqr6ogAki7m_CjaMloqNfWjw",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

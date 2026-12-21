@@ -93,6 +93,23 @@
   "date": "2026-12-20",
   "slug": "a4806fb189305286",
   "created_at": "2026-12-20T21:44:54.119310+05:30",
-  "image_retry_after": 1797883442,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/a4806fb189305286-5e785f0ef6bd.jpg",
+    "upload_pending": true,
+    "alt": "الجزيرة والغرافة في مواجهة حاسمة على لقب السوبر القطري الإماراتي",
+    "source": "Kooora",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0hCa3ySCf3gRuRxEmkOaMorXIGTzHR_-kvnNpMnKM1K6n7__hm9tsKCr6o1Q",
+    "title": "Google Trends photo",
+    "author": "Kooora",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

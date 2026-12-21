@@ -78,6 +78,23 @@
   "date": "2026-12-17",
   "slug": "fcd867953b6337bc",
   "created_at": "2026-12-17T21:39:48.912519+05:30",
-  "image_retry_after": 1797883505,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/fcd867953b6337bc-e0fef5ae6b68.jpg",
+    "upload_pending": true,
+    "alt": "Álex Roca será galardonado con el Premio María de Villota",
+    "source": "La Stampa",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJoz2lHdIpmw_M-Wc5SuWUDeEHhRnZxpWlqVN0p6EbmamQhkS2gF-aaKBJcbI",
+    "title": "Google Trends photo",
+    "author": "La Stampa",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

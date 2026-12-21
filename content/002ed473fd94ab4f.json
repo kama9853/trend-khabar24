@@ -75,6 +75,23 @@
   "date": "2026-12-17",
   "slug": "002ed473fd94ab4f",
   "created_at": "2026-12-17T14:39:41.308053+05:30",
-  "image_retry_after": 1797883512,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/002ed473fd94ab4f-f40cdc29a63e.jpg",
+    "upload_pending": true,
+    "alt": "8th Pay Commission: JPMorgan और Morgan Stanley ने वेतन वृद्धि को लेकर जारी किए अनुमान",
+    "source": "Bloomberg.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFs0up09auFGrW2antGxOMYooP919w8Clf3e65kENCihV_J2dcGnmsIp_aFA8",
+    "title": "Google Trends photo",
+    "author": "Bloomberg.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

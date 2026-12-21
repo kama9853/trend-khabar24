@@ -68,6 +68,23 @@
   "date": "2026-12-20",
   "slug": "1aa9aa1ee11044cf",
   "created_at": "2026-12-20T03:35:03.409267+05:30",
-  "image_retry_after": 1797883454,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/1aa9aa1ee11044cf-3f38ea52fa54.jpg",
+    "upload_pending": true,
+    "alt": "البنك المركزي المصري يعلن جدول اجتماعات السياسة النقدية لعام 2027",
+    "source": "الشرق الأوسط",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqkYT_vj8MLF2LWaEQGaD0rClfy17PRrOLl_NjrrDMq2-JvR-Bg7184UxutrY",
+    "title": "Google Trends photo",
+    "author": "الشرق الأوسط",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

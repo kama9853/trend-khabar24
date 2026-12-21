@@ -98,6 +98,23 @@
   "date": "2026-12-18",
   "slug": "7ba21c706cc851e1",
   "created_at": "2026-12-18T01:42:40.326546+05:30",
-  "image_retry_after": 1797883502,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7ba21c706cc851e1-ce1566c5ccec.jpg",
+    "upload_pending": true,
+    "alt": "Granada x Athletic Bilbao: Onde assistir ao jogo da Copa do Rei",
+    "source": "VAVEL.com",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiV6jtHE2uEPkYxnpWrPlS2b6951GAicJL4C3ZwwEt0OaezQtFWGzrUXvCxvY",
+    "title": "Google Trends photo",
+    "author": "VAVEL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

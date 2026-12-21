@@ -74,6 +74,23 @@
   "date": "2026-12-21",
   "slug": "9b4d03f15f7253af",
   "created_at": "2026-12-21T01:34:18.542877+05:30",
-  "image_retry_after": 1797883438,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/9b4d03f15f7253af-55b82d07860d.jpg",
+    "upload_pending": true,
+    "alt": "Álvaro Fidalgo se consolida en el Betis y aclara su futuro profesional",
+    "source": "Tu Futbolero",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtI9vLrTz8mv0ZpgbRw-JGr6q3oNo9u0i6tgt8i44NZgP-QAcUX9TvyBSQQGA",
+    "title": "Google Trends photo",
+    "author": "Tu Futbolero",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

@@ -68,6 +68,23 @@
   "date": "2026-12-21",
   "slug": "5c6282d71bfea13a",
   "created_at": "2026-12-21T04:38:09.946456+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/5c6282d71bfea13a-b3e3e27af542.jpg",
+    "upload_pending": true,
+    "alt": "Dallas Cowboys vs Los Angeles Rams: मैच की जानकारी और लाइव स्ट्रीमिंग",
+    "source": "Mashable",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOHst8uX1dxTvGiP5fa58WpMCmBZmbKfu3T1YLRA2IUllhcRNqwdbThWcIQcU",
+    "title": "Google Trends photo",
+    "author": "Mashable",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

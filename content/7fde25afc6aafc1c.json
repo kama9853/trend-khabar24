@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "7fde25afc6aafc1c",
   "created_at": "2026-12-18T21:14:25.706415+05:30",
-  "image_retry_after": 1797883481,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/7fde25afc6aafc1c-24e2d407c127.jpg",
+    "upload_pending": true,
+    "alt": "বিশ্বের প্রথম বেগুনি স্বর্ণমুদ্রা গ্রহণ করলেন সৌদি যুবরাজ",
+    "source": "প্রথম আলো",
+    "source_image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ28mree_I7rnhL20hcIqaePTJNekWHarBOsKpy_jpjEs4GAPwxR-o5BqRjKHQ",
+    "title": "Google Trends photo",
+    "author": "প্রথম আলো",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

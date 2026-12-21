@@ -89,6 +89,23 @@
   "date": "2026-12-21",
   "slug": "cb7fbbd9a6dc8a9d",
   "created_at": "2026-12-21T04:37:52.861636+05:30",
-  "image_retry_after": 1797883436,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/cb7fbbd9a6dc8a9d-7ede50dbe458.jpg",
+    "upload_pending": true,
+    "alt": "ウクライナ軍によるクリミア橋へのミサイル攻撃とロシア軍事施設への打撃",
+    "source": "日本経済新聞",
+    "source_image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDPKNkKYa4c5GxPwBa18WNzf8NP8pSLXppyZ2wpe6pJoJwJAYCz0NC7ovPdzA",
+    "title": "Google Trends photo",
+    "author": "日本経済新聞",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

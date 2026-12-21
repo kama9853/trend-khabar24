@@ -73,5 +73,23 @@
   "date": "2026-12-21",
   "slug": "4b81cfb750d6df2f",
   "created_at": "2026-12-21T14:11:15.718745+05:30",
-  "image_retry_version": 22
+  "image": {
+    "path": "images/4b81cfb750d6df2f-8ad068ce1a23.jpg",
+    "upload_pending": true,
+    "alt": "शंकर महादेवन के बेटे सिद्धार्थ महादेवन ने की सगाई, रोमांटिक प्रपोजल की तस्वीरें वायरल",
+    "source": "AajTak",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxyVe-LI-Qct_mwfNfrPhVi2dRz9fVUbqfJzfdhPYJGykCjFrzAd0zD79HKBc",
+    "title": "Google Trends photo",
+    "author": "AajTak",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

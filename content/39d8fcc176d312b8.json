@@ -68,6 +68,23 @@
   "date": "2026-12-15",
   "slug": "39d8fcc176d312b8",
   "created_at": "2026-12-15T14:39:30.171702+05:30",
-  "image_retry_after": 1797883538,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/39d8fcc176d312b8-057e10398776.jpg",
+    "upload_pending": true,
+    "alt": "مواجهة سيدني سيكسرز وبريزبان هيت في دوري بيغ باش للكريكت",
+    "source": "VAVEL.com",
+    "source_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyV8DDNpUH0zMCcwripdCFU3QLPdNrnj07qOvUtbsaAxdC0XZ3fow7gwVkr0",
+    "title": "Google Trends photo",
+    "author": "VAVEL.com",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

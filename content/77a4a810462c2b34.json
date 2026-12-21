@@ -63,6 +63,23 @@
   "date": "2026-12-20",
   "slug": "77a4a810462c2b34",
   "created_at": "2026-12-20T05:56:30.532308+05:30",
-  "image_retry_after": 1797883452,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/77a4a810462c2b34-952d5851b208.jpg",
+    "upload_pending": true,
+    "alt": "ओंगोल में चौथे 'चिल्ड्रन्स वर्ल्ड तेलुगु कॉन्फ्रेंस' का आयोजन",
+    "source": "Deccan Chronicle",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl7b22Zew_Vlv8OxI920Azteda9cKoboSEjjRwJTzSwPEIgE4a8288rE7C1is",
+    "title": "Google Trends photo",
+    "author": "Deccan Chronicle",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }

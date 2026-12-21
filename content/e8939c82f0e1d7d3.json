@@ -63,6 +63,23 @@
   "date": "2026-12-18",
   "slug": "e8939c82f0e1d7d3",
   "created_at": "2026-12-18T01:50:05.617219+05:30",
-  "image_retry_after": 1797883499,
-  "image_retry_version": 23
+  "image": {
+    "path": "images/e8939c82f0e1d7d3-572a931d62d8.jpg",
+    "upload_pending": true,
+    "alt": "NPR Reports on U.S. Population Trends and Local Journalism Challenges",
+    "source": "The Guardian",
+    "source_image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0Mtw_NCmwtTcI0s0DFwWjLda0Xtpne02F2gkmtwH-HE0ef3lBBtBGWVNfa68",
+    "title": "Google Trends photo",
+    "author": "The Guardian",
+    "license": "Original news-feed image; reuse rights not verified",
+    "verification": "Image URL supplied in the original Google Trends news feed; event identity not independently verified",
+    "feed_image": true,
+    "fallback": false,
+    "image_version": 25,
+    "image_engine": 25,
+    "generated": false,
+    "graphic": false,
+    "contextual": false,
+    "modified": true
+  }
 }
