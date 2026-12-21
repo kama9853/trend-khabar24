@@ -1,0 +1,84 @@
+{
+  "title": "Hamburger SV: Zukunft von Rodolfo Cardoso bei den HSV-Frauen ungewiss",
+  "description": "Die HSV-Vorständin Kathleen Krüger äußert sich zurückhaltend zur Zukunft von Trainer Rodolfo Cardoso bei der Frauenmannschaft des Hamburger SV.",
+  "category": "Sport",
+  "image_query": "Rodolfo Cardoso HSV Frauen, Kathleen Krüger HSV",
+  "keywords": [
+    "Hamburger SV",
+    "Rodolfo Cardoso",
+    "Kathleen Krüger",
+    "HSV Frauen"
+  ],
+  "paragraphs": [
+    "Beim Hamburger SV gibt es Spekulationen um die Zukunft des Trainers der Frauenmannschaft, Rodolfo Cardoso. Wie das Hamburger Abendblatt und die Bild berichten, hat sich die HSV-Vorständin Kathleen Krüger bei einer Befragung nicht klar zum Verbleib der HSV-Legende bekannt.",
+    "Kathleen Krüger arbeitet derzeit die aktuelle Situation der Frauenabteilung auf. Ein klares Bekenntnis zu Cardoso blieb dabei aus, was Fragen über dessen weitere Tätigkeit beim Hamburger SV aufwirft."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BILD - HSV: Krüger arbeitet Frauenkrise auf! HSV-Legende vor dem Aus?",
+      "url": "https://www.bild.de/sport/fussball/hsv-krueger-arbeitet-frauenkrise-auf-hsv-legende-vor-dem-aus-6b28f7144c3d2fc72f796684"
+    },
+    {
+      "title": "Hamburger Abendblatt - Cardoso vor dem Aus? HSV-Vorständin Kathleen Krüger vermeidet Bekenntnis",
+      "url": "https://www.abendblatt.de/sport/hsv/article414000873/cardoso-vor-dem-aus-hsv-sportvorstaendin-kathleen-krueger-vermeidet-bekenntnis.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hamburger sv",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 21 Dec 2026 09:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT95WSsxao3es81dGhBzJG3cK8Ks7B7DnVyeIr9qdbwj7YOj5E-excn8rJFKyk",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "HSV: Krüger arbeitet Frauenkrise auf! HSV-Legende vor dem Aus?",
+        "source": "BILD",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT95WSsxao3es81dGhBzJG3cK8Ks7B7DnVyeIr9qdbwj7YOj5E-excn8rJFKyk"
+      },
+      {
+        "title": "Cardoso vor dem Aus? HSV-Vorständin Kathleen Krüger vermeidet Bekenntnis",
+        "source": "Hamburger Abendblatt",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzapNRvHf7kZ9y9-riFhC7wqC2tmRIzPCOJqpnUvEwcODUqGh-s0Uj8UVlMTU"
+      },
+      {
+        "title": "Spielbericht: Hamburger SV - FC Bayern Frauen",
+        "source": "FC Bayern Munich",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXJkpvGAvNqBxiPcW_lkW3gVfFil3lPkQwsgJxazklSrW9rNdrfu9WWemyKYo"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "836ac65931600fb5",
+  "created_at": "2026-12-21T23:25:25.309358+05:30",
+  "image": {
+    "path": "images/836ac65931600fb5.jpg",
+    "image_version": 18,
+    "alt": "Hamburger SV: Zukunft von Rodolfo Cardoso bei den HSV-Frauen ungewiss",
+    "source": "BILD",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

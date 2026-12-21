@@ -1,0 +1,71 @@
+{
+  "title": "Arrestation d'une femme à Cannes pour un vaste réseau de blanchiment d'argent",
+  "description": "Une ressortissante ukrainienne a été interpellée à la gare de Cannes en possession de 60 000 euros en espèces, dans le cadre d'une enquête sur un réseau de blanchiment d'argent présumé de 192 millions d'euros.",
+  "category": "Faits divers",
+  "image_query": "Cannes train station police investigation",
+  "keywords": [
+    "blanchiment d'argent Cannes",
+    "interpellation gare de Cannes",
+    "réseau de blanchiment 192 millions",
+    "justice France"
+  ],
+  "paragraphs": [
+    "Une ressortissante ukrainienne a été interpellée à la gare de Cannes alors qu'elle transportait 60 000 euros en espèces. Selon Nice-Matin et Le Parisien, cette arrestation s'inscrit dans le cadre d'une enquête plus large visant un réseau de blanchiment d'argent présumé, dont le montant total s'élèverait à 192 millions d'euros.",
+    "La suspecte, âgée de 55 ans, est soupçonnée d'avoir agi en collaboration avec des chefs d'entreprise pour orchestrer ces opérations financières illicites. L'enquête se poursuit pour déterminer l'ampleur exacte de ce réseau de blanchiment d'argent."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Nice-Matin - Une Ukrainienne interpellée à la gare de Cannes avec avec 60.000 euros en cash, elle est soupçonnée d'avoir blanchi 192 millions d'euros avec des chefs d’entreprise",
+      "url": "https://www.nicematin.com/societe/justice/une-ukrainienne-interpellee-a-la-gare-de-cannes-avec-avec-60-000-euros-en-cash-elle-est-soupconnee-d-avoir-blanchi-192-millions-d-euros-avec-des-chefs-d-entreprise-10778787"
+    },
+    {
+      "title": "Le Parisien - Valises de cash, en larmes au tribunal : l’incroyable arrestation d’Ela, 55 ans, soupçonnée d’être au cœur d’un réseau de blanchiment géant",
+      "url": "https://www.leparisien.fr/faits-divers/valises-de-cash-en-larmes-au-tribunal-lincroyable-arrestation-dela-55-ans-soupconnee-detre-au-coeur-dun-reseau-de-blanchiment-geant-20-12-2026-T3WG7ECDSREIFDITJZUDDKSKYI.php"
+    },
+    {
+      "title": "www.nicemag.fr - Cannes : interpellée avec 60 000 euros, elle est soupçonnée d'avoir blanchi 192 millions d'euros",
+      "url": "https://www.nicemag.fr/article/8458/cannes-interpellee-60-000-euros-soupconnee-blanchi-192-millions-euros"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "blanchiment d'argent",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 21 Dec 2026 09:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsrtZCcK0MNodXFQ0KNEDKZPanF9bfrgowLek-mSB2Pzw0-DeOp_Xm0yNwFRg",
+    "source": "Nice-Matin",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Une Ukrainienne interpellée à la gare de Cannes avec avec 60.000 euros en cash, elle est soupçonnée d'avoir blanchi 192 millions d'euros avec des chefs d’entreprise",
+        "source": "Nice-Matin",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsrtZCcK0MNodXFQ0KNEDKZPanF9bfrgowLek-mSB2Pzw0-DeOp_Xm0yNwFRg"
+      },
+      {
+        "title": "Valises de cash, en larmes au tribunal : l’incroyable arrestation d’Ela, 55 ans, soupçonnée d’être au cœur d’un réseau de blanchiment géant",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvrh0XjgwPXcYo0UbqcNYykEydEVzv2xFAKDufe_ZOKNR0SC5ZHhfdFm5IP3U"
+      },
+      {
+        "title": "Cannes : interpellée avec 60 000 euros, elle est soupçonnée d'avoir blanchi 192 millions d'euros",
+        "source": "www.nicemag.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZtrB_AUWrwTuSK95g2Jh1_tc2ZUDhEbC087Yifl540iN-AB8b7sW_JHezUQ"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "f558ad4fe03abe66",
+  "created_at": "2026-12-21T23:26:56.826672+05:30"
+}

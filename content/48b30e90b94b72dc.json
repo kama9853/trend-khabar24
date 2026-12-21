@@ -1,0 +1,115 @@
+{
+  "title": "Winter Storm Impacts Travel and Infrastructure Across Canada",
+  "description": "A major winter storm is causing power outages, school closures, and travel disruptions across Newfoundland and Labrador, Saskatchewan, and parts of Alberta.",
+  "category": "Weather",
+  "image_query": "winter storm snow removal Canada, blizzard conditions road, power outage repair",
+  "keywords": [
+    "winter storm Canada",
+    "Saskatchewan snow storm",
+    "Newfoundland power outages",
+    "winter storm school closures",
+    "blizzard warnings Prairies"
+  ],
+  "paragraphs": [
+    "A significant winter storm system is moving across Canada, triggering blizzard and winter storm warnings throughout the Prairies. In Saskatchewan, the weather has prompted school bus cancellations and put municipal snow-clearing procedures to the test in cities like Moose Jaw. While some areas, such as southeast Saskatchewan, expect limited snowfall, other regions are bracing for heavy accumulation as the system progresses.",
+    "In Newfoundland and Labrador, residents are facing power outages and school closures due to the storm. Communities including Fogo and Change Islands are preparing for further impacts as they recover from recent electrical disruptions. Meanwhile, in Alberta, road crews in Diamond Valley are actively working to clear routes as the storm system moves through the province."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CBC - Winter storm knocks out power and closes schools across parts of N.L.",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-storm-9.7469928"
+    },
+    {
+      "title": "NTV News - Fogo and Change Islands brace for another major winter storm after recent power outages",
+      "url": "https://ntv.ca/news/fogo-and-change-islands-brace-for-another-major-winter-storm-after-recent-power-outages/"
+    },
+    {
+      "title": "The Weather Network - Blizzard, winter storm warnings issued on the Prairies Monday - The Weather Network",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUXd2NGQwazkySHAyX04zakxkNU5udXZNeVlkdi1HZ2UzVVdmQ3lheGowT1Z0OWZmSnF4elZ5WGN3Tko3b2xVdGswWEkxb1lMa3JNTU5wYkkzdUlrTGp5QUFyLUY1QzdScGxudF9RMkZxSVB5WEhOdnNxYVBuSnpQWW9HdDVvTkpHWXdScFBTdGd3LVRuMGxGWmVJcjM4TTN3d2l3aW1HLWk0ZWsxTzZVaFczbEdUdFZnUWttSQ?oc=5"
+    },
+    {
+      "title": "980 CJME - Winter storm to slam Saskatchewan with snow on Monday and Tuesday - 980 CJME",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGZzTURpTVctUmdackdvODY4MTFiLXNWOS14amZqQWlpOThRNjRCTDBnR2NMUy05R3BwajVYR1NWNWpWQThRUzZ4TTFLYVhWeFYxaWN2QnpzanA2bzJST1phSTN5UlFDNzZqS1NMWEJ0YUNOS0k4QlJCNXN3dzYwa0tjTUZFWUlTVHV2cXBFUi1OeDVscURjajJURnhBcWM?oc=5"
+    },
+    {
+      "title": "650 CKOM - Winter storm to slam Saskatchewan with snow on Monday and Tuesday - 650 CKOM",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2NsMGNsZkF4MkRJREtRZnVrMlo5Z045VDFkN0RJNGZleGRJbjFtb1VQdTVjVjNqc0RqaW9YbFVYcFo5aDBZWlNpZlBPSktsSTRkLVJIdHh3OG5fSk5QbGx3ZDRxbWJEUjJrTnEzbnZvNW1kWVJYcmNVdUlSUXFFSUxCbDAxMy1HM2U1Snc2OXhtaFhCZXFmVmlyNFQwckE?oc=5"
+    },
+    {
+      "title": "DiscoverMooseJaw - Winter storm puts Moose Jaw's updated snow clearing procedures to the test - DiscoverMooseJaw",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSk4xNi15cjBzTGdOZl9oc3hKeDduakJVdHAtY25zMmUxS2hfamxSNlJsUFhiODRNaTFpMzN2eHphbnlaTHIwUHl0a2dSZ3R5YjZSTV9QckJDdFZ2MEprS196LXo4VGIxeE0tVkVmbFRVWEpNdlBmRzgzS1UwcEMyZkVmRmNRWUpRTVR4TkFCeU9adDZYNG41R0h2cGh4YUJwb1YtX0t5cEpVN04zVC1KRw?oc=5"
+    },
+    {
+      "title": "SwiftCurrentOnline - Winter storm prompts school bus cancellations - SwiftCurrentOnline",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalZJQVp1MnZPSklOSy1TeFF4cm9zZTRoNG51RzRDRXBSdmtkakdUM0NRLU9lUDk5YVN1eExLdlpfenp1Yy1rZk5pLVhXbmRMVGd3RlJpNm1JNWZlTkU3dVBYNWdmZWN2YzIzNE9uRVVpNjdyZ1VaSGR5Rll5cTNEcXh6dlhDeDgxOG5YUTFB?oc=5"
+    },
+    {
+      "title": "OkotoksOnline - Diamond Valley crews working to clear roads as winter storm continues - OkotoksOnline",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHVJakhmOVRrNW4xX2xhQ2R4ckVvcE9yRUFnV3FTSWhpSWhYVzhJbnJIM3ZkWEMtY2JzS0N4WUd1bmM3WXg0ejBzR0h5MjBMWkQ1c0pSaUUtQzBMaTVtYjJZcFVMcHNsZG16bmFUZGgyNFJhS0xFYXdJTVBOS3B3bGNIQTNlcTVCcWRhbG5ubjEwZkl3YzVlRllsOWFRR0xrd2xudW1iOA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "winter storm",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 21 Dec 2026 09:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjUyiTINpLh-z79ga2toxs4M4SEcPj_OouKnEx36o9Ox6SNTokOgGeqm6y4I8",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Winter storm knocks out power and closes schools across parts of N.L.",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjUyiTINpLh-z79ga2toxs4M4SEcPj_OouKnEx36o9Ox6SNTokOgGeqm6y4I8"
+      },
+      {
+        "title": "Fogo and Change Islands brace for another major winter storm after recent power outages",
+        "source": "NTV News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnl9iM4TsoFisB6QpcmMt7ninrQtqPwPAzWxtayJSbAe6qnzY2_TgT1ehK-g8"
+      },
+      {
+        "title": "Winter storm knocks out power and closes schools across Newfoundland",
+        "source": "CBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQTUGHps_OsODIssnssvfz2TOv76OpbEHc1TisnKAfCD0POLJkhAm5eDjTyUU"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "48b30e90b94b72dc",
+  "created_at": "2026-12-21T23:25:15.491656+05:30",
+  "image": {
+    "path": "images/48b30e90b94b72dc.jpg",
+    "image_version": 18,
+    "alt": "Winter Storm Impacts Travel and Infrastructure Across Canada",
+    "source": "CBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}
