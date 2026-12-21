@@ -1,0 +1,66 @@
+{
+  "title": "Barragem da Penha não causa inundações no Jardim Pantanal, afirma governo de SP",
+  "description": "Governo de São Paulo esclarece que a Barragem da Penha faz parte do sistema de controle de cheias e não é responsável por alagamentos em bairros da zona leste.",
+  "category": "Notícias",
+  "image_query": "Penha Dam Sao Paulo flood control",
+  "keywords": [
+    "Barragem da Penha",
+    "inundação Jardim Pantanal",
+    "controle de cheias SP",
+    "alagamentos zona leste SP"
+  ],
+  "paragraphs": [
+    "O governo de São Paulo reiterou que a Barragem da Penha, localizada na zona leste da capital, integra o sistema de controle de cheias e não é responsável pelos alagamentos registrados no Jardim Pantanal. A informação foi reforçada pela Agência SP Verifica, que esclareceu o papel da estrutura no manejo hídrico da região.",
+    "A gestão estadual também negou que o fechamento das comportas da barragem tenha relação com as inundações em bairros próximos. O monitoramento das condições hidrológicas segue sendo realizado pelas autoridades competentes para garantir a segurança da população diante das variações climáticas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "agenciasp.sp.gov.br - Agência SP Verifica: Barragem da Penha integra sistema de controle de cheias da capital e não é responsável pela inundação no Alto Tietê nem no Jardim Pantanal",
+      "url": "https://www.agenciasp.sp.gov.br/verifica-sp/agencia-sp-verifica-barragem-da-penha-integra-sistema-de-controle-de-cheias-da-capital-e-nao-e-responsavel-pela-inundacao-de-bairros-como-o-jardim-pantanal/"
+    },
+    {
+      "title": "Jornal Diário do Povo - Governo diz que fechamento das comportas da Barragem da Penha não causa alagamentos no Jardim Pantanal",
+      "url": "https://diario.dopovo.com.br/2026/12/19/governo-diz-que-fechamento-das-comportas-da-barragem-da-penha-nao-causa-alagamentos-no-jardim-pantanal/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "inundação",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 20 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyMxG2SjPaFAuO7lYkO3qWUbzNqsXrCU805L_y_SoI9KzIA8XsKIKj-8G8MEc",
+    "source": "agenciasp.sp.gov.br",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Agência SP Verifica: Barragem da Penha integra sistema de controle de cheias da capital e não é responsável pela inundação no Alto Tietê nem no Jardim Pantanal",
+        "source": "agenciasp.sp.gov.br",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyMxG2SjPaFAuO7lYkO3qWUbzNqsXrCU805L_y_SoI9KzIA8XsKIKj-8G8MEc"
+      },
+      {
+        "title": "Governo de SP abre comportas da Barragem da Penha, na zona leste",
+        "source": "Metrópoles",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm9uPVSGXkCq79FjG7JoYVE0G1yvhjPeDkVcNQk5bOq72yW76b9ulAzwzjNjw"
+      },
+      {
+        "title": "Governo diz que fechamento das comportas da Barragem da Penha não causa alagamentos no Jardim Pantanal",
+        "source": "Jornal Diário do Povo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJd3tIkBa_OY-ctAZfM7c4oAmanek1fVyXPwhZhEVJXs0u6xHO5jQ2FLxox8o"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "77ca40683a36f7cc",
+  "created_at": "2026-12-21T07:25:11.132636+05:30"
+}

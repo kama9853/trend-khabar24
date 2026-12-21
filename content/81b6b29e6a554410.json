@@ -1,0 +1,66 @@
+{
+  "title": "बीबीसी न्यूज़ और उससे जुड़ी हालिया रिपोर्ट",
+  "description": "बीबीसी न्यूज़ द्वारा प्रकाशित विभिन्न अंतरराष्ट्रीय घटनाओं और रिपोर्टों का संक्षिप्त विवरण।",
+  "category": "News",
+  "image_query": "BBC news logo, global journalism, media broadcast",
+  "keywords": [
+    "बीबीसी न्यूज़",
+    "बीबीसी रिपोर्ट",
+    "अंतरराष्ट्रीय समाचार",
+    "बीबीसी"
+  ],
+  "paragraphs": [
+    "बीबीसी ने हाल ही में लेबनान सरकार और हिज़्बुल्लाह के बीच बढ़ते तनाव पर रिपोर्ट दी है, जिसमें डेढ़ लाख से अधिक समर्थकों के सड़कों पर उतरने की जानकारी दी गई है।",
+    "इसके अतिरिक्त, बीबीसी न्यूज़ बांग्ला ने बांग्लादेश के मदारीपुर और गोपालगंज में सुरक्षा बलों और अवामी लीग के कार्यकर्ताओं के बीच हुई झड़प की सूचना दी है, जिसमें कम से कम आठ लोगों की मौत की खबर है।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "BBC - लेबनान सरकार और हिज़्बुल्लाह के बीच बढ़ा तनाव, सड़कों पर उतरे डेढ़ लाख से ज़्यादा समर्थक",
+      "url": "https://www.bbc.com/hindi/live/cmlywye08wpet"
+    },
+    {
+      "title": "Facebook - बांग्लादेश के मदारीपुर के टेकेरहाट और गोपालगंज के मुकसुदपुर के बड़ोइतला में सुरक्षा बलों और शेख़ हसीना की पार्टी अवामी लीग के कार्यकर्ताओं के बीच झड़प हुई है.\nबीबीसी न्यूज़ बांग्ला के मुताबिक़, शनिवार सुबह शुरू हुई झड़प कई घंटों तक चली. इसमें कम से कम आठ लोगों की मौत हुई है. इससे पहले शरियतपुर के जाजिरा में भी संघर्ष हुआ था. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxQajBfb2RKU0J0eldtVDlvRkZHZUxPTVlVeV9ZQUZQRFVfMFVpT1dyTzdSdjhlN0lwbUJiX2FYQXBtVWxfSkhYTXdMQUxnaG1EQjEzb0U2ZmlDWkFQMTJtOHJNaVhMdHV2bHNlcWcwaUdZcmhvZ0xlN0lpaDI3N1kydWw0dzNIYU5HZ3lsbXowaGZMbWRITm4xT05tUTNlc1B3M3NMNURBMjg1TkkydzRwOFZ1dWd3LUZwMUdZckRQTTcxQm1wSE5GSXFoeWFLVjV0VWRBbGU0a1U5M2hsV3ZjYUZxaDZONDNQNDJQWkZmMDdKeDIzNWJiTHJSdXpRZE4yc2RxZVVBVWgzMm1aaTNVMEQ2QnFfbDViVmFOR09tUlpMb1RlQXctQzlNSEZYU3VpTDZ0aC0zMFZDNjBBN1dneWtjRGdDVUd6U18zRDZsMXVhenQyenh3M0M4STZkay1rS2paY2c2aWZUUl9TdjBUQTgtdl9LSC1waDRTbVAwbHdNZV8tR25ZQWRFWkxMQ0N6N1ROTDVCUWF5OHZpeFpKOG9kVDc2QTBZVmRjLXV1OXJScGg5X2ptZGE3emFqTnNiWXdZRXhUM29RYXlQalpRMU96MzhaMVJRWjFTOE5VSEVBTjlpeTF3eXNTc0VGQ294RnY5VkFNT3VOTnF4a1ZFbnpfWHQ1UkNiR1E5bmJNWENwUEVER1UzeUR1UzFnc1Jhc204VWpqMmZ4RWZsbWx5OURVbjd4XzZuaG1HSXBEMlZMdWpaU1FWVl81RnNqS0t1VlE2V2Q5dXhSWk9fTXVmTUFrQ3ZzcElKY2N0bmJOVWxNUGJqUzBsT1RNNDBNVGxtdWRyT2wxNGVwVGlZc2U4LUFGYkhxTFdJbVhwTDZpNW84a2hURnY4cWRhTlBOTWg0bUQzaDUwNmZjSkVNUE5UMzhBd3VGd0JiejFZT05CSXdFQzdpYm5kbGd4WEo3Y3JObnpzMTk4V1dhYVhTV3lwM1ZwRTE5ZTVVOG84b3ZFUmJ6UDR0Xy1MTzY4VFFpVUlqV0dJQ1B4VVFadkstR2lHaHJzbkJPQW9IUURVeUNESmlZMEZ0UlhTbDRwYXotRzFEQVB3MVkxWWtISG9hSjFYNFBwUEVibnIyZ2M0Z1VaSHQ2SENPd1I5NklKZTJyUklQa2hsXzJ3VS00V2IyS1JRQkFCVDF1am1MRGJpWEcwdVBMSWYyTGZNVm85d0NCbW05a0tFYkl5bGhlWTdMNDVpQg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "बीबीसी",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmq7cLsD2sZWoxBroPMZTblV0fdbTZ3dTUqoUP6n5QCxqqzuLPBD5UwPUk2jY",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "लेबनान सरकार और हिज़्बुल्लाह के बीच बढ़ा तनाव, सड़कों पर उतरे डेढ़ लाख से ज़्यादा समर्थक",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmq7cLsD2sZWoxBroPMZTblV0fdbTZ3dTUqoUP6n5QCxqqzuLPBD5UwPUk2jY"
+      },
+      {
+        "title": "सीजफायर से पहले यूक्रेन का बड़ा हमला, रूस के क्रीमियन ब्रिज को बनाया निशाना",
+        "source": "AajTak",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaFdAlH0TAC6NHzv3kNSeqyYbe1GU3gLCowCrbiJShbINEu-biltE3teDWJyo"
+      },
+      {
+        "title": "क्रीमिया पुल पर रूस ने फिर हमले की सूचना दी, छुट्टी युद्धविराम से पहले तनाव बढ़ा",
+        "source": "Investing.com भारत",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_MwIBzUO4IB4DbIz6xHyBtKO6nejsoD7nq0HwfjuegUYyta5ooIc8kLIi470"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "81b6b29e6a554410",
+  "created_at": "2026-12-21T07:24:02.452732+05:30"
+}

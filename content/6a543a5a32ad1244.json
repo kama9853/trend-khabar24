@@ -1,0 +1,82 @@
+{
+  "title": "Accidentes y daños en semáforos: incidentes recientes en Oviedo y Cuenca",
+  "description": "Repaso a los recientes incidentes de tráfico en Oviedo y Cuenca donde varios vehículos han colisionado contra semáforos, resultando en daños materiales y actuaciones policiales.",
+  "category": "Sucesos",
+  "image_query": "traffic light damaged by car accident",
+  "keywords": [
+    "semáforo",
+    "accidente de tráfico",
+    "Oviedo",
+    "Cuenca",
+    "seguridad vial"
+  ],
+  "paragraphs": [
+    "En Oviedo, se han registrado incidentes en la calle General Elorza donde vehículos han colisionado contra un semáforo. Según reportan La Nueva España y El Comercio, un conductor perdió el control de su coche, impactando contra la infraestructura sin que se hayan reportado heridos en el suceso.",
+    "Por otro lado, en Cuenca, la Policía Local ha localizado a un conductor tras un incidente similar en la zona de Las Sabinas. Medios como Enciende Cuenca Noticias, Voces de Cuenca y Liberal de Castilla informan que el responsable se dio a la fuga tras destrozar un semáforo, enfrentándose ahora a denuncias y a la obligación de sufragar los daños causados."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "La Nueva España - Un conductor pierde el control de su vehículo y arranca un semáforo de la calle General Elorza de Oviedo",
+      "url": "https://www.lne.es/oviedo/2026/12/20/conductor-pierde-control-vehiculo-arranca-137689960.html"
+    },
+    {
+      "title": "El Comercio - Un coche de alta gama choca contra un semáforo en la calle General Elorza de Oviedo sin dejar heridos",
+      "url": "https://www.elcomercio.es/oviedo/coche-alta-gama-choca-semaforo-calle-general-20261220185453-nt.html"
+    },
+    {
+      "title": "Enciende Cuenca Noticias - La Policía Local localiza a un conductor que había huido tras destrozar un semáforo en la Avenida de las Sabinas",
+      "url": "https://www.enciendecuenca.com/2026/12/19/la-policia-local-localiza-a-un-conductor-que-habia-huido-tras-destrozar-un-semaforo-en-la-avenida-de-las-sabinas/"
+    },
+    {
+      "title": "Voces de Cuenca - Destroza un semáforo en Las Cañadillas, se fuga y la Policía Local encuenta su coche - Voces de Cuenca",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNlpfZEJnTUhCOG11NVd0R2ppZ3htanNrMlhhRDQwV1F5TmlvNHRuOUN1Unk0eEFGa0Q5cHFaNWZSTGt4ZmVTUFJJdWQwQk9QT3kxZHM4UjB2dU1kbDZsZ2YtZXpJaklEb2FocS03bEktbmx3bXJsNWtUU3o1aW9BOE5pMGMwdzlObVFtRzFiUy1oWENFRC1NcFAySGpvMjFGTmZGQ1N4ckFSTWt0SHRSeVpXVDU3a2JKQ0J2RFVB?oc=5"
+    },
+    {
+      "title": "La Tribuna de Cuenca - Denunciado tras destrozar un semáforo y abandonar el lugar - La Tribuna de Cuenca",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeDkzTzNNOWRySDVURkhpZHVOTkxZWl8zeWthUjNnQ21TV0lybzhiZFVXRFRQcG9Wa0NZaWZFRTlwWTlpOFdRNkFkY0tlOWYwZVNOekdHakNxd1c2UFRZWUZRSmtrNzAxX3JlQVdUOVNZdmRzMjljXzh2MHowRDRTdldNbXRjQTUxU1hCbnJoMmpJbDRnOFdJdGxEa3dqa3lQTnJIaHFna2k5Z0dzaFZpVV9Pa1dQRVppNFB3SXg5a2xaVVUwSndBVXA4NEF2YjFtS05LN3NEWlZYZ2M?oc=5"
+    },
+    {
+      "title": "Liberal de Castilla - Tres denuncias y pagar los daños: localizado tras destrozar un semáforo en la calle Las Sabinas de Cuenca - Liberal de Castilla",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdHMxQ2ZDdWgwMGc4bUE3bHVESUYybXVNMndJMU85b0l4Q201Mjl0NGpTenVzUDRsaXlzOUJ0bUdNR1FvVXJiak1oc09mZFpLcXpGckd4QTJGWG1sX21MdFYxdEN4d0F3R21sOGdycmY0dU9DSDk0UEw3dFF2eGFhU0JQRFpHOTBnaUZWLWp2eFo3alh0d0dKbzZ6VnQzbVl2d3dlLXluTW1PTDY5M1l5aVFfS2dVVTc0OGk0bzNBam9DZ3ZubkJsNjNB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "semáforo",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "La Nueva España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un coche de alta gama choca contra un semáforo en la calle General Elorza de Oviedo sin dejar heridos",
+        "source": "El Comercio",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf7qyZHrRmUE9GySIz_ONtlFTgPO0ixMK0UNjJRTfp1Ggo6QzuJn3K7tEhi_k"
+      },
+      {
+        "title": "La Policía Local localiza a un conductor que había huido tras destrozar un semáforo en la Avenida de las Sabinas",
+        "source": "Enciende Cuenca Noticias",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzt08LTEk5gNVbgzEN0cr42n8RlpO25gx3F2Cy_QvOXSXIeoK3WanRum4vWu8"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "6a543a5a32ad1244",
+  "created_at": "2026-12-21T07:25:02.402597+05:30"
+}

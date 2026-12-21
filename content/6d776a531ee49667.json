@@ -1,0 +1,82 @@
+{
+  "title": "今年のクリスマス天気予報：25日は広く雨、26日以降は強い寒気で雪の可能性",
+  "description": "2026年のクリスマスは全国的に雨が予想されています。26日以降は強い寒気が流れ込み、平地でも雪が降る可能性があるため、最新の気象情報に注意が必要です。",
+  "category": "社会",
+  "image_query": "winter weather, snow, rain, weather forecast, Japan winter",
+  "keywords": [
+    "クリスマス天気予報",
+    "クリスマス 雨",
+    "年末 寒気",
+    "平地で雪",
+    "週間天気"
+  ],
+  "paragraphs": [
+    "気象情報各社によると、今年のクリスマスにあたる12月25日は、全国的に雨が降る見込みです。低気圧が発達しながら接近するため、日本海側を中心に雨や風が強まる恐れがあると報じられています。",
+    "また、クリスマス明けの26日以降は強い寒気が流れ込む予想となっており、西日本から東北にかけての平地でも雪が降る可能性があると各気象機関が注意を呼びかけています。年末に向けて厳しい冷え込みが予想されるため、最新の気象情報を確認し、防寒対策や交通機関への影響に備える必要があります。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 関東の週間天気 クリスマスは雨に 26日はまた平地でも雪の可能性（日本気象協会tenki.jp）",
+      "url": "https://news.yahoo.co.jp/articles/0742365cc3791ae876bc71a320ecf739a37790d3"
+    },
+    {
+      "title": "TBS NEWS DIG - 【今週末に強い寒気か】26日(土)〜27日(日)は九州北部〜東北で「平地で雪」目安の-6℃以下予想 最新シミュレーション",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3170678?display=1"
+    },
+    {
+      "title": "ウェザーニュース - 12月最後の週末に強い寒気 大雪や厳しい寒さに注意",
+      "url": "https://weathernews.jp/news/202612/200211/"
+    },
+    {
+      "title": "tenki.jp - 25日クリスマスは広く雨だが、26日以降は西日本でも雪 年末年始は厳しい冷え込み(気象予報士 堂本 幸代) - tenki.jp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uZXRBTVVSUEl4ZDhiT3Flek1vdDVCYjNBSEh4bzZrSkpMSy13Zy1jaFNSMDlWZjB0NEZUUzF1dFZLOHNDZk9QUG9WeTVIRXBkSzZnMHlFeDY4N290bHBpSXNuV0Y1WWdudS1GSmdlN1Y?oc=5"
+    },
+    {
+      "title": "そらくら - 週間天気 クリスマスは低気圧が発達しながら接近！日本海側を中心に雨や風の強まる恐れ - そらくら",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5ZWtSYVA3Y3pfQ1NOdjNycFhWbUhOd1B2WjBPeFpuVDJWMDhPUS0wNHRndUdtUE9Qd2RKOVllZU1uTXh0a29jQkRB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "クリスマス天気予報",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 20 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1bJfxXtNACQazXQxw7s23owuy2CtjnGnIIGQY8Ji3QCktokqtOc8p1OyUZPg",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "関東の週間天気 クリスマスは雨に 26日はまた平地でも雪の可能性（日本気象協会tenki.jp）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1bJfxXtNACQazXQxw7s23owuy2CtjnGnIIGQY8Ji3QCktokqtOc8p1OyUZPg"
+      },
+      {
+        "title": "【今週末に強い寒気か】26日(土)〜27日(日)は九州北部〜東北で「平地で雪」目安の-6℃以下予想 最新シミュレーション",
+        "source": "TBS NEWS DIG",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-wnJqErsSXa7eL1hayvphPgY-eRtfifqs4Tt78MENF5hSpKekZnu5rySK9i0"
+      },
+      {
+        "title": "12月最後の週末に強い寒気 大雪や厳しい寒さに注意",
+        "source": "ウェザーニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRykVyWW8KVd45SZBo2wQoTGkuFG71UMbGnQ9dRxU5mGqIyUqfDozJNcQQL0A"
+      }
+    ]
+  },
+  "date": "2026-12-21",
+  "slug": "6d776a531ee49667",
+  "created_at": "2026-12-21T07:25:19.893272+05:30"
+}
