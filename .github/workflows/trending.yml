@@ -25,51 +25,53 @@ jobs:
       IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Install article dependencies
+      - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install requests pillow google-genai
-
-      - name: Install CPU AI photo enhancer
-        run: |
           python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install realesrgan
-          python -m pip install opencv-python-headless
+          python -m pip install realesrgan opencv-python-headless
 
-      - name: Download Real-ESRGAN x2 model
+      - name: Download correct Real-ESRGAN x2 model
         run: |
+          set -e
           mkdir -p weights
-          curl -L --fail --retry 3 \
-            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/RealESRGAN_x2plus.pth \
-            -o weights/RealESRGAN_x2plus.pth
+          MODEL_URL="https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth"
+          curl --fail --location --retry 3 --retry-all-errors "$MODEL_URL" --output weights/RealESRGAN_x2plus.pth
           test -s weights/RealESRGAN_x2plus.pth
+          echo "Model downloaded successfully:"
+          ls -lh weights/RealESRGAN_x2plus.pth
 
       - name: Generate articles
         run: python run.py
 
-      - name: Enhance original news-feed photos
+      - name: Enhance original feed photos
         run: python images.py
 
       - name: Build website
         run: python build.py
 
-      - name: Save articles and website
+      - name: Commit and push website updates
         run: |
           git config user.name "Trend Khabar Bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
           if ! git diff --cached --quiet; then
-            git commit -m "Update trending articles and enhance photos"
+            git commit -m "Update trending articles and enhanced photos"
             git pull --rebase origin main
             git push origin main
+          else
+            echo "No changes to commit"
           fi
 
       - name: Publish to Blogger
