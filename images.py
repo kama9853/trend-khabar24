@@ -1,190 +1,222 @@
-import os, json, re, io, time, base64, hashlib
+import io
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
 from pathlib import Path
-from urllib.parse import urlsplit
-import requests
-from PIL import Image, ImageOps, ImageStat, ImageEnhance, ImageFilter
+
+from PIL import Image, ImageOps, ImageFilter
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / 'public' / 'images'
-VERSION = 25
-ENGINE = 25
-S = requests.Session()
-S.headers['User-Agent'] = 'TrendKhabar24/25 (original feed photo processor; github.com/kama9853/trend-khabar24)'
-HOST_BLOCKED = False
+CONTENT = ROOT / "content"
+OUTPUT = ROOT / "public" / "images"
+OUTPUT.mkdir(parents=True, exist_ok=True)
 
-class Deferred(Exception):
-    pass
+HEADERS = {
+    "User-Agent": "TrendKhabar24/1.0 (news image processing)",
+    "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+}
+MAX_DOWNLOAD = 25 * 1024 * 1024
+MAX_PIXELS = 40_000_000
+TARGET_WIDTH = 1600
+TARGET_HEIGHT = 900
 
-def download(url):
-    if not isinstance(url, str) or not url.startswith('https://'):
-        raise ValueError('Invalid source image URL')
-    with S.get(url, stream=True, timeout=30) as r:
-        r.raise_for_status()
-        data = bytearray()
-        for chunk in r.iter_content(65536):
-            data.extend(chunk)
-            if len(data) > 20 * 1024 * 1024:
-                raise ValueError('Image exceeds 20 MB')
-    return bytes(data)
+# Real-ESRGAN is optional at runtime. If its model cannot load, the original
+# photo is retained at its native resolution; it is never replaced by another image.
+UPSCALE = None
+UPSCALE_ERROR = None
 
-def picture(data):
-    with Image.open(io.BytesIO(data)) as im:
-        if im.width * im.height > 40000000:
-            raise ValueError('Image dimensions too large')
-        im = ImageOps.exif_transpose(im).convert('RGB')
-        if im.width < 250 or im.height < 150 or max(ImageStat.Stat(im).stddev) < 5:
-            raise ValueError('Invalid, blank or too-small source image')
-        im.thumbnail((1600, 1200))
-        return im
 
-def source_candidates(article):
-    """Only image URLs carried in this article's Google Trends news feed."""
-    ref = article.get('trend_image_reference') or {}
-    candidates = []
-    if isinstance(ref, dict):
-        if ref.get('url'):
-            candidates.append((ref.get('url'), ref.get('source') or '', ref.get('title') or 'Google Trends photo'))
-        related = ref.get('related') or []
-        if isinstance(related, list):
-            for item in related:
-                if isinstance(item, dict) and item.get('url'):
-                    candidates.append((item.get('url'), item.get('source') or '', item.get('title') or 'News item photo'))
-    # De-duplicate without searching or opening article pages.
-    seen = set()
-    clean = []
-    for url, source, title in candidates:
-        if not isinstance(url, str) or not url.startswith('https://') or url in seen:
-            continue
-        seen.add(url)
-        clean.append((url, source, title))
-    return clean
-
-def save_source_photo(im, article, url, source, source_title):
-    im = ImageOps.contain(im, (1200, 675))
-    im = ImageEnhance.Contrast(im).enhance(1.02)
-    im = im.filter(ImageFilter.UnsharpMask(radius=1, percent=25, threshold=4))
-    canvas = Image.new('RGB', (1200, 675), '#182433')
-    canvas.paste(im, ((1200-im.width)//2, (675-im.height)//2))
-    out = io.BytesIO()
-    canvas.save(out, 'JPEG', quality=88, optimize=True)
-    stored = store_image(out.getvalue(), article)
-    return {
-        **stored,
-        'alt': str(article.get('title') or source_title or 'News source photo'),
-        'source': source,
-        'source_image_url': url,
-        'title': source_title,
-        'author': source,
-        'license': 'Original news-feed image; reuse rights not verified',
-        'verification': 'Image URL supplied in the original Google Trends news feed; event identity not independently verified',
-        'feed_image': True,
-        'fallback': False,
-        'image_version': VERSION,
-        'image_engine': ENGINE,
-        'generated': False,
-        'graphic': False,
-        'contextual': False,
-        'modified': True,
-    }
-
-def create(article):
-    """Use only original photo URLs attached to this exact news feed item."""
-    for url, source, title in source_candidates(article):
-        try:
-            im = picture(download(url))
-            result = save_source_photo(im, article, url, source, title)
-            print('ORIGINAL FEED PHOTO OK', url[:160], flush=True)
-            return result
-        except Exception as e:
-            print('FEED PHOTO UNAVAILABLE', type(e).__name__, url[:120], flush=True)
-    return None
-
-def upload_imgbb(data):
-    key=os.getenv('IMGBB_API_KEY','').strip()
-    if not key: raise Deferred('ImgBB key missing')
+def load_upscaler():
+    global UPSCALE, UPSCALE_ERROR
     try:
-        r=S.post('https://api.imgbb.com/1/upload',data={'key':key,'image':base64.b64encode(data).decode('ascii')},timeout=120)
-        if not r.ok: raise Deferred('ImgBB HTTP '+str(r.status_code))
-        result=r.json()
-        if not result.get('success'): raise Deferred('ImgBB upload failed')
-        url=result['data']['url']
-        if urlsplit(url).scheme!='https' or urlsplit(url).netloc!='i.ibb.co': raise Deferred('Invalid ImgBB URL')
-        picture(download(url))
-        return url
-    except Deferred: raise
-    except Exception as e: raise Deferred('ImgBB verification failed: '+type(e).__name__) from None
+        import torch
+        from realesrgan import RealESRGANer
+        from basicsr.archs.rrdbnet_arch import RRDBNet
 
-# Keep a durable local copy if the external host rejects an upload.
-HOST_BLOCKED=False
-
-def store_image(data,a):
-    global HOST_BLOCKED
-    slug=str(a.get('slug',''))
-    if not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): raise ValueError('Invalid slug')
-    if not HOST_BLOCKED:
-        try: return {'remote_url':upload_imgbb(data)}
-        except Deferred as e:
-            HOST_BLOCKED=True
-            print('::warning::'+str(e)+'; using local image storage',flush=True)
-    OUT.mkdir(parents=True,exist_ok=True)
-    name=slug+'-'+hashlib.sha256(data).hexdigest()[:12]+'.jpg'
-    target=OUT/name
-    tmp=target.with_suffix('.tmp')
-    tmp.write_bytes(data); tmp.replace(target)
-    print('LOCAL IMAGE OK',name,flush=True)
-    return {'path':'images/'+name,'upload_pending':True}
+        model_path = ROOT / "weights" / "RealESRGAN_x2plus.pth"
+        if not model_path.is_file():
+            raise FileNotFoundError("Real-ESRGAN model weights are missing")
+        model = RRDBNet(
+            num_in_ch=3, num_out_ch=3, num_feat=64,
+            num_block=23, num_grow_ch=32, scale=2
+        )
+        UPSCALE = RealESRGANer(
+            scale=2, model_path=str(model_path), model=model,
+            tile=256, tile_pad=10, pre_pad=0,
+            half=False, device=torch.device("cpu")
+        )
+        print("Real-ESRGAN x2 CPU enhancement is ready.")
+    except Exception as exc:
+        UPSCALE = None
+        UPSCALE_ERROR = str(exc)
+        print("AI upscaler unavailable; original photo will be preserved:", exc)
 
 
-def local_path(meta):
-    path=str(meta.get('path') or '')
-    if not path.startswith('images/'): return None
-    f=(ROOT/'public'/path).resolve()
-    return f if f.is_relative_to(OUT.resolve()) and f.is_file() else None
+def fetch(url):
+    parsed = urllib.parse.urlsplit(str(url))
+    if parsed.scheme != "https" or not parsed.hostname:
+        raise ValueError("Photo URL must use HTTPS")
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=30) as response:
+        data = response.read(MAX_DOWNLOAD + 1)
+    if len(data) > MAX_DOWNLOAD:
+        raise ValueError("Photo exceeds download size limit")
+    return data
 
-def write_article(p,a):
-    tmp=p.with_suffix('.tmp')
-    tmp.write_text(json.dumps(a,ensure_ascii=False,indent=2),encoding='utf-8')
-    tmp.replace(p)
+
+def source_photo(article):
+    """Only use photo URLs supplied by the article's own Google News RSS feed."""
+    ref = article.get("trend_image_reference") or {}
+    if not isinstance(ref, dict):
+        return []
+
+    urls = []
+    primary = ref.get("url", "")
+    if isinstance(primary, str) and primary.strip():
+        urls.append(primary.strip())
+
+    related = ref.get("related", [])
+    if isinstance(related, list):
+        for item in related:
+            if isinstance(item, dict):
+                url = item.get("url", "")
+                if isinstance(url, str) and url.strip():
+                    urls.append(url.strip())
+
+    # De-duplicate while preserving the source feed's order.
+    return list(dict.fromkeys(urls))
+
+
+def upscale_photo(image):
+    if UPSCALE is None:
+        return image, False
+    # Do not upscale already-large images; avoid needless AI processing.
+    if image.width >= 1400 and image.height >= 800:
+        return image, False
+    import numpy as np
+    import cv2
+
+    rgb = image.convert("RGB")
+    arr = np.array(rgb)
+    bgr = cv2.cvtColor(arr, cv2.COLOR_RGB2BGR)
+    enhanced, _ = UPSCALE.enhance(bgr, outscale=2)
+    enhanced = cv2.cvtColor(enhanced, cv2.COLOR_BGR2RGB)
+    result = Image.fromarray(enhanced)
+    # Keep output within a practical 1600x900 canvas without enlarging further.
+    result.thumbnail((TARGET_WIDTH, TARGET_HEIGHT), Image.Resampling.LANCZOS)
+    return result, True
+
+
+def save_news_photo(data, slug, article):
+    with Image.open(io.BytesIO(data)) as raw:
+        if raw.width * raw.height > MAX_PIXELS:
+            raise ValueError("Photo pixel count exceeds safety limit")
+        original = ImageOps.exif_transpose(raw).convert("RGB")
+        original_size = original.size
+
+        processed, ai_used = upscale_photo(original)
+
+        # Preserve aspect ratio. Do not crop away event details.
+        processed.thumbnail((TARGET_WIDTH, TARGET_HEIGHT), Image.Resampling.LANCZOS)
+        filename = slug + ".jpg"
+        destination = OUTPUT / filename
+        processed.save(destination, "JPEG", quality=94, subsampling=0, optimize=True)
+
+        ref = article.get("trend_image_reference") or {}
+        return {
+            "path": "images/" + filename,
+            "image_version": 18,
+            "alt": str(article.get("title", "समाचार फोटो"))[:250],
+            "source": ref.get("source", "") if isinstance(ref, dict) else "",
+            "author": "मूल समाचार फ़ीड",
+            "license": "",
+            "license_url": "",
+            "fallback": False,
+            "generated": False,
+            "graphic": False,
+            "modified": bool(ai_used or processed.size != original_size),
+            "ai_enhanced": bool(ai_used),
+            "original_width": original_size[0],
+            "original_height": original_size[1],
+            "output_width": processed.width,
+            "output_height": processed.height,
+        }
+
 
 def main():
-    files=list((ROOT/'content').glob('*.json'))
-    deadline=time.monotonic()+40*60
-    def priority(p):
+    load_upscaler()
+    processed_count = 0
+    no_photo_count = 0
+    errors = 0
+    already_ok = 0
+
+    for path in sorted(CONTENT.glob("*.json")):
         try:
-            a=json.loads(p.read_text(encoding='utf-8'))
-            return (str(a.get('date','')), str(a.get('created_at','')), p.stat().st_mtime)
-        except Exception: return ('','',0)
-    for p in sorted(files,key=priority,reverse=True):
-        if time.monotonic()>=deadline:
-            print('TIME BUDGET REACHED; remaining articles next run',flush=True); break
-        try:
-            a=json.loads(p.read_text(encoding='utf-8')); slug=a.get('slug','')
-            if not a.get('published') or a.get('requires_review') or not re.fullmatch(r'[a-zA-Z0-9_-]+',slug): continue
-            old=a.get('image') or {}
-            if old.get('image_engine') == ENGINE and old.get('feed_image') and not old.get('generated') and not old.get('graphic') and (old.get('remote_url') or local_path(old)): continue
-            new=create(a)
-            if not new:
-                if old.get('generated') or old.get('graphic') or old.get('contextual'):
-                    a.pop('image',None); write_article(p,a)
-                print('NO SOURCE PHOTO; image left blank:',slug,flush=True)
+            article = json.loads(path.read_text(encoding="utf-8"))
+            if not article.get("published"):
                 continue
-            if old: a['previous_image']=old
-            a['image']=new; a.pop('image_retry_after',None); a.pop('image_retry_version',None)
-            write_article(p,a); print('SOURCE PHOTO OK',slug,flush=True)
-        except Exception as e:
-            print('IMAGE PROCESS ERROR',p.name,type(e).__name__,flush=True)
-    if not HOST_BLOCKED:
-        for p in sorted(files,key=priority,reverse=True):
-            if time.monotonic()>=deadline: break
-            try:
-                a=json.loads(p.read_text(encoding='utf-8')); m=a.get('image') or {}
-                if not m.get('feed_image') or m.get('generated') or m.get('graphic'): continue
-                f=local_path(m)
-                if not m.get('upload_pending') or not f: continue
-                m['remote_url']=upload_imgbb(f.read_bytes()); m.pop('upload_pending',None)
-                write_article(p,a); print('HOST SYNC OK',p.name,flush=True)
-            except Deferred as e:
-                print('HOST SYNC DEFERRED',str(e),flush=True); break
-            except Exception as e: print('HOST SYNC ERROR',type(e).__name__,flush=True)
-    print('Image processing complete; AI and external photo search disabled.',flush=True)
-if __name__=='__main__': main()
+
+            existing = article.get("image", {})
+            if isinstance(existing, dict):
+                existing_path = existing.get("path", "")
+                if (
+                    existing.get("image_version") == 18
+                    and existing_path.startswith("images/")
+                    and (ROOT / "public" / existing_path).is_file()
+                ):
+                    already_ok += 1
+                    continue
+
+            urls = source_photo(article)
+            if not urls:
+                # Do not manufacture or search for a replacement photo.
+                article["image"] = {}
+                no_photo_count += 1
+                print("No source-feed photo; leaving blank:", article.get("title", path.name))
+            else:
+                saved = False
+                last_error = None
+                for url in urls:
+                    try:
+                        saved_image = save_news_photo(fetch(url), article["slug"], article)
+                        article["image"] = saved_image
+                        processed_count += 1
+                        saved = True
+                        print(
+                            "Source-feed photo saved:",
+                            article.get("title", path.name),
+                            "| AI enhanced:", saved_image["ai_enhanced"],
+                            "|", saved_image["output_width"], "x", saved_image["output_height"]
+                        )
+                        break
+                    except Exception as exc:
+                        last_error = exc
+                if not saved:
+                    article["image"] = {}
+                    no_photo_count += 1
+                    print("Feed photo could not be used; leaving blank:", last_error)
+
+            tmp = path.with_suffix(".json.tmp")
+            tmp.write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
+            tmp.replace(path)
+
+        except Exception as exc:
+            errors += 1
+            print("Image processing error:", path.name, exc)
+
+    print("=" * 45)
+    print("TREND KHABAR 24 PHOTO REPORT")
+    print("Photos processed:", processed_count)
+    print("No usable feed photo:", no_photo_count)
+    print("Already processed:", already_ok)
+    print("Errors:", errors)
+    print("AI upscaler:", "available" if UPSCALE is not None else "unavailable (original retained)")
+    if UPSCALE_ERROR:
+        print("AI status:", UPSCALE_ERROR)
+    print("=" * 45)
+
+
+if __name__ == "__main__":
+    main()
