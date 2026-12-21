@@ -1,0 +1,71 @@
+{
+  "title": "Schwerer Straßenbahnunfall in Leipziger Südvorstadt",
+  "description": "In der Leipziger Südvorstadt kam es zu einem schweren Straßenbahnunfall, bei dem eine Person von einer Tram erfasst und schwer verletzt wurde.",
+  "category": "Nachrichten",
+  "image_query": "Leipzig tram accident, emergency services, Karl-Liebknecht-Straße",
+  "keywords": [
+    "Straßenbahnunfall Leipzig",
+    "Unfall Karl-Liebknecht-Straße",
+    "Leipzig Südvorstadt Unfall",
+    "Straßenbahnunfall heute"
+  ],
+  "paragraphs": [
+    "In der Leipziger Südvorstadt hat sich ein schwerer Straßenbahnunfall ereignet. Wie die Leipziger Volkszeitung und TAG24 berichten, wurde eine Person von einer Straßenbahn erfasst und dabei schwer verletzt.",
+    "Aufgrund des Vorfalls kam es zu einer Vollsperrung auf der Karl-Liebknecht-Straße. Auch die Leipziger Zeitung bestätigte in ihrem Polizeibericht einen Verkehrsunfall unter Beteiligung einer Straßenbahn."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "LVZ - Leipziger Volkszeitung - Straßenbahnunfall in Leipziger Südvorstadt – Vollsperrung auf der Karl-Liebknecht-Straße",
+      "url": "https://www.lvz.de/lokales/leipzig/strassenbahnunfall-in-leipziger-suedvorstadt-vollsperrung-auf-der-karl-liebknecht-strasse-2RMVMS5ZZVEQTAHY6FGTZL6WAY.html"
+    },
+    {
+      "title": "TAG24 - Person offenbar von Tram erfasst: Ein Schwerverletzter bei Unfall im Leipziger Süden",
+      "url": "https://www.tag24.de/leipzig/unfall-leipzig/person-offenbar-von-tram-erfasst-ein-schwerverletzter-bei-unfall-im-leipziger-sueden-3559306"
+    },
+    {
+      "title": "Leipziger Zeitung - Polizeibericht 15. Dezember: Brand mehrerer Fahrzeugen, Flucht vor Verkehrskontrolle, Verkehrsunfall mit Straßenbahn",
+      "url": "https://www.l-iz.de/melder/polizeimelder/2026/12/polizeibericht-15-dezember-brand-mehrerer-fahrzeugen-flucht-verkehrskontrolle-verkehrsunfall-strassenbahn-681353"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "straßenbahnunfall",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 21 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUVcgCq-I8Pwd_tDe40jWRjXgtgpRKBgDZ585TcUyC7FBLeJMQSa17JEDEC5E",
+    "source": "LVZ - Leipziger Volkszeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Straßenbahnunfall in Leipziger Südvorstadt – Vollsperrung auf der Karl-Liebknecht-Straße",
+        "source": "LVZ - Leipziger Volkszeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUVcgCq-I8Pwd_tDe40jWRjXgtgpRKBgDZ585TcUyC7FBLeJMQSa17JEDEC5E"
+      },
+      {
+        "title": "Person offenbar von Tram erfasst: Ein Schwerverletzter bei Unfall im Leipziger Süden",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0u2eipFGEcHP368sF6r22GA3Q6NWTkrD_WQJi4P_yabDgGW3UGKWpH5sVNBM"
+      },
+      {
+        "title": "Polizeibericht 15. Dezember: Brand mehrerer Fahrzeugen, Flucht vor Verkehrskontrolle, Verkehrsunfall mit Straßenbahn",
+        "source": "Leipziger Zeitung",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTMpPZZNK41Zy9AJ88SUHBOrhx_HfwmPjyWI3V68TRFqW6ICzKWF-12begmvM"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "e224225573564af5",
+  "created_at": "2026-12-22T05:26:10.336396+05:30"
+}

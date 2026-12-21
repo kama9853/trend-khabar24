@@ -1,0 +1,84 @@
+{
+  "title": "Aston Villa Secures Victory Against Chelsea in Premier League Match",
+  "description": "Aston Villa defeated Chelsea in their recent Premier League encounter, with reports from L'Équipe and RDS confirming the result.",
+  "category": "Sports",
+  "image_query": "Aston Villa vs Chelsea Premier League match action",
+  "keywords": [
+    "Chelsea vs Aston Villa result",
+    "Premier League match report",
+    "Aston Villa win against Chelsea",
+    "Chelsea Aston Villa score"
+  ],
+  "paragraphs": [
+    "Aston Villa claimed a victory over Chelsea in their recent Premier League match. According to reports from L'Équipe and RDS, the final score was 2-0 in favor of the visiting side.",
+    "The match, which took place during the 16th round of the Premier League season, saw Aston Villa maintain their strong form to secure the win at Stamford Bridge."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Chelsea 0-2 Aston Villa, Premier League : Aston Villa s'offre Chelsea !",
+      "url": "https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/chelsea-aston-villa-live/691449"
+    },
+    {
+      "title": "RDS - Angleterre : en grande forme, Aston Villa s’impose à Chelsea",
+      "url": "https://www.rds.ca/soccer/epl/article/en-grande-forme-aston-villa-simpose-a-chelsea/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement chelsea – aston villa",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNgMcfniDfqxBpzFk9P7CDlAsYvw8QLg6eWQIEEU7Coimj1CUfeLhZk2V0keM",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chelsea 0-2 Aston Villa, Premier League : Aston Villa s'offre Chelsea !",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNgMcfniDfqxBpzFk9P7CDlAsYvw8QLg6eWQIEEU7Coimj1CUfeLhZk2V0keM"
+      },
+      {
+        "title": "Angleterre : en grande forme, Aston Villa s’impose à Chelsea",
+        "source": "RDS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTORlcL0SJcXtOP0AA2fBdep7Dn9bRBqgylwnn957EYWj7AYpTnJxgToK4WYOw"
+      },
+      {
+        "title": "Suivez Chelsea - Aston Villa En direct - Premier League - 16e journée",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDcC9WP1fzrhujh8JyiN9mXEfBprPzjQN4S7LOd-UiMdksnVNwNTKcirpb7W0"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "ac8d24173f942349",
+  "created_at": "2026-12-22T05:25:52.773701+05:30",
+  "image": {
+    "path": "images/ac8d24173f942349.jpg",
+    "image_version": 18,
+    "alt": "Aston Villa Secures Victory Against Chelsea in Premier League Match",
+    "source": "L'Équipe",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 196,
+    "original_height": 257,
+    "output_width": 196,
+    "output_height": 257
+  }
+}

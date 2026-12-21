@@ -1,0 +1,90 @@
+{
+  "title": "El Partido Popular acuerda con Vox presidir el Congreso y el Senado",
+  "description": "El Partido Popular ha alcanzado un pacto con Vox para asumir las presidencias de las cámaras legislativas, lo que abre la puerta a una posible coalición de gobierno.",
+  "category": "Política",
+  "image_query": "Alberto Nunez Feijoo Santiago Abascal Spanish Parliament",
+  "keywords": [
+    "Partido Popular",
+    "pacto PP Vox",
+    "presidencia Congreso Senado",
+    "Alberto Núñez Feijóo",
+    "Gobierno de coalición"
+  ],
+  "paragraphs": [
+    "El Partido Popular ha cerrado un acuerdo con Vox para ostentar las presidencias del Congreso de los Diputados y del Senado, según informan diversos medios nacionales. Como parte de este pacto, la formación liderada por Santiago Abascal obtendrá representación en las Mesas de ambas cámaras.",
+    "Este entendimiento ha generado incertidumbre sobre la futura composición del Ejecutivo. Según reporta El Español, el pacto sitúa al escenario político ante la posibilidad de un Gobierno de coalición que incluya a Vox en ministerios clave, mientras que desde El Mundo señalan que aún no se ha esclarecido si el partido de Abascal formará parte formal del Gobierno."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+      "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html"
+    },
+    {
+      "title": "El Español - El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
+      "url": "https://www.elespanol.com/espana/politica/20261221/pacto-feijoo-abascal-pp-presida-camaras-aboca-gobierno-vox-alguno-ministerios-clave/1003744503047_0.html"
+    },
+    {
+      "title": "El Mundo - Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+      "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "partido popular",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGV1k9S0OEqjIJF5Oqyoi_qW1xxXZQ-VQDnBmwbDtSsyiqG1SiZYge23Z6Yw",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkGV1k9S0OEqjIJF5Oqyoi_qW1xxXZQ-VQDnBmwbDtSsyiqG1SiZYge23Z6Yw"
+      },
+      {
+        "title": "El pacto Feijóo-Abascal para que el PP presida las cámaras aboca a un Gobierno con Vox en alguno de los ministerios clave",
+        "source": "El Español",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-2uHA4Vobt-JJbYhWSapUMRN_H5-hyt0D6Gv522AvxabbUvNhPMtmpLHH3RM"
+      },
+      {
+        "title": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdZT_sgnhZ5Ap7EoobPWwGArRjTRTkIxau9-TLxE9Hs_b5xUIZEmjD8Rghl0Y"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "4d408f23148abacb",
+  "created_at": "2026-12-22T05:24:50.288902+05:30",
+  "image": {
+    "path": "images/4d408f23148abacb.jpg",
+    "image_version": 18,
+    "alt": "El Partido Popular acuerda con Vox presidir el Congreso y el Senado",
+    "source": "EL PAÍS",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

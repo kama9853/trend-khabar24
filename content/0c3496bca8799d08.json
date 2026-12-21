@@ -1,0 +1,84 @@
+{
+  "title": "El Aston Villa derrota al Chelsea en la Premier League",
+  "description": "El Aston Villa se impuso al Chelsea en su reciente enfrentamiento de la Premier League, un encuentro seguido de cerca por las expectativas sobre el club londinense.",
+  "category": "Deportes",
+  "image_query": "Chelsea vs Aston Villa Premier League match action",
+  "keywords": [
+    "Chelsea contra Aston Villa",
+    "resultado Chelsea Aston Villa",
+    "Premier League resultados",
+    "partido Chelsea hoy"
+  ],
+  "paragraphs": [
+    "El Aston Villa logró una victoria por 2-0 frente al Chelsea en el reciente duelo disputado en la Premier League, según reportes de The Guardian sobre el desarrollo del encuentro.",
+    "Previo al enfrentamiento, el Chelsea Football Club hizo pública su alineación oficial para el partido. Mientras tanto, analistas como Paul Merson han señalado en Sky Sports el potencial del Chelsea para posicionarse como uno de los principales competidores en la lucha por el título de liga."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Chelsea 0-2 Aston Villa: Premier League – as it happened",
+      "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates"
+    },
+    {
+      "title": "Chelsea Football Club - Confirmed Chelsea line up vs Aston Villa | News | Official Site",
+      "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chelsea contra aston villa",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 21 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLXIcmR-H9U2thTlUUUhuNJkQPUF4K8X49mDS0tPJ7Td8A-BHmo9Vhit4Zj78",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chelsea 0-2 Aston Villa: Premier League – as it happened",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLXIcmR-H9U2thTlUUUhuNJkQPUF4K8X49mDS0tPJ7Td8A-BHmo9Vhit4Zj78"
+      },
+      {
+        "title": "Confirmed Chelsea line up vs Aston Villa | News | Official Site",
+        "source": "Chelsea Football Club",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRViuGK6xjhd5xzDt-07LjgkTt9H8ZBOANM7zJ88zRig5kuziy7PNVkDbNujVs"
+      },
+      {
+        "title": "Chelsea could become Arsenal's closest Premier League title challengers, says Paul Merson",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXm4YxDRDLwfksQnziOmAHP3b11KMxn06CJ6wo3KxsmlwMrEavdplrc6T7hQ"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "0c3496bca8799d08",
+  "created_at": "2026-12-22T05:16:16.758267+05:30",
+  "image": {
+    "path": "images/0c3496bca8799d08.jpg",
+    "image_version": 18,
+    "alt": "El Aston Villa derrota al Chelsea en la Premier League",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}
