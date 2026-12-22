@@ -1,0 +1,71 @@
+{
+  "title": "Accident grave en Sarthe : un jeune conducteur secouru après une collision",
+  "description": "Un jeune conducteur de 18 ans a été héliporté après un grave accident de la route en Sarthe, marqué par un incendie de véhicule.",
+  "category": "Faits divers",
+  "image_query": "emergency services car accident helicopter",
+  "keywords": [
+    "accident Sarthe",
+    "jeune conducteur accident",
+    "collision Mamers",
+    "faits divers Sarthe"
+  ],
+  "paragraphs": [
+    "Un grave accident de la route impliquant un jeune conducteur de 18 ans s'est produit en Sarthe. Selon les informations rapportées par Ouest-France et maville.com, la victime a dû être désincarcérée de son véhicule, qui a pris feu à la suite de la collision.",
+    "Le conducteur a été pris en charge par les secours puis héliporté. Par ailleurs, ici.fr précise qu'un chauffeur de poids lourd est intervenu pour porter secours au jeune homme lors de l'incendie de sa voiture à Mamers."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - Un jeune conducteur de 18 ans désincarcéré puis héliporté après un accident grave en Sarthe, son véhicule prend feu",
+      "url": "https://www.ouest-france.fr/faits-divers/accidents/un-jeune-conducteur-de-18-ans-desincarcere-puis-heliporte-apres-un-accident-grave-en-sarthe-son-vehicule-prend-feu-6de2a788-fded-11f1-941a-fad2d65d6924"
+    },
+    {
+      "title": "ici.fr - Collision frontale à Mamers : un chauffeur de poids lourd sauve un jeune conducteur de l'incendie de sa voiture",
+      "url": "https://www.ici.fr/pays-de-la-loire/sarthe-72/mamers/collision-frontale-a-mamers-un-chauffeur-de-poids-lourd-sauve-un-jeune-conducteur-de-l-incendie-de-sa-voiture-1045401"
+    },
+    {
+      "title": "maville.com - Un jeune conducteur de 18 ans désincarcéré puis héliporté après un accident grave en Sarthe, son véhicule prend feu",
+      "url": "https://lemans.maville.com/actu/actudet_-un-jeune-conducteur-de-18-ans-desincarcere-puis-heliporte-apres-un-accident-grave-en-sarthe-son-vehicule-prend-feu_14-7623513_actu.Htm"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sarthe",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPx3-kfegUqcvCDPhsPY-3vReLMqlPb3ns_RVByRLkkNDYGdQJpsUrZc1nTe4",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un jeune conducteur de 18 ans désincarcéré puis héliporté après un accident grave en Sarthe, son véhicule prend feu",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPx3-kfegUqcvCDPhsPY-3vReLMqlPb3ns_RVByRLkkNDYGdQJpsUrZc1nTe4"
+      },
+      {
+        "title": "Collision frontale à Mamers : un chauffeur de poids lourd sauve un jeune conducteur de l'incendie de sa voiture",
+        "source": "ici.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDCKKpuzs_8fbJQr29x2jw-B3OyxMA93C2XgHdZ4pN3mPCxT-uIjEqxg9cI_I"
+      },
+      {
+        "title": "Un jeune conducteur de 18 ans désincarcéré puis héliporté après un accident grave en Sarthe, son véhicule prend feu",
+        "source": "maville.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ50bjwn-jV4HhjX2WJAsU8TDnPd7vp0pI1TYyD4Y0EmZCOfHBbU2fdnftBDcI"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "aa9be925341f8904",
+  "created_at": "2026-12-22T18:18:50.881783+05:30"
+}

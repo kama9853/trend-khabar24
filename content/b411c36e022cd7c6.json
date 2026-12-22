@@ -1,0 +1,71 @@
+{
+  "title": "कर्नाटक में भूकंप के झटके: दक्षिण कन्नड़ और मंगलुरु में महसूस की गई तीव्रता",
+  "description": "कर्नाटक के दक्षिण कन्नड़ और मंगलुरु के पास भूकंप के झटके महसूस किए गए। रिक्टर पैमाने पर इसकी तीव्रता 4.0 मापी गई है, जिससे स्थानीय लोगों में दहशत फैल गई।",
+  "category": "National News",
+  "image_query": "Karnataka earthquake, seismograph, Mangaluru region, disaster management",
+  "keywords": [
+    "कर्नाटक में भूकंप",
+    "मंगलुरु भूकंप",
+    "दक्षिण कन्नड़ भूकंप",
+    "Karnataka earthquake news"
+  ],
+  "paragraphs": [
+    "कर्नाटक के दक्षिण कन्नड़ और मंगलुरु के आसपास के क्षेत्रों में भूकंप के झटके महसूस किए गए हैं। हिंदू तमिल थिसई और दिनामणि की रिपोर्ट के अनुसार, इस भूकंप की तीव्रता रिक्टर पैमाने पर 4.0 दर्ज की गई है।",
+    "नक्कीरन की रिपोर्ट के मुताबिक, सुबह के समय आए इन झटकों के कारण स्थानीय लोग डर के मारे अपने घरों से बाहर निकल आए। फिलहाल किसी बड़े नुकसान की आधिकारिक पुष्टि नहीं हुई है, लेकिन इस घटना से क्षेत्र में हड़कंप मच गया है।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Hindu Tamil Thisai - கர்நாடகாவில் நிலநடுக்கம்: ரிக்டர் அளவில் 4.0 ஆக பதிவு",
+      "url": "https://www.hindutamil.in/news/india/earthquake-jolts-karnataka-dakshina-kannada"
+    },
+    {
+      "title": "Nakkheeran - காலையில் குலுங்கிய கர்நாடகா; அலறியடித்து வீட்டை விட்டு ஓடிய மக்கள்!",
+      "url": "https://www.nakkheeran.in/24-by-7-news/karnataka-in-the-morning-12935780"
+    },
+    {
+      "title": "DinaMani - கர்நாடகத்தில் மங்களூரு அருகே நிலநடுக்கம்! பீதியில் மக்கள்!",
+      "url": "https://www.dinamani.com/india/2026/Dec/22/tremors-felt-in-karnataka-after-40-magnitude-earthquake"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "கர்நாடகா",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4VfmSh0hLA0m7_b7T0djoseHGD2vZOVRUTsqnHF-V2B7jcPtce1X2wnDvgxc",
+    "source": "Hindu Tamil Thisai",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "கர்நாடகாவில் நிலநடுக்கம்: ரிக்டர் அளவில் 4.0 ஆக பதிவு",
+        "source": "Hindu Tamil Thisai",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4VfmSh0hLA0m7_b7T0djoseHGD2vZOVRUTsqnHF-V2B7jcPtce1X2wnDvgxc"
+      },
+      {
+        "title": "காலையில் குலுங்கிய கர்நாடகா; அலறியடித்து வீட்டை விட்டு ஓடிய மக்கள்!",
+        "source": "Nakkheeran",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5QwInp11f7WaJH8ao7TzlFDI4A9q8bNsEe581adx4bnxQbvQH7FWAdHnNF2U"
+      },
+      {
+        "title": "கர்நாடகத்தில் மங்களூரு அருகே நிலநடுக்கம்! பீதியில் மக்கள்!",
+        "source": "DinaMani",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_9yKsLD25ykloEKCRdqnSZbq9LbQLMHTCUd1WboXy6iMbElCSk9YzUJoJEY8"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "b411c36e022cd7c6",
+  "created_at": "2026-12-22T18:23:59.416938+05:30"
+}

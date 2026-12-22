@@ -1,0 +1,94 @@
+{
+  "title": "Großbrand auf ehemaligem Tierheim-Gelände in Schneeberg",
+  "description": "Erneuter Feuerwehreinsatz nach Großbrand auf dem Gelände des ehemaligen Tierheims in Schneeberg im Erzgebirge.",
+  "category": "Nachrichten",
+  "image_query": "fire department operation, burnt building, Erzgebirge, emergency services",
+  "keywords": [
+    "Schneeberg",
+    "Großbrand",
+    "Tierheim Schneeberg",
+    "Feuerwehreinsatz Erzgebirge"
+  ],
+  "paragraphs": [
+    "Auf dem Gelände des ehemaligen Tierheims in Schneeberg ist es erneut zu einem Großbrand gekommen. Wie verschiedene Medien berichten, musste die Feuerwehr zu einem erneuten Einsatz auf dem Areal ausrücken.",
+    "Bereits in der Vergangenheit war das Gelände von Bränden betroffen. Die genauen Hintergründe des aktuellen Vorfalls sind Gegenstand der Berichterstattung, wobei die Einsatzkräfte vor Ort erneut gefordert waren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "BLICK.de - Nächtlicher Großbrand in Schneeberg: Erneut Feuer auf dem Gelände des ehemaligen Tierheims",
+      "url": "https://www.blick.de/erzgebirge/naechtlicher-grossbrand-in-schneeberg-erneut-feuer-auf-dem-gelaende-des-ehemaligen-tierheims-artikel14529706"
+    },
+    {
+      "title": "TAG24 - Großbrand im Erzgebirge: Erneutes Feuer auf ehemaligem Tierheimgelände",
+      "url": "https://www.tag24.de/thema/feuerwehreinsatz-heute/grossbrand-im-erzgebirge-erneutes-feuer-auf-ehemaligem-tierheimgelaende-3559315"
+    },
+    {
+      "title": "BILD - Schneeberg: Erneut Großbrand auf ehemaligem Tierheim-Gelände in Sachsen - BILD",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQnREZEhnQmVhZVpXanBmRW4wQ0RDNENEamtWeUlxckVWMDc5aDRNNTIzMHNDZE4yYW4zeDFsRVZ4RkZnekNQbHdFRVQ0T3VaQkRKTTRncTAxX3dOeUNTYmNkYjFGb1RtbGp1RHlsZ0xoTk50allaMkEtTHpFM2VEMG9fNExOUy1Mel9CbG5HRGNPREVkYm5VMVgzSlJlRkdLVmh6cmFQYUI5VHdlcGxyMU9Tc2tETVQwcUhDR2MyYkh3TkxfbHVhZFdGNlRQeTQ?oc=5"
+    },
+    {
+      "title": "Freie Presse - Erneut Brand in ehemaligem Tierheim im Erzgebirge: Großeinsatz der Feuerwehr - Freie Presse",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTNyVHZoMUdNTmczdXNXbk9OLVlKM3U4RmRfTjEyREc3cXFmUVUyYWRtRFNSbTIyUHVLYXFxM25fdy0wcDlGcFZ3ck9nNGszQ3ZONE5kaWxaeTViQV9NOTNqQzJsYVFaMm56TkJHdmtGOGZ5UFpTZFRyeVZLV1F0N1I3ZEdYLTZUVmVza2x5NW9mQlU2MERJVmNmZ1MwSXVjcVhMV2o3MmV2UEpYSWNlbmEySWU4Y2xuZHdMQ3ZwRTl2WTRiZGN0OWg1dVhYYU0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schneeberg",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE7zS6j7rGKsySJBWEURW5plq__bN9cI_VgTFWCTgJK_1sYy0--9SXrW2wHF4",
+    "source": "BLICK.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nächtlicher Großbrand in Schneeberg: Erneut Feuer auf dem Gelände des ehemaligen Tierheims",
+        "source": "BLICK.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE7zS6j7rGKsySJBWEURW5plq__bN9cI_VgTFWCTgJK_1sYy0--9SXrW2wHF4"
+      },
+      {
+        "title": "Großbrand im Erzgebirge: Erneutes Feuer auf ehemaligem Tierheimgelände",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSog8je6IM0k6-pNQN0Es9BhwKHvgiEMn-DtRlNe06gtJiK0GiYJtYYacQYs1A"
+      },
+      {
+        "title": "Brand in leerstehendem Haus: Ermittlungen wegen Brandstiftung",
+        "source": "Blaulicht Ticker",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzfTMg6R_HcaalY7g0zVgokijriCnKQG1ouDQNjRlwA32mGTSeezbPZIt-LsE"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "c51c30fddb8fe639",
+  "created_at": "2026-12-22T18:16:01.737488+05:30",
+  "image": {
+    "path": "images/c51c30fddb8fe639.jpg",
+    "image_version": 18,
+    "alt": "Großbrand auf ehemaligem Tierheim-Gelände in Schneeberg",
+    "source": "BLICK.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

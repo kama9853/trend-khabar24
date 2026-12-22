@@ -1,0 +1,71 @@
+{
+  "title": "Flucht aus der Forensik Bremen-Ost: Ermittlungen zum Tathergang",
+  "description": "Nach der Flucht eines Straftäters aus der Forensik Bremen-Ost berichten Medien über die Umstände des Ausbruchs durch ein offenes Fenster.",
+  "category": "Nachrichten",
+  "image_query": "Bremen-Ost clinic building, police investigation, forensic psychiatry",
+  "keywords": [
+    "Bremen-Ost Forensik",
+    "Ausbruch Bremen-Ost",
+    "Kaan H. Flucht",
+    "Forensik Bremen"
+  ],
+  "paragraphs": [
+    "Nach einem Ausbruch aus der Forensik in Bremen-Ost berichten mehrere Medien, darunter buten un binnen und der Weser Kurier, dass ein Straftäter durch ein offenes Fenster aus der Einrichtung geflüchtet sein soll.",
+    "Interne Berichte, auf die sich die Kreiszeitung bezieht, deuten darauf hin, dass der Fluchtweg bereits kurz nach dem Vorfall bekannt war. Die genauen Umstände des Ausbruchs sind Gegenstand der laufenden Berichterstattung."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "buten un binnen - Straftäter flüchtete angeblich durch offenes Fenster aus Bremer Klinik",
+      "url": "https://www.butenunbinnen.de/nachrichten/ausbruch-forensik-bremen-ost-100.html"
+    },
+    {
+      "title": "Weser Kurier - Forensik-Ausbruch Bremen: Kaan H. flüchtete durch ein offenes Fenster",
+      "url": "https://www.weser-kurier.de/bremen/politik/forensik-ausbruch-bremen-kaan-h-fluechtete-durch-ein-offenes-fenster-doc890d4cvqhooshiflllu"
+    },
+    {
+      "title": "Kreiszeitung.de - Medienbericht: Interne Berichte zeigen Fluchtweg aus Psychiatrie schon kurz nach Ausbruch",
+      "url": "https://www.kreiszeitung.de/lokales/bremen/medienbericht-interne-berichte-zeigen-fluchtweg-aus-psychiatrie-schon-kurz-nach-ausbruch-94650758.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bremen-ost",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgSsG04cuf8Ey03oynSW7-tXLtwpY2MFKShGqQ96ncUUh9Zh014Y2xGd6xA6g",
+    "source": "buten un binnen",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Straftäter flüchtete angeblich durch offenes Fenster aus Bremer Klinik",
+        "source": "buten un binnen",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgSsG04cuf8Ey03oynSW7-tXLtwpY2MFKShGqQ96ncUUh9Zh014Y2xGd6xA6g"
+      },
+      {
+        "title": "Forensik-Ausbruch Bremen: Kaan H. flüchtete durch ein offenes Fenster",
+        "source": "Weser Kurier",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBvlBYF1gqP2aq6wUPyEitJW8GKfkn_SJO4WErX-IFwqdq--DOIo-nXMMbc0"
+      },
+      {
+        "title": "Medienbericht: Interne Berichte zeigen Fluchtweg aus Psychiatrie schon kurz nach Ausbruch",
+        "source": "Kreiszeitung.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCK78wKS5OzjyZTUDp6m6OTrvmQ8LXfci_N9N5q4-pFyxQfu9rv_zaN-v0A-c"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "847df74e7b3bf15b",
+  "created_at": "2026-12-22T18:18:42.288008+05:30"
+}

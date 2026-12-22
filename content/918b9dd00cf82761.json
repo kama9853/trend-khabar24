@@ -1,0 +1,84 @@
+{
+  "title": "Arbeitsmarkt für Akademiker: Zwischen Lohnwachstum und steigender Arbeitslosigkeit",
+  "description": "Aktuelle Berichte zeigen ein differenziertes Bild für Akademiker in Deutschland: Während einige Gehaltszuwächse verzeichnen, steigt gleichzeitig die Arbeitslosigkeit unter Hochschulabsolventen.",
+  "category": "Wirtschaft",
+  "image_query": "university graduates, job market, office workers, professional career",
+  "keywords": [
+    "Akademiker Arbeitsmarkt",
+    "Gehalt Akademiker Deutschland",
+    "Arbeitslosigkeit Hochschulabsolventen",
+    "Berufschancen Akademiker"
+  ],
+  "paragraphs": [
+    "Die Situation für Akademiker auf dem deutschen Arbeitsmarkt stellt sich derzeit widersprüchlich dar. Laut Berichten des Spiegels konnten Akademiker zuletzt wieder die höchsten Zuwächse bei Löhnen und Gehältern erzielen.",
+    "Gleichzeitig weist die Welt darauf hin, dass die Zahl der arbeitslosen Akademiker steigt, was auf einen Wandel des Jobmarktes hindeutet. Die Datenlage verdeutlicht somit eine zunehmende Differenzierung innerhalb der Gruppe der Hochschulabsolventen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Löhne und Gehälter in Deutschland: Akademiker erzielen wieder höchste Zuwächse",
+      "url": "https://www.spiegel.de/wirtschaft/service/loehne-und-gehaelter-in-deutschland-akademiker-erzielen-wieder-hoechste-zuwaechse-a-b4019e98-944f-48f6-97fa-d215c2d89a7d"
+    },
+    {
+      "title": "WELT - Studium: Immer mehr Akademiker arbeitslos – so wandelt sich der Jobmarkt",
+      "url": "https://www.welt.de/wirtschaft/plus6ae096ca41a652332eb6d954/studium-immer-mehr-akademiker-arbeitslos-so-wandelt-sich-der-jobmarkt.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "akademiker",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60Ky5Wz6PJWwvXr16EaIkOBjcW7zMH5i2WlKDGDaVOSemUAKhhDRbVDnv1wI",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Löhne und Gehälter in Deutschland: Akademiker erzielen wieder höchste Zuwächse",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60Ky5Wz6PJWwvXr16EaIkOBjcW7zMH5i2WlKDGDaVOSemUAKhhDRbVDnv1wI"
+      },
+      {
+        "title": "Studium: Immer mehr Akademiker arbeitslos – so wandelt sich der Jobmarkt",
+        "source": "WELT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSVDtM53sCm6rYvSMkSJNIx70c4zqppMQ-IztgUSPMU3fH5YfHn5HMpYt4nZ0"
+      },
+      {
+        "title": "Studium: Teuer und ineffizient – das Elend der Massenuniversität",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROgaN75bsyC1pC2MJyOoSxDu7-PR2iR8S65UkuOue4u5S2WWL3ryk5VfYuhs8"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "918b9dd00cf82761",
+  "created_at": "2026-12-22T18:22:47.956548+05:30",
+  "image": {
+    "path": "images/918b9dd00cf82761.jpg",
+    "image_version": 18,
+    "alt": "Arbeitsmarkt für Akademiker: Zwischen Lohnwachstum und steigender Arbeitslosigkeit",
+    "source": "Spiegel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
+  }
+}

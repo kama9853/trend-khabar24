@@ -1,0 +1,79 @@
+{
+  "title": "Technologische Innovationen im Krankenhaus: Roboterhunde zur Unterstützung kranker Kinder",
+  "description": "Neue Ansätze im Krankenhaus: Roboterhunde sollen kranken Kindern Ängste nehmen und den Klinikalltag durch innovative Ansätze bereichern.",
+  "category": "Gesundheit",
+  "image_query": "robotic dog hospital children",
+  "keywords": [
+    "Roboterhunde Krankenhaus",
+    "Therapiehund Roboter",
+    "Innovationen im Krankenhaus",
+    "Kinder im Krankenhaus"
+  ],
+  "paragraphs": [
+    "In verschiedenen Krankenhäusern wird derzeit der Einsatz von Roboterhunden erprobt, um kranken Kindern den Aufenthalt zu erleichtern. Wie unter anderem die Tagesschau und rbb24 berichten, sollen diese technologischen Begleiter dazu beitragen, Ängste bei jungen Patienten abzubauen und für Ablenkung im Klinikalltag zu sorgen.",
+    "Erste Praxistests, etwa in Brandenburg an der Havel, zeigen laut Berichten, dass die Roboter bei Kindern auf positive Resonanz stoßen. Neben dem Einsatz von Roboterhunden gibt es in der modernen Krankenhauslandschaft zudem Bestrebungen, durch Servicerobotik wie das Modell „Charly“ das Pflegepersonal bei Routineaufgaben zu entlasten."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html"
+    },
+    {
+      "title": "rbb24.de - Robo-Hunde sollen kranken Kindern die Angst nehmen",
+      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brandenburg-tier-hund-roboter-robodog-therapiehund-medizin-kinder.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "krankenhaus",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZDad3JoOk-LZ9l83kOKVp3tdvKx_Q3iNwpeJJS5TQ7CoIZoj8cZdZYBNAexY",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZDad3JoOk-LZ9l83kOKVp3tdvKx_Q3iNwpeJJS5TQ7CoIZoj8cZdZYBNAexY"
+      },
+      {
+        "title": "Robo-Hunde sollen kranken Kindern die Angst nehmen",
+        "source": "rbb24.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9mn8TqsQKV0_gaftw2gxEd8ohg86V1aDe-UXnka12qNgkFnVt2HGM08lwZ_I"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "362b175099225605",
+  "created_at": "2026-12-22T18:17:39.514887+05:30",
+  "image": {
+    "path": "images/362b175099225605.jpg",
+    "image_version": 18,
+    "alt": "Technologische Innovationen im Krankenhaus: Roboterhunde zur Unterstützung kranker Kinder",
+    "source": "tagesschau.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 340,
+    "original_height": 148,
+    "output_width": 340,
+    "output_height": 148
+  }
+}

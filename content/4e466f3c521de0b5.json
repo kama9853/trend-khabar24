@@ -1,0 +1,104 @@
+{
+  "title": "Major Winter Storm Impacts Travel Across the Canadian Prairies",
+  "description": "A significant winter storm is bringing heavy snow and blizzard conditions to Saskatchewan and Manitoba, causing difficult travel conditions ahead of the holidays.",
+  "category": "Weather",
+  "image_query": "winter storm snow covered road Canada",
+  "keywords": [
+    "Saskatchewan winter storm",
+    "Manitoba snow storm",
+    "Prairies weather forecast",
+    "winter storm travel warning"
+  ],
+  "paragraphs": [
+    "A powerful winter storm is currently impacting the Canadian Prairies, with heavy snow and blizzard conditions affecting southern and central Saskatchewan and parts of Manitoba. Environment and Climate Change Canada (ECCC) has warned that the severe weather is making travel difficult or impossible in several areas.",
+    "Reports indicate that between 15 and 30 centimetres of snow are expected in affected regions. As the storm tracks across the Prairies, officials are urging caution for those traveling ahead of the Christmas holidays, noting that blowing snow and poor visibility will persist into Tuesday."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Winter storm descends on southern Saskatchewan",
+      "url": "https://www.ctvnews.ca/regina/article/winter-storm-descends-on-southern-saskatchewan/"
+    },
+    {
+      "title": "The Globe and Mail - Alberta begins digging out as winter storm batters Saskatchewan, Manitoba",
+      "url": "https://www.theglobeandmail.com/canada/article-winter-storm-alberta-saskatchewan-manitoba-newfoundland-and-labrador/"
+    },
+    {
+      "title": "CBC - Sask. snowstorm will make travel difficult or impossible in some areas: ECCC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/major-winter-storm-hits-southern-and-central-saskatchewan-9.7470061"
+    },
+    {
+      "title": "SaskToday.ca - Winter storm with blizzard conditions: 15 to 30 cm snow expected - SaskToday.ca",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWk1FbjJ3LUtOcFJxSVJSdVBYRUl3OVdCemprcTBNS3E1VzNTSUd4cjRNUThxaFFaV3p2dDdIR1dESEgzVzZfb1lCOWVGLTdiTUM4R1pidXl1QXIzTmJiQ0JZdDd5SThyc3Q3SjNJRldhdWp2RlQxeVFMcWNWWU51TXRCc2JOd3ZlM3E0dDlVeHNDNDc4and3NVgwVm5MMkxoWEE?oc=5"
+    },
+    {
+      "title": "The Weather Network - Heavy, blowing snow will persist on the Prairies into Tuesday - The Weather Network",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUXd2NGQwazkySHAyX04zakxkNU5udXZNeVlkdi1HZ2UzVVdmQ3lheGowT1Z0OWZmSnF4elZ5WGN3Tko3b2xVdGswWEkxb1lMa3JNTU5wYkkzdUlrTGp5QUFyLUY1QzdScGxudF9RMkZxSVB5WEhOdnNxYVBuSnpQWW9HdDVvTkpHWXdScFBTdGd3LVRuMGxGWmVJcjM4TTN3d2l3aW1HLWk0ZWsxTzZVaFczbEdUdFZnUWttSQ?oc=5"
+    },
+    {
+      "title": "Instant Weather - Up to 30cm of Snow Possible for Parts of Manitoba as Winter Storm Tracks Across the Prairies - Instant Weather",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42MVk1bGJJZjhhc1pPUjhLYzRGWTBveEMwRWhtZXJlRnZaUE5WSVE4ZFhvV1B2ZDRuNXBDVERVNlNkMFhEc0dUcjRhN0Z6U3VWZXF0al9YZjFPdkpIRTQ2c2VnNjhFekRleDhKRWJOVQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "snow storm weather forecast",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Tue, 22 Dec 2026 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGYVOvbSkLBSh5cMc35Kbzid9k3JAg5l7r1Xeo_EDmKGtmHZaXBF1JoYaWj5k",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Winter storm descends on southern Saskatchewan",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGYVOvbSkLBSh5cMc35Kbzid9k3JAg5l7r1Xeo_EDmKGtmHZaXBF1JoYaWj5k"
+      },
+      {
+        "title": "Alberta begins digging out as winter storm batters Saskatchewan, Manitoba",
+        "source": "The Globe and Mail",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyn4VzW6ZrJ59I4W2z3iBSNNX4V1-1lRJl0CoE_9Dy6hKywIyKqHYWx6f4a9w"
+      },
+      {
+        "title": "Sask. snowstorm will make travel difficult or impossible in some areas: ECCC",
+        "source": "CBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT46HHz8tg07zVkNYHTrZ4YfS2lKE91scwNcIYE_U2JfVWEvRIYOSLNs8O0AAE"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "4e466f3c521de0b5",
+  "created_at": "2026-12-22T18:10:51.341681+05:30",
+  "image": {
+    "path": "images/4e466f3c521de0b5.jpg",
+    "image_version": 18,
+    "alt": "Major Winter Storm Impacts Travel Across the Canadian Prairies",
+    "source": "CTV News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

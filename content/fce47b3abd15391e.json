@@ -1,0 +1,89 @@
+{
+  "title": "Alpes-Maritimes : éboulement sur la route d'Auron et ouverture des stations de ski",
+  "description": "La circulation vers la station de ski d'Auron est perturbée par un éboulement, tandis que plusieurs domaines skiables des Alpes-Maritimes ouvrent leurs pistes.",
+  "category": "Actualités locales",
+  "image_query": "Auron ski resort road, French Alps mountains, ski slope winter",
+  "keywords": [
+    "Auron éboulement",
+    "Alpes-Maritimes ski",
+    "Gréolières-les-Neiges ouverture",
+    "circulation Alpes-Maritimes"
+  ],
+  "paragraphs": [
+    "La circulation vers la station de ski d'Auron est actuellement perturbée. Selon France 3 Régions, un éboulement a touché la route d'accès, imposant la mise en place d'une circulation alternée pour les usagers souhaitant rejoindre la station.",
+    "Parallèlement, la saison de ski se précise dans le département. Comme le rapportent Ouest-France et NiceMag, la station familiale de Gréolières-les-Neiges a ouvert son domaine skiable, permettant aux visiteurs de profiter des pistes quelques jours avant les fêtes de fin d'année."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "France 3 Régions - La route d'accès à Auron touchée par un éboulement, circulation alternée ce dimanche pour rejoindre la station de ski",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/la-route-d-acces-a-la-station-d-auron-coupee-ce-dimanche-en-raison-d-un-eboulement-3469247.html"
+    },
+    {
+      "title": "Ouest-France - Dans les Alpes-Maritimes, cette station de ski familiale a ouvert son domaine quelques jours avant les fêtes de fin d’année - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORkVDLWZGUGhtRVdwelJVckdkUTl5N3o0UHBrMThEVmROZGdmTFJQcjFMY2VWdlpqVjNhVnUwUTVrTFFRVlhleFdsU3NEei1WTmliSFlvRjR5RnNsbW45OUx0dDNmdmpUM09zSy1jbi1MMDhyYVNfUGNST2JJUVQzWTA5VnYtUlZnOUlFY0lMMDhfLUctUV9tS3FNT2wxOW5vcG5xTTRTRENYcWFwd1dESndSS2tnVERDZUVlS3lIcDF2TldjM19CaVIycE9LNi05Sk9nbVFxQXdRdVZLTnpFU2RwSWZIcUdGZEs4QmMtc1RHUlZtMWlrYTI0SXhIelItcDZ3TTk4RW8xZk5qUE5hOUFTczFndjg2WlhFMHlpRVJWSXJaMzBKVmF3?oc=5"
+    },
+    {
+      "title": "www.nicemag.fr - Alpes-Maritimes : Gréolières-les-Neiges a ouvert son domaine skiable - www.nicemag.fr",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWhjdzViaDk2NTBPOXI1RmJCYmpEcFA1aF9NcEdzNElmX2N2Q2RvN21OUkUtbmRyMlFpYlM5bTZUZ1VfNzJoT2Vzc2dReVV1RlZaNkRXTEhrajNWRmVpcTRrMVpiaTVmY2l6RXRFUmVhN194WndncHp4cG1MQTBYekdvQWlQQW5QbW9NM3FXOVJJbGRsSmhwT2Q3S1E?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "alpes-maritimes",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzYZjc_Vdi70xDKMT528qJ8axW0mpXpffSGV5caInS4RWevRxbXgMAmaNrqo",
+    "source": "Nice-Matin",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "3 choses qui changent le 1er janvier 2027 dans les Alpes-Maritimes et le Var",
+        "source": "Nice-Matin",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzYZjc_Vdi70xDKMT528qJ8axW0mpXpffSGV5caInS4RWevRxbXgMAmaNrqo"
+      },
+      {
+        "title": "Axe fermé, circulation délicate, conditions climatiques défavorables : on fait le point sur l’état des routes dans les Alpes-Maritimes ce mardi matin",
+        "source": "Nice-Matin",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJQdW3oGvTAFiGhwRq5WDoY5dV_yEFq_FSw3K3nIVbsBUrfyQPouMIlFvw3Zc"
+      },
+      {
+        "title": "La route d'accès à Auron touchée par un éboulement, circulation alternée ce dimanche pour rejoindre la station de ski",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFdu_eE9GNyi_bS-XwRntorqzX_Op42MKYi6x1XVt7Rzh7VHa9O4n30a5AXYI"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "fce47b3abd15391e",
+  "created_at": "2026-12-22T18:25:41.472969+05:30",
+  "image": {
+    "path": "images/fce47b3abd15391e.jpg",
+    "image_version": 18,
+    "alt": "Alpes-Maritimes : éboulement sur la route d'Auron et ouverture des stations de ski",
+    "source": "Nice-Matin",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 150,
+    "output_width": 268,
+    "output_height": 150
+  }
+}

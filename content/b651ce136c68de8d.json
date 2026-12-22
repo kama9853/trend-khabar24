@@ -1,0 +1,100 @@
+{
+  "title": "Verschärfte US-Exportkontrollen für KI-Chips belasten Nvidia-Aktie",
+  "description": "Nach der Verabschiedung strengerer Exportregeln für KI-Chips durch den US-Kongress geraten die Aktien von Nvidia und anderen Chip-Herstellern unter Druck.",
+  "category": "Wirtschaft",
+  "image_query": "Nvidia logo, semiconductor chip, stock market trading floor, US Capitol building",
+  "keywords": [
+    "Nvidia Aktie",
+    "US Exportkontrollen KI-Chips",
+    "Jensen Huang",
+    "Chip-Exportgesetz",
+    "US-Kongress"
+  ],
+  "paragraphs": [
+    "Der US-Kongress hat eine Verschärfung der Exportkontrollen für KI-Chips beschlossen, was laut Berichten von Medien wie der Tagesschau und dem Spiegel in direktem Zusammenhang mit einem Skandal um den Nvidia-Chef steht. Die neuen Regelungen zielen darauf ab, die Lieferungen von Hochleistungschips, insbesondere nach China, weiter einzuschränken.",
+    "Die Nachricht über die verschärften Handelsbeschränkungen hat an den Finanzmärkten zu einer negativen Reaktion geführt. Wie unter anderem CNBC und Börse Online berichten, verzeichneten die Aktien von Nvidia sowie anderen Branchengrößen wie ASML deutliche Kursverluste. Die internationale Gemeinschaft, darunter Vertreter aus China, Europa und Japan, kritisierte die US-Maßnahmen laut der New York Times als unklug und unnötig."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    5,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
+      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+    },
+    {
+      "title": "CNBC - Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+    },
+    {
+      "title": "Spiegel - Nvidia: US-Kongress verschärft Exportregeln für KI-Chips nach Skandal - Spiegel",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX01VOG0zMUtpcWd0Z2xrUFRaTW9ZbWc5R0I1ekRpTVl4bUVrRTFvdGl0Y0NCMi1xbjZQcWZMN0ZkcWd2RlFVM09GaV9oTndfRGlpNUJaU2xTekpxcFdhcnlQYXRJd1ktNDN4cDljWi1HRFBheU5oV3NFcVp1UWlOM1ZVWG5vNDFNT3k3b1JWcHR3UEdrV0VmR2RUcUxDTzNxbUZCZGt4ZVIxa0t1Slo4cGFNTGFoTERyZktDdlBmOUlPU0FN?oc=5"
+    },
+    {
+      "title": "Börse Online - Washington greift knallhart durch und die Aktien von Nvidia, ASML & Co. stürzen ab - Börse Online",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWmdPQjR0c05vM2htaERac182S0RGcG9zS1dLMUoxZ2ZrNGdoOEdUcFJXb3pEYm5OU2hOX2lTT1RtMDA2UE9JZXRURFNTWVBqNjd0SExjVFE0bXUwZkJTajlDaTc0TXU2clQtVXlodnhFREdmTkJLM2ZudmJGZVIwcXFqRWNDZkx3YkQ1OUVRY3BQYlZfMXRyMFRHb0pyNmlQT3lkWVc0cEJKVUdZakZVakphNk1DUUF2XzhXYzFFQmNFRjFvZ29DVm9nbkFXZUY4cW1uSVRXNFM?oc=5"
+    },
+    {
+      "title": "tagesschau.de - Wegen Nvidia-Chef-Skandal beschließt US-Kongress strengere Exportkontrollen für KI-Chips - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05bVJFblRpWHcwODRZRFZnYzRQOTN0UHRXOTMwQ2dCVFVWQS1MMldUZVZIdkZYd3dYVFJWekhtOWdiX051cjFReERPTTg2d2hxZ1NXdU9qQlV2OWZVWldr?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nvidia",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Tue, 22 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZkjQrRFFDtJl2N1gDYS_t_c7vn88kpiU4xvXwXVmRFAkDxtfMalevDn9xr7Y",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZkjQrRFFDtJl2N1gDYS_t_c7vn88kpiU4xvXwXVmRFAkDxtfMalevDn9xr7Y"
+      },
+      {
+        "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTK0CQiOqrFbKwnF4VnTGFdnICWZsisoXgQ11Mvcf6fNUjgGhPqsvFHd_y6ZW8"
+      },
+      {
+        "title": "Chip stocks fall after House passes bill tightening AI export controls",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2h1U9viagnyu7gfifbQ1XulqsddyTpcK-K9WkBCfNzS8Daq1wJUGzUjbrZhI"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "b651ce136c68de8d",
+  "created_at": "2026-12-22T18:12:23.191800+05:30",
+  "image": {
+    "path": "images/b651ce136c68de8d.jpg",
+    "image_version": 18,
+    "alt": "Verschärfte US-Exportkontrollen für KI-Chips belasten Nvidia-Aktie",
+    "source": "The New York Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Glasgow Subway Announces Scheduled Closures for Early 2027",
+  "description": "The Glasgow Subway will be closed on three Sundays in January and February 2027, while plans for new driverless train features for children are underway.",
+  "category": "Transport",
+  "image_query": "Glasgow Subway train station",
+  "keywords": [
+    "Glasgow Subway",
+    "Glasgow Subway closures",
+    "Glasgow transport news"
+  ],
+  "paragraphs": [
+    "The Glasgow Subway has announced that it will be closed to passengers on three separate Sundays across January and February 2027. The scheduled closures are part of ongoing operational updates for the network.",
+    "In addition to the service changes, The Scotsman reports that new features for children are being planned for the system as part of the transition to driverless trains."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Herald - Glasgow Subway to close on three Sundays in January and February - The Herald",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmk4a0RxWFJZN1VxMmFYSjlBMVp2MFR2Tk9xdTc3ZnB0Z2hhelQ0Tl9wWkRZdnozbndGM3Z3QWdVY085U0JFdEw3Yk1OdDdBdWhHOG1wMG52SE5pV3VDUXBod0llOUVSeDU5M1VJalhBLXk1dXZUOHBaNzVqNS1HTzZSTW9qQTd5ZTc3N1pwT2JLaDdUSU9RSG95T0ludw?oc=5"
+    },
+    {
+      "title": "The Scotsman - Exciting new Glasgow Subway feature planned for children when trains go driverless - The Scotsman",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR1JsQ01MMkNiM2ZXRW5ZNGw0TlZ5VjNBUktXMXYyRkFvb1pTUGxTM3VEV084dkhXSnFzUG1DcWNVWk9wNTctRElxcU54ZUxGbDZQVTdQSzRtVkZmanJGaXRtVU1hc0w1cFI4RFRmSTROSTNScW8wNHBPYVVWSVFyYzVmeGpSc25lQVRSYjNBbTlPTTEyd2VNZXJyb1ZDaTBCbkpmZ1RHeGFLVEdhb2g3bi1jREstNU12TUR2aHdxdE5XU0Mzb1ZNOGlB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "subway",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNk_yW1bSe6IWVyDSxu69txLHr3HkU0dn94BKa5fou2X7fq_jv-FbGNidRkUU",
+    "source": "amNewYork",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mamdani’s NYC-DSA allies demand end to NYPD-FBI subway crime partnership, challenging mayor over Trump collaboration",
+        "source": "amNewYork",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNk_yW1bSe6IWVyDSxu69txLHr3HkU0dn94BKa5fou2X7fq_jv-FbGNidRkUU"
+      },
+      {
+        "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAmcZFDECk0ZUEbw9I2KmEK5OnBgFlztjKWqzj7YsNQfX7YRc3--Ug4jvCwEI"
+      },
+      {
+        "title": "New Yorkers Deserve Safe Subways, Not Federal Overreach or Militarized Policing",
+        "source": "actionnetwork.org",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1wXqpWSdhpdWwpGp2Pd4cYrX1kF-Lvlh0LUYu9Y8KFKWGGuC3XqToKzIhp8A"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "d3c0d15a54a0c682",
+  "created_at": "2026-12-22T18:15:52.259128+05:30",
+  "image": {
+    "path": "images/d3c0d15a54a0c682.jpg",
+    "image_version": 18,
+    "alt": "Glasgow Subway Announces Scheduled Closures for Early 2027",
+    "source": "amNewYork",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 266,
+    "original_height": 190,
+    "output_width": 266,
+    "output_height": 190
+  }
+}
