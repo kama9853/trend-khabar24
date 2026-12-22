@@ -1,0 +1,90 @@
+{
+  "title": "WaPo Berlin: Neue Folge „Der Fledermausmann“ am 22. Dezember 2026",
+  "description": "Die ARD-Serie WaPo Berlin kehrt mit der neuen Folge „Der Fledermausmann“ zurück. Erfahren Sie Details zur Ausstrahlung und zur Besetzung mit Steven Preisner.",
+  "category": "Unterhaltung",
+  "image_query": "WaPo Berlin TV series, German police drama, ARD television production",
+  "keywords": [
+    "WaPo Berlin",
+    "Der Fledermausmann",
+    "ARD Serie",
+    "Steven Preisner WaPo Berlin",
+    "WaPo Berlin Sendetermine"
+  ],
+  "paragraphs": [
+    "Die ARD-Krimiserie „WaPo Berlin“ setzt ihre Ausstrahlung mit einer neuen Episode fort. Unter dem Titel „Der Fledermausmann“ wird die Folge am 22. Dezember 2026 um 18:50 Uhr im Ersten ausgestrahlt, wie aus Informationen der ARD Mediathek und der Agentur CRUSH hervorgeht.",
+    "In der neuen Folge übernimmt laut Berichten der Märkischen Allgemeinen Zeitung der aus Brandenburg stammende Schauspieler Steven Preisner eine Hauptrolle. Auch Denise Ghard ist in ihrer Rolle als Sofia Berger in der Episode zu sehen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ARD Mediathek - Vorschau: WaPo Berlin (43) • Der Fledermausmann",
+      "url": "https://www.ardmediathek.de/tv-programm/6af43d6290c8b1061979bf0e"
+    },
+    {
+      "title": "Märkische Allgemeine Zeitung - Neue Folge von ARD-Serie „Wapo Berlin“: Steven Preisner aus Brandenburg am 22.12.26 in Hauptrolle",
+      "url": "https://www.maz-online.de/lokales/potsdam-mittelmark/niemegk/neue-folge-von-ard-serie-wapo-berlin-steven-preisner-aus-brandenburg-am-22-12-26-in-hauptrolle-LOC5TIJP5FBTJFTVWBIUR6E2SY.html"
+    },
+    {
+      "title": "CRUSH agency - Neue Folge „WaPo Berlin – Der Fledermausmann“ mit Denise Ghard (‚Sofia Berger‘) am 22.12.2026 um 18:50 Uhr im Ersten",
+      "url": "https://crush.de/news/neue-folge-wapo-berlin-der-fledermausmann-mit-denise-ghard-sofia-berger-am-22-12-2026-um-1850-uhr-im-ersten/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wapo berlin",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1YmgH-ZaixzJ53T8PsOCm9dkWkxp708g4KxikEGlMnc58yxcKACdTKXXeRhU",
+    "source": "ARD Mediathek",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Vorschau: WaPo Berlin (43) • Der Fledermausmann",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1YmgH-ZaixzJ53T8PsOCm9dkWkxp708g4KxikEGlMnc58yxcKACdTKXXeRhU"
+      },
+      {
+        "title": "Neue Folge von ARD-Serie „Wapo Berlin“: Steven Preisner aus Brandenburg am 22.12.26 in Hauptrolle",
+        "source": "Märkische Allgemeine Zeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDGjiM7k866sslNnCnPgaAQxVRkIkIdGAvBQm5a3DLmZzQlmvdRRc-w0q6QnA"
+      },
+      {
+        "title": "Neue Folge „WaPo Berlin – Der Fledermausmann“ mit Denise Ghard (‚Sofia Berger‘) am 22.12.2026 um 18:50 Uhr im Ersten",
+        "source": "CRUSH agency",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_uhVZAaH_7FmifeKggRNuR0xxuIRplXCIFwGwh3UzNzI0JcoSXCDEW69X2Ww"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "639019f5bc356a09",
+  "created_at": "2026-12-23T01:00:52.813818+05:30",
+  "image": {
+    "path": "images/639019f5bc356a09.jpg",
+    "image_version": 18,
+    "alt": "WaPo Berlin: Neue Folge „Der Fledermausmann“ am 22. Dezember 2026",
+    "source": "ARD Mediathek",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

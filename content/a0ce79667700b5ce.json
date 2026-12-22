@@ -1,0 +1,77 @@
+{
+  "title": "Freezing Rain Warnings Issued Across Parts of Ontario",
+  "description": "Weather alerts for freezing rain have been issued across multiple regions in Ontario, with officials warning of potentially dangerous driving conditions.",
+  "category": "Weather",
+  "image_query": "freezing rain on road, winter weather warning, icy road conditions, Ontario winter storm",
+  "keywords": [
+    "freezing rain Ontario",
+    "Ontario weather alert",
+    "icy road conditions",
+    "winter travel advisory",
+    "Ottawa Valley weather"
+  ],
+  "paragraphs": [
+    "Multiple regions across Ontario are under weather alerts as freezing rain is expected to impact travel conditions. Warnings have been issued for areas including Timmins, Cochrane, and Iroquois Falls, while the Ottawa Valley and other parts of the province are also bracing for icy conditions.",
+    "Local authorities and weather services have cautioned that the freezing rain could create dangerous driving conditions, particularly during the afternoon and evening commutes. Residents are advised to monitor local forecasts as the weather may affect holiday travel plans."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "CBC - Freezing rain expected Tuesday afternoon in parts of Ottawa Valley",
+      "url": "https://www.cbc.ca/news/canada/ottawa/freezing-rain-expected-tuesday-afternoon-in-parts-of-ottawa-valley-9.7471793"
+    },
+    {
+      "title": "insauga.com - Weather alert issued for freezing rain in parts of Ontario",
+      "url": "https://www.insauga.com/weather-alert-issued-for-freezing-rain-in-parts-of-ontario/"
+    },
+    {
+      "title": "Timmins Daily Press - Freezing rain warning issued for Timmins, Cochrane and Iroquois Falls, on Dec. 22 - Timmins Daily Press",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTlhBZFBoT01PZ1c5d3kxbjJEVUdsdFA5dlhwMV8xN2xia1RoZW5qSjhfUGxxUkFzZEZ0ckNlcUowZnV5bUZ3WElzMWp0R3NXR2hQWkdfSEFUWGlnR2pMN0h6bVhoYVFUeGtXR05obW10ZVVqQV9ieVNNTmVad1dUQlllcXRkUFFsd05nTnJmZ2ZIQUdMS0k1ZTFnenlxRVgzM0RIQ2tXT1RXc2JsUW5jdzlZOA?oc=5"
+    },
+    {
+      "title": "unpublished.ca - Freezing rain expected Tuesday afternoon in parts of Ottawa Valley - unpublished.ca",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVgwcFZaeUl1ZGtJZW5kVXdFWDBqakFSLXBkUGIyN1JabUJYQU55bldIZFBHOU5ucVkzRVlUTjhQeXBvSXlkMXlLbXlZVGVYU2U2eE1CbVFjdGxnQlhVb09KRHdGR3hVZ1dSRmNDb0Y5cWVFY0xjMGN6SHZ6SWVCeTlFR1kweVJ1NVg0V21RdWJNM3RkbXFnNGJfTzR0djdZMk5lbFpZZzFNT01yZTJrUGhhd1drZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "freezing rain",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMrFmXJVhqFaGhqWY5PrL4ESsxvsrHar6O1V8EqVs4qzvqAAYzI6XKnnn1ir8",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Freezing rain expected Tuesday afternoon in parts of Ottawa Valley",
+        "source": "CBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMrFmXJVhqFaGhqWY5PrL4ESsxvsrHar6O1V8EqVs4qzvqAAYzI6XKnnn1ir8"
+      },
+      {
+        "title": "Icy conditions expected in some areas north of Sault",
+        "source": "SooToday.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCRhQ0SO7WV4bZjPN3zOf40KijwocEiuQ5PGU8SP5haDfo2GvmYoaTIvTJqhQ"
+      },
+      {
+        "title": "Weather alert issued for freezing rain in parts of Ontario",
+        "source": "insauga.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpwnma4aWXe98Fe7_b0X4LEC1gP-yq5dNxs2jStJnnTTMqeK7uDQ0ctUtLr7Y"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "a0ce79667700b5ce",
+  "created_at": "2026-12-23T00:55:52.008924+05:30"
+}

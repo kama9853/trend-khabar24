@@ -1,0 +1,129 @@
+{
+  "title": "Major Microsoft Xbox Outage Resolved After Global Sign-In Issues",
+  "description": "A significant Xbox server outage that prevented users from signing in and accessing games has been resolved by Microsoft.",
+  "category": "Technology",
+  "image_query": "Xbox console, Microsoft gaming logo, Xbox controller",
+  "keywords": [
+    "Xbox outage",
+    "Xbox Live down",
+    "Microsoft Xbox server issues",
+    "Xbox sign-in problems"
+  ],
+  "paragraphs": [
+    "A major service disruption affected Xbox users globally on December 22, 2026, preventing players from signing into their accounts and accessing most games. The outage, which occurred just days before Christmas, prompted widespread reports from users unable to connect to the platform.",
+    "Microsoft confirmed the technical issues and worked to restore services, with the company later noting that the resolution process took longer than initially anticipated. Following the restoration of the network, the Xbox Chief Technology Officer provided an explanation regarding the root cause of the server failure."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BBC - Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.com/news/articles/cqvggl7ee3j3o"
+    },
+    {
+      "title": "The Verge - Xbox is down, stopping users from signing in and playing games",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+    },
+    {
+      "title": "Pure Xbox - Xbox CTO Explains What Caused The December 22nd Server Outage",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+    },
+    {
+      "title": "WSJ - Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5"
+    },
+    {
+      "title": "BigGo Finance - Microsoft Confirms Xbox Sign-In Outage Days Before Christmas, Blocking Access to Most Games - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JS2FwMmpxSEJZM2JRbFg2VnJDXzFVMnBsOUdUMEN3T1FrRU12WlRaaDJjM3RNb085T3h4MkRpbmREN3pncEVqOHFpWlVEbF90WmJGSTlqV3pPS0IybW9PUXR1Z05jN2dZcDlnNTh6N3NKQzQ5Y1E?oc=5"
+    },
+    {
+      "title": "PCMag Australia - Is Xbox Down? Major Outage Locks Players Out of Their Favorite Games - PCMag Australia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUlNNbWxnNFFJMlYxUnkteV9pZDVmT0F4NWhsWjJYa2QwSkNkU3V5TzBwYmFQWHhiSnpDME5rRVNONTN4QWFGeVMzX3llWnJXbnJfRzlfem9ZV2pTSE53YzNaRnVMMnVGU2dBNHA0TnZ5WmVzRGRXNGhIMU1WMW9BZDFjcW5MNU9HSUxFY3FNT0FybXJERTRGaU9FX2VqSTd1T1JjeEkwb0lxakdqSVpYMHY4bjNiYm8?oc=5"
+    },
+    {
+      "title": "International Business Times Australia - Xbox Down? Major Sign-In Outage Locks Out Gamers for Hours Days Before Christmas as Microsoft Works on Fix - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2NExHeVVQc1UzWXlUamY5eWM2dVdNVzNCMXRuY3BaaWtCaTRVbFo4WksyemhoY3BKdVNnd3hTNldUeGItbTJCQWYwTWh4d1lwVmpLNUw5V2h0MU5JZHRWd3NrOUZySWpiV3ZQd21pTjRJVFJqc3RvWmFR?oc=5"
+    },
+    {
+      "title": "Variety - Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In - Variety",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kT2FqUmM0RlRFVkFERFJTM0ZlQUR6Ui1ZN19IeEh4dnZFSk9tOUVRVkVGamtGbzh2RUMtNjFLV0EwTk4ybC1HOGF3QzBIS2I3ZHA4YzY5RTFPVXlES2hjRjZiZV9FWDFjUndYeXRNNVF3Z2pfS1N0VXVrdnk?oc=5"
+    },
+    {
+      "title": "The Times of India - Microsoft Xbox confirms ‘major outage’, players report sign-in issues: What the company has to say - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcVozcFEzRjZmYURNV2pWYzhiRzQ1SHBqYXVsMnliQXNGQlZuN0JCRF8xa3RDSjJWakh6VWUwd3h4LW5vdVBzZDIzMDRWSUVFTmpfVUxvNDdjRGR6clZJTVZiTU5BWjh0c0xlS2VEQWp5VmV3b2FGeTI3QVVGWE5KcjVsRUd5UnNRWjZHOWJjTVJuWlBuYm1CYnhIUnhqZDRoRHZLUDJmRWZkSEYtWnl0ODBkSHExSVYzZlR0TG9OcHdwUjlrOG1haFhnTkF6X2lGOXpJem9wUXBIc2p0SEs1M1dSMGZnblFjSExlemEtSzFqdnBWNDd0QUlPbVJDVzdjYlRSMXZaa9IBjAJBVV95cUxOdkJzMmdCNTRDaVdyTnBkeFFvWmVhODAxZmxUbVFFaWdUS0lPbUQzenJUdEQ4UzNRZk95dWFHQUlsU2d4RXZtWnhzdEUwSXRSeTFpbG1xcnoxM1FCbnJoVDdHNE9tN1BWSjhSRUwwRGE4QW51cVFrMXpmUWxvZk05Y3RCOGY0N0ZRWWhEZlRDUmJ4b2hUZlZMZWN2ZS1TVHlGSXRxVWJub3VUWUZBNGo0a1BaRzZyNUhvSTJHdF85RXBVTmI5dkdmVVNSNVNRdl9kZWJjWXFicm5acFAwZTlCdktKaHgwdGxpYXoyQVU2d2p1RkJqcDQ2alBlUzhNX19JWVNiMTFTazNpQWFB?oc=5"
+    },
+    {
+      "title": "Engadget - An Xbox Outage Is Stopping Users From Playing 'Most Games' - Engadget",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQ0tzckxoZ21CYlVGMXlfc0MxU1BzdUlGSURrbVpQN3A1Q3dpeHJoc21vR1dkcGpLOG5kRXo2cjdYdmxYdTFtNDlPQkI0OVVxRVoxeDdWNXNWYW0yUUhuS0pBbW82Vk1uRFlz?oc=5"
+    },
+    {
+      "title": "Mashable SEA - Xbox Live outage update: When it will end, what Microsoft is saying - Mashable SEA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjlnTTdCcm1KYzJ2V0ZvZDdtOXdoOVNuZEtnMGdyYnh4TnZ4UjNOVi13SGdRU2dFbWNrOVdfdGhkbmVKZUdWSlJYNnpXVTYwbGFtaklsbmZZRWUwbUJCSlQ2VE95Ym5aUFZud1BtRzNKRGpPdUNCRkM0T3JQUHBVSjBnMG9jdmFqYkdPcTNOalgwNWxTcy1IUUpXNVQtd0c0ZElr?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "microsoft xbox outages",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Tue, 22 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqpYCeDiAqLDelgQ8zcU9bYj9SbxlaZanw4S-EOS3VMSyGm59qMhcTEEB0cgc",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqpYCeDiAqLDelgQ8zcU9bYj9SbxlaZanw4S-EOS3VMSyGm59qMhcTEEB0cgc"
+      },
+      {
+        "title": "Xbox is down, stopping users from signing in and playing games",
+        "source": "The Verge",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1zRbgfYBxQWIYSqoBV_Z5e0k-zJAOnj_m0rck-qrU5KvOMkLtfSe1M235kWw"
+      },
+      {
+        "title": "Xbox CTO Explains What Caused The December 22nd Server Outage",
+        "source": "Pure Xbox",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EOhpG5m34Ae8OLCR1dFHobaUZGcsNbKUC7Gn0sL_4XacDzHSd9yp0zzcI_A"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "44b1f8a4e5bc1bae",
+  "created_at": "2026-12-23T00:46:22.800007+05:30",
+  "image": {
+    "path": "images/44b1f8a4e5bc1bae.jpg",
+    "image_version": 18,
+    "alt": "Major Microsoft Xbox Outage Resolved After Global Sign-In Issues",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

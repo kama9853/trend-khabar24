@@ -1,0 +1,79 @@
+{
+  "title": "Belmiro Gomes, CEO do Assaí, aponta impacto bilionário dos juros nas contas da rede",
+  "description": "O CEO do Assaí, Belmiro Gomes, detalhou o impacto financeiro dos juros sobre a operação da rede varejista, que atingiu a marca de R$ 2,3 bilhões.",
+  "category": "Negócios",
+  "image_query": "Belmiro Gomes CEO Assaí, Assaí Atacadista store",
+  "keywords": [
+    "Belmiro Gomes",
+    "CEO Assaí",
+    "Assaí juros",
+    "varejo brasileiro"
+  ],
+  "paragraphs": [
+    "O CEO do Assaí, Belmiro Gomes, afirmou que a rede varejista enfrenta um custo diário de R$ 7 milhões em juros. Segundo informações da Exame, o executivo destacou o peso dessa despesa na estrutura financeira da companhia.",
+    "Dados do SA+ Ecossistema de Varejo corroboram o cenário financeiro, indicando que a conta total de juros acumulada pela rede atingiu o patamar de R$ 2,3 bilhões. O impacto financeiro reflete os desafios enfrentados pela operação no atual contexto econômico."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Exame - ‘Hoje pagamos R$ 7 milhões de juros por dia’, diz CEO do Assaí",
+      "url": "https://exame.com/negocios/hoje-pagamos-r-7-milhoes-de-juros-por-dia-diz-ceo-do-assai-2/"
+    },
+    {
+      "title": "SA+ Ecossistema de Varejo - Conta dos juros chega a R$ 2,3 bilhões no Assaí",
+      "url": "https://samais.com.br/publicacoes/conta-dos-juros-chega-a-r-23-bilhoes-no-assai"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "belmiro gomes",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUHQbejosgIKHGoli4FSikoxt2uG7o7R81D_ACQrs1Gl5ZzVhcFy4fW1OZBY",
+    "source": "Exame",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "‘Hoje pagamos R$ 7 milhões de juros por dia’, diz CEO do Assaí",
+        "source": "Exame",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoUHQbejosgIKHGoli4FSikoxt2uG7o7R81D_ACQrs1Gl5ZzVhcFy4fW1OZBY"
+      },
+      {
+        "title": "Conta dos juros chega a R$ 2,3 bilhões no Assaí",
+        "source": "SA+ Ecossistema de Varejo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAz8q_3h_nx7WK1XESznXm6ooDi3GPOXLz8s-8_cW3BwwNHu4zQdVho2-sPT0"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "b977c86554f0fb3d",
+  "created_at": "2026-12-23T01:07:02.837563+05:30",
+  "image": {
+    "path": "images/b977c86554f0fb3d.jpg",
+    "image_version": 18,
+    "alt": "Belmiro Gomes, CEO do Assaí, aponta impacto bilionário dos juros nas contas da rede",
+    "source": "Exame",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

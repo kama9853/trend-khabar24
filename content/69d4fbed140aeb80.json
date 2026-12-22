@@ -1,0 +1,82 @@
+{
+  "title": "Australia News Today: Local Emergencies and Global Developments",
+  "description": "Stay updated with the latest news in Australia, including local emergency reports in Queensland and Victoria, alongside significant international developments.",
+  "category": "General News",
+  "image_query": "Australian emergency services, bushfire, news broadcast",
+  "keywords": [
+    "Australia news today",
+    "Ballarat bushfire",
+    "South Toowoomba crash",
+    "Queensland police news",
+    "latest Australian headlines"
+  ],
+  "paragraphs": [
+    "Emergency services are responding to a bushfire burning south of Ballarat in Victoria, according to reports from The Weekly Times. Meanwhile, in Queensland, the Queensland Police News has reported a fatal traffic crash in South Toowoomba.",
+    "On the international stage, the BBC reports that Iran has blamed the United States for a deadly drone strike in Iraq. Additionally, global discussions continue regarding the impact of artificial intelligence, with ABC News and Information Age highlighting the technology's significant role throughout 2026."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - As rogue AI agents plan a wedding, world leaders plan for further disruption",
+      "url": "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736"
+    },
+    {
+      "title": "Information Age | ACS - Information Age's 12 top stories of 2026",
+      "url": "https://ia.acs.org.au/article/2026/information-age-s-12-top-stories-of-2026.html"
+    },
+    {
+      "title": "Queensland Police News - Fatal traffic crash, South Toowoomba - Queensland Police News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazVyZVUxVlVVTlJlVDNBM3RxclVlU3FXcmJYcklvR3ZSZDJPNTBjRkdmSTE5VTE0ZEVJWG85WEYtYnc1MVhiWE1yQVRfcFAwMWppZk5INXhsNUxUaDBoT21yc3pFX1EyNl9PaVhSN2Zaa2xMUVpUTm8xaVBJYUY1LThWa0EzOVU?oc=5"
+    },
+    {
+      "title": "The Weekly Times - Today’s News Headlines: Bushfire burning south of Ballarat - The Weekly Times",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaWQza1VPYk5iZXRnQmFWWThoZmJSRFF3aTlhcmFzVTVJckJjZjh1X3p4RGVJcU9hcW5JZG5ucW1YWWhsMl9SSTdoT1pNb0o0bk1jS0FWcjFrM0lPVGY1UUZMY2xIVlZTcld0ZGdVZVVDVEdaZ2Q2NGhNV1hna1pTV2hMamxMSmJWb2UxTi1fdndfNDhWUHVwc0NGeUdZUHE4Q0ZybWtxdkU2cmxadm5DR05rTmdkVjk2M3ZlS19IS1U2Y2dwdlJPXy1veFNFckNQUWdTZXhIVWNYdlU?oc=5"
+    },
+    {
+      "title": "BBC - Iran blames US for deadly drone strike in Iraq - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9temdQZWs0S2l5cENTcjQ4VVotUEprU2lwNDNCdktObXpJRm5PX2IybzVJb1FTSWlQdWh1bENsLURUaU5wcDl5aGVfZ2k0OURwTnFMYkVkeXRCUVU?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "news today",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 09:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROxUN-gPulf2RVf2ZbJfiYtR14jzLlsr4MREdWa6_MCzPDyoZm6H1akmDI0DU",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "As rogue AI agents plan a wedding, world leaders plan for further disruption",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROxUN-gPulf2RVf2ZbJfiYtR14jzLlsr4MREdWa6_MCzPDyoZm6H1akmDI0DU"
+      },
+      {
+        "title": "Information Age's 12 top stories of 2026",
+        "source": "Information Age | ACS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfghNW8PHpDtX5IVcU38msvVRCUACd9YOaUHyUi3bhICTWxvAQC26gsK7EUQo"
+      },
+      {
+        "title": "AI made 2026 stranger than science fiction. Here’s why 2027 could be even weirder : Planet Money",
+        "source": "NPR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcdiqepWm7QcsjH34mPvH7EwK-fMqFAeoOJbP54anvH90LBfZrtkVVkITCET4"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "69d4fbed140aeb80",
+  "created_at": "2026-12-23T01:06:28.215207+05:30"
+}
