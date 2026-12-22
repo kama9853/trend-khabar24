@@ -104,7 +104,7 @@ def image_path(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("image_version") not in (13, 14, 15, 16, 17, 18, 23, 24, 25):
+    if image.get("image_version") not in (13, 14, 15, 16, 17, 18):
         return ""
 
     remote = str(image.get("remote_url", ""))
@@ -146,7 +146,7 @@ def real_image(a):
     if not isinstance(image, dict):
         return ""
 
-    if image.get("fallback") or image.get("generated") or image.get("graphic") or image.get("contextual"):
+    if image.get("fallback"):
         return ""
 
     return image_path(a)
@@ -209,7 +209,7 @@ def image_credit(a):
         "license_url", ""
     )
 
-    parts = ["Editorial graphic — not a news photo" if image.get("graphic") else "AI-generated illustration — not an actual news photo" if image.get("generated") else "Photo supplied with the original news item; event identity not independently verified"]
+    parts = ["Editorial graphic — not a news photo" if image.get("graphic") else "AI-generated illustration — not an actual news photo" if image.get("generated") else "Reference photo — not necessarily the reported event"]
     if image.get("modified"):
         parts.append("Resized or modified")
 
@@ -631,6 +631,8 @@ def page(
 <head>
 
 <meta charset="UTF-8">
+
+<meta name="msvalidate.01" content="86928D744C118B1971CEC89E1C6DBB83">
 
 <meta name="viewport"
 content="width=device-width, initial-scale=1">
@@ -1828,6 +1830,8 @@ def global_page(title, body, desc, path, lang, geo, has_news=True):
 <html lang="{E(lang)}-{E(geo)}" dir="{direction}">
 <head>
 <meta charset="UTF-8">
+
+<meta name="msvalidate.01" content="86928D744C118B1971CEC89E1C6DBB83">
 
 <meta name="viewport"
 content="width=device-width, initial-scale=1">
