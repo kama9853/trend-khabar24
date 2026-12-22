@@ -1,0 +1,94 @@
+{
+  "title": "Xbox Störung: Aktuelle Probleme beim Xbox Network gemeldet",
+  "description": "Zahlreiche Nutzer berichten von einer Xbox Störung. Erfahren Sie, was über die Ausfälle beim Xbox Network bekannt ist und wie Sie den Status prüfen können.",
+  "category": "Technologie",
+  "image_query": "Xbox console controller logo, gaming server outage concept",
+  "keywords": [
+    "Xbox Störung",
+    "Xbox Live down",
+    "Xbox Network Probleme",
+    "Xbox Server Ausfall"
+  ],
+  "paragraphs": [
+    "Spieler berichten derzeit von einer massiven Störung beim Xbox Network. Wie unter anderem XboxDynasty und Netzwelt übereinstimmend berichten, melden hunderte Nutzer Probleme bei der Nutzung der Microsoft-Dienste.",
+    "Auch Xbox Aktuell und Teltarif bestätigen die technischen Schwierigkeiten bei den Xbox-Servern. Betroffene Nutzer suchen derzeit nach Informationen zum Status der Dienste, um festzustellen, ob ihre Verbindungsprobleme auf die allgemeine Störung zurückzuführen sind."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "XboxDynasty - Xbox Network : Hunderte Spieler melden Xbox-Ausfall",
+      "url": "https://www.xboxdynasty.de/news/xbox-network/hunderte-spieler-melden-xbox-ausfall/"
+    },
+    {
+      "title": "Netzwelt - Xbox Live gestört? Nutzer melden am Dienstag massive Probleme - das könnt ihr jetzt tun",
+      "url": "https://www.netzwelt.de/ist-down/262472-xbox-live-gestoert-nutzer-melden-dienstag-massive-probleme-tun.html"
+    },
+    {
+      "title": "Xbox Aktuell - Störung der Xbox-Server",
+      "url": "https://www.xboxaktuell.de/news,id27903,stoerung_xbox_server.html"
+    },
+    {
+      "title": "Teltarif - Xbox Live gestört: Erneut Probleme bei Microsoft? - Teltarif",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzVGhyci1WQl9QczV5cTNlZDQ5RmR4OEcwZjg1NmFoQmd3X2RMRDJwSEJ6YjZCQnJkNmhPdTIwaFlSdEtGQWNPbllsWGEwMVdJd0REY3B3bWJzVzE4cmRFZmRPOUlCcUdYN2g4OElGc2RqMnJPRTZJcQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "xbox störung",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2PL0cgyTlmXJ-08WNpdB6D2QPNj18olkPiXzg7Zh9FVu3MSBKck_GW0ovZ08",
+    "source": "XboxDynasty",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Xbox Network : Hunderte Spieler melden Xbox-Ausfall",
+        "source": "XboxDynasty",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2PL0cgyTlmXJ-08WNpdB6D2QPNj18olkPiXzg7Zh9FVu3MSBKck_GW0ovZ08"
+      },
+      {
+        "title": "Xbox Live gestört? Nutzer melden am Dienstag massive Probleme - das könnt ihr jetzt tun",
+        "source": "Netzwelt",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSq_LcO4v20wni7btsupVaqn8mvf7zTOdAztiwzVEGTZwsT9Q9LGNyeYPzbvaY"
+      },
+      {
+        "title": "Störung der Xbox-Server",
+        "source": "Xbox Aktuell",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLolfLq_-sDGW-uoZGL5eIL2Z_23yGUjz-_P4xkFlO4q5beE7hqDQ4KrIThQs"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "2423b8065986cc72",
+  "created_at": "2026-12-22T17:45:40.057885+05:30",
+  "image": {
+    "path": "images/2423b8065986cc72.jpg",
+    "image_version": 18,
+    "alt": "Xbox Störung: Aktuelle Probleme beim Xbox Network gemeldet",
+    "source": "XboxDynasty",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

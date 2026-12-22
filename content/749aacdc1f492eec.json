@@ -1,53 +1,53 @@
 {
-  "title": "بنيامين نتنياهو يواجه تحديات سياسية بعد خروجه من السلطة في إسرائيل",
-  "description": "يواجه رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو مرحلة جديدة من الصراع السياسي بعد تولّي آيزنكوت رئاسة الحكومة، وسط دعوات للاحتجاجات.",
+  "title": "نتنياهو يثير جدلاً واسعاً حول إلغاء ضربة عسكرية ضد إيران",
+  "description": "تصاعد التراشق الكلامي بين رئيس الوزراء الإسرائيلي بنيامين نتنياهو وخصومه السياسيين حول مزاعم إلغاء ضربة عسكرية كانت موجهة ضد إيران.",
   "category": "أخبار دولية",
-  "image_query": "Benjamin Netanyahu, Israeli politics, Tel Aviv protests",
+  "image_query": "Benjamin Netanyahu press conference",
   "keywords": [
     "بنيامين نتنياهو",
-    "الحكومة الإسرائيلية الجديدة",
+    "إيران",
+    "إسرائيل",
     "آيزنكوت",
-    "سياسة إسرائيل",
-    "احتجاجات تل أبيب"
+    "ضربة عسكرية"
   ],
   "paragraphs": [
-    "يواجه رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو تحديات سياسية متزايدة بعد خسارته للسلطة وتولي آيزنكوت رئاسة الحكومة الإسرائيلية الجديدة. وتشير التقارير إلى أن نتنياهو، الذي أعلن عن نيته العودة إلى السلطة، يواجه ضغوطاً داخلية تتعلق بمستقبل حزب الليكود ومساءلات قانونية مرتقبة.",
-    "في غضون ذلك، شهدت تل أبيب مظاهرات حاشدة شارك فيها آلاف الإسرائيليين بين مؤيدين ومعارضين للحكومة الجديدة، حيث دعا نتنياهو أنصاره إلى الاحتجاج والتعبير عن رفضهم للوضع الراهن، مما أدى إلى تدخل الشرطة لتفريق المتظاهرين باستخدام خراطيم المياه وقنابل الصوت."
+    "أثار رئيس الوزراء الإسرائيلي بنيامين نتنياهو جدلاً سياسياً واسعاً بعد تصريحاته التي اتهم فيها خصومه، بمن فيهم آيزنكوت، بإلغاء خطة لضرب قدرات إيران العسكرية، واصفاً ذلك بأنه \"فرصة ذهبية ضائعة\" ذات تداعيات وخيمة على أمن إسرائيل، وفقاً لما نقلته تقارير إعلامية.",
+    "في المقابل، قوبلت هذه الادعاءات بنفي وانتقادات حادة من أطراف سياسية معارضة، حيث وصفه بعض خصومه بـ\"الكاذب\" و\"المهلوس\"، في وقت تتزامن فيه هذه التوترات مع زيارة آيزنكوت إلى الولايات المتحدة لبحث الملف الإيراني، وسط حالة من الانقسام الداخلي في إسرائيل."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
+    1,
+    2,
     3,
     4,
     5,
-    6,
-    10,
     11
   ],
   "sources": [
     {
-      "title": "Reuters - Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power",
-      "url": "https://www.reuters.com/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/"
+      "title": "ASHARQ AL-AWSAT English - Netanyahu Move to Strike Iran in Last Days in Office Failed, Army Radio Reports",
+      "url": "https://english.aawsat.com/world/5355554-netanyahu-move-strike-iran-last-days-office-failed-army-radio-reports"
     },
     {
-      "title": "الجزيرة نت - نتنياهو بعد خسارة السلطة.. بين صراع البقاء وشبح انقسام الليكود - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPZFhteFdtcktacWpCNGJEc3dXbjhvb09jZ2pOWTlRS2NtSEw4MWdnbGdYVGdmVkltd21DMkE4cl9OZ19MczNXR2tfVTRndFhGaDJiZ2hkNVlDWkpacENZcWFIdmxtemtKU0lVZHRMMDhaMWszTUNJUVJ4czJDVXA0S3dvNUFWYUYzdEVYT0RQWHRBU0Jrb0ZRS0x5Zm1nT2dKdkFMNnVtN3loUWVCQmZCZVBUa3hyU1RuY1pDVmtmSjRoN3ZwY2xDTGVHendYdWJ2Y0pTMUhYTEpQTmJtYmVDSk9sMmlYNldHTmNPc2tueC13WDZZNkttbDlxT1ZnU0RQSVhzSmdUbHJvb085SDQ1SWk0RGx3SXZTeFF3ZnJXTjlKQWdvSm1tWTJwN3RiQUJXclV6YTcyaXpVRG12cjBUQjMteUFoM2lqdEdwcE1fTHF2SWpvcjZ2UA?oc=5"
+      "title": "Arab News - Netanyahu says attack on Iran scrapped, successor’s party calls him liar",
+      "url": "https://www.arabnews.com/middle-east/netanyahu-says-attack-on-iran-scrapped-successors-party-calls-him-liar-3017299"
     },
     {
-      "title": "AFP.com - New Israel PM Eisenkot moves to rein in settlers as Netanyahu defiant - AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzR1BhU1k3M0h5dXZvTl9ubTZjME1OcEN0REJrY21ibWZXbGEtT2wySmxZU1hXNGlTMXUydnRDN3VWdGlZbGllTGxQUQ?oc=5"
+      "title": "Sky News - Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+      "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564"
     },
     {
-      "title": "France 24 - مظاهرتان مؤيدة ومعارضة لحكومة آيزنكوت بمشاركة آلاف الإسرائيليين في تل أبيب - France 24",
-      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxOeC04eGtYVnBadXpWVEpQc2U5MVVNRkxWRllaZFhIZXp0RDU0a0dkYm9QcjNwd3hoVi16dlp1T1pnZkdKczlDY0VNaHpDckN5WXJHc2FpeEEwcERjNEwtQ2ZlSVNsMlBuRW9hYTBvSk9teHNJNlhUakJIb2l3QlVoTS1jcGpmSjQ3ZU45TDJEUlJRTFRFcVNnbWp5U3oweldhV0xFQUZ4WW94NFhXazVQR2hUdF93dWJNSm85STdYN3BqdzVhZXQtakVzbmVFYjhxbVRtR1BJRC1RRWRDOHR4WmtRRlQ3RS1rcFRra2hfLS1GdnVyMFBTeWZ5LTlHX3Jsd3ZrM1QwZlNDZjh3Y2xvZ3hheEw0SGt6SVNzanJKYTBIMFVGcmkyZF9mQjBGTmY2aGdyVFcyU193OHBPQzIwMmhKMkRSX2tBX3VyQ2Nycl9BUENKbngwZTNTeFZMMUZEWHBJWW5kUVB5eE15UmtiY0NuX1NZWW1FVlFDOXBKU0t3VEtoTGJZN0xkMGsza1ZvVzhBa3hRM0dwS3JLd0ZudEpROGZpdHNqckE3VjNzV0FNclVfd1oyYUxzOHhBTEY0N1JaZ3I0OU5IRVBoaE5XS2ZiNDhZa0FPeUdTSkJRMUlZTHJpbzNTWDBwanQ1X2N3alhPQnZsV2dKUkdGVEwtbFd0RDA5Ykowc3ctbzE2RVIyLURNT3g5d21GS05OMFRCc1BPaTVhVVJjTjFWdVlKelpBTWExaFBudGNtY1FsLTNhM2JRcDdmY2lDVlVmTXBreGFqYTFhaFBWLThleU5qVmRxZkdaR0F2Q3M5bmxpQjlBaXZNUW9VR2NCVG9VR0FBRzh0NktFRnY3TFpV?oc=5"
+      "title": "الجزيرة نت - نتنياهو يتهم آيزنكوت بإلغاء ضربة على إيران - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNNGNvbXhUMUpQTVpXUHZvVXlhRG9PcmxqZmRjY0pjUk55Mmk0SzNIYldSd2w3Rkh1N1ZtN3pfTDktcTVkdVlQenJsTmNyOTcxTTM3dlNvX0ZLcmtxdUdHUG1YLVJkMG9KdnlEdHBrWUNzaTd3SXUtSmdGRVhwbjF5eUJFOGx2N0prZkcyS1FFci1lTGRvTGJyWlVlOGFoSWxZSWlqR1RaMmFjaXlsMWNGYmVoc0lhMjU1MklfQTFQejdsS2NPVTBVNGgwaHdkMHpuVkJEUDhaTGVleWo2UWFzS3A1Yzc2b2hSSlFFSm5xdk4yd19SY3ZqQ1RwTFB1UVN1YTJEX01fT0ZEVVhHQThXZTNLUWQybmg2dTdkdWt0YU13dHBhMUdzUHgycEp5YlRLd0RoZS1zV21mdUxTMUVfZlgxVGtrSEV6RWhMN0NxbjZMMTA?oc=5"
     },
     {
-      "title": "annahar.com - قنابل صوت وخراطيم مياه لتفريق أنصاره المتظاهرين... نتنياهو: انتفضوا وأسمِعوا صرخاتكم - annahar.com",
-      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxNQlpUWWhvVGVqWXhhWDJtdS01Y1JnVlRXZ05EYWhNU05wV3AzcjJIRHlBUl9EVlRfVk5OeTRJM1ExdkZqLU41aFBxdXY2UkdlMXlySVJSLVQ5cjhGRmhUME4wQ0p1SXdVOFVxUWdDQVJaZTE0eVM3cUliWkxWZ05NYXd6cndvUDVBQUVTcWZIVUN3RnRpNDU2Znc4VGFBYTUtUFRzT0hLdkVsYkxpcWVzZEZtM2ZHcWtUOV9kZ0JzTUoxdkRpTzVpNHBBVXpHQUlkR0ZrMVppaTVCUWQwQzhKMUpzVURfVXhVTUJlNTNPblQ3Q3AySVMzMWxURXU1Vmc2TkxLcVZkVVc3bHQ3N1h4MWdjUmRTZVNCeFpNSXAtRnh6Z0hrV3JGQzFtWnJPWTNmWVhtME5aNzhUeE1oLWc0c1MwbjVySTRGQjAtMS1rQ2F1UE9mdkp6MTAyUnBaUmQ0Yzk1LWMyM2tFQlF3TFFCSWJJYVZMcGxDNEViVThSQ1Y2WDBZU0hmc1plRVdGSllIT1ZNajc0VjR2ZWR2TW5MVHdEQ1Bnam4tSnVXY2tFTnBkQjJ1SFVsVUZDR0t6RWptOEF2VTJ3Tkk1YmFxLUpaZE9ENmZSQUp6eGJ2Y2h5ajQtUVpQQlNidWdlZjZkQnJxUTVIRDQ3MUhsYkFUYTR6ZmV3NDlxS3hYbVpQNloyVE9sbVBEV3ZRNlhwRmJYLTM5bzlQb0dZVVRtM2xYT2hJSTRSTlJCVFNRWnBoTTR3R082OV94a2kxdnlQYVl6WkxJZk5BMWRYdGxwMWw3eVc5UEpqcm1Dd3p1LXZoU3o1UTJOZlJKMEdCdmx2U2gwWEd4a1B5RkUyNWFtem5YajhkTDFDU1Robkd6QWtqVjB3Q3I5Zw?oc=5"
+      "title": "العربية - تراشق بين نتنياهو وحكومة آيزنكوت.. وليبرمان يصفه بالمهلوس - العربية",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxOUnJPaGhxNm5XYkJuN2UxanVSNmFSN3hYbkZHa3JyV2E3S0V5ZEtNcG8xWTMyM2JtMFhrS3VPamxybHM3ZDVuT0N4TkozaHlXR19XUi1EVTdpQldsb3g1Q0UwNkdfcEtlUThReU8zRi1meGhBdDRuVnFRSnI5VWJnMjJDQ015cmJlNWNlQkluWjktZ3hrdlRXRllqbHhfQlFnMkUzdmU2dng4WFdranEtX3NNa1JERjhmdXZkRm4ySDVYakNJTGpDRGtoYmJXeEVZeW85WS12c1lUMHRFMVd4cU1rWlhoOU10dmNEdnRONWxIcUliVUpxRi1wc0l6dE9XejRTSjJQWnpPNWxmdTZmM0Z5ZDdFTkRqYVc5V2RqV25jaDhjRjNYMWE2SFQxT3EySHlaMW1TQmtsVXVqRlRYbWh3ZEhGRkRmTEt5V1BqVjFMaFBaVm5wVXFtWlFqbW1fN042U1BRY3R4TEhxd1I2SVVtdERKNno1aUN5SG5VQnRTa1ZIcE9hRlZ6SV9oZ0tPN0VEcUpjdmV4WGIwQjgxN0k1MGpJTUNJNXVMZld3Q1BLTlBtVzRKckxVb2JlS2pJaTk1cXpHYWpZQ0RVZGtKdE1oV3poV0tKZDBF0gHgA0FVX3lxTE9pUndVZlpOZ2ZFSlNVWS1PMXFWYjRWeUxoQmpMa3FXNFVIV2NBTlFnczk3Wi1laV84SFJRMGtXQ2t5bU9DNXlzTk5wS0hBZTc0X1l2MUdTVjJobDZkcWJEUHg4blBuWV8zT3k2RWlXdGVKaTZjTjRHTlBSZVhscWFHQlVvdnBSVzZfd2JYcjN3QUtCMlduelRfQ3RvSkRaVzktOF91WlZOYXR5OVF4M1ptazZzY3Fpa1I5RWlNdHNCbXZhWEdienVNczBhNlNsU0N6QndZeGNQcmdmMHoydVhYTmZXdDU1NFBCei1CbEJzR21hR2hSY29Zc0tEYmFXNXloVS1QSmJuSGxCeHpRRnR3ejZ3VFpvVURXQXV1UnhfdlFZdHhaNTlhU1ZQSTcwa0RyWlZ5YV9lbUlnajZHWUFITHAzYnFvckQ0dHRQY1VoZUc0blRZSE1ObG9UaUhoMkdBWEJpSXEzamE2TG45Y0hqeGpPR1huVWlzdDJXODdOX2ZtbXNKdDVLdHo4TkRROE9HOXhaUlZmWjlwNEgycTBIWTZqbnpqV3d6bGpaU0VGN1VLUkE2bm5wTzVCRC1kWEFUeEdTOGZ5V2dFTGI0RHZGajgwUk5SMUNNYVFHcjB5ag?oc=5"
     },
     {
-      "title": "شبكة تواصل الإخبارية - Netanyahu announces intention to return to power in Israel - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1cnBTV05GVERfd2tMOU5BR0xDWUtULWlTT2J3bHFsZG0tZ3pERnR1bGlPd2F1N0dUclc1YmdLWE81OUJaY1NaN2V0Tjg4OWFNTlR3?oc=5"
+      "title": "IMLebanon - نتنياهو: فقدنا فرصة ذهبية لضرب قدرات إيران - IMLebanon",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1acnI5SlFLRUR6ZXpjQlBMRzJCUjcybjBXdGJKN1piQzhKR2xpMHVMbWhLdTdmeWUxYXVrQXlyV2FPLVV5S0h1bVZDREo5LWxDUGd3S0ZrbXBJYi1URUw5dmY1cjTSAWpBVV95cUxOOVZLejMtMXhNdEE4YlVFNTdZczJnOGdNSXp3TVBSNTdfUlBOVG1oLVdROXVneGNxdU9DSEtGbG5QTThob21WTWlJU1RqUGl3MWJFTTQ3cy1fMUhrZDNRUVZWbS1kLXZZVGZR?oc=5"
     }
   ],
   "published": false,
@@ -58,30 +58,30 @@
   "topic": "benjamin netanyahu",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Sat, 12 Dec 2026 21:30:00 -0800",
+  "trend_date": "Tue, 22 Dec 2026 01:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxcdyvHFjl58hSn_4sLoYZBal6BWOYhFNEaCflwN2SAJA1V_wb_1Ykkdz5b1Y",
-    "source": "Arab News",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7cVZ52QwE1YYIl2Quvaldait7l_mrwxOlJUD7m_ld0Z53nqRZyF1aeA97E0",
+    "source": "ASHARQ AL-AWSAT English",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Eisenkot and his partners will have to hit the ground running",
+        "title": "Netanyahu Move to Strike Iran in Last Days in Office Failed, Army Radio Reports",
+        "source": "ASHARQ AL-AWSAT English",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7cVZ52QwE1YYIl2Quvaldait7l_mrwxOlJUD7m_ld0Z53nqRZyF1aeA97E0"
+      },
+      {
+        "title": "Netanyahu says attack on Iran scrapped, successor’s party calls him liar",
         "source": "Arab News",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxcdyvHFjl58hSn_4sLoYZBal6BWOYhFNEaCflwN2SAJA1V_wb_1Ykkdz5b1Y"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC44oq2Y9ZH9tYEL7ICEuuHiphpd5a6qm2-ZVm9lj0yldN25TUEBwtHbtaLe8"
       },
       {
-        "title": "Trump on Netanyahu's departure: \"It was time\"",
-        "source": "Axios",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0TNNwPYR_oaqnHlG9CRS0kuqHlW-ioMTcMctO-G5fy2CS1-RnKewHN12u7iM"
-      },
-      {
-        "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power",
-        "source": "Reuters",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAUa0L4hwzVzHGXzgMa-LS-tNqP_cdywhj0U_pb3lY0uKXSIvBKwZB2HxHeq8"
+        "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCZQUkWOjgAusAW4u3x_mqm_-t-T6fYVCuOcS6rXaNw1_ZHqLaXKEHbnDqZw0"
       }
     ]
   },
-  "date": "2026-12-13",
+  "date": "2026-12-22",
   "slug": "749aacdc1f492eec",
-  "created_at": "2026-12-13T14:00:48.227388+05:30"
+  "created_at": "2026-12-22T17:54:04.521818+05:30"
 }

@@ -1,0 +1,89 @@
+{
+  "title": "অডিওবুক বাজারে প্রবেশ করছে ইউটিউব",
+  "description": "বিনামূল্যে অডিওবুক এবং বই সংক্রান্ত বিষয়বস্তুর জন্য একটি ডেডিকেটেড হাব চালু করেছে ইউটিউব, যা স্পটিফাই ও অ্যামাজনের সাথে প্রতিযোগিতায় নামছে।",
+  "category": "প্রযুক্তি",
+  "image_query": "YouTube logo smartphone audiobook app",
+  "keywords": [
+    "ইউটিউব অডিওবুক",
+    "YouTube audiobook hub",
+    "ইউটিউব নতুন ফিচার",
+    "অডিওবুক মার্কেট"
+  ],
+  "paragraphs": [
+    "ইউটিউব আনুষ্ঠানিকভাবে অডিওবুক বাজারে প্রবেশ করেছে। প্ল্যাটফর্মটি বিনামূল্যে অডিওবুক এবং বই সংক্রান্ত বিষয়বস্তুর জন্য একটি ডেডিকেটেড হাব তৈরি করেছে বলে ব্লুমবার্গ এবং এনগেজেট-এর প্রতিবেদনে জানানো হয়েছে।",
+    "এই উদ্যোগের মাধ্যমে ইউটিউব অডিওবুক সেবার বাজারে স্পটিফাই এবং অ্যামাজনের মতো বড় কোম্পানিগুলোর সাথে সরাসরি প্রতিযোগিতায় নামছে। ইউটিউব তাদের প্ল্যাটফর্মে বইয়ের জন্য একটি নতুন অধ্যায় শুরু করার লক্ষ্যেই এই পদক্ষেপ নিয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "blog.youtube - Starting a new chapter for books on YouTube",
+      "url": "https://blog.youtube/news-and-events/new-chapter-books-youtube/"
+    },
+    {
+      "title": "Engadget - YouTube Made A Dedicated Hub For Free Audiobooks And Book Content",
+      "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/"
+    },
+    {
+      "title": "Bloomberg.com - YouTube Enters Audiobook Market to Take on Spotify, Amazon",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "youtube. com",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNjiCz9Iqf7YGxbA5usn9ZOVb3oWEkCHha7XDR9Kc3ryjoQ694_zQ_T5n5uNU",
+    "source": "blog.youtube",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Starting a new chapter for books on YouTube",
+        "source": "blog.youtube",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNjiCz9Iqf7YGxbA5usn9ZOVb3oWEkCHha7XDR9Kc3ryjoQ694_zQ_T5n5uNU"
+      },
+      {
+        "title": "YouTube Made A Dedicated Hub For Free Audiobooks And Book Content",
+        "source": "Engadget",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Ia3cXUop1mytTmOZ-1KxYHrS-mhZ4OF7aIDCs7vugLdDQQcUgvBlWPqTQOg"
+      },
+      {
+        "title": "YouTube Enters Audiobook Market to Take on Spotify, Amazon",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeFr9Vy8Kd2AWDc6snXTTy4IMv8yPO6SPNLcXHydenQUevCGEnUhLLXT1ibXE"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "34e490b98a585d70",
+  "created_at": "2026-12-22T17:42:40.645210+05:30",
+  "image": {
+    "path": "images/34e490b98a585d70.jpg",
+    "image_version": 18,
+    "alt": "অডিওবুক বাজারে প্রবেশ করছে ইউটিউব",
+    "source": "blog.youtube",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 255,
+    "original_height": 198,
+    "output_width": 255,
+    "output_height": 198
+  }
+}

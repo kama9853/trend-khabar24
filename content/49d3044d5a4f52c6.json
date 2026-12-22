@@ -1,0 +1,99 @@
+{
+  "title": "Google Launches Gemini Helium AI Model Across Workspace",
+  "description": "Google has introduced Gemini Helium, a new lightweight AI model designed to replace the previous Gemini 4 Hydrogen version with enhanced coding and agentic capabilities.",
+  "category": "Technology",
+  "image_query": "Google Gemini AI logo, artificial intelligence technology, Google Workspace interface",
+  "keywords": [
+    "Google Gemini Helium",
+    "Gemini AI update",
+    "Google Workspace AI",
+    "Gemini Helium features"
+  ],
+  "paragraphs": [
+    "Google has officially introduced Gemini Helium, a new lightweight artificial intelligence model that replaces the Gemini 4 Hydrogen version released last month. The update is currently being rolled out across Google Workspace.",
+    "According to reports, Gemini Helium offers improved reasoning and faster coding performance. Additionally, the model introduces new agentic capabilities, which Google is also integrating into robotics domains alongside its Antigravity technology."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "sources": [
+    {
+      "title": "blog.google - Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "title": "Ars Technica - Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+    },
+    {
+      "title": "Google for Developers Blog - Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/"
+    },
+    {
+      "title": "UC Today - Google Begins Rolling Out Gemini Helium Across Workspace - UC Today",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aeDhvTENOTjktUk5GbGpJX0NnREZQeW1UMzFqTUdWOWJWZ2JRQzQ3ejFob21FRUJ3eVI2TXZONFVicnZvYkR3ejZfbXY3NUkzdXFsQTEyeEhqZXJ6VUNfNVpZLWRSR1p5VkNlWjZhamtoaUNlYWc?oc=5"
+    },
+    {
+      "title": "MobiGyaan - Google's new Gemini Helium update brings faster coding, improved reasoning, and agentic capabilities - MobiGyaan",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0dDS0N0c0ZCV29raWpNVDEyVFptTk51bENudzRMX0ROZlhTaDBsM3JwejhULXJQX3gtWFVOekUtc0NIWTE2TjhiZF9RYWVLMU9TZU5BN1A5aHhmSjVkQnhNRVUtMnptVEt4cXUtX2Z3c1p1T1BrZzhlUVpCY0FSODVBMnhwZWRCUFh4ODlDeXpELWFoQnRZY0t4WkF3VE9hV21hQjBDM25IMlkxZmY1WDhPc3ZqZEJiaDg4QlktRy0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google gemini",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwzh5-GMSSg_OWa2czkEX7bOHUA-gqjdpy1k4EDq0Yy6ORHtT_-5FNXsmepVc",
+    "source": "blog.google",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Introducing Gemini Helium",
+        "source": "blog.google",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwzh5-GMSSg_OWa2czkEX7bOHUA-gqjdpy1k4EDq0Yy6ORHtT_-5FNXsmepVc"
+      },
+      {
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "source": "Ars Technica",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY48STlGgMbOYUv0thmt93EDAL7rhTj5NtUjYVnMRBsIHg5Pyke8pX5bnOy78"
+      },
+      {
+        "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+        "source": "Google for Developers Blog",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxF6s-LypRf9WuKOI-Pgh-c_ATZJ02arIoissjVRflkG5FlyjAEwc6f0VZWjY"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "49d3044d5a4f52c6",
+  "created_at": "2026-12-22T17:53:04.344286+05:30",
+  "image": {
+    "path": "images/49d3044d5a4f52c6.jpg",
+    "image_version": 18,
+    "alt": "Google Launches Gemini Helium AI Model Across Workspace",
+    "source": "blog.google",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

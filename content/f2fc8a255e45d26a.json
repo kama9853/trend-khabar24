@@ -1,0 +1,76 @@
+{
+  "title": "Cyberattaque Fulli : les données bancaires des abonnés potentiellement exposées",
+  "description": "Le service de télépéage Fulli a été victime d'une cyberattaque visant sa base de données, exposant potentiellement les IBAN de ses usagers.",
+  "category": "Cybersécurité",
+  "image_query": "Fulli toll road sign, cybersecurity data breach, digital security",
+  "keywords": [
+    "Fulli cyberattaque",
+    "Fulli piratage IBAN",
+    "télépéage Fulli données clients",
+    "fuite de données Fulli"
+  ],
+  "paragraphs": [
+    "Le service de télépéage Fulli a été la cible d'une cyberattaque ayant compromis une base de données contenant des informations sensibles. Selon plusieurs sources, cet incident informatique expose potentiellement les IBAN des abonnés au service.",
+    "Les signalements indiquent que les données bancaires des usagers pourraient avoir été visées par cette intrusion. Les clients sont invités à la vigilance face aux risques liés à cette fuite d'informations personnelles."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "France 3 Régions - Autoroute A69 : le télépéage Fulli victime d'une cyberattaque, des IBAN d'abonnés potentiellement exposés",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/autoroute-a69-le-telepeage-fulli-victime-d-une-cyberattaque-des-iban-d-abonnes-potentiellement-exposes-3469970.html"
+    },
+    {
+      "title": "French Breaches - Fulli : cyberattaque visant les données des clients du télépéage",
+      "url": "https://frenchbreaches.com/alertes/fulli-cyberattaque-piratage-telepeage-donnees-bancaires-mobilis-mxxl94b4xx40qnhhjwe"
+    },
+    {
+      "title": "Fuites Infos - Fulli : cyberattaque contre une base contenant des IBAN d'usagers",
+      "url": "https://fuitesinfos.fr/article/2026-12-21-fulli"
+    },
+    {
+      "title": "dpo partage - Cyberattaque Fulli : IBAN ciblés chez Mobilis, que faire ? - dpo partage",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeE1iMlY3Z1dXc1pybWN6eUFIR0l6aVdhS3lQbkdfTjY1aTF3UW9oTl9Wb3EwalV5QnFwQkd3Zzh6N1J2c1l4UzFpOW9DZEVpU0NQVEQwZVprT29ZX3NzQjZ5UWVQVTQwTnFjUzdsRlF0NG9qczNkV2lMd0lFbTYtcTczbGJGN0JPMEczUndWT1BUQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque fulli",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfv0AtzvTCLmihblkUlJ_0dz71IsPcNQ6fu37f2ZmYWZBZ19gfa46mYMHCVlE",
+    "source": "France 3 Régions",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Autoroute A69 : le télépéage Fulli victime d'une cyberattaque, des IBAN d'abonnés potentiellement exposés",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfv0AtzvTCLmihblkUlJ_0dz71IsPcNQ6fu37f2ZmYWZBZ19gfa46mYMHCVlE"
+      },
+      {
+        "title": "Fulli : cyberattaque visant les données des clients du télépéage",
+        "source": "French Breaches",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6t_N2saalfCzRlHcozGwS8UdJi634c37DBCU06n24VH53L8KIgaoxg0SQarA"
+      },
+      {
+        "title": "Fulli : cyberattaque contre une base contenant des IBAN d'usagers",
+        "source": "Fuites Infos",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoEwxyy_glTbPOOIVHlXeki8C2fwGi4QCYjpPQ3jNCOPh2t_D6nswy2JF16eQ"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "f2fc8a255e45d26a",
+  "created_at": "2026-12-22T17:33:04.330429+05:30"
+}

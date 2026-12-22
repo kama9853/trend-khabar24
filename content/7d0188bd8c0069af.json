@@ -1,0 +1,89 @@
+{
+  "title": "Leonardo DiCaprio : entre engagement écologique et héritage cinématographique",
+  "description": "Retour sur l'actualité de Leonardo DiCaprio, de ses investissements pour la préservation de la biodiversité aux comparaisons médiatiques concernant sa carrière.",
+  "category": "Actualités",
+  "image_query": "Leonardo DiCaprio, environmental activist, actor",
+  "keywords": [
+    "Leonardo DiCaprio",
+    "engagement écologique Leonardo DiCaprio",
+    "carrière Leonardo DiCaprio",
+    "actualité Leonardo DiCaprio"
+  ],
+  "paragraphs": [
+    "L'acteur Leonardo DiCaprio fait régulièrement parler de lui pour son engagement en faveur de l'environnement. Selon AlloCiné, il a acquis une île pour 7,5 millions de dollars, transformant ce territoire en un refuge pour la faune sauvage.",
+    "Parallèlement, la figure de l'acteur continue d'influencer la culture populaire. Des médias comme Yahoo et HELLO! rapportent que le jeune acteur Iain Armitage, connu pour son rôle dans « Young Sheldon », est désormais comparé à Leonardo DiCaprio suite à la publication de nouvelles photographies."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AlloCiné - Leonardo DiCaprio a acheté une île pour 7,5 millions de dollars américains et, en seulement un an, ce territoire de 21 200 hectares est devenu un refuge pour des millions d'animaux",
+      "url": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000238351.html"
+    },
+    {
+      "title": "Yahoo - Young Sheldon star gets dubbed next Leonardo DiCaprio over grown-up new photos",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/young-sheldon-star-gets-dubbed-152019187.html"
+    },
+    {
+      "title": "HELLO! - Young Sheldon star gets dubbed next Leonardo DiCaprio over grown-up new photos",
+      "url": "https://www.hellomagazine.com/us/942247/young-sheldon-star-iain-armitage-grown-up-dashing-photos/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "leonardo dicaprio",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNlinNca1ocdXRhc3MCJfPR3hZVC-aleEtJcHELasoYwQITdtohDO9kJFQoYg",
+    "source": "AlloCiné",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leonardo DiCaprio a acheté une île pour 7,5 millions de dollars américains et, en seulement un an, ce territoire de 21 200 hectares est devenu un refuge pour des millions d'animaux",
+        "source": "AlloCiné",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNlinNca1ocdXRhc3MCJfPR3hZVC-aleEtJcHELasoYwQITdtohDO9kJFQoYg"
+      },
+      {
+        "title": "Young Sheldon star gets dubbed next Leonardo DiCaprio over grown-up new photos",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWZ_WBdfo1TjKOmjH-pf-TEJrlM-prxWR7470Zm4FQiF9tqF_xobOYrGcohI"
+      },
+      {
+        "title": "Young Sheldon star gets dubbed next Leonardo DiCaprio over grown-up new photos",
+        "source": "HELLO!",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB3iGm8fCrhRyu2s9CmuDRCD20p8kNhb0BvgjrEW59C4r-EOWNheGa_NyCEWM"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "7d0188bd8c0069af",
+  "created_at": "2026-12-22T17:34:47.768638+05:30",
+  "image": {
+    "path": "images/7d0188bd8c0069af.jpg",
+    "image_version": 18,
+    "alt": "Leonardo DiCaprio : entre engagement écologique et héritage cinématographique",
+    "source": "AlloCiné",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

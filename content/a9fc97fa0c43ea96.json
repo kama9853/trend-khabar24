@@ -1,0 +1,100 @@
+{
+  "title": "Alerta de temporais e granizo atinge diversas regiões do Brasil",
+  "description": "Defesa Civil e Inmet emitem alertas para tempestades severas, ventos fortes e queda de granizo em estados do Sul e Sudeste durante a semana de Natal.",
+  "category": "Clima",
+  "image_query": "hail storm clouds severe weather Brazil",
+  "keywords": [
+    "previsão do tempo granizo",
+    "alerta de tempestade",
+    "temporais no Sul",
+    "risco de granizo",
+    "Defesa Civil alerta"
+  ],
+  "paragraphs": [
+    "Diversas regiões do Brasil estão sob alerta para a ocorrência de temporais severos, acompanhados de rajadas de vento e queda de granizo, durante a semana de Natal. Segundo informações da Defesa Civil e do Instituto Nacional de Meteorologia (Inmet), as condições climáticas instáveis afetam principalmente os estados do Sul e partes do Sudeste.",
+    "No Rio Grande do Sul e em Santa Catarina, órgãos oficiais monitoram o risco de tempestades com ventos que podem superar os 90 km/h. Paralelamente, o Inmet emitiu alertas para municípios do interior de São Paulo, como São José dos Campos, Jacareí e Taubaté, prevendo condições adversas para esta terça-feira (22). A previsão indica que o calor intenso contribui para a formação dessas tempestades em diferentes pontos do país."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4,
+    8,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "G1 - Temporais com ventos de até 90 km/h atingem o Sul nesta terça (22); veja previsão para o início do verão",
+      "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/22/temporais-com-ventos-de-ate-90-kmh-atingem-o-sul-nesta-terca-22-veja-previsao-para-o-inicio-do-verao.ghtml"
+    },
+    {
+      "title": "Defesa Civil – SC - Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas - Defesa Civil – SC",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeE5pMURPcVlMSU5WZGt4eGZESXY4OHluOUgwTXU5YkdIOVctdjBRM19tc2FScVFTTWNQdDctbjFuYTJFdjRXNHdlVWliZHQ2MlhMM2x6ekE4d2JicWo1aF8tRmVxd01FR1FFbUpJcm1QQWhNZTFBNE9pSDBhMm5rSXBKdE1iZVdaQkE4RUlqWHV5TmFleEdTWDlRSkd3Mk5vQldkMDFhbnl0VmJaSGhpcEh3?oc=5"
+    },
+    {
+      "title": "Espaço do Povo - Alerta de tempestade no RS: granizo e vento acima de 90 km/h na terça e na quarta - Espaço do Povo",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MY1dzV0I1N09fYmR5WFFTUUJ5aDU0dEh5YnpvRldBQTVIck9RTGM4Yld6b2hXektuUWU1YmpwWjVmOEhBV2w1eFFGZVRwaTJ2UGQwQW1Tb3JtQ2ZtT2V5Z3Y2Y3NqVnZYNFRTV3Vtc0R4YnA1U0VR?oc=5"
+    },
+    {
+      "title": "MEON - Inmet emite alerta amarelo de tempestade com granizo nesta terça (22) em São José, Jacareí e Taubaté - MEON",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUNsT0ppOTlmNW80VmMxT0VaQTB5aWlTNzlJY2VHYk5qMWJUTnpFRi1adkRHLThoUUNtdkVDUUZJUFNFQnNtOFctbTMySEkybWJWbmhadzdCZ01CRldYQlA4WExwOU1Hcl93aE9fRGFGeUQxQ3JNZEtFVlBUSkRyX2pUcG5SX09VUVBnNkhZcjkzb0hVX0lSSkVnc2Y5TUNZTVk4b3B3Uy1ZVVpEWVJPTm5waC1jUGpXbzd6Rm9JVUoyUQ?oc=5"
+    },
+    {
+      "title": "SCC10 - Inmet emite alerta laranja para SC e prevê chuva forte, granizo e ventos de até 100 km/h - SCC10",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTBHVFR0bGIyTFNMY21LRkpmd1R2VUVVNTNWbDU1ajA0YWtoRUtmaHVrWVpRUnRucWt2R291a0ZZdl9DRlQzOWdPMjE3TVlXZlJNVVBjZ25EUHNka1VUdExjWFpmM281d2FFWTB3ZGRpN0ZoelpSMGR6R2Y4UmlpRXA5QjBVU0NqX2pzREt2RlZVdHRBN2M3SHlITE1JaTdCQ2kydENIQTF2SVF4VVh2MUduYy1aUkZ5WC1IUm9fX1pwb2c?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "granizo",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Tue, 22 Dec 2026 03:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH6VBfwJMFnhICZmZzqathxW6J0vH_kXFAVNj2XqI8vSryUEnsaHuzWVNFu-g",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Temporais com ventos de até 90 km/h atingem o Sul nesta terça (22); veja previsão para o início do verão",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH6VBfwJMFnhICZmZzqathxW6J0vH_kXFAVNj2XqI8vSryUEnsaHuzWVNFu-g"
+      },
+      {
+        "title": "RS deve ter semana de Natal com temporais, granizo e risco de tornado",
+        "source": "UOL Notícias",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwdivGYD8zrcM_ZfnSIo3xm5euZL-hTNfUSSfnTOZRaWycb2rlVaT1e6zle8U"
+      },
+      {
+        "title": "Tempestades voltam a atingir o Rio Grande do Sul a partir desta segunda-feira (21)",
+        "source": "Portal do Estado do Rio Grande do Sul",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZXBgGrqpknIQK_4QXp7-OzfMHwVgPGT4edxSe2DESH16uG1baUIOjV7MPMDM"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "a9fc97fa0c43ea96",
+  "created_at": "2026-12-22T17:35:05.931387+05:30",
+  "image": {
+    "path": "images/a9fc97fa0c43ea96.jpg",
+    "image_version": 18,
+    "alt": "Alerta de temporais e granizo atinge diversas regiões do Brasil",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 199,
+    "original_height": 253,
+    "output_width": 199,
+    "output_height": 253
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Gesuchter Notarzt nach Explosion in Weimar tot aufgefunden",
+  "description": "Drei Monate nach der Explosion seiner Villa in Weimar wurde der gesuchte Notarzt tot in einem Waldgebiet entdeckt.",
+  "category": "Nachrichten",
+  "image_query": "Weimar police investigation forest, emergency services scene",
+  "keywords": [
+    "Notarzt Weimar",
+    "Explosion Weimar",
+    "Toter Arzt Weimar",
+    "Polizei Weimar"
+  ],
+  "paragraphs": [
+    "Drei Monate nach der folgenschweren Explosion einer Villa in Weimar ist der gesuchte Notarzt tot aufgefunden worden. Wie unter anderem BILD, T-Online und die Thüringer Allgemeine berichten, wurde der 61-jährige Mediziner leblos in einem Waldgebiet entdeckt.",
+    "Der Mann war seit der Explosion seines Wohnhauses zur Fahndung ausgeschrieben. Spaziergänger fanden den Leichnam, wie MDR und TAG24 unter Berufung auf die Behörden melden. Die genauen Umstände des Todes sowie der vorangegangenen Explosion sind Gegenstand der laufenden Ermittlungen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "BILD - Arzt (61) drei Monate nach Explosion seiner Villa tot gefunden",
+      "url": "https://www.bild.de/regional/thueringen/arzt-61-drei-monate-nach-explosion-seiner-villa-tot-gefunden-6b2a3e65b3d7a2398e63f72f"
+    },
+    {
+      "title": "T-Online - Explosion in Weimar: Gesuchter Notarzt wird tot aufgefunden",
+      "url": "https://www.t-online.de/nachrichten/panorama/menschen-schicksale/id_101588882/explosion-in-weimar-gesuchter-notarzt-wird-tot-aufgefunden.html"
+    },
+    {
+      "title": "Thüringer Allgemeine - Drei Monate nach Gasexplosion in Weimar: Gesuchter Notarzt tot gefunden",
+      "url": "https://www.thueringer-allgemeine.de/lokales/weimar-und-weimarer-land/article414004208/drei-monate-nach-gasexplosion-in-weimar-gesuchter-notarzt-tot-gefunden.html"
+    },
+    {
+      "title": "MDR.de - Haus explodiert: Spaziergänger finden Notarzt tot im Wald - MDR.de",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0Q0RjFwSGlkRW43S3BHTWJoelo5Q25VQWNJZERDcjlqWk1BT3U2cXFkRUhvSHBHTnZzSzdxVnhCb2MzS1EtYXpfNEduVVVkWV9Ib2tHcUNTY1Jma0E4TzNNTTBuQ1MzYVBJWFplUlZoWjQ4Ylg2T1ljLXJ5bzlSQjA4UGNJd1IzblZJelBPNXNib3ItSjB3bUE2UHVKU2gtMmtvcVBCSXpBRFp2aDdvemh0OA?oc=5"
+    },
+    {
+      "title": "TAG24 - Gesuchter Notarzt ist tot: Zuvor sprengte er sein eigenes Haus in die Luft - TAG24",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQendOSEhENFV5dExuU19weDViVFJRZVNnRzRWTXN5Xy02UnE4TDc3WW5VUDBMQU5qbTVqT2FNdGRBMDdKV3ZqajJwcGlyc3AxN0Z4Q1hSTi0zd21VYmlnT09mbVhkN0NNNF9GRnBmLTB4ZTZRQV9mcGNOWDhSY0UtWFA4V1FKMHhTTHJUR3FRM1dhQ2NaemZOMVJNZnBodDZCZkNxeUZObTk2NU5leXEwbG1jX3BNbDFB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "notarzt weimar",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASqpZn1lGD3yUUZE4ZNqUoHmDZEbi5tmSAsGq-yGB8HpMev3B_TTN4AsXrgI",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Arzt (61) drei Monate nach Explosion seiner Villa tot gefunden",
+        "source": "BILD",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQASqpZn1lGD3yUUZE4ZNqUoHmDZEbi5tmSAsGq-yGB8HpMev3B_TTN4AsXrgI"
+      },
+      {
+        "title": "Explosion in Weimar: Gesuchter Notarzt wird tot aufgefunden",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrbIRacU1BDOo5Et1TTWN8m8oizsyan9KdZpkQTZYlFqZA84WnygTZCBDiZYc"
+      },
+      {
+        "title": "Drei Monate nach Gasexplosion in Weimar: Gesuchter Notarzt tot gefunden",
+        "source": "Thüringer Allgemeine",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTbFcB5gynBeiDoviszOXXQuSj7v_m1bWfowfNsLH4c9CZ9wEW-0gGsfqcg6g"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "8ace0923c6c9ad9e",
+  "created_at": "2026-12-22T17:37:36.897880+05:30"
+}

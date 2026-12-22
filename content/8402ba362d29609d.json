@@ -1,0 +1,71 @@
+{
+  "title": "TSV 1860 München: Präsident Mang reagiert auf Kritik im Umfeld von Hasan Ismaik",
+  "description": "Nach öffentlichen Äußerungen im Umfeld von Investor Hasan Ismaik bezieht TSV 1860-Präsident Robert Reisinger-Nachfolger Mang Stellung zu den aktuellen Spannungen beim Verein.",
+  "category": "Sport",
+  "image_query": "TSV 1860 Munich stadium, Robert Mang, Hasan Ismaik",
+  "keywords": [
+    "Hasan Ismaik",
+    "TSV 1860 München",
+    "Präsident Mang",
+    "1860 München News"
+  ],
+  "paragraphs": [
+    "Beim TSV 1860 München sorgt die aktuelle Kommunikation zwischen der Vereinsführung und dem Umfeld des Investors Hasan Ismaik für Unruhe. Präsident Mang reagierte in der Abendzeitung auf ein Interview von Peter Gauweiler, das im Kontext der Investorenbeziehungen steht, und bezeichnete die öffentliche Debatte als medial inszeniertes Säbelrasseln.",
+    "Die Auseinandersetzung wird von verschiedenen Medien kritisch begleitet. Während die Abendzeitung über Mangs Reaktion berichtet, thematisieren die OVB Heimatzeitungen die deutliche Haltung des Präsidenten als Kampfansage. Das Portal sechzger.de kritisiert zudem die Rolle von Hasan Ismaik bei den aktuellen Entwicklungen rund um den Verein."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "sechzger.de - Fünf nach zwölf – und die Uhr hat Ismaik selbst zurückgedreht",
+      "url": "https://sechzger.de/fuenf-nach-zwoelf-und-die-uhr-hat-ismaik-selbst-zurueckgedreht/"
+    },
+    {
+      "title": "Abendzeitung München - 'Medial inszeniertes Säbelrasseln': 1860-Präsident Mang reagiert in der AZ auf Gauweiler-Interview",
+      "url": "https://www.abendzeitung-muenchen.de/sport/tsv1860/medial-inszeniertes-saebelrasseln-1860-praesident-mang-reagiert-auf-gauweiler-interview-art-1180380"
+    },
+    {
+      "title": "OVB Heimatzeitungen | - Mangs Kampfansage",
+      "url": "https://www.ovb-heimatzeitungen.de/sport/2026/12/18/mangs-kampfansage-2.ovb"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hasan ismaik",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnWwbPCkv93Ke18jS9X6ctEXW5Su0kObxFYYpay5M4KNFdPHGUVfLG6mN1hWY",
+    "source": "sechzger.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fünf nach zwölf – und die Uhr hat Ismaik selbst zurückgedreht",
+        "source": "sechzger.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnWwbPCkv93Ke18jS9X6ctEXW5Su0kObxFYYpay5M4KNFdPHGUVfLG6mN1hWY"
+      },
+      {
+        "title": "'Medial inszeniertes Säbelrasseln': 1860-Präsident Mang reagiert in der AZ auf Gauweiler-Interview",
+        "source": "Abendzeitung München",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvG7pW-KOXFp_A0Lx6LPkn9MwbQeZwVutXjU0pvPybSi14udbu1KXhJJ7VhmY"
+      },
+      {
+        "title": "Mangs Kampfansage",
+        "source": "OVB Heimatzeitungen |",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvJqqxsOEFuCVennLRuvYXXuHMaoi6B5mjncGCRK-HZbjPNU4GNkQmiqAntLo"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "8402ba362d29609d",
+  "created_at": "2026-12-22T17:41:46.432525+05:30"
+}

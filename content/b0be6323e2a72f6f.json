@@ -1,52 +1,47 @@
 {
-  "title": "Internationale Berichte über Gasexplosionen und Industrieunfälle",
-  "description": "Ein Überblick über aktuelle Berichte zu Gasexplosionen und Industrieunfällen in verschiedenen Ländern, basierend auf internationalen Medienberichten.",
+  "title": "Hauseinsturz in Homberg (Ohm): Haftbefehl gegen Bewohner nach Gasexplosion",
+  "description": "Nach einer schweren Gasexplosion in Homberg (Ohm), bei der ein Wohnhaus einstürzte, wurde Haftbefehl gegen einen Bewohner wegen versuchten Mordes erlassen.",
   "category": "Nachrichten",
-  "image_query": "emergency services, gas explosion, industrial accident, rescue operation",
+  "image_query": "ruins of a destroyed house, police tape, emergency services, Homberg Ohm",
   "keywords": [
-    "Gasexplosion",
-    "Industrieunfall",
-    "Sicherheitsvorfall",
-    "Internationale Nachrichten"
+    "Gasexplosion Homberg Ohm",
+    "Hauseinsturz Hessen",
+    "Haftbefehl versuchter Mord",
+    "Explosion Wohnhaus"
   ],
   "paragraphs": [
-    "Internationale Medien berichten über verschiedene Vorfälle im Zusammenhang mit Gasexplosionen und industriellen Katastrophen. In den USA untersuchen Behörden wie das NTSB Fehler bei der Kartierung von Gasleitungen und Evakuierungsprozessen nach einer Explosion in Lexington. Zudem gibt es Berichte über rechtliche Schritte gegen Wohnungsbaugesellschaften und Versorgungsunternehmen nach tödlichen Vorfällen in New York und Missouri.",
-    "In Europa meldete das BALK Magazin eine Fabrikexplosion in Serbien, die elf Todesopfer forderte und eine dreitägige Staatstrauer auslöste. In Wien berichtete oe24 über eine manipulierte Gastherme, die beinahe zu einer Katastrophe geführt hätte. Unabhängig davon gab es Berichte über eine Explosion in einer Kohlegrube in Indien, bei der zahlreiche Personen als vermisst gemeldet wurden."
+    "Nach dem Einsturz eines Wohnhauses in Homberg (Ohm) in Mittelhessen hat die Justiz einen Haftbefehl gegen einen Bewohner erlassen. Dem Mann wird vorgeworfen, die Gasexplosion absichtlich herbeigeführt zu haben. Die Ermittlungsbehörden führen das Verfahren unter dem Verdacht des versuchten Mordes.",
+    "Bei dem Vorfall, der sich am Wochenende ereignete, wurden zwei Bewohner verletzt. Während die Rettungs- und Bergungsarbeiten nach dem Einsturz des Gebäudes eingeleitet wurden, konzentrieren sich die polizeilichen Ermittlungen nun auf die Hintergründe der Tat und die Rolle des inhaftierten Bewohners."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3,
     4,
     6,
-    7
+    8
   ],
   "sources": [
     {
-      "title": "New York Daily News - Family of Bronx man killed in gas explosion caused by crack addict sues NYCHA",
-      "url": "https://www.nydailynews.com/2026/12/13/family-of-bronx-man-killed-in-gas-explosion-caused-by-crack-addict-sues-nycha/"
+      "title": "n-tv.de - Verdacht auf versuchten Mord: Hauseinsturz in Hessen - Haftbefehl gegen Bewohner erlassen",
+      "url": "https://www.n-tv.de/panorama/Hauseinsturz-in-Hessen-Haftbefehl-gegen-Bewohner-erlassen-id31669247.html"
     },
     {
-      "title": "Kansas City Star - Utility company, fire department blamed in explosion that killed Missouri boy: report",
-      "url": "https://www.kansascity.com/news/local/article318510054.html"
+      "title": "ARD Mediathek - Bewohner in Homberg/Ohm soll Explosion absichtlich verursacht haben | Das Thema vom 21.12.2026",
+      "url": "https://www.ardmediathek.de/video/hessenschau-das-thema/bewohner-in-homberg-ohm-soll-explosion-absichtlich-verursacht-haben-oder-das-thema-vom-21-12-2026/hr/YjEwZTRlNWYtYmNjOC00MzUzLWI3OTItYWY3YTI4MDQ1YTk5"
     },
     {
-      "title": "FOX4KC.com - Inaccurate gas line mapping, evacuation errors led to Lexington home explosion: NTSB",
-      "url": "https://fox4kc.com/news/inaccurate-gas-line-mapping-evacuation-errors-led-to-lexington-home-explosion-ntsb/"
+      "title": "hessenschau.de - Nach Gasexplosion – Verdacht des versuchten Mordes | hessenschau vom 21.12.2026 - hessenschau.de",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb05QVmJFSEk5ZklQQXNkMTVNN09Tbm1qeTZDY1l0V0hhVzA3S1haMGk3QmxoNElZU3lVMGxWN0pJTncwVjlqd0ZTcjE0WXJuT1N0d2ZNdFB0UFpyc1hQellPRGR5cVREb0JjYkUxaXBEbHBibEV5RzhQSGdkQjNHSU82REJqNHZVeE1xVWtHeFl6ZHdXRldKaEd6Ym5oT1lWWnNnQXF6QUw5WFhKX0k4aGg0MWNHQTJSdmxSdUlxY2xFT3hGd1cwTmF3NXQ2OTg?oc=5"
     },
     {
-      "title": "Spiegel - Indien: Explosion in Kohlegrube – Dutzende Vermisste - Spiegel",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2xqWkZjOFNsX0Z4TGZFdWtpa2xkSTJpa2Q1TUsycGg0QTBGWVFQekNPV1oxZWRwVEtQRjBxYTZKZzU5MjVSYnh6cFpfR19tTDM4YnF4c0pFZjNDWDhPbm9CMjRpSTh4MGc4LUVkT3FRQjJYMHd1WmJqT1YyUWY3cDRuNnpYSndPYnRaOFVUWWxTRnlvQzhRaXlQaUFCZ0taM1QzdExOb1ZGWUd5dUJzZjJWc2c0clQ5OTBZ?oc=5"
+      "title": "tagesschau.de - Hessen: Explosion in Homberg (Ohm): Bewohner unter Verdacht des versuchten Mordes - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN1p5SW5QYVY0Y3hMay1TcHFWWUltQzIzcjdsNGxLLVhHejdnY1E4c2pnUjEtTjNxanV3M29Ra0tESGYtZldJWTRTbU9oN01LcmtVNnhMdjFwcElkVWRPbGlvRHY1MW5Yb2FCQnRsOXFrb1lvV1FDMWR3dU1sQWhfUUhJN040b05mQi01Znc1NDNKYktkMnFQeg?oc=5"
     },
     {
-      "title": "oe24 - Beinahe-Katastrophe in Wien: Gas-Therme war manipuliert - oe24",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVFSSGd6N2VmeHhmeGhpVFRVTlpDb1FwN2xKbzhXTjJULWNTRnplWEFKbVBMX2w3QUZoQjFFXzBpRy12c0dZYUlQSnQ1ckl0UHBLc1IzYWZ5dXZibGRENmlTT3RSZGVHZGNPVE1NYndlWU5OeVR4endZcTVDTUtiV2VzZ3RlM041T3Q2aV9va9IBlAFBVV95cUxNd01heGZlSFZUcGFjZTlGQVF2cWpWY2JleURFbEpGeThpWENPUW11MFhtbmRXNUlVdHljYlJHam54dm9JVS1RTVpKaDJZZlVIZzZEOF9PRl9URWlOai1CTGZ6ZzBCRDdpendHd0xIdUw0Umk2akNVcVA2ZHhJOHNlYi02TnVJNlNiMDN2TEhTcnJDMTdz?oc=5"
-    },
-    {
-      "title": "BALK Magazin - Fabrikexplosion in Serbien: 11 Tote, dreitägige Staatstrauer - BALK Magazin",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEtqc3R0M0dENzgya1FELUtyLWdVSmdUaTFmS01RY1BLNkJfXzdVZkJzbEFMTDUtaTBnYlFfeVdrb3ZHSTJGRktSU09zcFFLUloyWGp5Y1VqMzBkM1J4bHJYd3RXQzZ6cjRlVTJzYlhRTHFrTndhVnJLS1RSbkxaMHFzWEM?oc=5"
+      "title": "Osthessen|News - Dramatische Wende nach Hauseinsturz: Bewohner unter Mordverdacht - Osthessen|News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWIyODdmRE9PelZfRGN6TFhWWHhSbWpFQWZIRnRfNEpRd2E4YmY0bzZpLTVwRHpsZThobGQxVC1CdzUtdWVYcEVFeURXYjFqT3JsNVIydlFleUFsN1FBaDdMOG1RelBpWF83VUMySVFBMWxMbktTYVdtbHBuN3FIampEdEhGaXBzeXJjdjhLTDJvMkxxZ2trNVdYNlB4elYwVmJtSmhDUQ?oc=5"
     }
   ],
   "published": false,
@@ -55,32 +50,32 @@
   "geo": "DE",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "gasexplosion",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sun, 13 Dec 2026 15:20:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Tue, 22 Dec 2026 03:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCR9kGWFaNB4oLQjpj6gLfB1nsQhaILYBghFAy43rehWPgCB0V_snla_bVfxs",
-    "source": "New York Daily News",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScmX2JmLPQj1T3cD3Dz6zgi8HPy1QtDGH0M4hawEttgGEcFur8aXwjkrei-o",
+    "source": "n-tv.de",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Family of Bronx man killed in gas explosion caused by crack addict sues NYCHA",
-        "source": "New York Daily News",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCR9kGWFaNB4oLQjpj6gLfB1nsQhaILYBghFAy43rehWPgCB0V_snla_bVfxs"
+        "title": "Verdacht auf versuchten Mord: Hauseinsturz in Hessen - Haftbefehl gegen Bewohner erlassen",
+        "source": "n-tv.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScmX2JmLPQj1T3cD3Dz6zgi8HPy1QtDGH0M4hawEttgGEcFur8aXwjkrei-o"
       },
       {
-        "title": "Utility company, fire department blamed in explosion that killed Missouri boy: report",
-        "source": "Kansas City Star",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi1uUOYLWOnKst9DOWB1Mc640K1AiD2RBqyYi0ns-xylpVKatqAyDwNCRvQEc"
+        "title": "Bewohner in Homberg/Ohm soll Explosion absichtlich verursacht haben | Das Thema vom 21.12.2026",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1PovPuJK_JMjhTSajRju9uZE0NQcGA4p7ogOh6VEoyYV2IBDBgwhE3j7qZ94"
       },
       {
-        "title": "Inaccurate gas line mapping, evacuation errors led to Lexington home explosion: NTSB",
-        "source": "FOX4KC.com",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKf-ixia7QX7kETlij8xWnB9KV7vLnp7SyWfTK_McnGFbM8OyXLC_3qR4sHRg"
+        "title": "Verdacht auf Mordversuch nach Einsturz von Wohnhaus",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9APN10fy-V9v4Klf-SR22YxKiKaJeqdtuKUNt-b_SZN8CGFOLWkSH5_26NGc"
       }
     ]
   },
-  "date": "2026-12-14",
+  "date": "2026-12-22",
   "slug": "b0be6323e2a72f6f",
-  "created_at": "2026-12-14T05:26:48.443582+05:30"
+  "created_at": "2026-12-22T17:32:55.699815+05:30"
 }

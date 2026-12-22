@@ -1,0 +1,94 @@
+{
+  "title": "Xbox Network Outage Affects Players Across Console, PC and Mobile",
+  "description": "Users are reporting widespread issues with Xbox services, leaving many unable to sign in or access online games during a major network outage.",
+  "category": "Technology",
+  "image_query": "Xbox console controller, gaming setup, server room, network error",
+  "keywords": [
+    "is xbox down",
+    "Xbox network outage",
+    "Xbox Live status",
+    "Xbox server issues"
+  ],
+  "paragraphs": [
+    "Players across console, PC, and mobile platforms are experiencing significant disruptions as a major Xbox network outage prevents users from signing in or accessing online gaming services. Reports indicate that the service interruption is impacting a wide range of titles, including GTA 6, Roblox, and Rainbow Six.",
+    "The outage has also affected users attempting to access cloud gaming services. Multiple sources, including Pure Xbox, TrueAchievements, and Beebom, have confirmed the widespread nature of the connectivity issues as of December 22, 2026."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Pure Xbox - Xbox Live Servers Are Going Down Across Console, PC & Mobile",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-live-servers-are-going-down-across-console-pc-and-mobile"
+    },
+    {
+      "title": "TrueAchievements - Major Xbox Network outage leaves players unable to sign in or play games online",
+      "url": "https://www.trueachievements.com/news/xbox-network-outage-down-december-2026"
+    },
+    {
+      "title": "Beebom - Xbox Servers Down: GTA 6 Players and Cloud Gaming Users Hit by Reported Outage",
+      "url": "https://beebom.com/xbox-server-outage-december-22-gta-6-cloud-users-impacted/"
+    },
+    {
+      "title": "Neowin - Xbox servers down. Rainbox Six, Roblox, GTA6, and more not accessible due to outage. - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWtRSExHQVFzRFBCRXN1Q3AxNm1xRHZzOG1pRmNSSFVaeEtpbDB2TWpoRnExc1U2dUxaR21BTzFSRlBqQWNtSFdQajdtdzFUUjVGX2NNeDhMQ08wQnVHUVhLX0pLRFhPQlFULU9vQ2hDLXlzSTVxSHkzUnZMTlRpUmUzZTRaQ0Fxb3hFVU4xYWJrQkV1Z2piNWVEWW9KTUVibnNpY3lVS2NfTEk3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "is xbox down",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Tue, 22 Dec 2026 02:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDK1cCofIGOMO_CIYYTIUW0laatyUIELPNtqeiknp5kAMqjGBTak5FD_H_MvM",
+    "source": "Pure Xbox",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Xbox Live Servers Are Going Down Across Console, PC & Mobile",
+        "source": "Pure Xbox",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDK1cCofIGOMO_CIYYTIUW0laatyUIELPNtqeiknp5kAMqjGBTak5FD_H_MvM"
+      },
+      {
+        "title": "Major Xbox Network outage leaves players unable to sign in or play games online",
+        "source": "TrueAchievements",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgD2C6MGWf8jMhe_xMITW0xvL__v60M-fNVeo3-uYXS6btrYUWifsUsM9GjaY"
+      },
+      {
+        "title": "Xbox Servers Down: GTA 6 Players and Cloud Gaming Users Hit by Reported Outage",
+        "source": "Beebom",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7_ZwLp2klAIkrOLTuOWiDKChd25c82OM5nfGm1dUXElY93raPuiKj_LDirig"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "411b9c6f01d60fdb",
+  "created_at": "2026-12-22T17:32:27.394679+05:30",
+  "image": {
+    "path": "images/411b9c6f01d60fdb.jpg",
+    "image_version": 18,
+    "alt": "Xbox Network Outage Affects Players Across Console, PC and Mobile",
+    "source": "Pure Xbox",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Falha técnica interrompe circulação na Linha 1 do metrô de Salvador",
+  "description": "Uma falha em um trem causou a interrupção da Linha 1 do metrô de Salvador nesta terça-feira, gerando aglomerações e transtornos aos passageiros.",
+  "category": "Notícias",
+  "image_query": "Salvador subway station, metro train, public transport, Bahia",
+  "keywords": [
+    "metrô de Salvador",
+    "Linha 1 metrô Salvador",
+    "falha metrô Salvador",
+    "transtornos metrô Salvador"
+  ],
+  "paragraphs": [
+    "A circulação de trens na Linha 1 do metrô de Salvador foi interrompida na manhã desta terça-feira (22) devido a uma falha técnica em uma das composições. O problema, registrado no trecho próximo ao Acesso Norte, afetou o fluxo no sentido Lapa, conforme reportado por diversos veículos de imprensa locais.",
+    "Com a interrupção, passageiros enfrentaram aglomerações nas estações e, em alguns casos, precisaram desembarcar diretamente nos trilhos. Para mitigar os transtornos, linhas de ônibus foram remanejadas para atender a demanda dos usuários afetados pela paralisação do serviço."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "G1 - Metrô de Salvador tem circulação interrompida na Linha 1 e passageiros enfrentam aglomeração em estações",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/circulacao-metro-salvador.ghtml"
+    },
+    {
+      "title": "Jornal Correio - Problema em trem interrompe circulação na Linha 1 do metrô de Salvador",
+      "url": "https://www.correio24horas.com.br/salvador/problema-em-trem-interrompe-circulacao-na-linha-1-do-metro-de-salvador-1226"
+    },
+    {
+      "title": "Rádio Metrópole - Falha em trem interrompe circulação do metrô entre Acesso Norte e Retiro em Salvador",
+      "url": "https://www.metro1.com.br/noticias/cidade/193210,falha-em-trem-interrompe-circulacao-do-metro-entre-acesso-norte-e-retiro-em-salvador"
+    },
+    {
+      "title": "Alô Alô Bahia - Falha no metrô de Salvador interrompe circulação na Linha 1 e provoca transtornos nesta terça (22) - Alô Alô Bahia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnc5NzkxNjRjUW05cDNuZHdmX2phb2oxRC1VS1prZWZWV3VrbXFRenZ1bFZySnh1enQ0VjJlMzVna0lzV1RwZENuaWJNelpzWkU0Q0dTVzl1LXlhYjZ4dUZZWkZ1dk4xXzVVenphaDFPTTJJMEdXVlBHdjNyX1VvVDc2SUhnNkFMNU50bWc0STNaVXBtaFlncjEwcUx2dE41S1hlbmZFZzVQc0h1aVdMcS1iMGtZYTZQUjdDU1JNSjVvTFZQQmx3cEdObERlZ3lCQTRiSEFoUk8?oc=5"
+    },
+    {
+      "title": "brado jornal - Falha no metrô de Salvador interrompe trecho da Linha 1 e obriga passageiros a desembarcarem nos trilhos - brado jornal",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNUJTUlFMNlQtWWszRUdfbGRFQVZFMEFOb241VU5ERkRMb1VaSk4zQ2xDM2xFY25TaTlwNnVINXM1a1FWR2hYTktmTjlRb1pJZUNlUlpSdDVKSW9iWld0MEpUb0dZbFNXMEhFWUpxRWNPSFpLM3JiakZZTUxwdHRMaVpmVTZTY09sQTAzR2tmV3B3SmFsZ2hHbGhESUxYeWRKRTYwb0N3MU5XdUZrLTdUT29JWTVKTmxVYmVRMG1IWHRXRTNvcV9vQ0hFWTdKRENONU1Nc1BwcUpuX1NXc0RpSlA1aGhWSDZCXzZTUkl2bWliSGY1?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "metro salvador",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREA10CNCGIS-ai1vGBZLm-W0bhoZ05cuF3d5Yat8JSw67nZ4nOg_iN4VLconA",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Metrô de Salvador tem circulação interrompida na Linha 1 e passageiros enfrentam aglomeração em estações",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREA10CNCGIS-ai1vGBZLm-W0bhoZ05cuF3d5Yat8JSw67nZ4nOg_iN4VLconA"
+      },
+      {
+        "title": "Problema em trem interrompe circulação na Linha 1 do metrô de Salvador",
+        "source": "Jornal Correio",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREMa2MY0SbeBBDh6NCaPStWXp6zceqrjyu2OTNryZiBJgXwcBX6kkW9uMoCWk"
+      },
+      {
+        "title": "Falha em trem interrompe circulação do metrô entre Acesso Norte e Retiro em Salvador",
+        "source": "Rádio Metrópole",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDVYqd5JmHmDCAjHbI0ml2u6VkHxJbro1Y5FRzoHLWFcsHOnY40ZeNZ3b1Byg"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "1189b54e8e73c068",
+  "created_at": "2026-12-22T17:51:33.303363+05:30",
+  "image": {
+    "path": "images/1189b54e8e73c068.jpg",
+    "image_version": 18,
+    "alt": "Falha técnica interrompe circulação na Linha 1 do metrô de Salvador",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 267,
+    "original_height": 189,
+    "output_width": 267,
+    "output_height": 189
+  }
+}

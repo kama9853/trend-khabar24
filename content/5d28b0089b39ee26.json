@@ -1,0 +1,77 @@
+{
+  "title": "M20 motorway closed in both directions following serious crash in Kent",
+  "description": "The M20 motorway has been closed in both directions near Brands Hatch following a serious collision involving lorries and a car, causing significant traffic disruption.",
+  "category": "News",
+  "image_query": "M20 motorway traffic, lorry crash scene, emergency services UK road",
+  "keywords": [
+    "M20 closure",
+    "M20 crash",
+    "Kent traffic news",
+    "M20 motorway update",
+    "Brands Hatch traffic"
+  ],
+  "paragraphs": [
+    "The M20 motorway has been closed in both directions in Kent following a serious collision. Reports from multiple outlets, including the BBC and Kent Online, confirm that the incident involves lorries and has resulted in significant disruption to traffic in the area near Brands Hatch.",
+    "Emergency services are responding to the scene of the multi-vehicle crash. While initial reports indicate the closure is expected to remain in place for several hours, motorists are being advised to expect delays as authorities manage the incident."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    8
+  ],
+  "sources": [
+    {
+      "title": "BBC - M20 closed in both directions near Brands Hatch after lorry crash",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrr5zddyxwo"
+    },
+    {
+      "title": "Kent Online - Disruption as multi-vehicle crash shuts M20 in both directions",
+      "url": "https://www.kentonline.co.uk/dartford/news/disruption-as-multi-vehicle-crash-shuts-m20-in-both-directio-348727/"
+    },
+    {
+      "title": "News Shopper - M20 to remain closed for HOURS after serious crash involving two lorries in Kent - News Shopper",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG5TcVdLeHJuaTA5QUN1YVZtbGpvRVd4UmFmRkF0UVZjXzFqaFNMNFRsZlp5S1I0dmtjdWg0UmhHeTJZalRZMUVHOGhnbEl4R2hMaEYyemJMZnM2WWZHbE53WXFjZzZJLXBBQWNvR3kyR2dEaHMwTWh2b0oxVmdpaHpsXzBtNWNqczBhczBscUoyWktrS0VZTkp0cmY?oc=5"
+    },
+    {
+      "title": "cwibc.co.id - Two-Lorry Crash Closes M20 in Both Directions in Kent - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlZnBsT3Q0M29HbkN5VUVWbWJDaVIyRHpmNV9FRldBdlYzN2JFR3lSaUhRWFNubG1ZemRKbk9IZlJ6ZzVLOUU1amtpaWtsUmwtOTM1M2V5Z3NiMDJQRVJwMw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "m20",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYq9j5m591930PY1Qxg0MO04yhBEdIt_gUa1s06GXgu9AA3EzAvn1QeG3gaT8",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "M20 closed in both directions near Brands Hatch after lorry crash",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYq9j5m591930PY1Qxg0MO04yhBEdIt_gUa1s06GXgu9AA3EzAvn1QeG3gaT8"
+      },
+      {
+        "title": "Major motorway closed in BOTH directions after ‘multiple-vehicle’ crash",
+        "source": "The Sun",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQpBdnewIQjj6eqSVpE_Mr2pT02oiWXUH_tNFglV8NjEVWCro-yI4c0-bfjqA"
+      },
+      {
+        "title": "Disruption as multi-vehicle crash shuts M20 in both directions",
+        "source": "Kent Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSe5MLhFED8IjOYS4Qox2ud85oKdwc7y2jwW6F2BplceiVAUfaGch6v8yOcCs"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "5d28b0089b39ee26",
+  "created_at": "2026-12-22T17:52:18.992465+05:30"
+}
