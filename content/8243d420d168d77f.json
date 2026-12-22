@@ -1,0 +1,90 @@
+{
+  "title": "فوز هورنتس على سفنتي سيكسرز في دوري كرة السلة الأمريكي",
+  "description": "تغطية لمباراة كرة السلة بين فريقي شارلوت هورنتس وفيلادلفيا سفنتي سيكسرز، مع استعراض نتائج المواجهة وتألق اللاعبين.",
+  "category": "رياضة",
+  "image_query": "Charlotte Hornets vs Philadelphia 76ers basketball game",
+  "keywords": [
+    "مباراة هورنتس وسفنتي سيكسرز",
+    "نتائج دوري كرة السلة الأمريكي",
+    "فيلادلفيا سفنتي سيكسرز",
+    "شارلوت هورنتس",
+    "أخبار كرة السلة NBA"
+  ],
+  "paragraphs": [
+    "تمكن فريق شارلوت هورنتس من تحقيق الفوز على فريق فيلادلفيا سفنتي سيكسرز في مواجهة مثيرة ضمن منافسات دوري كرة السلة الأمريكي للمحترفين، حيث ساهم أداء اللاعب غرايسون ألين في تعزيز سلسلة انتصارات فريق هورنتس.",
+    "جاءت هذه النتيجة بعد أن كان فريق سفنتي سيكسرز يسعى للحفاظ على زخم انتصاراته عقب إنهاء سلسلة من أربع هزائم متتالية، إلا أن تقارير إعلامية أشارت إلى تفوق هورنتس في هذه المواجهة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "cwibc.co.id - Sixers Face Hornets After Ending Four Game Losing Streak",
+      "url": "https://cwibc.co.id/en/sixers-face-hornets-winning-momentum"
+    },
+    {
+      "title": "Bleacher Report - LeBron, 76ers Stunned by Hornets, Box Score Stats & Highlights for Brown, Maxey, Naz, Top Players",
+      "url": "https://bleacherreport.com/articles/25548117-lebron-76ers-stunned-hornets-box-score-stats-highlights-brown-maxey-naz-top-players"
+    },
+    {
+      "title": "Reuters - Hornets extend hot stretch, sink Sixers behind Grayson Allen",
+      "url": "https://www.reuters.com/sports/basketball/hornets-extend-hot-stretch-sink-sixers-behind-grayson-allen--flm-2026-12-22/"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hornets vs 76ers",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 21 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKBJqadRL0wnlKus6JQ2l9V-oKqf3eps_mqngtUoZ_ptey8sZ3Jnpn1dkg-A4",
+    "source": "cwibc.co.id",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sixers Face Hornets After Ending Four Game Losing Streak",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKBJqadRL0wnlKus6JQ2l9V-oKqf3eps_mqngtUoZ_ptey8sZ3Jnpn1dkg-A4"
+      },
+      {
+        "title": "LeBron, 76ers Stunned by Hornets, Box Score Stats & Highlights for Brown, Maxey, Naz, Top Players",
+        "source": "Bleacher Report",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQN8noW-SzEj3WZD5vmmIPDNeNVt4NkWoGioM7FCUXdFHwTdWY8dFlnEQwDCNA"
+      },
+      {
+        "title": "Hornets extend hot stretch, sink Sixers behind Grayson Allen",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxSxNs8y3FUJyhelidkZwa7f7GQodbRDsdEdpWzXFUolXTZtUAH6Zie6J6jJI"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "8243d420d168d77f",
+  "created_at": "2026-12-22T10:51:36.822566+05:30",
+  "image": {
+    "path": "images/8243d420d168d77f.jpg",
+    "image_version": 18,
+    "alt": "فوز هورنتس على سفنتي سيكسرز في دوري كرة السلة الأمريكي",
+    "source": "cwibc.co.id",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 312,
+    "original_height": 162,
+    "output_width": 312,
+    "output_height": 162
+  }
+}

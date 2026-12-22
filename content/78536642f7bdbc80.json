@@ -1,0 +1,66 @@
+{
+  "title": "Großeinsatz in Duisburg: 3000 Liter Säure am Logport ausgetreten",
+  "description": "Nach einem Zwischenfall am Logport in Duisburg sind rund 3000 Liter Säure ausgetreten. Drei Personen wurden bei dem Vorfall verletzt.",
+  "category": "Nachrichten",
+  "image_query": "Duisburg industrial area, chemical spill, emergency services, fire department",
+  "keywords": [
+    "Duisburg Logport",
+    "Säureunfall Duisburg",
+    "Duisburg aktuell",
+    "Einsatz Duisburg"
+  ],
+  "paragraphs": [
+    "Am Logport in Duisburg ist es zu einem gefährlichen Zwischenfall gekommen, bei dem rund 3000 Liter Säure aus einem beschädigten Behälter ausgetreten sind. Wie unter anderem die Süddeutsche Zeitung und die Bild berichten, wurden bei dem Vorfall drei Menschen verletzt.",
+    "Die Einsatzkräfte waren vor Ort, um die Lage zu sichern. Weitere Details zum genauen Hergang des Unfalls oder zum Zustand der Verletzten wurden bisher nicht bekannt gegeben."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    12
+  ],
+  "sources": [
+    {
+      "title": "SZ.de - Säure ausgetreten - Behälter mit Säure beschädigt - drei Menschen verletzt - Panorama - SZ.de",
+      "url": "https://www.sueddeutsche.de/panorama/saeure-ausgetreten-behaelter-mit-saeure-beschaedigt-drei-menschen-verletzt-dpa.urn-newsml-dpa-com-20090101-261221-930-180989"
+    },
+    {
+      "title": "BILD - Logport Duisburg: 3000 Liter Säure ausgelaufen – drei Menschen verletzt - BILD",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlZwVjlyVm9tbFFqUnlkV0l2am1XUzltZ19WOWRfbHFWMk5CYnpoNG5ibVFzR1ppSHU4UHZ5dlIxTnc0OF9kUjBjRjRrV1Y5ak5XZzc3aW5Cd2dZLVFqN1pPd2pWVHdHN21mdHJqbVhXRERnQjhLX1BqY29zVkF5NWQ1QndyM25PSnByLUxOWTR5QTQ3VlFocnh6SWQ5NWtYNS13VThWWUNOM0FuS3VEYTRHcHBycElTd2JJ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "duisburg",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 21 Dec 2026 21:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZMU5yIlJ1zWX7S09IeVzraWpFP0cuiJdzeRLizxmrdJBrLN3H-zi-PI4Dho",
+    "source": "DerWesten",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Duisburg-Marxloh: Warum der Stadtteil als No-Go-Area gilt – und was wirklich dahintersteckt",
+        "source": "DerWesten",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZMU5yIlJ1zWX7S09IeVzraWpFP0cuiJdzeRLizxmrdJBrLN3H-zi-PI4Dho"
+      },
+      {
+        "title": "Hochfeld, Bruckhausen, Marxloh – warum kämpfen diese Viertel so hart?",
+        "source": "DerWesten",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRBSYiXHqPMTIuVZPKjdD90oO77HVFy-Q7v116TS7kzAG6xwVn9_8HOk_Hx9M"
+      },
+      {
+        "title": "Säure ausgetreten - Behälter mit Säure beschädigt - drei Menschen verletzt - Panorama - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTv6Qr1aFFY8cAh7s1RXgffzovUuOvb1xmxGt1hTAeR3OU6OMJpcoA35wNxk8"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "78536642f7bdbc80",
+  "created_at": "2026-12-22T10:44:18.617024+05:30"
+}

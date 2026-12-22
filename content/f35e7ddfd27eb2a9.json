@@ -1,0 +1,99 @@
+{
+  "title": "Météo à Marseille : conditions perturbées et reports de traversées maritimes",
+  "description": "La ville de Marseille fait face à des conditions météorologiques instables en cette fin décembre 2026, entraînant des perturbations dans le transport maritime.",
+  "category": "Météo",
+  "image_query": "Marseille port weather, stormy sea, ferry boat, winter weather France",
+  "keywords": [
+    "météo Marseille",
+    "Algérie Ferries Marseille",
+    "perturbations météo Marseille",
+    "prévisions météo Marseille décembre 2026"
+  ],
+  "paragraphs": [
+    "Les conditions météorologiques observées en ce début de semaine à Marseille ont un impact direct sur les activités de transport. Selon des informations rapportées par plusieurs sources, la compagnie Algérie Ferries a été contrainte de reporter six traversées maritimes en raison de la météo défavorable.",
+    "Par ailleurs, les prévisions pour la région indiquent une instabilité persistante pour ce mardi 22 décembre 2026, avec des épisodes pluvieux attendus et des chutes de neige sur les reliefs environnants, selon les données relayées par Presse Agence."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "20 Minutes - Prévisions météo du mardi 22 décembre 2026 à Marseille",
+      "url": "https://www.20minutes.fr/planete/previsions-meteo/4271543-20261222-meteo-marseille-previsions-mardi-22-decembre-2026"
+    },
+    {
+      "title": "Ouest-France - Météo. La météo du lundi 21 décembre 2026 à Marseille et ses environs",
+      "url": "https://www.ouest-france.fr/meteo/provence-alpes-cote-dazur/marseille-13000/la-meteo-du-jour-a-marseille-c7da0ec0-bd1c-42d0-abc8-36e44ae4c21a"
+    },
+    {
+      "title": "Presse Agence - TOULON : Météo - Pluie généralisée et neige sur les reliefs ce mardi 22 décembre",
+      "url": "https://presseagence.fr/toulon-meteo-pluie-generalisee-et-neige-sur-les-reliefs-ce-mardi-22-decembre/"
+    },
+    {
+      "title": "Visas & Voyages Algérie - France : Algérie Ferries reporte six traversées à cause de la météo - Visas & Voyages Algérie",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlJfOHNVZ0tub3ZKSVhONXRCcnprUEJ3ME15bmM1eEl5N1JDYmR3bWtia0xmSGc4ZWViZFVLRldDYVJJTE9hc19Ucm9wUTdYZngyT3d0ekFpOS14S1VvZXM3S3lpNkEtTW91RkU5bDJJUHo1RjVoa05QZk81aWdRd0VubXNwWHoyWDNjOUwxMHI2Z1h5MHh1bTM0cw?oc=5"
+    },
+    {
+      "title": "Diasporas - Météo : Algérie Ferries reporte six traversées de et vers la France - Diasporas",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzhkZGRHYmRlTF9PTDFIbms1STdxZDFmejFrWEJSSS0yQzdBZEZmY2hPNmpJYmNNYzktS2hlbmY1aTdWS0ttTEhfbGswajJWLTRUaGN2RTdhU0oyYy02eG1DLUp4d2JYT2l0TnY2bUloaVdTbVpScEc5UmNCbk94UFdrWUtoc2gyN3NVd1MyX2V2eHoteFhZb3Y2aUh5SkkxaWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "meteo marseille",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Jp5wBhdKC0pdtkFqYgQX53IwQlLxnZ0sifQn3amIlRllZPq_pvPg7t6uWT4",
+    "source": "20 Minutes",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Prévisions météo du mardi 22 décembre 2026 à Marseille",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Jp5wBhdKC0pdtkFqYgQX53IwQlLxnZ0sifQn3amIlRllZPq_pvPg7t6uWT4"
+      },
+      {
+        "title": "Météo. La météo du lundi 21 décembre 2026 à Marseille et ses environs",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxOlctMDT8ezlyq1dUCPdHVfxgzghwk1zS-1Qc7EocwgJaS1X8djRJAzFL_hU"
+      },
+      {
+        "title": "TOULON : Météo - Pluie généralisée et neige sur les reliefs ce mardi 22 décembre",
+        "source": "Presse Agence",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQo9lPsoYZ8ANWV5G-sWpb-f6xcAEkJIAweYb5CcEpx5gpuvQuTrd4vkeccnbA"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "f35e7ddfd27eb2a9",
+  "created_at": "2026-12-22T10:45:24.108450+05:30",
+  "image": {
+    "path": "images/f35e7ddfd27eb2a9.jpg",
+    "image_version": 18,
+    "alt": "Météo à Marseille : conditions perturbées et reports de traversées maritimes",
+    "source": "20 Minutes",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 281,
+    "original_height": 179,
+    "output_width": 281,
+    "output_height": 179
+  }
+}

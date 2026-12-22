@@ -1,0 +1,66 @@
+{
+  "title": "Canadian Government Addresses Financial Sector Cybersecurity Concerns",
+  "description": "The federal government is working to reassure Canadians regarding the security of the banking system amid growing concerns over potential cyberattacks.",
+  "category": "Technology",
+  "image_query": "Canadian bank building, cybersecurity digital security, Ottawa government building",
+  "keywords": [
+    "cybersecurity Canada",
+    "bank cyberattack protection",
+    "financial sector security",
+    "Canadian banking safety"
+  ],
+  "paragraphs": [
+    "The federal government in Ottawa is taking steps to reassure Canadians regarding the security of the national banking system in the face of potential cyber threats. According to Radio-Canada, government officials are actively addressing concerns about the resilience of financial institutions.",
+    "While discussions regarding financial security continue, some commentators, such as those in La Presse, have suggested that consumers consider practical measures like maintaining secondary bank accounts to mitigate risks, provided they can do so without incurring additional fees."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "La Presse - En prévision d’une cyberattaque | Ouvrir un deuxième compte en banque, d’accord… mais sans frais !",
+      "url": "https://www.lapresse.ca/affaires/chroniques/2026-12-20/en-prevision-d-une-cyberattaque/ouvrir-un-deuxieme-compte-en-banque-d-accord-mais-sans-frais.php"
+    },
+    {
+      "title": "Radio-Canada - Ottawa veut rassurer les Canadiens face aux cyberattaques",
+      "url": "https://ici.radio-canada.ca/article/info/2308721/champagne-tente-rassurer-securite-banques"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque banque",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLSYgYpRvPy1AJhUdTowoNPKK0B-awKHbNgfw-tvcxoiLNFzR-C856ot3Z7Bc",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "En prévision d’une cyberattaque | Ouvrir un deuxième compte en banque, d’accord… mais sans frais !",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLSYgYpRvPy1AJhUdTowoNPKK0B-awKHbNgfw-tvcxoiLNFzR-C856ot3Z7Bc"
+      },
+      {
+        "title": "Dossier | Cybermenaces | Serez-vous prêt si tout s’arrête ? (3 articles)",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPrWnjHGeHfYPPd7MQu52EXvZ-jPPOZ0LJR-5ojVf16kqTlCfCSgjiuYzorzo"
+      },
+      {
+        "title": "Ottawa veut rassurer les Canadiens face aux cyberattaques",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvGDRnsvND5DO3rRBZbw_qimIiI0feU-Bo1LkmGYuGHioKUC0lX1NEt6GzCjo"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "561dd77bee55bc10",
+  "created_at": "2026-12-22T10:48:38.584523+05:30"
+}

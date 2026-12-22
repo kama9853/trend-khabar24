@@ -1,0 +1,84 @@
+{
+  "title": "ইন্টার মিলান ও লাজিওর মধ্যকার সুপারকোপা ইতালিয়ানা ম্যাচ",
+  "description": "সুপারকোপা ইতালিয়ানা প্রতিযোগিতায় মুখোমুখি হচ্ছে ইন্টার মিলান ও লাজিও। এই ম্যাচ নিয়ে দুই দলের প্রস্তুতি ও উত্তেজনার খবর।",
+  "category": "Sports",
+  "image_query": "Inter Milan vs Lazio Supercoppa Italiana match",
+  "keywords": [
+    "সুপারকোপা ইতালিয়ানা",
+    "ইন্টার মিলান বনাম লাজিও",
+    "ইতালিয়ান ফুটবল",
+    "সুপারকোপা ম্যাচ"
+  ],
+  "paragraphs": [
+    "ইতালিয়ান ফুটবলের অন্যতম আকর্ষণীয় টুর্নামেন্ট সুপারকোপা ইতালিয়ানায় মুখোমুখি হতে যাচ্ছে ইন্টার মিলান এবং লাজিও। লা রিপাবলিকার প্রতিবেদন অনুযায়ী, এই ম্যাচটি দুই দলের মধ্যকার লড়াইয়ের প্রথম ধাপ হিসেবে বিবেচিত হচ্ছে।",
+    "ম্যাচটি নিয়ে নিজেদের প্রস্তুতির কথা জানিয়েছেন লাজিওর খেলোয়াড় জাকানি। মিডিয়াসাত ইনফিনিটির তথ্যমতে, মাঠে নামার জন্য তারা অধীর আগ্রহে অপেক্ষা করছেন।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "la Repubblica - Inter-Lazio, si parte: la Supercoppa è solo il primo round",
+      "url": "https://www.repubblica.it/sport/calcio/2026/12/22/news/inter_lazio_supercoppa_stasera-425816625/"
+    },
+    {
+      "title": "Mediaset Infinity - SportMediaset Monday Night: Zaccagni: \"Non vediamo l'ora di scendere in campo\" Video",
+      "url": "https://mediasetinfinity.mediaset.it/video/sportmediasetmondaynight/zaccagni-non-vediamo-lora-di-scendere-in-campo_F314666501018C04"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "supercoppa italiana",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 21 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1-12Zwb_MqUTgJDiFkad2lBy37oZMXTuONF5g8YBkX-e3rSHQ5jMAV3dDiLc",
+    "source": "la Repubblica",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Inter-Lazio, si parte: la Supercoppa è solo il primo round",
+        "source": "la Repubblica",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1-12Zwb_MqUTgJDiFkad2lBy37oZMXTuONF5g8YBkX-e3rSHQ5jMAV3dDiLc"
+      },
+      {
+        "title": "SportMediaset Monday Night: Zaccagni: \"Non vediamo l'ora di scendere in campo\" Video",
+        "source": "Mediaset Infinity",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7UQIqKI6A8S1lcewUm_Fb7j6hcm8iJe3mRdt1pUuG0ca7FulFIvlx5fKoI0k"
+      },
+      {
+        "title": "Lotito: \"Gattuso è un grande condottiero e ha portato umanità in questo mondo\"",
+        "source": "Eurosport.it",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDMzJTqsmVo4YMLBbKfYIIeNHIOscV7fPMDCo8t2DfTw1ONUHQ7XkFdhGMOTE"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "3a319233611a0302",
+  "created_at": "2026-12-22T10:51:45.288560+05:30",
+  "image": {
+    "path": "images/3a319233611a0302.jpg",
+    "image_version": 18,
+    "alt": "ইন্টার মিলান ও লাজিওর মধ্যকার সুপারকোপা ইতালিয়ানা ম্যাচ",
+    "source": "la Repubblica",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

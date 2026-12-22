@@ -1,37 +1,47 @@
 {
-  "title": "Toulouse : la distribution de foie gras aux seniors suscite la controverse",
-  "description": "La distribution de 12 000 blocs de foie gras aux personnes âgées par la mairie de Toulouse provoque une vive polémique et des appels à manifester de la part de militants animalistes.",
-  "category": "Actualités",
-  "image_query": "Toulouse Capitole building, foie gras product, animal rights protest",
+  "title": "Rappel de foie gras : des produits artisanaux retirés de la vente avant Noël",
+  "description": "À quelques jours des fêtes de fin d'année, plusieurs produits artisanaux, dont du foie gras, font l'objet d'un rappel national par mesure de précaution.",
+  "category": "Consommation",
+  "image_query": "foie gras festive food safety recall",
   "keywords": [
-    "foie gras Toulouse",
-    "polémique foie gras seniors",
-    "militants animalistes Toulouse",
-    "colis de Noël mairie Toulouse"
+    "rappel foie gras",
+    "foie gras Noël",
+    "rappel produits artisanaux",
+    "sécurité alimentaire fêtes"
   ],
   "paragraphs": [
-    "La décision de la mairie de Toulouse d'inclure 12 000 blocs de foie gras dans les colis offerts aux seniors pour les fêtes de fin d'année a déclenché une controverse. Selon Actu.fr et CNews, cette initiative a suscité une vive opposition, poussant des militants animalistes à organiser un rassemblement devant le Capitole.",
-    "D'après La Dépêche, les manifestants fustigent ce choix et préconisent des alternatives, telles que le « faux gras » végétal. Si le foie gras reste un produit emblématique des tables de fin d'année, comme le soulignent d'autres sources locales, la question de sa présence dans les distributions municipales fait l'objet de débats éthiques croissants."
+    "À l'approche des fêtes de fin d'année, une procédure de rappel concerne plusieurs produits artisanaux, incluant du foie gras, des confits et des pâtés, distribués à travers la France. Les consommateurs sont invités à vérifier leurs placards et à ne pas consommer les produits visés par ces mesures de précaution.",
+    "Selon les informations rapportées par plusieurs médias, dont 20 Minutes et Marmiton, ces rappels font suite à des risques biologiques identifiés sur certains produits, notamment ceux de la marque La Drosera Gourmande, comme le souligne Passeport Santé. Il est conseillé de consulter les sites officiels de rappel de produits pour identifier les lots concernés."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    7,
+    10
   ],
   "sources": [
     {
-      "title": "Actu.fr - 12 000 blocs de foie gras envoyés aux seniors de Toulouse : ils vont protester sous les fenêtres du Capitole",
-      "url": "https://actu.fr/occitanie/toulouse_31555/12-000-blocs-de-foie-gars-envoyes-aux-seniors-de-toulouse-ils-vont-protester-sous-les-fenetres-du-capitole_65191879.html"
+      "title": "20 Minutes - Avant les fêtes, foie gras, confits et pâtés artisanaux rappelés",
+      "url": "https://www.20minutes.fr/consommation/4271372-20261221-quelques-jours-fetes-foie-gras-confits-pates-artisanaux-rappeles-toute-france"
     },
     {
-      "title": "ladepeche.fr - Rassemblement à Toulouse ce vendredi : ces militants animalistes fustigent les colis de foie gras offerts aux seniors par la mairie, \"il y a plein d'alternatives, comme le faux gras végétal\"",
-      "url": "https://www.ladepeche.fr/2026/12/19/rassemblement-a-toulouse-ce-vendredi-ces-militants-animalistes-fustigent-les-colis-de-foie-gras-offerts-aux-seniors-par-la-mairie-il-y-a-plein-13704281.php"
+      "title": "Marmiton - Rappel de foie gras à quatre jours de Noël : vérifiez vos placards, ces produits ne doivent pas être consommés",
+      "url": "https://www.marmiton.org/focus-ingredient/rappel-de-foie-gras-a-quatre-jours-de-noel-verifiez-vos-placards-ces-produits-ne-doivent-pas-etre-consommes-s4142440.html"
     },
     {
-      "title": "CNews - Toulouse : la présence de foie gras dans les colis réservés aux personnes âgées fait polémique",
-      "url": "https://www.cnews.fr/france/2026-12-19/toulouse-la-presence-de-foie-gras-dans-les-colis-reserves-aux-personnes-agees"
+      "title": "Passeport Santé - Rappel conso : produits La Drosera Gourmande pour risques biologiques",
+      "url": "https://www.passeportsante.net/magazine/rappel-consommateur?doc=rappel-conso-produits-drosera-gourmande-risques-biologiques"
+    },
+    {
+      "title": "Var Actu - À quatre jours de Noël, du foie gras et des confits de canard rappelés dans toute la France - Var Actu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjBBcGYwcklJMG8tTEw5N1FfREViUnV1Ql9LN3BUc0hSSmdMU3R5YTBZRXQ5XzhoZE1OejdKcWxQYzhSME82Y1RWeWcxTFB4dXdYVEJlaVdObGJGeWNGUXlTc2RtUXE1YVhneEtsYzdyMTJNNVZQS2JQcnBKSGxJdFFST1pNcnRYdTIwTFFkNHAyckV0MDdqZFFnVjRuNnZuRjl6Z3ZtUk9Fdk1OeEZrRzZsUS0?oc=5"
+    },
+    {
+      "title": "Yahoo Actualités - À quelques jours des fêtes, du foie gras, des confits et des pâtés artisanaux rappelés dans toute la France - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nV1AteFRYSDdKRXYxNXZNZXdLZDJWVEVLeGxMVVA3azFHdmUweHNTZUZXSmhVMzVZaUd4ODgxU3VwQ29OclVDNmxWV1BMSkFBbHlTaEM1VHp4VXhiYjZEdDZaNXA5eEFtc2EzMmhyTVZ1RXhvd0UtN0NXVWpnUlU?oc=5"
     }
   ],
   "published": false,
@@ -40,32 +50,32 @@
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "foie gras",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Sat, 19 Dec 2026 10:20:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 21 Dec 2026 20:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVqJBpyxXRRbnSZI-DNJagAt_qcqEZ9M3MeLscM2upJl3jWFfPaMPi2kzVQw",
-    "source": "Actu.fr",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwyxdptHOMXiWHA8OWs-wrc8wN7cW5-e97vPPdFFMnc_B6KfXs2br2zxrQzQ0",
+    "source": "20 Minutes",
     "publish_allowed": false,
     "related": [
       {
-        "title": "12 000 blocs de foie gras envoyés aux seniors de Toulouse : ils vont protester sous les fenêtres du Capitole",
-        "source": "Actu.fr",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsVqJBpyxXRRbnSZI-DNJagAt_qcqEZ9M3MeLscM2upJl3jWFfPaMPi2kzVQw"
+        "title": "Avant les fêtes, foie gras, confits et pâtés artisanaux rappelés",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwyxdptHOMXiWHA8OWs-wrc8wN7cW5-e97vPPdFFMnc_B6KfXs2br2zxrQzQ0"
       },
       {
-        "title": "Rassemblement à Toulouse ce vendredi : ces militants animalistes fustigent les colis de foie gras offerts aux seniors par la mairie, \"il y a plein d'alternatives, comme le faux gras végétal\"",
-        "source": "ladepeche.fr",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK3tocLfoDpcVrBLfwzHlYRK9goPFxY0LAh7x65il1FURYLSGCzY5XM75gSpQ"
+        "title": "Rappel de foie gras à quatre jours de Noël : vérifiez vos placards, ces produits ne doivent pas être consommés",
+        "source": "Marmiton",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfsSbms1Mkl8wXx9ekbx58ZX4zPpbxWvE5kj2itQeX3nHvsVQ6Lr7jsW8y7vQ"
       },
       {
-        "title": "Toulouse : la présence de foie gras dans les colis réservés aux personnes âgées fait polémique",
-        "source": "CNews",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQU-o5R7clFqUvz3Y4DnGlXD8NomuWgvsD_EbXytwTfv3nYZpYiTysgrNH09A"
+        "title": "Rappel conso : produits La Drosera Gourmande pour risques biologiques",
+        "source": "Passeport Santé",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiF1bi9Uih9oKZmEnFwuoR6C6ukiQc-UCHZg2G138EcO_p0GDXYbO41HC8Xzs"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "slug": "16cc200147e01765",
-  "created_at": "2026-12-20T00:21:56.159168+05:30"
+  "created_at": "2026-12-22T10:51:27.989662+05:30"
 }
