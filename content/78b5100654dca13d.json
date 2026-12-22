@@ -1,0 +1,95 @@
+{
+  "title": "NBA : Les Brooklyn Nets dominent les Portland Trail Blazers",
+  "description": "Les Brooklyn Nets ont remporté leur match face aux Portland Trail Blazers sur le score de 112-95, portés par une performance collective et une poussée décisive dans le dernier quart-temps.",
+  "category": "Sport",
+  "image_query": "Brooklyn Nets vs Portland Trail Blazers basketball game",
+  "keywords": [
+    "Brooklyn Nets",
+    "Portland Trail Blazers",
+    "NBA résultats",
+    "Egor Dëmin",
+    "Trey Murphy III"
+  ],
+  "paragraphs": [
+    "Les Brooklyn Nets se sont imposés face aux Portland Trail Blazers avec un score final de 112-95 lors de la rencontre disputée le 21 décembre 2026. Selon ESPN, l'équipe de Brooklyn a su faire la différence grâce à une accélération décisive dans le quatrième quart-temps, consolidant ainsi son contrôle sur le match.",
+    "Sur le plan individuel, Egor Dëmin s'est illustré en inscrivant 19 points pour contribuer à la victoire de son équipe, comme le rapporte NBC Sports. Par ailleurs, Inside Basket souligne l'impact positif de la nouvelle recrue Trey Murphy III au sein de l'effectif des Nets."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Nets 112-95 Trail Blazers (Dec 21, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910162"
+    },
+    {
+      "title": "NBA.com - The Brooklyn Nets extended control with a decisive fourth-quarter surge.",
+      "url": "https://www.nba.com/inside-the-game/blueprint/0022600413/postgame"
+    },
+    {
+      "title": "NBC Sports - Egor Dëmin has 19 points in win over Trail Blazers",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/egor-demin-has-19-points-in-win-over-trail-blazers"
+    },
+    {
+      "title": "Inside Basket - Trey Murphy III frappe fort avec Brooklyn, les Nets peuvent compter sur leur nouvelle recrue - Inside Basket",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdUREX1ZkQzFQU0hMbmV2YUJ5c0xwVG5GT2dGNEpQUDdGdUFkV25wZEQ4YjRaTjA4bGhSLWFISVE1Q245cGlZM041bzV1QnMtOWg0ckVoMk5NQTFkYnZQNHRRRVlWeTdCdnQtZEhVU01nZUw5QXRlSUpWNlpMWDFxbkZqYkxMUFFsTlozSHN2WmpfczRoazJBV01wZHZkZmYtUE8yUEYzbGtLQVJLLTk4TTRGSUxpb1FUY0V5M2tFaVZFQUdNV1M2ZWtR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nets – trail blazers",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 21 Dec 2026 19:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrUv60v5xlwbwGxslnRsF0p6f_JleSoohWhvNxZoNeLKLqbeXL-hEvhRJ_T6U",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nets 112-95 Trail Blazers (Dec 21, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrUv60v5xlwbwGxslnRsF0p6f_JleSoohWhvNxZoNeLKLqbeXL-hEvhRJ_T6U"
+      },
+      {
+        "title": "The Brooklyn Nets extended control with a decisive fourth-quarter surge.",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO6jMxseqTBZCbWwARz4OyQrE0Hq9_jwnqnw-gbMFioGMwJLNKxD9bSEmLHOU"
+      },
+      {
+        "title": "Egor Dëmin has 19 points in win over Trail Blazers",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfTTRUdOJmdK2tMKFC1cC7B6th5Ydb-OzGyU2vUhPg2Qyv5zQ9DYJZJY1nrpU"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "78b5100654dca13d",
+  "created_at": "2026-12-22T09:53:00.842089+05:30",
+  "image": {
+    "path": "images/78b5100654dca13d.jpg",
+    "image_version": 18,
+    "alt": "NBA : Les Brooklyn Nets dominent les Portland Trail Blazers",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

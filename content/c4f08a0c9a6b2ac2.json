@@ -1,0 +1,76 @@
+{
+  "title": "Woman dies in workplace incident at Adelaide parklands work site",
+  "description": "A woman has died after being struck by an excavator at a work site in the Adelaide parklands, according to reports from multiple Australian news outlets.",
+  "category": "News",
+  "image_query": "Adelaide parklands construction site emergency services",
+  "keywords": [
+    "Adelaide parklands incident",
+    "Adelaide workplace fatality",
+    "excavator accident Adelaide",
+    "Adelaide construction site death"
+  ],
+  "paragraphs": [
+    "A woman has died following a workplace incident in the Adelaide parklands. Emergency services were called to the scene after reports that a person had been struck by an excavator at a work site.",
+    "According to reports from ABC News and Nine.com.au, the incident occurred at a job site in the parklands. Authorities are investigating the circumstances surrounding the tragedy."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Emergency services attend workplace incident in Adelaide parklands",
+      "url": "https://www.abc.net.au/news/2026-12-22/adelaide-parklands-emergency-services-workplace-incident-sa/107527232"
+    },
+    {
+      "title": "Nine.com.au - Woman dies after being struck by excavator on Adelaide job site",
+      "url": "https://www.nine.com.au/australia-news/sa/woman-dead-hit-excavator-adelaide-south-australia-job-site-20261222-p61o9p.html"
+    },
+    {
+      "title": "Adelaide Now - Young woman killed by excavator in Parklands work site tragedy",
+      "url": "https://www.adelaidenow.com.au/news/south-australia/person-hit-by-excavator-near-adelaide-motogp-street-circuit-works-on-east-tce/news-story/00958ac91239da7582c2d43ca3548dd2"
+    },
+    {
+      "title": "InDaily South Australia - Emergency services rush to rescue pedestrian near MotoGP work site - InDaily South Australia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXZMYUdhMVNDcGJUcW1NX2wyWTZLb05MWGxGNHVGcUg2MVNRWUt4SFU2d3pKVnh5MU0ySDRxc1o5LWViWnlGaFBEbnJ6THpuenpwUVNYeHRjc3hMTkh1UVoyZmhaR0lFUkY2R1FsQjhzcmVVcnI1aG9STThIRTg3YlpEbVdGWFFZUWlXZjhmaGQyeWNMYjFhaGlWUUJTVFZBM09OSFl0OWVTLWdYa0dyRHJ2a3NMb2ExUVhV?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pedestrian",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 21 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3jwec3V2Ty6yBN3Awk_zSRnQFZBhDTL0EZH5orApNirqrIYVARo9_8izzwM8",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Emergency services attend workplace incident in Adelaide parklands",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3jwec3V2Ty6yBN3Awk_zSRnQFZBhDTL0EZH5orApNirqrIYVARo9_8izzwM8"
+      },
+      {
+        "title": "Woman dies after being struck by excavator on Adelaide job site",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs1kX8Mybbx7dnmnAFIhgc0cXmvCbEnEsorm60Q07K6KUyR1yZcwG-2Ixe1Xw"
+      },
+      {
+        "title": "Young woman killed by excavator in Parklands work site tragedy",
+        "source": "Adelaide Now",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9v4BIBspnVJdrsOFVLzgjomXrVS0RIY2CfUbXGsxaavA6WV-OFfzNxYe2Wjg"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "c4f08a0c9a6b2ac2",
+  "created_at": "2026-12-22T10:05:26.909642+05:30"
+}

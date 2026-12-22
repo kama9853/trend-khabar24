@@ -1,0 +1,90 @@
+{
+  "title": "Devin Booker comanda virada do Phoenix Suns sobre o Minnesota Timberwolves",
+  "description": "Com uma atuação de 40 pontos de Devin Booker, o Phoenix Suns superou o Minnesota Timberwolves por 119 a 113 em partida da NBA.",
+  "category": "Esportes",
+  "image_query": "Devin Booker Phoenix Suns basketball game",
+  "keywords": [
+    "Minnesota Timberwolves",
+    "Phoenix Suns",
+    "Devin Booker",
+    "NBA resultados",
+    "basquete"
+  ],
+  "paragraphs": [
+    "O Phoenix Suns conquistou uma vitória de virada sobre o Minnesota Timberwolves por 119 a 113. O destaque da partida foi o jogador Devin Booker, que anotou 40 pontos para garantir o resultado positivo para a equipe de Phoenix.",
+    "O confronto, realizado no contexto da temporada regular da NBA, confirmou o desempenho ofensivo de Booker, que foi fundamental para reverter o placar a favor dos Suns contra o time de Minnesota."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Suns 119-113 Timberwolves (Dec 21, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910164"
+    },
+    {
+      "title": "Tribuna do Sertão - Booker faz 40 pontos e Phoenix vence Minnesota por 119 a 113 - Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTJMTTE5cEEzcTl6dk94SXlIWm1TVGNySGJoMW9xQzNMaE9FeWZPT0J0ejk1YkhPQTBaV3dwVmxFR19oTzJvQnFSSzlBNjRsUGpNTWZGRGtuTHV0S25xenhiYzdoMDFBWFRNaDMyVXA2WVFTM1dkY29qalJxWDRJMjc2OEhvY3JHRWRLYU96VE45a2hZVmFnVk4xWmxnX29EMG5NdDNOLUVmVVhBeEpuakFOOHAxS3dXeWR6UnVZX2I?oc=5"
+    },
+    {
+      "title": "Sofascore - Devin Booker marca 40 pontos e Suns derrotam Timberwolves com virada - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ1I4T0ZVMkNBM0YxUGtNaEFZT0x6NktONHp2RjZEeUYxVHFaVFZfTlJyNnQzMHdJajNzTmFpRXZDalpiRWlGY3ZBcV9xU0JiSHdNdnduSDRibTAxeWVfS0ZaVDViOHhyWUlqVGpvRWIwVTMxSTBDZF81ZjRIYTRNYWpRTjAwVGk0cEluNFVXcXRpMFJCRVBoU2ppZGNJZGJLOXZMRXRQR193VThjZXRaZg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "minnesota timberwolves",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwPm5AFYauR_I4lKAXQN9o1Twyw_P9foH0FOkMkHpp013bNt8jm-HGdIEiLjE",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Suns 119-113 Timberwolves (Dec 21, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwPm5AFYauR_I4lKAXQN9o1Twyw_P9foH0FOkMkHpp013bNt8jm-HGdIEiLjE"
+      },
+      {
+        "title": "Phoenix Suns vs Minnesota Timberwolves | December 22, 2026 | NBA Matchup",
+        "source": "theScore",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZl_Sy0A3geLqFacJ14ROVxHycIFE9qn2T0Msb7LXsTULVt4anwc6TDfL08g4"
+      },
+      {
+        "title": "Devin Booker drops 40 points in comeback win",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT5NS1gdjNyy6zIjDfslMB9oUGTudXfQc6OQvS53K9VRJoBQkpw2xymELbbcw"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "c837a4c77f2ebb98",
+  "created_at": "2026-12-22T09:56:52.728408+05:30",
+  "image": {
+    "path": "images/c837a4c77f2ebb98.jpg",
+    "image_version": 18,
+    "alt": "Devin Booker comanda virada do Phoenix Suns sobre o Minnesota Timberwolves",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

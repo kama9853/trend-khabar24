@@ -1,0 +1,99 @@
+{
+  "title": "AppleがiOS 27.3.1を公開、悪用された可能性のある脆弱性を修正",
+  "description": "AppleはiPhone向けに「iOS 27.3.1」の配信を開始しました。標的型攻撃に悪用された可能性がある脆弱性を含む3件のセキュリティ修正が含まれています。",
+  "category": "Technology",
+  "image_query": "Apple iPhone iOS update security",
+  "keywords": [
+    "iOS 27.3.1",
+    "iPhone セキュリティアップデート",
+    "Apple 脆弱性修正",
+    "iOS アップデート"
+  ],
+  "paragraphs": [
+    "Appleは、iPhone向けOSの最新版「iOS 27.3.1」の提供を開始しました。今回のアップデートでは、標的型攻撃ですでに悪用された可能性がある脆弱性を含む、計3件のセキュリティ上の欠陥が修正されています。",
+    "複数の報道によると、この脆弱性はiOS 27.3より前のバージョンに存在しており、不正なプログラムが実行されるリスクがありました。ユーザーは早急に最新版へアップデートすることが推奨されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4,
+    6,
+    7,
+    12
+  ],
+  "sources": [
+    {
+      "title": "MacRumors - Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
+      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+    },
+    {
+      "title": "ケータイ Watch - 「iOS 27.3.1」提供開始、iPhone向けにセキュリティ向上 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zTjlNQ0RmcFExa2pwMzlwbVo5dTFKNTdqd3VxX0ZZMktxMmhUY0lhRUF5bWM1QlgxdzV4ejZCNVhKVFlRX0M0VVd2bmVEdkRJS2NscEhIMUpTd3RWem5CbE1vTnBJWmM?oc=5"
+    },
+    {
+      "title": "CNET Japan - アップル、「iOS 27.3.1」配信開始 iPhoneで不正プログラムが実行される脆弱性修正 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GNGJhdXByeDBHWUk0b3d0cUtPU0Eta2dEQ3ZoUEItR2VwSm43QUlfem1tRmVLSkFXY291RUlOMlg5NmtJUW9FZF84Wl90UmJUd3c?oc=5"
+    },
+    {
+      "title": "ビジネス+IT - iOS 27.3より前で標的型攻撃に悪用の可能性 アップルがCVE-2026-145459含む3件修正 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4N09TVFdnYjdJek1BckxZc2Vnd0xjMVVfMktTVnNjejlOSm5oZmxFQ3o3NEsxUVREdDRBU0ctSXBZODM3eHBVS3VHQVhFOElPWW5r?oc=5"
+    },
+    {
+      "title": "Touch Lab - Apple、「iOS 27.3.1」「iPadOS 27.3.1」を配信〜悪用された可能性のある脆弱性など3件を修正 - Touch Lab",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ib21Wa3RSb3FtVUVmTkhPdkNqOUhMeTJ1QnFDYnozTDZEdkQ2Y3NGcW5oS1VQUUtsdzdnLWh6eWk3YUJnLUZmVlkwRmJBRkR0cEczM0VYSmZkUzJmSzdlWE1ybFFyYkE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iphone ios 27.3",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 21 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHthA7RWs1b1DCOgklGd2hhw3ioIHULVO7u1Y0zT8YVQ5r7f7UKWtMraj8qTY",
+    "source": "The Hacker News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "source": "The Hacker News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHthA7RWs1b1DCOgklGd2hhw3ioIHULVO7u1Y0zT8YVQ5r7f7UKWtMraj8qTY"
+      },
+      {
+        "title": "Apple's Latest OS Updates Fix Security Flaw That 'May Have Been Exploited'",
+        "source": "Engadget",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzq6rJ1E1N-jJhPalZvbJE6BksQ-eIapKP5wN0YWYc0RE9nCRzCWk0QVZwSpU"
+      },
+      {
+        "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
+        "source": "MacRumors",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFPwPv_a9lLWOQV9cMKVLXh0mxHOiQgzuRD9RGwAaKT3_3zdAqI52-DXaFY7Q"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "441784ce87657056",
+  "created_at": "2026-12-22T09:55:43.231168+05:30",
+  "image": {
+    "path": "images/441784ce87657056.jpg",
+    "image_version": 18,
+    "alt": "AppleがiOS 27.3.1を公開、悪用された可能性のある脆弱性を修正",
+    "source": "The Hacker News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
+  }
+}

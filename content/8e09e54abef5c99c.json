@@ -1,0 +1,76 @@
+{
+  "title": "Emergency evacuations ordered for Dereel as bushfires threaten Ballarat region",
+  "description": "Residents in Dereel and surrounding areas have been urged to evacuate immediately as emergency services battle significant bushfires near Ballarat.",
+  "category": "Emergency News",
+  "image_query": "bushfire emergency Victoria Australia, Dereel fire, CFA fire trucks",
+  "keywords": [
+    "Dereel fire",
+    "Ballarat bushfire evacuation",
+    "Victoria emergency warnings",
+    "Dereel evacuation order"
+  ],
+  "paragraphs": [
+    "Emergency authorities have issued urgent evacuation orders for residents in Dereel and surrounding towns as bushfires intensify south of Ballarat. According to reports from the ABC and the Herald Sun, communities have been told to leave immediately as the fires pose a direct threat to the area.",
+    "The Courier reports that strike teams have been deployed to the region, including near Dereel and Rokewood Junction, as high temperatures exacerbate the fire conditions. The Geelong Advertiser has also noted the severity of the situation, with residents being advised to head toward Geelong as emergency services work to contain the blazes."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Breaking: Communities urged to leave immediately as fires near Ballarat close in",
+      "url": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310"
+    },
+    {
+      "title": "Herald Sun - Huge fire south of Ballarat forces evacuation of multiple towns",
+      "url": "https://www.heraldsun.com.au/leader/ballarat/multiple-western-victorian-towns-told-to-evacuate-as-multiple-fires-rage/news-story/0e1f9dfd73ca36c317b3479331e23518"
+    },
+    {
+      "title": "The Courier | Ballarat, VIC - Strike teams deployed near Dereel and Rokewood Junction as fires break out",
+      "url": "https://www.thecourier.com.au/story/9413157/fire-response-near-dereel-as-temperatures-head-for-high-30s/"
+    },
+    {
+      "title": "Geelong Advertiser - ‘Head for Geelong’: Fire threatens Dereel as Little River blaze starts - Geelong Advertiser",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYW9WdHpMa09na1l2MWp1cXJvTVVkOVVfTmdibFEzR05LQ19fY2pYX2J5X2RSV3FjY29fb0FLYTNfVXY0OXlXMFp0bHd0SXQ1bEw3MXVka3REb3ViWERYZmFERHE5QTlVNl8teVBVMHVwTk9zMFg4Tk5MV09UNTgtTUc4SGdwMWstZzJ1czF6VTBnMndXWHlzelpiVzBIU1c1blVmZnAxRlU0b1dsN0FFYWRucTYwT3VHZzJOVV84SzhFckpkRUUxUHdaTGNHUENpRDZ6eTNnckYxVy1rWmZvTzNHWGRoMjlfSmNEeDV0MG4?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dereel",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 21 Dec 2026 19:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj5t2jrVmp_cxtz00TEttFJleL9Q9xuI_omzBFkFybIg7EhaC_zyYKTdFgR88",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Breaking: Communities urged to leave immediately as fires near Ballarat close in",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj5t2jrVmp_cxtz00TEttFJleL9Q9xuI_omzBFkFybIg7EhaC_zyYKTdFgR88"
+      },
+      {
+        "title": "Huge fire south of Ballarat forces evacuation of multiple towns",
+        "source": "Herald Sun",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiSOhtLOVe8fc83Vi0XS8aIzI50cR-XSFJ7Afjkig9r5AbmH484fIWik5kHBo"
+      },
+      {
+        "title": "Strike teams deployed near Dereel and Rokewood Junction as fires break out",
+        "source": "The Courier | Ballarat, VIC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvk5exl0rwTO-N0pcW_JPNg0gk2seWKCfqSPU-6KcXpxvhOqwoJH8RVm5DnVE"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "8e09e54abef5c99c",
+  "created_at": "2026-12-22T09:52:41.678261+05:30"
+}

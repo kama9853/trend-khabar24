@@ -1,0 +1,81 @@
+{
+  "title": "Violent Protests in Israel Linked to Benjamin Netanyahu",
+  "description": "Violent demonstrations against the Israeli government have intensified, with reports indicating Benjamin Netanyahu has called for rallies, sparking concerns over political stability.",
+  "category": "World News",
+  "image_query": "protests in Israel, Benjamin Netanyahu, Israeli police, political demonstration",
+  "keywords": [
+    "Israel protests",
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot",
+    "Israel political unrest"
+  ],
+  "paragraphs": [
+    "Violent protests have erupted across Israel, with reports from multiple outlets including Reuters and Sky News confirming that demonstrations have resulted in arrests and injuries to police officers. The unrest has been linked to calls from former Prime Minister Benjamin Netanyahu, who has publicly rallied supporters against the current government led by Gadi Eisenkot.",
+    "Prime Minister Eisenkot has stated that the government will not surrender in the face of these protests, which have raised concerns about the potential for further instability. According to The Guardian and other sources, the escalating situation has led to increased security measures for government officials, as observers debate whether the strategy behind the protests is intended to challenge the current administration's hold on power."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+      "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+    },
+    {
+      "title": "Sky News - Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+      "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
+    },
+    {
+      "title": "BBC - Israeli PM Eisenkot says government 'will not surrender' after protests turn violent - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44MjVMZHYtQmh1cmNxdEF4S1Z5UFBTOXNKN0I2VkpXUWtNM3pKNUZ0TXUtcHhheGlybWZGTS1XdlF5MFU5SUI1azM3UEZKTU82dElkLWVnTXRJOUk?oc=5"
+    },
+    {
+      "title": "Reuters - Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+    },
+    {
+      "title": "DW.com - Israel: Gadi Eisenkot 'won't surrender' after violent far-right protests called by Netanyahu - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTVUM2E4TGFHQ0xaSzVNZ1VJUEg1X1Fvc0x4THVlcVJSTzJjd2dPbmhUcEJmSVFYemdNdXo0M2hRYU9HQzc3ZlR4cnJHREg3TWtQRHJTbGhneTl5TjNBdU40QkhXTmVDam52NnlZSkhwR3owT0JReWlnc1BJOWlzRF9Kd0VNbG91bXlYeDlibkg5NC1jVjJub2xJUWrSAZwBQVVfeXFMTjRBMFhZRUhFMnNwRkx0SVJ1bW82VUg3cmxwZV9La0ZQU2F5NnJMQ0g5dl94V0ptOW54RnEtYWoyN1JNRkUzSTJqaFhYMy1xc2xhbDFaa1R3OFlXbUtfbnR3QkxrXzZ3NndoM2FjYXlZWHJJZGdtWEJiekpibUQ2eG1sdWh2N0paNmdaYTkxZU5Qd2NuVmRfeWVuR1ZH?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "israel protests netanyahu",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 21 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4x3p1ba5MCUWpgAaPhbgFjTSlWcYfBAYsLE4TEqJt2SVmEPqlmPLwu7q-nbU",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4x3p1ba5MCUWpgAaPhbgFjTSlWcYfBAYsLE4TEqJt2SVmEPqlmPLwu7q-nbU"
+      },
+      {
+        "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwaiciUov3qTXsJblOnBKpoWq4usiHre8cthEvqVt-DRWLJIbgJvbgo-9bkxU"
+      },
+      {
+        "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-dL-8NHUinHk6ykeoVa00UkzhM2zLciwM1NMTGuFWHRygHS1AaTNMFI6fXTA"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "ba3be8c769ddef37",
+  "created_at": "2026-12-22T09:53:56.327183+05:30"
+}

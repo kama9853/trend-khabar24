@@ -1,77 +1,85 @@
 {
-  "title": "2026年の人気記事とメディアの動向：年間ランキングや編集方針が注目される",
-  "description": "2026年を振り返る各メディアの人気記事ランキングや、編集方針、注目されたトピックスをまとめました。",
-  "category": "メディア",
-  "image_query": "news media, digital journalism, annual report, reading articles",
+  "title": "MetaがAIエージェント連携機能「Museネットワーク」を発表",
+  "description": "Metaが発表した新機能「Museネットワーク」は、AIエージェント同士が連携し、家族や同僚との予定調整を自動化する仕組みです。",
+  "category": "テクノロジー",
+  "image_query": "Meta AI agent technology, artificial intelligence network, digital calendar management",
   "keywords": [
-    "2026年 人気記事",
-    "メディア動向",
-    "年間ランキング",
-    "編集方針",
-    "デジタルニュース"
+    "Meta",
+    "Museネットワーク",
+    "AIエージェント",
+    "予定調整",
+    "テクノロジーニュース"
   ],
   "paragraphs": [
-    "2026年を締めくくるにあたり、各メディアが年間を通じて読者の関心を集めた「人気記事」やトピックスを発表しています。MONOistでは無償3D CADに関する記事が首位を獲得し、日経クロストレンドではマーケティングや若者の消費行動に関する記事が注目されました。また、広島県公式ホームページなど各自治体やメディアでも、その年を象徴するトピックスを振り返る動きが見られます。",
-    "メディアのあり方についても議論が続いています。朝日新聞によると、文春オンラインの編集長は「こたつ記事（ネット上の情報をまとめただけの記事）」を作成しないという編集方針を語りました。一方で、noteでは有料記事の購読を促進するキャンペーンが実施されるなど、質の高いコンテンツ提供と収益化の両立が各社で模索されています。"
+    "Metaは、AIエージェント同士が相互に連携する新機能「Museネットワーク」を発表した。この機能により、AIがユーザーの家族や同僚のAIエージェントと直接やり取りを行い、複雑な予定調整を自動化することが可能となる。",
+    "テクノエッジの報道によると、このネットワークでは相手ごとに情報の共有範囲を設定できる仕様となっている。AIを活用した効率的なスケジュール管理ツールとして、今後の展開が注目される。"
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    5,
-    6,
-    8,
-    10
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "朝日新聞 - 「こたつ記事」は作らない 「文春オンライン」編集長が語る編集方針 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qVENRMnR1N0Q3NUdETU90Nk5LNF82eTFSTnZKY3pnbzd2TWd6eEFHNUtrWF9JRVFtY3ZZcUY0clJpd1ZjUldRUVd5a1JuUl9WSGQzR1JUNFVPeEVQN0lFRnpqbDZKZXM?oc=5"
+      "title": "Yahoo!ニュース - Meta、AIエージェント同士がつながる新機能「Museネットワーク」 予定を自動調整（ケータイ Watch）",
+      "url": "https://news.yahoo.co.jp/articles/081d41b40baf6bfd9c106797dcf3555066ba5325"
     },
     {
-      "title": "MONOist - AIモデリングもできる無償3D CADの話題が首位に！ 2026年の人気記事TOP10：メカ設計 年間ランキング2026（1/4 ページ） - MONOist",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45YVZybklxR29RNERfc0pDTjllSzc4V21KZHFBdjg4VGs5UnZYTHZ4LUJORmZKZUxqZEpkanA5UTJNWXphT0ZoX2hLZWlhSjV4MWJpUFZhY2szNDRuQlFPVTlXN3RYMThITkkyd09tWQ?oc=5"
-    },
-    {
-      "title": "note - 「年末年始ポイントバックキャンペーン」がスタート！この機会に、気になっていた有料記事を読んでみませんか - note",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OaTVsSkZscXBKTWxCOUY3UjNJN1lWdFZPelZzN21QWDJYVkJXc0ZIaWpNS25NQUdFQm1UTkJWQ0hMSFY5dmE3aFpybEowdw?oc=5"
-    },
-    {
-      "title": "日経クロストレンド - 【26年11月記事ベスト30】KARTE情報漏洩で変わるマーケ、若者消費「ドパ」「セロ」って何だ？ - 日経クロストレンド",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGpOVzQ5cXNmdm00a1dPOXYwanlnOEpHUUR5TDd3RmFlQ0laQ2RVQ0FVMDk2MFpmM3Jod295NkFFTmxXdXRXQW1OMnBwSjFhRFFQUWhBekM0T0VQWVBaZEZKdlZma2hWa1RQd1pybkR1WmpkQkhpeDJMakticDcyOWgzV0FxX1JzT1ow?oc=5"
+      "title": "テクノエッジ TechnoEdge - 「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整 共有範囲は相手ごとに設定",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ja",
   "country": "Japan",
   "geo": "JP",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "記事",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Thu, 17 Dec 2026 18:30:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 20:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUA5iuBWIMN4ysWnffmMby2zM7_2dyvNir96q13L_HAi_-bChV67N6GNylh7Q",
-    "source": "Yahoo!ニュース",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1ccG6R4jt9bDBKAEpzVUFHgc8P-3oAkGWHANnF5uGFilVtj1x0ypa7pLTsQY",
+    "source": "note",
     "publish_allowed": false,
     "related": [
       {
-        "title": "最もダウンロードされた写真は「W杯」と「りくりゅう」 2026年のスポーツ報道から見る、公式ビジュアルビジネスの構造と価値",
+        "title": "2026年「今日の注目記事」総集編！ベスト30本を発表します",
+        "source": "note",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1ccG6R4jt9bDBKAEpzVUFHgc8P-3oAkGWHANnF5uGFilVtj1x0ypa7pLTsQY"
+      },
+      {
+        "title": "Meta、AIエージェント同士がつながる新機能「Museネットワーク」 予定を自動調整（ケータイ Watch）",
         "source": "Yahoo!ニュース",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUA5iuBWIMN4ysWnffmMby2zM7_2dyvNir96q13L_HAi_-bChV67N6GNylh7Q"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkoKOYfsaBbnsy5G6BLlUUB_M5tpxYZbHrgU2CfVGtIR4ODKSxGiDW2xhgF2Q"
       },
       {
-        "title": "KYのウラナミ『2026フィナーレ』",
-        "source": "波伝説 サーフィン波情報",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA1Pz2I4Tiw2vMV3KN9Rol2nXaYwZSAL3T20HWehAlZhVDQ5X_-_NBr6fupdY"
-      },
-      {
-        "title": "【写真特集】写真で振り返る2026年 スポーツ、災害…歓喜と試練が交錯",
-        "source": "中日新聞Web",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQEI3k9IqLdno64yY4i42snyqc4eP1d7Xdizin3czsLGumaUrWfDiVY6eRSxE"
+        "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整 共有範囲は相手ごとに設定",
+        "source": "テクノエッジ TechnoEdge",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJtdwPzJrdaKW07-MJ0K7aU-N5u-e9d0BIrNzXvLHGQRZA4e_j8BkRjRhf8bY"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "slug": "2d3290dc1299fc26",
-  "created_at": "2026-12-18T08:23:20.390372+05:30"
+  "created_at": "2026-12-22T10:01:49.641784+05:30",
+  "image": {
+    "path": "images/2d3290dc1299fc26.jpg",
+    "image_version": 18,
+    "alt": "MetaがAIエージェント連携機能「Museネットワーク」を発表",
+    "source": "note",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 311,
+    "original_height": 162,
+    "output_width": 311,
+    "output_height": 162
+  }
 }

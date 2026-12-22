@@ -1,0 +1,89 @@
+{
+  "title": "NBA : Le Miami Heat s'impose face aux Chicago Bulls",
+  "description": "Le Miami Heat a remporté son match contre les Chicago Bulls sur le score de 128 à 122, confirmant sa victoire lors de la rencontre du 21 décembre 2026.",
+  "category": "Sport",
+  "image_query": "Miami Heat vs Chicago Bulls NBA game action",
+  "keywords": [
+    "Miami Heat",
+    "Chicago Bulls",
+    "résultat NBA",
+    "score Heat Bulls"
+  ],
+  "paragraphs": [
+    "Le Miami Heat a réussi à s'imposer face aux Chicago Bulls lors de la rencontre disputée le 21 décembre 2026. La partie s'est conclue sur un score final de 128 à 122 en faveur de la franchise de Miami.",
+    "Selon les rapports de presse, le Heat a su résister aux assauts de Chicago pour sécuriser cette victoire, malgré une fin de match marquée par une certaine tension sur le terrain."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5,
+    9
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Heat 128-122 Bulls (Dec 21, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910163"
+    },
+    {
+      "title": "Sofascore - Le Miami Heat résiste à Chicago et s'impose 128-122 après une frayeur tardive - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmJwUU1IWTZBOWZ4TWR1Y05Pd2dxQkVmNkZ5cWVsbWdTVDFfTmc0WjVEY2lXWlI0Ny1NeHhlYTczRnpSeFZCenZQc3RSdmVFakNmbzFDQW5DcmNwS3I2VHlaR3hJb0dIR3hkcTNrVWVUZW9FRGFXeGNBQUtNRHFnYUlGVkc3dmVoYl80Z3MzbmF1TWg4VmlkUTByaURVZTJIaHNscUdoT0Z3dklGVGZNenZSVU0?oc=5"
+    },
+    {
+      "title": "RDS - Bulls 122 - Heat 128 - RDS",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iNUZXQmhxa1V0MzdWWl94Q1VEMGUzSFlETmIwaFNiSkVaM2Zoa0hrdzBZdXVUdFVEeUVxMVdJSVhmSUpyOGF2TGpmOXlMdFdIaFJEeVBTS0t4Rk1Yd3hRVkpIUEdwSjBnQkVrS2s4azYyN2hteUZJRUNxMA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "heat – bulls",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 21 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2UgLe-5aAEkDkovTEB9BfqtVEGxDW1NeDNyflitbFt0hwK7MeWIy-XbZdvdA",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Heat 128-122 Bulls (Dec 21, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2UgLe-5aAEkDkovTEB9BfqtVEGxDW1NeDNyflitbFt0hwK7MeWIy-XbZdvdA"
+      },
+      {
+        "title": "Klay Thompson joins Stephen Curry in historic NBA 3-Point company",
+        "source": "BasketNews.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyqdWUK4KIxpNsLp4VIB9STJ9zxqVRBj-vpkl6CPmBsliGfWIchLPf-KEWDcg"
+      },
+      {
+        "title": "Giannis Antetokounmpo scores 24 in win over Bulls",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ47YmOC-9SmgjMsECSfTdI3ZsGMvW6wHB7qWDarn0oicDj4Prm-jgLvnpCBvk"
+      }
+    ]
+  },
+  "date": "2026-12-22",
+  "slug": "a266a97a3da02514",
+  "created_at": "2026-12-22T10:05:43.780452+05:30",
+  "image": {
+    "path": "images/a266a97a3da02514.jpg",
+    "image_version": 18,
+    "alt": "NBA : Le Miami Heat s'impose face aux Chicago Bulls",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}
