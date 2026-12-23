@@ -1,0 +1,89 @@
+{
+  "title": "Férias de jogadores de futebol: destinos luxuosos e repercussão",
+  "description": "Jogadores de futebol aproveitam o período de férias em destinos internacionais como Abu Dhabi, Disney e África, enquanto outros temas do esporte ganham destaque.",
+  "category": "Esportes",
+  "image_query": "professional soccer player on vacation",
+  "keywords": [
+    "férias jogadores de futebol",
+    "destinos férias jogadores",
+    "futebol brasileiro",
+    "notícias futebol"
+  ],
+  "paragraphs": [
+    "Com o encerramento das competições, diversos jogadores de futebol têm aproveitado o período de férias em destinos internacionais de luxo. Segundo reportagens do ge, SBT Sports e Terra, os atletas têm escolhido locais como Abu Dhabi, parques da Disney e roteiros de safári na África para descansar.",
+    "Além das viagens, o noticiário esportivo recente também abordou outros temas, incluindo a rotina de atletas, como o caso de um jogador do Atlético de Madrid que comentou sobre sua dieta, e movimentações no mercado de transferências do futebol brasileiro."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ge - Abu Dhabi, Disney e safári: veja os destinos de férias dos jogadores",
+      "url": "https://ge.globo.com/futebol/noticia/2026/12/23/abu-dhabi-disney-e-safari-veja-os-destinos-de-ferias-dos-jogadores.ghtml"
+    },
+    {
+      "title": "SBT Sports - Férias dos jogadores têm Disney, reencontro na NBA e F1",
+      "url": "https://sports.sbt.com.br/noticia/futebol-brasileiro/ferias-dos-jogadores-tem-disney-reencontro-na-nba-e-f1-em-abu-dhabi"
+    },
+    {
+      "title": "Terra - Brasil? Que nada! Jogadores curtem férias luxuosas em Abu Dhabi, Disney e África; veja",
+      "url": "https://www.terra.com.br/diversao/gente/brasil-que-nada-jogadores-curtem-ferias-luxuosas-em-abu-dhabi-disney-e-africa-veja,5c019723e6ea07a5a3d0f6f980386ef0yficrlzi.html"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jogador de futebol",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 11:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSbqlC59yWSSVFEdfOnUJTgLsIrf6xcGc-ZyiRKiV6344CZzWOt3poRmni-QE",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Abu Dhabi, Disney e safári: veja os destinos de férias dos jogadores",
+        "source": "ge",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSbqlC59yWSSVFEdfOnUJTgLsIrf6xcGc-ZyiRKiV6344CZzWOt3poRmni-QE"
+      },
+      {
+        "title": "Férias dos jogadores têm Disney, reencontro na NBA e F1",
+        "source": "SBT Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg2zrN0f9ZbDuTGPjUJ7-S8wD4GtHTbXrd39HBb5d2vKPtVKECziP7O4EORw"
+      },
+      {
+        "title": "Brasil? Que nada! Jogadores curtem férias luxuosas em Abu Dhabi, Disney e África; veja",
+        "source": "Terra",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKSDKA307MeTXU8fw8Bypf8Jx5XjvtONzqO7pYMTwNrN_zrlW1rVpU8xL45GQ"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "c172cbd1b8fc3be0",
+  "created_at": "2026-12-24T00:55:20.189846+05:30",
+  "image": {
+    "path": "images/c172cbd1b8fc3be0.jpg",
+    "image_version": 18,
+    "alt": "Férias de jogadores de futebol: destinos luxuosos e repercussão",
+    "source": "ge",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}
