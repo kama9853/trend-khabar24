@@ -1,0 +1,89 @@
+{
+  "title": "PETA solicita a NORAD modernizar el trineo de Santa Claus",
+  "description": "La organización PETA ha instado a NORAD a reemplazar los renos por un trineo eléctrico en su tradicional sistema de seguimiento navideño.",
+  "category": "Sociedad",
+  "image_query": "Santa Claus sleigh NORAD tracker",
+  "keywords": [
+    "NORAD Santa Tracker",
+    "PETA Santa Claus",
+    "seguimiento de Santa Claus",
+    "trineo eléctrico Santa"
+  ],
+  "paragraphs": [
+    "La organización People for the Ethical Treatment of Animals (PETA) ha solicitado formalmente al Mando Norteamericano de Defensa Aeroespacial (NORAD) que realice una actualización tecnológica en el trineo de Santa Claus. Según reportes de NBC Connecticut y The Hill, la petición busca que se retire a los renos, incluyendo a Rudolph, y se sustituya el medio de transporte tradicional por una alternativa eléctrica.",
+    "Esta solicitud se produce en el marco de la temporada navideña, durante la cual NORAD mantiene activo su popular sistema de seguimiento del recorrido de Santa Claus. Mientras la organización animalista presiona por este cambio bajo el argumento de retirar a los animales de esta labor, diversos medios internacionales han destacado las herramientas digitales disponibles para que las familias sigan el trayecto de Papá Noel en tiempo real durante la Nochebuena."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC Connecticut - PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph",
+      "url": "https://www.nbcconnecticut.com/holidays/peta-norad-to-santa-sleigh-electric-upgrade-retire-rudolph/3807333/"
+    },
+    {
+      "title": "The Hill - PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
+      "url": "https://thehill.com/homenews/administration/6294189-peta-norad-santa-sleigh-criticism/"
+    },
+    {
+      "title": "People for the Ethical Treatment of Animals (PETA) - Release Rudolph! PETA Asks NORAD to Give Santa’s Sleigh an Electric Upgrade",
+      "url": "https://www.peta.org/media/news-releases/release-rudolph-peta-asks-norad-to-give-santas-sleigh-an-electric-upgrade/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "santa tracker",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMSJwjQt5OCi--HLqrJ194j1o-mrXiS6UtGVHKiTgce0nDFreKVRAdWJX9uU",
+    "source": "NBC Connecticut",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph",
+        "source": "NBC Connecticut",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMSJwjQt5OCi--HLqrJ194j1o-mrXiS6UtGVHKiTgce0nDFreKVRAdWJX9uU"
+      },
+      {
+        "title": "PETA urges NORAD to ‘retire the reindeer’ for Santa tracker",
+        "source": "The Hill",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5GhIU6-y5Vf8T8DYno4smzrqn7zkjhK03LGM7C9bNgctjpgvXm6SLrX62qjQ"
+      },
+      {
+        "title": "Release Rudolph! PETA Asks NORAD to Give Santa’s Sleigh an Electric Upgrade",
+        "source": "People for the Ethical Treatment of Animals (PETA)",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSsZki3fGxvOevktMSb-vr41NbglTH9OwSkOd8gKkMyX2a8VosnekQujHFQa4"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "384fdd4155e29bb0",
+  "created_at": "2026-12-24T00:27:49.049128+05:30",
+  "image": {
+    "path": "images/384fdd4155e29bb0.jpg",
+    "image_version": 18,
+    "alt": "PETA solicita a NORAD modernizar el trineo de Santa Claus",
+    "source": "NBC Connecticut",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

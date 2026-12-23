@@ -1,0 +1,89 @@
+{
+  "title": "World Health Organization Issues Update on COVID-19 Vaccine Composition",
+  "description": "The World Health Organization has released updated guidance regarding the composition of COVID-19 vaccines as health authorities monitor circulating variants.",
+  "category": "Health",
+  "image_query": "COVID-19 vaccine vial, medical professional, laboratory research",
+  "keywords": [
+    "COVID-19 vaccine update",
+    "WHO vaccine guidance",
+    "SARS-CoV-2 variant vaccine",
+    "COVID-19 vaccine composition"
+  ],
+  "paragraphs": [
+    "The World Health Organization (WHO) has released an update concerning the composition of COVID-19 vaccines. According to the organization, current COVID-19 vaccinations remain effective, even as health officials continue to monitor the evolution of the virus.",
+    "The announcement follows the release of a COVID-19 vaccine antigen composition statement on December 22, 2026. This guidance is part of ongoing efforts to ensure that immunization strategies remain aligned with the latest circulating variants of the SARS-CoV-2 virus."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization (WHO) - Update to COVID-19 vaccine composition",
+      "url": "https://www.who.int/news/item/23-12-2026-update-to-covid-19-vaccine-composition"
+    },
+    {
+      "title": "France 24 - WHO says Covid jabs still effective",
+      "url": "https://www.france24.com/en/live-news/20261223-who-says-covid-jabs-still-effective"
+    },
+    {
+      "title": "Mirage News - COVID-19 Vaccine Antigen Composition Statement 22 December - Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMm0zd3lGeEdYd0hEU3pETE5XOG9qRXRPZ2dZS19ZZFYzeEtrYWZHOWdjOF9ZUFpiTmhmZ3k5MU5CWi1naTRvNFhLWjI5TjRmN3JCUVpaUnRqWTQ5aFJVazUtSW1SN0pYdDdBSmpzOFppMndhc1d5TGVCTnR4RzdsWVk2T3pCUDhSWVE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sars-cov-2 variant vaccine updates",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhBily4GZv7L9J8DiQ4YF6ONa5dRjsc20WJYAb3b6RmM6mxATbqD6OnsG5RfU",
+    "source": "World Health Organization (WHO)",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Update to COVID-19 vaccine composition",
+        "source": "World Health Organization (WHO)",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhBily4GZv7L9J8DiQ4YF6ONa5dRjsc20WJYAb3b6RmM6mxATbqD6OnsG5RfU"
+      },
+      {
+        "title": "WHO says Covid jabs still effective",
+        "source": "France 24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-2maRuK1lEmc5w9xCBoVJvQGR0TFThLMAYpsBO-CxxTXo6O4CeEHO8_J4bps"
+      },
+      {
+        "title": "Statement on the antigen composition of COVID-19 vaccines",
+        "source": "World Health Organization (WHO)",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBs9OfmszPXA5qu0FwHl-DK4kzNM7c7TkuPYK0PLSiRyLMmCKgSrlW0cYh2vA"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "467c03467c9eef68",
+  "created_at": "2026-12-24T00:11:04.749778+05:30",
+  "image": {
+    "path": "images/467c03467c9eef68.jpg",
+    "image_version": 18,
+    "alt": "World Health Organization Issues Update on COVID-19 Vaccine Composition",
+    "source": "World Health Organization (WHO)",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

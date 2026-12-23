@@ -1,0 +1,66 @@
+{
+  "title": "Dois homens são presos por maus-tratos a égua em Campina Grande",
+  "description": "Polícia de Campina Grande prende dois homens suspeitos de cometerem maus-tratos contra uma égua que passou mal sob forte sol.",
+  "category": "Policial",
+  "image_query": "horse animal welfare police investigation Brazil",
+  "keywords": [
+    "maus-tratos a animais Campina Grande",
+    "prisão Campina Grande",
+    "polícia Campina Grande",
+    "maus-tratos égua"
+  ],
+  "paragraphs": [
+    "Dois homens foram presos em Campina Grande, na Paraíba, sob suspeita de maus-tratos a uma égua. Segundo informações do G1 e do portal PB Agora, a prisão ocorreu após o animal passar mal enquanto estava exposto a um forte sol.",
+    "O caso mobilizou as autoridades locais, que realizaram a detenção dos envolvidos. As investigações sobre as condições em que o animal era mantido seguem sob acompanhamento das forças de segurança da região."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Dois homens são presos suspeitos de maus-tratos a égua",
+      "url": "https://g1.globo.com/pb/paraiba/videos-jpb1/video/dois-homens-sao-presos-suspeitos-de-maus-tratos-a-egua-15359081.ghtml"
+    },
+    {
+      "title": "pb agora - Polícia prende homens por maus-tratos após égua passar mal sob forte sol em CG",
+      "url": "https://www.pbagora.com.br/noticia/policial/policia-prende-dois-homens-por-maus-tratos-apos-egua-passar-mal-sob-forte-sol-em-cg/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "campina grande",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 09:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5MQKM0a1-JeXf9XRMhEMYCP_zyNZwSzY4Wgrg_mOuscadOFhVlyRJMAH0DqQ",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dois homens são presos suspeitos de maus-tratos a égua",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5MQKM0a1-JeXf9XRMhEMYCP_zyNZwSzY4Wgrg_mOuscadOFhVlyRJMAH0DqQ"
+      },
+      {
+        "title": "Dois homens são presos por maus-tratos a égua em Campina Grande; Aves silvestres são apreendidas",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScJL3CwiMPJuIU7uMLylvSgxAiMp6oEOir_UdPWuKQTDpmJOtejbIh2_ZmW-U"
+      },
+      {
+        "title": "Polícia prende homens por maus-tratos após égua passar mal sob forte sol em CG",
+        "source": "pb agora",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwW3ChKI2y-9ZSjOGi1UdRh3XsUI7BR4jryX2w8zxLr6WoINi82VN21lTZUpo"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "98c43ea13cb1e573",
+  "created_at": "2026-12-24T00:27:57.593756+05:30"
+}

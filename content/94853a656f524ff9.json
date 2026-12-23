@@ -1,0 +1,77 @@
+{
+  "title": "ユナイテッドアローズで約542万人の個人情報漏えい、不正アクセスにより発生",
+  "description": "ユナイテッドアローズのEC管理・分析システムへの不正アクセスにより、約542万人分の個人情報が流出したことが判明しました。クレジットカード情報の一部や購入履歴も含まれています。",
+  "category": "社会",
+  "image_query": "United Arrows store front, cybersecurity data breach, IT security, shopping bag",
+  "keywords": [
+    "ユナイテッドアローズ",
+    "個人情報漏えい",
+    "不正アクセス",
+    "顧客情報流出",
+    "セキュリティ"
+  ],
+  "paragraphs": [
+    "ユナイテッドアローズは、同社のEC管理・分析システムに対する不正アクセスが発生し、約542万人分の個人情報が漏えいしたことを明らかにしました。複数の報道機関によると、流出した情報には顧客の個人情報のほか、クレジットカード情報の一部や購入履歴などが含まれているとのことです。",
+    "日本経済新聞やNHKなど複数のメディアが報じており、同社のシステムがサイバー攻撃を受けたことによる被害とされています。企業側は詳細な調査を進めており、影響を受けた顧客への対応が求められています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+      "url": "https://news.yahoo.co.jp/articles/9d250793d9aaa73783a9bc21523011c99ba81190"
+    },
+    {
+      "title": "CNET Japan - ユナイテッドアローズ、約542万人分の個人情報流出 カード番号の一部や購入履歴も",
+      "url": "https://japan.cnet.com/article/35256815/"
+    },
+    {
+      "title": "日本経済新聞 - ユナイテッドアローズ、542万人の顧客情報漏洩 一部にカード情報も - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByaDIzWlB3TWNMdUlqMVRaY2NGTnpSamNQNTJHN2lEZVRxQV82NlNPOGc5ZkwyaG9BcVJ0WWE0ejl0TXdXbmd2WThXMXVCTDNuUlZ4Qy1Ta3V3N21CZ0tyNEJUR09iUTFVUWFOaA?oc=5"
+    },
+    {
+      "title": "NHKニュース - ユナイテッドアローズ 540万人余情報漏えい クレカ番号一部も | NHKニュース | サイバー攻撃、ＡＩ・ネット・ＩＴ、企業・経営 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSHlsdGtIMGdzZkt3Y0xHSjBDbFI2X0gxbWxEU1JwNkVJdkVQVGtxMmFOOTNpaGpQWEFTRkRZbWVYWjFuS1dPY2k2dVNTZFg5TkZveWU2aVhuYm55NUVN?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ユナイテッドアローズ",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSwkMLsVHmA2iOicW0QHIwFmiT8q2_INK49Rwh4gsqgqcTDQj_lmuACDKLml0",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ユナイテッドアローズ、約542万人の個人情報漏えい クレカ情報の一部も EC管理・分析システムに不正アクセス",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSwkMLsVHmA2iOicW0QHIwFmiT8q2_INK49Rwh4gsqgqcTDQj_lmuACDKLml0"
+      },
+      {
+        "title": "ユナイテッドアローズ、約542万人分の個人情報流出 カード番号の一部や購入履歴も",
+        "source": "CNET Japan",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT25vouNaMaidAvYviC5mhAFoFuLbaxPymTeoCAm__VX_F9-rOEL259fAmwExE"
+      },
+      {
+        "title": "ユナイテッドアローズに不正アクセス、約542万人分の個人情報が漏えい カード番号の一部や購入履歴も",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD6WutP6FgVwjzOE2A4ZeJ4BS4Df7QwPHAJ0VypYX5hvVEh9WdKVfaESP9UDo"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "94853a656f524ff9",
+  "created_at": "2026-12-24T00:19:11.930159+05:30"
+}

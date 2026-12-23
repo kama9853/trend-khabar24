@@ -1,0 +1,76 @@
+{
+  "title": "Finnish Air Force shoots down suspected drone in airspace",
+  "description": "The Finnish military has confirmed that fighter jets intercepted and destroyed an unmanned object that entered Finnish airspace from Russia.",
+  "category": "World News",
+  "image_query": "Finnish Air Force F-18 Hornet, Finnish military aircraft, Finnish flag",
+  "keywords": [
+    "Finland drone",
+    "Finnish airspace violation",
+    "Finnish Air Force",
+    "unmanned object shot down"
+  ],
+  "paragraphs": [
+    "The Finnish Air Force has shot down an unmanned object that violated the country's airspace. According to reports from multiple international outlets, including Yle and France 24, the military confirmed that the object had crossed into Finnish territory from Russia before being intercepted by fighter jets.",
+    "While initial reports identified the target as a suspected drone, some sources, such as the Los Angeles Times, noted that the object could have been a drone or a missile. The incident has prompted a security response as authorities continue to monitor the situation along the border."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    3,
+    7,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yle - Finland shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893"
+    },
+    {
+      "title": "Euronews.com - Finland's military says shot down object came from Russia - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmd6X3hEdG93RTZ5WG94UVNZT2NMbU5rdnBWNFN6QjdlY0VjWnJ3ekpxZkFIN01WNllTQ185MkNpR25yTm1ZY2gwTEZhZlVOajRNbkpJMlIwM3VVWTFhN3BrRVRkeWQyT3h1aU1HZmRxU3ZyNEUyOXA5ZmR5UzR3ZnRRWU5SZGc4bDByMVdEUGVRRndXYkJoSWctMjNXV2VILUVYeWxILXoybEI3?oc=5"
+    },
+    {
+      "title": "France 24 - Finland's air force says it shot down unmanned object that crossed from Russia - France 24",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYjZTT2wxSFRuYXRXa3ZtZVFjaDl2bVgxQlN5T1dnSTJMVHNFSTFGQUJLdGZPcEVLR2RfOFRidWUxaDBqb09ya1pHbDRkNFJNTHpHNDlXZGN1SjhuRnk3OFJoZnczZk5aV2pCUks2bFF2c1RCbVNjVWNmVkpYRUNRd29NTGpLM2ptdDZzQWxwc01MVzVSWXJralVYM3BSY01WT0E?oc=5"
+    },
+    {
+      "title": "Los Angeles Times - Finnish fighter jets shoot down suspected drone or missile in country’s airspace - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa25tZTk4Q0hXYUFYQmxEUHE5M2tBdlRzcXJZNHluT0VlX2k2RWNZMzIwTVNOTWZRbmdxMnNNNjFOUlE1VjQwSmQxdVpzRHhwWWlZNmUxQUplRGhZUVhjaHlKLUpTUXd3M2o2aTM0MU9hU0N6Ny11bDVOYmVRVE4tU0JnSWR0c0d4eHp5VHBCSGU3Z3N4d2NERUpiT054VjF2N29NR2k3M3ZLUHNlUU9qMzltWlhfNFBEaUtwZkF5S3djd05vVkxwMU9ucGhodw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "finland drone",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw8aUNRS4tvsKiIJqIdxAkeOMGdKbvbYV413sE1IVSBNGv1SPVs4a2P8JCSfI",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Finland air force shoots down unmanned object",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw8aUNRS4tvsKiIJqIdxAkeOMGdKbvbYV413sE1IVSBNGv1SPVs4a2P8JCSfI"
+      },
+      {
+        "title": "Ukraine war latest: Fighter jets shoot down unmanned aircraft over Finland - as 20 people killed by Russian attacks",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOhR17PmXlJirdH9eMn0C62vihXGHLjz0J48QMTeQ4_DdWLGIqzVn7Rl6sZT0"
+      },
+      {
+        "title": "Finland shoots down probable drone suspected of violating Finnish airspace",
+        "source": "Yle",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICrrHdhrnJtWJlL5z24ZmAQT86-hRp0lhUsEnW6tpC6LqdDewDgKyNWtqPq0"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "025a471be5f0c392",
+  "created_at": "2026-12-24T00:12:59.849281+05:30"
+}

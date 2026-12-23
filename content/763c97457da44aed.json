@@ -1,0 +1,105 @@
+{
+  "title": "Investitionen und Infrastrukturprojekte an deutschen Bahnhöfen",
+  "description": "Aktuelle Entwicklungen an deutschen Bahnhöfen: Von Millionenförderungen für Tunnelbau und Barrierefreiheit bis hin zu neuen Park-and-Ride-Anlagen.",
+  "category": "Regionalnachrichten",
+  "image_query": "modern German train station architecture, railway construction site, public transport infrastructure",
+  "keywords": [
+    "Bahnhof Modernisierung",
+    "Infrastrukturprojekte Bahn",
+    "Bahnhof Gablingen",
+    "Bahnhof Günzburg",
+    "Bahnhof Reinfeld"
+  ],
+  "paragraphs": [
+    "An verschiedenen Bahnhöfen in Deutschland stehen umfangreiche Investitionen in die Infrastruktur an. Wie die Augsburger Allgemeine berichtet, unterstützt der Freistaat Bayern den geplanten Tunnelbau am Bahnhof Günzburg mit einer Millionenförderung. Auch der Bahnhof Gablingen erhält finanzielle Mittel für einen neuen Zugang im Osten, wie BSAktuell und HITRADIO RT1 übereinstimmend melden.",
+    "Weitere Projekte betreffen die Modernisierung und den Ausbau der Anlagen: In Reinfeld fließen laut den Lübecker Nachrichten rund 1,78 Millionen Euro in eine neue Park-and-Ride-Anlage. Während in Emsdetten eine Schnellladestation am Bahnhof installiert wurde, bleibt der barrierefreie Umbau am Bahnhof Weiden nach Angaben des Oberpfalzechos derzeit noch unbestätigt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Augsburger Allgemeine - Geplanter Tunnel am Günzburger Bahnhof: Freistaat schießt mehrere Millionen Euro zu",
+      "url": "https://www.augsburger-allgemeine.de/guenzburg/bahnhof-guenzburg-millionenfoerderung-fuer-geplanten-tunnel-durch-den-freistaat-115939533"
+    },
+    {
+      "title": "BSAktuell - Bahnhof Gablingen: Rund drei Millionen Euro für neuen Zugang im Osten",
+      "url": "https://bsaktuell.de/regionalnachrichten/landkreis-stadt-augsburg/bahnhof-gablingen-rund-drei-millionen-euro-fuer-neuen-zugang-im-osten/379456/"
+    },
+    {
+      "title": "HITRADIO RT1 - Bahnhof Gablingen bekommt Finanzspritze",
+      "url": "https://rt1.imsueden.de/bahnhof-gablingen-bekommt-finanzspritze-912086/"
+    },
+    {
+      "title": "Oberpfalzecho - Bahnhof Weiden: Barrierefreier Umbau noch nicht bestätigt - Oberpfalzecho",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mQ2I1SGVYYTFLa0g4cC1fd3dyMVIzanlwM09lVGNhVkluWmljc3M5MU42Tks1UHBSTjA0ZW5CdlNkWk5FVW9mNVFLZU93eUdnY01TU011c1FacWo5VzJNeEk2eC1FWmZRV3IzQm1aOC1RWUN4WG5v?oc=5"
+    },
+    {
+      "title": "Lübecker Nachrichten - Reinfeld: 1,78 Millionen Euro für neue Park+Ride-Anlage am Bahnhof - Lübecker Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLVZmbHM4QXRLdjVDT2I2MU1VTUVDcUJCSWhVSUduRGNXR2pxMk9nblZsbk1DdUwxRF9Gd2REZERhZnh2dzQybld1bG5KNmxqeWFuYkU2TXQ0VGdONlBmb1Q0TVR5RmxfeFV0NjNsU3Fwbk9xeklFWmdaczctVlNMbUtOV3Rrd0VzQWotaERKU280NmhmeW80LXZhempqQlZ2UWdsOTNxTHdpYndKaVNPMnp3dWt5bFp1V1B5U0hKMkp1QXJYZHVQOGJVak1kR2FsV2VFU3NJVdIB8wFBVV95cUxQOGpQMERhUUx0OVR4eXNqcUR5cm9qRENvMjFnTVdOQVN6cHN1VjZsZ056SGlqSkFVMU1iUXdySFNXb1pveDktRlFQWUhwWlBqclYycGpMV18zNTRfRHFvcXNwUi1MN2hfbkdWZ3NkeXRDcHJFc0dGclFYR3VTLW5ObHZya3ZHTV92U09IVmYtQnUzZktFT0VfU3ZralhlRWhNdUw0RE1Ba0R6alFvX1NkaUpOd0R4bzhYX3FHTnBwNnMzcE93LWg1UW44NnNIekx6T1FlOEVERVFmZGs4YzY5RlpWRFNpYldkS2JuM0hqUDN4d00?oc=5"
+    },
+    {
+      "title": "radio rst - Schnellladestation am Emsdettener Bahnhof - radio rst",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa1RXQmt3ZUtFMVg2THpyX0plSU1makh2aXN3a3hPMmptYkNLRXAyUjhDbDR2R0NjUVdFanRqQV9WZGdUYjZzSGdVVU4yRkJvaGhLRUk2SFBiLTNJQzlEd1o5SENqSjZIT2I1WDEybGpqWGZ1aXd4N1hWOUoyaXh0UnRKSXJiT09Z?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bahnhof",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnsUeSRWEB3Fb9z9KEmqgZg1cMXFmceeXGFZgUC08plxdWRrUB7B0Uk9LxKbw",
+    "source": "Augsburger Allgemeine",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Geplanter Tunnel am Günzburger Bahnhof: Freistaat schießt mehrere Millionen Euro zu",
+        "source": "Augsburger Allgemeine",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnsUeSRWEB3Fb9z9KEmqgZg1cMXFmceeXGFZgUC08plxdWRrUB7B0Uk9LxKbw"
+      },
+      {
+        "title": "Bahnhof Gablingen: Rund drei Millionen Euro für neuen Zugang im Osten",
+        "source": "BSAktuell",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvwaWP7aH8dSdNbkdy2oyKSg2vQv30FPHy1_90TJjiUpj4q-WeBEUFByKkA8A"
+      },
+      {
+        "title": "Bahnhof Gablingen bekommt Finanzspritze",
+        "source": "HITRADIO RT1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ZX7XXt7ytJngXxbJdaa2Nf1E-Ssnwbl5t3To7cFZzpniE34axXP9EY1Rla0"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "763c97457da44aed",
+  "created_at": "2026-12-24T00:20:04.839916+05:30",
+  "image": {
+    "path": "images/763c97457da44aed.jpg",
+    "image_version": 18,
+    "alt": "Investitionen und Infrastrukturprojekte an deutschen Bahnhöfen",
+    "source": "Augsburger Allgemeine",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

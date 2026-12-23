@@ -1,42 +1,33 @@
 {
-  "title": "هجوم حوثي يستهدف ميناء جازان في السعودية",
-  "description": "تقارير تشير إلى تعرض ميناء جازان في المملكة العربية السعودية لهجوم من قبل جماعة الحوثي، مما أسفر عن وقوع إصابات وأضرار.",
-  "category": "أخبار دولية",
-  "image_query": "Jazan Port Saudi Arabia, Houthi attack aftermath",
+  "title": "التحالف يعترض هجمات جوية للحوثيين باتجاه السعودية",
+  "description": "أعلن التحالف العربي عن اعتراض صاروخ وطائرات مسيرة أطلقها الحوثيون باتجاه المملكة العربية السعودية، في ظل استمرار التوترات الأمنية.",
+  "category": "أخبار أمنية",
+  "image_query": "Saudi Arabia defense system, military interception, Patriot missile",
   "keywords": [
-    "هجوم ميناء جازان",
-    "السعودية والحوثيين",
-    "أمن الموانئ السعودية",
-    "تطورات الأوضاع في السعودية"
+    "التحالف العربي",
+    "الحوثيون",
+    "السعودية",
+    "اعتراض صاروخ",
+    "طائرات مسيرة"
   ],
   "paragraphs": [
-    "أفادت تقارير إعلامية بتعرض ميناء جازان في المملكة العربية السعودية لهجوم من قبل جماعة الحوثي، مما أدى إلى وقوع أضرار في المنشأة ومقتل عامل جراء الهجوم، وفقاً لما نقله مركز \"سوث 24\".",
-    "وقد أثار هذا الهجوم إدانات دولية، حيث استنكرت الأردن الحادثة، في حين أكد المتحدث باسم التحالف تنفيذ ضربات جوية مركزة على مواقع حوثية في تعز رداً على التصعيد، بحسب ما أوردته صحيفة \"الدستور\" وصحيفة \"صراحة الإلكترونية\"."
+    "أفادت تقارير إخبارية نقلاً عن الجزيرة نت، أن قوات التحالف العربي نجحت في اعتراض صاروخ باليستي وطائرتين مسيرتين أطلقها الحوثيون باتجاه الأراضي السعودية.",
+    "كما أشارت تقارير إضافية من المهرية نت إلى استهداف الحوثيين لمعسكر سعودي، حيث تمكن التحالف من اعتراض الطائرة المسيرة المستخدمة في الهجوم، دون ورود تفاصيل إضافية حول وقوع إصابات أو أضرار مادية."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    2,
-    8,
-    9,
+    6,
     11
   ],
   "sources": [
     {
-      "title": "দৈনিক ইনকিলাব - হুথি হামলায় ক্ষতিগ্রস্থ সউদী আরবের জাজান বন্দর",
-      "url": "https://dailyinqilab.com/international/news/977248"
+      "title": "الجزيرة نت - التحالف يعترض صاروخا ومُسيرتين أطلقها الحوثيون باتجاه السعودية - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTXNQM3dCcU8wVFFaYkFVeExZYVVlUVVxR2FIS2k4V1VqUXFLdEdLZEhodi1fcVFvTk94OWlqVk1OY0EwYXlzdzlaYUZXbFJ4SGR3QWpwRy1kMVVfU3ZseGFldVJFSF96c01fcVFaa0JPMXFZeXdicjZRWkVlYWtrQ185NGg3cUY3X0hGUGhKQVFlTnJlaDVtOS03dmlUOElRakdEZlgxT0UzS2VmNDBJdk1Gb2dkbXUwN2tkR0NhS1ZMN2hlTEZBbWlJeEh0ZGdiVWF0QUhtUXlMSFJUUUtXdlFVMjBQU3ZrenZJVEp5a01QdXhWN1pBbEg4ZEZqd09pUjFIQVZETHp3Wl9yNWdvQTQ5ZENSN0FuRHdWMUNDZDlUWVFiTTdxbmVCQVNMMW40MVdwSDJDbHR2d2V1OHY4Y185VU93ZVY1SHB4T2dXMW5XdEE?oc=5"
     },
     {
-      "title": "جريدة الدستور - Jordan Slams Houthi Attack on Saudi Arabia’s Jazan Port - جريدة الدستور",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXI4S0VBaEp1TG0xdjJkaUtuY0drWEFHaHF2WnZpSGx5WFZiRE80MWZpeVVEcFpXSjlydVREY05VN1RrdXN6cmk3UjNVLUdvQ2owblFRWjhvdzBzcDF2d0dqNXFjZHI1LXVQT2hMZFk2UDZKV2MwMzNWUFVXLUpDc09BNG1nbkxvbnZONGQ5aEFOUEdSaWVBcFcxUUNaNGdGM0syY19BeW9mZw?oc=5"
-    },
-    {
-      "title": "مركز سوث24 - Houthi Attack Kills Worker at Saudi Port as Fighting Intensifies in Taiz - مركز سوث24",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zS2RoX21nS0hiUnZmdm1sSUhYU0lWSkNrdFQxU3YwN0VLQTdhRVlmOVh5TTJSUHdaWTlNaTBDOExHeGVQeTVpVkJCNnpzODJJdFRvNQ?oc=5"
-    },
-    {
-      "title": "صحيفة صراحة الالكترونية - المتحدث باسم التحالف: تنفيذ ضربات جوية مركزة على مواقع حوثية في تعز - صحيفة صراحة الالكترونية",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOX0hITW9QRVRUd2VPeDBLN3JDd0laSW1lZk4wSEtRRzN0WG9JZkQ1TnpxcUhlYVJDZ0txWHpYWUJaanNRdGZHdUQ0WkpEdDhkXzlxS2lrTFVEekhDdVJSWGN1OGpXZk9jMDdJbEk1eTF6cE1OVjJuMUdSd29qb1NHcXN0RTJoc0xjZnpGM3RyV3RoNEg0RFl5TklQZmlTZEVLQmFvWFJEN0E1cEtJZzc1MVNGRHEyd3FCZ2dVTzdjZXNUcFZlbENMSjZRRnU5T0p2eTg2QnNjc2lpcExOczBPOEc0azF5dFZmRHF3empQX0lNM3ZPZkwtMGlRT2ZzTmNWUWxYYXY4M3lpWENXZEF1VW81VEp4QU4xZXBNU2pQR2pwb3phT3ZfNkltd09INU9peXRxeVJ3UHNLYzRPN05HWk13?oc=5"
+      "title": "المهرية نت - Houthis Target Saudi Camp; Coalition Intercepts Drone - المهرية نت",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzZWcnI2T1dsMG9QWjhNc3pLX3AwTHUxbFhTYWd1cjc2WThXVHlUcHBwMmV4Y1FsNERRbFVreDl2RERJeW4xSm1vVGw2cnFUcS1ibTVnQjVqWkNnVnUxWTM1bFcwalkzdmhzS3RRandnN2RsNTlEV1JMbjgtVG1iT1p6b1lXM3M?oc=5"
     }
   ],
   "published": false,
@@ -47,30 +38,30 @@
   "topic": "সৌদি আরব",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Mon, 21 Dec 2026 19:20:00 -0800",
+  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwTCASbwJzCtEP4kPgfNtYlrnfTxYJS1qkHdJoO8VGIbh_oEvAMgBiPl2de2A",
-    "source": "কালবেলা",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVBvFnvt83Le_mwaoZ0uDgtdewqEyo0M6S5rBLASzT9QcgWE0IWJGl-uDmw-0",
+    "source": "thenews24.com",
     "publish_allowed": false,
     "related": [
       {
-        "title": "রাজধানী রিয়াদসহ আশপাশের এলাকায় জরুরি সতর্কতা জারি",
-        "source": "কালবেলা",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwTCASbwJzCtEP4kPgfNtYlrnfTxYJS1qkHdJoO8VGIbh_oEvAMgBiPl2de2A"
+        "title": "যৌথভাবে যুদ্ধবিমান ও ড্রোন উৎপাদন করতে চায় সৌদি-তুরস্ক",
+        "source": "thenews24.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVBvFnvt83Le_mwaoZ0uDgtdewqEyo0M6S5rBLASzT9QcgWE0IWJGl-uDmw-0"
       },
       {
-        "title": "হুথি হামলায় ক্ষতিগ্রস্থ সউদী আরবের জাজান বন্দর",
-        "source": "দৈনিক ইনকিলাব",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9OFfOm-qM08THInOVWLrs0oP29rcN6h2hK9KYEIGbvHp3EUuM5VhkGDoqF0"
-      },
-      {
-        "title": "সৌদিতে তিন বিদ্যুৎকেন্দ্রে হামলার দাবি হুতিদের",
+        "title": "যুদ্ধবিমান ও ড্রোন যৌথভাবে তৈরি করতে চায় তুরস্ক ও সৌদি আরব",
         "source": "দৈনিক এদিন",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdZy_ZLtLBvTEhNSaGAQ1ykB3jWfJyEvOzsP-x6_W69RYKbfAjsk6E7emdEQA"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ4b79ezDtb9g3yiM3gdAIOrb3Pu9F-dF2goS_1mr2xh8su95t5w12y2hJGCc"
+      },
+      {
+        "title": "যৌথ অস্ত্র উৎপাদনের আলোচনায় দুই প্রভাবশালী মুসলিম দেশ",
+        "source": "Bangla Tribune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOrqMzDlbaPeEU58nFh19dEVEeKDhC8P8B30IUzg85E6wTfSOxr2vNftyTLe0"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "slug": "a94254de7da24dc6",
-  "created_at": "2026-12-22T10:52:37.404015+05:30"
+  "created_at": "2026-12-24T00:28:06.155152+05:30"
 }

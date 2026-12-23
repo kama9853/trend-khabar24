@@ -1,0 +1,89 @@
+{
+  "title": "Spezialkräfte beenden Polizeieinsatz in Nordhofen",
+  "description": "In Nordhofen kam es zu einem größeren Polizeieinsatz, bei dem Spezialkräfte einen 49-jährigen Mann in Gewahrsam nahmen, nachdem dieser sich zuvor in einer Scheune verborgen hatte.",
+  "category": "Nachrichten",
+  "image_query": "German police special forces operation, police car, rural area",
+  "keywords": [
+    "Polizeieinsatz Nordhofen",
+    "Spezialkräfte Nordhofen",
+    "SEK Einsatz Nordhofen",
+    "Polizei Westerwald"
+  ],
+  "paragraphs": [
+    "In der Gemeinde Nordhofen kam es zu einem größeren Polizeieinsatz, bei dem Spezialkräfte der Polizei involviert waren. Wie unter anderem der WW-Kurier und 56Aktuell berichten, wurde ein 49-jähriger Mann von den Einsatzkräften in Gewahrsam genommen.",
+    "Zuvor hatte sich der Mann laut Informationen der Rhein-Zeitung in einer Scheune verborgen, was den Großeinsatz der Polizei auslöste. Über die Hintergründe des Vorfalls liegen derzeit keine weiteren gesicherten Informationen vor."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WW-Kurier - Polizeieinsatz in Nordhofen: Spezialkräfte nehmen 49-Jährigen in Gewahrsam",
+      "url": "https://www.ww-kurier.de/artikel/179897-polizeieinsatz-in-nordhofen--spezialkraefte-nehmen-49-jaehrigen-in-gewahrsam"
+    },
+    {
+      "title": "Rhein-Zeitung - Aufregung in Nordhofen: Mann verbirgt sich in Scheune: Großeinsatz der Polizei",
+      "url": "https://www.rhein-zeitung.de/lokales/westerwaelder-zeitung/mann-verbirgt-sich-in-scheune-grosseinsatz-der-polizei_arid-4179825.html"
+    },
+    {
+      "title": "56Aktuell - Nordhofen: Größerer Polizeieinsatz – SEK überwältigt 49-Jährigen",
+      "url": "https://56aktuell.de/nordhofen-groesserer-polizeieinsatz-sek-ueberwaeltigt-49-jaehrigen/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "polizeieinsatz",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApj9SfFL-SaFUsi8IJiUkkRRyBvtgWcKnu9Zqh-lRMbPW53__VpqoksRYu_0",
+    "source": "WW-Kurier",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Polizeieinsatz in Nordhofen: Spezialkräfte nehmen 49-Jährigen in Gewahrsam",
+        "source": "WW-Kurier",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApj9SfFL-SaFUsi8IJiUkkRRyBvtgWcKnu9Zqh-lRMbPW53__VpqoksRYu_0"
+      },
+      {
+        "title": "Aufregung in Nordhofen: Mann verbirgt sich in Scheune: Großeinsatz der Polizei",
+        "source": "Rhein-Zeitung",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj2XgMmqgxptFdgQrNww9xfQAluAm5vL17Y2xMKn0w0P4TMb4ViEMFKTaIarg"
+      },
+      {
+        "title": "Nordhofen: Größerer Polizeieinsatz – SEK überwältigt 49-Jährigen",
+        "source": "56Aktuell",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8oLkIA_CdS_hAXC3oWyqEFZVcXbrDrgHcGTUxHRg8CrlyuNL7yAmna8eETwI"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "3ba76795b1904b91",
+  "created_at": "2026-12-24T00:21:54.711907+05:30",
+  "image": {
+    "path": "images/3ba76795b1904b91.jpg",
+    "image_version": 18,
+    "alt": "Spezialkräfte beenden Polizeieinsatz in Nordhofen",
+    "source": "WW-Kurier",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Le franc Pacifique : un enjeu d'identité et de stabilité monétaire",
+  "description": "Le franc Pacifique demeure un pilier de l'identité régionale et de l'utilité locale en Outre-mer, malgré les débats sur son caractère anachronique face à l'euro.",
+  "category": "Économie",
+  "image_query": "Pacific franc currency coins, French Polynesia economy, New Caledonia currency",
+  "keywords": [
+    "franc Pacifique",
+    "monnaie Outre-mer",
+    "économie Pacifique",
+    "stabilité monétaire France"
+  ],
+  "paragraphs": [
+    "Le franc Pacifique continue de susciter l'intérêt en tant qu'outil de stabilité et d'identité régionale pour les territoires français du Pacifique. Selon Le Revenu, la France maintient une volonté marquée de préserver cette monnaie face à l'euro, soulignant son rôle dans l'équilibre économique local.",
+    "Célébrant ses 60 ans, cette monnaie est au cœur d'un débat entre son utilité pratique pour les échanges quotidiens et les critiques la qualifiant parfois d'anachronisme, comme le rapporte Sud Ouest. Parallèlement, les autorités économiques, dont l'IEOM, appellent à des réformes structurelles plus larges pour répondre aux défis de la vie chère dans ces territoires."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Revenu - Franc Pacifique : pourquoi la France tient à préserver cette monnaie face à l’euro",
+      "url": "https://www.lerevenu.com/actualite-economique/france/franc-pacifique-pourquoi-la-france-tient-a-preserver-cette-monnaie-face-a-l-euro/"
+    },
+    {
+      "title": "Sud Ouest - Franc Pacifique : la monnaie fête ses 60 ans, entre identité régionale, utilité locale et anachronisme",
+      "url": "https://www.sudouest.fr/france/outre-mer/franc-pacifique-la-monnaie-fete-ses-60-ans-entre-identite-regionale-utilite-locale-et-anachronisme-32001395.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "monnaie",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6V9JV8luff0OAHTjtjleVspMz_JbEBhjWK7DLSN0WE1wT9ZynQhn2-rV5kiw",
+    "source": "Le Revenu",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Franc Pacifique : pourquoi la France tient à préserver cette monnaie face à l’euro",
+        "source": "Le Revenu",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6V9JV8luff0OAHTjtjleVspMz_JbEBhjWK7DLSN0WE1wT9ZynQhn2-rV5kiw"
+      },
+      {
+        "title": "Octroi de mer, surrémunérations, vie chère… Alexandre Gautier, président de l’IEDOM et directeur général de l’IEOM, plaide pour des réformes structurelles en Outre-mer",
+        "source": "Outremers360",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVfmZTVqV9rfv8bSK4GoLxxKy-q2rsiuUq5XdimYhY4DPGDToF1lpN8DlVIDQ"
+      },
+      {
+        "title": "Franc Pacifique : la monnaie fête ses 60 ans, entre identité régionale, utilité locale et anachronisme",
+        "source": "Sud Ouest",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZOyssZ1LceJp3hpBVEiIPOn5fyx0iGrbPv4l280BqrOF7YZKLCRr_U-ia9dY"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "66e361b92f05042c",
+  "created_at": "2026-12-24T00:22:03.546040+05:30",
+  "image": {
+    "path": "images/66e361b92f05042c.jpg",
+    "image_version": 18,
+    "alt": "Le franc Pacifique : un enjeu d'identité et de stabilité monétaire",
+    "source": "Le Revenu",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

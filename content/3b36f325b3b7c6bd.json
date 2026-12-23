@@ -1,0 +1,81 @@
+{
+  "title": "Russian drone strike damages Canadian diplomatic housing in Kyiv",
+  "description": "A Russian drone strike has caused damage to a building used for Canadian diplomatic accommodations in Kyiv, according to Global Affairs Canada.",
+  "category": "World News",
+  "image_query": "Kyiv cityscape, Canadian flag, drone strike damage, diplomatic building",
+  "keywords": [
+    "Canadian diplomatic housing Kyiv",
+    "Russian drone strike Ukraine",
+    "Global Affairs Canada",
+    "Canada Ukraine relations"
+  ],
+  "paragraphs": [
+    "A building housing Canadian diplomatic staff in Kyiv was damaged following a Russian drone strike, according to reports from Global Affairs Canada and multiple news outlets. The incident occurred as part of broader Russian strikes reported in Ukraine.",
+    "Canadian officials have confirmed the damage to the diplomatic accommodations. The attack took place amid ongoing conflict in the region, with various sources noting the strike occurred shortly before a reported ceasefire."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Toronto Star - Russian drones damage building housing Canadian diplomatic staff in Kyiv",
+      "url": "https://www.thestar.com/news/canada/cp-newsalert-russian-drones-damage-canadian-diplomatic-building-in-kyiv/article_c67a5669-eb50-5996-b298-21cf31b1c952.html"
+    },
+    {
+      "title": "CTV News - Russian drone damages Canadian building in Ukraine",
+      "url": "https://www.ctvnews.ca/world/russia-ukraine-war/article/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/"
+    },
+    {
+      "title": "www.marketscreener.com - Russian drone strike damages Canada accommodations in Kyiv, foreign ministry says",
+      "url": "https://www.marketscreener.com/news/russian-drone-strike-damages-canada-accommodations-in-kyiv-foreign-ministry-says-ce7959dade8df527"
+    },
+    {
+      "title": "CBC - Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms - CBC",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWpHR1gyRmswbXBvWnJBTTVPSmNyTy14Q0Ewbkdvb0JqZGVReFhrOHpLUUM3WHVlRVRiRU1GRm90d0ZlYTRJa0Q3em9MaVlpemRmMDVjM1hFOTIwYl9RR2ItQTJxRnZ6SU43d3NNUk1hOXdsUFFHS05qS0lGNEQyZmp1U1RWZmJMaXV3OGp0cUZDQQ?oc=5"
+    },
+    {
+      "title": "Global News - Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says - Global News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3dBRzdmdWhKZG1ueEZVX3czMlF2eEhaMUdTWjZoc3M2RHdDdWM4VUx2Vk9xZkVQVXJCWVZJa1NZWllSQ1FESlZqSzBxSm9KMlB6b1h6YkJJaWQ4Q3M0SHFMd2ZvT2hZV1dZZFQ3dnRhMHdHR3hCNEctZWdlOVdMZnlUb0pzVnFOX1RJd0RIWTIyQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "canadian accommodations hit russian drones",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGnURWqk4QL24s1cdiVvxpHwvs_fJMpVt_7d58ms8i508THBe5NgCR0n5OsEk",
+    "source": "Toronto Star",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Russian drones damage building housing Canadian diplomatic staff in Kyiv",
+        "source": "Toronto Star",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGnURWqk4QL24s1cdiVvxpHwvs_fJMpVt_7d58ms8i508THBe5NgCR0n5OsEk"
+      },
+      {
+        "title": "Russian drone damages Canadian building in Ukraine",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwo_4uLhOF5U42HamvennRnFOc9J_QcTPKJkFrjRNuv0Iq_U_gU6cNiFvk33c"
+      },
+      {
+        "title": "Russian drone strike damages Canada accommodations in Kyiv, foreign ministry says",
+        "source": "www.marketscreener.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrNgURSIYm93v4-uQQTfa0ijZ06veci3GKj1wVn-iQgxzmL69iLBZNO9YPEvM"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "3b36f325b3b7c6bd",
+  "created_at": "2026-12-24T00:13:08.676257+05:30"
+}

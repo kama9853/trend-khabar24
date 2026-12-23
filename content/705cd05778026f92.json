@@ -1,0 +1,71 @@
+{
+  "title": "United Airlines flight UA949 returns to London Heathrow following emergency declaration",
+  "description": "United Airlines flight UA949, bound for San Francisco, returned to London Heathrow Airport after declaring an emergency, leading to passenger rebooking.",
+  "category": "Travel",
+  "image_query": "United Airlines Boeing 787 London Heathrow Airport",
+  "keywords": [
+    "United flight UA949",
+    "UA949 emergency",
+    "United Airlines Heathrow",
+    "flight UA949 return"
+  ],
+  "paragraphs": [
+    "United Airlines flight UA949, which was en route from London Heathrow to San Francisco, was forced to return to its departure airport after declaring an emergency. Reports from Airlive and The Aviation Hub confirmed the aircraft, a Boeing 787, initiated the return shortly after departure.",
+    "Following the unscheduled return to Heathrow, the flight was cancelled. According to reports from BeritaJejaring.co.id and Demokratis.co.id, the airline has begun the process of rebooking affected passengers onto replacement flights."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "airlive - United UA949 to SFO is declaring an emergency and returning to London Heathrow",
+      "url": "https://airlive.net/emergency/2026/12/23/united-ua949-to-sfo-is-declaring-an-emergency-and-returning-to-london-heathrow/"
+    },
+    {
+      "title": "The Aviation Hub - United Airlines 787 London-San Francisco Declares Emergency",
+      "url": "https://theaviationhub.co.uk/united-airlines-787-london-san-francisco-declares-emergency/"
+    },
+    {
+      "title": "BeritaJejaring.co.id - United Schedules Replacement Flight After UA949 Cancellation - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZVlXTnJOT3Jod1BUTzN0SnNhekZlSDF1VVBaMHQxNDZBdi0wTnlJRWFudWlNZE92NHJQZk54OVp3QzRtUGxqaUxnRDdPRW1CdXBBV2J5bHRMVVY1ZjhRaldLc193OGVRb3BHRlFHc2E1NUl2OEdmRUludnU?oc=5"
+    },
+    {
+      "title": "Demokratis.co.id - United Rebooks UA949 Passengers After Heathrow Emergency - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kVEJrQW1McnlTcURWZWstWFhuQmV2Q3h6WUFIdklycDhZUVJhakZaMTlwZUdzS0lPNHJzQy1lWkt6WjF0STZlWXRIbS1OQUxCUk5HZ3V1emxjaktORWhndFBQTVc5TmxMNjMw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "united flight ua949 return heathrow",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4fQsLdMWkl2bxjurt95fJPADNfPat3giTMNxhzgDLnaqVNSfN0-annsGV6Zc",
+    "source": "airlive",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "United UA949 to SFO is declaring an emergency and returning to London Heathrow",
+        "source": "airlive",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4fQsLdMWkl2bxjurt95fJPADNfPat3giTMNxhzgDLnaqVNSfN0-annsGV6Zc"
+      },
+      {
+        "title": "United Airlines 787 London-San Francisco Declares Emergency",
+        "source": "The Aviation Hub",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRimrZeuZj-yMqlq0QpzwzCGxq52qYclhSE2hCdcW1pg4BfQK_y5ID4O5IMmdw"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "705cd05778026f92",
+  "created_at": "2026-12-24T00:31:30.329741+05:30"
+}
