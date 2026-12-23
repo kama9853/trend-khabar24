@@ -1,0 +1,70 @@
+{
+  "title": "Jordan Executes Three Men Following Fatal Church Attack",
+  "description": "Jordanian authorities have executed three individuals convicted in connection with a deadly attack on a church, according to international reports.",
+  "category": "World News",
+  "image_query": "Jordan flag, courthouse, international news",
+  "keywords": [
+    "Jordan church attack",
+    "Jordan executions",
+    "church shooting Jordan"
+  ],
+  "paragraphs": [
+    "Jordan has carried out the execution of three men convicted for their roles in a deadly attack on a church, according to reports from the BBC and Reuters. The state-sanctioned action follows the incident that occurred earlier in the year.",
+    "The executions were part of a broader series of legal actions involving individuals convicted of terrorism-related offences in the country, as reported by Euronews."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Jordan executes three men over deadly church shooting",
+      "url": "https://www.bbc.com/news/articles/cw144zz42exeo"
+    },
+    {
+      "title": "Reuters - Jordan executes three men over deadly church attack",
+      "url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/"
+    },
+    {
+      "title": "Euronews - Jordan executes nine people convicted of terrorism offences",
+      "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "church",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt28utvqhFGAdAEkLcDNXofCQpvUxxNtnMeY9D2K-jPfiybkpMzFtweAN_XKw",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jordan executes three men over deadly church shooting",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt28utvqhFGAdAEkLcDNXofCQpvUxxNtnMeY9D2K-jPfiybkpMzFtweAN_XKw"
+      },
+      {
+        "title": "Jordan executes three men over deadly church attack",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdc2taBJ_X6mIfoIaV_PBOWFtidhvJLswhKFCAUTCtfYN_nzB4vMpaaSzlVJ8"
+      },
+      {
+        "title": "Jordan executes nine people convicted of terrorism offences",
+        "source": "Euronews",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUQnwKpia4MVwMm-kvYShTaRelgblC8Q_fVz9_AVLiM948kvj0eZ4WN3Di8_0"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "7d5896f77f74e1c9",
+  "created_at": "2026-12-23T18:22:04.476397+05:30"
+}

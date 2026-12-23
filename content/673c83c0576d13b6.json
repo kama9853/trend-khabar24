@@ -1,0 +1,62 @@
+{
+  "title": "Global Weather Impacts on Commodity Markets and Regional Travel",
+  "description": "Recent weather patterns in Brazil are driving up soybean prices, while winter storms and severe weather conditions disrupt travel across parts of the United States.",
+  "category": "Environment",
+  "image_query": "soybean field, winter storm, weather map, global climate",
+  "keywords": [
+    "soybean prices",
+    "weather impact",
+    "winter storm",
+    "commodity markets",
+    "climate news"
+  ],
+  "paragraphs": [
+    "Soybean prices have reached a two-month high in Chicago, a trend attributed by TradingView and Data Portuaria to weather conditions currently affecting Brazil. The market shift is also influenced by export demand from the United States.",
+    "Meanwhile, severe weather is impacting travel in other regions. According to KESQ, the National Weather Service has issued winter storm warnings for 11 states, while News12 reports that heavy rain and strong winds are expected to disrupt holiday travel in the Bronx."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "News12 | Bronx - STORM WATCH: Heavy rain and strong winds to disrupt holiday travel across the Bronx - News12 | Bronx",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOVJTMGs5d01mLXlNakZveUtuZnRNY3pXazQ0UWNxYW1LUXdqQ0txQmtyYUQ4NXVSX296YXV4MXdNbk5pa29Rc1JwXzJ1SVBtMEs2bjRVbHdCWmt5YWowNmI0eVlhWDI0ZFdYSUhuTW1ZNjA5ZkRWU1V1QWVuNGdkT1hNV3VGOUx5b1RFbm9odFdIZlVvVkE?oc=5"
+    },
+    {
+      "title": "TradingView - Soja toca un máximo de más de dos meses por el clima en Brasil y demanda de exportación de EEUU - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YRFRGQktYWE9pdkREdng1cV9CaGY3RDdzTUlxRmVXT2JaeGNCZVlHTkt6UXEzdzc5UVBrRDhqSjFybkU2U1diRlhVTng4VFMtVngzYkhUNWZMZ19sVTV0eGFJV0RIdHBrVndCeHpUeU9JRWZBQ2dhSw?oc=5"
+    },
+    {
+      "title": "Data Portuaria - Soybeans hit a two-month high in Chicago due to weather in Brazil - Data Portuaria",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOUlrTHBqblFreTB0X3JmV3FHUHFFc251bTRGS20td2IxX3J5STJRYjZpM2dRelZYOFlpUDlIcGFlSWdZTFdNNk5uS3lQSHJhTEZ5Y0x0bHhhdVBxQm1aSnFiV2FKT2xOZHo4amZ1YUFibFhNREJybzdiQk44clloVEdkR0hQNFp0NzBBazlaNmNrOWVaSmlkZ0tQa0cwdDlaVER1bXR5UGpJRVF6ZE9NUjBJaUhCUVgtbUpqYVZFMUYtMm9FeDR5OQ?oc=5"
+    },
+    {
+      "title": "KESQ - El Servicio Meteorológico Nacional emitió avisos de tormenta invernal para 11 estados ​​​​​​​ - KESQ",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2JtdThwaVhrOXRYYzNkcnRLdEZCRkE3Z01wVGd4X3ZET3BYY2NORHVtb1A3b1FUTjFSOHhUMGE1b3RYcFgtb2RHTF9wZHBuRzVIWHRGUThBR010QjREektpcVYxdUdCSkVIN0VvcFY2SWFCdDdFVm94MUluS2pfVDdTT254RE5BcWI4OERMTTNreFpnd0lMR0ZWSFlZTW1WNVc3bjZCemhIQ3BPdUxYakJnN0ZLWkozYUJiLWtNc0xHR3VTMWJXNWNn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "clima",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-23",
+  "slug": "673c83c0576d13b6",
+  "created_at": "2026-12-23T18:23:32.704763+05:30",
+  "image": {}
+}

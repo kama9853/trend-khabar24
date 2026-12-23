@@ -1,0 +1,71 @@
+{
+  "title": "Medical Examiner Links Dental Patient Death to Nitrous Oxide Error",
+  "description": "A medical examiner's report has identified a fatal nitrous oxide mix-up as the cause of death for a 25-year-old dental patient.",
+  "category": "Health",
+  "image_query": "dental office equipment, medical report, nitrous oxide tank",
+  "keywords": [
+    "nitrous oxide dental death",
+    "KARE 11 dental investigation",
+    "medical examiner report dental patient",
+    "nitrous oxide mix-up"
+  ],
+  "paragraphs": [
+    "A medical examiner's report has concluded that a 25-year-old patient died following a nitrous oxide mix-up during a dental procedure. The findings, reported by KARE 11 and DrBicuspid.com, highlight a critical error involving the administration of the gas.",
+    "The investigation into the incident confirms the link between the gas administration error and the patient's death. Further details regarding the specific circumstances of the mix-up continue to be examined by relevant authorities."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "kare11.com - KARE 11 Investigates: Medical Examiner's report links dental patient’s death to nitrous oxide mix-up",
+      "url": "https://www.kare11.com/article/news/investigations/kare-11-investigates-medical-examiners-report-links-dental-patients-death-to-nitrous-oxide-mix-up-gendler/89-935fdcc8-bb87-414a-8855-44f42ed46d1c"
+    },
+    {
+      "title": "DrBicuspid.com - Nitrous oxide mix-up causes death of 25-year-old patient",
+      "url": "https://www.drbicuspid.com/dental-practice/legal-issues/article/16582656/nitrous-oxide-mixup-causes-death-of-25yearold-patient"
+    },
+    {
+      "title": "Yahoo - ME's report nitrous oxide mix-up led to dental patient death",
+      "url": "https://www.yahoo.com/news/videos/mes-report-nitrous-oxide-mix-215832422.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kare 11",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtlCqFu6rErHM3NRuwRWA5hUySAhRnMDGN5nNnEq7-YI1GscqOmBkGhw5mHyc",
+    "source": "kare11.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "KARE 11 Investigates: Medical Examiner's report links dental patient’s death to nitrous oxide mix-up",
+        "source": "kare11.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtlCqFu6rErHM3NRuwRWA5hUySAhRnMDGN5nNnEq7-YI1GscqOmBkGhw5mHyc"
+      },
+      {
+        "title": "Nitrous oxide mix-up causes death of 25-year-old patient",
+        "source": "DrBicuspid.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-Y5yXnqfNQJC87EyH2caJsmGEJsY-7K0LjGdLTJyDc-G_9NMpn7xnQ--7nf0"
+      },
+      {
+        "title": "ME's report nitrous oxide mix-up led to dental patient death",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzMnLd6J520Tzyz6kmin80ay06FnlX4JLjqyltjobwbGnnjeSru7i3JGdwBuc"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "22288c3164bbf26b",
+  "created_at": "2026-12-23T18:38:44.308047+05:30"
+}

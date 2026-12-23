@@ -1,0 +1,89 @@
+{
+  "title": "Quebec Premier Floats Potential Change to Provincial Licence Plate Slogan",
+  "description": "Quebec's premier has suggested replacing the current 'Je me souviens' slogan on provincial licence plates with 'Maîtres chez nous', sparking public debate.",
+  "category": "Politics",
+  "image_query": "Quebec licence plate, Quebec government building, Quebec flag",
+  "keywords": [
+    "Quebec licence plate slogan",
+    "Je me souviens licence plate",
+    "Maîtres chez nous Quebec",
+    "Quebec politics"
+  ],
+  "paragraphs": [
+    "Quebec Premier François Legault has publicly floated the idea of changing the province's iconic licence plate slogan from 'Je me souviens' to 'Maîtres chez nous'. The proposal has generated significant discussion across the province regarding the potential shift in provincial identity.",
+    "The suggestion has drawn attention from various media outlets, with reports from CBC, Global News, and the Montreal Gazette confirming that the premier's musings have stirred debate among the public and political observers."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CBC - 'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change",
+      "url": "https://www.cbc.ca/news/canada/montreal/je-me-souviens-license-plate-change-9.7471327"
+    },
+    {
+      "title": "Global News - Quebec premier floats changing licence plate slogan from ‘Je me souviens’ to ‘Maîtres chez nous’",
+      "url": "https://globalnews.ca/news/12203290/quebec-licence-plates-je-me-souviens-maitres-chez-nous/"
+    },
+    {
+      "title": "Montreal Gazette - Quebec premier’s musings about putting ‘Maîtres chez nous’ on licence plates stir debate",
+      "url": "https://montrealgazette.com/news/canada/quebec-premiers-musings-about-putting-maitres-chez-nous-on-licence-plates-stirs-debate/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "québec",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZQbW1SSVSXOEg4xw_zHxk5Wz9tZeDU-nkXM-05XWbNPiJ1CpC_-aFp3I_I5k",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZQbW1SSVSXOEg4xw_zHxk5Wz9tZeDU-nkXM-05XWbNPiJ1CpC_-aFp3I_I5k"
+      },
+      {
+        "title": "Quebec premier floats changing licence plate slogan from ‘Je me souviens’ to ‘Maîtres chez nous’",
+        "source": "Global News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUIy_htOvdQAmkupbEbMZg4CtJz3zoKaES1JraKNLoDE07uFHNA2MEBDaq4XE"
+      },
+      {
+        "title": "Quebec premier’s musings about putting ‘Maîtres chez nous’ on licence plates stir debate",
+        "source": "Montreal Gazette",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxgQwBL3usDBtMBz8LOH5EAjFQSTiyls_hGXmRHLEkO8EhukaxowlTFWXsE8s"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "69b6d7dabb308457",
+  "created_at": "2026-12-23T18:20:11.469254+05:30",
+  "image": {
+    "path": "images/69b6d7dabb308457.jpg",
+    "image_version": 18,
+    "alt": "Quebec Premier Floats Potential Change to Provincial Licence Plate Slogan",
+    "source": "CBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

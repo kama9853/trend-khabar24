@@ -1,0 +1,97 @@
+{
+  "title": "Aktuelle Vorfälle an deutschen Flughäfen",
+  "description": "Ein Überblick über aktuelle Ereignisse an deutschen Flughäfen, darunter Vorfälle in München, Hamburg, Köln/Bonn und Berlin.",
+  "category": "Nachrichten",
+  "image_query": "Munich Airport, Hamburg Airport, Cologne Bonn Airport, Berlin Brandenburg Airport",
+  "keywords": [
+    "Flughafen München",
+    "Flughafen Hamburg",
+    "Flughafen Köln/Bonn",
+    "Flughafen Berlin",
+    "Sicherheitsvorfälle Flughafen"
+  ],
+  "paragraphs": [
+    "An verschiedenen deutschen Flughäfen kam es in den vergangenen Tagen zu unterschiedlichen Zwischenfällen. Am Flughafen München verharren laut Berichten von Tagesschau und BR eine syrische Mutter und ihre Tochter seit Wochen im Transitbereich, nachdem ihnen die Mitnahme durch eine Fluggesellschaft verweigert wurde. Zudem berichtete die Augsburger Allgemeine über einen Polizeieinsatz im Zusammenhang mit dem Rapper Bonez MC am Münchner Flughafen.",
+    "Auch an anderen Standorten gab es polizeiliche Einsätze: In Hamburg mussten laut NDR und Hamburger Abendblatt Jugendliche nach einem Drogenkonsum medizinisch versorgt werden. Am Flughafen Köln/Bonn kam es laut Presseportal zu einem Vorfall mit rassistischen Beleidigungen und Widerstand gegen Polizeibeamte. Am Flughafen Berlin (BER) wurde laut Berliner Morgenpost ein Crewmitglied auf einem Flug von einem betrunkenen Passagier angegriffen. In Düsseldorf führte eine IT-Störung zu Flugunterbrechungen, wie RP Online berichtete."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "tagesschau.de - Syrische Mutter mit Kind hängt am Flughafen München fest",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html"
+    },
+    {
+      "title": "BR - Syrerin und Tochter verharren seit Wochen in Transitbereich | BR24",
+      "url": "https://www.br.de/nachrichten/bayern/syrerin-und-tochter-verharren-seit-wochen-in-transitbereich-am-muenchner-flughafen,Ve8ytOK"
+    },
+    {
+      "title": "NDR.de - Jugendliche im Drogenrausch am Hamburger Flughafen: Rettungseinsatz endet mit Krankenhausbesuch - NDR.de",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHhiNnZidlBWMUpObVR5LVpFcWZaa0pFbjQwTGZ6aXlLaE50WEx3WloxYkRZdjFITkRQa1p6Y3NJM2VHRDVzeTJoS2RpSWJaTERwSDF0Mlc5dEg3MVNWU21RYWM1QVRUeW1kQXFfTllJMFVreDlRQjhWb2lYbTRWSGxFbW12bmNqbW83dXN2WUU5NjlKN3FoVll2Nmt2bG9DVXUzMHl0N3F3S1A4ZVJWS2d0cEFkNVduUWViWngwX0g?oc=5"
+    },
+    {
+      "title": "Augsburger Allgemeine - Rapper Bonez MC am Münchner Flughafen festgehalten: Spezialkräfte durchsuchen Band - Augsburger Allgemeine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZDgwMWh2VnBTM1pZNVVZb2ZpYmtkbGVFNHlPcG5TdXhqazl5NlMwRFE2WTk4czJic2tJUllkWDNNMmljWmhpemJkbnVESHk3eHZiTzNqVjc3akpJaDBzYkNfUElZRHNSMzNDd1VWdmsxbkpRVGxCeGFxcExFLTk5Smc2cDNOaTduR1BDc2pHV1RKUU1CNmxoWVFicjVHV25BN1VmaC1lYm9uclNFVnpqLUE5QXhDZVhYa05XNzhnOFVFUDVTaTFTeGl3ZXBTdnhVSjU0?oc=5"
+    },
+    {
+      "title": "RP Online - Probleme am Montagabend: IT-Störung am Flughafen Düsseldorf – Flugzeuge mussten abdrehen - RP Online",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHE4TVFmTlEyVXA0TUhtX3otMHF4b0VxSk5JTi1GX3hhdk1uNmQ0RnpKWmFsNlhIblMyRjViX25SVExUdE1kRzU5cy1KV1RmU1p1VzdHX1hXX1BzNEdYRk9sNUFjZ1pHRmhxR2FDdXhGU1VJTjlaVFNqWXlpaTJSeEx2STBRN2pRMXU5X25QM0RSMHluRDF4TXl3TG5QXzJncVQ5VmZIRVR3c09rSVhDcllmZXpjVlU?oc=5"
+    },
+    {
+      "title": "Presseportal - BPOL NRW: Rassistische Beleidigungen und Widerstand am Flughafen Köln/Bonn - Bundespolizistin verletzt, mehrere Strafverfahren eingeleitet - Presseportal",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10Nmp0czljcVBDamIwaVc0RklBNmZJdngzSXNQbGNYU0c2aVVSMVNBTjd5d0FTcWVJUmF5bDBjWFhKQzhEZ2RjcDYxT18yVDVQRWUwWndibkJ3Q3dGUGJGOWd6RHU?oc=5"
+    },
+    {
+      "title": "Hamburger Abendblatt - Mädchen nehmen Drogen und kollabieren am Flughafen Hamburg – Notarzt im Einsatz - Hamburger Abendblatt",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3pCajdBNFJkNWFwcVZiMmM4QmhxM1RPN1hqdjRjV29wNnBDcHJ2MktOVTdxUl9lc0ZIZkpYMEVKZXhqYjMwcm5SOWptRTRGVzNLbjRZSG1oNlFpUWtqSmxuRXRHVzdVZ3hsYWxWVGU1Q1JlUDZNNnVsNVYtdHQxWjR3NWlPeFYxSFpxS0pQcjdrSF9lQTV5VGhUSVhiNVpyWmNDM0p3NmszdEV1eVhZRHJleDA0d1Y5QkE0czNwTldCYnM2WTM5YWZISElZY0xkWDhWNjZydGM4VDFBWVdGbllGdTA?oc=5"
+    },
+    {
+      "title": "Berliner Morgenpost - Flughafen BER: Betrunkener Fluggast greift Crewmitglied auf Flug nach Berlin an - Berliner Morgenpost",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZ2VjN1RzlETHRoTGVrOEVPbjZybEV0TGhUVlNFWU9YR2dOYUpqZkF3cHgteUp2MHdKR0I3LVlBc3BEUmhoZ0RxeFlrcVU5ZVNUZ2xodXduZm1ySkFjaE1xN1N0Z0pEbVRXZW45YUdkZ3hzdTM1OW04cG5YWGRLalRzaWpWZS02ZUZQN29yQ3NDUVlfUkpSTG1KcmxVaFc4S2NCc0FuUHNjWGpsYWJCMnQta1VfRDNla184VFpTTDY1RTJBUEdJNzlWMGtydw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "flughafen",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 23 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsTiLWOWwoBhQX1WEHTHNqeR0mIkyQZCcNIHJws_Vkefy0E7bZX3BtuJ_29V0",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsTiLWOWwoBhQX1WEHTHNqeR0mIkyQZCcNIHJws_Vkefy0E7bZX3BtuJ_29V0"
+      },
+      {
+        "title": "Syrerin und Tochter verharren seit Wochen in Transitbereich | BR24",
+        "source": "BR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZUF_m_aRaFab_SYfZqs5aYFQtOL4ElTIuETmjc3g9b4KkuvbQFa5WiAWcn3Y"
+      },
+      {
+        "title": "Am Flughafen München festgesetzt: Bundespolizei sperrt Vierjährige ein",
+        "source": "taz.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-QrWWLvD--ilX93ojOu2amwQQl8Qizhxy2BTv65KX95bCVhpPC0mxFDm1kAA"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "abb8444b83208a6c",
+  "created_at": "2026-12-23T18:22:14.079199+05:30"
+}

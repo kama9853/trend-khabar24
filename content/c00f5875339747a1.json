@@ -1,0 +1,89 @@
+{
+  "title": "Biathlon : Océane Michelon confirme sa progression sur le circuit",
+  "description": "La biathlète Océane Michelon se distingue par ses performances récentes, saluées par les observateurs du circuit nordique.",
+  "category": "Sport",
+  "image_query": "Océane Michelon biathlon",
+  "keywords": [
+    "Océane Michelon",
+    "biathlon",
+    "biathlon équipe de France",
+    "Coupe du monde biathlon"
+  ],
+  "paragraphs": [
+    "La biathlète Océane Michelon attire l'attention par sa progression constante sur le circuit international. Ses récentes performances, marquées notamment par un podium, ont été qualifiées d'« incroyables » par les médias spécialisés, soulignant une montée en puissance remarquée.",
+    "Au-delà de ses résultats sportifs, son tempérament est également mis en avant. Sylvie Becaert a récemment souligné le caractère extraverti de la jeune athlète, la distinguant de ses coéquipières sur le circuit, alors que l'équipe de France prépare activement les prochaines étapes de la Coupe du monde."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Sports.fr - Océane Michelon, le verdict tombe",
+      "url": "https://www.sports.fr/ski/biathlon-ski/oceane-michelon-le-verdict-tombe-2-1073482.html"
+    },
+    {
+      "title": "www.ski-nordique.net - « Faire un podium ici, c’est juste incroyable », Océane Michelon de plus en plus forte",
+      "url": "https://www.ski-nordique.net/faire-un-podium-ici-cest-juste-incroyable-oceane-michelon-de-plus-en-plus-forte/"
+    },
+    {
+      "title": "ski-nordique.net - Océane Michelon vue par Sylvie Becaert : « Elle est plus extravertie que Simon et Jeanmonnot » - ski-nordique.net",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcmQtZ0g5RDVqM29zcUs4Y0lMS1VzTWZ2V2VLdE1rUEpDVkpsdEFEVnpSQm1RbktGdEdLUnFFYmR0ZEgzTGxXOUdhQUtxWXpqUFVkRUJsajdmWnBCTThNRWlwbTl0UmR3M3FsazBHRnpoRklxRzF6cGppZ1YyMFd3cVdmOUctQnhyTEk3Yy1HdWR2TnEybnFHSWpn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "océane michelon",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEx4EwlALlgCeGKCygBq7cR_DNDfdWVszRZZy2FDUsPdoQxdmlbz9u3XrWgps",
+    "source": "Sports.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Océane Michelon, le verdict tombe",
+        "source": "Sports.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEx4EwlALlgCeGKCygBq7cR_DNDfdWVszRZZy2FDUsPdoQxdmlbz9u3XrWgps"
+      },
+      {
+        "title": "« Faire un podium ici, c’est juste incroyable », Océane Michelon de plus en plus forte",
+        "source": "www.ski-nordique.net",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREutEQunljXzwkw1EcW-6dqx9YczPWchGWdmjJzz518es_LKOB1GBO1hpIW8k"
+      },
+      {
+        "title": "Dorothea Wierer : « Océane Michelon m’a impressionnée »",
+        "source": "www.ski-nordique.net",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcd_DlFxEtyNhr3lNeZB_H2NnwdZCfyjCgRBDe_Calyq-tflyFSzUiXmue9AM"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "c00f5875339747a1",
+  "created_at": "2026-12-23T18:25:44.752817+05:30",
+  "image": {
+    "path": "images/c00f5875339747a1.jpg",
+    "image_version": 18,
+    "alt": "Biathlon : Océane Michelon confirme sa progression sur le circuit",
+    "source": "Sports.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 302,
+    "original_height": 167,
+    "output_width": 302,
+    "output_height": 167
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Élections dans la fonction publique : la CGT conserve sa première place",
+  "description": "La CGT maintient sa position de premier syndicat à l'issue des élections professionnelles dans la fonction publique, selon les résultats récents.",
+  "category": "Économie",
+  "image_query": "CGT union logo, French public service election, trade union ballot box",
+  "keywords": [
+    "résultats élections fonction publique",
+    "CGT premier syndicat",
+    "élections professionnelles 2026",
+    "syndicats fonction publique"
+  ],
+  "paragraphs": [
+    "À l'issue des dernières élections professionnelles dans la fonction publique, la CGT confirme sa position de premier syndicat, comme le rapporte Le Monde. Les résultats indiquent une stabilité des podiums syndicaux dans les secteurs de la territoriale et de l'hospitalière, malgré une hausse de la participation observée par Acteurs Publics.",
+    "Parallèlement, d'autres organisations syndicales tirent leur épingle du jeu. Selon L'Est éclair, la FSU ressort renforcée de ce scrutin, tandis que FO et la CFDT se retrouvent à égalité dans le classement général des suffrages."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Monde.fr - Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html"
+    },
+    {
+      "title": "Acteurs Publics - Élections professionnelles : dans la territoriale et l’hospitalière, davantage de votants, mais des podiums syndicaux inchangés",
+      "url": "https://acteurspublics.fr/articles/elections-professionnelles-dans-la-territoriale-et-lhospitaliere-davantage-de-votants-mais-des-podiums-syndicaux-inchanges/"
+    },
+    {
+      "title": "L'Est éclair - La FSU sort renforcée des élections professionnelles",
+      "url": "https://www.lest-eclair.fr/id848264/article/2026-12-22/la-fsu-sort-renforcee-des-elections-professionnelles"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cgt",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgea9cFiUslNUp9qQSQ04GAvxnFeggCCBcYXGyt9UnpcfKyf2vFpjChnwEqPg",
+    "source": "Le Monde.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgea9cFiUslNUp9qQSQ04GAvxnFeggCCBcYXGyt9UnpcfKyf2vFpjChnwEqPg"
+      },
+      {
+        "title": "Élections professionnelles : dans la territoriale et l’hospitalière, davantage de votants, mais des podiums syndicaux inchangés",
+        "source": "Acteurs Publics",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO064Jp4P82qqco8uJxj3zdf02mtt_4Z3Bqq4EOaU7VBF3D2VpsuBS-7wA1yc"
+      },
+      {
+        "title": "La FSU sort renforcée des élections professionnelles",
+        "source": "L'Est éclair",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHReduGBnv8YZINjn3LaspTQFC0bIiJZMwBC8ykUnDtYtrjGFyXid6uyzDC4U"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "be00f082e77a347f",
+  "created_at": "2026-12-23T18:29:25.305046+05:30",
+  "image": {
+    "path": "images/be00f082e77a347f.jpg",
+    "image_version": 18,
+    "alt": "Élections dans la fonction publique : la CGT conserve sa première place",
+    "source": "Le Monde.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

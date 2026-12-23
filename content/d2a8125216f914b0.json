@@ -1,0 +1,71 @@
+{
+  "title": "Bewaffneter Raubüberfall auf Supermarkt in Leipzig",
+  "description": "Ein maskierter Täter hat in Leipzig einen Supermarkt überfallen und mehrere Tausend Euro erbeutet. Die Polizei hat die Ermittlungen aufgenommen.",
+  "category": "Kriminalität",
+  "image_query": "Leipzig police investigation supermarket crime scene",
+  "keywords": [
+    "Leipzig Überfall",
+    "Supermarkt Raub Leipzig",
+    "Polizei Leipzig Zeugen gesucht",
+    "Kriminalität Leipzig"
+  ],
+  "paragraphs": [
+    "In Leipzig kam es zu einem bewaffneten Raubüberfall auf einen Supermarkt. Wie unter anderem die Leipziger Volkszeitung und t-online berichten, erbeutete ein maskierter Täter bei dem Überfall mehrere Tausend Euro.",
+    "Der Täter setzte bei der Tat eine Waffe ein, um den Tresor des Marktes zu leeren. Die Polizei hat die Ermittlungen eingeleitet und sucht derzeit nach Zeugen, die Hinweise zu dem Vorfall geben können."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "LVZ - Leipziger Volkszeitung - Leipzig: Mann überfällt Supermarkt mit Waffe und erbeutet mehrere Tausend Euro",
+      "url": "https://www.lvz.de/lokales/leipzig/leipzig-mann-ueberfaellt-supermarkt-mit-waffe-und-erbeutet-mehrere-tausend-euro-ND6WGLARQNA4XDGJNA77ZXACUY.html"
+    },
+    {
+      "title": "t-online – Leipzig - Überfall auf Leipziger Einkaufsmarkt: Maskierter räumt Tresor aus – Polizei sucht Zeugen",
+      "url": "https://leipzig.t-online.de/region/leipzig/id_101590504/leipzig-maskierter-ueberfaellt-supermarkt-in-wahren-zeugen-gesucht.html"
+    },
+    {
+      "title": "TAG24 - Schock für Norma-Mitarbeiter: Maskierter Räuber erbeutet Tausende Euro",
+      "url": "https://www.tag24.de/leipzig/crime/schock-fuer-norma-mitarbeiter-maskierter-raeuber-erbeutet-tausende-euro-3559640"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "leipzig",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaQTw24zML1UglNllsKdADJdwjNrpZziN22W63tQUCYTWIkbn7QOdMPVOvOyo",
+    "source": "LVZ - Leipziger Volkszeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leipzig: Mann überfällt Supermarkt mit Waffe und erbeutet mehrere Tausend Euro",
+        "source": "LVZ - Leipziger Volkszeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaQTw24zML1UglNllsKdADJdwjNrpZziN22W63tQUCYTWIkbn7QOdMPVOvOyo"
+      },
+      {
+        "title": "Überfall auf Leipziger Einkaufsmarkt: Maskierter räumt Tresor aus – Polizei sucht Zeugen",
+        "source": "t-online – Leipzig",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC7ao3I6sYHKib-iK9oCgtL1EvJpnnkTVVhhZgFESsTNfJkoJKl5857xdlDEs"
+      },
+      {
+        "title": "Schock für Norma-Mitarbeiter: Maskierter Räuber erbeutet Tausende Euro",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2dvVCIWfrOiungPFuQtOWd-mESk1fRPOkzRGUDVJqgb7iITfamYJoTO18zg"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "d2a8125216f914b0",
+  "created_at": "2026-12-23T18:23:43.020211+05:30"
+}
