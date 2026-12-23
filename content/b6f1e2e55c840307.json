@@ -1,0 +1,84 @@
+{
+  "title": "UK weather forecast: Snow potential for Scotland and New Year celebrations",
+  "description": "The latest UK weather forecast indicates potential snow for Scotland on Christmas Day and for six major cities during New Year's celebrations.",
+  "category": "Weather",
+  "image_query": "UK winter weather, snow in Scotland, snowy city street",
+  "keywords": [
+    "UK weather forecast",
+    "Scotland Christmas weather",
+    "New Year snow forecast",
+    "Met Office weather"
+  ],
+  "paragraphs": [
+    "As the festive period approaches, the Met Office has indicated that snow remains a possibility for Scotland on Christmas Day. Travelers are advised to check local conditions as part of their festive travel planning.",
+    "Looking further ahead to the New Year's celebrations, reports suggest that six major cities across the UK could face snowfall during the festivities."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    5,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ScottishNews.com - Scotland’s Christmas Day weather forecast as Met Office says snow remains possible - ScottishNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVJyM3VpTWlmcXliN1FHakFvaTRvRHhnQ3hNVF96X3FoR2ljbUFFU1hUbHNlbUJjYVVIMnYyWkZLQ29teGtxWFBfQXdObklGdkNEelNFczFidzlkNzNialM3cGc1RHRKdjRNLWxTZnMwOVNrSUp1aE8tSG5uUnpPdUVHM1FZR192a0VsdlRwa1cwTWJudWcxVzdNOUE1WjVsOHVQUzkyRUpLR2J0T0FpR29JRDEySjY5dnJr?oc=5"
+    },
+    {
+      "title": "The Mirror - UK weather forecast as 6 major cities face snow during New Year's celebrations - The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2dxak12aDNlOXpBUDhSUmp0RkJ0OWVwZkFMT2dmMFpvZGZQRmlvd0RDTVE1azlrb1J5akRxRGJjRTdZVHJFb05WWnB6eU9ZSHN3NmdEWjZfUGtyeC1MMUJoUzFmQUVkUGtIOFB3U0kxQjBlVVg0X2paMG5fY2R6RmZR0gGHAUFVX3lxTE9rcVNCa09ucEVaRmxwX0JLNkVNaHVMQi1lM2F2Yl95Y0FPWmJQLS1xQXRuUDVpdzI3YTFoZnZiOXpIUHg0MnhQcTlqOU1kam1ERksycDNXOGsxa19ITXdmMmZidWNNcVV1dzV0Tmh2R0ZLTUdhaTB2bHdCT29wN3VETEk5ZEVuNA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather forecast",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRp8OQ6bizp472aJquhkkc_6izLbmK0KZy-vEd1HgSOSB8jbk8O4YXJefqSWs",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRp8OQ6bizp472aJquhkkc_6izLbmK0KZy-vEd1HgSOSB8jbk8O4YXJefqSWs"
+      },
+      {
+        "title": "Catastrophic fire warnings as heatwave sweeps across south-east Australia",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPpzxKfr0GLkjI7E0dIKxBBqhtH_wu5gDSwGnHwrhMmNa3d5M-KPPUpyhmPEQ"
+      },
+      {
+        "title": "Meeting Of National Cabinet 22 December",
+        "source": "The National Tribune",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYzVEM2CGMybgV-BpgY4WGffUF3FaH44n6RLQkRxGY4OhuC48csWni1hcHcbs"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "b6f1e2e55c840307",
+  "created_at": "2026-12-23T05:30:25.350154+05:30",
+  "image": {
+    "path": "images/b6f1e2e55c840307.jpg",
+    "image_version": 18,
+    "alt": "UK weather forecast: Snow potential for Scotland and New Year celebrations",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}

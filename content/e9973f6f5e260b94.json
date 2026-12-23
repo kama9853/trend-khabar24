@@ -1,0 +1,89 @@
+{
+  "title": "Ukraine Reports First Successful Strike With Homegrown FP-7 Ballistic Missile",
+  "description": "Ukrainian officials have announced the first successful combat deployment of the domestically produced FP-7 ballistic missile against a Russian military target.",
+  "category": "World News",
+  "image_query": "Ukrainian military missile launch, FP-7 ballistic missile, Ukraine defense technology",
+  "keywords": [
+    "FP-7 ballistic missile",
+    "Ukraine missile strike",
+    "Ukraine homegrown weapons",
+    "Zelenskyy FP-7 missile"
+  ],
+  "paragraphs": [
+    "Ukrainian President Volodymyr Zelenskyy has confirmed that the country successfully utilized its domestically developed FP-7 ballistic missile to strike a Russian military target for the first time. The operation, which officials described as highly effective, marks a significant milestone in Ukraine's efforts to expand its indigenous defense manufacturing capabilities.",
+    "Multiple international outlets, including AP News, Reuters, and Janes Defence Intelligence, reported on the deployment of the new weapon system. While details regarding the specific target and the technical specifications of the FP-7 remain limited, the strike has been characterized by Ukrainian leadership as a successful demonstration of the country's growing capacity to produce long-range tactical weaponry."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "AP News - Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+      "url": "https://apnews.com/article/ukraine-russia-war-fp-7-ballistic-missile-6780ecf6eed37dc81bbe8c2d88cee46b"
+    },
+    {
+      "title": "Reuters - Ukraine claims first successful FP-7 ballistic missile strike",
+      "url": "https://www.reuters.com/business/aerospace-defense/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-2026-12-22/"
+    },
+    {
+      "title": "Janes Defence Intelligence - Fire Point confirms Ukraine hit Russian target with FP-7 tactical ballistic missile - Janes Defence Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUDc2V08yTEYzbkVORFZSQXJfQm1FNlNGcWpmQk9xZVZCSUVRaUZsTEFFTjJBakttMmFSUlRrLXAwSGlhZmd3UFVySWJUODNEb2lick9IN21RSmQ3a3g4MVp4Z3dUUUI5cU0weDJaWF91dkxidElMQWYxMzQ4THlvWUFJZ3lWOGNXUUI5Vm56dmdBVUVwRlNZUG9oVVJNZFBjRHo3NTNsZ3FDTTh5a0Fwa2JuMlJtbnh1NWRIR0xhX1lwb3pfaGRDQjQ3RTNkWDFpcUE1bGVtaTBNMDVHaHBfWWVhY09iWVVoQ2RrOA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fp-7",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsmsfmR7TJBXDCgdmUVeHH6JpvRVchk9F9kJmNhvdBZPwp_NZm7wQ2XEMc3Qk",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "What we know about Ukraine's new ballistic missile",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsmsfmR7TJBXDCgdmUVeHH6JpvRVchk9F9kJmNhvdBZPwp_NZm7wQ2XEMc3Qk"
+      },
+      {
+        "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+        "source": "AP News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4eA6t1QGCKWnzvzwBD4S6fFx915Zi3lQThRThN74xaKDHR8Tc97MuGqlcDJM"
+      },
+      {
+        "title": "Ukraine claims first successful FP-7 ballistic missile strike",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVRKesDObx0xR1a01tBgmLqKa2VJNDnrGd5jChRjP9zfP_a6KcUPRo2zves-E"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "e9973f6f5e260b94",
+  "created_at": "2026-12-23T05:37:53.872228+05:30",
+  "image": {
+    "path": "images/e9973f6f5e260b94.jpg",
+    "image_version": 18,
+    "alt": "Ukraine Reports First Successful Strike With Homegrown FP-7 Ballistic Missile",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Vehicle Collision Reported at Saint-Georges Super C",
+  "description": "A vehicle has collided with the entrance of the Super C grocery store in Saint-Georges, according to local reports.",
+  "category": "Local News",
+  "image_query": "Saint-Georges Quebec Super C store front",
+  "keywords": [
+    "Saint-Georges Super C",
+    "accident Saint-Georges",
+    "collision Super C",
+    "véhicule Saint-Georges"
+  ],
+  "paragraphs": [
+    "A vehicle collision occurred at the Super C grocery store located at the Carrefour Saint-Georges. Local reports indicate that the vehicle ended its path directly in the entrance area of the establishment.",
+    "The incident, described by local sources as a driving error, resulted in a collision with the building. No further details regarding injuries or the extent of the damage were provided in the initial reports."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "En Beauce.Com - Saint-Georges: un véhicule termine sa course dans l'entrée du Super C",
+      "url": "https://www.enbeauce.com/actualites/faits-divers/696543/saint-georges-un-vehicule-termine-sa-course-dans-l-entree-du-super-c"
+    },
+    {
+      "title": "Info-web - Collision au Super C du Carrefour Saint-Georges",
+      "url": "https://info-web.ca/collision-au-super-c-du-carrefour-saint-georges/"
+    },
+    {
+      "title": "Ma Beauce - Fausse manoeuvre | Une voiture entre en collision avec le Super C de Saint-Georges",
+      "url": "https://mabeauce.com/2026/12/22/fausse-manoeuvre-une-voiture-entre-en-collision-avec-le-super-c-de-saint-georges/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "véhicule",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSytZHJD3SI75r1McjUGOaKLDP1q6E5CyidCO_wDkUmtUxp6UjpMjrZA9S_bg",
+    "source": "En Beauce.Com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Saint-Georges: un véhicule termine sa course dans l'entrée du Super C",
+        "source": "En Beauce.Com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSytZHJD3SI75r1McjUGOaKLDP1q6E5CyidCO_wDkUmtUxp6UjpMjrZA9S_bg"
+      },
+      {
+        "title": "Collision au Super C du Carrefour Saint-Georges",
+        "source": "Info-web",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJMR6uU34Yq2MWwsnGDik8UCb5uzi6CQw-2AKnMsKQNBN-QzpUMMO4-RF1Exs"
+      },
+      {
+        "title": "Fausse manoeuvre | Une voiture entre en collision avec le Super C de Saint-Georges",
+        "source": "Ma Beauce",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX9eIvIBWoQJyhATeXhOobD3t91LGXQQWuFVftQLctIlkngTSmduC8868pwSQ"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "be318e5e9e7ceef1",
+  "created_at": "2026-12-23T05:35:09.977492+05:30"
+}

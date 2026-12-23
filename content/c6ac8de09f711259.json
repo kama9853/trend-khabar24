@@ -1,0 +1,89 @@
+{
+  "title": "Governo do Distrito Federal publica edital de concurso público da Educação",
+  "description": "O Governo do Distrito Federal oficializou a abertura de um novo concurso público para a Secretaria de Educação, oferecendo mais de 10 mil vagas.",
+  "category": "Educação",
+  "image_query": "Brasilia public school building, education department office, Brazil public service exam",
+  "keywords": [
+    "concurso educação DF",
+    "edital concurso SEDF",
+    "vagas Secretaria de Educação DF",
+    "concurso público Distrito Federal"
+  ],
+  "paragraphs": [
+    "O Governo do Distrito Federal publicou o edital para o novo concurso público da Secretaria de Educação. De acordo com informações da própria pasta e de veículos de imprensa, o certame disponibiliza mais de 10 mil vagas para a rede pública de ensino.",
+    "As inscrições para o processo seletivo estão previstas para começar em janeiro. O edital, que é considerado um dos maiores já realizados pela Secretaria de Educação do DF, visa reforçar o quadro de profissionais da rede pública local."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Governo do DF publica edital de concurso público da Educação; inscrições começam em janeiro",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/governo-df-publica-edital-concurso-publico-educacao.ghtml"
+    },
+    {
+      "title": "Secretaria de Educação do DF - Mais de 10 mil vagas: Governo do Distrito Federal publica edital do maior concurso da Secretaria de Educação do DF",
+      "url": "https://www.educacao.df.gov.br/w/mais-de-10-mil-vagas-governo-do-distrito-federal-publica-edital-do-maior-concurso-da-secretaria-de-educacao-do-df"
+    },
+    {
+      "title": "Qconcursos Folha Dirigida - Concurso SEDF tem edital publicado com mais de 10 mil vagas",
+      "url": "https://folha.qconcursos.com/n/concurso-sedf-edital-2026"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "educação",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Tue, 22 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04UQDHrpj3yoZHRC4pdd6btfnd9OVMO-dNEAwQfbfLcEgILw5NuWvEyna0Zg",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Governo do DF publica edital de concurso público da Educação; inscrições começam em janeiro",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04UQDHrpj3yoZHRC4pdd6btfnd9OVMO-dNEAwQfbfLcEgILw5NuWvEyna0Zg"
+      },
+      {
+        "title": "Mais de 10 mil vagas: Governo do Distrito Federal publica edital do maior concurso da Secretaria de Educação do DF",
+        "source": "Secretaria de Educação do DF",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgcBIDGjLvZJAl-7Oa6MOus1VfS75yfyX6tluemkcwsQUFCxqskO2na-bug84"
+      },
+      {
+        "title": "Concurso SEDF tem edital publicado com mais de 10 mil vagas",
+        "source": "Qconcursos Folha Dirigida",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTehEhsNAitP_akTDKKFy8EsTMSu0TPNwIoYCvsX8bKSXY0EXBEnGdazGq9Ar4"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "c6ac8de09f711259",
+  "created_at": "2026-12-23T05:26:23.120702+05:30",
+  "image": {
+    "path": "images/c6ac8de09f711259.jpg",
+    "image_version": 18,
+    "alt": "Governo do Distrito Federal publica edital de concurso público da Educação",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

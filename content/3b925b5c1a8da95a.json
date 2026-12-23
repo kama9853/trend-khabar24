@@ -1,0 +1,90 @@
+{
+  "title": "Recent Earthquake Activity Reported in South Gippsland, Victoria",
+  "description": "Residents in South Gippsland have reported feeling a recent earthquake, following a series of tremors in the region.",
+  "category": "News",
+  "image_query": "seismograph, Australian landscape, geological survey",
+  "keywords": [
+    "South Gippsland earthquake",
+    "Victoria tremors",
+    "Fairbank earthquake",
+    "Warragul earthquake",
+    "earthquake Australia"
+  ],
+  "paragraphs": [
+    "Residents in South Gippsland, Victoria, have reported feeling a recent earthquake, marking the latest in a series of tremors to affect the area. Local reports indicate the seismic activity was centred near McNaughtons Road in Fairbank.",
+    "According to Volcano Discovery, a tremor with a magnitude of 2.9 was recorded approximately 15 miles south of Warragul. The event has drawn attention from local communities who have experienced ongoing seismic activity in the region over recent months."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - South Gippsland boy excited to finally feel earthquake after months of tremors",
+      "url": "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626"
+    },
+    {
+      "title": "Sentinel-Times - Hoo hum, another quake centred on McNaughtons Road Fairbank",
+      "url": "https://www.sgst.com.au/hoo-hum-another-quake-centred-on-mcnaughtons-road-fairbank/"
+    },
+    {
+      "title": "Volcano Discovery - Small Magnitude-2.9 Tremor Reported 15 Miles South of Warragul, Victoria, Australia",
+      "url": "https://www.volcanodiscovery.com/earthquakes/news/454866/Small-magnitude-29-tremor-reported-15-miles-south-of-Warragul-Victoria-Australia.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "earthquake",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZa8tEBFtOiVTNKHhkz6BIqf4uPEJGVdLpaJ6bofpl9yonekChMAwrUCfDe8",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "South Gippsland boy excited to finally feel earthquake after months of tremors",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZa8tEBFtOiVTNKHhkz6BIqf4uPEJGVdLpaJ6bofpl9yonekChMAwrUCfDe8"
+      },
+      {
+        "title": "Hoo hum, another quake centred on McNaughtons Road Fairbank",
+        "source": "Sentinel-Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3liLNzu7ELAjFi3a858Uieu4FlbVItHK_rTRaLTHImaNm8WnfSst3rzSdKDU"
+      },
+      {
+        "title": "Small Magnitude-2.9 Tremor Reported 15 Miles South of Warragul, Victoria, Australia",
+        "source": "Volcano Discovery",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlahLYpb6_HItSQgAXmWGoOJ3xX9wr0ESOdm0s2vnOduprk51tqcoTBZOt0Nw"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "3b925b5c1a8da95a",
+  "created_at": "2026-12-23T05:36:45.041249+05:30",
+  "image": {
+    "path": "images/3b925b5c1a8da95a.jpg",
+    "image_version": 18,
+    "alt": "Recent Earthquake Activity Reported in South Gippsland, Victoria",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

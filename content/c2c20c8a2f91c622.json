@@ -1,0 +1,66 @@
+{
+  "title": "Subvention publique au lobby pro-israélien Elnet : des interrogations sur un voyage non réalisé",
+  "description": "Le gouvernement français est sous le feu des critiques après des révélations sur une subvention accordée à l'organisation Elnet pour un voyage qui n'aurait pas eu lieu.",
+  "category": "Politique",
+  "image_query": "French government building, Elnet logo, Paris political news",
+  "keywords": [
+    "lobby pro-israélien",
+    "Elnet subvention",
+    "gouvernement français",
+    "financement public"
+  ],
+  "paragraphs": [
+    "Le gouvernement français fait l'objet de vives interrogations suite à l'attribution d'une subvention publique à l'organisation Elnet, présentée comme un lobby pro-israélien. Selon des informations rapportées par Mediapart et relayées par l'agence Anadolu, cette aide financière aurait été destinée à un voyage qui, selon ces sources, n'aurait jamais été réalisé.",
+    "Ces révélations soulèvent des questions sur le contrôle des fonds publics alloués à des organisations de lobbying. À ce jour, les autorités n'ont pas fourni de détails supplémentaires sur les conditions de cette subvention ou sur les raisons de l'annulation du projet initialement financé."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Mediapart - Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
+      "url": "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet"
+    },
+    {
+      "title": "Anadolu Ajansı - France : selon Mediapart, le lobby pro-israélien Elnet a reçu une subvention publique pour un voyage jamais réalisé",
+      "url": "https://www.aa.com.tr/fr/france/france-selon-mediapart-le-lobby-pro-isra%C3%A9lien-elnet-a-recu-une-subvention-publique-pour-un-voyage-jamais-r%C3%A9alis%C3%A9/4167873"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lobby pro-israélien",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxOhDPfx_xOwlEV-1QWdMLAdm1Acr8tfjIt-LDJu8NjZ_qdkTjkzbXilg2xng",
+    "source": "Mediapart",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
+        "source": "Mediapart",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxOhDPfx_xOwlEV-1QWdMLAdm1Acr8tfjIt-LDJu8NjZ_qdkTjkzbXilg2xng"
+      },
+      {
+        "title": "France : selon Mediapart, le lobby pro-israélien Elnet a reçu une subvention publique pour un voyage jamais réalisé",
+        "source": "Anadolu Ajansı",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBZsGELpn4WMIckUVzPA8vgtwg3qQKWogYu2v9Nm99yKajYAarCbIhK1x_iDw"
+      },
+      {
+        "title": "Exclu : Valls, meilleur ami français d'Israël",
+        "source": "Le Courrier des Stratèges",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9Vu6KrJ8Pksx4QOefuDL5XHcUe5WT4Xa_Ix6RKuQtJWhuk53uagU5c1nATDU"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "c2c20c8a2f91c622",
+  "created_at": "2026-12-23T05:40:05.630118+05:30"
+}

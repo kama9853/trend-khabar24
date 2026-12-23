@@ -1,0 +1,84 @@
+{
+  "title": "Pulitzer Prize-Winning Author William Kennedy Dies at 98",
+  "description": "William Kennedy, the acclaimed novelist celebrated for his literary depictions of Albany, has passed away at the age of 98.",
+  "category": "Obituary",
+  "image_query": "William Kennedy author portrait",
+  "keywords": [
+    "William Kennedy death",
+    "William Kennedy author",
+    "Ironweed author",
+    "Pulitzer Prize winner William Kennedy"
+  ],
+  "paragraphs": [
+    "William Kennedy, the Pulitzer Prize-winning novelist widely recognized for his literary works set in Albany, New York, has died at the age of 98. Kennedy was perhaps best known for his novel 'Ironweed,' which earned him significant critical acclaim and established his reputation as a master of regional storytelling.",
+    "Multiple news outlets, including The New York Times and The Guardian, reported on his passing. Throughout his career, Kennedy was credited with transforming Albany into a prominent literary center through his writing, leaving behind a legacy as a distinguished figure in American literature."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+      "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html"
+    },
+    {
+      "title": "The Guardian - William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "william kennedy",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSd2WuLbQWr7xZH10O4D0YIldKHV2bU86lNPBQvqfwqcyOkd8tUT39TlAw0ZQ",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSd2WuLbQWr7xZH10O4D0YIldKHV2bU86lNPBQvqfwqcyOkd8tUT39TlAw0ZQ"
+      },
+      {
+        "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7TfHNgXVq6BJC92jGhnT8eqvRv0XIvVoD7i2BDtqi7o-EW7zya-q8h8MzOog"
+      },
+      {
+        "title": "William Kennedy dies at 98: Author made Albany a literary center",
+        "source": "Times Union",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLsrVh3jTyW2jFnDMJwIOW9BzbVjDcZ29GHigB38eSQ2eTlwX4m5gA_htjeys"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "5b3abbefb16ad5d6",
+  "created_at": "2026-12-23T05:30:16.737816+05:30",
+  "image": {
+    "path": "images/5b3abbefb16ad5d6.jpg",
+    "image_version": 18,
+    "alt": "Pulitzer Prize-Winning Author William Kennedy Dies at 98",
+    "source": "The New York Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 224,
+    "output_width": 225,
+    "output_height": 224
+  }
+}

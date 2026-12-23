@@ -1,0 +1,72 @@
+{
+  "title": "Weather Forecast: Significant Changes Expected for Christmas in Quebec",
+  "description": "Meteorological reports indicate a shift in weather conditions across Quebec for the Christmas holiday, with warnings of freezing rain, heavy precipitation, and strong winds.",
+  "category": "Weather",
+  "image_query": "Quebec winter weather, freezing rain, Christmas travel conditions, snowy landscape",
+  "keywords": [
+    "météomédia",
+    "météo Québec Noël",
+    "pluie verglaçante Québec",
+    "prévisions météo Noël",
+    "conditions routières Québec"
+  ],
+  "paragraphs": [
+    "As the Christmas holiday approaches, weather forecasts suggest a significant shift in conditions across Quebec. MétéoMédia reports that residents should prepare for a major change in the winter landscape leading into the holiday period.",
+    "According to TVA Nouvelles, the Quebec region is specifically bracing for freezing rain on Christmas Eve. Meanwhile, La Presse warns that heavy rainfall and strong wind gusts are expected, which could lead to difficult travel conditions for those heading out for the holidays."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MétéoMédia - Décor hivernal : attendez-vous à un grand changement pour Noël",
+      "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/decor-hivernal-attendez-vous-a-un-grand-changement-pour-noel"
+    },
+    {
+      "title": "TVA Nouvelles - De la pluie verglaçante attendue dans la région de Québec pour le réveillon de Noël",
+      "url": "https://www.tvanouvelles.ca/2026/12/22/de-la-pluie-verglacante-attendue-dans-la-region-de-quebec-pour-le-reveillon-de-noel"
+    },
+    {
+      "title": "La Presse - Fortes pluies et rafales | Les déplacements pourraient être compliqués à Noël",
+      "url": "https://www.lapresse.ca/actualites/environnement/2026-12-21/fortes-pluies-et-rafales/les-deplacements-pourraient-etre-compliques-a-noel.php"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "météomédia",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQJLFUNL61tMiJ3jIcb4VtcLf0TYi7W4S0nvLT86SjUJL4edYs4TNPjGjIhaU",
+    "source": "MétéoMédia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Décor hivernal : attendez-vous à un grand changement pour Noël",
+        "source": "MétéoMédia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQJLFUNL61tMiJ3jIcb4VtcLf0TYi7W4S0nvLT86SjUJL4edYs4TNPjGjIhaU"
+      },
+      {
+        "title": "De la pluie verglaçante attendue dans la région de Québec pour le réveillon de Noël",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVoEAzQKJ62fkSdxoXaj8qV5Fik_8shdgmC1I7LHW09AxxIHKki-7fPzo6vCk"
+      },
+      {
+        "title": "Fortes pluies et rafales | Les déplacements pourraient être compliqués à Noël",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvYe6_JHfOgH_-gHx5wp8GFW99_2DMicMYFVODwiwIXVdZdQCyAHl7C5sEw_A"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "c7d9d000a08d3139",
+  "created_at": "2026-12-23T05:38:10.786990+05:30"
+}
