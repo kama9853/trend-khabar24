@@ -1,0 +1,89 @@
+{
+  "title": "La Lazio conquista la Supercopa de Italia tras vencer al Inter de Milán",
+  "description": "La Lazio se proclama campeona de la Supercopa de Italia al derrotar al Inter de Milán en la final disputada este 22 de diciembre.",
+  "category": "Deportes",
+  "image_query": "Lazio football team celebration Supercoppa Italiana trophy",
+  "keywords": [
+    "Lazio campeón Supercopa Italia",
+    "resultado Inter Lazio",
+    "final Supercopa Italia 2026",
+    "Isaksen Lazio título"
+  ],
+  "paragraphs": [
+    "La Lazio se ha alzado con el título de la Supercopa de Italia tras imponerse al Inter de Milán en la final celebrada este martes. Según reportan medios como Diario AS y SPORT, el encuentro concluyó con un resultado de 1-2 a favor del conjunto romano.",
+    "El triunfo, sellado con una actuación destacada de Isaksen, permite a la Lazio conquistar este trofeo siete años después de su última victoria en la competición, superando al Inter en un duelo que definió al nuevo campeón del torneo italiano."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Diario AS - Inter 1-2 Lazio: goles, resumen y resultado",
+      "url": "https://as.com/futbol/internacional/inter-lazio-en-vivo-supercopa-de-italia-en-directo-hoy-f202612-d/"
+    },
+    {
+      "title": "SPORT - Isaksen da un título a la Lazio siete años después",
+      "url": "https://www.sport.es/es/noticias/futbol-internacional/calcio/isaksen-da-titulo-lazio-siete-137769636"
+    },
+    {
+      "title": "Vietnam.vn - La Lazio, un auténtico fenómeno, derrota al Inter de Milán y conquista la Supercopa de Italia. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQldLV1U1dXVpZk9WSG9ieVNjWGQ2SDFySVJ4UDctOVViV0xQeW1rZEZ0b2R5NGMtU2NsU2dwZlJuei1RVXp1UUxQVXJIcUZnTG51UDRPMFFqal9Bb3puTk45TC1jWC1DOUdlTzd0aWNLRmVEekJiMlhmZ1FZOGF2djg1bmdINGR1bGZRVA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "inter milan contra lazio",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBbUoNWCCpN4HGZLPPDDl61mqR0Iu2YAL_Oib10JY3uTVkknDA8aUbkqL9knc",
+    "source": "Diario AS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Inter 1-2 Lazio: goles, resumen y resultado",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBbUoNWCCpN4HGZLPPDDl61mqR0Iu2YAL_Oib10JY3uTVkknDA8aUbkqL9knc"
+      },
+      {
+        "title": "Gattuso, ante la primera oportunidad de ampliar su palmarés tras su salida del Valencia CF",
+        "source": "Superdeporte",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyBl0-_yoN1UkaCjf0G67gpsl6hqXKIyWDE38ZknXpT3FWStNzyZwbbE7XYyU"
+      },
+      {
+        "title": "Isaksen da un título a la Lazio siete años después",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrwSKWLtdij0IKZ1UXS2tzVvre9ADMf_T7IOQ3blY-5CN5UI9wC-J_lUNxiEE"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "1058d73cd09d2040",
+  "created_at": "2026-12-23T10:19:31.646992+05:30",
+  "image": {
+    "path": "images/1058d73cd09d2040.jpg",
+    "image_version": 18,
+    "alt": "La Lazio conquista la Supercopa de Italia tras vencer al Inter de Milán",
+    "source": "Diario AS",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

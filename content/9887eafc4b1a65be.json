@@ -1,0 +1,89 @@
+{
+  "title": "FC Schalke 04 passt nach Derby-Krawallen Sicherheitskonzept an",
+  "description": "Nach den Vorfällen rund um das Derby reagiert der FC Schalke 04 und kündigt Anpassungen an seinem Sicherheitskonzept an.",
+  "category": "Sport",
+  "image_query": "FC Schalke 04 stadium Veltins-Arena",
+  "keywords": [
+    "Schalke news",
+    "FC Schalke 04",
+    "Derby Krawalle",
+    "Sicherheitskonzept Schalke"
+  ],
+  "paragraphs": [
+    "Der FC Schalke 04 hat auf die Krawalle im Vorfeld des Derbys reagiert. Wie der Verein sowie Medienberichte von Kicker und der Süddeutschen Zeitung übereinstimmend melden, arbeitet der Club die Vorfälle derzeit auf und hat erste Erkenntnisse gewonnen.",
+    "Als Konsequenz aus den Ereignissen kündigte der Verein eine Anpassung seines Sicherheitskonzepts an. Weitere Details zur Aufarbeitung der Derby-Vorfälle wurden durch den Verein bereits kommuniziert."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Kicker - Krawalle vor dem Derby: Schalke nennt erste Erkenntnisse und ändert sein Sicherheitskonzept",
+      "url": "https://www.kicker.de/krawalle-vor-dem-derby-schalke-nennt-erste-erkenntnisse-und-aendert-sein-sicherheitskonzept-1283612/artikel"
+    },
+    {
+      "title": "SZ.de - Fußball-Bundesliga - Nach Derby-Krawallen: Schalke passt Sicherheitskonzept an - Sport - SZ.de",
+      "url": "https://www.sueddeutsche.de/sport/fussball-bundesliga-nach-derby-krawallen-schalke-passt-sicherheitskonzept-an-dpa.urn-newsml-dpa-com-20090101-261222-930-188800"
+    },
+    {
+      "title": "FC Gelsenkirchen-Schalke 04 e.V. - Erste Ergebnisse – FC Schalke 04 arbeitet Derbyvorfälle auf",
+      "url": "https://schalke04.de/inside/erste-ergebnisse-fc-schalke-04-arbeitet-derbyvorfaelle-auf/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schalke news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaRnIk90o8JelV-XWlcYRblBMOGxeDW91Xyqd52DKu8ioWRSQYVjXVMSrGuJ4",
+    "source": "Kicker",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Krawalle vor dem Derby: Schalke nennt erste Erkenntnisse und ändert sein Sicherheitskonzept",
+        "source": "Kicker",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaRnIk90o8JelV-XWlcYRblBMOGxeDW91Xyqd52DKu8ioWRSQYVjXVMSrGuJ4"
+      },
+      {
+        "title": "Fußball-Bundesliga - Nach Derby-Krawallen: Schalke passt Sicherheitskonzept an - Sport - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgy1zfkfurZ6aokmm3slxrdtgmt03lInsO9kxy5Y9IVOJVojUjWdB9CkhFf2k"
+      },
+      {
+        "title": "Erste Ergebnisse – FC Schalke 04 arbeitet Derbyvorfälle auf",
+        "source": "FC Gelsenkirchen-Schalke 04 e.V.",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF2zKk2hCxFUvxGLiq-j7BPDnqN-af1L8LiaHxXznO8bXMdfyxiCmxqxsI1x0"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "9887eafc4b1a65be",
+  "created_at": "2026-12-23T10:38:16.161658+05:30",
+  "image": {
+    "path": "images/9887eafc4b1a65be.jpg",
+    "image_version": 18,
+    "alt": "FC Schalke 04 passt nach Derby-Krawallen Sicherheitskonzept an",
+    "source": "Kicker",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

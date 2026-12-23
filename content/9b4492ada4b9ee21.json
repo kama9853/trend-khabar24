@@ -1,0 +1,90 @@
+{
+  "title": "NBA : Les Pistons s'imposent face au Thunder d'Oklahoma City",
+  "description": "Les Detroit Pistons ont battu le Thunder d'Oklahoma City sur le score de 127-117, portés par une performance offensive marquée par 20 tirs à trois points réussis.",
+  "category": "Sport",
+  "image_query": "Detroit Pistons vs Oklahoma City Thunder NBA game",
+  "keywords": [
+    "Pistons Thunder",
+    "résultat NBA",
+    "Detroit Pistons",
+    "Oklahoma City Thunder",
+    "NBA 2026"
+  ],
+  "paragraphs": [
+    "Les Detroit Pistons ont remporté leur confrontation face au Thunder d'Oklahoma City sur le score de 127 à 117. Cette victoire a été largement facilitée par l'adresse extérieure de l'équipe, qui a inscrit 20 tirs à trois points au cours de la rencontre.",
+    "Au cours de ce match, Ausar Thompson s'est particulièrement distingué en réalisant un record en carrière avec 13 passes décisives, contribuant ainsi au succès des Pistons à l'extérieur."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910170"
+    },
+    {
+      "title": "RotoWire - Ausar Thompson News: Dishes career-high 13 assists in win",
+      "url": "https://www.rotowire.com/basketball/headlines/ausar-thompson-news-dishes-career-high-13-assists-in-win-545151"
+    },
+    {
+      "title": "Sofascore - Les Pistons inscrivent 20 tirs à trois points pour battre le Thunder 127-117 à l’extérieur - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUG1ucTJ5cnkyY0RTYzF3T2pwTUJLMnAxMU50NHI1anlZUXJ5eDU2V3FqQ3YzVnN4RWltaEFhZlh4S1hjRDRQVnNNMlZKeDBkaElBY2xjMk9seGprSlJVR1ExeDJsQTBadi1GYkdfU0l1bEdEbS1PalhJUlRscFBkUDBSYkg3V1lMX0xLZ0QxR2ZWOURSVDI5X3lteUtZU3d5R3B4WHNYeThVS1V1ZlNzRWxlM3JlNTVXY2Rtc2FmUXc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "thunder – pistons",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 17:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg"
+      },
+      {
+        "title": "Ausar Thompson News: Dishes career-high 13 assists in win",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRT3aGP8TNqaKJuSmCyIjw-ToDZuW6eLHdWIzooA_QnpPAJT0KJ6aeyTj0TiI"
+      },
+      {
+        "title": "$25 Polymarket Promo Code “CUSE” for Mavericks-Warriors expires tonight",
+        "source": "Syracuse.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvGCppHP9VzryGmENvaw3TQtcbMDsdfJkwY2w3jeah4IPFXpSE32Rh5Cs7Sks"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "9b4492ada4b9ee21",
+  "created_at": "2026-12-23T10:22:31.544154+05:30",
+  "image": {
+    "path": "images/9b4492ada4b9ee21.jpg",
+    "image_version": 18,
+    "alt": "NBA : Les Pistons s'imposent face au Thunder d'Oklahoma City",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

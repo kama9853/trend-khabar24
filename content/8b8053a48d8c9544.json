@@ -1,0 +1,84 @@
+{
+  "title": "Major $2 Billion West Arthur Wind Farm and Battery Project Approved in WA",
+  "description": "A significant $2 billion renewable energy project featuring a wind farm and battery storage has received state and federal approval in Western Australia's Wheatbelt region.",
+  "category": "Energy",
+  "image_query": "wind farm turbines renewable energy Australia",
+  "keywords": [
+    "West Arthur Wind Farm",
+    "Western Australia renewable energy",
+    "WA wind farm approval",
+    "Wheatbelt wind project"
+  ],
+  "paragraphs": [
+    "A major $2 billion renewable energy project, known as the West Arthur Wind Farm, has secured both state and federal government approvals. The development, which includes a large-scale battery storage component, is located in Western Australia's Wheatbelt region near Collie.",
+    "According to reports from Renew Economy and The West Australian, the project successfully navigated the approval process in less than nine months. While the project has been cleared to proceed, other wind energy developments across Australia continue to face scrutiny regarding their impact on local agricultural land and environmental conservation efforts."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Renew Economy - Massive $2 billion wind and battery project secures state and federal approvals in less than 9 months",
+      "url": "https://reneweconomy.com.au/massive-2-billion-wind-and-battery-project-secures-state-and-federal-approvals-in-less-than-4-months/"
+    },
+    {
+      "title": "The West Australian - $2b wind farm wins approval in WA’s Wheatbelt",
+      "url": "https://thewest.com.au/business/energy/lacour-energy-wins-approval-for-2b-west-arthur-wind-farm-and-giant-battery-near-collie-c-23331313"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wind",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCquHaU77I9DZ8LfW5xnvsn22lDxYbUqQzUtYDLifiJq6FgYqsINRg3z5xQs",
+    "source": "Renew Economy",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Massive $2 billion wind and battery project secures state and federal approvals in less than 9 months",
+        "source": "Renew Economy",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCquHaU77I9DZ8LfW5xnvsn22lDxYbUqQzUtYDLifiJq6FgYqsINRg3z5xQs"
+      },
+      {
+        "title": "$2b wind farm wins approval in WA’s Wheatbelt",
+        "source": "The West Australian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0DRDZym9baVZXNJeubNXjdMTPI4e_kYW-7Sh4eTphWBSIC6LzMHbFinvrnZM"
+      },
+      {
+        "title": "West Arthur Wind Farm: Australia Clears $1.3 Billion Renewable Energy Project in Western Australia",
+        "source": "Construction Review",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKU0jmaRtKTykaZO2X6f5kZuNKWgHBwbjqDCe71GEiTWqkTAb2XK8RbIX_prI"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "8b8053a48d8c9544",
+  "created_at": "2026-12-23T10:30:26.527277+05:30",
+  "image": {
+    "path": "images/8b8053a48d8c9544.jpg",
+    "image_version": 18,
+    "alt": "Major $2 Billion West Arthur Wind Farm and Battery Project Approved in WA",
+    "source": "Renew Economy",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

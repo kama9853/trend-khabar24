@@ -1,0 +1,89 @@
+{
+  "title": "Google Acknowledges AI Search Features Reduce Website Traffic",
+  "description": "Google has confirmed that its AI-driven search results are leading to fewer users clicking through to external websites, raising questions about the impact on digital publishers.",
+  "category": "Technology",
+  "image_query": "Google search interface, artificial intelligence technology, digital marketing analytics",
+  "keywords": [
+    "Google AI search traffic",
+    "AI search impact on websites",
+    "Google search engine updates",
+    "AI search monetization"
+  ],
+  "paragraphs": [
+    "Google has acknowledged that its AI-powered search features are resulting in a decline in traffic to external websites. Reports from The Verge and Search Engine Roundtable confirm that the company has admitted to a reduction in the number of users clicking through to source content when using AI-generated search results.",
+    "The situation has drawn attention to the broader implications for digital publishers and advertising revenue. TechCrunch reported that Google recently addressed a deleted blog post regarding these traffic declines, attributing the removal to an 'editorial lapse.' Meanwhile, industry analysis suggests that Google is currently navigating the challenge of balancing AI integration with the need to maintain traditional search advertising revenue."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Verge - Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "title": "TechCrunch - Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "title": "Search Engine Roundtable - Google Confirms: Far Fewer People Click Through To See The Source",
+      "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google ai",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 18:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0av3Q0Cnqrexp2k8OJv9dg4kVzTztsomntUrT783lebgRfJc5l18mV9x204",
+    "source": "The Verge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "source": "The Verge",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0av3Q0Cnqrexp2k8OJv9dg4kVzTztsomntUrT783lebgRfJc5l18mV9x204"
+      },
+      {
+        "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+        "source": "TechCrunch",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRenrzhmSLWk2Ro5W4N1CjoosKd6tcN8_FdHhJ5Hd3MNlSQbrvjYeNabNyzx1Q"
+      },
+      {
+        "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+        "source": "Search Engine Roundtable",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnxPsUCpyHM7joT7hCD-IPXfuMiLMS_a9kqEbQgDNxYVj_M_ohr_i4M9pyz40"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "dd098fdb4c2abdc0",
+  "created_at": "2026-12-23T10:36:45.229712+05:30",
+  "image": {
+    "path": "images/dd098fdb4c2abdc0.jpg",
+    "image_version": 18,
+    "alt": "Google Acknowledges AI Search Features Reduce Website Traffic",
+    "source": "The Verge",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "title": "मुंबई: AI का इस्तेमाल कर बनाया फर्जी RailOne ऐप, 65 नकली टिकटों के साथ पकड़ा गया युवक",
+  "description": "मुंबई में एक 23 वर्षीय युवक ने AI की मदद से 'RailOne' नामक एक फर्जी ऐप बनाया था, जिसका उपयोग वह मुफ्त रेल यात्रा के लिए कर रहा था।",
+  "category": "अपराध",
+  "image_query": "Indian Railway station, digital train ticket, cyber crime investigation",
+  "keywords": [
+    "RailOne ऐप",
+    "फर्जी रेलवे टिकट",
+    "मुंबई साइबर क्राइम",
+    "AI आधारित धोखाधड़ी",
+    "रेलवे टिकट घोटाला"
+  ],
+  "paragraphs": [
+    "मुंबई में एक 23 वर्षीय युवक को आर्टिफिशियल इंटेलिजेंस (AI) का उपयोग करके एक फर्जी 'RailOne' ऐप बनाने के आरोप में पकड़ा गया है। रिपोर्ट्स के अनुसार, आरोपी इस ऐप के जरिए फर्जी रेलवे टिकट तैयार कर पिछले पांच महीनों से मुफ्त में फर्स्ट क्लास में यात्रा कर रहा था।",
+    "टाइम्स ऑफ इंडिया और लाइवमिंट की रिपोर्ट के मुताबिक, आरोपी ने कुल 65 फर्जी टिकट बनाए थे। वह तब पकड़ा गया जब एक टीटीई (TTE) ने ऐप के रंग में बदलाव और अन्य विसंगतियों को नोटिस किया। अंधेरी रेलवे पुलिस मामले की जांच कर रही है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Times of India - Mumbai techie uses AI to create fake RailOne app, generates 65 railway tickets; here's how he got caught",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/mumbai-techie-uses-ai-to-create-fake-railone-app-generates-65-railway-tickets-heres-how-he-got-caught/articleshow/136941669.cms"
+    },
+    {
+      "title": "Livemint - Mumbai man creates fake RailOne app to travel first class for free for 5 months, caught with 65 fake tickets",
+      "url": "https://www.livemint.com/news/trends/mumbai-man-creates-fake-railone-app-to-travel-first-class-for-free-for-5-months-caught-with-65-fake-tickets-11797850211255.html"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "railone",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 20:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ5sFsTDbUHlw1sRoCSkxnFLIFL3Z9ilSCCZX0mOOxY_l6QCO2Se9lfaxrPgU",
+    "source": "The Times of India",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mumbai techie uses AI to create fake RailOne app, generates 65 railway tickets; here's how he got caught",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZ5sFsTDbUHlw1sRoCSkxnFLIFL3Z9ilSCCZX0mOOxY_l6QCO2Se9lfaxrPgU"
+      },
+      {
+        "title": "Techie uses AI to make fake app for generating train tickets | 'The app changes colour during the day' | Inshorts",
+        "source": "Inshorts",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAZOu88J4P4ZXWlqfF9MKXPT3AJM4zBNEvJ7HVF5ianIuIcpo5tH0ddFpql2w"
+      },
+      {
+        "title": "Mumbai man creates fake RailOne app to travel first class for free for 5 months, caught with 65 fake tickets",
+        "source": "Livemint",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR52-4_JbZ0Qdxv_o0ZycbA1VGkaRgB7euApfr_HFB_edXoNviqojrRuyfNnRQ"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "701d889477c8132a",
+  "created_at": "2026-12-23T10:24:56.142214+05:30",
+  "image": {
+    "path": "images/701d889477c8132a.jpg",
+    "image_version": 18,
+    "alt": "मुंबई: AI का इस्तेमाल कर बनाया फर्जी RailOne ऐप, 65 नकली टिकटों के साथ पकड़ा गया युवक",
+    "source": "The Times of India",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Jorge Rey advierte sobre la llegada de frío intenso y nieve en cotas bajas",
+  "description": "El aficionado a la meteorología Jorge Rey ha alertado sobre la posible llegada de un frente que traería nieve en cotas bajas y un descenso significativo de las temperaturas en España.",
+  "category": "Meteorología",
+  "image_query": "snowy landscape Spain winter weather",
+  "keywords": [
+    "Jorge Rey tiempo",
+    "nieve cotas bajas",
+    "previsión meteorológica España",
+    "frío intenso España"
+  ],
+  "paragraphs": [
+    "El aficionado a la meteorología Jorge Rey ha emitido una advertencia sobre la evolución del tiempo en España, señalando la llegada de un frente que podría traer consigo precipitaciones en forma de nieve en cotas muy bajas, acompañadas de un ambiente de frío intenso.",
+    "Según informa Vozpópuli, estas previsiones han generado comparaciones con episodios meteorológicos pasados, mientras que otros medios como BeritaJejaring.co.id también recogen la alerta de Rey sobre el riesgo de nevadas y bajas temperaturas en el territorio nacional."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Vozpopuli - El aviso de Jorge Rey que hace pensar en Filomena: un frente trae nieve en cotas muy bajas, frío intenso y más lluvias",
+      "url": "https://www.vozpopuli.com/el-tiempo/el-aviso-de-jorge-rey-que-hace-pensar-en-filomena-un-frente-trae-nieve-en-cotas-muy-bajas-frio-intenso-y-mas-lluvias.html"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Jorge Rey prevé nieve en cotas bajas y frío en España",
+      "url": "https://beritajejaring.co.id/es/jorge-rey-preve-nieve-espana"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jorge rey",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 18:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7JY8V6GE-aFF4AZhyowAF5oVJyJRhX5x6u_Sbqwhhz4GRQT5j4XjKw2rPxFY",
+    "source": "Vozpopuli",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El aviso de Jorge Rey que hace pensar en Filomena: un frente trae nieve en cotas muy bajas, frío intenso y más lluvias",
+        "source": "Vozpopuli",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7JY8V6GE-aFF4AZhyowAF5oVJyJRhX5x6u_Sbqwhhz4GRQT5j4XjKw2rPxFY"
+      },
+      {
+        "title": "Los meteorólogos expertos coinciden: a partir de la semana que viene llega a España la nevada del siglo y e...",
+        "source": "OkDiario",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwXOMNyW8tjOvR7LnOnpMjG7_gBWVVF9FS3T43ssZ2YBTMPjoCdyhGde8pnWs"
+      },
+      {
+        "title": "Jorge Rey prevé nieve en cotas bajas y frío en España",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA4heDtlgbT2iFJ4x8Ii5Hr4skMf3yB4TctSl9vxGzXiMQPd4uQFNVZvA2xno"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "6ba06dac620b3295",
+  "created_at": "2026-12-23T10:38:33.219098+05:30",
+  "image": {
+    "path": "images/6ba06dac620b3295.jpg",
+    "image_version": 18,
+    "alt": "Jorge Rey advierte sobre la llegada de frío intenso y nieve en cotas bajas",
+    "source": "Vozpopuli",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 294,
+    "original_height": 171,
+    "output_width": 294,
+    "output_height": 171
+  }
+}

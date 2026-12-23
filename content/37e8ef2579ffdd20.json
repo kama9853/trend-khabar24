@@ -1,0 +1,84 @@
+{
+  "title": "South Australian Power Outage: SA Power Networks Defends Preventive Fire-Risk Cuts",
+  "description": "SA Power Networks has defended its decision to implement preventive power outages across South Australia to mitigate catastrophic bushfire risks, leaving thousands without electricity.",
+  "category": "News",
+  "image_query": "power lines, bushfire prevention, South Australia electricity, electrical grid",
+  "keywords": [
+    "SA Power Networks",
+    "South Australia power outage",
+    "bushfire risk power cuts",
+    "Yorke Peninsula power"
+  ],
+  "paragraphs": [
+    "SA Power Networks has defended its decision to disconnect power to thousands of homes and businesses in South Australia, citing the need to mitigate the risk of catastrophic bushfires. According to reports from ABC News and 7NEWS, the utility provider described the measure as an absolute last resort during extreme fire-danger conditions.",
+    "The ongoing outages have impacted areas including the Yorke Peninsula, where residents remain without a confirmed timeline for the restoration of services. Industry experts note that these preventive measures may complicate insurance claims, as business interruption coverage is not always triggered by utility-led fire prevention power cuts."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - SA Power Networks defends decision to cut power to thousands on fire risk day",
+      "url": "https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822"
+    },
+    {
+      "title": "7NEWS - Power cut to thousands of South Australian homes to minimise ‘catastrophic’ fire risk - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzhjLTN3ZXRCeGdLdEZ0bDVVeTh3NmVVU0F4eDdxZzJhODFPaFUxbWJvSnBRdWozdEJhOHM0MEQtS3A5YWNXVTV0Z2NSa2YxNmJzazhmbDlEa19oU1NPdzNxZ21xNUo1Nl95QzRyeHg5aS16U0dQckRYT3hxUWN0VFZVNHZtOVFRVnNtdTZqakRRTkhHRU1RN254V2xBMERrSDRsbGdiWUJSMlJlR0tWSlFlRHRrTEFwMUJRdEdyV0tlNW5MN3NZ0gHMAUFVX3lxTFA3MWljbDlRem1IQXdNUktfMmNfZW04bnB2Tm5mMEhNelhDRS1BX3NvemNra1JraHV2anBCYWY0R2FmbTJyWjVOeXlzZmpaeVpiYktQc1VVaWs1NmVSTHhrcDlwZjBKM1NoeEk0SzVyc3RReExXSUVjSlc2SER0blZGenUzcm9ONFJjLTZsZnZuLVhDbHZlNVBNcHQ3aVpVX3JnMjFzU2dXWkdXQnRyZUZieEU0R21QblZqT0lwVE9JN2p1MHpkWW0wdmZqYw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "power outage",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 20:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG8Mp_-Qb8QMFxVizdFZSIXT9TOggQBtqZMUxC2Q91eO_M73s3i2zgd8bvjXE",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SA Power Networks defends decision to cut power to thousands on fire risk day",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG8Mp_-Qb8QMFxVizdFZSIXT9TOggQBtqZMUxC2Q91eO_M73s3i2zgd8bvjXE"
+      },
+      {
+        "title": "Preventive bushfire power cuts may not trigger business interruption cover",
+        "source": "Insurance Business",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHzBVH7UI_Rg04S5PnO9Ya87Kai7SK7qUnfk_5wKEvTdsq85lSuq8UQmWdoQ"
+      },
+      {
+        "title": "Diamond Lake Resort faces winter storm, ongoing power outage",
+        "source": "KOBI-TV NBC5 / KOTI-TV NBC2",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUcO84x8_Rd5_sG2Dp6KlbjDM6FKXEdJ1MxvI5fQmXbtb63NBNdgUzTFCkhr8"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "37e8ef2579ffdd20",
+  "created_at": "2026-12-23T10:25:30.674821+05:30",
+  "image": {
+    "path": "images/37e8ef2579ffdd20.jpg",
+    "image_version": 18,
+    "alt": "South Australian Power Outage: SA Power Networks Defends Preventive Fire-Risk Cuts",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

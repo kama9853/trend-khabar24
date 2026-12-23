@@ -1,0 +1,89 @@
+{
+  "title": "Detroit Pistons Secure Victory Over Oklahoma City Thunder",
+  "description": "The Detroit Pistons defeated the Oklahoma City Thunder 127-117 in their December 22, 2026, NBA matchup.",
+  "category": "Sports",
+  "image_query": "Detroit Pistons vs Oklahoma City Thunder NBA game",
+  "keywords": [
+    "Pistons vs Thunder",
+    "NBA game recap",
+    "Detroit Pistons score",
+    "Oklahoma City Thunder result"
+  ],
+  "paragraphs": [
+    "The Detroit Pistons defeated the Oklahoma City Thunder with a final score of 127-117 on December 22, 2026. The game, held in Oklahoma City, also featured an appearance by actor James Marsden, who was spotted in attendance.",
+    "During the contest, Pistons player Ausar Thompson recorded a stat line of 12 points, 5 rebounds, 13 assists, 2 steals, and 1 block, according to NBC Sports."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910170"
+    },
+    {
+      "title": "NBC Sports - Ausar Thompson turns in 12/5/13/2/1 line vs. OKC",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/ausar-thompson-turns-in-12-5-13-2-1-line-vs-okc"
+    },
+    {
+      "title": "The Oklahoman - See 'Avengers: Doomsday' star James Marsden attending Thunder vs Pistons NBA game in OKC - The Oklahoman",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSkZJRWd3ZE9EN09SWWdZT2paNUtTeElaV3hULUxWNHBVaUJEZlVIRzJqWmtLWUVGbDZkanhqdFNnSUZzLUs5bzB6R29YVFlNQmhQYTF2Z2VWUXJJZ3dIQmFSTGRQUG9lY0ZVQ3pJRXZiOHB6VklhR0RmZVM2VThhNmdfaDBxMERlV0VNNi1UZXpIMnVEY2hVdHRKeUNQUzlZWGVwVGR0Z1RxanFCSzdzRmc4THF0S19BV0dSZnNwY2lWMEkybDhkQVp6MHZ2d3BXcEpHdDhXQTR2WjFJS0ZBbmI4Q09VUi1pcEFDZ1hzRkZ4MWxLTVp1UXNBalBpUlE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "thunder vs pistons",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 17:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pistons 127-117 Thunder (Dec 22, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDD_DoM244VE7upvrTyWw8pnnDraXEqhZMsuonpQrTb5SZmBTmiDQ4LBCHhyg"
+      },
+      {
+        "title": "Ausar Thompson turns in 12/5/13/2/1 line vs. OKC",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThlzyu6rg9K-uEkf7OUuToSLOLgrJzHiGC3A4LHnMZiyya0tbxPl7rmoIMUrA"
+      },
+      {
+        "title": "John Collins News: Gets green light Tuesday",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRGZ2xFpSs8gin9AaF0R8sg4LTX8sK3VNo9_PTH_8Wsu7lrJzHa_JiGT3MeZk"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "304b85049d6a70e3",
+  "created_at": "2026-12-23T10:21:53.063745+05:30",
+  "image": {
+    "path": "images/304b85049d6a70e3.jpg",
+    "image_version": 18,
+    "alt": "Detroit Pistons Secure Victory Over Oklahoma City Thunder",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

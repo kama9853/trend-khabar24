@@ -1,0 +1,102 @@
+{
+  "title": "Monitoramento de óleo no Nordeste e balneabilidade no litoral brasileiro",
+  "description": "Autoridades investigam resíduos de óleo no Nordeste, enquanto estados brasileiros preparam a infraestrutura e alertam sobre a balneabilidade das praias para o verão.",
+  "category": "Notícias",
+  "image_query": "Brazilian beach coastline, oil spill cleanup, summer season tourism",
+  "keywords": [
+    "óleo no litoral do Nordeste",
+    "praias impróprias para banho SP",
+    "temporada de verão litoral brasileiro",
+    "monitoramento de praias",
+    "segurança no litoral"
+  ],
+  "paragraphs": [
+    "Órgãos federais, incluindo a Polícia Federal e a Marinha, seguem investigando a origem de resíduos de óleo encontrados em praias do Nordeste. Segundo o G1, mais de 5 toneladas de material foram recolhidas apenas no litoral da Paraíba. Apesar das ocorrências, o governo federal informou que não foram identificadas novas manchas de óleo na região, mantendo o monitoramento constante e orientando comunidades pesqueiras sobre os procedimentos de segurança.",
+    "Paralelamente, o início da alta temporada de verão traz alertas sobre a balneabilidade e a logística de transporte. No litoral de São Paulo, a Cetesb aponta a existência de dezenas de praias impróprias para banho. Enquanto isso, estados como Santa Catarina e Paraná reforçam o efetivo de segurança e a infraestrutura de atendimento médico nos balneários para receber o fluxo intenso de turistas durante as festas de fim de ano."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "G1 - Mais de 5 toneladas de resíduos de óleo são recolhidas em praias da Paraíba",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/mais-de-5-toneladas-de-residuos-de-oleo-sao-recolhidas-em-praias-da-paraiba.ghtml"
+    },
+    {
+      "title": "UOL Notícias - Carlos Madeiro: PF e Marinha investigam origem de óleo em praias do Nordeste; casos reduzem",
+      "url": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/pf-e-marinha-investigam-origem-de-oleo-em-praias-do-nordeste-casos-reduzem.htm"
+    },
+    {
+      "title": "Agência Brasil - Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste"
+    },
+    {
+      "title": "Agência Gov - Governo não identifica novas manchas de óleo e mantém monitoramento no litoral do Nordeste - Agência Gov",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDNiQlFMNjRPNkptZnFwdWRjaV9aZzZmSWlyeVpzZ2RLc2N4WHVQblFoTlhpRmFxZXNkSThLSlA0cmRNVm5URGIxRjRLbkp2OFJXeGxzUTB4UHBadVNOc3R3UFVNdm9mVXlxZFBHNm1uT1BuUXZtOWZ1YVlPcGc3aWF4SXhfR3ktTW5XbzlxTnFOTUQ1ZVpIMVVqZXRKaENGaWlwX0c2akRtclA1cVhGdm9EV2V3Rzh0SEpPM2p4NmxuTGtabS1UZzlkdVdWOGNwaFByMzkxd1hndTFhbVdadnZlYUNLQQ?oc=5"
+    },
+    {
+      "title": "Folha de Alphaville - Cetesb aponta 71 praias impróprias no litoral paulista - Folha de Alphaville",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUktOHRXMWVnZldmTU14NnVPYnhCNXBMY1pvVXhnbnEtR0xQb0RNRnM1cnV0SkhKOXo4alMtQXBIeXBoNndOcGtUR0M0SlR0MkRSQ1pUY1ZReUx6R0tqZjRrYUpHTElaU2ZtbldLY2ota3h1U1dzSTVBY21sLVotaDA4ZVVxMHVtN1hqVTI1NjczRDVVQ082SWtXbGdzcjl5ZXhDeGlR?oc=5"
+    },
+    {
+      "title": "www.gov.br - MPA acompanha ocorrências de óleo no litoral do Nordeste e orienta comunidades pesqueiras - www.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVUdXN3luU2l5Vmt1SmtINzNybWUxZGVmLUotaktmM0taMmxndlFSN1ppRkk1NzZjSFdiMllaUUV6UGRlbm5xMkgtYTdyajc4Y0huZjZaaHdVcjhWWmcxU241Z21yeWhDR2ZlNlFZY1F4QzJmcVdFWWw4VkJIQTZYVWIzRUd0bmd4YjRVckpLSmY5bXpWNTZZMkVjRlA3bUJLRDVSRXFOMEFxS3NYcnVwNE1rTzI2czF4cF9Td3lzanFSTEktYk1iblI0dFgxREktZWc?oc=5"
+    },
+    {
+      "title": "Santa Catarina - Estação Verão: CBMSC reforça proteção no Litoral com ambulâncias extras nos principais balneários na abertura da alta temporada - Santa Catarina",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVg4QVFTendTZ2MzNFU4T1E3YlNjaDI4cEFVZExTNGJfRkhCendSNS1IaURBMHVlWG1DRXFOZFNlVkh1cVBUSHg2bFdpM3ZDM3hmUUlUeTU4QWc5UmllaC1jdzk0Nm9FQnd6b0tweW5jQzJtSWdCNjFscVMxY2ZWNEpBd0M0Vnd6YVVmRjJURkQzeWlURzdiLVpBeTdtVzJUUFpjUWZONXZRR0ZLRXNMcThIWUpaMlRsbHFJejNoN0F0UUhqTmZfcUJ4MEpDbmJoWG82TkdBUnZCVEswYVllNTJJM1JrU21wRWc?oc=5"
+    },
+    {
+      "title": "Melhores Destinos - Atenção, banhistas! Verão começa com 56 praias impróprias para banho no litoral de SP – veja a lista - Melhores Destinos",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVhuRHZ6Um5HLWtWenRieE9UVFVrY1hvM1k4NHh0MllTSXBsTnhCRUE0TXgtd1k0eFVZUEgwVEJDa2o2cHNudTlId3NFREZacU5wa18wSnVOQzRMMWRHcjZsa29Bbkxpa3BDRjBpdFZXSi1kWWlZWDNDTEdCc2c3bUItYjlhNGg0LVlrT0NTNDItdzVjSHVHQWlHdGVWRU50ZmROVGw1YUFaYjZJbnRoMTczeXg3T2pHUWtJdkw0dlJ6QVlKWDdnaXFkMk9JVUphcHZz?oc=5"
+    },
+    {
+      "title": "Jornal Plural - Com efetivo menor, Litoral do Paraná terá 1,8 mil agentes de segurança durante o verão - Jornal Plural",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWMybnFfUm9uaG9sUGxlb0ViT0NhT0Q4WnJzQzJRX0N0X2tDdllTbHVaQVNuR29Zenp6SmsyNG5mU1BTeHZWVzZWdGtwV2dIWXdoazRJZi03U21ZRjRjMUdmSG5Ucm05YkU2amE2bTFGeTd0U2d5TE8tTGowY3hjLWJsbnZidURXR3BEdDRuS0dRWTdlX0Fka0tpWGV2OFJpRDA0d3RCZjB6cUU3S2pwN3RB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "litoral",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 22 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfxW5tcbr_Vbv9MjHcCcIpNjsXR6iZi37OI405pEnScdvJFSJ-ZHXfRD9k1ig",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mais de 5 toneladas de resíduos de óleo são recolhidas em praias da Paraíba",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfxW5tcbr_Vbv9MjHcCcIpNjsXR6iZi37OI405pEnScdvJFSJ-ZHXfRD9k1ig"
+      },
+      {
+        "title": "Carlos Madeiro: PF e Marinha investigam origem de óleo em praias do Nordeste; casos reduzem",
+        "source": "UOL Notícias",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqmIq4XiUBUdNTUPLBbBK6h8OSOFsoMTp_BC5lx86oOtgyVhriEPMABeB11Uc"
+      },
+      {
+        "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+        "source": "Agência Brasil",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeQgg51keFjVVM3bulAgCS_cTCz-h73L6PVs0S9OLp7fzFbD41GaZ2qoibXAI"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "ff9bf334615c422a",
+  "created_at": "2026-12-23T10:38:42.097220+05:30"
+}
