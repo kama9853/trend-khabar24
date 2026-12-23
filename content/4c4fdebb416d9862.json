@@ -1,0 +1,85 @@
+{
+  "title": "NBA Starting Lineups and Injury Updates for December 23, 2026",
+  "description": "Stay updated on the latest NBA starting lineups, injury reports, and player availability for games scheduled on Wednesday, December 23, 2026.",
+  "category": "Sports",
+  "image_query": "NBA basketball game action",
+  "keywords": [
+    "NBA starting lineups",
+    "NBA injury report",
+    "LeBron James injury update",
+    "NBA DFS lineups",
+    "NBA game day updates"
+  ],
+  "paragraphs": [
+    "As of Wednesday, December 23, 2026, several NBA teams are adjusting their starting lineups due to injury reports. The Philadelphia 76ers have officially ruled out LeBron James for their game against the Houston Rockets, adding to the team's existing absence of Joel Embiid, according to reports from ESPN and The Inquirer.",
+    "Across the league, teams continue to finalize their rotations for Wednesday's matchups. RotoWire reported that Malevy Leons entered the starting lineup on Tuesday, while various outlets, including Sports Illustrated and RotoBaller, are tracking updated injury reports and projected starting lineups for games such as the Bulls versus Heat matchup to assist with daily fantasy sports analysis."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - 76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+      "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
+    },
+    {
+      "title": "Inquirer.com - LeBron James ruled out for Sixers’ game vs. the Rockets on Wednesday amid Nike controversy",
+      "url": "https://www.inquirer.com/sixers/76ers-lebron-james-joel-embiid-sciatica-houston-rockets-20261222.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nba starting lineups",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiymc-UFaOfuS9Gfv2vOJd8fejrExRHzpcbCnZTIeOHO4IIzH6UDCqMvo3m4c",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiymc-UFaOfuS9Gfv2vOJd8fejrExRHzpcbCnZTIeOHO4IIzH6UDCqMvo3m4c"
+      },
+      {
+        "title": "Tyrese Maxey Shooting Decides Whether Rockets Roll In Philadelphia",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1jv2P233EmQrvePS_b1TmNe2Oz01Xf4SeU98sFTX14NS-toeXPmMcaBuTxMs"
+      },
+      {
+        "title": "LeBron James ruled out for Sixers’ game vs. the Rockets on Wednesday amid Nike controversy",
+        "source": "Inquirer.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPempUroXT65NQWEoeN89owW9bDBOZy1FZgWFyYrCWPNlfNv_DaR3oWV8pzs"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "4c4fdebb416d9862",
+  "created_at": "2026-12-24T05:14:25.730678+05:30",
+  "image": {
+    "path": "images/4c4fdebb416d9862.jpg",
+    "image_version": 18,
+    "alt": "NBA Starting Lineups and Injury Updates for December 23, 2026",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

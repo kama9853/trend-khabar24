@@ -1,0 +1,94 @@
+{
+  "title": "Orca tracks tuna diet after swallowing research tag",
+  "description": "Researchers have gained new insights into orca feeding habits after a killer whale consumed a tuna fish equipped with a tracking device.",
+  "category": "Science",
+  "image_query": "orca killer whale in ocean, bluefin tuna, marine biology research",
+  "keywords": [
+    "orca eats tagged tuna",
+    "killer whale diet research",
+    "tuna tracking device",
+    "marine biology news"
+  ],
+  "paragraphs": [
+    "Scientists have obtained unique data regarding the diet of killer whales after an orca consumed a tuna fish that was carrying a research tracking device. According to reports from The Times and the BBC, the tracker remained inside the whale for 11 days, providing researchers with an unexpected opportunity to monitor the animal's movements and feeding patterns.",
+    "The incident has provided new information about how orcas interact with their prey. While the event was unusual, experts suggest that the data collected during this period offers valuable insights into the dietary habits of these marine predators."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "The Times - An orca swallowed tuna with a tracker. This is how it spent 11 days",
+      "url": "https://www.thetimes.com/uk/science/article/orca-tuna-tracker-killer-whales-tbcwl2tl5"
+    },
+    {
+      "title": "BBC - Orca which 'ate tracked tuna' gives new data about whales' diet",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyker1089o"
+    },
+    {
+      "title": "Yahoo - Orca's meals give new data about whales' diet",
+      "url": "https://www.yahoo.com/news/science/articles/orcas-meals-data-whales-diet-062851352.html"
+    },
+    {
+      "title": "UrduPoint - Orca that swallowed a tagged tuna recorded for 11 days - UrduPoint",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Md2VxbU5aSms3ZGlmcjVnUl9WZ0hOc3pGRll3cGIwZ2FEazYtMlk0S19oVUdfNU1yUDlqWjRjZlZtaFFmNXVlUnh5MVF4V3JJdEhBbXVWek1FbFI5Qnc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "orca eats tagged tuna",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwKI0k8qWSucfJbX_oHNpXRzymQDHGFRKBLEW3W84MJs2hiEr9XJHJQyqvzhg",
+    "source": "The Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "An orca swallowed tuna with a tracker. This is how it spent 11 days",
+        "source": "The Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwKI0k8qWSucfJbX_oHNpXRzymQDHGFRKBLEW3W84MJs2hiEr9XJHJQyqvzhg"
+      },
+      {
+        "title": "Orca which 'ate tracked tuna' gives new data about whales' diet",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMTahZ4xlnuPg-339xafM8ShwXkKzWtrMJY-DiqrxQsn9MlJBzrZOoYtkKAA4"
+      },
+      {
+        "title": "Orca's meals give new data about whales' diet",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv3cFEa5D-rkPMCtWRZ2eeqZf3dLFfC1-7T3rCsZkrgIS451rnaV3iSlEs-Pw"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "d11d1b87e8a7c7cf",
+  "created_at": "2026-12-24T05:16:05.534286+05:30",
+  "image": {
+    "path": "images/d11d1b87e8a7c7cf.jpg",
+    "image_version": 18,
+    "alt": "Orca tracks tuna diet after swallowing research tag",
+    "source": "The Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

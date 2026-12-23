@@ -1,0 +1,89 @@
+{
+  "title": "Strafbefehl gegen Landwirt nach Traktorfahrt bei Open Air in Bad Kissingen",
+  "description": "Nach einer eigenmächtigen Traktorfahrt während eines Open-Air-Konzerts in Bad Kissingen wurde gegen einen Landwirt ein Strafbefehl erlassen.",
+  "category": "Lokales",
+  "image_query": "tractor, Bad Kissingen, police, concert venue",
+  "keywords": [
+    "Bad Kissingen Traktor",
+    "Landwirt Bad Kissingen",
+    "Strafbefehl Bad Kissingen",
+    "Traktor-Selbstjustiz"
+  ],
+  "paragraphs": [
+    "Nach einer eigenmächtigen Traktorfahrt während eines Open-Air-Konzerts in Bad Kissingen hat die Justiz nun Konsequenzen gezogen. Wie unter anderem der Bayerische Rundfunk (BR), die Main-Post und inFranken.de berichten, wurde gegen den beteiligten Landwirt ein Strafbefehl erlassen.",
+    "Der Vorfall, der als „Traktor-Selbstjustiz“ bezeichnet wurde, ereignete sich im Umfeld einer Konzertveranstaltung. Die zuständigen Behörden haben die Strafe für das Verhalten des Mannes nun offiziell festgesetzt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BR - Strafbefehl für Landwirt nach Traktor-Selbstjustiz",
+      "url": "https://www.br.de/nachrichten/bayern/strafbefehl-fuer-landwirt-nach-traktor-selbstjustiz,VedK8Au"
+    },
+    {
+      "title": "Main-Post - Bad Kissingen: Traktorfahrt beim Open Air in Bad Kissingen: Jetzt steht die Strafe für den Landwirt fest",
+      "url": "https://www.mainpost.de/bad-kissingen/bad-kissingen/bad-kissingen-traktorfahrt-beim-open-air-in-bad-kissingen-jetzt-steht-die-strafe-fuer-den-landwirt-fest-115947901"
+    },
+    {
+      "title": "inFranken.de - Traktor-Selbstjustiz bei Konzert in Franken: Jetzt bekommt der Landwirt die Rechnung",
+      "url": "https://www.infranken.de/lk/bad-kissingen/blaulicht/traktor-selbstjustiz-bei-kissinger-open-air-strafbefehl-gegen-landwirt-art-6420662"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kissinger",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKzWFdI72GgdrmpI1rUVdWOKpc_MYWEZTH_o3lxhVLoHAwUivnm_DiLTC44q0",
+    "source": "BR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Strafbefehl für Landwirt nach Traktor-Selbstjustiz",
+        "source": "BR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKzWFdI72GgdrmpI1rUVdWOKpc_MYWEZTH_o3lxhVLoHAwUivnm_DiLTC44q0"
+      },
+      {
+        "title": "Bad Kissingen: Traktorfahrt beim Open Air in Bad Kissingen: Jetzt steht die Strafe für den Landwirt fest",
+        "source": "Main-Post",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrT1bVLXNYM4qyf1__G2w9fGbV2CoUxlMK1sMstKRe-nXK2K6viNj9CVftx9Y"
+      },
+      {
+        "title": "Traktor-Selbstjustiz bei Konzert in Franken: Jetzt bekommt der Landwirt die Rechnung",
+        "source": "inFranken.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmNt32qidTCkbb-SUDgmwCzTYFZcFO0u833i2-2iTBoBEcjicUC95lA4fmXoI"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "bd44c3dfd16030f2",
+  "created_at": "2026-12-24T05:11:15.723039+05:30",
+  "image": {
+    "path": "images/bd44c3dfd16030f2.jpg",
+    "image_version": 18,
+    "alt": "Strafbefehl gegen Landwirt nach Traktorfahrt bei Open Air in Bad Kissingen",
+    "source": "BR",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

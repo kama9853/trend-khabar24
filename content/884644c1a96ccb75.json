@@ -1,0 +1,81 @@
+{
+  "title": "Acidente fatal na BR-070 deixa pai e filha mortos em Goiás",
+  "description": "Um grave acidente envolvendo um carro na BR-070 resultou na morte de um pai e sua filha pequena, mobilizando equipes de resgate no estado de Goiás.",
+  "category": "Notícias",
+  "image_query": "highway accident emergency rescue Brazil",
+  "keywords": [
+    "acidente BR-070",
+    "BR-070 Goiás",
+    "acidente com morte BR-070",
+    "trânsito em Goiás"
+  ],
+  "paragraphs": [
+    "Um grave acidente na BR-070, em Goiás, resultou na morte de um pai e sua filha pequena. Segundo informações divulgadas por veículos de imprensa como o G1 e O Popular, o veículo em que as vítimas viajavam saiu da pista e capotou. Outras duas crianças que estavam no automóvel foram resgatadas após o ocorrido.",
+    "A tragédia gerou comoção na região, com relatos indicando que a família seria moradora de Aragarças. As autoridades locais seguem acompanhando o caso, que se soma aos registros de acidentes críticos nas rodovias que cortam o estado, conforme apontado por dados recentes sobre a segurança viária na região."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    11
+  ],
+  "sources": [
+    {
+      "title": "G1 - Pai e filha morrem em acidente na BR-070",
+      "url": "https://g1.globo.com/go/goias/transito/noticia/2026/12/23/jovem-morre-em-acidente-na-br-070.ghtml"
+    },
+    {
+      "title": "O Popular - Pai e filha de 3 anos morrem em acidente na BR-070",
+      "url": "https://opopular.com.br/cidades/pai-e-filha-de-3-anos-morrem-em-acidente-na-br-070-1.3494771"
+    },
+    {
+      "title": "SEMANA 7 - Morador de Aragarças e filha de 2 anos morrem em acidente na BR-070",
+      "url": "https://www.semana7.com.br/geral-economia/morador-de-aragarcas-e-filha-de-2-anos-morrem-em-acidente-na-br-070/85422"
+    },
+    {
+      "title": "Mais Goiás - Pai e filha de 3 anos morrem após carro capotar em rodovia de Goiás; outras duas crianças são resgatadas - Mais Goiás",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGlZQkxiTGZBajRfX1l1eHZsRVJMUVcyQVRxbExqcTkxWW5xUnFhOHp6SUQwMEVFZTZpdk00Y2FLTUQ5R2Frb2F4Mjl1SS1PdzZWM0d4QUxpQVh5XzV6YUQ2eWZpMk1zLTctQVN2V2VqanhZb09GSGkwN2stVnhmbkFORFlwMlNBNmJiVDVkYm1USUQ0X0tacDh1OA?oc=5"
+    },
+    {
+      "title": "180graus - Pai e filha morrem após carro sair da pista e capotar na BR-070; caso gera comoção - 180graus",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEk1bUpFT1daWWpfRWdTUXgtTEVYQllNZGNsNDZIMmlWZFVWVktZWlI4U25hcEg5MS1rbktZOENXeUhmLWhCdjRxM1hZeGxMenczR2FaTF85Y3laSmU1c090aDhLY2kycTJULTBXSmwtYWI3UDJSZXIzVDhCdHFERGgyamZWTm9uWUVkSk9LT0g0YUJNYkNpRmhMWDNqRDk3aXNSUk1NUW15SGpGSjk1NTBmZjFRdjJrRGtsRg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "br-070",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCLz7P5T-dzRmyQ6QEgTVSxvAFr4E8TFKdMjGZPtr0XUuTdxoLePeYaJhTdG8",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pai e filha morrem em acidente na BR-070",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCLz7P5T-dzRmyQ6QEgTVSxvAFr4E8TFKdMjGZPtr0XUuTdxoLePeYaJhTdG8"
+      },
+      {
+        "title": "Pai e filha de 3 anos morrem em acidente na BR-070",
+        "source": "O Popular",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWlcf90oOZPvngNBVB8XGzHnOu0UUlTHVwyE-bsZSLA1j-dvkol0RgUR0MUL4"
+      },
+      {
+        "title": "Morador de Aragarças e filha de 2 anos morrem em acidente na BR-070",
+        "source": "SEMANA 7",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRay9Pb4LobS94IU5B7qN2a3k6KBpeP6e_EUZPa3hT1BD0byOCUAtg34aCjQ4g"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "884644c1a96ccb75",
+  "created_at": "2026-12-24T05:07:52.170865+05:30"
+}

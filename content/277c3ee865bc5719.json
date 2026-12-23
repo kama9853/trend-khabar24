@@ -1,0 +1,72 @@
+{
+  "title": "Silvio Mendes aciona polícia após denúncia de cobrança indevida no HUT",
+  "description": "O prefeito de Teresina, Silvio Mendes, solicitou investigação policial sobre um médico do Hospital de Urgência de Teresina suspeito de cobrar R$ 50 mil por atendimento.",
+  "category": "Política",
+  "image_query": "Silvio Mendes Teresina mayor",
+  "keywords": [
+    "Silvio Mendes",
+    "Teresina",
+    "HUT",
+    "investigação médica",
+    "prefeitura de Teresina"
+  ],
+  "paragraphs": [
+    "O prefeito de Teresina, Silvio Mendes, acionou as autoridades policiais para investigar uma denúncia envolvendo um médico do Hospital de Urgência de Teresina (HUT). Segundo informações divulgadas pelo G1 e pelo portal CidadeVerde.com, o profissional é suspeito de ter cobrado R$ 50 mil para realizar o atendimento de um paciente que sofreu um AVC.",
+    "A denúncia, que também foi repercutida pelo portal 180graus, aponta para uma suposta cobrança indevida por serviços que deveriam ser prestados pelo sistema público. O caso segue sob apuração para esclarecer as circunstâncias da acusação contra o profissional de saúde da unidade municipal."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Médico do HUT teria cobrado R$ 50 mil para atender paciente com AVC, denuncia prefeito de Teresina",
+      "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/silvio-mendes-denuncia-medico-hut-teresina.ghtml"
+    },
+    {
+      "title": "CidadeVerde.com - Silvio Mendes aciona polícia sobre médico suspeito de cobrar R$ 50 mil",
+      "url": "https://cidadeverde.com/politica/468520/silvio-mendes-aciona-policia-sobre-medico-suspeito-de-cobrar-r-50-mil"
+    },
+    {
+      "title": "180graus - Prefeito pede investigação sobre suposta cobrança de R$ 50 mil por cirurgia no HUT",
+      "url": "https://180graus.com/blog-geral/prefeito-pede-investigacao-sobre-suposta-cobranca-de-r-50-mil-por-cirurgia-no-hut/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "silvio mendes",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOP4QDENw4CJSynnAfrJEQcjkWIY56229ZFyJPFk6MUbV0RnSh74HUcV_obz4",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Médico do HUT teria cobrado R$ 50 mil para atender paciente com AVC, denuncia prefeito de Teresina",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOP4QDENw4CJSynnAfrJEQcjkWIY56229ZFyJPFk6MUbV0RnSh74HUcV_obz4"
+      },
+      {
+        "title": "Silvio Mendes aciona polícia sobre médico suspeito de cobrar R$ 50 mil",
+        "source": "CidadeVerde.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsP50BIvu1Hpdz2jOapkUux9IofFn1IKQ2Dwkg8kyV1vLRg6ZUhaBpqjSSPOI"
+      },
+      {
+        "title": "Prefeito pede investigação sobre suposta cobrança de R$ 50 mil por cirurgia no HUT",
+        "source": "180graus",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlSnedw6ZKdCD_AwvI2z4DlCTsGHF7uDpRpTXrV4X-5NuVmftJ7jqcS9ARoUo"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "277c3ee865bc5719",
+  "created_at": "2026-12-24T05:15:17.918033+05:30"
+}
