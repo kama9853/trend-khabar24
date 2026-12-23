@@ -1,0 +1,66 @@
+{
+  "title": "Desjardins Credit Card Payment Technical Issues Reported",
+  "description": "Desjardins customers are experiencing technical difficulties with credit card payments, as some transactions have reportedly disappeared from the AccèsD platform.",
+  "category": "Technology",
+  "image_query": "Desjardins bank logo, credit card payment, banking technology",
+  "keywords": [
+    "Desjardins carte de crédit",
+    "AccèsD problème technique",
+    "Desjardins paiement disparu",
+    "Desjardins service client"
+  ],
+  "paragraphs": [
+    "Desjardins customers are currently facing technical issues regarding credit card payments. According to reports from Noovo Info, the financial institution is working to resolve a system error affecting these transactions.",
+    "TVA Nouvelles reports that some users have observed that credit card payments have disappeared from their AccèsD accounts. The institution has acknowledged the technical difficulties, though further details regarding the scope of the impact remain limited."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Noovo Info - Paiements par carte de crédit: Desjardins aux prises avec un problème technique",
+      "url": "https://www.noovo.info/nouvelles/technologie/article/paiements-par-carte-de-credit-desjardins-aux-prises-avec-un-probleme-technique/"
+    },
+    {
+      "title": "TVA Nouvelles - Des paiements de cartes de crédit disparaissent d'AccèsD",
+      "url": "https://www.tvanouvelles.ca/2026/12/22/des-paiements-de-cartes-de-credit-disparaissent-daccesd"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "desjardins carte de crédit",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Tue, 22 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsKOyH8I0QADtDpISpExyvpJQLAnE-IFab66VjuD_xBBBBKiOZrnF02rLCfYU",
+    "source": "Noovo Info",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Paiements par carte de crédit: Desjardins aux prises avec un problème technique",
+        "source": "Noovo Info",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsKOyH8I0QADtDpISpExyvpJQLAnE-IFab66VjuD_xBBBBKiOZrnF02rLCfYU"
+      },
+      {
+        "title": "Des paiements de cartes de crédit disparaissent d'AccèsD",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtVFbLCFQ80dSWGWJ_6s3woafMghRbH9eTNDtnEBWMOpNityhv7YUVYsXeCjc"
+      },
+      {
+        "title": "Desjardins prêt à accroître sa présence hors Québec pour soutenir les PME",
+        "source": "Le Devoir",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSU0R0c_bN_C_Nud6E_vl_r84TRwX6Tj8Xyp06wbtbsNyzJXaHKMvHshigA-U"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "92f63597ae817c70",
+  "created_at": "2026-12-23T11:17:16.743386+05:30"
+}

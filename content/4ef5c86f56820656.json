@@ -1,0 +1,106 @@
+{
+  "title": "Oleada de ciberataques afecta a instituciones y empresas en España",
+  "description": "Diversas organizaciones, incluyendo la DGT, entidades bancarias y clubes deportivos, han sufrido ciberataques recientes, mientras crece el debate sobre el uso de efectivo.",
+  "category": "Tecnología",
+  "image_query": "cybersecurity digital threat data breach",
+  "keywords": [
+    "ciberataque DGT",
+    "ciberataque bancos España",
+    "seguridad datos personales",
+    "recomendaciones BCE efectivo"
+  ],
+  "paragraphs": [
+    "España ha registrado una serie de incidentes cibernéticos que han impactado a múltiples sectores. La Dirección General de Tráfico (DGT) ha sufrido un ciberataque que ha paralizado la matriculación y transferencia de cientos de vehículos, según reportan fuentes como Fenadismer y Ruta del Transporte. Paralelamente, diversas entidades financieras y empresas han confirmado brechas de seguridad: Kutxabank, Cajamar y la aseguradora Occident han reportado accesos no autorizados a datos personales de sus clientes, mientras que Noticias de Gipuzkoa informa que socios de la Real Sociedad han visto comprometida su información personal tras un ataque a LaLiga.",
+    "Ante este escenario, el Banco Central Europeo (BCE) ha recomendado a los ciudadanos mantener efectivo en sus hogares como medida de precaución frente a posibles fallos en los sistemas de pago digitales, una postura respaldada por informes en Yahoo. No obstante, la Organización de Consumidores y Usuarios (OCU) ha matizado esta recomendación, señalando que la solución no reside en guardar dinero bajo el colchón, sino en garantizar el acceso efectivo a los servicios financieros ante cualquier incidencia técnica."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "www.ocu.org - OCU responde al BCE: la solución frente a los ciberataques no es guardar dinero bajo el colchón, sino garantizar el acceso al efectivo",
+      "url": "https://www.ocu.org/consumo-familia/derechos-consumidor/notas-de-prensa/dineroefectivo"
+    },
+    {
+      "title": "El Periódico - El BCE recomienda guardar dinero en efectivo en casa ante el riesgo de ciberataques",
+      "url": "https://www.elperiodico.com/es/economia/20261222/bce-recomienda-guardar-dinero-efectivo-casa-ciberataques-137758890"
+    },
+    {
+      "title": "Yahoo - Europa insta a los residentes a mantener efectivo ya que los incidentes cibernéticos en bancos se duplican",
+      "url": "https://es.finance.yahoo.com/noticias/europa-insta-residentes-mantener-efectivo-004142877.html"
+    },
+    {
+      "title": "Fenadismer - El ciberataque a DGT paraliza la matriculación y trasferencia de cientos de vehiculos de transporte - Fenadismer",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0s0SGxVMUNXTjhkSnVVcHFMM2M5al8wQlNwTnNXSS1ybDhtaWQzUjZyQ3M1eWQycmZZc0lBdnlyWVI3NVFmSzRDQTVtSENPUFNLdDJCVmVWWkhvZTJYTUZCd290TGk5bHRiaXpTSWJINHVUYWtEbFNoaGc0SHNLLXpIYmhkMk84eXIxU2pGdEdVTWJIcWJablJmVTMwUXNNX29iXzJUVDdsdmZDbDJ6ZnRYUWZRbF9hMEZjc21XVmJVdS1a?oc=5"
+    },
+    {
+      "title": "RTVE.es - Kutxabank detecta un ciberataque con acceso a datos personales de sus clientes en formularios de contacto - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNW51VUNUc3BjUTNMOTFkM2RJWFJLVk5fc3NkaEJLRVRUOVJEOEwtOEVyWmk3Z3dqSkdYMnJJS3dQaTlXMHhvU1pnR0xEWVBTVjV6SDhRNERscGpnWF92RmRVekRJTG8yN0dpWEo4cmZCajJabFg4a3NfY3NrTGJ4TTNBTHItOFV4NGljSXVOZ3dQQUlBQWNaVzlJWDVOdlhadlFUMW5xWDhMeFhaTHlkUzFVaUF4OWFwUE9VWWNJVjZDRjRoSlNvRWpDRnBRRVoxQlE?oc=5"
+    },
+    {
+      "title": "20 Minutos - Cajamar sufre un ciberataque que afecta a los datos personales de sus clientes - 20 Minutos",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdTVOZGFDNlhhNXVKWGtwUU1ZbnhYU2xHblRKSzVBMmNwLTAxakh2NHdJbkhjVGNBcEhTS2VDUkFnQmtZdzUyUjdkNkZDZWZ4N2FkaTR3Xy1xR2ZGblg0VXd0MmU1WUZCYVdrTjN2WnBBZGkwazY2ckNoNy1kcjg0SEVwVEdrN3Nqdy0tMkRwMjhxLUNQTlEzVURqUXpUNWNZcWFzTzJndXFxZzhlVDJKazRPOWhhQmthQzZWamtVVWhvRXIteGQtZXBZYmZuZzdmRE05TFJoVUp5ZHFBSUNXcA?oc=5"
+    },
+    {
+      "title": "La Vanguardia - Occident sufre un ciberataque que afecta a los nombres y al tipo de pólizas de sus clientes - La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTNlbkFhTHJyRzlWOGw5eWcxRkV0d2VDajBaZU1yRThrZXd4cF9rbmtjSVhkUmVqVkxaVGZXVy15YndHQTc2M29LUkxDaDByVlAxa3BmSjQyS24tYnRESjg4WUdUdzdhODFoRlRaejJWMjBWZ00wRmNHNzdFWTRFdkFEcGV4ZTBtcW56eU1JaHJWSWkwWDNEVE5GQ1JZUVdYVlhxYS1xT3VvNGFsal9iM3pKcUFsdzhOOTBr0gHAAUFVX3lxTE9HdFF6dEkxU1hxUkhib2ZzWGctYkRtQWRrTlVYdjIxbHZZbDJFU2xHaHUxOURQQnhFaGdUZjB1X21yVTZCbDlMem9GZjdHY09Vc2RFUldQM0RzWmlBcGxtbkVBTGM2aGtjYlhFbExFRGxGOUdOd1hrN2drTi1GeW9KQXNlMmZWUXFJYl9iWXBrX0szUXRtUUJ1b3NJdVpUdDBZNlFkTGR6RXYzZGxITjNqQ0pQWDNrak5INlBaVUJHMA?oc=5"
+    },
+    {
+      "title": "Noticias de Gipuzkoa - La Real Sociedad comunica a sus socios que sus datos personales han sido robados en el ciberataque a LaLiga - Noticias de Gipuzkoa",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUUNJSkhkLUlkSzlWWm84anNzbm9GNnJWUnNpSTlOY0t4dHlraHV1cUxhczdJMDFfWEpEVVhuM0d0VU5rWW9UYlc4ZS01N1JZaDF1R1FQV3g0ZXBXVE4yX0YtTnJXNjdjc3h4TWIwV2JSOV9BTDc5aFB6cllzYlc1dGJnOWhDT3JlZkRIbkN3OFlxTWJadlh6YnduY01TaFdydEgzSXQ3eWRYNThVWTd3OFNiRGxwUlVSTVZFTdIBwgFBVV95cUxOMm50X2FfaEM1MU5Fd214REZTemkwVWZKM3A2X2FNeWd5WUdVSV9ab3VmOVpMejBnWlJ4dnlhTWlwMWlqZ1NvUXgxVFM2MXhqaHNjU3FfUlc3SG1EOTlEMEdMR2VzUkpJY0Y2X01XZExuLTdvTERLMU40ZmJoanBYQ05mMVA4SmQ5U1dHM2dha1E0UkFoZzBoNjk2WFdnMHpVS0hGOGdSaUVOQ2p2TWg0djFGVTdlWnlvdDF3dlhNcVBOQQ?oc=5"
+    },
+    {
+      "title": "Motor16 - Ciberataque en la DGT: los trámites de flota que se retrasan y los que siguen operativos - Motor16",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3hNaG41Vy1UWnFkOXFKc2llYkF4SjREVHhkNWQtRF93dlNwcFdqbmNQa0tnMnhoUnFnTENXVEJYbnhlTjktbFVPZ3hRZk5QTV9HQ1hNSHpYbk0yQ25YSmFXb1BNQ2RVdWlUU2Q4QlBLdzlsQTZlWVVIdVVNdUxneGpR?oc=5"
+    },
+    {
+      "title": "Ruta del Transporte - Un ciberataque de la DGT paraliza la tramitación de matriculaciones y trasferencias de cientos de vehículos - Ruta del Transporte",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3dlcmRYOUJYeGFBX1NnMDhZRi1aSS01VEdfQUlHUnIzc3Npb3ZPOWlUS0dzOFBfcHduaWdTQm5mdlBscXNxZHpLUXo1VXNla2VQMU51cFRXbkJ6NDczUmxPVnZpZmpQbE9uWUJPdkhSaHVmbHJxUGNlMEladkpMbkpCSDRWV3NjMm9jeVNlQnIzbHBpTVdlMzQ3ek9od3lCbHRvdHl3b05nd2hWaXdDelhjWUtubzE4OG40cThXVGl0dF9xU29FNWhZcVhLU1JTaWVfTEp6bjF6NFBfaWtDMnhISXZnOXQ2WFFqaDNOQzVPeF9taGhnWWtn?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ciberataque",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 22 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuH7PqfMfRupP_B1soztQIFsBRjsAdenMkrqR_iyvmT5QsTgCbTA6EPDA99nA",
+    "source": "www.ocu.org",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "OCU responde al BCE: la solución frente a los ciberataques no es guardar dinero bajo el colchón, sino garantizar el acceso al efectivo",
+        "source": "www.ocu.org",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuH7PqfMfRupP_B1soztQIFsBRjsAdenMkrqR_iyvmT5QsTgCbTA6EPDA99nA"
+      },
+      {
+        "title": "El BCE recomienda guardar dinero en efectivo en casa ante el riesgo de ciberataques",
+        "source": "El Periódico",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1XRmZ_8ycYO4tjfFbV2fFhH8sUi8z7FOi50u4DjL6EmeKP7v7b5Tf_kJUDFo"
+      },
+      {
+        "title": "Europa insta a los residentes a mantener efectivo ya que los incidentes cibernéticos en bancos se duplican",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJDwxpVe8Rh-LI7pT9vbshLQNMR44BDeKsT6gad_fq5_SL4rWIUXSDo3x23EQ"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "4ef5c86f56820656",
+  "created_at": "2026-12-23T11:17:43.693446+05:30"
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Des puces Nvidia découvertes dans des drones iraniens ciblant les forces américaines",
+  "description": "Des composants électroniques de la société Nvidia ont été identifiés dans des drones iraniens utilisés lors d'attaques contre des bases américaines, selon plusieurs rapports.",
+  "category": "International",
+  "image_query": "Nvidia microchip technology drone military",
+  "keywords": [
+    "Nvidia",
+    "drones iraniens",
+    "forces américaines",
+    "technologie militaire",
+    "sanctions technologiques"
+  ],
+  "paragraphs": [
+    "Des puces électroniques conçues par l'entreprise américaine Nvidia ont été retrouvées au sein de drones iraniens ayant ciblé des forces américaines au Moyen-Orient. Cette découverte, rapportée notamment par le New York Times et relayée par plusieurs médias internationaux, soulève des questions sur le contournement des embargos technologiques.",
+    "Selon les informations disponibles, ces composants de dernière génération auraient été acheminés clandestinement vers l'Iran malgré les restrictions à l'exportation en vigueur. Cette situation place le géant des semi-conducteurs sous une surveillance accrue, alors que les autorités américaines renforcent leurs contrôles sur la circulation des technologies sensibles."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+    },
+    {
+      "title": "Le Monde.fr - Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times » - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOZi1PRnpkOVBGaEs1dmJwUWdrOU9LZTRzS1FyWW1lLTcxS01yQTFWWFZ3WFk3V1luLVNyV2FERTBheTc4U0VoTHNXeDFQdnZBdVRsWkVfVFdWdHJBY3hnanRXcEZqVE5DRTNrR3ZHTXEyRGU2VEllQ2dzVURWY3pCck9FOTl0eHY3eHVaN3NqM1psOFpCcHhuNEgwRDJkYzFyV3pEaVRobDUyVXJ4VmFQTkk2M0pXOHNLNS1IcS02cHZMUG1QUWUwTVNOLWZPZ1BwbjhTX1VPNWh5Vnd0bGtkRDY2bWV2dlE2Y0p6akFIbzlJWnVFWVVELVdfMndyMTJ3eUJrbnpzbkRhcFFDWVk2ZjhEZEd6VXZFQ0xTc3VRemx1NjRoWVZQLV9Nb1E?oc=5"
+    },
+    {
+      "title": "BFM - Malgré l’embargo, des puces Nvidia de dernière génération auraient été acheminées clandestinement vers l’Iran et retrouvées dans des drones utilisés lors d’attaques contre les forces américaines - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQNFd5T0VaeERkUnUyLTduaFBaZ0RwcXpfV29TdGJjeU5Ubjhla0prTjE3MzREOVF0YnU4OFRHdkV3ZUtfd2JTVkkwbGZMQzFDTFBqV2VKeHZobnB5d1AzdFRxVUlPYkFHWjVrRU5aMVMzMWZkOHlUOHQxWlVSNHJCTmhuR2tUSDB6aUJhME9DbUdSeE5WR01LNlBuWUtDMXg3YnRJNHEtNkx5SmJ4WTMySmxKc3EzMm5MQlMxdFhnQU1JRkF3SXBKTDZOTlJ5WklWa05QQ2hBdkw3dVMyS29rZFhWeml0UjlINHVyVUFuTy1YQS1ra2RRSkdsQjAtaTR0QVVBcGNNdFZ6NTgwWnI2VUFBUC1kM24yVVlDM2w2Z3hOMWN4LVlSbGtWelBpNmpHYlNYNEwxWVhIRnlkYld3aUxIYk9ZMnJnVFpHd3lmMTFyM3JGZGpxck9vWWdBd0VZbFVBZFU3NDByZU9TRUd4cU5NNV8taFhXUGkyaDRR?oc=5"
+    },
+    {
+      "title": "Le Figaro - Des puces Nvidia retrouvées dans des drones iraniens - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2VBekcwUm5pNlJIYXFvUXZiaXNHa3pYTVpoOTMwTkdEUlBVdy1DZzZaN2g1RVBwa213cjY5b0FhQ2EyNTFka1AybHZSN05rVmd3eXRUQ1RYWWxwMDNnMFBlU20xYTA1UnRZZzhYekJIUXRoQnBYczdvclh2aERhT2x1Y1VobUpHTFQzVnhYTVdjeXl3T2RtMlFqVndOT1ZabGtCeVVB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nvidia",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahWmM4ueLgSG18pUQhiEz6WFgUj77IvnqLLf-_DWxxBJWAV7m7EtRDDPJdvI",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSahWmM4ueLgSG18pUQhiEz6WFgUj77IvnqLLf-_DWxxBJWAV7m7EtRDDPJdvI"
+      },
+      {
+        "title": "Trump-touted 'weapon' turned against US forces in startling intel discovery",
+        "source": "Raw Story",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlXcgEoexKtkRaaaX4d-gjmSfjlFVVuqXkCyWpwQll-QQ55UYUySXKvCciebw"
+      },
+      {
+        "title": "Nvidia AI Chips Found in Iranian Drone Targeting U.S. Base; U.S. Congress Passes Sweeping Semiconductor Restrictions on China",
+        "source": "BigGo Finance",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaPP9MVwLEk6MPAojcjww8acPYT8EIqrt5uNOTNW0eG9eKEh-a4oLaVRLbnAY"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "d0042a882d04db0b",
+  "created_at": "2026-12-23T11:18:50.884121+05:30"
+}

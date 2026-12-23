@@ -1,0 +1,70 @@
+{
+  "title": "Accident mortel de moto en Haute-Savoie : un homme de 49 ans décède",
+  "description": "Un homme âgé de 49 ans a perdu la vie suite à un accident de moto survenu en Haute-Savoie, selon les informations rapportées par la presse locale.",
+  "category": "Faits divers",
+  "image_query": "motorcycle accident road emergency services",
+  "keywords": [
+    "accident moto Haute-Savoie",
+    "décès motard Haute-Savoie",
+    "accident mortel Sciez"
+  ],
+  "paragraphs": [
+    "Un tragique accident de la route a coûté la vie à un homme de 49 ans en Haute-Savoie. Le motard a succombé à ses blessures suite à une chute, comme l'ont rapporté plusieurs médias locaux.",
+    "Les circonstances précises de cet accident, survenu notamment dans la commune de Sciez, ont été relayées par Le Dauphiné Libéré, Le Pays Gessien et La Radio Plus."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Dauphiné Libéré - Haute-Savoie. Un homme de 49 ans perd la vie après un dramatique accident de moto",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/22/un-homme-de-49-ans-perd-la-vie-apres-un-dramatique-accident-de-moto"
+    },
+    {
+      "title": "Le Pays Gessien - Haute-Savoie : un motard de 49 ans perd la vie suite à une chute",
+      "url": "https://lepaysgessien.lemessager.fr/649361908/article/2026-12-22/haute-savoie-un-motard-de-49-ans-perd-la-vie-suite-une-chute"
+    },
+    {
+      "title": "La Radio Plus - Sciez : Un motard de 49 ans décède dans un accident",
+      "url": "https://www.laradioplus.com/news/locales/130094/sciez-motard-49-ans-decede-accident"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "haute-savoie",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 22 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQUnt8_xYmDC00iZxUbob2RzoWCqXYrDN__Yy61tXbJSaBvG_ki-dYanRgqSs",
+    "source": "Le Dauphiné Libéré",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Haute-Savoie. Un homme de 49 ans perd la vie après un dramatique accident de moto",
+        "source": "Le Dauphiné Libéré",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQUnt8_xYmDC00iZxUbob2RzoWCqXYrDN__Yy61tXbJSaBvG_ki-dYanRgqSs"
+      },
+      {
+        "title": "Haute-Savoie : un motard de 49 ans perd la vie suite à une chute",
+        "source": "Le Pays Gessien",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSMrpomWC1vJ2uATS5s3jNqAs_YRCCPiyIfFijTakvY2PNImJrPclih0acskY"
+      },
+      {
+        "title": "Sciez : Un motard de 49 ans décède dans un accident",
+        "source": "La Radio Plus",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmyDoqFkSVipUtK77LdGj8lCwlYuMugP2kVuOuNjLswkZreJWY0HgPa9hfVaA"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "9c66fac3f4535f49",
+  "created_at": "2026-12-23T11:17:34.360683+05:30"
+}
