@@ -1,0 +1,87 @@
+{
+  "title": "Rising Cyberattack Threats Prompt Official Warnings and Operational Disruptions",
+  "description": "Financial institutions and government agencies are responding to an increase in cyberattacks, with officials advising citizens to maintain cash reserves as organizations face service disruptions.",
+  "category": "Technology",
+  "image_query": "cybersecurity digital threat data protection",
+  "keywords": [
+    "cyberattack warning",
+    "keep cash on hand",
+    "banking cyber security",
+    "data breach",
+    "cyberattack defense"
+  ],
+  "paragraphs": [
+    "Financial and government institutions are facing a wave of cyberattacks, leading to increased security measures and public warnings. Banking officials have advised citizens to maintain a supply of cash as a precaution against potential service interruptions, according to reports from the BBC, Global News, and Yahoo Finance.",
+    "The surge in digital threats has impacted various sectors, with the United States Postal Service (USPS) confirming a cyberattack involving the theft of customer and employee data. Additionally, service delays have been reported at the Metropolitan Utilities District in Omaha following a cyberattack on a vendor, while other organizations, including clinics and pharmacies, have faced operational disruptions."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BBC - Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.com/news/articles/cm3eejk80n51o"
+    },
+    {
+      "title": "Global News - Some bank branches running out of cash after Ottawa’s cyberattack warning",
+      "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/"
+    },
+    {
+      "title": "Yahoo Finance - Top Banking Official Warns People to Keep a Cash Supply as Cyberattacks Worsen Amid AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/top-banking-official-warns-people-185022499.html"
+    },
+    {
+      "title": "CyberScoop - USPS confirms cyberattack after extortion group claims theft of customer, employee data - CyberScoop",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUdSUEZvZUUzaDQ4LUtXTlNvRkM3Vll4NEJFRHJucHR6RkVJdU5lY2dHRkZBdUJsU0REbm9WbDFyTUtzX1M3MFlIbHVIZjBabFJsNDJMVVdnSzQxS19rM2dHRzBXRTk2R2RzSzl2OEt3QnhTcU9hLUh4a3lBS2E5YVZnVkhEeE1KZ2l3NksxZw?oc=5"
+    },
+    {
+      "title": "Nebraska Public Media - Omaha's Metropolitan Utilities District reports billing delays after cyberattack on vendor - Nebraska Public Media",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd1N0bVdIOHRSWms3cnl3bU1JdkhJQ1dQc2tXRGt5MHJ0NDJoSnp0cDNwZHBtSnVCWUVPdnpZeGlNNm5uZ2dpVG5TZjhsRG95V0VveXhwMHlLNDRUMU5rV29MTXg3WU5kQk1DWS1fRXNnM3F2Z01RZ3ZoeXBsNmhZMWNvQXdQLVBjcnl6cjNDaHZCTkNwTW9oQXlhaDFLbVF4ZVZNMFNldjhBUkZaaG5fRTZudXk3V2dFbkpRRi1MTllhS2QxQ2p4SzRyU0V6VW9VMl9IOHR2WTRXcHFx?oc=5"
+    },
+    {
+      "title": "CISO Series - Cybersecurity News: Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack - CISO Series",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZQMlBqc280eEIzSUdDcHhTSmhRbjZQTVBBSjFJcXF0dmx0WjR1WFBmanZCbGhaSFB4cWhKNTFTQ0hVOUxGbjNLcVc3ejZ3TXA0OXRIWlJ1NFFLZktvTDh0d2hzTEZxRjJyRnFvdWVoZWpuZjlfaVBFUlZrUE9CcWN4dU5tZmsxNUE4SURtVEhEcVdqX0gyMWhHMXdmQUFaM3FXZlI1M0IwOWRHSDJhbkNJV1FkV1BvbUdiNzF0MA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattack",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw2clpb1QXP-3jjrJrohjTQ59mhFn8gxG5KLvzZwzZbLhHX83PvEi6mJUzbwM",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Why Canada is asking citizens to keep cash on hand",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw2clpb1QXP-3jjrJrohjTQ59mhFn8gxG5KLvzZwzZbLhHX83PvEi6mJUzbwM"
+      },
+      {
+        "title": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
+        "source": "Global News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5wxj8tt-Cpv1KKxa6mFLxdBLhO8bd0fowAIlZwc12jSQgzByxPWh8z5e3XXU"
+      },
+      {
+        "title": "Top Banking Official Warns People to Keep a Cash Supply as Cyberattacks Worsen Amid AI",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3AUNXIfphxfVM5qmGM7-XBoaGdzaDIReOu7v6zcbvt1w9ygWtzhGDxUzA7c0"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "574d7e04da25eec4",
+  "created_at": "2026-12-23T17:44:14.758034+05:30"
+}

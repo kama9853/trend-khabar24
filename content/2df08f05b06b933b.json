@@ -1,0 +1,94 @@
+{
+  "title": "Dachstuhlbrand in Bochum-Weitmar: Einsatzkräfte vor Ort",
+  "description": "In Bochum-Weitmar kam es zu einem Dachstuhlbrand. Rettungskräfte waren im Einsatz, um den Brand zu bekämpfen.",
+  "category": "Lokales",
+  "image_query": "fire department, Bochum, roof fire, emergency services",
+  "keywords": [
+    "Dachstuhlbrand Bochum",
+    "Bochum Weitmar Feuer",
+    "Feuerwehreinsatz Bochum",
+    "Nachrichten Bochum"
+  ],
+  "paragraphs": [
+    "In Bochum-Weitmar hat sich ein Dachstuhlbrand ereignet, der einen Einsatz der Feuerwehr erforderte. Über die genauen Umstände und mögliche Verletzte liegen derzeit noch keine detaillierten Informationen vor.",
+    "Verschiedene Medien, darunter der WDR, Radio Bochum sowie das Bochum Journal, berichteten über den Vorfall am 23. Dezember 2026."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "WDR - Nach Dachstuhlbrand: So tragisch starten die Bewohner eines Hauses in die Weihnachtstage",
+      "url": "https://www1.wdr.de/nrw/ruhrgebiet/bochum/dachstuhlbrand-bochum-106.html"
+    },
+    {
+      "title": "Bochum Journal - Dachstuhlbrand, falsche Polizeibeamte, Friedhofsdiebstahl und Einbruchsversuch",
+      "url": "https://www.bochum-journal.de/2026/12/23/dachstuhlbrand-falsche-polizeibeamte-friedhofsdiebstahl-und-einbruchsversuch/"
+    },
+    {
+      "title": "News.de - Polizei-News Bochum, 23.12.26: Dachstuhlbrand in Bochum-Weitmar",
+      "url": "https://www.news.de/lokales/860293198/blaulicht-news-polizei-einsatz-bochum-23-12-26-feuerwehreinsatz-heute/1/"
+    },
+    {
+      "title": "Radio Bochum - Dachstuhlbrand in Bochum-Weitmar - Radio Bochum",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZi1tYVZlRk1KQTk0cUNEY08xLVF1RTkxQWJhOTFTdlhxeEozb1dCTlRPNVNOT2VkMnZEOGQ5ajU2bEg4TF9lU2xMWW1xVUY0NWhqcjdoNURXbVppU3FtSmdDcl9IZ2xTei1LTWNtY3lySDk2ckR0RENDR0Z6V0k2bQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bochum",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4kseseKj31dziBP895cbSXfzym7V_19hOGnZDjS8znT9ffFOgyN7-Aa0Bqq4",
+    "source": "WDR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nach Dachstuhlbrand: So tragisch starten die Bewohner eines Hauses in die Weihnachtstage",
+        "source": "WDR",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4kseseKj31dziBP895cbSXfzym7V_19hOGnZDjS8znT9ffFOgyN7-Aa0Bqq4"
+      },
+      {
+        "title": "Dachstuhlbrand, falsche Polizeibeamte, Friedhofsdiebstahl und Einbruchsversuch",
+        "source": "Bochum Journal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiN5VWiyQo6yIggS_H-ARMdmoDOvxyntQpiqzfmGYFcDS2yk2UW4MeUy2lonA"
+      },
+      {
+        "title": "Polizei-News Bochum, 23.12.26: Dachstuhlbrand in Bochum-Weitmar",
+        "source": "News.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWnxQH81PKbHFeH1rgSPq4t4kXOJObQgadDlLsPxibjHyuY96mHyOcW3RQP0k"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "2df08f05b06b933b",
+  "created_at": "2026-12-23T17:44:54.529882+05:30",
+  "image": {
+    "path": "images/2df08f05b06b933b.jpg",
+    "image_version": 18,
+    "alt": "Dachstuhlbrand in Bochum-Weitmar: Einsatzkräfte vor Ort",
+    "source": "WDR",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "South Korea Faces Upcoming Arctic Cold Wave Following Mild Weather",
+  "description": "Reports indicate that South Korea is bracing for a significant drop in temperatures and an Arctic cold wave starting Christmas afternoon, following a period of mild weather.",
+  "category": "Weather",
+  "image_query": "South Korea winter weather, snowy street, thermometer, cold weather forecast",
+  "keywords": [
+    "South Korea weather",
+    "Arctic cold wave Korea",
+    "Christmas weather forecast",
+    "South Korea winter temperature"
+  ],
+  "paragraphs": [
+    "South Korea is preparing for a shift in weather conditions as reports from local media indicate that an Arctic cold wave is expected to arrive on the afternoon of Christmas Day. This follows a period characterized by relatively mild temperatures and concerns regarding air quality in regions including Greater Seoul and Chungcheong.",
+    "While some areas have experienced mild conditions, meteorological outlooks suggest a transition to the strongest cold snap of the winter season. Residents are advised to monitor local forecasts as temperatures are expected to drop significantly following the current period of murky air quality."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5
+  ],
+  "sources": [
+    {
+      "title": "주간조선 - 눈은 안 오고 북극이 온다…성탄절 오후부터 올겨울 최강 한파",
+      "url": "https://weekly.chosun.com/news/articleView.html?idxno=60989"
+    },
+    {
+      "title": "채널A - [날씨]큰 추위 없이 탁한 하늘…주말 매서운 추위",
+      "url": "https://ichannela.com/news/detail/000000565861.do"
+    },
+    {
+      "title": "SBS 뉴스 - Mild Weather But Murky Air Quality; Greater Seoul and Chungcheong at 'Bad' Levels - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OQl9IZmJkTENKR3BNR09HUlRPQUNweTlIX0JjMkdWR0tBM0t5cTY0M0hEczQxbEpaSnpOblItbjR5MWdoZmJ3MVNVbWNnS1Z5N1FZVmRRUUsybjdVN29USUJ4ektVWkpRNkU0V0FR0gFmQVVfeXFMTWwxNVBZaTRNeHVqeTFrWWJVM0JiYlBndWd2dk80R0lRa3hsN1NISjNZdWxZZHRNQ1ByWnBWVTA2YTVyZDRTSHp2QXI4RHVvYzdKbU9mYWJNTFFqYmlvZlRoY3dOZWNB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "날씨",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNyNWNhdwXdfy_bVDI4KQG0fK8T1ayk0takHlNgsGj_qqMCTYOcM9YEyWKSo",
+    "source": "주간조선",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "눈은 안 오고 북극이 온다…성탄절 오후부터 올겨울 최강 한파",
+        "source": "주간조선",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUNyNWNhdwXdfy_bVDI4KQG0fK8T1ayk0takHlNgsGj_qqMCTYOcM9YEyWKSo"
+      },
+      {
+        "title": "[날씨]큰 추위 없이 탁한 하늘…주말 매서운 추위",
+        "source": "채널A",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHsimrFYebBxUi_buXlzXNfN5DK6gI8nRCjyAbOx-xf_WvfnxfY0Oj2xqnzik"
+      },
+      {
+        "title": "동지 낮 최고 4~11도…빙판길·도로 살얼음 주의",
+        "source": "기독일보",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqas3fEmBLutBsHZQdUwXfYmYd1gKBc5ox-B5Trv1jgQ-0ShJpMyBnr_BE6t4"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "d0f862a352e839ce",
+  "created_at": "2026-12-23T17:39:05.314993+05:30",
+  "image": {
+    "path": "images/d0f862a352e839ce.jpg",
+    "image_version": 18,
+    "alt": "South Korea Faces Upcoming Arctic Cold Wave Following Mild Weather",
+    "source": "주간조선",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 258,
+    "original_height": 195,
+    "output_width": 258,
+    "output_height": 195
+  }
+}

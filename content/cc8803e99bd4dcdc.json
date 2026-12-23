@@ -1,0 +1,99 @@
+{
+  "title": "Special Weather Statements Issued Across Canada Ahead of Holiday Travel",
+  "description": "Environment Canada has issued special weather statements for multiple regions as storms bring wind, rain, and snow ahead of the Christmas holiday.",
+  "category": "Weather",
+  "image_query": "winter storm Canada, snow covered road, weather alert sign",
+  "keywords": [
+    "Canada weather alert",
+    "Environment Canada special weather statement",
+    "Christmas travel weather",
+    "winter storm warning Canada"
+  ],
+  "paragraphs": [
+    "Environment Canada has issued special weather statements across various parts of the country as Canadians prepare for holiday travel. Regions including the Greater Toronto Area are bracing for a mix of rain and strong wind gusts expected between Wednesday and Thursday.",
+    "In other parts of the country, residents are facing potential disruptions due to winter conditions. Ottawa is expecting messy weather, while reports indicate that a snow storm could impact travel plans on Christmas Eve. Additionally, Metro Vancouver is anticipating a mid-week storm characterized by flurries and high winds."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Quinte News - Environment Canada Special Weather Statement",
+      "url": "https://www.quintenews.com/2026/12/23/397565/"
+    },
+    {
+      "title": "CTV News - Messy weather for Ottawa ahead of busy travel days just before Christmas",
+      "url": "https://www.ctvnews.ca/ottawa/article/messy-weather-for-ottawa-ahead-of-busy-travel-days-just-before-christmas/"
+    },
+    {
+      "title": "Thunder Bay News - TBNewsWatch.com - Snow storm could cause Christmas Eve havoc",
+      "url": "https://www.tbnewswatch.com/local-news/snow-storm-could-cause-christmas-eve-havoc-13158529"
+    },
+    {
+      "title": "Vancouver Is Awesome - Metro Vancouver weather: Mid-week storm to bring flurries, high winds - Vancouver Is Awesome",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1VVekYtZXNrTjlqSThYSVdYMm9nSnAwbnFkd1VkLXh4QkdYZERJSXhxSE5laEVfbFFReS10WHJqRzBzMEl4d3FIZXl4ejlhbmhBM2thQUYxb2RsUVF4MFRyejJISmxBSDQ5OVNpTmhWWjBKaFdPM2hGX1RLa21XbTktVktLYkM2bWZqVGRXbVBtbTdxb2xYM1I2Y1o0VklBbWtJYlI0ZnpWUjItV1pPaTl5Zy1oQkxLZkpQZktzYw?oc=5"
+    },
+    {
+      "title": "CityNews Toronto - GTA under a special weather statement ahead of rain, strong wind gusts Wednesday-Thursday - CityNews Toronto",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2dDY2tlVy1lWDd1NUFJcEM2RXYtd1NxT1IyT1lybTFTOE03T2E2ZzdQOG9kOFc3R25nV2dTSTlJNmhwS0NrRGgxaDNjR1NWTmliTFFiWGUxSGtMb0kwMHlHaDNBZEE0WDdqXzhJMG8zczlvUlFodDVzazVvUDVMRFlGdkoyRWZkcEl5RFc3SXQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Wed, 23 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbduIqonoDz4RnmFtM__8GF_myz5xvHwZXjQQpGtniTMT0BFG5fqbSFfCl134",
+    "source": "Quinte News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Environment Canada Special Weather Statement",
+        "source": "Quinte News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbduIqonoDz4RnmFtM__8GF_myz5xvHwZXjQQpGtniTMT0BFG5fqbSFfCl134"
+      },
+      {
+        "title": "Messy weather for Ottawa ahead of busy travel days just before Christmas",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvsbYc0VWR_Dy0ipd-Klkayh7vp9K3S4O5jwqjcfARX_0MdERQsJbm2kcR-u0"
+      },
+      {
+        "title": "Snow storm could cause Christmas Eve havoc",
+        "source": "Thunder Bay News - TBNewsWatch.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnJ-LZbFYXyVUMTYIDtQckeMpmMmlWPqcwJNwHaEvcsvkn6Ui2vjdx0NIYuT0"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "cc8803e99bd4dcdc",
+  "created_at": "2026-12-23T17:30:17.375693+05:30",
+  "image": {
+    "path": "images/cc8803e99bd4dcdc.jpg",
+    "image_version": 18,
+    "alt": "Special Weather Statements Issued Across Canada Ahead of Holiday Travel",
+    "source": "Quinte News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 301,
+    "original_height": 168,
+    "output_width": 301,
+    "output_height": 168
+  }
+}

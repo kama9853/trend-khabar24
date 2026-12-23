@@ -1,37 +1,47 @@
 {
-  "title": "Extreme Cold and Winter Weather Alerts Issued for Chelyabinsk Region",
-  "description": "Meteorologists have issued warnings for severe cold, fog, and snowstorms across the Chelyabinsk region as temperatures are expected to drop significantly.",
+  "title": "Regional Weather Updates and Temperature Fluctuations",
+  "description": "A summary of recent weather reports across various regions, highlighting temperature changes and meteorological conditions.",
   "category": "Weather",
-  "image_query": "winter weather, snowstorm, thermometer, Chelyabinsk, cold weather",
+  "image_query": "weather forecast, winter landscape, thermometer, meteorology",
   "keywords": [
-    "Chelyabinsk weather",
-    "severe cold warning",
-    "Chelyabinsk region winter",
-    "weather forecast Chelyabinsk"
+    "weather forecast",
+    "temperature changes",
+    "winter weather",
+    "meteorological reports"
   ],
   "paragraphs": [
-    "Residents of the Chelyabinsk region are facing a period of severe winter weather, with local reports indicating that temperatures are expected to plummet to as low as −30 degrees Celsius. According to Pchela.News, the region is also bracing for dense fog conditions alongside the extreme cold.",
-    "Independent reports from URA.RU and 74.ru confirm that the area is under alert for significant weather anomalies. Forecasters have warned of incoming snowstorms and freezing conditions, urging the public to prepare for the harsh winter climate currently impacting the region."
+    "Recent weather reports indicate varied conditions across different regions. In Moscow, reports note a transition from historical records to current daily forecasts, while in other areas, temperatures are expected to drop to -9°C following recent snowfall.",
+    "Meteorologist Mikhail Leus highlighted that one region experienced an exceptionally warm winter night, marking a significant event in 77 years of records. Meanwhile, other locations have reported mixed precipitation, including rain and snow, with temperatures reaching up to +2°C in some areas and as high as +12°C in the Mykolaiv region."
   ],
-  "verified": true,
-  "requires_review": true,
+  "verified": false,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    5,
+    6
   ],
   "sources": [
     {
-      "title": "URA.RU - Сильные морозы ударят в Челябинске уже сегодня",
-      "url": "https://ura.news/news/1053152683"
+      "title": "Погода Mail - От рекордов прошлого к прогнозу на сегодня: Москва 23 декабря",
+      "url": "https://pogoda.mail.ru/news/73580597/"
     },
     {
-      "title": "Pchela.News - Морозы до −30 градусов и туманы накроют Челябинскую область",
-      "url": "https://pchela.news/news/detail/54382"
+      "title": "Afisha.uz - В столице после снегопада температура опустится до -9°",
+      "url": "https://www.afisha.uz/ru/gorod/2026/12/21/weather"
     },
     {
-      "title": "74.ру - Синоптики предупредили о метелях и аномалиях погоды в Челябинской области",
-      "url": "https://74.ru/text/winter/2026/12/14/76831066/"
+      "title": "Телеканал ЯПервый - Синоптик Михаил Леус рассказал об одной из самых теплых зимних ночей за 77 лет",
+      "url": "https://1yar.tv/article/sinoptik-mikhail-leus-rasskazal-ob-odnoy-iz-samykh-teplykh-zimnikh-nochi-za-77-let"
+    },
+    {
+      "title": "Корабелов.ІНФО - Up to +12°C and strong winds: weather in Mykolaiv region on December 22 - Корабелов.ІНФО",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVlk1cUFyNUtRN09taUNxMV9jR2xXcWtxd2gyVWdTMkhrSU5XazlqSDEyNUJmSkthM3JKMXc4OFNQWm9zLTVDVFlmRWFuSUExaEVub0FVUWRBNnJqOUE1bERNazE5M1lTNkNXU1FxcG0yR2Zfb1V6NjdRbE10UEYtMzhnTG42T0RhWVg1S0RCbnZQNFJWZ294VWVpMUQwSmcwTDNIczV3VEFfYU0ydTgySQ?oc=5"
+    },
+    {
+      "title": "eia.media - Дождь со снегом и до +2°C: погода в Нижнем Новгороде 22 декабря · EIA - eia.media",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGNKdXhPM01nV3YzbDQzQTV0N3dYUGxQWnM3ektMdDVWQkphaTI4VzhmSElOSDVGRm5HYzFVeWFtT0VHQUVqeE14SnpfMU1sTjgwbTd3MHV0TGQ5cll1SDdkOEFlMVptVjBIX3o2QmdWbmhCU3g0YTl6RDhQbm53b0hIc2oxY2UwcXZ5d2lyTEJqZ1lwbW5mbEVrZUlNYmI5?oc=5"
     }
   ],
   "published": false,
@@ -42,30 +52,30 @@
   "topic": "погода",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Mon, 14 Dec 2026 03:10:00 -0800",
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzlonVbl2gs1qgZsiuXQxVw9L1sGvl2OuA1KWPQgrZXXzm6hSxY4Vk1wsNSy0",
-    "source": "URA.RU",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSflCTpOCeUi8ClsQwqUMxOEVCrrSjipC6lmhOid4wCuxcBZRUF_dvA2rSLIhM",
+    "source": "Погода Mail",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Сильные морозы ударят в Челябинске уже сегодня",
-        "source": "URA.RU",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzlonVbl2gs1qgZsiuXQxVw9L1sGvl2OuA1KWPQgrZXXzm6hSxY4Vk1wsNSy0"
+        "title": "От рекордов прошлого к прогнозу на сегодня: Москва 23 декабря",
+        "source": "Погода Mail",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSflCTpOCeUi8ClsQwqUMxOEVCrrSjipC6lmhOid4wCuxcBZRUF_dvA2rSLIhM"
       },
       {
-        "title": "Морозы до −30 градусов и туманы накроют Челябинскую область",
-        "source": "Pchela.News",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgn_VejRtrIsyEXFgJs4oQ0nND4gWG3MmYhzJITUhqGenB2OuOYu5CWFU2HnI"
+        "title": "В столице после снегопада температура опустится до -9°",
+        "source": "Afisha.uz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT93IBPAM63GIrs1u6qG7x9zeAiqD0AJ1Qbcu8E0aK3ZxLen8FP13H18uZxlDk"
       },
       {
-        "title": "Синоптики предупредили о метелях и аномалиях погоды в Челябинской области",
-        "source": "74.ру",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1AKtMC-eqVKqGRMAsTG4Gsc2MamGU0AjVXnFYC0y3lC5JZjNDOeesnev_HHw"
+        "title": "Синоптик Михаил Леус рассказал об одной из самых теплых зимних ночей за 77 лет",
+        "source": "Телеканал ЯПервый",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuacGeeGCf74oDEtB3AqcfEf8ejutNHwe827EckrU7KdyGWgFxj3BnA_4PqxI"
       }
     ]
   },
-  "date": "2026-12-14",
+  "date": "2026-12-23",
   "slug": "54c5f4d8beeed0e8",
-  "created_at": "2026-12-14T17:31:13.509614+05:30"
+  "created_at": "2026-12-23T17:44:34.143109+05:30"
 }

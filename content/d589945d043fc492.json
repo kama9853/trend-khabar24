@@ -1,0 +1,66 @@
+{
+  "title": "Feuerwerkskörper in Coburger Wohnung geworfen",
+  "description": "In Coburg haben Unbekannte einen Feuerwerkskörper durch ein offenes Fenster in eine Wohnung geworfen und damit einen Brand verursacht.",
+  "category": "Nachrichten",
+  "image_query": "fireworks, apartment window, fire department, emergency services",
+  "keywords": [
+    "Coburg",
+    "Wohnung",
+    "Feuerwerkskörper",
+    "Brand"
+  ],
+  "paragraphs": [
+    "In Coburg kam es zu einem gefährlichen Vorfall, bei dem Unbekannte einen Feuerwerkskörper durch ein offenes Fenster in eine Wohnung warfen. Wie unter anderem inFranken.de und die Neue Presse Coburg berichten, führte der Wurf zu einer Entzündung innerhalb der Räumlichkeiten.",
+    "Die Polizei ermittelt zu dem Vorfall, bei dem der Feuerwerkskörper gezielt in die Wohnung befördert wurde. Weitere Details zum Ausmaß des Schadens oder zu möglichen Tatverdächtigen wurden bisher nicht bekannt gegeben."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    5,
+    11
+  ],
+  "sources": [
+    {
+      "title": "inFranken.de - Coburg: Unbekannte werfen Feuerwerkskörper durch offenes Fenster in Wohnung - inFranken.de",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbDBBcmFrd2d0NGRFNnRaSnN6bWdSQUhVeVI2SFhva3ZLQTh3NzZCQmlzQnZ0Ym92MWxHVnpyVzlFdXNpY3dGQThGSUttU29TWWMtOWZSbTBtQzBVMkRWbmJkd0VjSGRYZmJDWmlHTGJ6RVFyNEN3RVNJN1ZkNWFiaVBTNXlhUzk5NS1wRVFaVGwtWFdrWnAxb2hGY0F4STVwZjBNTjRvOTNONExjaU1hLW40UkxkZlhrRG1KeENTT1N4QngwTDJkSkJvTWk?oc=5"
+    },
+    {
+      "title": "Neue Presse Coburg - Durchs Fenster geworfen: Feuerwerkskörper zündet in Coburger Wohnung - Neue Presse Coburg",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc19tZzMtdDNveUxrYWdialBvVGFXTDJXcWU2RDc5emlDTUdNRF9JWnBxTm96RGxIeE5BeGFJa20zd2VlaDcwcUNiNVNkZjdVNnBvaHV6cHpBdEhRbnZUdjlfOERGTnNNQVlwZE1xVnB5c0pHRE8wM2NXT2lTaERfTjktZks0U21GNElHMjR3MXhMRm40bjBXNXVuNXlpWmZfR1ppaXRRSTlPN2ZjYXVKdjlDR3ZTaF9uUEpfTW1oZDVTZlZjc1RtR1VHUG9OcGc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wohnung",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQild16s2vJCUyw9s4JXH82C4xuE-eM-0--VB_FO8lIhiDDNIQrbiFoQJHL0w0",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hund stirbt bei Wohnungsbrand in München",
+        "source": "WELT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQild16s2vJCUyw9s4JXH82C4xuE-eM-0--VB_FO8lIhiDDNIQrbiFoQJHL0w0"
+      },
+      {
+        "title": "FW-M: Hund bei Wohnungsbrand verstorben (Freiham)",
+        "source": "Presseportal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPx4CAUr2UDKp1zzyhHa1FppAmCdKw_qok9tnPJ381WOTm7BIBBA3XwM9D0Zw"
+      },
+      {
+        "title": "Schwelbrand in Wohnung in Freiham: Feuerwehr rückt aus – Hund stirbt im Rauch",
+        "source": "TZ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR-JpL7juMpdWWMqXOZVwrpiWB1Rrf4RN33MjlrKxFRD1Q0VJTHkd8f5WJRsY"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "d589945d043fc492",
+  "created_at": "2026-12-23T17:39:49.530178+05:30"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Incendio en el almacén de la gasolinera de Cabrojo en Cabezón de la Sal",
+  "description": "Los servicios de emergencia han sofocado un incendio que ha calcinado un almacén con material combustible en la gasolinera de Cabrojo, Cantabria.",
+  "category": "Sucesos",
+  "image_query": "fire station warehouse Cabrojo Cabezon de la Sal",
+  "keywords": [
+    "incendio Cabrojo",
+    "gasolinera Cabrojo",
+    "Cabezón de la Sal sucesos",
+    "incendio almacén Cantabria"
+  ],
+  "paragraphs": [
+    "Un incendio ha afectado a un almacén situado junto a la gasolinera de Cabrojo, en el municipio cántabro de Cabezón de la Sal. Según informan medios como El Diario Montañés y Europa Press, el fuego ha calcinado la estructura, la cual contenía material combustible en su interior.",
+    "Las autoridades han logrado controlar y sofocar las llamas. De acuerdo con las declaraciones recogidas por El Diario Montañés, los daños materiales son totales, señalando que no hay nada recuperable en el almacén afectado por el siniestro."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "El Diario Montañés - Calcinado el almacén de la gasolinera de Cabrojo, en Cabezón de la Sal: «No hay nada recuperable",
+      "url": "https://www.eldiariomontanes.es/region/occidental/bomberos-sofocan-incendio-almacen-gasolinera-cabrojo-cabezon-20261223090048-nt.html"
+    },
+    {
+      "title": "eldiariocantabria.es - Controlado un incendio al lado de la gasolinera de Cabrojo que contenía material combustible",
+      "url": "https://eldiariocantabria.publico.es/cantabria/sofocado-incendio-almacen-gasolinera-cabrojo-que-contenia-material-combustible/20261223110532203625.html"
+    },
+    {
+      "title": "Europa Press - Sofocado un incendio en un almacén de la gasolinera de Cabrojo que contenía material combustible - Europa Press",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb0FDdEhXNEw4TnI2Yy1yMXVqUU5lSDNPZmJkRktFa0RidjBUTGc0eHFEYXJLMW5LR2gxQ1IxR05fR0dYTEwtWVZseHJEZ0tlQ1Zkd1FERXNhZXJYUTZjNEcwNHJTNVAxMlNZYUFIeFo2ejd6WUxCZEljTkFweklnbkRMdF96YV9BaVExTExxN3ZvbnNHWF9JY0R6RkthT2J4NFdPTFZ5LTZ1S0piaEJaZzhzbHhHc2JxN1pRZEZQR1lzRHdfbDRadnBqTXFXQVh6dW5TMEhR?oc=5"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Un incendio calcina el almacén de la gasolinera de Cabrojo - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDVFhENWVzX1VyUU95amwxQTdUZkJuU1ZjLWNrcVBHVF9Xa3AwZVF6aURjUHhQZXBIY1pfb091bjFKUkdzTVBHU09MakFxdVhRcndUUHJ6TkRMc3lJQmFZelhXcThLeklUeVhTXzRGT0pmRTdQNEE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cabrojo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_tbrFa7ggmjWNpy50MJ-mOCBqQA4CbvYbkaO_dWs0oRxZHEDZwCwZF9H-7g4",
+    "source": "El Diario Montañés",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Calcinado el almacén de la gasolinera de Cabrojo, en Cabezón de la Sal: «No hay nada recuperable",
+        "source": "El Diario Montañés",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_tbrFa7ggmjWNpy50MJ-mOCBqQA4CbvYbkaO_dWs0oRxZHEDZwCwZF9H-7g4"
+      },
+      {
+        "title": "Controlado un incendio al lado de la gasolinera de Cabrojo que contenía material combustible",
+        "source": "eldiariocantabria.es",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7mjhqFu1Jq4KFBJJoUjXE_WgNqkRKEqE3sCwBwV0KEatixy8cdMH3oGAfFMU"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "a378e48de20c6f19",
+  "created_at": "2026-12-23T17:45:12.453543+05:30",
+  "image": {
+    "path": "images/a378e48de20c6f19.jpg",
+    "image_version": 18,
+    "alt": "Incendio en el almacén de la gasolinera de Cabrojo en Cabezón de la Sal",
+    "source": "El Diario Montañés",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
+  }
+}

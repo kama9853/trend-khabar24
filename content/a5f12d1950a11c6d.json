@@ -1,0 +1,107 @@
+{
+  "title": "ジャックス、業務委託先への不正アクセスで個人情報3万件超が流出",
+  "description": "ジャックスは、業務委託先のシステムが不正アクセスを受け、運転免許証やマイナンバーカードの画像を含む個人情報3万2622件が流出したと発表しました。",
+  "category": "経済",
+  "image_query": "JACCS logo, data security, cyber security, personal information protection",
+  "keywords": [
+    "ジャックス",
+    "個人情報漏えい",
+    "不正アクセス",
+    "マイナンバーカード流出",
+    "運転免許証流出"
+  ],
+  "paragraphs": [
+    "信販大手のジャックスは2026年12月23日、業務委託先のシステムが第三者による不正アクセスを受け、同社が管理する個人情報3万2622件が流出したと発表しました。流出した情報には、運転免許証やマイナンバーカードの画像データ、学生証の画像、給油カード申し込み企業代表者の年収などが含まれています。",
+    "同社は今回の事態を受け、被害の拡大防止に努めるとともに、詳細な調査を進めています。日本経済新聞や時事通信など複数の報道機関が、同社による適時開示に基づき報じています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "47NEWS - 【速報】ジャックスで免許証やマイナカード画像流出",
+      "url": "https://www.47news.jp/15423359.html"
+    },
+    {
+      "title": "ｄメニューニュース - ジャックス、個人情報３万件漏えい",
+      "url": "https://topics.smt.docomo.ne.jp/article/jiji/business/jiji-20261223Y264"
+    },
+    {
+      "title": "Yahoo!ニュース - ジャックス、個人情報３万２６２２件流出…学生証画像や給油カード申し込み企業代表者の年収など（読売新聞オンライン）",
+      "url": "https://news.yahoo.co.jp/articles/44953a5d3360809ba970e65fec617bbbcfbb820e"
+    },
+    {
+      "title": "日本経済新聞 - ジャックス[8584]：業務委託先システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 2026年12月23日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tdEh3ZnAyRkpYYkMzZE1kS2p0aHdld3VfYmVrVWNIdjJfTXJHTi03UEJSbUdlOTdFRGhkdUFHakN6ZmFzemhCQ1JLVml3QnhSOWsxRjRyakMyekZOUGZQY09rcElxeWllVlE?oc=5"
+    },
+    {
+      "title": "BigGo ファイナンス - ジャックス、委託先への不正アクセスで個人情報3万2622件が流出 免許証やマイナカード画像も - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55RnY3blZwaG5PSmtYV0NXS0tPRHJSZEd0Zkt3U3AzXy1fSHBJQkM4VUQ1QWFoU21OdVlobUg2SEF4Tk5YaW1GZ1hld0UwTjZTY0ZhbzA4N2VSdEh5cThkdTlCcmk2bXd0Ujl0Z0NJcFFoVkVK?oc=5"
+    },
+    {
+      "title": "サンスポ - ジャックスで免許画像流出 委託先に不正アクセス - サンスポ",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MXzMxcjltajRfcHZHZ1BVQUZ3VFRIMFlyWjBiZ1BIazVIWUozYUd2S1gwN0FmWW01MzN5cWtUaGhRd3dCOE9CMzc1ZzhQc1FhRnNaMFFYTlhsN3RiMnVTNW9QMkhrcUUtb3hqLWFIdTA0WnpEOEE?oc=5"
+    },
+    {
+      "title": "沖縄タイムス社 - ジャックスで免許証やマイナカード画像流出 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zV1Q1d2JRcFdsd2tydXZZUGM5MWx5VVJaQXUtbk1HNTIzWFhlenhJU3h0ZllYNFp5NUpIVE80VzFPZGExLWVScElveVpEU0JESXR5eTNGVHJRYktkd2c?oc=5"
+    },
+    {
+      "title": "合同会社ロケットボーイズ - ジャックス、委託先へのサイバー攻撃で3万2,622件の個人情報漏洩を確認 運転免許証やマイナンバーカードの画像、年収も流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekdXcHpzak96Q3pJSDRQUGZuXzZNa0hNVXNtcUMtemNEUHFaNlhpemM2d2tndWh2NVhYdnc4akU1eGxVSkpCR0ZXWkJWc0o4UnBGc1A2NjFNTEcxUmNaaEZBR1l6T2swTVQtRnJWT0Eyek41Z0V0NmphRDBpZFNiUXFmYVRDaDV6Uk5va3drM3hXRmFEX21ZN2lsdFc3NnozRWpLakwxbWg1MFVleEE?oc=5"
+    },
+    {
+      "title": "京都新聞デジタル - ジャックスで免許証やマイナカード画像流出 - 京都新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1VHdGV1M0OUhPeUEwa1BRaDlSb3JwMzA5WlhUWWJjV3pGV0tZVFpJMmdpM3Z3VlRUWnppVnFBMHhxMzk5QUcyY2xSRmp4TUFPTHRJWVFWaHE?oc=5"
+    },
+    {
+      "title": "Yahoo!ファイナンス - ジャックス、個人情報3万件漏えい＝学生証データや年収など(時事通信) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGNWeEFzMDFKei12a3pndy03ajNtSFZvUUJYRkFack9sX1p1bFF1cUpqVEVTWlF1REM3MGxfbTlXQk9aZXJGVEtpOUR0NTVTZnFBUHFiR3lweVlQcTFGMV9MZ19Jc0dVX3M1QV9aOURJaWdZelZjQklrWm1xNnZyU0tWaFY1VzQ?oc=5"
+    },
+    {
+      "title": "UQライフ - ジャックスで免許証やマイナカード画像流出 - UQライフ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFpPaGpmWjE2UjVLNkZZTTVZTXBXTEFuSXA5VTZrMnpsaEZHaFBfeGlJV2ZRRi1YYkJkOE5QN2ZHSnZBcDhOblQ3NVZlZm04ZlBvRXVVMEdTWlhMMVNwd3c2ZU83eUx5azM2QUI4UmFvSnBtV1BsbmlWLXlIS2hBSw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ジャックス",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E",
+    "source": "47NEWS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【速報】ジャックスで免許証やマイナカード画像流出",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E"
+      },
+      {
+        "title": "ジャックス、個人情報３万２６２２件流出…学生証画像や給油カード申し込み企業代表者の年収など（読売新聞オンライン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOykSv0jgFf31PjRlauK_GD_6gsBpcnhKqfJjc358aUjUtixixzcmyiQfkrXY"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "a5f12d1950a11c6d",
+  "created_at": "2026-12-23T17:52:39.061000+05:30"
+}

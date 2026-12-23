@@ -1,0 +1,73 @@
+{
+  "title": "Weather Forecast: Thermal Inversion and Temperature Shifts in Spain",
+  "description": "Meteorologists warn of thermal inversion trapping cold air near the ground, while regional weather patterns show significant temperature variations across Spain this Christmas.",
+  "category": "Weather",
+  "image_query": "Spanish winter landscape, thermometer, weather forecast map, thermal inversion",
+  "keywords": [
+    "Spain weather forecast",
+    "thermal inversion Spain",
+    "Christmas weather Spain",
+    "cold weather Andalusia",
+    "Castellon temperature forecast"
+  ],
+  "paragraphs": [
+    "Meteorologist José Miguel Viñas has warned that a thermal inversion is expected to trap cold air near the ground for the next four nights, according to Meteored España. This phenomenon typically results in stagnant, chilly conditions at lower altitudes.",
+    "Meanwhile, regional reports indicate varied weather conditions across the country. El Periódico Mediterráneo notes a shift in Castellón, where temperatures are expected to be five degrees higher than average for the Christmas period. Conversely, Andalucía Información reports that some municipalities in Andalusia are bracing for sub-zero temperatures on Christmas Eve.",
+    "These reports highlight a complex meteorological outlook for Spain, with significant temperature differences depending on the specific region and local atmospheric conditions."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Meteored España - José Miguel Viñas, meteorólogo: \"la inversión térmica dejará el aire frío pegado al suelo las cuatro próximas noches\"",
+      "url": "https://www.tiempo.com/noticias/prediccion/jose-miguel-vinas-meteorologo-la-inversion-termica-dejara-el-aire-frio-pegado-al-suelo-las-cuatro-proximas-noches.html"
+    },
+    {
+      "title": "El Periódico Mediterráneo - Brusco giro del tiempo en Castellón: Una Navidad con cinco grados por encima de lo habitual",
+      "url": "https://www.elperiodicomediterraneo.com/castello-provincia/2026/12/23/brusco-giro-tiempo-castellon-navidad-137780703.html"
+    },
+    {
+      "title": "Andalucía Información - Nochebuena bajo cero en Andalucía: los municipios donde más frío hará",
+      "url": "https://www.andaluciainformacion.es/andalucia/nochebuena-cero-andalucia-municipios-donde-mas-frio-hara/202612230942073573768.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tiempo",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoE-RVQOqcRYWwlpyP1I7W2ttC9-M4MOwb7aWNjRD0FUayxUz-y_qGW-5NpFo",
+    "source": "Meteored España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "José Miguel Viñas, meteorólogo: \"la inversión térmica dejará el aire frío pegado al suelo las cuatro próximas noches\"",
+        "source": "Meteored España",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoE-RVQOqcRYWwlpyP1I7W2ttC9-M4MOwb7aWNjRD0FUayxUz-y_qGW-5NpFo"
+      },
+      {
+        "title": "Brusco giro del tiempo en Castellón: Una Navidad con cinco grados por encima de lo habitual",
+        "source": "El Periódico Mediterráneo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5Avij2ietupn2Ql0dDKYGpiQNaoEG4OqAivssIL-99wu_sFOj-rOJnZRlf0"
+      },
+      {
+        "title": "Nochebuena bajo cero en Andalucía: los municipios donde más frío hará",
+        "source": "Andalucía Información",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI6ehFVIHcazk9wKh_1LMjMMrVHtxFEMGF3ccmJGJDA5FqBqxG43GuniKiLb8"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "72f430b8f4dbc834",
+  "created_at": "2026-12-23T17:46:44.792452+05:30"
+}

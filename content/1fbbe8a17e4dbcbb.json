@@ -1,66 +1,109 @@
 {
-  "title": "Jude Bellingham: Aktuelle Entwicklungen bei Real Madrid",
-  "description": "Ein Überblick über die aktuelle Situation von Jude Bellingham bei Real Madrid im Kontext der jüngsten Mannschaftsleistungen und Transferberichte.",
+  "title": "Jude Bellingham erhält höchste Auszeichnung seiner Heimatstadt Dudley",
+  "description": "Der Fußballstar Jude Bellingham wurde in seiner Heimatstadt Dudley mit der Ehrenbürgerwürde ausgezeichnet. Bei der Zeremonie zeigte sich der Real-Madrid-Profi sichtlich bewegt.",
   "category": "Sport",
-  "image_query": "Jude Bellingham Real Madrid match action",
+  "image_query": "Jude Bellingham Dudley ceremony",
   "keywords": [
     "Jude Bellingham",
-    "Real Madrid",
-    "BVB Transfer",
-    "La Liga"
+    "Dudley",
+    "Ehrenbürgerwürde",
+    "Jude Bellingham Auszeichnung"
   ],
   "paragraphs": [
-    "Jude Bellingham bleibt ein zentrales Thema bei Real Madrid. Während der Verein in der aktuellen La Liga-Saison sportlich aktiv ist, bleibt der Transfer des Mittelfeldspielers vom BVB für eine Ablösesumme von 103 Millionen Euro ein häufig diskutierter Aspekt seiner Karriere.",
-    "Medienberichte deuten darauf hin, dass die interne Dynamik bei Real Madrid, insbesondere im Vergleich zu anderen Offensivakteuren wie Kylian Mbappé oder Vinícius Júnior, weiterhin Gegenstand sportjournalistischer Analysen ist. Über konkrete neue sportliche Meilensteine von Bellingham in den jüngsten Partien liegen jedoch keine aktuellen Bestätigungen vor."
+    "Der englische Fußballprofi Jude Bellingham wurde in seiner Heimatstadt Dudley mit der höchsten Auszeichnung der Stadt geehrt. Wie unter anderem die BBC und The Guardian berichten, erhielt der Spieler von Real Madrid die Ehrenbürgerwürde („Freedom of Dudley“) im Rahmen einer feierlichen Zeremonie im Black Country Living Museum.",
+    "Während der Veranstaltung zeigte sich Bellingham sichtlich emotional. Laut Berichten des Telegraph und weiterer Medien brach der 23-Jährige während einer Rede über seine Großmutter in Tränen aus. Die Auszeichnung würdigt seine Verbundenheit zu seiner Heimatstadt."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
+    1,
+    2,
     3,
-    4
+    4,
+    5,
+    6,
+    10
   ],
   "sources": [
     {
-      "title": "Goal.com - Bellingham steals Mbappe's thunder as Vinicius emerges as Real Madrid's biggest loser",
-      "url": "https://www.goal.com/en/news/bellingham-steals-mbappe-s-thunder-as-vinicius-emerges-as-real-madrid-s-biggest-loser/blt4da36a4de316f946"
+      "title": "BBC - Jude Bellingham receives freedom of Dudley at Black Country Living Museum",
+      "url": "https://www.bbc.com/news/articles/ck0jjwgley8do"
     },
     {
-      "title": "Watson - Jude Bellingham wechselt für 103 Millionen – so viel Geld bleibt dem BVB - Watson",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ISWJvQWlxOXNBaU1fdTRJUmpHM2RSTVNvOVExckRYeFJMTUhteG1TY3JhazNUbnQ1RmhWM0NIaUFYMnE1RzVPdHNDeG9KNDdtY1pfVUEyaG5TQnZrVDZBMHF6WWtWaHkwOG9LN1ZyX0lUZlRiZnNjeVB3?oc=5"
+      "title": "The Guardian - Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony"
+    },
+    {
+      "title": "The Telegraph - Jude Bellingham in tears alongside gran after being given freedom of Dudley",
+      "url": "https://www.telegraph.co.uk/football/2026/12/22/jude-bellingham-tears-with-gran-after-freedom-of-dudley/"
+    },
+    {
+      "title": "SPORT1 - Riesige Ehre: Jude Bellingham von Real Madrid verliert die Fassung - SPORT1",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlk1ODd0SGJjU2hRQ1kxRGRiSTAzdERnRjc2SGIwX2JCRHdlMHQ4eG42SHNmMmxGVzVHNXZpdHlLbHNYNmtTV2xJM0p6Q2ZTNzRtZHlCMHpLbkh4dmlpS2hPRmdMSUJyNlFYYTVHYVpxTEJxSnpaMFBlTF9jX1YzRnJ0alZDMHMwS1ZEb3ZtQjBNbU40TC1qbkxCaTE2WU9hcThFRk93YzVxLWg3TU5R?oc=5"
+    },
+    {
+      "title": "Sport Bild - Jude Bellingham: Real-Star bricht plötzlich in Tränen aus - Sport Bild",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMl9fb2RBS3FIUENoemE0Nnlrb1ZHUHVHWDloOUZuOXprdDFVY0dkRDRoM2JreV9KSEtRSzRzSWliV014MmpDdU9kTW5NUl9yWENHSEpLQTNEdk1JRUdkMklreTVsWVJkS096TlFjM1JqWE5qOHpqYmJKaTlfU3ZZaDJNNUQ3MXJ0RHFvRW42bEdpYkJ1VzA2WklWVTFiNjNJOFJGNlgyX0VVeHU2T3NYb1NtUU9MekVUVmx6MElKX0F4cU9nU0JGeC00RkxRWDZONDhVa0dYZC0xYXc?oc=5"
+    },
+    {
+      "title": "upday News - Tränen bei Rede über Oma: Jude Bellingham erhält höchste Auszeichnung seiner Heimatstadt - upday News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjVRMXIyTnh0bjBaZHM4c1FDMWFOZFkxZ19kVXhJdU5NY1BoQlNmVk5lOFlUb1J3eUM5WnU3STcwQkVRY19jUHhaZWZqMXhZLXBYLW5pQUlnUzUycWVBMTJ0aTRRTFdMdWhBeEdrMjd1TzZzdVNqNVdvZWkwLVk3MlhxSnVkbl9BTUlSWWwtcFprbGZhcDVoOHNPVC1Sajd4YWxpYnd1VU93RVN3?oc=5"
+    },
+    {
+      "title": "KarloBag.eu - Jude Bellingham erhält Dudleys höchste Auszeichnung bei emotionaler Rückkehr in seine Heimat - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGh5MHZpMHUtbUFkYjBHNFhKakFoMzgxTGYyYW5vanliLXNnRkNRSWF2T1ZLQjBZWGZ1QmlhaUp4c2pxZWFqV0FDWEhWQ0lOZzhaRVFtQndCeGtONWxrSUF5M2RTcHFHcHphZ2U4UmJhcGxJYW9LQzhrR0QxLXNKTF9KR1lFVjNjcGdOaTFZb05qd0w1YnBHWGY3M2hOaFBRVHJ0S2dqU3poOVgzOVpXTHQ2NzVBdw?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "de",
   "country": "Germany",
   "geo": "DE",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "jude bellingham",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Sun, 20 Dec 2026 14:20:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRS8gqBWLaLQrbDdcevHiSkKGdA2Joh6RKyaYvqhk5qb9EJa7lbVlmWY9UyJQs",
-    "source": "Transfermarkt",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzaeqmpT2Vc2KDVrm7ekLvP2GPj4GuGTbskKVXC5WbZqGnfJDJTDDdZJJ5HiQ",
+    "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Cristiano Ronaldo 6th: Real Madrid's top 100 most valuable players in history ranked",
-        "source": "Transfermarkt",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRS8gqBWLaLQrbDdcevHiSkKGdA2Joh6RKyaYvqhk5qb9EJa7lbVlmWY9UyJQs"
+        "title": "Jude Bellingham receives freedom of Dudley at Black Country Living Museum",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzaeqmpT2Vc2KDVrm7ekLvP2GPj4GuGTbskKVXC5WbZqGnfJDJTDDdZJJ5HiQ"
       },
       {
-        "title": "Five Real Madrid players included in La Liga's most valuable XI",
-        "source": "Gazeta Express",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaOB2Hs55a6k0VJz3K95uqGHGwRPT8RFlLfZmD1G5R_O-Rg9na_N_A5Ftb95o"
+        "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPeKT7vHQ4UzWS7qxDjK_9dokLPnQ2IWMzYb8fCcr9o5QbxSWYhgAqmarU1hI"
       },
       {
-        "title": "Bellingham steals Mbappe's thunder as Vinicius emerges as Real Madrid's biggest loser",
-        "source": "Goal.com",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQydKWsGaxyUywZRzrQBM65ZOJruTiOg_mbpJQEjLCb1YPyqyhHmlK2u8iNubA"
+        "title": "Jude Bellingham in tears alongside gran after being given freedom of Dudley",
+        "source": "The Telegraph",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpaXKOd34xbKbh_vm-LHPg2DhmOkBTA2wRoM7p804MfWp5ZTR_rymENT-0_Xg"
       }
     ]
   },
-  "date": "2026-12-21",
+  "date": "2026-12-23",
   "slug": "1fbbe8a17e4dbcbb",
-  "created_at": "2026-12-21T04:40:18.778558+05:30"
+  "created_at": "2026-12-23T17:52:02.416473+05:30",
+  "image": {
+    "path": "images/1fbbe8a17e4dbcbb.jpg",
+    "image_version": 18,
+    "alt": "Jude Bellingham erhält höchste Auszeichnung seiner Heimatstadt Dudley",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

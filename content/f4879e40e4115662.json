@@ -1,0 +1,89 @@
+{
+  "title": "सिंगापुर ने साइबर हमलों के बढ़ते खतरे के बीच वित्तीय क्षेत्र को 'हाइटेंड अलर्ट' पर रखा",
+  "description": "सिंगापुर ने साइबर सुरक्षा खतरों में वृद्धि को देखते हुए अपने वित्तीय क्षेत्र और कंपनियों के लिए अलर्ट का स्तर बढ़ा दिया है।",
+  "category": "Technology",
+  "image_query": "Singapore financial district, cyber security digital concept, technology data protection",
+  "keywords": [
+    "सिंगापुर साइबर सुरक्षा",
+    "सिंगापुर वित्तीय क्षेत्र अलर्ट",
+    "साइबर हमले सिंगापुर",
+    "Singapore cyber threat alert"
+  ],
+  "paragraphs": [
+    "सिंगापुर ने साइबर हमलों के बढ़ते खतरों के मद्देनजर अपने वित्तीय क्षेत्र और कंपनियों के लिए अलर्ट का स्तर बढ़ाकर 'हाइटेंड स्टेट' (heightened state) कर दिया है। सीएनए (CNA) और ब्लूमबर्ग की रिपोर्ट के अनुसार, अधिकारियों ने कंपनियों को इन बढ़ते साइबर खतरों से निपटने के लिए तत्काल कदम उठाने के निर्देश दिए हैं।",
+    "साउथ चाइना मॉर्निंग पोस्ट के अनुसार, यह निर्णय विशेष रूप से एआई-संचालित साइबर हमलों और हैकिंग की बढ़ती घटनाओं के जवाब में लिया गया है। वित्तीय संस्थानों को सुरक्षा व्यवस्था मजबूत करने और सतर्क रहने के लिए कहा गया है ताकि किसी भी संभावित डिजिटल हमले को रोका जा सके।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CNA - Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+    },
+    {
+      "title": "South China Morning Post - Singapore’s financial sector put on ‘heightened alert’ to fight growing hacks",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks"
+    },
+    {
+      "title": "Bloomberg.com - Singapore Puts Banks on Heightened Alert as Cyber Hacks Rise",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/singapore-places-banks-on-heightened-alert-as-cyber-hacks-rise"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "சிங்கப்பூர்",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCQSN6QrHsw04fyRx-i6848FeEXxQVqNZ80F4MuTDK1FyCJrLFLEOCQ67jIEs",
+    "source": "CNA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
+        "source": "CNA",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCQSN6QrHsw04fyRx-i6848FeEXxQVqNZ80F4MuTDK1FyCJrLFLEOCQ67jIEs"
+      },
+      {
+        "title": "Singapore’s financial sector put on ‘heightened alert’ to fight growing hacks",
+        "source": "South China Morning Post",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjRM_DBDR6ZPIB3IRh8WIbD_rZc4ny9B8w-RBWqz27VMySjRB8MnK7t5xxlxU"
+      },
+      {
+        "title": "Singapore Puts Banks on Heightened Alert as Cyber Hacks Rise",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJjLyJFUdMAWH6CgdpxbrhTqZg6rbiL5Q_mnWQiwI0zKRA4ZZGvLGYL9P5I68"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "f4879e40e4115662",
+  "created_at": "2026-12-23T17:40:28.409990+05:30",
+  "image": {
+    "path": "images/f4879e40e4115662.jpg",
+    "image_version": 18,
+    "alt": "सिंगापुर ने साइबर हमलों के बढ़ते खतरे के बीच वित्तीय क्षेत्र को 'हाइटेंड अलर्ट' पर रखा",
+    "source": "CNA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}

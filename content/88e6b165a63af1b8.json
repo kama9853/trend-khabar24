@@ -1,0 +1,95 @@
+{
+  "title": "Photovoltaik-Ausbau: Trends und Herausforderungen in Deutschland",
+  "description": "Ein Überblick über aktuelle Entwicklungen bei Photovoltaik-Anlagen in Deutschland, von Agri-PV-Feldstudien bis hin zu neuen Regelungen für Denkmalschutzgebiete.",
+  "category": "Wirtschaft",
+  "image_query": "solar panels on roof, agricultural solar farm, renewable energy technology",
+  "keywords": [
+    "Photovoltaik",
+    "Agri-Photovoltaik",
+    "Solarstrom",
+    "Erneuerbare Energien",
+    "Denkmalschutz Solaranlagen"
+  ],
+  "paragraphs": [
+    "Die Nutzung von Photovoltaik in Deutschland zeigt sich in vielfältigen Anwendungsbereichen. Laut einer Feldstudie, die im Jahresrückblick 2026 von 'pv magazine Deutschland' thematisiert wurde, vertragen Ackerpflanzen die Beschattung durch Agri-Photovoltaik-Anlagen gut. Gleichzeitig berichten Fachmedien wie 'land & forst', dass senkrechte Photovoltaik-Module im Praxistest eine effiziente Stromerzeugung ermöglichen.",
+    "In städtischen Gebieten bleibt die Integration von Solartechnik jedoch ein komplexes Thema. Während die Stadt Regensburg einen 'Denkmal-Solar-Atlas' veröffentlicht hat, um Solaranlagen auf Denkmaldächern zu erleichtern, sorgt in Friedberg ein neuer Solarrahmenplan für Diskussionen über den Kompromiss zwischen Klimaschutz und dem Erhalt des historischen Stadtbildes, wie die 'Augsburger Allgemeine' berichtet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "pv magazine Deutschland - Jahresrückblick 2026: Agri-Photovoltaik-Feldstudie: Ackerpflanzen vertragen Beschattung gut",
+      "url": "https://www.pv-magazine.de/2026/12/23/jahresrueckblick-2026-agri-photovoltaik-feldstudie-ackerpflanzen-vertragen-beschattung-gut/"
+    },
+    {
+      "title": "Augsburger Allgemeine - Solarstrom für Friedbergs Altstadt: Kompromiss zwischen Klimaschutz und Tradition sorgt für Zündstoff",
+      "url": "https://www.augsburger-allgemeine.de/friedberg/solarrahmenplan-friedberg-legt-neue-spielregeln-fuer-photovoltaik-in-der-altstadt-vor-2-115866470"
+    },
+    {
+      "title": "TV Aktuell - Regensburg: Stadt veröffentlicht \"Denkmal-Solar-Atlas\" für Solaranlagen auf Denkmaldächern",
+      "url": "https://www.tvaktuell.com/mediathek/video/regensburg-stadt-veroeffentlicht-denkmal-solar-atlas-fuer-solaranlagen-auf-denkmaldaechern/"
+    },
+    {
+      "title": "land & forst - Agri-PV im Praxistest: Warum senkrechte Photovoltaik-Module mehr Strom erzeugen - land & forst",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmo2NEc0Zkl4OTRkZ01vR1loR3ctaFpBT0RNSkEzMS11cmRSWkZ3LTl2MU9sZzFPWUhqRFdjS0xVZnlvNGpsQjZCQnIxaHNqRmtlOVBucjJ2UXg2RmVPMTJvcFJMbFhJWUtWczQxenMweGl3dENmbEk4ZVFkZk55R0FzZWlQdzhabUJEUUk2MVNReEdoWHBKTkktckFCdlFDVDVVUmxtLUxTdFZnZ2JOMGpvR3djR01fLWVuUVB4c1NPRFk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "photovoltaik",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7m75pUQ7uKBheInhtE08O5IO0Pt-hFrtdGxZnM_6EnghIi0TMtMd_ee-Wh_0",
+    "source": "pv magazine Deutschland",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jahresrückblick 2026: Agri-Photovoltaik-Feldstudie: Ackerpflanzen vertragen Beschattung gut",
+        "source": "pv magazine Deutschland",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7m75pUQ7uKBheInhtE08O5IO0Pt-hFrtdGxZnM_6EnghIi0TMtMd_ee-Wh_0"
+      },
+      {
+        "title": "Solarstrom für Friedbergs Altstadt: Kompromiss zwischen Klimaschutz und Tradition sorgt für Zündstoff",
+        "source": "Augsburger Allgemeine",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjjBjtuy6MjVwCZnRfL-HuV-YCpWcvPuNlEqe6e-qpaYeaY2Cbj4xD3qygDFo"
+      },
+      {
+        "title": "Regensburg: Stadt veröffentlicht \"Denkmal-Solar-Atlas\" für Solaranlagen auf Denkmaldächern",
+        "source": "TV Aktuell",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMIXrmP3h_Nz2u7sBAzlATZltlBaEbpZf0BEENGRBaKdfNaPPM200m16GYQKw"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "88e6b165a63af1b8",
+  "created_at": "2026-12-23T17:41:14.060785+05:30",
+  "image": {
+    "path": "images/88e6b165a63af1b8.jpg",
+    "image_version": 18,
+    "alt": "Photovoltaik-Ausbau: Trends und Herausforderungen in Deutschland",
+    "source": "pv magazine Deutschland",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

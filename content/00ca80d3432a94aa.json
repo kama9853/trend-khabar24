@@ -1,0 +1,89 @@
+{
+  "title": "Major Xbox Outage Disrupts Gaming Services for Thousands of Users",
+  "description": "Thousands of Xbox users experienced a significant service disruption lasting nearly six hours, preventing access to popular titles like Fortnite, Minecraft, and Roblox.",
+  "category": "Technology",
+  "image_query": "Xbox console, gaming controller, service outage, Microsoft gaming",
+  "keywords": [
+    "Xbox outage",
+    "Xbox service disruption",
+    "Xbox gaming issues",
+    "Xbox network status"
+  ],
+  "paragraphs": [
+    "A major technical failure recently impacted Xbox consoles, leaving thousands of users unable to access their games for a duration of nearly six hours, according to reports from TVA Nouvelles.",
+    "The outage affected access to several popular titles, including Fortnite, Minecraft, and Roblox, as noted by PhonAndroid. Le Devoir confirmed that the widespread service disruption significantly hindered the gaming experience for the platform's user base."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Devoir - Une panne majeure a touché les consoles Xbox",
+      "url": "https://www.ledevoir.com/economie/techno/1034348/panne-majeure-affecte-consoles-xbox"
+    },
+    {
+      "title": "TVA Nouvelles - Panne majeure de Xbox: des milliers d'usagers privés d'accès à leurs jeux pendant près de 6 heures",
+      "url": "https://www.tvanouvelles.ca/2026/12/22/panne-majeure-de-xbox-des-milliers-dusagers-incapables-de-se-connecter"
+    },
+    {
+      "title": "PhonAndroid - Panne Xbox : Fortnite, Minecraft, Roblox et d’autres jeux ne fonctionnent plus",
+      "url": "https://www.phonandroid.com/panne-xbox-fortnite-minecraft-roblox-et-dautres-jeux-ne-fonctionnent-plus.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "xbox panne majeure",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGAqMgkQt07A2KHLYaF3o2uRfgYW9DB3Fcsp-UC6jaXp49V2Yw2eA0Df0Vb1s",
+    "source": "Le Devoir",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Une panne majeure a touché les consoles Xbox",
+        "source": "Le Devoir",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGAqMgkQt07A2KHLYaF3o2uRfgYW9DB3Fcsp-UC6jaXp49V2Yw2eA0Df0Vb1s"
+      },
+      {
+        "title": "Panne majeure de Xbox: des milliers d'usagers privés d'accès à leurs jeux pendant près de 6 heures",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQhG8w-L7NwCcPm-vD0fQ4pe6mxqSZyAUET1-HOwiuw-MNPW2ron0tnNFv3xA"
+      },
+      {
+        "title": "Panne Xbox : Fortnite, Minecraft, Roblox et d’autres jeux ne fonctionnent plus",
+        "source": "PhonAndroid",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjtJATYXDn52suuk9D3UB03oCrBPNOtYrlb8F2UFVT6sJK8ApxNnnZmEJdErc"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "00ca80d3432a94aa",
+  "created_at": "2026-12-23T17:32:02.461429+05:30",
+  "image": {
+    "path": "images/00ca80d3432a94aa.jpg",
+    "image_version": 18,
+    "alt": "Major Xbox Outage Disrupts Gaming Services for Thousands of Users",
+    "source": "Le Devoir",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

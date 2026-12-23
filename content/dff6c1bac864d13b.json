@@ -1,0 +1,82 @@
+{
+  "title": "Aktuelle Entwicklungen und Gespräche in Deutschland",
+  "description": "Ein Überblick über verschiedene aktuelle Themen, von politischen Dialogen und sportlichen Personalentscheidungen bis hin zu lokalen Initiativen.",
+  "category": "Nachrichten",
+  "image_query": "people in conversation, political meeting, news studio",
+  "keywords": [
+    "Gespräch",
+    "Politik",
+    "Sport",
+    "Gesellschaft",
+    "Dialog"
+  ],
+  "paragraphs": [
+    "In der aktuellen Nachrichtenlage finden sich diverse Themen unter dem Begriff 'Gespräch'. Auf politischer Ebene berichtet die 'Zeit' über ein Treffen zwischen Gadi Eisenkot und Donald Trump in Florida. Zudem setzt sich Bischof Würtz laut 'Katholisch.de' dafür ein, den Dialog mit AfD-Wählern zu suchen.",
+    "Im sportlichen Kontext berichtet 'SPOX' über mögliche Personalentscheidungen bei Eintracht Frankfurt nach einem Abschied beim AC Milan. Auf lokaler Ebene stellt ein Bürgermeister nach Protesten von Jägern gegen eine Regiejagd ein Gespräch in Aussicht, wie 'op-online.de' meldet. Weitere Berichte thematisieren unter anderem kulturelle Interviews, etwa mit Peter Riva über Marlene Dietrich, sowie soziale Initiativen zur Weihnachtszeit."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    5,
+    6,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Katholisch.de - Bischof Würtz: Mit AfD-Wählern versuchen, ins Gespräch zu kommen - Katholisch.de",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGVFbDh6RlpHMWxpSlhGZEQ3SGFZanR0Q2U3Y203Mnh4bEtsRjYzVHVBTWtOMkpBWGhUZTM1UEVRQ1Q3dXRmVVEwcklnNTRGUnVPeUtEN1lnUk5la1BWUWp1VFdvOU1ua25HZXV5UGVuSEx1OTd5VmZVaE9saFRrQUpsMm91dE5MSG1LVWVZV080TWU3Sl9mQWltcVo2T0x5bTA3M2tGUlhMNENXOWNjaXAtaXNYWXc?oc=5"
+    },
+    {
+      "title": "SPOX - Nach Abschied bei AC Milan im Gespräch: Bedient sich Markus Krösche bei Eintracht Frankfurt? - SPOX",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEdVR3VtQlJOMWF5cGNmUFFWMXBkenM5XzJoSEYxNUxXQnZoc2ZtbUVqWjk3V2dpXzZaWFVDZmJqUkhlRm9KZ2F3YU9Jdk1yTVg1NlFiWFRVaWNWRE9QTHRiRGw3VFNQcS1xU2pRSWxkeGN4ZGl3emhzSXZiYW1ocmRhQmp6UC1aWTVVT1A1NlFFV1NYUk94dlppLUs2SjNFLVIwOU5QbS1DMFJJOEdqNGgwNHRETUV0SFZTQUh6S1h3WHFadXlpZEZldThUeU5kM0JzTmIzZGJfa2pjTG5DSA?oc=5"
+    },
+    {
+      "title": "DIE ZEIT - Gadi Eisenkot und Donald Trump: Eisenkot trifft zu Gespräch mit Trump in Florida ein - DIE ZEIT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2xfY25BWGFTQ1htTkwxVkJVdF9TUXN6bFNLOXFqamYzNW5RUTBpcTZkaHFvWTlUYjIzYl9PaHg3cUFGaW93YV90emdPcVdvMTBDVlNuZDcwaWo0Q0E0YlpwaUg3em9ZUXM0Q0dNemdOb1R6MkUycEdTTGs3SE51eG1pRVRDNjMyWjlGd2lQWVRJVk1vWkZmUnFLU1BDdw?oc=5"
+    },
+    {
+      "title": "op-online.de - 50 Jäger demonstrieren gegen Regiejagd – Bürgermeister stellt Gespräch in Aussicht - op-online.de",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWlGalRWSWpNMGFmZFlFX1RqZWNpbWtYZWFTLVZ6WjdubHBWMU1XM1h2ZzU5dk5DSXZmTDdoTW5wUVFCVFczRTk2N2ZjM19WNkVxdTRGMkZIeko3Q3NNR1F1TlFoN2pqUGU1OC1JUV9DSHhkeDVJc082LWdJdXdtalZnZXlHQ1laSktyVXNLSGdQNzktWElmZ3kzbnJ4TVlnb041aVVHV1lFVVdEM2M4cDFDUHdKTHlxVHFWOUR6cERrb1ZONmZxeHpMSjJXNjZMWUE?oc=5"
+    },
+    {
+      "title": "rbb | radio3 - Große Revue zum 125. in der Kinemathek - Happy Birthday, Marlene Dietrich - Peter Riva im Gespräch - rbb | radio3",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWVzbGNPSmJkQkFfRUNkY3RVRFFkU3hJQ3pKdjdiMG5NUkpGQzl6LWMweUFjVGtzdXNTOEJIWDJsem9FMVZBbTNQY0ktLW4xZ1pmNDJJOTY3eVNPR3JaSFVKZ2Q3YkxMdEgtdG1neWNvLTc2bENBdXVWcHdydy1VdUphbWtFVllSSUJXaF9LQU56MVdvd0k2NkwxbDRmTmVIYmgyR1dHOWpQeks4SXZUa2VSdw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gespräch",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuTAcfS21ofqTsUaeJuwPSj2mjgA9o396rEL4ZYRVEeDtGF10KAviFPjW-A",
+    "source": "SWR3",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wie du mit lustigen Sprüchen ein doofes Gespräch an Weihnachten beendest",
+        "source": "SWR3",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAuTAcfS21ofqTsUaeJuwPSj2mjgA9o396rEL4ZYRVEeDtGF10KAviFPjW-A"
+      },
+      {
+        "title": "Allein an Weihnachten? Diese 4 Bremer Angebote helfen gegen Einsamkeit",
+        "source": "buten un binnen",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtOEo2-xNlQ-dGFlLTMPdnNiGL50OPvwt-sGL2h8QEZ4-pn3VjH9ctsWznpH0"
+      },
+      {
+        "title": "Einsam an Heiligabend? Initiativen schaffen Begegnungen",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmj07g6bKRoP6GjuR_CTshhxPiprNFKISeS_YLGN-h62SsOz5tNYwZcWDQag4"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "dff6c1bac864d13b",
+  "created_at": "2026-12-23T17:35:34.013049+05:30"
+}

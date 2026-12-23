@@ -1,20 +1,20 @@
 {
-  "title": "Investigación por presunta infiltración de narcotráfico en el Puerto de Valencia",
-  "description": "Autoridades investigan la supuesta infiltración de redes de narcotráfico en el Puerto de Valencia, mientras la dirección marca distancias con los centros afectados.",
-  "category": "Sucesos",
-  "image_query": "Valencia port container terminal, police investigation, maritime security",
+  "title": "Valencia prepara un espectáculo de drones y pirotecnia para Nochevieja",
+  "description": "La ciudad de Valencia ultima los detalles para la celebración de Nochevieja, incluyendo un despliegue pirotécnico con drones y restricciones de acceso a la plaza del Ayuntamiento.",
+  "category": "Sociedad",
+  "image_query": "Valencia City Hall square New Year's Eve fireworks",
   "keywords": [
-    "Puerto de Valencia",
-    "investigación Puerto de Valencia",
-    "narcotráfico Puerto de Valencia",
-    "estibadores Valencia"
+    "Nochevieja Valencia",
+    "espectáculo pirotécnico Valencia",
+    "plaza del Ayuntamiento Valencia",
+    "drones Nochevieja Valencia"
   ],
   "paragraphs": [
-    "El Puerto de Valencia se encuentra bajo el foco de una investigación policial por la supuesta infiltración de redes de narcotráfico en sus centros de estiba. Según informa La Vanguardia, se investiga cómo una estructura criminal habría logrado introducir colaboradores en el sector, mientras que elDiario.es señala que la Policía acusa al presidente de MSC España de colaborar con estos grupos en el contexto de la ampliación de las instalaciones portuarias.",
-    "Ante estos hechos, la dirección del Puerto de Valencia ha marcado distancias con los centros de estibadores bajo sospecha. Por su parte, el sindicato CC OO ha solicitado celeridad en las investigaciones judiciales para esclarecer lo ocurrido y minimizar el impacto negativo en la imagen del sector, según recoge El País."
+    "La ciudad de Valencia se prepara para recibir el nuevo año con un espectáculo pirotécnico que contará con más de 250 drones y se desarrollará en dos ubicaciones distintas, según informan fuentes como ABC.",
+    "Por motivos de seguridad y organización, el acceso a la plaza del Ayuntamiento durante la noche del 31 de diciembre estará permitido a partir de las 22:00 horas, tal como han señalado medios locales como Valencia Plaza y Las Provincias."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
@@ -22,50 +22,68 @@
   ],
   "sources": [
     {
-      "title": "EL PAÍS - La directora del Puerto de Valencia marca distancias con los centros de estibadores investigados por presunta infiltración de narcos",
-      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-16/los-estibadores-de-cc-oo-piden-celeridad-en-la-investigacion-de-la-corrupcion-del-puerto-de-valencia-y-lamentan-el-dano-irreparable-a-su-imagen.html"
+      "title": "ABC - Así será el espectáculo pirotécnico de Nochevieja en Valencia: dos ubicaciones y más de 250 drones",
+      "url": "https://www.abc.es/espana/comunidad-valenciana/espectaculo-pirotecnico-nochevieja-valencia-dos-ubicaciones-250-20261223124833-nt.html"
     },
     {
-      "title": "La Vanguardia - Así colonizó el “cártel” del Puerto de València la estiba con narcos infiltrados por 90.000 euros",
-      "url": "https://www.lavanguardia.com/local/valencia/20261215/11709042/asi-colonizo-cartel-puerto-valencia-estiba-narcos-infiltrados-90-000-euros.html"
+      "title": "Valencia Plaza - El acceso a la plaza del Ayuntamiento de València en Nochevieja será a partir de las 22 horas",
+      "url": "https://valenciaplaza.com/valenciaplaza/valencia/el-acceso-a-la-plaza-del-ayuntamiento-de-valencia-en-nochevieja-sera-a-partir-de-las-22-horas"
     },
     {
-      "title": "elDiario.es - La Policía acusa al presidente de MSC España de colaborar con narcoestibadores para una ampliación pacífica del Puerto de València",
-      "url": "https://www.eldiario.es/comunitat-valenciana/policia-acusa-presidente-msc-colaborar-narcoestibadores-ampliacion-puerto-valencia_1_13741363.html"
+      "title": "Las Provincias - Accesos, horarios y condiciones para entrar en la fiesta de Nochevieja de Valencia",
+      "url": "https://www.lasprovincias.es/valencia-ciudad/accesos-horarios-condiciones-entrar-fiesta-nochevieja-valencia-20261222161117-nt.html"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "es",
   "country": "Spain",
   "geo": "ES",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "valencia",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Wed, 16 Dec 2026 13:40:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 03:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQYSlrzKO5nxJYNSGPty_NJ7vMCGHXSzbtOdnmw6BakSaVSBR5hXwB8_Zg178",
-    "source": "EL PAÍS",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-BEGIsHLGYsiAp3SeQlf2pjX1g15TB-Xj_NB9OP6g1l-45Y0KmBXYxywk0VQ",
+    "source": "ABC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "La directora del Puerto de Valencia marca distancias con los centros de estibadores investigados por presunta infiltración de narcos",
-        "source": "EL PAÍS",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQYSlrzKO5nxJYNSGPty_NJ7vMCGHXSzbtOdnmw6BakSaVSBR5hXwB8_Zg178"
+        "title": "Así será el espectáculo pirotécnico de Nochevieja en Valencia: dos ubicaciones y más de 250 drones",
+        "source": "ABC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-BEGIsHLGYsiAp3SeQlf2pjX1g15TB-Xj_NB9OP6g1l-45Y0KmBXYxywk0VQ"
       },
       {
-        "title": "Así colonizó el “cártel” del Puerto de València la estiba con narcos infiltrados por 90.000 euros",
-        "source": "La Vanguardia",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST23DHtO4-5ln176oKydxtWFfRRPEgmHBpmAz5_kBpx3G8J2QFprJHx5USqvs"
+        "title": "El acceso a la plaza del Ayuntamiento de València en Nochevieja será a partir de las 22 horas",
+        "source": "Valencia Plaza",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScx95MhWflUWY6LxaCRNg-tD0anWVIclB0CBdF3HPXUbr2syYercZa_Pt7vPk"
       },
       {
-        "title": "La Policía acusa al presidente de MSC España de colaborar con narcoestibadores para una ampliación pacífica del Puerto de València",
-        "source": "elDiario.es",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYQ_uTrvOnu2xk2HEKeeUwY8JhAJVy857jRo6am0bgrA6gf03QnX5G0vvqMp8"
+        "title": "Accesos, horarios y condiciones para entrar en la fiesta de Nochevieja de Valencia",
+        "source": "Las Provincias",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXylduD2dCeDkjrnHmVxiMAG6TETfH_57Nm9l56INMv-oSZ9ND8tFnOlGZXN0"
       }
     ]
   },
-  "date": "2026-12-17",
+  "date": "2026-12-23",
   "slug": "ee57ad582a88b9e0",
-  "created_at": "2026-12-17T04:14:20.366746+05:30"
+  "created_at": "2026-12-23T17:41:49.829307+05:30",
+  "image": {
+    "path": "images/ee57ad582a88b9e0.jpg",
+    "image_version": 18,
+    "alt": "Valencia prepara un espectáculo de drones y pirotecnia para Nochevieja",
+    "source": "ABC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
+  }
 }

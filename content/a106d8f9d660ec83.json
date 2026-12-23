@@ -1,0 +1,71 @@
+{
+  "title": "تحذيرات أمنية أمريكية من تصاعد التوترات والهجمات الإيرانية",
+  "description": "أصدرت السفارات الأمريكية تحذيرات أمنية للمواطنين في الشرق الأوسط بشأن احتمالية وقوع هجمات إيرانية في ظل تصاعد التوترات في مضيق هرمز.",
+  "category": "أخبار دولية",
+  "image_query": "US embassy security alert, Middle East geopolitical tension, Hormuz Strait",
+  "keywords": [
+    "تحذير سفر أمريكي",
+    "التوترات في مضيق هرمز",
+    "أمن الشرق الأوسط",
+    "هجمات إيرانية محتملة"
+  ],
+  "paragraphs": [
+    "أصدرت السفارة الأمريكية الافتراضية في إيران تحذيراً أمنياً بتاريخ 22 ديسمبر 2026، بالتزامن مع قيام السفارات الأمريكية في منطقة الشرق الأوسط بإعادة إصدار تنبيهات أمنية تحذر من احتمالية وقوع هجمات إيرانية، وفقاً لما نقلته صحيفة تايمز أوف إسرائيل.",
+    "تأتي هذه التحذيرات في ظل تقارير عن تصاعد الاشتباكات في مضيق هرمز وتزايد الهجمات الإيرانية، حيث حذرت الولايات المتحدة من إمكانية تصاعد الأعمال العدائية بشكل سريع، وذلك حسبما أفادت يورونيوز."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Euronews - New Iran attacks, Hormuz clashes intensify as UN announces progress",
+      "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+    },
+    {
+      "title": "U.S. Virtual Embassy Iran (.gov) - Security Alert: Iran – December 22, 2026",
+      "url": "https://ir.usembassy.gov/security-alert-iran-december-22-2026/"
+    },
+    {
+      "title": "The Times of Israel - US embassies in Mideast reissue security alerts warning of possible Iran attacks",
+      "url": "https://www.timesofisrael.com/liveblog_entry/us-embassies-in-mideast-reissue-security-alerts-warning-of-possible-iran-attacks/"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "travel warning",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 02:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOmen4LYdqloyD_8h_aF9sWflAaypDFChgCfCcvSgRiqhltyfy9ohAAOkQ5VE",
+    "source": "Euronews",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "New Iran attacks, Hormuz clashes intensify as UN announces progress",
+        "source": "Euronews",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOmen4LYdqloyD_8h_aF9sWflAaypDFChgCfCcvSgRiqhltyfy9ohAAOkQ5VE"
+      },
+      {
+        "title": "Security Alert: Iran – December 22, 2026",
+        "source": "U.S. Virtual Embassy Iran (.gov)",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAh8lpzELDU_DyWAEGaMzBiYphMZMJCa-Tvjxgg2y-3tHG03Goh9XgygqDQM"
+      },
+      {
+        "title": "US embassies in Mideast reissue security alerts warning of possible Iran attacks",
+        "source": "The Times of Israel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY"
+      }
+    ]
+  },
+  "date": "2026-12-23",
+  "slug": "a106d8f9d660ec83",
+  "created_at": "2026-12-23T17:42:07.134078+05:30"
+}
