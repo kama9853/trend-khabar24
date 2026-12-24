@@ -1,0 +1,82 @@
+{
+  "title": "Ford Issues Safety Warning Over Exhaust Leak Risk in Recalled SUVs",
+  "description": "Ford has updated its safety guidance for owners of certain recalled SUVs, advising drivers to seek medical attention if they experience symptoms like feeling faint due to potential exhaust leaks.",
+  "category": "Automotive News",
+  "image_query": "Ford Bronco SUV, Ford Escape SUV, automotive safety recall",
+  "keywords": [
+    "Ford SUV recall",
+    "Ford exhaust leak warning",
+    "Ford Bronco safety",
+    "Ford Escape recall",
+    "carbon monoxide leak vehicle"
+  ],
+  "paragraphs": [
+    "Ford has issued updated safety guidance for owners of specific recalled SUV models, warning that a potential exhaust leak can occur while the vehicles are in motion. The manufacturer is advising drivers to seek immediate medical attention if they experience symptoms such as feeling faint while operating the vehicles.",
+    "The warning follows reports of carbon monoxide leaks linked to fatalities, which have resulted in legal action against the company. According to Reuters, CBS News, and the Wall Street Journal, the recall affects certain Bronco and Escape models, with the company emphasizing the importance of addressing the exhaust system concerns to prevent further incidents."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "WSJ - Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+      "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561"
+    },
+    {
+      "title": "Detroit Free Press - Ford issues new warning to owners of recalled SUVs as lawsuits mount",
+      "url": "https://www.freep.com/story/money/cars/ford/2026/12/24/ford-advises-fresh-air-medical-attention-to-drivers-amid-suv-recall/93373398007/"
+    },
+    {
+      "title": "Reuters - Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+      "url": "https://www.reuters.com/legal/litigation/ford-warns-gas-leak-tied-2-deaths-bronco-escape-suvs-can-also-occur-while-moving-2026-12-24/"
+    },
+    {
+      "title": "CBS News - Ford sued by families of college students who died due to carbon monoxide leak in Bronco vehicle - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5ZU9Fb3NSQVVkMDZsRUFYUTd4cmd5ak1oVzN3RkQ0dXQybGo4RVpQX3lOeTJ0eGhKa1d4dVhGckoyUXBpeGNYY1h0OVBreTJGVVhOeVROb0FRZEU3MXhDQ2thdUtET1RqQXlWVDFTWmpSel92aGJoTlp6ajhDZw?oc=5"
+    },
+    {
+      "title": "Bloomberg.com - Ford Warns of Exhaust Leak Risk While Driving, Revising Guidance - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3lVanBuU0NiVHV0cmtuSEJTdXRwTHVudFRFZXR3N0xmVF9PcGlKa3VMNnVRZnlJbzF0bzZwNFpaNGloZG5RYXRiWUVCSWxkbWlZTEdBUFhyRzF3cGdrVV8zWm12aENpTlZsNW5uRUJtakJWdm5aaHRuQ2VUbWdzT1F4bUp5TF9Jd1h6VEpVckd0MEdkeEUyQXhXOUprWVplMC1WQUFBYmhKSWRMYW1pdFkwclY?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ford",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX5JeuR6GqRITFospZM5ZjvNvFS0AE-F-C2Xg16c012Jo8Hsmejm2V2C9Tbaw",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX5JeuR6GqRITFospZM5ZjvNvFS0AE-F-C2Xg16c012Jo8Hsmejm2V2C9Tbaw"
+      },
+      {
+        "title": "Ford issues new warning to owners of recalled SUVs as lawsuits mount",
+        "source": "Detroit Free Press",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfyzn_1pszqyYOAhkr6GDXtemtuGGH3Qq74RA5V8_q8_syhRpzUt6bXrwyHsU"
+      },
+      {
+        "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdXS3KAasC-QDwtl_y3g8ToSF_3BckX5PlN2G3dnaPF_bM_hw4qmM0OTzEspY"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "5a12118697bc2ce1",
+  "created_at": "2026-12-25T03:52:08.708070+05:30"
+}

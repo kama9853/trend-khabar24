@@ -1,0 +1,89 @@
+{
+  "title": "Ricky Martin feiert Geburtstag: Vom Popstar zur Ikone",
+  "description": "Der Sänger Ricky Martin feiert seinen Geburtstag an Heiligabend. Berichte beleuchten seinen Werdegang vom Teenager-Popstar zur LGBTQ+-Ikone.",
+  "category": "Unterhaltung",
+  "image_query": "Ricky Martin, singer, portrait, concert performance",
+  "keywords": [
+    "Ricky Martin Geburtstag",
+    "Ricky Martin heute",
+    "Ricky Martin Popstar",
+    "Ricky Martin LGBTQ Ikone"
+  ],
+  "paragraphs": [
+    "Der international bekannte Sänger Ricky Martin feiert seinen Geburtstag traditionell am 24. Dezember. Medienberichte würdigen den Künstler dabei für seinen langjährigen Werdegang, der ihn vom erfolgreichen Teenager-Popstar zu einer einflussreichen LGBTQ+-Ikone entwickelte.",
+    "Neben seiner musikalischen Karriere thematisieren verschiedene Quellen auch sein Privatleben, darunter seine Rolle als Vater und die Feierlichkeiten im Kreise seiner Familie, wie etwa mit seiner Tochter Lucía."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo - Ricky Martin reveals how he'll celebrate his birthday with daughter Lucía",
+      "url": "https://www.yahoo.com/entertainment/celebrity/articles/ricky-martin-reveals-hell-celebrate-214627134.html"
+    },
+    {
+      "title": "AOL.com - This day in history: Happy birthday, Ricky Martin!",
+      "url": "https://www.aol.com/articles/day-history-happy-birthday-ricky-115633000.html"
+    },
+    {
+      "title": "SoaplandTV - From Teenage Pop Star to LGBTQ+ Icon as Ricky Martin Celebrates His 55th Birthday",
+      "url": "https://soaplandtv.co.uk/article/from-teenage-pop-star-to-lgbtq-icon-as-ricky-martin-celebrates-his-55th-birthday"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ricky martin",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCvkoPMesmLLcECF7Bj-emDKFMtRZ9-AtuKN1RzOAJz0FTVQRVuXj5jt1T8iQ",
+    "source": "Yahoo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ricky Martin reveals how he'll celebrate his birthday with daughter Lucía",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCvkoPMesmLLcECF7Bj-emDKFMtRZ9-AtuKN1RzOAJz0FTVQRVuXj5jt1T8iQ"
+      },
+      {
+        "title": "This day in history: Happy birthday, Ricky Martin!",
+        "source": "AOL.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE1uCf1Ut6LMVhlqCX2zzOig4VPgu3nGT07oPjuorfdSyelTHK9LDCoO62Ai8"
+      },
+      {
+        "title": "From Teenage Pop Star to LGBTQ+ Icon as Ricky Martin Celebrates His 55th Birthday",
+        "source": "SoaplandTV",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiPpXRguwtaeMLheAQQ0smihgxIiWzH9e8t2RJj33M4q9x1MnMuTDeYTYzEyw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "b1876f19a7e4c787",
+  "created_at": "2026-12-25T03:45:20.321682+05:30",
+  "image": {
+    "path": "images/b1876f19a7e4c787.jpg",
+    "image_version": 18,
+    "alt": "Ricky Martin feiert Geburtstag: Vom Popstar zur Ikone",
+    "source": "Yahoo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Finding coffee shops open on Christmas Day in Australia",
+  "description": "Information regarding coffee shop availability on Christmas Day for residents in Canberra and Christchurch.",
+  "category": "Lifestyle",
+  "image_query": "coffee shop Christmas Day, barista serving coffee, holiday cafe hours",
+  "keywords": [
+    "coffee shops open Christmas Day",
+    "Christmas Day cafe hours Canberra",
+    "where to get coffee on Christmas",
+    "Christmas Day coffee Christchurch"
+  ],
+  "paragraphs": [
+    "For those seeking a caffeine fix on December 25, availability varies significantly by location. Reports from HerCanberra indicate that specific venues have been identified for residents in Canberra looking to grab a coffee on Christmas Day.",
+    "Similarly, in Christchurch, local guides have highlighted options for where to eat and drink coffee during the holiday, according to The Press. As operating hours for hospitality venues can be subject to change, it is recommended to verify specific opening times with local establishments directly."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    9
+  ],
+  "sources": [
+    {
+      "title": "HerCanberra - Desperate for a Christmas Day caffeine fix? Here’s where to grab a coffee in Canberra - HerCanberra",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUFQTnVjYVhnTDc0VDNTOERIUTNhSnQ5OTZhSmNyMXkzbWFtZlJ0OFB5ZkY0VVd3U2g0eG5mU1NqVUxtc2huRTE5WExuLTB1STF1WlhwbkR3MzZzUVVUbTg1UVBQQnpTOS1zdVJ0VEdqV1Q0dEFlTEhPTVJCVTBFc09yTzBPdUpCTUJqUHVSZw?oc=5"
+    },
+    {
+      "title": "The Press - Christmas Day in Christchurch: where to eat, drink coffee and catch a movie - The Press",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFJpbEVFejZibEJnLVcyVUNrVldld2ZEOHZvejg5eXlGRVNndVJqUW40SEdGVDl5NzBEWDFBNzN5b2VDaHUxU20zU05KUG5neFdOVWE5RVRyM3hvZWx0M2Q0VGJJMkhyTHNlZTU3aEJROS16T1h3LTB2dnlVeDNZTFFHY2hEWXpvU3N0RmhhNi0zeG1GZlpjcUh4dGJ2VkxmNWlldEYyOU4za2ZyckhZ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "coffee shops open on christmas day",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJZNSN-TopPPqICBitqFTOaF8hAmct9UsQh1bPL5WXymSKnQ-RsmP7OxvTYrg",
+    "source": "Audacy",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "McDonald's and more: What’s open on Christmas Eve and Christmas Day of 2026?",
+        "source": "Audacy",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJZNSN-TopPPqICBitqFTOaF8hAmct9UsQh1bPL5WXymSKnQ-RsmP7OxvTYrg"
+      },
+      {
+        "title": "Which restaurants are open on Christmas? See the list",
+        "source": "USA Today",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQokhwPaQoQxq1zVw-_gFRn5QNhlTUil3ii8NgAryrxGg5ghkRcdzxzYI3f8LU"
+      },
+      {
+        "title": "Major restaurant chains reveal Christmas hours, with a new addition this year",
+        "source": "TheStreet",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGek-DZHtIM4Gk1jEcRj3vT0gp5vuaWgh6cUYrPujeJJRbEgjEp1ZlqlgZTyk"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "f4084dbe40fea244",
+  "created_at": "2026-12-25T03:53:49.020407+05:30",
+  "image": {
+    "path": "images/f4084dbe40fea244.jpg",
+    "image_version": 18,
+    "alt": "Finding coffee shops open on Christmas Day in Australia",
+    "source": "Audacy",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

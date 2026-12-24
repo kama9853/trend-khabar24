@@ -1,0 +1,95 @@
+{
+  "title": "UK Snow Forecast: Met Office Issues Warnings Amid Cold Snap Predictions",
+  "description": "The Met Office has issued ice warnings as weather reports indicate a potential shift toward freezing temperatures and snow across the UK following a mild Christmas period.",
+  "category": "Weather",
+  "image_query": "UK winter snow landscape, Met Office weather map, snowy British street",
+  "keywords": [
+    "UK snow forecast",
+    "Met Office ice warning",
+    "UK weather news",
+    "Christmas week weather UK",
+    "cold snap UK"
+  ],
+  "paragraphs": [
+    "The Met Office has issued ice warnings for parts of the UK as forecasts suggest a transition to colder conditions following an exceptionally mild Christmas period. While initial reports highlighted uncertainty regarding festive weather, meteorologists are now monitoring the return of colder air across the country.",
+    "Various weather reports have pointed to the potential for freezing temperatures, with some projections indicating lows of -8C and significant snowfall in certain regions. However, the Met Office continues to provide updates as the situation develops, with some outlets noting that the transition to wintry conditions is expected to follow the warmer start to the week."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BBC - UK weather: Met Office ice warning as snow forecast for Christmas week",
+      "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno"
+    },
+    {
+      "title": "Sky News - Temperatures could break century-old record on Christmas Day",
+      "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970"
+    },
+    {
+      "title": "The Independent - Christmas weather tracker: Met Office forecasts wintry showers to follow warmer week - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbkVZT3NucUZGSWpkbVF2WVd3SWNUYS0tUTZSbTNNWnBDUU5mZjA2bVZMeVh1clluRm5wdlV1UkgwU3czS2ZPSF85d2d4ajkzNmV4dXBwZGlhcTR6WHE1VEVmT05La25BUXZPNmZPelktYkhwVWlIblRkVl9FNFVmLW5jeWU3SUEzY2VBbFNKZUd1NmlVaVk2cFFyTVd1aGQ0Z08tTTNBZm0wVVI3NGc3NmNwT093Z2djd3c?oc=5"
+    },
+    {
+      "title": "yourweather.co.uk | Meteored - UK snow forecast: When will colder air return after the exceptionally mild Christmas? - yourweather.co.uk | Meteored",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFV0blBJMlNRMmk4OTBwMkxBdkpQalgyTWZaWGUzcy1MZFk0X3AzUkgwN0lwN1gydnA5NlNsUF9GQVJvVFc4VWVLTTlrVlVxcm9pQXBaRkFScTE3cGRxOGQzQUtQY1hJaVEwcGlsLXo4WENLNlZlRzdDNWJiS0h5Q3J2eFp0SWZtR3A1MjBQWHRBSHJUTEZpZTF6QnVLbEF0XzNZeXdCcjBUaGZQaVdxR2RuVkE0MzE2cG0yeUFjN0FpNFFuM2YzOTdSYU50Zw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "snow.forecast",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNG4Am-HishvRW8Bn9hDs5vY_LCgz1a0vEPUHk5uCdbHsZ7OtNXxgNyJ3i8",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UK weather: Met Office ice warning as snow forecast for Christmas week",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNG4Am-HishvRW8Bn9hDs5vY_LCgz1a0vEPUHk5uCdbHsZ7OtNXxgNyJ3i8"
+      },
+      {
+        "title": "Temperatures could break century-old record on Christmas Day",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFEZZeXWt5a8BAIG_wx8EkR_PPD6Ttclly-Ikds2zM6b8N4LfVXd__y8hRz8c"
+      },
+      {
+        "title": "UK snow forecast as weather maps show 64 counties buried and -8C freeze – list",
+        "source": "The Mirror",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsx-ZOTvq1fEvQJusrKtTaiWkszCQ6w5QMv6lGhtRH4L8WZZ-tdQq3Rhto0SA"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "1749ad05d5b63c32",
+  "created_at": "2026-12-25T03:44:54.583701+05:30",
+  "image": {
+    "path": "images/1749ad05d5b63c32.jpg",
+    "image_version": 18,
+    "alt": "UK Snow Forecast: Met Office Issues Warnings Amid Cold Snap Predictions",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

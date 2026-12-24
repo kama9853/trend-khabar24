@@ -1,0 +1,100 @@
+{
+  "title": "Alerta de chuva forte e calor extremo marcam véspera de Natal em São Paulo",
+  "description": "Defesa Civil emite alerta para temporais em São Paulo após recorde de calor, enquanto o Rio Grande do Sul enfrenta ventos intensos e chuvas volumosas.",
+  "category": "Clima",
+  "image_query": "heavy rain storm Sao Paulo city, weather alert Brazil",
+  "keywords": [
+    "chuva em São Paulo",
+    "alerta Defesa Civil SP",
+    "previsão do tempo Natal",
+    "temporais Rio Grande do Sul",
+    "recorde de calor São Paulo"
+  ],
+  "paragraphs": [
+    "A véspera de Natal em São Paulo foi marcada por condições climáticas extremas. Após a cidade registrar um novo recorde de calor para o ano, com 36,9°C segundo o R7, a Defesa Civil emitiu um alerta severo para chuvas fortes e risco de granizo. O temporal causou a interrupção de linhas de trem e deixou cerca de 87 mil imóveis sem energia elétrica, conforme reportado pelo G1 e UOL.",
+    "Simultaneamente, o Rio Grande do Sul também enfrenta instabilidade severa. De acordo com a MetSul Meteorologia e o Correio do Povo, temporais com vendavais e chuvas intensas atingiram o estado, com registros de ventos de 94 km/h e acumulados de 119 mm em algumas regiões. A previsão para o extremo sul do país indica a continuidade de volumes elevados de precipitação até o dia 29 de dezembro."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "G1 - Defesa Civil emite alerta severo para chuva forte e risco de granizo após SP bater recorde de calor; ventos interrompem duas linhas de trem",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/defesa-civil-emite-alerta-severo-para-chuva-forte-e-risco-de-granizo-apos-sp-bater-recorde-de-calor-pelo-3o-dia-seguido.ghtml"
+    },
+    {
+      "title": "UOL Notícias - 4 regiões de SP entram em estado de atenção; 87 mil imóveis sem luz",
+      "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/chuva-sao-paulo-vespera-de-natal-2026.ghtm"
+    },
+    {
+      "title": "R7 - São Paulo registra novo recorde de calor do ano na véspera de Natal, com 36,9°C",
+      "url": "https://www.r7.com/sao-paulo/sao-paulo-registra-novo-recorde-de-calor-do-ano-na-vespera-de-natal-com-369c-24122026/"
+    },
+    {
+      "title": "Correio do Povo - Temporal provoca ventos de 94 km/h e chuva de 119 mm no Sul do RS - Correio do Povo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWlpd1VwZFMxcEhDWWVfSmtjOHhJa1RXRnJXbzQ1RmFzZ2RDRHU0VldGN0xxZThTdUZIbzA4UURDNEdLUXlQdWt1c09SaC1OeFRBdjl6cXljdHlhZUwxbGg4UTJLYTJiMDkxYTd3VDg4TUozemhQdy1qVHg5Q2NPWFc0RDFIOVhLSVdGdTZjTEtjdldYcGcyZkMyUEdfV2xMak4xMVA1Qm5hbm1lTjI2SUxldmpJS1NhQzlOdmstNDBRMnFjUlhXYQ?oc=5"
+    },
+    {
+      "title": "MetSul Meteorologia - Temporais avançam no Rio Grande do Sul com vendavais e chuva intensa - MetSul Meteorologia",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9URHhVTWtGWHk1aHBvbmZzLVlkNEMxdUdkOHBXREptajd4M3U1VG92LXQ5MDVOekJiNUhDSk9XUkUxY2JqWkVWTVlqeWJGZWtudVZGM2ltNUVVV2c3TWctYnNCQQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chuva",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Thu, 24 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR14wN3dhM1_KAdMcZuoopsjrQ18p2xGZvEbiKwhXSx4RpiaDFvNagYMqukblw",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Defesa Civil emite alerta severo para chuva forte e risco de granizo após SP bater recorde de calor; ventos interrompem duas linhas de trem",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR14wN3dhM1_KAdMcZuoopsjrQ18p2xGZvEbiKwhXSx4RpiaDFvNagYMqukblw"
+      },
+      {
+        "title": "4 regiões de SP entram em estado de atenção; 87 mil imóveis sem luz",
+        "source": "UOL Notícias",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSB_ek0l6lLyfdcqKPqb9FtrTdDMCPNm8s50DRXtDrBJC0sW1gdk7nE-DIWzu0"
+      },
+      {
+        "title": "São Paulo registra novo recorde de calor do ano na véspera de Natal, com 36,9°C",
+        "source": "R7",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPhUgIGJ9pvBpkzSKkCv50KRWKnGVtvS9u1r9BWkPd_3-3AdWOx4S8pp-URvA"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "14a477442ee45b5f",
+  "created_at": "2026-12-25T03:47:22.752081+05:30",
+  "image": {
+    "path": "images/14a477442ee45b5f.jpg",
+    "image_version": 18,
+    "alt": "Alerta de chuva forte e calor extremo marcam véspera de Natal em São Paulo",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

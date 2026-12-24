@@ -1,50 +1,55 @@
 {
-  "title": "Lucy Beaumont to address industry abuse in Channel 4 Alternative Christmas Message",
-  "description": "Comedian Lucy Beaumont is set to deliver Channel 4's Alternative Christmas Message, where she will discuss her experiences following her involvement in the David Walliams whistleblowing case.",
+  "title": "Lucy Beaumont to Address Workplace Abuse in Channel 4 Alternative Christmas Message",
+  "description": "Comedian Lucy Beaumont is set to deliver Channel 4's 2026 Alternative Christmas Message, focusing on the importance of addressing workplace abuse.",
   "category": "Entertainment",
-  "image_query": "Lucy Beaumont comedian",
+  "image_query": "Lucy Beaumont comedian portrait",
   "keywords": [
     "Lucy Beaumont",
     "Channel 4 Alternative Christmas Message",
-    "David Walliams whistleblowing",
-    "Lucy Beaumont TV shows"
+    "workplace abuse",
+    "Lucy Beaumont Christmas message"
   ],
   "paragraphs": [
-    "Comedian Lucy Beaumont has been confirmed as the speaker for Channel 4's Alternative Christmas Message for 2026. Reports indicate that the broadcast will feature a personal account from Beaumont, who intends to address issues surrounding abuse within the entertainment industry.",
-    "The announcement follows claims made by Beaumont that she has faced professional repercussions, including having television shows turned down, since she became involved in whistleblowing regarding David Walliams. Multiple outlets have reported that her upcoming message will serve as a platform to speak out on these experiences and the broader topic of bad behaviour in the industry."
+    "Comedian Lucy Beaumont has been selected to deliver Channel 4’s Alternative Christmas Message for 2026. In her address, Beaumont is expected to call for action against abuse in the workplace, urging listeners to speak out and emphasizing that individuals deserve to be heard.",
+    "The announcement follows reports from outlets including The Independent and the London Evening Standard, which indicate that Beaumont has experienced career setbacks after speaking out about David Walliams. The comedian's upcoming broadcast has drawn significant public attention, with the Yorkshire Post reporting an outpouring of support for her stance on highlighting workplace misconduct."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
+    2,
     4,
-    5,
+    6,
     8,
-    10
+    9
   ],
   "sources": [
     {
-      "title": "The Independent - Lucy Beaumont says channels have ‘turned down’ her shows since David Walliams whistleblowing",
+      "title": "The Guardian - Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
+      "url": "https://www.theguardian.com/media/2026/dec/23/lucy-beaumont-channel-4-alternative-christmas-message-david-walliams"
+    },
+    {
+      "title": "The Independent - Lucy Beaumont her show have been ‘turned down’ since Walliams whistleblowing",
       "url": "https://www.independent.co.uk/arts-entertainment/tv/news/lucy-beaumont-david-walliams-tv-shows-b3106908.html"
     },
     {
-      "title": "London Evening Standard - Lucy Beaumont to tackle entertainment industry abuse in Channel 4 Christmas message - London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNHNvalVfQ0dnRXFiYUo1UmZoME9YM3R3Z082dENQVjZxTTMtN01Qc2FtWTZEbjFmclFzUEFNTnE2cFpJMXQzOXVDQVJMS2JNODRlXzVrdU5zaktDNDFQV09NV1dWMERxUU40emRyQ1J3RFpHUzFqV2JYMnFWRWkxeTFvcmMzaF9WWWZNRmItN1hnVmVCLUp2UEoxNl9vbXNOZjJPd01GQ0k?oc=5"
+      "title": "London Evening Standard - Lucy Beaumont reveals career setback after speaking out about David Walliams - London Evening Standard",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGdhZHlzTVZWUUlVY0gzWnMxcXlHWVQ0RUxCemFsRW5QZV9NTWpCVDFITDFlcllsUFI2QlRpSjZIck81TXlMeldJcHpfUWV0dENRdUZsa2tjNUUyMzgwNnppRWxBdlBBVUJsb3g3NHJGOVpHSURVamlGZDhFaTBKaTluUUMyZDdOTlZfWjZERXA5TjZ1eVI2S1FobWc?oc=5"
     },
     {
-      "title": "Chortle - Lucy Beaumont to deliver C4's alternative Christmas message - Chortle",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWZhdnhEQkdvaHZOZzhtRjNsWVQtVEI4bFNOMEwxOWxpb3R1T3g5YnZyY2VjNEpKYVVBYkwyOFdLeGpCNDhfdWRxMFNpaFpsOUxZUkhxNWNUMVRxRFFXR2hpRkdjcnFMRHlkWFBINjJxRF9aeG9zTXI1SXJzalBsN1BYaEJXMm4wc0trcHZKMDctZ0VwM3M5WFJtNFJIeHlvZnVFUkVFbUlwUQ?oc=5"
+      "title": "NME - Lucy Beaumont to call for action against abuse in Channel 4’s Alternative Christmas Message - NME",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQem9IZm1iQzVnZXNpU2JMY2UxejdvY0tPTW5MQ2pycFF6dDVQb0tWUzVHVTZ4RXpYYWg4SGtiOUJ1VHRmTUZyZWZUd21yanlXdHRBd0JTRndpTXIxYjdTR3lHQmNyN0NKdm1Zc2Z1bHh3aVBZTGZqcDRCZGQtLVMxRUktUDFQUGRIeV9zV1ZZT3p1YXNMNHRGZ25HeEJWMEYta2JGaWJLbGltdTBVOXhz?oc=5"
     },
     {
-      "title": "The Mirror - David Walliams whistleblower Lucy Beaumont to deliver Channel 4's Alternative Christmas Message - The Mirror",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmNQNDN4RW5NMTg1OXNpVFBmUUI2UDdOSXFBeGJCVWM0RUNZRlR3ZmFlT29PWUNpdWI0bEtwNXNCVlk5ZTVpdGNQQkhGaHBIRU4tbUNKcG1fTlg4NTZCQkFpOHM0aVl0NVNKeDlWNEFPOUVVc1dCYU1NU09oYVpySkpyQUnSAYoBQVVfeXFMTm8wUm16bnZiX2lWcGNUUkoyblhfQWhmRnk0YnZFSTU1dUF6Nzd1SUVLYTJKUjkxTkd0Q05CZmNHb0NXdHZEVWQ0OFNYM0lCdnhiaG5UMWcxRDQ4WldkS3hJTlVlaktMZ19TZ3FJWWdteHVXZ2tFdmxwTmhRTWVKTVUxN0xPN3k1VXZn?oc=5"
+      "title": "Yorkshire Post - 'Massive nationwide hug' - Outpouring of support for Lucy Beaumont over highlighting abuses - Yorkshire Post",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTFF6TEpyZFB0M2tKQlh1OE5SMWlrMkw4WUZubFBHOGduSkxaakt4bTBJUldoSEhjeG8yTE9wWWlMNVhkbklQbDBhZjhldVA5WXRGM3lrWEFBWkJzYlIwb21yd0pac0xrZGRwYjJGYUNYcjg5bHM0cG5ha3N5bmZOY1JlUzB5SENCQzdMZEg5OTRKZHlidldZX2hvT0NnaU5TTzhJT2pxN1JVYmo4eEE2V2w0N2l3cTVkNHVpZGtaR3lYN2JncjFSY2dnLWxkM0s3VFZFY1JmNHNBUWgxZDdiYw?oc=5"
     },
     {
-      "title": "Chronicle Live - Lucy Beaumont speaks out on TV predator allegations in Channel 4 Christmas message 2026 - Chronicle Live",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3o4dTlULV9oQVc2M0ZMelEzZVlYSDZxSlBWa3M4enMzTmk5am1PYkJCNjhDYm9aZERBbVRQMXMwN0JTdGVWbExjQmVaY0UzQjJOS2ROcnN1TW41T3ZULWdaaE9yN19SVHA0d2prX0xRZzNaNlBSUkFHMUJVQWVYZFRR0gGHAUFVX3lxTFBmR2tLbUlOZlRZemRSTlN0NC1Zc25hVnRqQVNKVnRTUFhWZ3F4WDRXVzZ0OFgtLVZteXdfa1FzTHhORTB3THFEV1hSaUJGd09GMmVLMUVWNlNkWjFTVnJiYVBwaDVnUjV1SVkxRGtBT1dVMlRmMzZLYlh0X2tBdEMwLXd1Z2JZZw?oc=5"
+      "title": "Flicker Magazine - Lucy Beaumont will deliver Channel 4’s Alternative Christmas Message 2026, calling on workplaces to act on abuse - Flicker Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEszeVRHdXVxNU5ULTY3N0tkTEhTU2w2YTZCZkNQZnA2Z1QtUlIyWG1qMllBenYtYnQ3ZG5FU2JiN19sbGxjR0tVM2lJaUZtLXB1N0JhS1FFY2RmckxERDNyVTlrMWtJT3FwQU1WYXZEVWd6LUdRZGk4QXlFZkZ2TFNjODVFOHBnME9OQ3Nfa1dDRVp1ZTZ2RklYUQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "United Kingdom",
   "geo": "GB",
@@ -52,30 +57,48 @@
   "topic": "lucy beaumont",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Tue, 22 Dec 2026 10:40:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 13:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjbDUh48-XKJcgatgT1XD613jy18nW6WKRDRzlnVpkk5_ALigjkJi7fWoCYog",
-    "source": "The Independent",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQHDdMToLSiv_MQgtpvCsE8GJWN5CQwCXx3Ncagx7n7JwJ2kN8BM_a6UrycPY",
+    "source": "The Guardian",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Lucy Beaumont says channels have ‘turned down’ her shows since David Walliams whistleblowing",
+        "title": "Comedian Lucy Beaumont to deliver Channel 4’s alternative Christmas message",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQHDdMToLSiv_MQgtpvCsE8GJWN5CQwCXx3Ncagx7n7JwJ2kN8BM_a6UrycPY"
+      },
+      {
+        "title": "Lucy Beaumont her show have been ‘turned down’ since Walliams whistleblowing",
         "source": "The Independent",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjbDUh48-XKJcgatgT1XD613jy18nW6WKRDRzlnVpkk5_ALigjkJi7fWoCYog"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTowxyRMRROzqWqP6aNdVI6X9tB5l6F74pV45kCEhcLDBeJf4jlUiUfpwveUVo"
       },
       {
         "title": "Walliams whistleblower: We must all call out bad behaviour",
         "source": "The Telegraph",
         "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHitfKe1jTG8bz2yYg00M7gK4jSSKcUuihXYfM5GvG_kdREUAI-im9J3PWvGA"
-      },
-      {
-        "title": "Lucy Beaumont to Deliver C4’s Alternative Christmas Message",
-        "source": "Beyond The Joke",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3nf1dXKt3C2IzC-IpdceTCkHtS8toG3F-54sIk2QRgL-0T75wApUjqlK9qH8"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "slug": "f000735f8751790e",
-  "created_at": "2026-12-23T00:53:59.293324+05:30"
+  "created_at": "2026-12-25T03:51:51.541942+05:30",
+  "image": {
+    "path": "images/f000735f8751790e.jpg",
+    "image_version": 18,
+    "alt": "Lucy Beaumont to Address Workplace Abuse in Channel 4 Alternative Christmas Message",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
 }

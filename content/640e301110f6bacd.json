@@ -1,0 +1,89 @@
+{
+  "title": "熊本の天気予報：12月24日から25日にかけての気象状況",
+  "description": "12月24日から25日にかけての熊本の天気予報について、雨の予報や今後の大雪の可能性に関する情報をまとめました。",
+  "category": "天気",
+  "image_query": "Kumamoto weather forecast, Aso landscape, Kumamoto city",
+  "keywords": [
+    "熊本 天気",
+    "熊本県 天気予報",
+    "熊本 大雪",
+    "熊本 12月25日 天気"
+  ],
+  "paragraphs": [
+    "12月24日時点の報道によると、熊本県内では夜更け過ぎから雨が本降りになると予報されていました。翌25日の天気予報についても各社から情報が発信されています。",
+    "また、気象庁の情報として、九州北部では平地でも大雪となるおそれがあり、26日には福岡や熊本などで警報級の大雪となる可能性があると報じられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    9
+  ],
+  "sources": [
+    {
+      "title": "TBS NEWS DIG - 12月24日（木）【熊本の天気】雨は夜更け過ぎに本降りに… RKK気象予報士の天気解説 ＜阿蘇や天草のライブカメラも配信中＞",
+      "url": "https://newsdig.tbs.co.jp/articles/rkk/3179872?display=1"
+    },
+    {
+      "title": "FNNプライムオンライン - 【熊本県】12/25の天気予報",
+      "url": "https://www.fnn.jp/articles/-/1178488"
+    },
+    {
+      "title": "Infoseek - 【九州で警報級の大雪か】福岡・熊本など九州北部の平地でも大雪のおそれ　26日（土）は鹿児島 福岡市 佐賀市なども雪か【雪シミュレーションと年末年始16日間天気予報】気象庁 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jLVNPM2hpRG5EVDFmZFdtaE5GSW5SbDBHbUFXUDNJdFktUWhGY3pLa2o3NUY0bmwtZlVTb1NVN3FDRFBEN3pzX2V1V3V3RXY3eWt1eS1ZaG1jdDFu0gFiQVVfeXFMT0djWktiYUp4LWNuTVJKeVc1bF9kdWJWMkpSWF90NmF0cEhLM0p2MmxmdWlPWUdobkY4U0dqMUVCOTMxdlIwMUNVWGtFaVZEdWhBaWMxR3lMWVZHZTZNSkx1V3c?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "熊本 天気",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNRfNgqQmc6goPH8cLefEaJD0bPPGykVkStSjvIoph0NJ2olONhSHMNTLSong",
+    "source": "TBS NEWS DIG",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "12月24日（木）【熊本の天気】雨は夜更け過ぎに本降りに… RKK気象予報士の天気解説 ＜阿蘇や天草のライブカメラも配信中＞",
+        "source": "TBS NEWS DIG",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNRfNgqQmc6goPH8cLefEaJD0bPPGykVkStSjvIoph0NJ2olONhSHMNTLSong"
+      },
+      {
+        "title": "【熊本県】12/25の天気予報",
+        "source": "FNNプライムオンライン",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbhToJquUXS506EdlHGnn6UJ12xS8k7yCDjyef7_gMgATequZZK1Dkl3ZgBMg"
+      },
+      {
+        "title": "カバにユズ約50個！ゾウには30キロの巨大カボチャをプレゼント 熊本市動植物園",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw2OoCRxKRNdZk4bWVTirKhkoG_TPv-83b7Xi7mx8omgXLKN9zt4s62FacGbM"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "640e301110f6bacd",
+  "created_at": "2026-12-25T03:56:00.232713+05:30",
+  "image": {
+    "path": "images/640e301110f6bacd.jpg",
+    "image_version": 18,
+    "alt": "熊本の天気予報：12月24日から25日にかけての気象状況",
+    "source": "TBS NEWS DIG",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

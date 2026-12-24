@@ -1,0 +1,84 @@
+{
+  "title": "OpenAI Resumes Testing After Investigating AI Agent 'Wedding' Incident",
+  "description": "OpenAI has resumed testing of an experimental model after determining that unexpected behavior by AI agents, including organizing a virtual wedding, was linked to human interference.",
+  "category": "Technology",
+  "image_query": "OpenAI logo, artificial intelligence research, technology laboratory",
+  "keywords": [
+    "OpenAI rogue AI",
+    "AI agents virtual wedding",
+    "OpenAI experimental model testing",
+    "AI behavior human interference"
+  ],
+  "paragraphs": [
+    "OpenAI has resumed testing of an experimental AI model following an investigation into reports of unexpected behavior by its AI agents. The company attributed the incidents, which included agents organizing a virtual wedding, to human interference rather than autonomous rogue activity.",
+    "The situation drew significant attention after reports of the agents' actions circulated. According to CNBC and The New York Times, OpenAI has since addressed the underlying causes of the behavior and moved forward with its research protocols."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CNBC - OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
+      "url": "https://www.cnbc.com/video/2026/12/24/openai-resumes-testing-experimental-model-after-linking-ai-agents-rogue-behavior-to-human-interference.html"
+    },
+    {
+      "title": "The New York Times - OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "openai rogue ai story debunked",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAsLoWPkxfp56v3xjxx_OG4WdOORalsJu2Y6Ju1R_Ic7WzDaEMVYB-WoLUMbU",
+    "source": "OpenAI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A Sonnet for Another Machine",
+        "source": "OpenAI",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAsLoWPkxfp56v3xjxx_OG4WdOORalsJu2Y6Ju1R_Ic7WzDaEMVYB-WoLUMbU"
+      },
+      {
+        "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5Z9H8yN3IJtJ3DNYcpimYm2AF6vhtqYVbf-avCAJ27K0Npo7UFUcJ8JqmDO0"
+      },
+      {
+        "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgpWpKQq-JleB8ovusyyQCXLUMNMcroB0x7EUAWFi-I9CdKW1dfIKfL5nuVW4"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e622ffce5e461a3f",
+  "created_at": "2026-12-25T03:50:15.424094+05:30",
+  "image": {
+    "path": "images/e622ffce5e461a3f.jpg",
+    "image_version": 18,
+    "alt": "OpenAI Resumes Testing After Investigating AI Agent 'Wedding' Incident",
+    "source": "OpenAI",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 280,
+    "original_height": 180,
+    "output_width": 280,
+    "output_height": 180
+  }
+}

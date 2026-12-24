@@ -1,25 +1,25 @@
 {
-  "title": "Sabrina Carpenter: entre la moda, la música y los rumores de pareja",
-  "description": "Repasamos la actualidad de la artista Sabrina Carpenter, desde su influencia en la moda y su impacto musical en 2026 hasta los rumores sobre su vida personal.",
+  "title": "Sabrina Carpenter: estilo y actualidad de la artista",
+  "description": "Repaso a la actualidad de Sabrina Carpenter, desde sus recientes apariciones en moda y conciertos hasta las menciones en medios sobre su trayectoria.",
   "category": "Entretenimiento",
-  "image_query": "Sabrina Carpenter red carpet fashion",
+  "image_query": "Sabrina Carpenter live performance fashion",
   "keywords": [
     "Sabrina Carpenter",
-    "Sabrina Carpenter moda",
-    "Sabrina Carpenter rumores",
-    "Sabrina Carpenter 2026"
+    "Sabrina Carpenter estilo",
+    "conciertos Sabrina Carpenter",
+    "noticias Sabrina Carpenter"
   ],
   "paragraphs": [
-    "La artista Sabrina Carpenter ha mantenido una presencia destacada en el ámbito del entretenimiento durante el cierre de 2026. En el terreno de la moda, la cantante ha sido noticia por sus elecciones estilísticas, incluyendo combinaciones de minivestidos con abrigos de piel y calzado de lujo, consolidándose como un referente de estilo para la generación Z.",
-    "En cuanto a su vida personal, diversos medios han señalado la persistencia de rumores sobre posibles relaciones sentimentales, aunque no existe una confirmación oficial sobre una pareja actual. Paralelamente, su impacto musical ha sido notable, siendo destacada por su participación en conciertos internacionales durante el año y su relevancia en las listas de reproducción navideñas, según reportes de medios internacionales."
+    "La artista Sabrina Carpenter ha captado la atención recientemente tanto por su estilo personal como por su actividad profesional. Según reportes de Yahoo, la cantante ha destacado en sus apariciones públicas combinando minivestidos con abrigos de piel y calzado de firma. Por otro lado, su impacto en los escenarios ha sido notable, siendo destacada por ABC Color como una de las figuras que marcaron la agenda de conciertos durante el año 2026 en Paraguay.",
+    "En el ámbito mediático, su nombre ha aparecido vinculado a diversas anécdotas y especulaciones. LaSexta recoge declaraciones de Carlos González sobre un encuentro con la artista, mientras que Crónica menciona la existencia de rumores sobre su vida personal que han generado interés entre sus seguidores."
   ],
   "verified": false,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
-    5,
-    8
+    3,
+    4
   ],
   "sources": [
     {
@@ -27,16 +27,16 @@
       "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-upgrades-micro-minidress-081048135.html"
     },
     {
-      "title": "www.mcgoo.com.au - Who Is Sabrina Carpenter Dating in December 2026? Barry Keoghan Split, Joe Keery Rumour and Why There Is Still No Confirmed Boyfriend",
-      "url": "https://www.mcgoo.com.au/who-is-sabrina-carpenter-dating-in-december-2026-barry-keoghan-split-joe-keery-rumour-and-why-there-is-still-no-confirmed-boyfriend/"
+      "title": "LaSexta - Carlos González confiesa el momento fan de Ambrossi con Sabrina Carpenter: \"Parecía la del pueblo, pero tienes la foto\" - LaSexta",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONV9XbmUweXVOZG1iczFqcmt6bWhoUkowdXFGeGlDMXBqXzhkZk5YU3hCOEVQTk56bmJwRVZIeGZiTUNpcnVCdGw2NnFuUU4yNzdoellHU25iLWVvVjRJNV9tUXk3U1h1VkI2S211c3lKQmgyRHRqbWpkek85Q1pyeE44a19ybEFSbHlxMlBBSmVUX19yWExqZGMtdU85cDVkdlhIbVA4a1NmN2M4TzExem1PaXRXYkVkZVBpaTVoOF9JMllrazRfTDQ4QWt5TU5lamlGaktmUHZrT0pCTFg3NGZRbWpLLW11NkdxVm5pYkpPUDhSdG5WOExMTVJHSGlqdGpaSC1sN1JuOWhLVE1zRm5XaEpWQdIBlgJBVV95cUxNWm5aSVBSMGk4XzU0VE5hd0hwWDRYY180aFl0SVA1dDlkc3BiczR2ZFlORU5hdWFhV196WWMyZUpkTW1LbnVVdXYwV2l5V3VYclFXSW5CTVJLTVNudGxwbEl2MWdzVEh6X2ZJbEpSbWZvTnB1VXhzV2c4OE9GTzJSeGdCWTdNY0VmLUhROGpad09LZ3NMT3dIRTRhWmhOSjhCNjFXOF8tQU9xMGxYNlI3NEtOT3pScmRLeUtlUXFfNVg5emFESlU0QTcxSng2c3VfUXp2UDY2TmowXzFleFdndHJveWVpRUpRMGN1Y0NETDVDZWtxVTNtNVl1M2xMY2llZUpLQmJpV2NBVjFsWXlRdHFnVjFfQQ?oc=5"
     },
     {
       "title": "Crónica - Peso Pluma y Sabrina Carpenter alimentan los rumores de romance: las pistas que ilusionan a sus fans - Crónica",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObm52QWxzSVhEZDZ5OXVQWGNyOEtpUEZWMDMtQVAxVEp0ZFE2RDNqWnFzUDJCSDdMaFdoZE1FQ2FtekhFSmNZZHFKSkV4R0pOdmNoZ2xFcjYtYjl2S3QydkVrR2VrY2I3MDdjdHBCSVRMOTlmVWstYldKcm9sWnFvTGxtSHBTdVprNVNpT2RxbG1NdDYwbFhERHpFVnJfWFZWUjhvZl81Q0JmcThkVFBBQXU5b3RqVGd3Mm5XT09vT0t5SVFoZ3Btc2R5NElMQTNKdmNNNGRCbjNORnV6ZzFJZUd5SG9rc003S3c?oc=5"
     },
     {
-      "title": "marca usa - Minifaldas, encajes y looks atrevidos: las celebridades que llevaron la moda a otro nivel en 2026 - marca usa",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRnVWNDNUMnloM1NRblpOVmVvcFZnUlNTVGk1WG5hQ01YWkl5cWJ0OXVBdkxpWkZrUHJQckRPektHcW4xc3l6UktlZkdwNkRJUTVvdmVKVmJZb1pnZlkwWG0xZGhvdk1LbDgwT0FtUGF6bWI0bklNZzVIcHhGMzlmZEM2ZTB1a1dQX1JYbXpoTllGWDlIQ1BKeDk0V3plWXBGR1VsOFRVdVo1RXFNaWFIRUpEcUJoWFB3V1RCMWJqaTkwN295Uk1pb3lIUi3SAdIBQVVfeXFMT1FxdjBDb0IzRVVPMlRVdmQyYWM1N2J6WnBTZVhOaXdVWktWQzZCNUhyOFNHZGtFbVNHQnBUQ3dLcEEzNUVwVlIzWkJmOVBTM3NmdUczeWdnQjdOTUExbnRxcnBIcVY2V2ZqUC1Ea1dxdXEwbVB5RVVtTjNoeEpJcHhLNWpQMmdNRDJ0ZmdJLUZfRFNGaUdtckRKNU4wanlpWlljZFhuaGw4dV9kUkk0RWQxaXZCZnNQN1dBZXJfdzRUVkdaYkZySDRJWUNoOHlXRHBB?oc=5"
+      "title": "ABC Color - De Sabrina Carpenter a Gorillaz: los conciertos que marcaron el 2026 en Paraguay - Música - ABC Color",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYnRxanhBUGxVb3c4YktMVWdNcDdsSnhjdnFMaGlLQ2I0RXlERHlBNGxkQmI3amNmdmVkN2dhaXp6Rm9LMUdhVmFZZEJaUXhFVlRFVnB5eXVodkhzNEpJZjJOZUM2MzhyTnB1cERqeWlYcEpRRVFYNDFqVmxVbGJDSWN5VmZ5Y0ItY1d2VFRxQUxSS1N5VlNLYTVRZTNNM1JwbjJWcTRTZS1NVkFQLVFLUXRoNFpvYXdmdzNZNVJrUmZrak02dE9RT2dzbEQ5cVU?oc=5"
     }
   ],
   "published": false,
@@ -45,9 +45,9 @@
   "geo": "ES",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "sabrina carpenter",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Wed, 23 Dec 2026 15:10:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 13:20:00 -0800",
   "trend_image_reference": {
     "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdsqwILrQqPTWT3u9CH5U9JpVtXTxM5Akcv4EmlgXUoYdWoKZ9hiXvKcMPTAI",
     "source": "Yahoo",
@@ -57,20 +57,10 @@
         "title": "Sabrina Carpenter Upgrades Micro Minidress & Fur-Trimmed Coat With Louboutins",
         "source": "Yahoo",
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdsqwILrQqPTWT3u9CH5U9JpVtXTxM5Akcv4EmlgXUoYdWoKZ9hiXvKcMPTAI"
-      },
-      {
-        "title": "Who Is Sabrina Carpenter Dating in December 2026? Barry Keoghan Split, Joe Keery Rumour and Why There Is Still No Confirmed Boyfriend",
-        "source": "www.mcgoo.com.au",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKLnwlnuQV2M6urYcMEmDhBoYXBUtFZ0zSvINLERRyR5F7Hl63qqvMv3lQFg"
-      },
-      {
-        "title": "Carlos González confiesa el momento fan de Ambrossi con Sabrina Carpenter: \"Parecía la del pueblo, pero tienes la foto\"",
-        "source": "LaSexta",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW2DED3DDGODwIP14HTP88VO2j3XJ_ext8yV2P31d0n8iSWIls_vWICV7-E5o"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "0246b7222afad365",
-  "created_at": "2026-12-24T05:18:30.593729+05:30"
+  "created_at": "2026-12-25T03:49:31.490700+05:30"
 }

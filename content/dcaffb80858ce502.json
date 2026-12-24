@@ -1,0 +1,85 @@
+{
+  "title": "Dua Lipa sorprende en un pub de Dublín junto a Callum Turner",
+  "description": "La cantante Dua Lipa y su esposo, el actor Callum Turner, fueron vistos participando en una sesión musical tradicional en un pub de Dublín.",
+  "category": "Entretenimiento",
+  "image_query": "Dua Lipa Callum Turner Dublin pub",
+  "keywords": [
+    "Dua Lipa",
+    "Callum Turner",
+    "Dua Lipa Dublín",
+    "Dua Lipa pub",
+    "noticias Dua Lipa"
+  ],
+  "paragraphs": [
+    "La estrella del pop Dua Lipa y su esposo, el actor Callum Turner, sorprendieron a los clientes de un pub en Dublín al unirse a una sesión de música tradicional irlandesa. Según reportes de The Irish Times y The Irish Sun, la pareja participó en un animado canto colectivo, interpretando temas como 'The Wild Rover'.",
+    "El suceso, que tuvo lugar en un establecimiento local, ha generado atención mediática tras la difusión de la participación espontánea de la pareja en la vida social de la capital irlandesa."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Irish Times - ‘Wild Rover’ Dua Lipa joins singalong at Dublin pub with husband Callum Turner",
+      "url": "https://www.irishtimes.com/culture/music/2026/12/23/wild-rover-dua-lipa-joins-singalong-at-dublin-pub-with-husband/"
+    },
+    {
+      "title": "The Irish Sun - Pop megastar & actor hubby shock punters as they join trad session in Dublin pub",
+      "url": "https://www.thesun.ie/tvandshowbiz/18099210/dua-lipa-dublin-pub-cobblestone-callum-turner/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dua lipa",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfMSoQfeWilFe_KLQZ7jpk27-mq8WW1jwIXc8chjL5bF613el7RG7XOibzbl4",
+    "source": "The Irish Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "‘Wild Rover’ Dua Lipa joins singalong at Dublin pub with husband Callum Turner",
+        "source": "The Irish Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfMSoQfeWilFe_KLQZ7jpk27-mq8WW1jwIXc8chjL5bF613el7RG7XOibzbl4"
+      },
+      {
+        "title": "Pop megastar & actor hubby shock punters as they join trad session in Dublin pub",
+        "source": "The Irish Sun",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJNuXSD_tPTvqSkiBaXWR9m19z1i55Hcic_kXodwgj8tpfcan_YZGrx4yzyU"
+      },
+      {
+        "title": "Dua Lipa And Callum Turner Join Singsong In Dublin Pub",
+        "source": "Ireland's Classic Hits Radio",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWHKh96tkeQEYwqHx6-JeKyTw8ZTUrNQ9U1rREBMyhdFY-tdqFVaNi3Sz4pYo"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "dcaffb80858ce502",
+  "created_at": "2026-12-25T03:59:45.675441+05:30",
+  "image": {
+    "path": "images/dcaffb80858ce502.jpg",
+    "image_version": 18,
+    "alt": "Dua Lipa sorprende en un pub de Dublín junto a Callum Turner",
+    "source": "The Irish Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

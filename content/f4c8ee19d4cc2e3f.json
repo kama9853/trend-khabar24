@@ -1,0 +1,82 @@
+{
+  "title": "Explosion in Jülich an Heiligabend: Großeinsatz und Vermisstensuche",
+  "description": "Nach einer schweren Explosion in einem Einfamilienhaus in Jülich an Heiligabend läuft ein Großeinsatz. Mindestens eine Person wurde verletzt, weitere werden vermisst.",
+  "category": "Nachrichten",
+  "image_query": "emergency services rubble house explosion Jülich",
+  "keywords": [
+    "Explosion Jülich",
+    "Haus-Explosion Jülich",
+    "Großeinsatz Jülich",
+    "Vermisste Jülich",
+    "Heiligabend Jülich"
+  ],
+  "paragraphs": [
+    "An Heiligabend kam es in Jülich zu einer schweren Explosion in einem Einfamilienhaus, die einen Großeinsatz von Feuerwehr, Polizei und THW auslöste. Wie unter anderem der WDR und T-Online berichten, liegt das Gebäude in Trümmern.",
+    "Nach Angaben von Medienberichten, darunter BILD und RTL, wurde mindestens eine Person verletzt. Über die genaue Anzahl der vermissten Personen gibt es unterschiedliche Angaben; während einige Quellen von einer vermissten Person sprechen, berichtete der Tagesspiegel von zwei Vermissten. Die Rettungs- und Sucharbeiten dauern an."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "sources": [
+    {
+      "title": "BILD - Haus-Explosion in Jülich an Heiligabend: Ein Mensch vermisst",
+      "url": "https://www.bild.de/news/haus-explosion-in-juelich-an-heiligabend-ein-mensch-vermisst-6b2d85dea11b8fcd318483d8"
+    },
+    {
+      "title": "RTL.de - Jülich/Düren: Explosion in Einfamilienhaus – ein Mensch noch vermisst",
+      "url": "https://www.rtl.de/news/juelich-dueren-explosion-in-einfamilienhaus-ein-mensch-noch-vermisst-id31678083.html"
+    },
+    {
+      "title": "WDR - Feuerwehr, THW, Polizei: Explosion in Einfamilienhaus in Jülich - eine Person vermisst",
+      "url": "https://www1.wdr.de/nrw/aachen-eifel/kreis-dueren/explosion-wohnhaus-juelich-100.html"
+    },
+    {
+      "title": "Tagesspiegel - Zwei Menschen werden noch vermisst Explosion in Haus in Jülich – mindestens ein Verletzter - Tagesspiegel",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMThwdVZYb3RzNDhQeWl4Q21mV1ZWenN0NHVQVmI1MmwzdGFrSzZ2ZHJEZ0RVNi1UVDV2emVxRUNOVzZWbnp5T2V1aGJ2VW5IWllHejNtLXBWMHprWkZLSy1xaDQ4Y2xEbjZ3WXQtWmJ3Uk5pSjBXWmhSSUdsSHBveTdJWXpRX2VnWF95VjVtRnlEVDRqSlh6VGVPdHRLWXFVTkl5d1dseXlMd2JIbDFkeXhlVDdIUm1EX0JUb284akdTQWFhalNITzFXRnJGYW5rWjdiR2hRd2hEb3dEZWpBTEkwUk9fYmx2Tl96elJn?oc=5"
+    },
+    {
+      "title": "T-Online - Plötzlich knallt es an Heiligabend: Ganzes Haus fliegt in die Luft - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcFZoOWh1QkI4TzMwSWhBOHVmOU9ybkJoVGxDNXltWFRUbGdWalBibUtXNDdjSXdGdlp0cFdPeUIzVG9Pa0VKQ3RSMm5FLVM3Qkt2RmdJLVB3TU4wNmM5d01RRDV6U2twQk9GRG9IR0tqVE5iNjVILVFuUE5IeTJOekVVaDVsTm83SVV4d2RzaWJtVWo4dXlZNThmUEVUdUZoQURTSzhXYkNablJvV1QtbmhYcVFybHlJN2FfeFZrSTZaajljNDVGelVpbjlNTlZJcG5jeDBn?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jülich",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXk29sA310mam2-ZHr53aJj5TqBbdK2qlD2aC605YvlUUAH9tPQqVlzCrINM",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Haus-Explosion in Jülich an Heiligabend: Ein Mensch vermisst",
+        "source": "BILD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXk29sA310mam2-ZHr53aJj5TqBbdK2qlD2aC605YvlUUAH9tPQqVlzCrINM"
+      },
+      {
+        "title": "Jülich/Düren: Explosion in Einfamilienhaus – ein Mensch noch vermisst",
+        "source": "RTL.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRJP_icBkQKDdjTCO7ewshxanZRuS0YOWV-4rE3_sZS2yw9_p6wpZU3exQKAo"
+      },
+      {
+        "title": "Feuerwehr, THW, Polizei: Explosion in Einfamilienhaus in Jülich - eine Person vermisst",
+        "source": "WDR",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTOkf7cXdC2VXI70hraVqbFY-CAREFK-1SoqP8rFrSvNOUqepPnA0afvQlR78"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "f4c8ee19d4cc2e3f",
+  "created_at": "2026-12-25T03:55:33.656448+05:30"
+}

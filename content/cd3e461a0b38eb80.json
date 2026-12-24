@@ -1,0 +1,89 @@
+{
+  "title": "Bank of Canada Interest Rate Hike Consensus Grows for December",
+  "description": "Financial analysts and reports indicate a growing consensus regarding the Bank of Canada's decision to increase the key interest rate this December.",
+  "category": "Finance",
+  "image_query": "Bank of Canada building Ottawa, Canadian currency, interest rate graph",
+  "keywords": [
+    "Bank of Canada interest rate",
+    "Banque du Canada taux directeur",
+    "December interest rate hike",
+    "Canadian monetary policy"
+  ],
+  "paragraphs": [
+    "There is a reported consensus among financial observers regarding the Bank of Canada's upcoming decision to raise the key interest rate in December. According to reports from Les Affaires and Acadie Nouvelle, market expectations align on the necessity of this adjustment.",
+    "Radio-Canada reports that the Bank of Canada has provided justifications for its recent stance on increasing the key interest rate, as the institution navigates current economic conditions."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Radio-Canada - La Banque du Canada justifie sa décision d’augmenter le taux directeur",
+      "url": "https://ici.radio-canada.ca/article/info/2309324/banuqe-canada-taux-directeur-justification"
+    },
+    {
+      "title": "Les Affaires - Banque du Canada: un consensus pour la hausse du taux de décembre",
+      "url": "https://www.lesaffaires.com/bourse/actualites-boursieres/banque-du-canada-un-consensus-pour-la-hausse-du-taux-de-decembre/"
+    },
+    {
+      "title": "Acadie Nouvelle - Banque du Canada: un consensus pour la hausse du taux de décembre",
+      "url": "https://www.acadienouvelle.com/etc/finance/2026/12/23/banque-du-canada-un-consensus-pour-la-hausse-du-taux-de-decembre/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "banque",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl8RcctQZrcSSV-V7vBdPQaEesZIOth5x5LrkNnbxPjAUjYvQrKmvU0O-1e00",
+    "source": "Radio-Canada",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Banque du Canada justifie sa décision d’augmenter le taux directeur",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl8RcctQZrcSSV-V7vBdPQaEesZIOth5x5LrkNnbxPjAUjYvQrKmvU0O-1e00"
+      },
+      {
+        "title": "Banque du Canada: un consensus pour la hausse du taux de décembre",
+        "source": "Les Affaires",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiqiR6oimQbDdOnLB4Y6Ab6N8h7pp0AYcSSUotmK0_APVPqHZGIgzvX9OVdC4"
+      },
+      {
+        "title": "Banque du Canada: un consensus pour la hausse du taux de décembre",
+        "source": "Acadie Nouvelle",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5-mhq3Q0G4giTk_egnPbyHhPPZ2SZFdYiOstg8GJMJHasyg4HCNFckDjynwk"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "cd3e461a0b38eb80",
+  "created_at": "2026-12-25T03:53:39.552285+05:30",
+  "image": {
+    "path": "images/cd3e461a0b38eb80.jpg",
+    "image_version": 18,
+    "alt": "Bank of Canada Interest Rate Hike Consensus Grows for December",
+    "source": "Radio-Canada",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

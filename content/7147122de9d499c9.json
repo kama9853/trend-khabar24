@@ -1,0 +1,76 @@
+{
+  "title": "NYC Subway Death Ruled Homicide Following Platform Attack",
+  "description": "Authorities have officially ruled the death of a man following a physical altercation on a New York City subway platform as a homicide.",
+  "category": "News",
+  "image_query": "New York City subway station platform",
+  "keywords": [
+    "NYC subway homicide",
+    "New York City subway attack",
+    "subway safety",
+    "NYPD subway investigation"
+  ],
+  "paragraphs": [
+    "Law enforcement officials have confirmed that the death of a man following a physical assault on a New York City subway platform has been ruled a homicide. According to reports from ABC7 New York and PIX11, the victim succumbed to injuries sustained during the incident.",
+    "The case is part of a series of recent violent incidents reported within the transit system, which have drawn significant public and media attention. While investigations into various subway-related crimes continue, authorities have officially classified this specific death as a homicide, as noted by the Wall Street Journal and the New York Post."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "sources": [
+    {
+      "title": "ABC7 New York - Brooklyn subway punch victim's death ruled homicide",
+      "url": "https://abc7ny.com/post/brooklyn-subway-punch-victims-death-ruled-homicide/20192938/"
+    },
+    {
+      "title": "PIX11 - Man dies after NYC subway station attack: NYPD",
+      "url": "https://pix11.com/news/local-news/man-dies-after-nyc-subway-station-attack-nypd/"
+    },
+    {
+      "title": "WSJ - Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzY3RDl5WkcwTUVZTmd5a2N5TlpEZGwtdE1IQXgyLURtS2p0UXlIeFFtUWxJUzlub05BR29WUU92cXBVaWZaVzNUUkVaa2NZUTY5UVhQTDJUcUZiQ1dsd0dtRFhvbGlEbk52M2RUTVA4alEwS2N2MUF0Y2RfanJtZ2pBazJRZmlJUXNYT05ScGtyZ1VmQjl4MFVRWXN4U3VFZnY3MFVJbG4?oc=5"
+    },
+    {
+      "title": "New York Post - Man dies after being punched on NYC subway platform — marking 11th underground homicide of 2026 - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVmlSVWNVdHZrTURfY0lSZUxZYWM3VExYblNySk9SdjA3a2d1RzVyX3owWFFHZGNWd0RkWF95RmVUZ3RVSEYzTEktbGNKYTF2SzdLeFZhZUQyRWMwcGIwSWRlbzc2RDE5NTU2RC16cjVVVEdTN1VCM3htRzBZUjkyQ29hXzVUenRXY0p2YXRUbHNCODZKeXVsclVEel9wNUIxZ082YkpFa1dMak5oRWxCREpGMENtaTgwaDBzR01MRTZtR1RtT3Y0dFg2MS0?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "subway",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 24 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_MMelsMIHhKUo9YuKbodydYp-puFRFONK9NufL4HtL_CHd2-ekURxZ4ZK3s",
+    "source": "ABC7 New York",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Brooklyn subway punch victim's death ruled homicide",
+        "source": "ABC7 New York",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_MMelsMIHhKUo9YuKbodydYp-puFRFONK9NufL4HtL_CHd2-ekURxZ4ZK3s"
+      },
+      {
+        "title": "Man dies after NYC subway station attack: NYPD",
+        "source": "PIX11",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv78iNl9BevrBNv5zlgakUoRGww4tW1-TLqAjJGtx7Y3NMrVYoCG6PugZyJ8I"
+      },
+      {
+        "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTStNcVJdvwQ2sjFauNVzMyQjumALPimwMg0RyT9yr7EYRUhXPeAEV6iuw_Cd8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "7147122de9d499c9",
+  "created_at": "2026-12-25T03:46:21.869499+05:30"
+}
