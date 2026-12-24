@@ -1,0 +1,72 @@
+{
+  "title": "Winter Storm Causes Hazardous Road Conditions Across Minnesota",
+  "description": "A major winter storm is impacting Minnesota, leading to difficult travel conditions, interstate closures, and numerous traffic accidents ahead of the holiday.",
+  "category": "Weather",
+  "image_query": "Minnesota winter storm snow covered road, winter driving conditions, snow plow on highway",
+  "keywords": [
+    "road conditions mn",
+    "Minnesota winter storm",
+    "Minnesota travel impacts",
+    "winter driving Minnesota",
+    "I-35 closure Minnesota"
+  ],
+  "paragraphs": [
+    "A significant winter storm has created hazardous travel conditions throughout Minnesota, prompting warnings for motorists as holiday travel intensifies. Reports indicate that snow and windy conditions have led to difficult driving environments across the state, with snow removal crews working continuously to clear roadways.",
+    "The storm has resulted in significant traffic disruptions, including a closure on a stretch of I-35 from Albert Lea to the Iowa border, as reported by MPR News and KTTC. Additionally, KARE 11 noted that traffic was impacted by a multi-vehicle crash on I-94 near Monticello. Authorities continue to urge caution for those traveling during the storm."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    7,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "MPR News - Snow causing difficult travel across parts of Minnesota; stretch of I-35 closed - MPR News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWItU2YwN29fSl9objZlTFVHWTllY1dCd2FXY0NIZHVnczNXUS1lRDk0TTkyMzktclRrM1FGZ1dKUWFaWnBHRmduLXlma3NfMEo0RktpdkZ1NEhvYUdKOWtsZG1BYTBEYUZ2YWIyY2ZyRHdULUowRUFwaW5DdF9MMHVxMnVsclU?oc=5"
+    },
+    {
+      "title": "KTTC | Rochester, MN - I-35 south to be closed from Albert Lea to Iowa border - KTTC | Rochester, MN",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUVUyR3dXODNzLU83S3FfbnlLUnBYaUZPMjhxYWs0RmNmVU5wVWRuMk1sLVJoTFVOQUVpSkxocnFYS21FOXNpUTlORm4tTHMzVzV3dHU1UEtuVUFQcUNXWDhUMTF1VTItZ3lqX1VjZ2tCZzRKeU1WTU5XbFc3UTR4XzN30gGWAUFVX3lxTE9zMGdNM2dtQ2NPUHFHOG9mVDkxV0F3YTR6aV9rTXAzUTNUWEtwWkNwVGNhSUtQZUNSNWlJLUxmdHY5NW1tTHhxSzVDQlNwTEpFTWh5UmxMWFh5ZXc2b1k3QXo2bTZqYnhleGJxX0J2dXBYQVFyVjdWMlBiR1VXNE9tOGdKZmlDelo0RjVhNWRzeVQ0eC1SZw?oc=5"
+    },
+    {
+      "title": "kare11.com - Traffic resumes on I-94 following multi-vehicle crash near Monticello - kare11.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVTlKSnRadkY1akYta1J2ZG52dmp0TU9MQ2c2U2J3SklEd0dnUDBYR3F1aWZLTTNXeUFjakp2VnlaNkpYd3lHTk9vc1RROS1Db2RUVHVlSEtUODVIOXlHVUZuRzBsRktCMGxHUUZ6N0RGVHd3SGhYUGdvalNPbVpoZ2RETElqSUNoOGpPb2dCUzdFNTZaYmJlMXVLN3NEWVBucUxHT2R5ZVNnWDdmckY0aGtsWUpZRkt3NUtMeUVIem5xaklPMzg5UFgtZlpTNk1WbktPQkd2Q29iLWR1YjVJVjJNVQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "road conditions mn",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzoizFU4a_M0wa588Zw4yXG4hfp_mE-SKvcZ1AvQ1Z6XMn16viYgO-REE-gv4",
+    "source": "FOX 9 Minneapolis-St. Paul",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Live updates on Minnesota weather: Snow emergencies, road conditions, blizzard warning",
+        "source": "FOX 9 Minneapolis-St. Paul",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzoizFU4a_M0wa588Zw4yXG4hfp_mE-SKvcZ1AvQ1Z6XMn16viYgO-REE-gv4"
+      },
+      {
+        "title": "Minnesota's 1st major winter storm underway: Latest forecast, travel impacts and more",
+        "source": "CBS News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQULcCbnmMFDPtR1CjNu-w-IgaYjIx2Debhq31zpAwmkyMOypFYMYFovs09Srk"
+      },
+      {
+        "title": "The latest: Minnesota is ‘white and windy’ as snowstorm continues",
+        "source": "Star Tribune",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO2GtWgwi77W05CT5hWII-IOpNQ0_e6PNHCzz8L4xjRZAounoaaq_Ze0QOnPE"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "f7f2969796c4d9f2",
+  "created_at": "2026-12-24T16:28:45.016408+05:30"
+}

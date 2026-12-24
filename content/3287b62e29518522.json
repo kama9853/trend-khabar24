@@ -1,0 +1,89 @@
+{
+  "title": "Navy CIS kehrt mit neuen Folgen ins Programm von Sat.1 zurück",
+  "description": "Der Sender Sat.1 nimmt die Krimiserie Navy CIS wieder in sein Programm auf und kombiniert dabei neue Episoden mit Wiederholungen.",
+  "category": "Unterhaltung",
+  "image_query": "Navy CIS television series cast, Sat.1 logo, crime drama TV show",
+  "keywords": [
+    "Navy CIS Sat.1",
+    "Navy CIS neue Folgen",
+    "Krimiserien im deutschen Fernsehen",
+    "Navy CIS TV-Programm"
+  ],
+  "paragraphs": [
+    "Die beliebte Krimiserie „Navy CIS“ kehrt in das Programm von Sat.1 zurück. Wie verschiedene Medien berichten, hat sich der Sender dazu entschieden, die Serie vorerst wieder in sein Angebot aufzunehmen.",
+    "Dabei setzt der Sender auf eine Mischung aus neuen Episoden und Wiederholungen, um das Programm zu gestalten. Auch andere Krimiformate wie „FBI“ werden im deutschen Free-TV mit frischen Folgen fortgesetzt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "DWDL - \"Navy CIS\" meldet sich vorerst doch wieder in Sat.1 zurück",
+      "url": "https://www.dwdl.de/nachrichten/109076/navy_cis_meldet_sich_vorerst_doch_wieder_in_sat1_zurueck/"
+    },
+    {
+      "title": "TV Wunschliste - \"Navy CIS\" und \"FBI\": Frische Krimi-Folgen im deutschen Free-TV",
+      "url": "https://www.wunschliste.de/tvnews/m/navy-cis-und-fbi-frische-krimi-folgen-im-deutschen-free-tv"
+    },
+    {
+      "title": "Quotenmeter - Sat.1 mischt neue «Navy CIS»-Folgen mit Wiederholungen",
+      "url": "https://www.quotenmeter.de/n/178913/sat-1-mischt-neue-navy-cis-folgen-mit-wiederholungen"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "navy cis",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3cSvxKI1boQDX9sFVc9RGxZo-PlY_LgZh8o753gSHgczV6QnxQ-u2VVoQd4E",
+    "source": "DWDL",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "\"Navy CIS\" meldet sich vorerst doch wieder in Sat.1 zurück",
+        "source": "DWDL",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3cSvxKI1boQDX9sFVc9RGxZo-PlY_LgZh8o753gSHgczV6QnxQ-u2VVoQd4E"
+      },
+      {
+        "title": "\"Navy CIS\" und \"FBI\": Frische Krimi-Folgen im deutschen Free-TV",
+        "source": "TV Wunschliste",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXVJ1X_bGZGyEvX2VEODC4l54pZ2Py0VmHkCwpqRKqC18DC5uxwjgrDo806bM"
+      },
+      {
+        "title": "Sat.1 mischt neue «Navy CIS»-Folgen mit Wiederholungen",
+        "source": "Quotenmeter",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqqtVl_weMnYbKk7qkXMvozfXsW3ofvfqt8ZGrqj-4S4RTol1IH5nDs7B3YN8"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "3287b62e29518522",
+  "created_at": "2026-12-24T16:42:43.085285+05:30",
+  "image": {
+    "path": "images/3287b62e29518522.jpg",
+    "image_version": 18,
+    "alt": "Navy CIS kehrt mit neuen Folgen ins Programm von Sat.1 zurück",
+    "source": "DWDL",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 345,
+    "original_height": 146,
+    "output_width": 345,
+    "output_height": 146
+  }
+}

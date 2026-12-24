@@ -1,0 +1,109 @@
+{
+  "title": "Recent earthquake activity reported in Spain and the UAE",
+  "description": "Reports of recent seismic activity in Spain and the United Arab Emirates as local authorities monitor minor tremors.",
+  "category": "World News",
+  "image_query": "seismograph, earthquake damage, geological survey",
+  "keywords": [
+    "earthquake Spain",
+    "earthquake Abu Dhabi",
+    "seismic activity Malaga",
+    "earthquake Al Sila"
+  ],
+  "paragraphs": [
+    "A series of tremors have been reported in Spain, with holiday hotspots in Malaga experiencing seismic activity. According to The Independent and the Daily Express, residents and tourists reported shaking, while Sur in English noted that over 20 earthquakes have occurred in the Malaga region within a week, though many were not felt. Additionally, a 4.8-magnitude earthquake was recorded near Granada on December 22, 2026, as reported by Volcano Discovery.",
+    "In the United Arab Emirates, a 3.2-magnitude earthquake was recorded in the Al Sila area of Abu Dhabi. The event was confirmed by multiple sources, including The National, Gulf News, and Dubai Eye 103.8, which described the incident as a minor tremor."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Independent - Buildings shake as Spanish holiday hotspots hit by ‘worst tremor in years’",
+      "url": "https://www.independent.co.uk/bulletin/news/earthquake-today-in-spain-malaga-b3107502.html"
+    },
+    {
+      "title": "Sur in English - More than 20 earthquakes struck Malaga in a week, but most went unnoticed",
+      "url": "https://www.surinenglish.com/malaga/more-than-earthquakes-20261223000500-nt.html"
+    },
+    {
+      "title": "Volcano Discovery - Moderate mag. 4.8 earthquake - 27 km southwest of Granada, Granada, Andalusia, Spain, on Tuesday, Dec 22, 2026, at 05:32 pm (Madrid time)",
+      "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23876248/quake-felt-Dec-22-2026-Near-Granada-Andalusia-Spain.html"
+    },
+    {
+      "title": "The National - Earthquake of 3.2-magnitude recorded in Abu Dhabi's Al Sila - The National",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmZVUlpib1R1Y0ZHWjFKNlFZa3pOOHZNbm5xTlg5bmhIUkJTWmJwa2tqYlphb1JhR251c1N2RE9KZmFKSllHaEw4d3BZSlBQalBRcnRQVllsY19vbzlNLW05azRpWTIzUVdfMUVlTHQ3eGEwU3hDMkVEYTU3UktIbWV0eU44TTBaR0M5ajZ3ZHA2eHI1dGtiLVNDcVhIdGd0YUVLSHluX2k5ZW8?oc=5"
+    },
+    {
+      "title": "Gulf News - UAE records 3.2-magnitude earthquake in Abu Dhabi's Al Sila - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNTBfcHZvVHJ6TjNfQm5VWnRjYXpwdi1JdjRvWnExTE9HWjJRYnpydFdUVUZXQU1UZmllSlVtSDR1aGh6a0hZX19vb3VpQzZYV2VObGk1bHJHQTJkSkRyNGdGaTNZWXl3cG5LRjhTOTRYajEyQU1HWklXSVQybVFXZDllbkNJV3RKNWNNMEg5TDlZTFBoV0hsaWlyUncyVGlOWVR6c01Kc9IBugFBVV95cUxNbUlEWDRQWDRyUnhWMVNpeGt1a1BJZG5idFdtU0pQNDhKWm5TaHNHRkQyZGctN3RUWkNnZ3VTdF9vckJZNGw5aXFEOC1sWHBuYXFhVHBTS1JHdHV2RElYV0IwbmtlaG1sS2lhVkJYQldkUlFzTmpTNzZLOVMxNFBMd2Z1a21lUXJTa3p3QzlnNFJHZ3ExTTBpb29vMF9KUzdGenYzaVJMVmxsT1VRcmE3LUtWRDJ3dWE4VVE?oc=5"
+    },
+    {
+      "title": "Dubai Eye 103.8 - Minor earthquake recorded in Abu Dhabi's Sila - Dubai Eye 103.8",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWljbGpWVm9SYVJjbU1SSllFRjd4a3VSdWU3YW5VcnFqZE9kakFfZTc5b210WV9MaTJvQS1HalhsUGVKeTBKdW5wNzdfSlQ0dnoxcDBNOVZOLUQyQ25CX0s1M19mNWZUTGJTTi1PVTBRQkVXd2ZscW1tcGk4elpuT2RMMy1URWlGSGZoWVZ3?oc=5"
+    },
+    {
+      "title": "Daily Express - Panic in Spain as earthquake strikes popular holiday resort - Brits ‘freaking out’ - Daily Express",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM1JPQmxUeUk4ZlFEaUpXTmZDVlhSZTFoY0NXbUpyY2pQMlk3RWF3eFkteEpSc3pUd0dqT1hEaFFpUkhsQmFwbGdYbVBWdlRkWEF0ZVdHZmE1Q0ZnX3A5ZXhWNUdiMUFpcFlDZW9pRDBic0ZZTjdnQ0RjdFZVVEh4NGpVWlVma2NjbDMw0gGQAUFVX3lxTE1UQVk2MUI4Rk9POVVKVEVBVUExZXJ2aVpRbGNqeGpobmIyMXBnbkE4YnBybHA4RGRGcTlYM1B5c0ViSE1wR1MxbGRFYzdXTWduYkhjZFJGal9jQm0zVGFfOTR6RzVXdmpNSjdWSE1jX0xFZ2M2OUN5LUhPSnRuaGpyYlBwNjNORHJESGtBZE85RQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "earthquake",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlh2sMGZWu8ccObDdOmQCCjMJPnOaxq0cbTqa12t6IhJLf98eNdi4oc9VAnuI",
+    "source": "The Independent",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Buildings shake as Spanish holiday hotspots hit by ‘worst tremor in years’",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlh2sMGZWu8ccObDdOmQCCjMJPnOaxq0cbTqa12t6IhJLf98eNdi4oc9VAnuI"
+      },
+      {
+        "title": "More than 20 earthquakes struck Malaga in a week, but most went unnoticed",
+        "source": "Sur in English",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgslbXgpd4icRbHuwanBKDme64DP-S-NshxG7FhyHy8Bm9jI7CxzxySgXdzvo"
+      },
+      {
+        "title": "Moderate mag. 4.8 earthquake - 27 km southwest of Granada, Granada, Andalusia, Spain, on Tuesday, Dec 22, 2026, at 05:32 pm (Madrid time)",
+        "source": "Volcano Discovery",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB2OT0mo7qnSRK2uF5RSDRZdFYPcYAYvdVhhdbBErn06fgSP_AkZkZiWJFCg4"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "fe07e5ac4ead80f6",
+  "created_at": "2026-12-24T16:46:57.639811+05:30",
+  "image": {
+    "path": "images/fe07e5ac4ead80f6.jpg",
+    "image_version": 18,
+    "alt": "Recent earthquake activity reported in Spain and the UAE",
+    "source": "The Independent",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

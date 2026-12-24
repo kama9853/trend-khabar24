@@ -1,0 +1,71 @@
+{
+  "title": "Tödlicher Unfall in Bocholt: Radfahrer stirbt am Theodor-Heuss-Ring",
+  "description": "Nach einem schweren Verkehrsunfall am Theodor-Heuss-Ring in Bocholt ist ein 59-jähriger Radfahrer verstorben. Die Polizei war vor Ort im Einsatz.",
+  "category": "Lokales",
+  "image_query": "police investigation road accident bicycle, Bocholt street scene",
+  "keywords": [
+    "Unfall Bocholt Radfahrer",
+    "Theodor-Heuss-Ring Bocholt Unfall",
+    "Tödlicher Unfall Radfahrer Bocholt",
+    "Polizei Bocholt Verkehrsunfall"
+  ],
+  "paragraphs": [
+    "Am Theodor-Heuss-Ring in Bocholt kam es zu einem schweren Verkehrsunfall, bei dem ein 59-jähriger Radfahrer ums Leben kam. Wie das Bocholter Borkener Volksblatt berichtet, stürzte der Mann und verstarb infolge des Unfalls.",
+    "Der Vorfall ereignete sich in Höhe der Industriestraße. Sowohl Made in Bocholt als auch News.de bestätigen den Polizeieinsatz an dieser Stelle, wobei die Ermittlungen zum genauen Hergang des Unfalls durch die Behörden aufgenommen wurden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Bocholter Borkener Volksblatt - Tödlicher Unfall am Theodor-Heuss-Ring in Bocholt: Radfahrer (59) stürzt und verstirbt",
+      "url": "https://www.bbv-net.de/bocholt/bocholt-schwerer-unfall-radfahrer-theodor-heuss-ring-industriestrasse-verletzungen-verkehr-w1291646-6000686446/"
+    },
+    {
+      "title": "Made in Bocholt - Verkehrsunfall am Theodor-Heuss-Ring: Einsatz in Höhe der Industriestraße",
+      "url": "https://madeinbocholt.de/verkehrsunfall-am-theodor-heuss-ring-einsatz-in-hoehe-der-industriestrasse/"
+    },
+    {
+      "title": "News.de - Polizei-News Bocholt, 22.12.26: Verkehrsunfall auf dem Theodor-Heuss-Ring",
+      "url": "https://www.news.de/lokales/860292952/blaulicht-news-polizei-einsatz-bocholt-22-12-26-verkehrsunfall-in-bocholt-heute/1/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "radfahrer",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 02:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkcIMY8EBR_kLuIbQnOEj3Cy4F2pGE_EAMnN8BLQzFqW_OxRRZYi2lbSfTfI0",
+    "source": "Bocholter Borkener Volksblatt",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tödlicher Unfall am Theodor-Heuss-Ring in Bocholt: Radfahrer (59) stürzt und verstirbt",
+        "source": "Bocholter Borkener Volksblatt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkcIMY8EBR_kLuIbQnOEj3Cy4F2pGE_EAMnN8BLQzFqW_OxRRZYi2lbSfTfI0"
+      },
+      {
+        "title": "Verkehrsunfall am Theodor-Heuss-Ring: Einsatz in Höhe der Industriestraße",
+        "source": "Made in Bocholt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpjnjcikDe4wYeGOMISAEUk_e9HbE93OFvd6yhtuIDDUIFN3tfFGLzrK9sEQ"
+      },
+      {
+        "title": "Polizei-News Bocholt, 22.12.26: Verkehrsunfall auf dem Theodor-Heuss-Ring",
+        "source": "News.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEr0O5uOL5QEOXiyhoy36GxcU7z52BazFZgxwjJtF0GgIGVn8Tf98H6BNjgLM"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "269a19a1b27d4457",
+  "created_at": "2026-12-24T16:34:23.415367+05:30"
+}

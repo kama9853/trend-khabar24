@@ -1,0 +1,84 @@
+{
+  "title": "Gasoline Prices in Quebec Drop Following Tax Reduction",
+  "description": "Gasoline prices in Quebec have reached their lowest levels in nearly six years, following the implementation of a 7-cent-per-litre tax reduction.",
+  "category": "Economy",
+  "image_query": "gas station price sign, Quebec fuel prices, Canadian economy",
+  "keywords": [
+    "gasoline prices Quebec",
+    "essence prix Québec",
+    "taxe sur l'essence",
+    "fuel tax reduction Canada"
+  ],
+  "paragraphs": [
+    "Gasoline prices in Quebec saw a significant decline early this week, reaching $1.22 per litre. According to reports, this price point marks the lowest level observed in nearly six years.",
+    "This decrease follows the official implementation of a 7-cent-per-litre reduction in the gasoline tax, as reported by La Presse. While the price drop has been noted, the policy behind the tax adjustment has faced scrutiny from commentators regarding its economic rationale."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Montréal - L’essence a baissé à 1,22$ le litre en début de semaine, du jamais vu depuis près de six ans",
+      "url": "https://www.journaldemontreal.com/2026/12/22/lessence-a-122--du-jamais-vu-depuis-pres-de-six-ans"
+    },
+    {
+      "title": "La Presse - Taxe sur l’essence | La baisse de 7 cents le litre est en vigueur",
+      "url": "https://www.lapresse.ca/affaires/economie/2026-12-21/taxe-sur-l-essence/la-baisse-de-7-cents-le-litre-est-en-vigueur.php"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "essence",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgdXAteIUgKWh-OXb1N0SdFw8vWN7w2hn-vzuw2Da2yHn25dWcu4Ac__CKPCg",
+    "source": "Le Journal de Montréal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "L’essence a baissé à 1,22$ le litre en début de semaine, du jamais vu depuis près de six ans",
+        "source": "Le Journal de Montréal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgdXAteIUgKWh-OXb1N0SdFw8vWN7w2hn-vzuw2Da2yHn25dWcu4Ac__CKPCg"
+      },
+      {
+        "title": "Taxe sur l’essence: une politique irrationnelle",
+        "source": "Le Nouvelliste",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxm2e2nx9kZuqGyYTEv3o3d0_2tF5SF6LXCl-cspl0SzO2ONUcdUTqQtDzAQ4"
+      },
+      {
+        "title": "Taxe sur l’essence | La baisse de 7 cents le litre est en vigueur",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn6hHjQuw8HknpPam7zFDt1lT9fgaTLYaOyoq0cu5o1WmqUZbU0E3AhebvXBI"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "71881ba4f78a2c13",
+  "created_at": "2026-12-24T16:34:06.162511+05:30",
+  "image": {
+    "path": "images/71881ba4f78a2c13.jpg",
+    "image_version": 18,
+    "alt": "Gasoline Prices in Quebec Drop Following Tax Reduction",
+    "source": "Le Journal de Montréal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 194,
+    "original_height": 259,
+    "output_width": 194,
+    "output_height": 259
+  }
+}

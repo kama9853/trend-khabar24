@@ -1,0 +1,89 @@
+{
+  "title": "みやぞん、フリー転身から3年を振り返る「自分を表彰したい」",
+  "description": "お笑い芸人・みやぞんがフリーランスとしての3年間を回顧。後輩への助言や介護現場での対話など、現在の活動の様子が報じられています。",
+  "category": "エンタメ",
+  "image_query": "Miyazon Japanese comedian",
+  "keywords": [
+    "みやぞん",
+    "フリーランス",
+    "お笑い芸人",
+    "芸能活動"
+  ],
+  "paragraphs": [
+    "お笑い芸人のみやぞんが、フリーランスとして活動を開始してから3年が経過したことを明かした。読売新聞の報道によると、みやぞんはこの3年間について「自分を表彰したい」と語っている。",
+    "また、日刊スポーツの報道では、コンビを解散した後輩芸人に対して「解散はしない方がいいと思うけど」と自身の考えを伝える場面や、介護と芸能活動を両立する職員と対談し、介護現場でのやりがいについて語るなど、多方面での活動が伝えられている。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "日刊スポーツ - みやぞん、コンビ解散した後輩芸人に思わず助言「解散はしない方がいいと思うけど」",
+      "url": "https://www.nikkansports.com/entertainment/news/202612220000715.html"
+    },
+    {
+      "title": "Yahoo!ニュース - みやぞん 介護と芸能を両立する職員とトーク「『ありがとう』と言ってもらう回数が多いと…」（日刊スポーツ）",
+      "url": "https://news.yahoo.co.jp/articles/8d27d36c1c7619e93cec575f83cc6bda58f16ce3"
+    },
+    {
+      "title": "読売新聞 - みやぞん フリーになって３年「自分を表彰したい３年間」",
+      "url": "https://www.yomiuri.co.jp/culture/hochi/20261222064-OHT1T51123/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "みやぞん",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 02:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEC3llBpNSGExgiFZfyBrT9Qv9DRSIIljMosZzNarc3N-CLwnMos4fnOFFLFA",
+    "source": "日刊スポーツ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "みやぞん、コンビ解散した後輩芸人に思わず助言「解散はしない方がいいと思うけど」",
+        "source": "日刊スポーツ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEC3llBpNSGExgiFZfyBrT9Qv9DRSIIljMosZzNarc3N-CLwnMos4fnOFFLFA"
+      },
+      {
+        "title": "みやぞん 介護と芸能を両立する職員とトーク「『ありがとう』と言ってもらう回数が多いと…」（日刊スポーツ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmlisj519K6hv-P20384uF9DFoEvHrvqym-6yk0Y9etoj9WEuwcvJrWMtrkI8"
+      },
+      {
+        "title": "みやぞん フリーになって３年「自分を表彰したい３年間」",
+        "source": "読売新聞",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThyUc_IIO8ghsRA0UtwI4SkevwB0XNP-QGY_1L5xFKU9fx6U1En7wcVej1HtM"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "16fdd7caa813b0d9",
+  "created_at": "2026-12-24T16:57:43.421059+05:30",
+  "image": {
+    "path": "images/16fdd7caa813b0d9.jpg",
+    "image_version": 18,
+    "alt": "みやぞん、フリー転身から3年を振り返る「自分を表彰したい」",
+    "source": "日刊スポーツ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 248,
+    "original_height": 203,
+    "output_width": 248,
+    "output_height": 203
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Mylar Balloon Causes Power Outage Near Las Vegas Strip",
+  "description": "A mylar balloon striking power lines resulted in a significant electrical outage affecting 1,500 customers and the Fashion Show Mall near the Las Vegas Strip.",
+  "category": "Local News",
+  "image_query": "power lines, utility pole, Las Vegas Strip, electrical outage",
+  "keywords": [
+    "power outage near me",
+    "Las Vegas power outage",
+    "Fashion Show Mall power outage",
+    "Spring Mountain Road outage"
+  ],
+  "paragraphs": [
+    "A power outage impacted approximately 1,500 customers and the Fashion Show Mall near the Las Vegas Strip after a mylar balloon made contact with power lines. According to reports from FOX5 Vegas, KTNV Las Vegas, and KLAS 8 News Now, the incident occurred on Spring Mountain Road.",
+    "The contact between the balloon and the utility infrastructure resulted in an ignited pole, leading to the service disruption. Multiple local news outlets confirmed the cause of the outage, which affected both residential and commercial areas in the vicinity."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "FOX5 Vegas - Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+      "url": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/"
+    },
+    {
+      "title": "KTNV Las Vegas - Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+      "url": "https://www.ktnv.com/news/mylar-balloon-blamed-for-outage-that-left-1-500-customers-fashion-show-mall-without-power"
+    },
+    {
+      "title": "KLAS 8 News Now - Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+      "url": "https://www.8newsnow.com/news/local-news/balloon-hits-power-line-causes-outage-near-las-vegas-strip-more-than-1500-affected/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "power outage near me",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 00:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
+    "source": "FOX5 Vegas",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+        "source": "FOX5 Vegas",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to"
+      },
+      {
+        "title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+        "source": "KTNV Las Vegas",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzCMPpZcpmPl7mL1bOtbViZQ2OiCfy6WnyZ6l_aY_DAwqdksVi7rpVguFJ2sE"
+      },
+      {
+        "title": "Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+        "source": "KLAS 8 News Now",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt5erggSHyUFT5ed56p2M4lOrDUVs42C10M16PSOsvT772A61A_gu36E-5Eis"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "36e440cfd1b72c42",
+  "created_at": "2026-12-24T16:35:45.951647+05:30",
+  "image": {
+    "path": "images/36e440cfd1b72c42.jpg",
+    "image_version": 18,
+    "alt": "Mylar Balloon Causes Power Outage Near Las Vegas Strip",
+    "source": "FOX5 Vegas",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 318,
+    "original_height": 159,
+    "output_width": 318,
+    "output_height": 159
+  }
+}

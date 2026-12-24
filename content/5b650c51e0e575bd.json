@@ -1,53 +1,42 @@
 {
-  "title": "تأهب أمني في بنغلاديش تزامناً مع العودة المرتقبة للشيخة حسينة",
-  "description": "تشهد بنغلاديش إجراءات أمنية مشددة واستنفاراً قبيل العودة المرتقبة لرئيسة الوزراء السابقة الشيخة حسينة، وسط تحذيرات من تعمق الانقسام السياسي في البلاد.",
+  "title": "الشيخة حسينة تعلن نيتها العودة إلى بنغلاديش وسط انقسام سياسي",
+  "description": "تتزايد التوترات في بنغلاديش عقب إعلان رئيسة الوزراء السابقة الشيخة حسينة عن خططها للعودة إلى البلاد بعد فترة من النفي، وسط انقسام في الآراء حول هذه الخطوة.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Bangladesh security, Dhaka police, political protest",
+  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka, former Prime Minister",
   "keywords": [
     "الشيخة حسينة",
-    "بنغلاديش",
     "عودة الشيخة حسينة",
     "أخبار بنغلاديش",
-    "الوضع السياسي في بنغلاديش"
+    "السياسة في بنغلاديش"
   ],
   "paragraphs": [
-    "رفعت السلطات في بنغلاديش من مستوى تأهبها الأمني، حيث تم تعزيز الإجراءات في العاصمة ومناطق حيوية، وذلك تزامناً مع الأنباء التي تتحدث عن عودة مرتقبة لرئيسة الوزراء السابقة الشيخة حسينة إلى البلاد. ووفقاً لتقارير إعلامية، شملت هذه التدابير إقامة حواجز مؤقتة واستخدام أكياس الرمل في مواقع استراتيجية تحسباً لأي اضطرابات.",
-    "وتشير تقارير دولية إلى أن هذه العودة المحتملة قد تزيد من حدة الانقسام السياسي في بنغلاديش، حيث حذرت مؤسسات بحثية من مخاطر حدوث صدامات في ظل التوترات الراهنة. وتأتي هذه التحركات وسط ترقب شعبي وسياسي لما قد تسفر عنه هذه الخطوة من تداعيات على استقرار البلاد."
+    "أفادت تقارير إعلامية، بما في ذلك رويترز والجزيرة نت، بأن رئيسة وزراء بنغلاديش السابقة، الشيخة حسينة، قد حددت موعداً لعودتها إلى البلاد بعد قضائها عامين في المنفى. وتأتي هذه الخطوة في وقت تشهد فيه الساحة السياسية في بنغلاديش حالة من الترقب والتوتر.",
+    "وأشارت هيئة الإذاعة البريطانية (BBC) وصحيفة سعودي جازيت إلى أن إعلان الشيخة حسينة عن نيتها العودة أثار انقساماً واسعاً داخل بنغلاديش، حيث تتصاعد التوترات السياسية المحيطة بمستقبلها السياسي في ظل التحديات القانونية والظروف التي رافقت خروجها من السلطة."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    4,
-    5,
-    6,
-    7
+    3,
+    4
   ],
   "sources": [
     {
-      "title": "Reuters - Ousted PM Hasina's planned return deepens Bangladesh political divide",
-      "url": "https://www.reuters.com/world/asia-pacific/ousted-pm-hasinas-planned-return-deepens-bangladesh-political-divide-2026-12-15/"
+      "title": "BBC - Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.com/news/articles/crn44yd9q1d5o"
     },
     {
-      "title": "Dawn - Bangladesh boosts security ahead of ex-PM Hasina's planned return",
-      "url": "https://www.dawn.com/news/2051629"
+      "title": "Reuters - Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-ex-pm-hasina-return-home-after-two-years-exile-afp-reports-2026-12-23/"
     },
     {
-      "title": "Euronews.com - بنغلادش تعزّز إجراءاتها الأمنية قبيل العودة المرتقبة للشيخة حسينة - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE90UVBzaEc2SkJ4V09GYjFfY3N3SDdSYlBpZlJ6dGRoVWh3NndySE1ud3JYM1VVMkZPUUxFQVFxUDlPMTYxNGFCRklhdlRlYVc1OUhzMVkxS3l5ckZBV0t2ZjdTemQyNXFHS3l1dllvVVRvblVWenBpam1QUlpXazM3Zk1tOVhIeDQwODR6TFRTYkNJMmJyX29B?oc=5"
+      "title": "Saudi Gazette - Tensions simmer as deposed Bangladesh PM Hasina signals bid to return home",
+      "url": "https://saudigazette.com.sa/article/667170/world/tensions-simmer-as-deposed-bangladesh-pm-hasina-signals-bid-to-return-home"
     },
     {
-      "title": "الجزيرة نت - تأهب أمني في بنغلاديش قبيل العودة المرتقبة للشيخة حسينة - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZlRmdU9kOEo1WmxYMjJYMV9qUmJYZnRqRW00RFRoWndpdnd6ZU5SMzYtT21idnRrc3dwdkNoY2FGUm55Tm5ROTNMOEtXNFZuVVl5aEw3RkN5R2w0b2l6SzQ2Mm5ZTy0ta3JURlJJdFZZY211Vl9xU0FCVnNpVXpZWk5hSlZ6QWpnZVdQcFQ3QWFKdkZ6QU5wN01MMGc4OG1HMWRUVU93MTdfQWF6X1hxU2ZpSnI5LXJUY0xUZjZoa3lIMUhBOF8wQlo5V29lME90N0ZwVmc0OTZ2SmtXbnFpTGQtSTBYTjUwbUR4TU45MzdmQ0dPTk5aYktjN19uczA1dGY0QVRsRVVjSmktZmdvSVRkQnlQMjNPRjlrS2dVTlBRcGxTX1VSSlFHZmVCSFl1LUVhOXN2a3FkMDUxcm54TG5XZXVmV1ZvU3BVOFc4MmFmc3hm?oc=5"
-    },
-    {
-      "title": "شبكة تواصل الإخبارية - Temporary Walls, Sandbags: Bangladesh Boosts Security Before Sheikh Hasina's Planned Return - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NlFPcDh2TzRqTm1BaUFaeTJJeDBFLXJZMWZWbXNSWWI0YmxiYl9XWUlvckV4Vy13a2ZTTVI1SElHWlZBMjVqeXlMVGs1WVBYMC04?oc=5"
-    },
-    {
-      "title": "أخبار السعودية | saudi news - عودة شيخة حسينة: انقسام سياسي ومخاوف أمنية في بنغلاديش - أخبار السعودية | saudi news",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUUwZ281cS1XQjZlSjhjbHBrYVFmc3JrcHZLd2x2cUQ0bk5oeEZaRXBfRjJMckl1YU5aTVdBR0tpUlp5VmJfZmxHOEpxWU1rLWU5TllyODdlcmhwdjZqd1BKY2hMSENDdlltNi1sSkRxRFBocDJvTFZFd3I2YUEzTlhyVkc?oc=5"
+      "title": "الجزيرة نت - رغم حكم بإعدامها.. الشيخة حسينة تحدد موعد عودتها إلى بنغلاديش - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWEpZc2xkVVEzQWdHdHhFM2dUYWlHWHRNbFFtTjZ4NTMzZlZ0aDBnLWczSWNwM2JtSE9BMzZaOGgzUFkxakdxdGVkYmtJY3hwMG03WVc2SXJHUkYwMFFCSWtYZm1WbHNXYmtiODh2aWdjRlRNT3Q4VUVhRVlvX05ibUVIejE1TG9lOHZvTVlDb2pZMi1ZYi1EcXZ3ZTBCX1lsLW1CWHl1REVuYVppZVVOWVNqaDRSTENYbnpvcjFwOEVVZ2FZNzlXWTI5X1RxTFlRSERBdzhIZDFGaW44TlRpcV9QZmpKU1RFcHhfR2lHZTFCbDFHODRlTGRpQTU1bmdEbm96M2VfOEppNzVjRVloeXVzWGptSjFEQXg4R0ZPaTlVZjdYWE5vMEszNGRINkFEUVpyLUxVZ1dsaTVHR1drMzZ3OXd3bl9QU0xj?oc=5"
     }
   ],
   "published": false,
@@ -56,32 +45,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "sheikh hasina",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Wed, 16 Dec 2026 21:20:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 01:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2UESNMZsHXDpDNcasIgmas0gESGWLULTPSmqNU22ml2tUBrHHgYDFquhqU0",
-    "source": "Reuters",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4",
+    "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Ousted PM Hasina's planned return deepens Bangladesh political divide",
+        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4"
+      },
+      {
+        "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
         "source": "Reuters",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ2UESNMZsHXDpDNcasIgmas0gESGWLULTPSmqNU22ml2tUBrHHgYDFquhqU0"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2b24Y5CvMC5jowhhgN5dlUhKGH5-doLxf3wFTIN7EAZSVyVKrg01NcAZxXZc"
       },
       {
-        "title": "Bangladesh boosts security ahead of ex-PM Hasina's planned return",
-        "source": "Dawn",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-dwo7E2bt8VIr_vRG-3i8mDdh6SdMzGLGDwnnQXtkMKsRMb7DBeYMIqHIDJI"
-      },
-      {
-        "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback",
-        "source": "International Crisis Group",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-DcFxM0c9ivZ1wsP8L8kNjLSOLfS-Sdm-V6SUIKDQlqdkapJigtEbDkXxPLc"
+        "title": "Tensions simmer as deposed Bangladesh PM Hasina signals bid to return home",
+        "source": "Saudi Gazette",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu_2Rs_BlkSPOjbcaHshTyZnRfRtFGKL17YusdNHkC5TdH-Djjbw2OfIKxwSg"
       }
     ]
   },
-  "date": "2026-12-17",
+  "date": "2026-12-24",
   "slug": "5b650c51e0e575bd",
-  "created_at": "2026-12-17T14:45:41.832649+05:30"
+  "created_at": "2026-12-24T16:52:17.799920+05:30"
 }

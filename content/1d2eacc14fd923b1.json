@@ -1,0 +1,84 @@
+{
+  "title": "مساعٍ حكومية لجذب استثمارات أجنبية في بنك 'سوميليتو إسلامي'",
+  "description": "تتجه الحكومة نحو بيع حصص في بنك سوميليتو إسلامي لجذب استثمارات أجنبية، مع وجود اهتمام من جهات سعودية ومؤسسة التمويل الدولية.",
+  "category": "الاقتصاد",
+  "image_query": "Islamic bank building, financial investment, Saudi Arabia business, banking sector",
+  "keywords": [
+    "بنك سوميليتو إسلامي",
+    "استثمارات سعودية في بنوك",
+    "الاستثمار الأجنبي في بنك سوميليتو",
+    "وزارة المالية بنك سوميليتو"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية بأن الحكومة تسعى لجذب استثمارات أجنبية في 'بنك سوميليتو إسلامي'، وذلك في إطار خططها لتعزيز القطاع المصرفي. ووفقاً لوزارة المالية، فإن هناك توجهاً رسمياً لفتح الباب أمام المستثمرين الدوليين للمساهمة في البنك.",
+    "وفي سياق متصل، أشارت مصادر صحفية إلى وجود محاولات لبيع حصص في البنك، مع رصد اهتمام من قبل جهات سعودية ومؤسسة التمويل الدولية (IFC) للاستثمار في هذه المؤسسة المالية."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "প্রথম আলো - সম্মিলিত ইসলামী ব্যাংক বিক্রির চেষ্টা, আগ্রহী সৌদি আরব ও আইএফসি",
+      "url": "https://www.prothomalo.com/business/bank/29afcl75qf"
+    },
+    {
+      "title": "NewsNow24 - সম্মিলিত ইসলামী ব্যাংকে বিদেশি বিনিয়োগ চায় সরকার: অর্থ মন্ত্রণালয়",
+      "url": "https://newsnow24.com/business/58gUHdUenL"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "সম্মিলিত ইসলামী ব্যাংক",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 00:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwsIk3lXNolKGN9zEpdwNgGnRvdd9nx0aBfdON3m1B23yJZ7rBVy80LOABqz0",
+    "source": "প্রথম আলো",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "সম্মিলিত ইসলামী ব্যাংক বিক্রির চেষ্টা, আগ্রহী সৌদি আরব ও আইএফসি",
+        "source": "প্রথম আলো",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwsIk3lXNolKGN9zEpdwNgGnRvdd9nx0aBfdON3m1B23yJZ7rBVy80LOABqz0"
+      },
+      {
+        "title": "সম্মিলিত ইসলামী ব্যাংকে বিদেশি বিনিয়োগ চায় সরকার: অর্থ মন্ত্রণালয়",
+        "source": "NewsNow24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTycJouEYRXNHbUvIB5I7IGEYtW045TgUnuo6t3E8gqhrow9msGxgdxE1JcBPQ"
+      },
+      {
+        "title": "সম্মিলিত ইসলামী ব্যাংক",
+        "source": "কালের কণ্ঠ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNYZFzbUCmDmoKyFLm7rtpll1I-1fbU9muUa-qLywjwFMfCM-eFQ4vT4uFNcg"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "1d2eacc14fd923b1",
+  "created_at": "2026-12-24T16:43:23.771435+05:30",
+  "image": {
+    "path": "images/1d2eacc14fd923b1.jpg",
+    "image_version": 18,
+    "alt": "مساعٍ حكومية لجذب استثمارات أجنبية في بنك 'سوميليتو إسلامي'",
+    "source": "প্রথম আলো",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
