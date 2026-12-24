@@ -1,30 +1,40 @@
 {
-  "title": "شرياس أيير يؤكد على أهمية العمل الجماعي في المنتخب الهندي بوجود فايبهاف سوريفانشي",
-  "description": "علق لاعب الكريكيت شرياس أيير على مشاركة اللاعب فايبهاف سوريفانشي مع المنتخب الهندي، مشدداً على أن الفريق يعتمد على جهود 11 لاعباً وليس فرداً واحداً.",
+  "title": "اللاعب الصاعد فايبهاف سوريفانشي يطمح لتحطيم أرقام فيرات كوهلي القياسية",
+  "description": "يستهدف لاعب الكريكيت الشاب فايبهاف سوريفانشي البالغ من العمر 15 عاماً تحقيق أرقام قياسية في مسيرته الرياضية، معبراً عن طموحاته في اللعب بجانب هارديك بانديا.",
   "category": "رياضة",
-  "image_query": "Vaibhav Sooryavanshi cricket player, Shreyas Iyer, Indian cricket team",
+  "image_query": "Vaibhav Sooryavanshi cricket player",
   "keywords": [
     "فايبهاف سوريفانشي",
-    "شرياس أيير",
-    "المنتخب الهندي للكريكيت",
-    "أخبار الكريكيت"
+    "أخبار الكريكيت",
+    "فيرات كوهلي",
+    "هارديك بانديا"
   ],
   "paragraphs": [
-    "أكد لاعب الكريكيت الهندي شرياس أيير على أهمية العمل الجماعي داخل صفوف المنتخب الهندي، وذلك في تصريحات تناولت مشاركة اللاعب الشاب فايبهاف سوريفانشي.",
-    "وأوضح أيير وفقاً لما نقله موقع 'كريكباز'، أن المنتخب الهندي يتكون من 11 لاعباً، مشيراً إلى أن التركيز لا ينبغي أن ينصب على لاعب واحد فقط، وذلك في إطار استعدادات الفريق للمنافسات القادمة."
+    "أعرب لاعب الكريكيت الصاعد فايبهاف سوريفانشي، البالغ من العمر 15 عاماً، عن طموحاته الكبيرة في مسيرته الرياضية، حيث وضع نصب عينيه تحطيم الأرقام القياسية المسجلة باسم أساطير اللعبة مثل فيرات كوهلي وساشين تيندولكار في مباريات اليوم الواحد (ODI).",
+    "وفي تصريحات نقلتها وسائل إعلامية، اختار سوريفانشي اللاعب هارديك بانديا كشريك مثالي له في خط الهجوم خلال اللحظات الحاسمة من المباريات، كما أشار إلى أن محمد شامي كان أصعب رامٍ واجهه في مسيرته حتى الآن."
   ],
   "verified": true,
   "requires_review": false,
   "source_ids": [
-    2
+    1,
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "Cricbuzz - Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
-      "url": "https://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer"
+      "title": "The Times of India - Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-picks-hardik-pandya-for-death-overs-chase-targets-virat-kohlis-odi-record/articleshow/137013932.cms"
+    },
+    {
+      "title": "AP7AM - Sooryavanshi picks Hardik as dream batting partner, Shami toughest bowler faced",
+      "url": "https://www.ap7am.com/en/142130/sooryavanshi-picks-hardik-as-dream-batting-partner-shami-toughest-bowler-faced"
+    },
+    {
+      "title": "Livemint - Vaibhav Sooryavanshi sets eyes on massive Sachin Tendulkar, Virat Kohli ODI records at the age of 15 after just 11 T20Is",
+      "url": "https://www.livemint.com/sports/cricket-news/vaibhav-sooryavanshi-sets-eyes-on-massive-sachin-tendulkar-virat-kohli-odi-records-at-the-age-of-15-after-just-11-t20is-11798110280952.html"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ar",
   "country": "Saudi Arabia",
   "geo": "SA",
@@ -32,30 +42,48 @@
   "topic": "vaibhav sooryavanshi",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Mon, 21 Dec 2026 19:50:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 05:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR43eVWVqnBbt30qhr-oWaCJ8yzbI1FYr_5UZ8MmP34Pv76fpAJngmgkjlf28U",
-    "source": "Cricinfo",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI0eLf-q2HIs0vM8tu96P3IGoq5kRcN-eK2XiGQh6loQ8nAZ-Lk2PdZYIWqp8",
+    "source": "The Times of India",
     "publish_allowed": false,
     "related": [
       {
-        "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
-        "source": "Cricinfo",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR43eVWVqnBbt30qhr-oWaCJ8yzbI1FYr_5UZ8MmP34Pv76fpAJngmgkjlf28U"
+        "title": "Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI0eLf-q2HIs0vM8tu96P3IGoq5kRcN-eK2XiGQh6loQ8nAZ-Lk2PdZYIWqp8"
       },
       {
-        "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
-        "source": "Cricbuzz",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwEEfq3BhGGrr1KpQcDa8qcQjDx0DfufdooMmgr738sv22O0Bizj-mexvSsw"
+        "title": "Sooryavanshi picks Hardik as dream batting partner, Shami toughest bowler faced",
+        "source": "AP7AM",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf5txdQTZfOv9eq7ALxIm0oZDe4St6NY1lAHqeqzQSwsUNP88hT9SVQXxg0Bk"
       },
       {
-        "title": "India vs Sri Lanka live streaming: When and where to watch first T20I on TV and online, know all details",
-        "source": "Yahoo Sports",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ7ybs-ZfemvwGbuycoZe-g86q2M13PLhkDwCyN8fHbqxH2nhqFztvx2qsV60"
+        "title": "Vaibhav Sooryavanshi sets eyes on massive Sachin Tendulkar, Virat Kohli ODI records at the age of 15 after just 11 T20Is",
+        "source": "Livemint",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKNXBXuIUB_fpObtnGXLseX1UyY689FgY0GpUB4zFPi-TFX8mmZNpKCKXV7Cc"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "slug": "b388e459c4fe7385",
-  "created_at": "2026-12-22T09:55:34.181835+05:30"
+  "created_at": "2026-12-24T19:21:39.153645+05:30",
+  "image": {
+    "path": "images/b388e459c4fe7385.jpg",
+    "image_version": 18,
+    "alt": "اللاعب الصاعد فايبهاف سوريفانشي يطمح لتحطيم أرقام فيرات كوهلي القياسية",
+    "source": "The Times of India",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

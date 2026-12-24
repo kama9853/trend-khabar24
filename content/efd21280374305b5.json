@@ -1,0 +1,94 @@
+{
+  "title": "Un socavón en el barrio de Delicias de Zaragoza atrapa un vehículo",
+  "description": "Un reventón de una tubería ha provocado un socavón en la calle Padre Manjón de Zaragoza, dejando un vehículo atrapado y afectando al suministro de agua en la zona.",
+  "category": "Sucesos",
+  "image_query": "sinkhole street car Zaragoza",
+  "keywords": [
+    "socavón Zaragoza",
+    "barrio Delicias Zaragoza",
+    "tubería rota Zaragoza",
+    "incidente Zaragoza Nochebuena"
+  ],
+  "paragraphs": [
+    "Un socavón de grandes dimensiones se ha abierto en la calle Padre Manjón, situada en el barrio de Delicias de Zaragoza, tras el reventón de una tubería de agua. El incidente ha provocado que un vehículo quedara atrapado en el agujero durante la jornada de Nochebuena.",
+    "Según informan medios locales como Heraldo de Aragón y Hoy Aragón, el suceso ha afectado al suministro de agua en la zona, obligando a los vecinos a comprar agua embotellada. Las autoridades trabajan en la zona para resolver la incidencia provocada por la rotura de la canalización."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Heraldo de Aragón - Los vecinos de la calle de Zaragoza donde una sima ha engullido un coche compran agua y el dueño del vehículo consigue arrancarlo: \"Justo en Nochebuena\"",
+      "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/24/vecinos-zaragoza-sima-socavon-tuberia-agua-coche-nochebuena-2079826.html"
+    },
+    {
+      "title": "Aragón Play - El reventón de una tubería en Delicias provoca un socavón que ha engullido a un coche",
+      "url": "https://www.aragonplay.es/aragonnoticias/zaragoza/reventon-tuberia-delicias-provoca-socavon-engullido-coche.html"
+    },
+    {
+      "title": "20 Minutos - Un gran socavón por un suceso \"extremadamente extraordinario\" termina engullendo un coche en Zaragoza",
+      "url": "https://www.20minutos.es/aragon/zaragoza/un-gran-socavon-por-un-suceso-extremadamente-extraordinario-termina-engullendo-un-coche-zaragoza_7077535_0.html"
+    },
+    {
+      "title": "Hoy Aragón - Se hunde la calzada en Padre Manjón, en Las Delicias de Zaragoza: un socavón por una tubería rota afecta a un coche y corta el agua - Hoy Aragón",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlp4Q3ZhNTg3ME0zSkJ3YU5HSWoxalNkQU9YTVhvOW56SDB1eXdDc0taZUtzRUtzbjAtSmJZQW4zV0NSYjNsYU5QX2NlRTF6RU5Ma1JSVzFZMUZOcXBHckpwMkVrbHNKblNCT2ZWQzBiU0pmYlRzTVRJR3BfSnk0TTVZMEE2bmJTZ1VLLWtTV1B0bXRESnFUS3R2N2JISGhFN1ZsQ3JFVQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "zaragoza",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 05:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTktc8ijuQXQ2d6eOaxJUtkEOvVLx2XI127bh5Hghhl46w-xizy6-XhDofzLXE",
+    "source": "Heraldo de Aragón",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Los vecinos de la calle de Zaragoza donde una sima ha engullido un coche compran agua y el dueño del vehículo consigue arrancarlo: \"Justo en Nochebuena\"",
+        "source": "Heraldo de Aragón",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTktc8ijuQXQ2d6eOaxJUtkEOvVLx2XI127bh5Hghhl46w-xizy6-XhDofzLXE"
+      },
+      {
+        "title": "El reventón de una tubería en Delicias provoca un socavón que ha engullido a un coche",
+        "source": "Aragón Play",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXeixLPNmWrrYlMPP_JPhrrPRwW9214xu9Fc5LBXz-9gGKmOz1EjVkP9g96Xk"
+      },
+      {
+        "title": "Un gran socavón por un suceso \"extremadamente extraordinario\" termina engullendo un coche en Zaragoza",
+        "source": "20 Minutos",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZHVJDaKX7fwEO3dXx5jsPUm42RmI57xI7ocvyCRxF92r0iBV7_VcznM19lto"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "efd21280374305b5",
+  "created_at": "2026-12-24T19:14:55.785317+05:30",
+  "image": {
+    "path": "images/efd21280374305b5.jpg",
+    "image_version": 18,
+    "alt": "Un socavón en el barrio de Delicias de Zaragoza atrapa un vehículo",
+    "source": "Heraldo de Aragón",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

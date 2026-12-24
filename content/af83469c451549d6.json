@@ -1,0 +1,89 @@
+{
+  "title": "Cricket : L'Inde domine le Sri Lanka lors du premier T20",
+  "description": "L'équipe nationale de cricket d'Inde a remporté le premier match T20 contre le Sri Lanka, porté par une performance record d'Axar Patel.",
+  "category": "Sports",
+  "image_query": "Axar Patel cricket match India vs Sri Lanka",
+  "keywords": [
+    "Inde vs Sri Lanka cricket",
+    "résultat match cricket Inde Sri Lanka",
+    "Axar Patel performance cricket",
+    "T20 Inde Sri Lanka"
+  ],
+  "paragraphs": [
+    "L'équipe nationale de cricket d'Inde a pris l'avantage dans sa série contre le Sri Lanka en remportant le premier match T20. Cette victoire a été marquée par la performance notable d'Axar Patel, qui a réalisé les meilleures statistiques de sa carrière dans ce format sur le sol indien.",
+    "Alors que l'Inde cherche à confirmer sa domination lors de la prochaine rencontre prévue à Cuttack, le Sri Lanka devra impérativement hausser son niveau de jeu pour espérer inverser la tendance, selon les analyses de Cricinfo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - India look for more of the same in Cuttack, Sri Lanka need much more",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-preview"
+    },
+    {
+      "title": "RFI - Axar's career-best helps India beat Sri Lanka in T20 opener",
+      "url": "https://www.rfi.fr/en/sports/20261222-axar-s-career-best-helps-india-beat-sri-lanka-in-t20-opener"
+    },
+    {
+      "title": "Big News Network.com - \"Even more satisfying that it came in a win\": Axar Patel on achieving career-best T20I figures on home soil",
+      "url": "https://www.bignewsnetwork.com/news/279520760/even-more-satisfying-that-it-came-in-a-win-axar-patel-on-achieving-career-best-t20i-figures-on-home-soil"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 05:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSODV746u2p_0U61Z8WcjOGHoZUesbFXNBHDbFWAW5JRCYsWxx8c07hJJW_xcE",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSODV746u2p_0U61Z8WcjOGHoZUesbFXNBHDbFWAW5JRCYsWxx8c07hJJW_xcE"
+      },
+      {
+        "title": "Axar's career-best helps India beat Sri Lanka in T20 opener",
+        "source": "RFI",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4TKqjbVqpPX8dIbYWAwpLgki4OUiFvuk-BrdRDXMXcHhhu4iC--VEqEC51Vg"
+      },
+      {
+        "title": "\"Even more satisfying that it came in a win\": Axar Patel on achieving career-best T20I figures on home soil",
+        "source": "Big News Network.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt9CUoMGM5tvMjrUh-utqFwIA6hmNGDTkG4X9hqPdXCFa0Flqf3gx4jLNLHiU"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "af83469c451549d6",
+  "created_at": "2026-12-24T19:17:18.597628+05:30",
+  "image": {
+    "path": "images/af83469c451549d6.jpg",
+    "image_version": 18,
+    "alt": "Cricket : L'Inde domine le Sri Lanka lors du premier T20",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

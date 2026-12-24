@@ -1,0 +1,77 @@
+{
+  "title": "大丸松坂屋百貨店で不正アクセス、外商顧客の個人情報最大57万件が漏洩の可能性",
+  "description": "大丸松坂屋百貨店は、外商顧客向けサイトへの不正アクセスにより、最大57万件超の個人情報が閲覧された可能性があると発表しました。",
+  "category": "社会",
+  "image_query": "Daimaru Matsuzakaya department store building",
+  "keywords": [
+    "大丸松坂屋",
+    "不正アクセス",
+    "個人情報漏洩",
+    "外商顧客",
+    "セキュリティ"
+  ],
+  "paragraphs": [
+    "大丸松坂屋百貨店は、同社の外商顧客向けサイト「コネスリーニュ」に対して第三者による不正アクセスが発生したと発表しました。日本経済新聞やNHKなどの報道によると、流出した可能性がある個人情報は最大で約57万件にのぼるとされています。",
+    "報道各社によると、閲覧された可能性がある情報には顧客のメールアドレスなどが含まれています。被害規模については、当初の発表から件数が増加しており、詳細な影響範囲について調査が進められています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    11
+  ],
+  "sources": [
+    {
+      "title": "日本経済新聞 - 大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人情報が漏洩か",
+      "url": "https://www.nikkei.com/article/DGXZQOUC247HU0U6A221C2000000/"
+    },
+    {
+      "title": "Yahoo!ニュース - 大丸松坂屋、外商顧客のメールアドレスなど最大57万件が不正閲覧された可能性",
+      "url": "https://news.yahoo.co.jp/articles/227b84d2113983546f5c84b515c32bf81c93c3db"
+    },
+    {
+      "title": "NHKニュース - 大丸松坂屋百貨店に不正アクセス 会員のメアドなど漏えいか - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91c2VfdjI2dW91MTFqRXRyYUVrTnFzWl9RdlZTV3ZLMS11YjRFQU1ZazRLTWFOc3VqMmFmSUxlRFhVVkRkYTJlT0JSc2NvQ3ZSU3Q1M05Ca1h4TlB4Nmhr?oc=5"
+    },
+    {
+      "title": "https://mediadogs.jp/ - 大丸松坂屋IDに不正アクセス、外商顧客向けサイト「コネスリーニュ」の情報が最大57万1999件閲覧された可能性 前日の発表から約12万件増 - https://mediadogs.jp/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1IxQm9xdmI0UWN6cEJTWEFhZ2F5bkpwTEtKcG83N2xmd1NRejdSSEowbDEzX2JHY0x3U1phdjk3X1FQWndaM2tacUk2WGNtbXlPMS0ySm9SRmFKUjAyTEVvSGdacVFLS3pFVThhMkpkSUVWY1BJaGJMaUw0LXh4dA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "大丸松坂屋 百貨店",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 05:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIrR3V46Sl2bhEwr2-Q-oM1KjCEEQEhilZHevkQtJsUlzgl8zQf8G5a6YBZkk",
+    "source": "日本経済新聞",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "大丸松坂屋に不正アクセス 外商顧客ら最大57万件の個人情報が漏洩か",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIrR3V46Sl2bhEwr2-Q-oM1KjCEEQEhilZHevkQtJsUlzgl8zQf8G5a6YBZkk"
+      },
+      {
+        "title": "大丸松坂屋、外商顧客のメールアドレスなど最大57万件が不正閲覧された可能性",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQMJcVbRnysT8OXxwv5C5t5NdZjNnC7iCylxjk2oYtq3zrxM1UrMEvnmapT08"
+      },
+      {
+        "title": "パルコデジタルマーケティングへのサイバー攻撃、新たに最大40万9,257件の情報漏洩の恐れ パスワードも対象",
+        "source": "合同会社ロケットボーイズ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs5rZcawPZ6pv98Xxykjo9p2P17QPKBxj3YxK0nZrqQdBOi4IMTLswy_H7XfU"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "26ae181d98a56ab8",
+  "created_at": "2026-12-24T19:21:49.197551+05:30"
+}

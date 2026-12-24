@@ -1,0 +1,67 @@
+{
+  "title": "Supré Customers Targeted in Six-Week Credit Card Skimming Cyberattack",
+  "description": "Australian fashion retailer Supré has confirmed a major security breach involving a six-week credit card skimming attack that potentially exposed the payment details of over 30,000 customers.",
+  "category": "Technology",
+  "image_query": "Supre store front, cyber security, credit card fraud, data breach",
+  "keywords": [
+    "Supre cyberattack",
+    "Supre credit card skimming",
+    "Supre data breach",
+    "Supre customer payment details",
+    "Australian retail security breach"
+  ],
+  "paragraphs": [
+    "Australian fashion brand Supré has been hit by a significant cyberattack involving a credit card skimming operation that persisted for six weeks. According to reports from the ABC and 7NEWS, the breach resulted in the potential exposure of payment information for more than 30,000 customers who used the retailer's online store.",
+    "The attack, which involved malicious code used to capture card details during the checkout process, has prompted investigations into the security of the company's digital platform. While the skimming activity has been halted, the incident highlights ongoing concerns regarding cybersecurity within the Australian retail sector."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Mass credit card skimming attack hits Australian fashion brand Supré",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+    },
+    {
+      "title": "7NEWS - More than 30,000 Supré customers caught up in card-skimming cyberattack",
+      "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "supre",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPqwgIT6zWHBURlxQRvX2P47Jg577XbfipGM4lf3seXUQI0JExMk3QXe7lBXY",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mass credit card skimming attack hits Australian fashion brand Supré",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPqwgIT6zWHBURlxQRvX2P47Jg577XbfipGM4lf3seXUQI0JExMk3QXe7lBXY"
+      },
+      {
+        "title": "‘Urgent moment’: AI boss speaks out publicly",
+        "source": "News.com.au",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6Y3PMhsWCmlqHMgXjMos4-3IRl3lDT3rEslL-0uqC-gqSoFDK0YMt8icAXwI"
+      },
+      {
+        "title": "More than 30,000 Supré customers caught up in card-skimming cyberattack",
+        "source": "7NEWS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5dOzDA-Uk2IEeU4Sz3qxMfCqQMVcclfrGxc20sReWA35PojlmzyoeRqyJzDI"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "2e9efaaa5e48ccc9",
+  "created_at": "2026-12-24T19:19:29.382312+05:30"
+}

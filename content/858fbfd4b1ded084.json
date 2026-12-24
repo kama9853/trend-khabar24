@@ -1,0 +1,84 @@
+{
+  "title": "ملخص مواجهة هوبارت هوريكانز وملبورن رينيجيدز في دوري بيغ باش",
+  "description": "تقرير حول مواجهة فريق هوبارت هوريكانز ضد ملبورن رينيجيدز في دوري بيغ باش للكريكت، مع استعراض نتائج المباراة الأخيرة.",
+  "category": "رياضة",
+  "image_query": "Hobart Hurricanes vs Melbourne Renegades cricket match",
+  "keywords": [
+    "هوبارت هوريكانز",
+    "ملبورن رينيجيدز",
+    "دوري بيغ باش للكريكت",
+    "نتائج مباريات الكريكت"
+  ],
+  "paragraphs": [
+    "شهدت منافسات دوري بيغ باش للكريكت مواجهة جمعت بين فريقي هوبارت هوريكانز وملبورن رينيجيدز، حيث التقى الفريقان في ملبورن بتاريخ 24 ديسمبر.",
+    "وفقاً لتقارير موقع cricket.com.au، تمكن فريق ملبورن رينيجيدز من تحقيق الفوز في مواجهته ضد هوبارت هوريكانز ضمن منافسات البطولة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "cwibc.co.id - Renegades Face Hurricanes on December 24 in Melbourne",
+      "url": "https://cwibc.co.id/en/ren-hur-december-24-preview"
+    },
+    {
+      "title": "cricket.com.au - Chook and Rooster guide 'Gades to victory over 'Canes",
+      "url": "https://www.cricket.com.au/news/4627898/match-report-melbourne-renegades-shai-hope-hobart-hurricanes-matt-hennig-bbl-16-big-bash-league"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hobart hurricanes vs melbourne renegades standings",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6-FsCI-H1iwA-5PNlSEZHB3nFaYPYiqCBaGTc9W2B3Hv65kABTZJnCbGbgRI",
+    "source": "cwibc.co.id",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Renegades Face Hurricanes on December 24 in Melbourne",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6-FsCI-H1iwA-5PNlSEZHB3nFaYPYiqCBaGTc9W2B3Hv65kABTZJnCbGbgRI"
+      },
+      {
+        "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxUoZz12emcu7zKXWl9998E7u2EA6bKfkkaIJunfctdtsTRUr37_B4UR2BJgQ"
+      },
+      {
+        "title": "Chook and Rooster guide 'Gades to victory over 'Canes",
+        "source": "cricket.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7R1guBv3Vuh1D_58hyKE5tY-t_iQjZyEWjhjW0w9sLexSeRiA1STK3gXkcZQ"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "858fbfd4b1ded084",
+  "created_at": "2026-12-24T19:17:49.198712+05:30",
+  "image": {
+    "path": "images/858fbfd4b1ded084.jpg",
+    "image_version": 18,
+    "alt": "ملخص مواجهة هوبارت هوريكانز وملبورن رينيجيدز في دوري بيغ باش",
+    "source": "cwibc.co.id",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 283,
+    "original_height": 178,
+    "output_width": 283,
+    "output_height": 178
+  }
+}
