@@ -1,0 +1,94 @@
+{
+  "title": "Sydney Weather Forecast: Christmas Day Braces for Cold and Wet Conditions",
+  "description": "Sydney is facing one of its coldest and wettest Christmas Days in years, with severe weather warnings issued for the region.",
+  "category": "Weather",
+  "image_query": "Sydney rain, stormy weather, Christmas Day weather, Sydney beach warning",
+  "keywords": [
+    "sydney weather forecast christmas day",
+    "sydney christmas weather",
+    "severe weather warning sydney",
+    "coldest christmas day sydney"
+  ],
+  "paragraphs": [
+    "Sydney is experiencing a challenging Christmas Day, with reports indicating the city is facing one of its coldest and wettest festive days in over a decade. According to Weather Zone, the city is potentially seeing its coldest Christmas in 14 years and its wettest in at least 12 years.",
+    "The Bureau of Meteorology has issued severe weather warnings for the region, with authorities advising the public to avoid the beach due to hazardous surf conditions. Additionally, reports from Nine.com.au noted that wild storms have already caused power outages in parts of Sydney as the city prepares for the unseasonably cool and wet weather."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
+      "url": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052"
+    },
+    {
+      "title": "SMH.com.au - ‘Stay away from the beach’: Severe weather warnings for Sydney",
+      "url": "https://www.smh.com.au/national/nsw/stay-away-from-the-beach-severe-weather-warnings-for-sydney-20261224-p61op6.html"
+    },
+    {
+      "title": "Weather Zone - Sydney possibly facing coldest Christmas Day in 14 years, wettest in at least 12 - Weather Zone",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckdVdHFBeFZWMlhTNldSNGszbW50RXJyMUk1VDQxM20xTWJRTDgwSTAtRUVOWTFhdXJyUm42UUdkUUthaDFBSGtiOHpmbWplckZzSUs2dk90WGJKYWw3YmFhOXFmRHczb0ljMnZTSGdfaGFydEF3LVhxSTExeGZ4WWhrSU1ZRDQ0dW5hcTdVaHE2QnhtNlR1R1RvbFZRNGNyWHVZRWFxb2F3UUhyb0JRNFo4LVdTZUVJYVJsdFIwT08?oc=5"
+    },
+    {
+      "title": "Nine.com.au - Rare white Christmas for Thredbo after wild storm knocks out power in Sydney - Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjZ2TVMwSENZbjlQQ2N0Rmp5M2dHTkxJcHl1MVlpS1NVeER5THpHR2JVOFhUZUwzQjducFY1Y0ZCNXpqQmdyZlY0TEFUc084WU00cjEtSFJKZV93bHg3MHcyZVJ5LVQtUU1vT29RUmU3cmJBWFRoaVU0MmpzX1I3X1dsVjA1ekJmZG51aUhlREZTa0hIRFc2OHlIWkZIN1BRaDJVMWN4UQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sydney weather forecast christmas day",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 09:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKSHAOsj38T3cemhn5GJvwBLyX1JLngq6iBX_JKpvcd7gTvezikuP59Mb8ssg",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKSHAOsj38T3cemhn5GJvwBLyX1JLngq6iBX_JKpvcd7gTvezikuP59Mb8ssg"
+      },
+      {
+        "title": "Messages of hope abound amid Christmas unease",
+        "source": "The Canberra Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrkHUIuAjFFjWb69QztNvKYQhQfryjwC10tGPnSjYv_WsUJ2E616TSP-JU3t8"
+      },
+      {
+        "title": "‘Stay away from the beach’: Severe weather warnings for Sydney",
+        "source": "SMH.com.au",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhnaDvqYK6eLYNqvHev24NYZFuPcA_VcLgv-b86RgN-vy6KgFv04MjwinSZ5I"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "0377dd304527f635",
+  "created_at": "2026-12-25T01:24:33.745772+05:30",
+  "image": {
+    "path": "images/0377dd304527f635.jpg",
+    "image_version": 18,
+    "alt": "Sydney Weather Forecast: Christmas Day Braces for Cold and Wet Conditions",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

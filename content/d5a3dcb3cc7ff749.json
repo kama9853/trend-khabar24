@@ -1,0 +1,120 @@
+{
+  "title": "Bitcoin and Zcash Prices Rally Following Anthropic Quantum Cryptography Research",
+  "description": "Bitcoin and Zcash prices have seen significant gains following the release of new research from Anthropic regarding quantum-resistant cryptography and its implications for digital assets.",
+  "category": "Finance",
+  "image_query": "Bitcoin and Zcash cryptocurrency digital coins",
+  "keywords": [
+    "Bitcoin price rally",
+    "Zcash price surge",
+    "Anthropic quantum cryptography",
+    "ZEC market performance",
+    "post-quantum security"
+  ],
+  "paragraphs": [
+    "The prices of Bitcoin and Zcash experienced a notable rally this week following the publication of new research by the AI firm Anthropic. The research, which explores the intersection of quantum computing and cryptographic security, was shared on GitHub and has drawn significant attention from the cryptocurrency market.",
+    "According to reports from outlets including Forbes, CoinDesk, and BeInCrypto, the market responded positively to Anthropic's analysis of cryptographic designs. While Bitcoin saw gains as concerns regarding quantum computing threats eased, Zcash experienced a sharper increase, with various sources reporting price rallies ranging between 16% and 19% following the company's focus on its cryptographic architecture."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CoinDesk - BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
+    },
+    {
+      "title": "Forbes - ‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ3RGcEZTWi1LZ085MEtMY01tdF9kVEZ4ZWZfYjhMQ0s2TVlvUHFuNUVpQmVVVXZXejRiV2kwTl9FYUtRN1FKVmJZSGdxUGJwUnZMOUR1ZjVmYUFIdmRlNTk0NDJud2E2c01HMEVaVDNkeFNfaUgxTmdiUFdTUmRrbnpWUmtjbS10SmxrLUtjTGYweVp4MmxPRGt6OGtBX2cybE9FVVM0ejVXdUpNMzdvbWYwZkNYRFFkbWh5Yjk2TEVfanBQeHVNeHJzRzMwb2tTMTZKX0FZUkhnTnVwVEdN?oc=5"
+    },
+    {
+      "title": "Yahoo Finance - Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWcyQUN6MEQ1cDlSaElnZHA2LVFxR05SLUR2Z1F0TzZzOURVdzRjV2VlV2gtRlU5SWcxWXBPRUd0LVFVbjBZVGJtLVo5ZzA0VWY4WUZqZzUyMzBCOWl1SS00UWV1LUF1SWlDYU5XUDJzNWgxTlNGN2lIdDR5ZFBJQ3hGZmF4bXJoNGxTN015YTQ1UHBNSFBKckxveWw5VC0zMjRZMTZnaWE?oc=5"
+    },
+    {
+      "title": "Bitcoin News - Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research - Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5"
+    },
+    {
+      "title": "BeInCrypto - Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design - BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MZENwQ0UwRTFHaFBHTXFBTHlPX1hwSlduS0o5SkZVb3VheEpTaHFLZGJRa3BiTjJ3Q1pmX3B6RGpnWENoaVJMXzZXaC0tbHRaZ2tObWxRbFRxaUxrcDFlSy02LWRya0RqR0hLdTd3OA?oc=5"
+    },
+    {
+      "title": "Crypto News - Zcash price rallies 18% after Anthropic praises its cryptography: can ZEC reclaim $800? - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xei1DelF6UDY4c2pzZE5ZQUVWSHVLSEd6d01GcHRlLWtKVUtuN1RsVjA2djlkTmE4RHVvVFVhdlhWNi1IS1llOV9aQXpOdUJ0Ni1JSUtkUzdUNXZzNFRyazlhaXBHQmtKNndOM0hwb3A4cGs?oc=5"
+    },
+    {
+      "title": "Coinpedia - Why Is Zcash Price Up Today? ZEC Rallies 19% to Outperform Bitcoin - Coinpedia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDdHSjRja1NHRGZKYnBnUDdMVWV1YzNQRmdHYm4tVERHc3BDVUVzUl9PeVVzTUEyOGhGWXFiT0pvSzdKQkVQeTF2Wm1MVjlNYVh4TFAzeGxTa0ZZZWtiUnU3bHZvSlJlRlUxVHM1OUhSaUN5LS0wQnNyNmJfRWU1MFhjSlhIRHFuSDE5RzNmcDFNckFHX0xB0gGcAUFVX3lxTE1VTHRvQUJiVnRxd1VnbFF6bTlsZ1R0Mm41R3pxRzZweHgyMC1WS0pVZjVlRHdQSUliU2c0Q3NFQWlVeGdvSTI5OGgzMklpWWZ4NEJWWmRHN3QtSWtIWjFfc1djeldpVjFSNXYtTzJHV3JTc2dZTThxR0U3MUZtenRib1dCQk1hWlhKVk5GM3NmdWwwRmdmMlRVNzFWNg?oc=5"
+    },
+    {
+      "title": "Briefs Finance - Bitcoin and Zcash Climb After Anthropic Posts Quantum Cryptography Notes on GitHub - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXpHa0ZuTkplWDdpdXVoUEhGSDh5b25HZE9QVGljcDhwdzd4SHlxOFp6REoyQV9jcHRvRDhJOHNOVi1fc3BUUmduN1V1YUhoQjlqdV9aeENIcV8xb1hJQjNERGZ0NzhJTTJYcHRWMnVMellJLWVLT0x3ZEZqRFg1VjVYY0oxV19DeGJMa2Vhbk1LQQ?oc=5"
+    },
+    {
+      "title": "CoinCodex - Zcash Price Surges 16% as Anthropic Praises Its Cryptography in New Quantum Security Research - CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT0Q1U3RmRU5mdC1SZzRzOVlIRWFMNDc4WkRld203T081LTBzNnpjZy1XNkV5Ujl1MS1JSTdZU2VlaHVLcUFoZmtlZGZqRGp1Vlg2cl93Vm5GUE11Q1o3UW03dkVYNm1YREt4VWQtc2lMcjJEUVpSSHh3b2liN05XSGdfWnl3b2tTWEZlTHdBR1ZtT0lPUGZPbi1kM3BYdmtNZFdfN0l0aGticElOSDZOa1p1ZVVFZW1BZEhFS3lVcExqUmFoUTJScg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bitcoin zcash price rally anthropic",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU3Fi4AseAS4i2z7aK54bp_UsT0_ANI1uK5HRruCEQcsDSsjm-uNNruAEour0",
+    "source": "Bloomberg.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+        "source": "Bloomberg.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU3Fi4AseAS4i2z7aK54bp_UsT0_ANI1uK5HRruCEQcsDSsjm-uNNruAEour0"
+      },
+      {
+        "title": "Anthropic turns cryptography on its head with more than 200 new results",
+        "source": "Scientific American",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3gVZN7pxGI0M_ffMjxsNNNFLmBmU6doJDcIdkBtuubSiJ5QIEEXKAWm_8y8"
+      },
+      {
+        "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
+        "source": "CoinDesk",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTbURV7mmidlbwfOfA7BqGHdkF7mBvsUsXM4smk5DrCmP9CMl9lzImu6UTXoE"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "d5a3dcb3cc7ff749",
+  "created_at": "2026-12-25T01:20:34.792363+05:30",
+  "image": {
+    "path": "images/d5a3dcb3cc7ff749.jpg",
+    "image_version": 18,
+    "alt": "Bitcoin and Zcash Prices Rally Following Anthropic Quantum Cryptography Research",
+    "source": "Bloomberg.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

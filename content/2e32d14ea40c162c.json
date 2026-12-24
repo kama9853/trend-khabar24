@@ -1,0 +1,67 @@
+{
+  "title": "Debates sobre o futuro do trabalho e mudanças nas escalas ganham destaque no Brasil",
+  "description": "Discussões sobre o impacto da inteligência artificial, a possível extinção da escala 6x1 e novas diretrizes para o mercado de trabalho marcam o cenário atual.",
+  "category": "Economia",
+  "image_query": "office workers, technology in the workplace, labor market, professional development",
+  "keywords": [
+    "mercado de trabalho",
+    "escala 6x1",
+    "inteligência artificial e emprego",
+    "futuro do trabalho",
+    "direitos trabalhistas"
+  ],
+  "paragraphs": [
+    "O cenário do mercado de trabalho brasileiro enfrenta intensas discussões sobre transformações estruturais. De acordo com um estudo do Ipea, a eventual extinção da escala 6x1 poderia aumentar a atratividade do emprego formal no país. Paralelamente, o impacto da inteligência artificial na ocupação de jovens tem gerado preocupações crescentes, conforme apontado por análises recentes.",
+    "Além das mudanças nas jornadas, o tema da segurança e da gestão também ganha relevância. Enquanto órgãos como a Funcern promovem semanas de prevenção de acidentes, o debate sobre a relação entre produtividade e bem-estar continua, com especialistas sugerindo caminhos para aprimorar a vida profissional em 2027 e a necessidade de novas habilidades para o mercado até 2031."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    8
+  ],
+  "sources": [
+    {
+      "title": "G1 - IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml"
+    },
+    {
+      "title": "Agência Gov - Fim da escala 6x1 pode ampliar atratividade do emprego formal, aponta estudo do Ipea - Agência Gov",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMktsVDdwRVpaQzBjaHY3NHNTUENWWEp4b21nUUFIVEhaMzd5aDBDUnFNZGVhZlhvU3ZGT1BvZ3BDLXpEd3lmV3NMUnhENUcwSnQ0SHRBZWJlalU3REVCbVFFM1hhYWxzSjFwUGpvUm5xZGZZWmJTakdLVDBiSXlyQ1NtNFA1aElDdjEwMDZzRWt5cXh4SjBVQ19XMA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "trabalho",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuEQlewadOaWJjywSdtT3oMMfFGB4trgB0QP2sm73Qxd-lm4lflz4gI3x8hZE",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuEQlewadOaWJjywSdtT3oMMfFGB4trgB0QP2sm73Qxd-lm4lflz4gI3x8hZE"
+      },
+      {
+        "title": "Estamos prontos para um mundo sem trabalho? O Alasca e a Finlândia já testaram",
+        "source": "Estadão",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFXz6zDHwO_yHxKA3oDifbP9kzUpbcxaVklJ_08-K1Ypa_UJRqkkxlnwD8LaM"
+      },
+      {
+        "title": "Saiba as 12 Habilidades Que Serão Essenciais no Mercado de Trabalho até 2031",
+        "source": "Forbes Brasil",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSocAvDU8gmoYoLHNbe3ydfiK3O4iVMb_hTsWbdtlDnHX8Xu2mzsm0vVIX4vhI"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "2e32d14ea40c162c",
+  "created_at": "2026-12-25T01:19:57.963381+05:30"
+}

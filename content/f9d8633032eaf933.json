@@ -1,19 +1,19 @@
 {
   "title": "矢口真里がプロデュースした「しゃぶしゃぶ温野菜」がオープン",
-  "description": "タレントの矢口真里がプロデュースを手掛けた「しゃぶしゃぶ温野菜」の店舗がオープンしました。また、モーニング娘。の30周年に向けた意気込みも報じられています。",
+  "description": "タレントの矢口真里がプロデュースを手掛けた「しゃぶしゃぶ温野菜」の店舗がオープンしました。また、辻希美との対談ではミニモニ時代を振り返るなど、近況が報じられています。",
   "category": "エンタメ",
   "image_query": "Mari Yaguchi, Shabu-shabu Onyasai",
   "keywords": [
     "矢口真里",
     "しゃぶしゃぶ温野菜",
-    "モーニング娘。30周年",
-    "辻希美"
+    "辻希美",
+    "ミニモニ"
   ],
   "paragraphs": [
-    "タレントの矢口真里がプロデュースした「しゃぶしゃぶ温野菜」の店舗がオープンしたことが、ウォーカープラスの報道により明らかになりました。矢口は自身のSNS等で「長い道のりでした」と心境を明かしています。",
-    "また、山陽新聞によると、矢口真里は辻希美と共にモーニング娘。の結成30周年に向けて意欲を見せており、後輩に対しても「負けてられない」とライバル心を燃やしていることが伝えられています。"
+    "タレントの矢口真里がプロデュースを手掛けた「しゃぶしゃぶ温野菜」の店舗がオープンしたことが、ウォーカープラスの報道で明らかになりました。矢口は「長い道のりでした」とコメントしています。",
+    "また、山陽新聞によると、矢口は辻希美との対談の中で、ミニモニ時代を振り返り「モンスターが2人いた」と語るなど、母親となった現在の心境を明かしています。"
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
@@ -25,11 +25,11 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IeDNZUGhoX3Y1cEFsNWgtUktROVgwUV8tSzlQWndySmRIREFzUGhNem5reEtCU04zSV9NeXFpSDFHd2lDTF9HQTBuRE9Zbi1QWTMwd29LSDRhcy1HYkk1UXRaX05IUjA?oc=5"
     },
     {
-      "title": "山陽新聞 - 矢口真里＆辻希美、モー娘。30周年にやる気満々 後輩にライバル心も「負けてられない」 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16QThCZklxdkNZajNLUGxfN1lSMEt3cnVLaUhKaDJMbFdmeE1pOU9BcXQwN01Tb1NFcFhVbm92aWJYQURHaG1SRERBazVtN2pvYllsMWM0V1hfOFAyRkE?oc=5"
+      "title": "山陽新聞 - 矢口真里、辻希美が母になり感慨 ミニモニ時代は「モンスターが2人いた（笑）」 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZC1kMTFUWHZmVF9NSVQ5Mklaa1FaZjNFMG9zeFZlSm9BVk0wUGpUZmw5MHZmRU56UjJYT2c4aG94aXdmbjJPM2tlVVpFUVR0N3pLdjk0WnNudzhTcFhaSmJOUmdDY2ZoM05CYV84LXB4SkFVLVpuU0lBNnI2Tlo3RXFudURWQQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ja",
   "country": "Japan",
   "geo": "JP",
@@ -44,7 +44,8 @@
     "publish_allowed": false,
     "related": []
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "f9d8633032eaf933",
-  "created_at": "2026-12-24T23:19:57.726531+05:30"
+  "created_at": "2026-12-25T01:23:22.221287+05:30",
+  "image": {}
 }

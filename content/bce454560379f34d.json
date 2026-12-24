@@ -1,0 +1,89 @@
+{
+  "title": "Clube Atlético Mineiro oficializa Cadu Santoro como novo diretor de futebol",
+  "description": "O Clube Atlético Mineiro anunciou a contratação de Cadu Santoro para o cargo de diretor de futebol, reforçando a estrutura administrativa do clube.",
+  "category": "Esportes",
+  "image_query": "Cadu Santoro Atletico Mineiro, Arena MRV, Galo logo",
+  "keywords": [
+    "Clube Atlético Mineiro",
+    "Cadu Santoro",
+    "diretor de futebol Atlético-MG",
+    "contratações Atlético-MG"
+  ],
+  "paragraphs": [
+    "O Clube Atlético Mineiro confirmou oficialmente a contratação de Cadu Santoro como o novo diretor de futebol da instituição. A notícia, que circulou amplamente na imprensa esportiva, foi corroborada por veículos como ge, UOL e pelo próprio site oficial do clube.",
+    "Santoro, que possui passagem anterior pelo Bahia, assume a função em um momento de movimentações estratégicas para o Galo. Além das mudanças administrativas, o clube tem sido destaque recente por operações financeiras, incluindo a captação de R$ 450 milhões via fundo imobiliário destinada ao refinanciamento de dívidas e investimentos na Arena MRV."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ge - Atlético-MG anuncia Cadu Santoro como diretor de futebol",
+      "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml"
+    },
+    {
+      "title": "UOL - Atlético-MG anuncia Cadu Santoro, ex-Bahia, como diretor de futebol",
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/atletico-mg-anuncia-cadu-santoro-ex-bahia-como-diretor-de-futebol.ghtm"
+    },
+    {
+      "title": "Clube Atlético Mineiro - Cadu Santoro será o novo Diretor de Futebol do Galo",
+      "url": "https://atletico.com.br/cadu-santoro-sera-o-novo-diretor-de-futebol-do-galo/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "clube atlético mineiro",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNAA6l_T9Xx1Yqa9keI-uoVFJbnNyn4W6q5nrvnNKqOjg1TWj-kF8Ve7-_TuM",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
+        "source": "ge",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNAA6l_T9Xx1Yqa9keI-uoVFJbnNyn4W6q5nrvnNKqOjg1TWj-kF8Ve7-_TuM"
+      },
+      {
+        "title": "Atlético-MG anuncia Cadu Santoro, ex-Bahia, como diretor de futebol",
+        "source": "UOL",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxDlFojFvdtf8riR8dGFaTY3BWeKs1Ti-UoEK56L_WenhpHxXcla94jywCRZQ"
+      },
+      {
+        "title": "Cadu Santoro será o novo Diretor de Futebol do Galo",
+        "source": "Clube Atlético Mineiro",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzF0JiU6x3yAXBDhK1HONt9inAfwi3H0x5-fPum3nwCbhwCciywRy8ponbhgk"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "bce454560379f34d",
+  "created_at": "2026-12-25T01:21:27.251726+05:30",
+  "image": {
+    "path": "images/bce454560379f34d.jpg",
+    "image_version": 18,
+    "alt": "Clube Atlético Mineiro oficializa Cadu Santoro como novo diretor de futebol",
+    "source": "ge",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

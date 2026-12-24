@@ -1,17 +1,17 @@
 {
-  "title": "名古屋で腕時計取引を装った1億2000万円強盗事件、容疑者の男を逮捕",
-  "description": "名古屋市で腕時計の買い取り取引を装い、現金約1億2000万円が奪われた強盗致傷事件。警察は逃走車両を運転したとみられる23歳の男を逮捕し、事件の解明を進めています。",
+  "title": "名古屋で腕時計取引を装った強盗事件が発生、警察が注意喚起",
+  "description": "名古屋市内で腕時計の買い取り取引を装い、多額の現金を奪う強盗事件が相次いで発生。警察は類似の手口に注意を呼びかけています。",
   "category": "社会",
-  "image_query": "Nagoya police investigation, crime scene tape, luxury watch store",
+  "image_query": "Nagoya police crime scene investigation",
   "keywords": [
     "名古屋 強盗",
-    "腕時計 強盗事件",
-    "1億2000万円 強奪",
-    "名古屋 スプレー強盗"
+    "腕時計 買い取り",
+    "強盗事件",
+    "名古屋 ニュース"
   ],
   "paragraphs": [
-    "名古屋市で発生した、腕時計の買い取り取引を装い現金約1億2000万円が奪われた強盗致傷事件について、警察は逃走車両を運転した疑いで23歳の男を逮捕した。NHKや読売新聞などの報道によると、犯行グループはSNSを通じて腕時計の買い取りを依頼し、被害者を誘い出した可能性があるとみられている。",
-    "この事件は名古屋市内で2日連続で発生した強盗致傷事件の一環とされており、犯行には催涙スプレーが使用された疑いがある。警察は、連日の犯行への関与を含め、事件の全容解明に向けて捜査を続けている。"
+    "名古屋市内で、腕時計の買い取り取引を装って現金を奪う強盗事件が相次いで発生している。NHKや読売新聞などの報道によると、SNSを通じて腕時計の買い取りを依頼し、相手を誘い出した上で現金を強奪する手口が確認されており、警察は類似の手口に対する注意を呼びかけている。",
+    "一連の事件に関連し、約1億2000万円が奪われた事件では、関与した疑いで23歳の男が逮捕された。報道各社によると、犯行には催涙スプレーが使用されたとみられ、警察は組織的な犯行の可能性も含めて捜査を進めている。"
   ],
   "verified": true,
   "requires_review": true,
@@ -24,12 +24,12 @@
   ],
   "sources": [
     {
-      "title": "NHKニュース - 名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97117"
+      "title": "Yahoo!ニュース - 名古屋で強盗被害 類似手口に注意",
+      "url": "https://news.yahoo.co.jp/pickup/6607469"
     },
     {
-      "title": "Yahoo!ニュース - 名古屋1億2000万円強盗 逃走車を運転したとみられる男を逮捕 連日のスプレー強盗への関与は… 手口も明らかに【news23】",
-      "url": "https://news.yahoo.co.jp/articles/d1ad80ea44b8ada5189265ef7676ab141dbb97aa"
+      "title": "NHKニュース - 名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97117"
     },
     {
       "title": "読売新聞 - 名古屋の１億２０００万円スプレー強盗に関与か、２３歳男を逮捕…事件で使われたとみられる車運転の疑い",
@@ -54,19 +54,19 @@
   "trend_search_min": 500,
   "trend_date": "Thu, 24 Dec 2026 07:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWJ_dKA-mWuf2NIPiC7khxmz42dgD37j2vuhbIpQd7BpvrlDGYKCYNLUy1rrA",
-    "source": "NHKニュース",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgaL_exAu277AwlTSH1WfeykP-6qjGXqFsC0C3NL1uGMZcWEgzH2pDlDB3DCQ",
+    "source": "Yahoo!ニュース",
     "publish_allowed": false,
     "related": [
+      {
+        "title": "名古屋で強盗被害 類似手口に注意",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgaL_exAu277AwlTSH1WfeykP-6qjGXqFsC0C3NL1uGMZcWEgzH2pDlDB3DCQ"
+      },
       {
         "title": "名古屋 強盗事件 SNSで腕時計買い取り依頼し誘い出したか",
         "source": "NHKニュース",
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWJ_dKA-mWuf2NIPiC7khxmz42dgD37j2vuhbIpQd7BpvrlDGYKCYNLUy1rrA"
-      },
-      {
-        "title": "名古屋1億2000万円強盗 逃走車を運転したとみられる男を逮捕 連日のスプレー強盗への関与は… 手口も明らかに【news23】",
-        "source": "Yahoo!ニュース",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHLLVMiiXmFTJpcgnrPIKPy_5jUzKPaurYs4QPKgfKZ7pjakYqN82Gfv3rAdQ"
       },
       {
         "title": "名古屋の１億２０００万円スプレー強盗に関与か、２３歳男を逮捕…事件で使われたとみられる車運転の疑い",
@@ -75,7 +75,7 @@
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "36df748417d13437",
-  "created_at": "2026-12-24T23:12:19.804351+05:30"
+  "created_at": "2026-12-25T01:20:17.190775+05:30"
 }

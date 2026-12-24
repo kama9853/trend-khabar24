@@ -1,0 +1,91 @@
+{
+  "title": "Actualidad sobre detenciones y procesos judiciales en España e internacional",
+  "description": "Resumen de las noticias más recientes sobre detenciones, procesos judiciales y situaciones de privación de libertad en España y el ámbito internacional.",
+  "category": "Sucesos",
+  "image_query": "police handcuffs, courthouse, legal proceedings",
+  "keywords": [
+    "detención",
+    "procesos judiciales",
+    "sucesos España",
+    "actualidad judicial"
+  ],
+  "paragraphs": [
+    "En el ámbito nacional, la actualidad judicial sigue marcada por diversos casos. En Mijas, el sindicato ha solicitado la dimisión del edil de Seguridad tras la detención del jefe de la Policía Local, según informa ABC. Por otro lado, en Segovia, se han registrado detenciones relacionadas con robos en un supermercado de Nava de la Asunción, de acuerdo con El Día de Segovia. Asimismo, el caso de los dos profesores detenidos ante Ayuso continúa en una situación de limbo judicial una semana después, según reporta infoLibre.",
+    "En el plano internacional, se han reportado diversas situaciones de privación de libertad. En Estados Unidos, EL PAÍS destaca la liberación de un ciudadano venezolano que recibió un disparo por parte del ICE en Austin, mientras que Democracy Now! informa sobre las protestas de activistas que exigen el cierre de un centro de detención del ICE en Búfalo. En Oriente Próximo, Tercera Información señala que Israel ha extendido por seis meses la detención sin juicio del médico palestino Hussam Abu Safiya, mientras La Vanguardia reporta la postura del ministro Yair Golán sobre las condiciones en prisión para los palestinos."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "infoLibre - La detención de dos profesores ante Ayuso sigue en el limbo judicial una semana después",
+      "url": "https://www.infolibre.es/economia-y-sociedad/educacion/detencion-profesores-ayuso-sigue-limbo-judicial-semana-despues_1_2243062.html"
+    },
+    {
+      "title": "El Día de Segovia - Detenciones por robos que suman 6.000 euros en un supermecado de Nava de la Asunción (Segovia) - El Día de Segovia",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1FNN2VQdldBUHJFWDYyaGRQaTg5bHB0YW1wNWJzUjl6bDloX0QtbGJoQkZUa193Z3JHWjZncWJuZmxRNlJiaDBNSDNMQ2JFZnNqTVJoQWJuNkZLeWlmcUtSZ1g0STcxU2pxeGp6d2V3ME5NWG5pcHF0b1BSZEM1NlYwbWFvYTNEYkJCRERnbXQyQlpYWFVwamRXRHZwT1FnRUdyWXVSRnBoV1RoVVk3dEdZZUFyU0hWT1dsb1BjNWRBcnNQOUVVaXAxbldtMFpvVzk0UVpjNkd4QQ?oc=5"
+    },
+    {
+      "title": "Democracy Now! - Activistas exigen el cierre de un centro de detención del ICE en Búfalo, Nueva York - Democracy Now!",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjdwZjVZd3NHX1E3cGJmdkpIQXNnck1tcW1uRnduX1NRak9SaWIwTlBwSm1tZUY3TncyTjNyazUwUWNwNWs2QzNoVnp5WDB4S25Zb1cwNFMwckxESXFmeTFTTGZoVmZNVFRhUmVneGJSYnRnVFBtNno4bWxsWE9FaTE4eXViU2hLQlE2UjQwbkJwbF9EcU1RdXUxYzdKTk0wcGZ2aDF3QXM5dUFNSDdCS2VmUFlwLWxPWUotX00wZTJVVkU?oc=5"
+    },
+    {
+      "title": "EL PAÍS - El venezolano que recibió un disparo del ICE en Austin es liberado del centro de detención - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRi1WZjlVcEZCUzItQ01QUkQ1YmpGb1pUV1R1ZlktWmJkLWRta0FaMlN6NTloT2VDSnlmQ1YwZjg3ajdKZWV0SUtaakVoMGZDa1ZVeGdOdGFjd0x0eExQaE44bTZHMjRhUWpBWm11SmNaR29QeDJKb1M2Z1NKcFJqVmJkVmF6VW95VlczczhBQzhTWmFIQ2lmb2E0R0Y2azM4bGJCYUFQb0NUUTMxS0RWWXZFMTV5VjFKZEp2bURzNzJYT2Z6X1BvYmF0d3AwODZZSXFHRdIB6AFBVV95cUxPWFBOZUlWMlBTaFVnTGtGSVB4ZWtaS3c3dGk0dmEyQ1VmRXE5VEdXTjNqUWtfdV9FQjU0WlU2SEhneTNLdm5qMVpweExPZlF5YnZ4QlBmaks2djJLWDV3cmdCQlNJMDZxYmw5YUEzT1hCT3hGci1TNkUzNko2NU1HWTUwVm1KQlJYaGdsekoxQ0ptbUliSjJvQXlJWWhsRGJEX2xjQjBYWmNQTVEycERkbk5XQ3VsdV9fM3NpM2ZHMG9UOU9NZ3R3ZDNTLWp2a2k0ZzlIUkcwUGowNm9FRGxsN2hxempzaHd1?oc=5"
+    },
+    {
+      "title": "Tercera Información - Israel extiende por seis meses más la detención sin juicio del médico palestino Hussam Abu Safiya - Tercera Información",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVHp2N0VpdWc0X2VlYkFUVzdPMVU3bGdkMERTdTlvUlRDYVpFaU96c3NxX1puVFAxS0ZXbE9maHhUbGY3b3Y3aFhSVnVYTVNMWUFZZWVjb090QVV3dk9SRUxHNm1UdXAxUkpmTFUyaGVJWkw4VVVfaXlSaUV0YjJjMHRiaWlKWUZVS3dLRXZLaHoyeEtSaVhwNHp4TVVHUEdkbjl6SjY1a0J0MThOaXUydVRuNXFEODdSc2FZbjFfM0xIR0lnQVl1eFg5Wm53Yzg4enVvOThJdm82NXAyYXhhRmNqZExOcFp3V3Q2TEVtQkpEbGhNVS1aOTR3?oc=5"
+    },
+    {
+      "title": "ABC - El sindicato pide la dimisión del edil de Seguridad tras la detención del jefe de la Policía Local de Mijas - ABC",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHh2M19DcHA0UDlBZFdxSm9Nb2QxajFHYk1fSk9YZEtIRHB0MGZucERJQzcyZm13X2ttZExHWGhEZGV0cnQ1bUkxQ2p2ZENyaUZWZVN1U2dCVXFSdFdDUWU3eFk5YU9pZVJma3BCYlBweHFaUjlrOVpyUlhYdEVsLUVDZV9GTFFWNklqcDJMLXdZUWc4X0xZWERvTDIweDNtZEJ1cUpsRVpwQnVKTlpsNm5ibWhoTzlWbEU5MNIBwgFBVV95cUxPa1M2aGRxTDVQRWJYTHRnSUtOa3lWNDlqRUktd1JGelBVSlpyNEVIeVROMGU0MXQ2aUpYbzEtT0F3V3B2TmJNenJYWlpvTzFWb2t6eFNFRzMzTl90bDVtTGxUOU43Zkl0c2FCRndrVDJGQzNyNk84VDdwTktHMmZaMTRfeUJqTkVwT2czSGRITjFwY3BNNjBkRmlXMkwzQkZjS29iWGdhb0QzZWtTb1dXQUhhYnh4SGliX09KWnBXUWh5QQ?oc=5"
+    },
+    {
+      "title": "La Vanguardia - El ministro israelí Yair Golán descarta mejorar las condiciones en prisión para los palestinos - La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcVBfQjh5VG44WDlSZml4anRZX0s1c3BrM1pqUlFrYTRBRXR3bmIwYTVydDFBZmhXc1IzQS1lOGVPMkVDVWN3Rldta0o4bmNiTE1vdFNUSFRjbDYzTDdUWVNJeWx0UUpLRGFRY2EwYWNLd2s2QXQtSWpmbEZrVXpJRWFKUVc3TDVCbHpjWEtNQVBOZUM0UUhnYnNwWkowV2NMQjZkU2ZXbGI4cGtPWldrT01XRGRTZk1ybnpGUmxuZGVNQXNVZzFPLXFWTk82dUh5YjRiUUxBQ3jSAd4BQVVfeXFMUG8wSDNfNnlZYUlxX0NLWTJTb0d5ZUFPQnk4dnNJWGdtWElVU2lYVk5ERnBMWUhYMm5DU3hlMUZQY2VKbXgtLVU1QWVMRWJoRlFEX3d3LW1sX1pmT1JMX2I3Vm10OU1mT0xSa0Z0TjFOU0ZrUlVicFRaZERLNXpZX2luS29iQll2YnoyTE1CSWc3RHdPdzJpMU1DOVo2Z0hEaklZQ21jRUlFTXpSY1lBZHYyME1xRF9zSjdqV3dlZE5wb09nNVExZGJVVGRjZFhBWjVHOXBRZDhKTTJtRU5R?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "detención",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTI82fcS1SdyVaGekWcYKaRWEQoUMjs-1NYC42oiboNtTyg5N-Fovp-mkLHWw",
+    "source": "infoLibre",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La detención de dos profesores ante Ayuso sigue en el limbo judicial una semana después",
+        "source": "infoLibre",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTI82fcS1SdyVaGekWcYKaRWEQoUMjs-1NYC42oiboNtTyg5N-Fovp-mkLHWw"
+      },
+      {
+        "title": "Las hermanas detenidas por el asesinato del ganadero de Ribadesella planificaron el crimen: una de ellas, cuñada de la víctima, habría bromeado días antes con que iban a matarlo",
+        "source": "Telecinco",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR65o5CKZvQsh-F7AulYQuvi6q0ofNIZvDIpdMHELaZWTRF2t_JQJjOOFx0mQg"
+      },
+      {
+        "title": "Las coartadas de Mar se desvanecen 15 meses después de la muerte a golpes de su marido ganadero: la Guardia Civil sospecha que quería cobrar la herencia",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf929008t7YmPZ6avGpBP_s9GPccvimaFjrMnWS9qK-OulEe3tXXH_eHkK9Ig"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "c0f5ae6a2c68cf1a",
+  "created_at": "2026-12-25T01:19:48.680863+05:30"
+}

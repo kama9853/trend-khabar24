@@ -1,0 +1,66 @@
+{
+  "title": "Berichte aus dem russisch besetzten Oleschky: Hunger und ständige Bedrohung",
+  "description": "Aktuelle Berichte schildern die prekäre Lage in der ukrainischen Stadt Oleschky unter russischer Besatzung, geprägt von Nahrungsmittelknappheit und ständiger Gefahr.",
+  "category": "Politik",
+  "image_query": "Oleshky city, Ukraine war, Russian occupation, humanitarian situation",
+  "keywords": [
+    "Oleschky",
+    "Ukraine Krieg",
+    "russische Besatzung",
+    "humanitäre Lage Ukraine"
+  ],
+  "paragraphs": [
+    "Berichte von The Guardian und UNITED24 Media zeichnen ein düsteres Bild der Lebensbedingungen in der ukrainischen Stadt Oleschky, die derzeit unter russischer Besatzung steht. Die Quellen beschreiben eine Situation, die von schwerer Nahrungsmittelknappheit, der ständigen Präsenz von Drohnen und dem Auffinden von Leichen auf den Straßen geprägt ist.",
+    "Die Berichterstattung verdeutlicht die massiven Auswirkungen der Besatzung auf die Zivilbevölkerung vor Ort. Während internationale Medien die humanitäre Krise in der Region thematisieren, bleibt die Lage für die Bewohner aufgrund der anhaltenden militärischen Präsenz und der eingeschränkten Versorgungslage äußerst kritisch."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - A rare glimpse of daily life in Russian-occupied Oleshky: starvation, drones and bodies in the street",
+      "url": "https://www.theguardian.com/global-development/2026/dec/12/a-rare-glimpse-of-daily-life-in-russian-occupied-oleshky-starvation-drones-and-bodies-in-the-street"
+    },
+    {
+      "title": "UNITED24 Media - How Is War Affecting Ukraine’s Gen Alpha? 48 Hours in One Town After Russian Occupation",
+      "url": "https://united24media.com/war-in-ukraine/how-is-war-affecting-ukraines-gen-alpha-48-hours-in-one-town-after-russian-occupation-25004"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "oleschky",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Maqj7WmNlkQY_S5RZPRulO5IFrHGRiulWwZzosQb05zyQySI1YNLi8T_Kp8",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A rare glimpse of daily life in Russian-occupied Oleshky: starvation, drones and bodies in the street",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Maqj7WmNlkQY_S5RZPRulO5IFrHGRiulWwZzosQb05zyQySI1YNLi8T_Kp8"
+      },
+      {
+        "title": "How Is War Affecting Ukraine’s Gen Alpha? 48 Hours in One Town After Russian Occupation",
+        "source": "UNITED24 Media",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCuDGtrhhimgdOY8i_dr9bf0YxjQeg0I4o8CCOILVryZATfhJ8828UbQ9iFfI"
+      },
+      {
+        "title": "Generation-Є Emerges as Ukraine’s Drone War Reshapes a Nation",
+        "source": "Kyiv Post",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-5VQCVNPCCp-lz9Yp5-6bLxU4ikk4L1u3lXHlTynoxBh2Sr5rVF1j7YvyI5E"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "1c09574356ea500f",
+  "created_at": "2026-12-25T01:18:02.429158+05:30"
+}

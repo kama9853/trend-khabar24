@@ -1,0 +1,117 @@
+{
+  "title": "Microsoft Issues Mitigations for Unpatched Windows SMB Flaw",
+  "description": "Microsoft has confirmed an unpatched vulnerability in Windows SMB, identified as CVE-2026-126983, and provided recommended mitigations for users.",
+  "category": "Technology",
+  "image_query": "Windows server security, cybersecurity warning, computer network protection",
+  "keywords": [
+    "windows smb flaw",
+    "CVE-2026-126983",
+    "windows security update",
+    "smb signing vulnerability",
+    "microsoft security advisory"
+  ],
+  "paragraphs": [
+    "Microsoft has issued a warning regarding an unpatched vulnerability in the Server Message Block (SMB) protocol, tracked as CVE-2026-126983. The flaw affects Windows 11 and Windows Server, potentially allowing attackers to forge signed traffic and gain unauthorized access to shared files.",
+    "While a permanent patch is currently in development, Microsoft has provided official mitigations to help users protect their systems. Security experts and the company advise administrators to apply these workarounds immediately to secure their environments against potential exploitation."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Hacker News - Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    },
+    {
+      "title": "BleepingComputer - Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+      "title": "The Register - Apply mitigations now for this unpatched Windows SMB bug",
+      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+    },
+    {
+      "title": "BetaNews - Microsoft offers up mitigations for unpatched Windows SMB flaw - BetaNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzTUZmczFQMGlQbWQ0WmVPa0t5aFBuWk92SUJFZENDeTd1VTRqYlcxUVAyT2hwdTc2YXNGRzU1dDhOWlEwdWlPVjRFa0szYURqTHhFR1AtT0VLajhVdmdEd2lJSzF5NVNhbWRlaEVyakgtb2lXUmpn?oc=5"
+    },
+    {
+      "title": "Rescana - Microsoft Windows SMB Signing Flaw Lets Attackers Forge Signed Traffic: Mitigate Now - Rescana",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxqNmNMUVhTWXRJakdMUEdleHZBZEt4OHRsbEF5d09rUnBhZUJOWW9VMHhwRGdrYjZhVWVrMHJPZkhhM0Jta1A3dkJKanJJdUQ0QjNVRlZIWGVoRkR1alVtR1d2NVNEWHdrTkFpSnVqMEt0ZlNIWGpWTkR4b2otQ3pZbzY3cjFZOXBXSl8ydzBCZlFkdXlXdFUyZUJXWmFRaVFfVWRGbFctNGdMWnFybm52VQ?oc=5"
+    },
+    {
+      "title": "Neowin - Microsoft confirms unpatched SMB flaw impacting Windows 11 and Server, fix in development - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWZtSW1nSDUzMWt1LUFfX3lud09aTnJPNFVxR25RT09WdDZfNF9TOFRoZUdFSFdhQl9qX1FST29feV9kTEpxd1lFTXFWQWhHN05iYTBGOWZLWjBKMUhZQV9wbGxRUllVZUZzU2kxdnM0NEQ5X1BmZTNoQ1RDTERhVWNjVk5WYW1WTHBqUnRWR19vd3ItaFpFaURReWhPX29JTXNWcklPMjg3Mm4xVlBpa0NwbEJMbkxz?oc=5"
+    },
+    {
+      "title": "Meteora Web - CVE-2026-126983 SMB Flaw Unpatched. How to Protect Yourself - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2dxWE1RZmU5RS1iQ2JUZVBub19sVkdQY19FSUZudnQ2dk56WExmNlpOMUVxX0t1dnVNNlFtLWh1b2c3aC1GQlVsQmtFanpvM2RnV3BWWnltMTA1clBWMGJVeXRpR3hBSWhRV3RjZlJaZ1lKbWtjWE1WWFRiOW5YS2NxUnNwQm9zZHhuYXZzUTFLZ2FCWkxjQQ?oc=5"
+    },
+    {
+      "title": "CyberSecurityNews - Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BZ0d2VlNNX2swcFBBLTJsRGlKWkI5MVM4VXVzYVRUdUFnb1F2Tjc1dGVreWF6aGdxWnJTcWFQbUFjSXdGSUpqMnhoN0dWOFFlV2s4SGczRHBaUnhtS2drN1QwSm9rWXBTbHBOT0JQaFdDWW5oWncw0gF8QVVfeXFMUEpkSjhKcGR0bWpVUkNnOFNyMmR0YmdmcXNsRl9PaDBxVk1YMnJQdC1FNExNWm8zem5EbGdfaVp2a3VBY1I5ckFwWkIzcDJpX0kyME9JNVVWTjgxQjhvNTMtblNuVWUxS0RTcDk1eE1TNE5TeXBHQlNUYXJhdw?oc=5"
+    },
+    {
+      "title": "MLQ.ai - Microsoft issues workarounds for unpatched Windows SMB flaw CVE-2026-126983 - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY01pYnZjOWpTRnNoM0lCc2R2M3RkMnNONUoyT3g5ODNGQm1lMEl2WWRCcEVIM29VOGI2Sl9JVG9seDFaQnpsQ2tkUnlKTlFfMThncVNPWk8tandLV1RaRWZKU1Nza0hQVUV4UXJONzRMc3ZYTE1wRlBZT3VEM0hmSmpWZFNoODdCZ1RQaVNWd0hLNW9ZWFFORjgtM0I?oc=5"
+    },
+    {
+      "title": "The Defiant - Microsoft Warns of Unpatched Windows File-Sharing Flaw - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWNDWEtqdnV4ZUtKM053YllmN2Zwc3ZYejExbUM5NHhtYTk3U0YxMmVrUW1qR04yNENqeC1wbTl6bGlCaUVfYXlxZFo0c2J2UGFmUjB2OWZ0SmdsNmFDeFRlUjd6MmM4VW1vanppTlRsMmRqRWxGV3R2SXFHZ3FCXzN4eERFMFJsbWZYcldwQzB1MHZzY0hRcW5LbXA?oc=5"
+    },
+    {
+      "title": "Pasquale Pillitteri - Windows SMB vulnerability with no patch lets attackers forge signatures - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRU1wVTZ4anFzZ29GVTRNY0NvZ2VULTdXMWItWXROV2hjSzgwcWVOU1czcXJCZGFXOU00a0NpUEhzcDMtTU1FNkZEdUJhY0RlQXhGVVEtSE9CSzFPTWlkeTk0QmMyX3RnOEpwLUVoR21yTG93Xy1YVHo2bl9ENXUzMW93V21lTm1UM0Q2ZmhIdldOMlpjMUhjRVJvMjFPT0tGYm9SaWpB?oc=5"
+    },
+    {
+      "title": "Windows Forum - CVE-2026-126983: Windows SMB Signing Flaw Unpatched; Encryption and Multichannel Workarounds - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMElOaUI3MFU2QjVwS3lscHJRTnN2dGc2QVZKVGZoRm40Y1BXaExMREVveno0Vkxnc25idnM4YjY4VnFwSmdIR1g2czdEcy1YaHNMZGhpYnJaWkJiM2pBSUtWX3Ffb3ZBbHlSaVVWeDUxZ2J1M2d3QllXNVJHZmpZMGM3a0dwOEtGMXB4dUJCcWd2STk3ajZhSXlXLXdRbEZRb1lFaEVTS1Rxc2NSSzh0UjNUZmo2Y21SYy1pRV9pakxQWmFyeElv?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "windows smb flaw",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcJ3fkGFaffEJZ93ojDm3liMaJnQVUoYl7um_SvDl3HqRvnowfkiri_M0d3hc",
+    "source": "The Hacker News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "source": "The Hacker News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcJ3fkGFaffEJZ93ojDm3liMaJnQVUoYl7um_SvDl3HqRvnowfkiri_M0d3hc"
+      },
+      {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "source": "BleepingComputer",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt_woao1NkZpCsLGI4gpJjn0Io-aGSZ5QSER3EQpbR-2fVqo5HqKGmyqDeYCU"
+      },
+      {
+        "title": "Apply mitigations now for this unpatched Windows SMB bug",
+        "source": "The Register",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrpMdrIJ3dAxEdxik2x6WmAwChAtpEP_n1elO43Adb-JSNlrxpfU0ryupEYec"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "5a0cac6c6f9504d2",
+  "created_at": "2026-12-25T01:16:40.042080+05:30"
+}

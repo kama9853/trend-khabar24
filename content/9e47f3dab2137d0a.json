@@ -1,57 +1,58 @@
 {
-  "title": "Roblox faces federal lawsuit over child safety and privacy concerns",
-  "description": "The US Federal Trade Commission has launched a lawsuit against Roblox and its CEO, alleging failures in child safety and privacy protections.",
-  "category": "Technology",
-  "image_query": "Roblox logo, Federal Trade Commission building, child online safety, digital privacy",
+  "title": "Roblox Faces Federal Lawsuit and $75 Million Texas Settlement Over Child Safety",
+  "description": "Roblox is facing a lawsuit from the US Federal Trade Commission and has agreed to a $75 million settlement with Texas regarding child safety and predator risks.",
+  "category": "Technology News",
+  "image_query": "Roblox logo, courtroom, digital safety, technology regulation",
   "keywords": [
     "Roblox lawsuit",
-    "FTC Roblox",
-    "Roblox child safety",
-    "Roblox privacy concerns"
+    "Roblox child safety settlement",
+    "FTC Roblox lawsuit",
+    "Roblox Texas settlement",
+    "Roblox safety concerns"
   ],
   "paragraphs": [
-    "The United States Federal Trade Commission (FTC) has initiated legal action against the gaming platform Roblox and its CEO. The lawsuit alleges that the company made \"empty promises\" regarding child safety and failed to adequately protect the privacy of its younger users.",
-    "According to reports from multiple outlets, including The Guardian and the BBC, the federal government has joined state-level efforts in this legal challenge. The lawsuit centers on claims that the platform has not met necessary standards for safeguarding children, marking a significant escalation in regulatory scrutiny for the company."
+    "The gaming platform Roblox is facing significant legal challenges regarding its child safety practices. The US Federal Trade Commission (FTC) has initiated a lawsuit against the company and its CEO, alleging that the platform made misleading claims regarding the safety of children on its service, including concerns over predator risks.",
+    "In a separate development, Roblox has reached a $75 million settlement with the state of Texas to resolve a child safety lawsuit. According to reports, the agreement includes requirements for the company to implement new child-safety measures. The federal government has also joined various states in legal action against the platform for the first time."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3,
+    5,
     6,
-    7,
+    9,
     10,
-    12
+    11
   ],
   "sources": [
-    {
-      "title": "The Guardian - Federal government joins states for first time in lawsuit against Roblox",
-      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
-    },
     {
       "title": "BBC - FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "url": "https://www.bbc.com/news/articles/c6zxxg4n80wvo"
     },
     {
-      "title": "The Canberra Times - Roblox sued over child safety and privacy",
-      "url": "https://www.canberratimes.com.au/story/9413141/roblox-sued-over-child-safety-and-privacy/"
+      "title": "The Guardian - Federal government joins states for first time in lawsuit against Roblox",
+      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
     },
     {
-      "title": "TechRepublic - Roblox Faces FTC Child Safety Lawsuit: What Users Should Know - TechRepublic",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVjgtVFVZeUJMRE1PWUdObkVWX3VLYzJ0SEpKYTc2LUFLdDkwNzcxZVptN0hVdVBoSlJRYWpKa182TG5PajJPZnNlMWNGSDluQ0JTZE9feVkzU3EwNmJZczYyY1RORjJVU2pkQ1ZRYUVEeWlUSVNYVmNLbndpX2M?oc=5"
+      "title": "TechCrunch - Roblox to pay $75M to settle Texas child safety lawsuit - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0FiMFZDZ1FBM1Z5dzJEYlBDQXhOd2ZibU5pQ0V2MGVfR3l4MC1BNGR3Yl9sZTRxSXZ6ZGdTcnVfMHFnTUtHUldZUktRSk9DNlVJQ2lsOVNBYjhxdDZEMjFTZXp2cVZwRXJiOE1aLXc0UUFTeXRCYUEyb1Q0T1ZQRm9DMUUxd2FFNDF3UVYyQVFvN28?oc=5"
     },
     {
-      "title": "AppleInsider - Roblox sued by FTC over ongoing child safety concerns - AppleInsider",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0tybGwtTldGcjM3U1Y5bHhMb0M5S2dpMUNuQnZhYkJmRjJQZUxpS3hUR0FnUGdabk43RE02SEswM0NrbEg2MkNZbEhWdDhEQUxycjFjNURpa1dJQ0Jtdld4YkxmSUVBU1FCT3haY0ZPUFRqV0xkTUNITllPNmxKZTVCazRtZGlpdkZjY1R1RnFxRFREVmlKYThPYmI?oc=5"
+      "title": "Bitdefender - FTC sues Roblox over child safety and predator risks - Bitdefender",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5td191WlVIa3IxaVN1OUYyOHBDMmhyUjZLRU5FajUwTjBWQ2FfeDRQRW8ycWFYQTBYeDNaUFNBUzhmM3lmTTNJNHR2U1Vwb0xIRkFvbEJTWTRHd2RpTlFhcnZxSzRGRWdqeHVLRG1oTzA3UVRzUDBxVg?oc=5"
     },
     {
-      "title": "Tubefilter - The FTC says Roblox failed kids - Tubefilter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YRHdDd1F0ekhqa1hLS0VUSkFYYmU0dmtoYl9wTWlGMWVobUk1VUU0b2lLMEl1eE5QWl9DZ1A3ZWNNaXlpeDFkQ2RtTjNvMnBBQnJ3SmVfX2hwZHMydkQ5NHZIbm12V3lWUHg3b3FaWnpEU1llNHp4MnV3?oc=5"
+      "title": "Reuters - Roblox agrees to pay $75 million in Texas child safety lawsuit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUJ3VE5EQmJaQ0NCa3FkVW1xaG5nelk2M1djbUkxbnZqTzQxdFRRSjZXY2dGNVg3MmxmbEZDU1MxNE5qbU5hLS15V29GeTE1UjNoTWdqdWtLWEpsMEhZZjZBMHZiU3FJcFM5M0phUm45STZ2N3lQWG1IcDdlc0sxcU9NR0RNbURmVFdWTG1LUEhNNm1XcFBqSXhJYjRWREdDZmhoTXY5bnpjdXpw?oc=5"
     },
     {
-      "title": "CyberInsider - FTC sues Roblox and its CEO over alleged child privacy and safety violations - CyberInsider",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RSjJrYnNUMlZpZXZPVFRsS1BRc0VPd2QyaUNTV2gwbnl4ZlpCeEM4U0FSWl9NTnNWRUpvcEZNVGg5bUNkS29rcldmaTFfd3J2RTUyQnR3dTdKX01SWFg0QTk5TE5mY19Jb1B6VW96d2QwMm9IUDRQUVc2dGE1dw?oc=5"
+      "title": "Digital Watch Observatory - Texas and Roblox reach $75 million child safety settlement - Digital Watch Observatory",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UUXdqdkU2V2J2VVlWajZ0UEJMVlIwUzlzTHZfamdpUTJBZmpETC01eUh5bFJpUlI5OGx2TUxOWVlZVDZLWXBrZkhuejllYk1tMjhaOWhRSFA2R2UzSVVxSXdJLW9fN2Zlek1LY3VPYw?oc=5"
+    },
+    {
+      "title": "WeRSM - Texas Roblox Settlement Requires New Child-Safety Measures - WeRSM",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSeUpJeXJadkNsRktNWXlrc3BxV1NDQmJ2NjVTOUJTc3lBWGdzUkpvcXlsZ2V6RXh0VDZXRkVFbDM4MnhYUnZ6ZkM2dTFKZzJsSEJWMGlKTUlYWFR6OUxLejlGRmFTZlkybktNZVJHN3Vodw?oc=5"
     }
   ],
   "published": false,
@@ -60,32 +61,32 @@
   "geo": "AU",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "roblox",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Wed, 23 Dec 2026 08:20:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 08:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Dsh3eDTDDlTuPIT4qO-tW6ZPGRglQVReIEVtSgdeE39TOx5de7oqcxp8CH4",
-    "source": "The Guardian",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQtgI0L_PAdKj7Eo-x0ScYb3dy-U1khShEZvZbwb1DUnQ8OT_-9B1WlJFvk0",
+    "source": "BBC",
     "publish_allowed": false,
     "related": [
-      {
-        "title": "Federal government joins states for first time in lawsuit against Roblox",
-        "source": "The Guardian",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Dsh3eDTDDlTuPIT4qO-tW6ZPGRglQVReIEVtSgdeE39TOx5de7oqcxp8CH4"
-      },
       {
         "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
         "source": "BBC",
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQtgI0L_PAdKj7Eo-x0ScYb3dy-U1khShEZvZbwb1DUnQ8OT_-9B1WlJFvk0"
       },
       {
-        "title": "Roblox sued over child safety and privacy",
-        "source": "The Canberra Times",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR71U9hKnoSbhhS2tsbCqYsz0JdwqwWhaZ-NaVYXBA4Yz6ud6-E67k_k10t_SE"
+        "title": "Federal government joins states for first time in lawsuit against Roblox",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Dsh3eDTDDlTuPIT4qO-tW6ZPGRglQVReIEVtSgdeE39TOx5de7oqcxp8CH4"
+      },
+      {
+        "title": "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit",
+        "source": "Montana Free Press",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqqxzJaMo3qCaSQyybdI8XdzV2bxnAiuChp7j1PlyiMyE5n5Rg4ilMl4Cwtdc"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "9e47f3dab2137d0a",
-  "created_at": "2026-12-24T00:18:12.790008+05:30"
+  "created_at": "2026-12-25T01:25:58.766926+05:30"
 }

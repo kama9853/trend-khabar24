@@ -1,0 +1,104 @@
+{
+  "title": "Aktuelle Nachrichten aus Reutlingen: Von Feierlichkeiten bis zu Personalentscheidungen",
+  "description": "Ein Überblick über aktuelle Ereignisse in Reutlingen, darunter der Heilige Morgen, personelle Veränderungen bei der Polizei und regionale Wirtschaftsnachrichten.",
+  "category": "Regionales",
+  "image_query": "Reutlingen city center, German police station, Christmas celebration",
+  "keywords": [
+    "Reutlingen Nachrichten",
+    "Heiliger Morgen Reutlingen",
+    "Polizeipräsidium Reutlingen",
+    "Regionales Reutlingen"
+  ],
+  "paragraphs": [
+    "In Reutlingen versammelten sich am Heiligen Morgen tausende Menschen, um gemeinsam zu feiern. Parallel dazu gab es offizielle Mitteilungen des Innenministeriums Baden-Württemberg sowie der Landesregierung über einen neuen Polizeipräsidenten für das Polizeipräsidium Reutlingen.",
+    "Darüber hinaus wurde das Unternehmen Lifeye mit dem Local Hero-Preis der Wirtschaftsförderung ausgezeichnet. In anderen Bereichen der Region berichteten Medien zudem über eine Frostwarnung für den Kreis Reutlingen sowie über Ermittlungen nach einem Brandfall."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    9
+  ],
+  "sources": [
+    {
+      "title": "gea.de - Tausende Feiernde beim Heiligen Morgen in Reutlingen",
+      "url": "https://www.gea.de/reutlingen_artikel,-tausende-feiernde-beim-heiligen-morgen-in-reutlingen-_arid,7180285.html"
+    },
+    {
+      "title": "Baden-Württemberg - Neuer Polizeipräsident beim Polizeipräsidium Reutlingen",
+      "url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neuer-polizeipraesident-beim-polizeipraesidium-reutlingen-1"
+    },
+    {
+      "title": "Innenministerium Baden-Württemberg - Neuer Polizeipräsident beim Polizeipräsidium Reutlingen",
+      "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/neuer-polizeipraesident-beim-polizeipraesidium-reutlingen"
+    },
+    {
+      "title": "RTF.1 Regionalfernsehen - Lifeye gewinnt Local Hero-Preis der Wirtschaftsförderung - RTF.1 Regionalfernsehen",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vUXBUdGpRMHpiZUZEcl9qTk9pNXF4X2x3TENaQjFpYlpPZExaUExRNzZwdkFuT2txWU81QlFaNmNsRUwzb0RBUnZVczAtdw?oc=5"
+    },
+    {
+      "title": "Wochenblatt Reporter - Ermittlungen nach Brand in Reutlingen: Täter unbekannt - Wochenblatt Reporter",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1hZMXNrdmlTTDNyMG41NHFkNERlbEM3a2ZYVnZZX0FnUFdhNVBnWnNFcU9VQWRsYXFCek40MXRuLXdYcnZCdlBjYWhscGN4Um5BTDVLb0lrWGpyX2NWWWFkeUh5RUd2S2hrR05YNU1kX09mQWlpZkRSN1lGci1MMUx0VFBwcUIxR1RjNjl4N09aWGxWejI5cC1QTlhPZ0RwUWh3Qkt6dmNvaVlQejZR?oc=5"
+    },
+    {
+      "title": "tixio - Nachrichten - Für den Kreis Reutlingen, den Kreis Biberach und weitere Gebiete: Warnung vor leichtem Frost - tixio - Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNazZ6Zi1rei1DSWxvdjZrSEY1eFpqd0QyMnlSZmtuOWF1cDZBbWNkX1Y3QU9xVm5uQnhnb1FaZmN6YzkyRkcxSE1EUjlyVTdIX3VDeUcyNWxOQ0llLWNGWlVYaW1DZUFJSnNfUHB5UmRkcWxwMmpWQzFKX2ktaUJ6a1Z2bDEzODA0Zm1oYzNIcy1YNE5xVEFuMHR3aUhfb3pKandFTXctSEFvOXJYdUNrRkFxWEJJY3pwQkNCRDNRbUxEalE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "reutlingen",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlZYOWqW5LZDnslhp6FHwzjSyH65WsG1FOhNh6BieQArOyvMVtGMFrds-x43M",
+    "source": "gea.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tausende Feiernde beim Heiligen Morgen in Reutlingen",
+        "source": "gea.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlZYOWqW5LZDnslhp6FHwzjSyH65WsG1FOhNh6BieQArOyvMVtGMFrds-x43M"
+      },
+      {
+        "title": "Neuer Polizeipräsident beim Polizeipräsidium Reutlingen",
+        "source": "Baden-Württemberg",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTjQ6G28aFaa1LmubzKR0JA_hvsMIlD-uLR0T4Uvwj0xwcBkmRcsFXGDTorP8"
+      },
+      {
+        "title": "Neuer Polizeipräsident beim Polizeipräsidium Reutlingen",
+        "source": "Innenministerium Baden-Württemberg",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTjQ6G28aFaa1LmubzKR0JA_hvsMIlD-uLR0T4Uvwj0xwcBkmRcsFXGDTorP8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "cc3e374311fd5098",
+  "created_at": "2026-12-25T01:21:09.427779+05:30",
+  "image": {
+    "path": "images/cc3e374311fd5098.jpg",
+    "image_version": 18,
+    "alt": "Aktuelle Nachrichten aus Reutlingen: Von Feierlichkeiten bis zu Personalentscheidungen",
+    "source": "gea.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 301,
+    "original_height": 168,
+    "output_width": 301,
+    "output_height": 168
+  }
+}

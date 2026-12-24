@@ -1,30 +1,25 @@
 {
-  "title": "ゲオの「初売り 2027」が元日より開催決定、中古Switch2本体などが特価に",
+  "title": "ゲオの「初売り 2027」が元日より開催、中古Switch2本体などが特価に",
   "description": "ゲオが2027年の初売りセールを元日より開催することを発表しました。中古のSwitch2本体などが特別価格で販売される予定です。",
   "category": "経済",
-  "image_query": "Geo store, video game console, retail sale",
+  "image_query": "GEO store front Japan, video game retail store",
   "keywords": [
     "ゲオ初売り",
     "ゲオ初売り2027",
-    "ゲオセール",
-    "Switch2中古"
+    "Switch2 中古",
+    "ゲオ セール"
   ],
   "paragraphs": [
-    "ゲオは、2027年の「初売り」セールを元日より開催することを発表しました。今回のセールでは、中古のSwitch2本体が特価で販売される予定です。",
-    "この情報はGAME Watchやライブドアニュースなどの各メディアで報じられており、年末年始の商戦に向けた取り組みとして注目されています。"
+    "ゲオは、2027年の「初売り」セールを元日より開催することを発表しました。ライブドアニュースおよびエキサイトの報道によると、今回のセールでは中古のSwitch2本体が特価で販売される予定です。",
+    "なお、同社はクリスマス期間中にも店舗にて中古ゲームソフトなどを対象としたセールを実施しており、年末年始にかけてゲーム関連商品の販売に注力しています。"
   ],
   "verified": true,
   "requires_review": false,
   "source_ids": [
-    1,
-    4,
-    5
+    3,
+    4
   ],
   "sources": [
-    {
-      "title": "GAME Watch - 中古のSwitch2本体が特価！ゲオの「初売り 2027」元日より開催",
-      "url": "https://game.watch.impress.co.jp/docs/news/2167839.html"
-    },
     {
       "title": "ライブドアニュース - 中古のSwitch2本体が特価！ゲオの「初売り 2027」元日より開催 (2026年12月24日掲載) - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DUmdYWm9paGRqRnctNFB4ZlNpRDVEb0pNN1VCV2hvcHlRRHlMeG1ILTZYbnpqclRJUU8zTVZhcEt5TWw3d09WeG1lV2w5Z2t2TThvRUIxYUdzWWpoNUE?oc=5"
@@ -34,7 +29,7 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLQVkzc3FnNnIzZEZqZk1mNl9aS2FmUkhGcGpkQnN2eWlBWDVUcWFGaXNTUkNHSVVQSDQ1YU9ndjZwTFFVMkQ3V3J4cnp2RzJOLV80M1FMSEpPRUsxcnF3LV9FUHV0aFlkV1VBcTE3SHp4aGY1WnNZ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ja",
   "country": "Japan",
   "geo": "JP",
@@ -44,28 +39,46 @@
   "trend_search_min": 500,
   "trend_date": "Thu, 24 Dec 2026 07:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0y12oGSmg3XjX879FVO6tLQs_L8w-niUZpl1CsoCqEjd30DFesug-348v21Q",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJsxzJRa72EO65HTr7xn0atKNATQs3SRArIiwPaRdxHrS1rbNVUEzlHi4K67g",
     "source": "GAME Watch",
     "publish_allowed": false,
     "related": [
       {
-        "title": "中古のSwitch2本体が特価！ゲオの「初売り 2027」元日より開催",
+        "title": "「GEO クリスマス SALE 2026」が本日12月25日まで Switch2「ドラゴンクエストVII リイマジンド」など中古ソフトもお買い得",
         "source": "GAME Watch",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0y12oGSmg3XjX879FVO6tLQs_L8w-niUZpl1CsoCqEjd30DFesug-348v21Q"
-      },
-      {
-        "title": "クリスマスにまだ間に合う！『桃鉄2』3,608円に『桃鉄ワールド』2,728円、『スーパーマリオワンダー』『世界樹の迷宮I・II・III』は3,058円に─ゲオ店舗のセールを現地調査（インサイド）",
-        "source": "Yahoo!ニュース",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvO7QHrT0lsrZRtb1_CVjL6g9vdXX5Ws5IJbYIt9vHoMJxI9bZDjfSIyvRd3A"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJsxzJRa72EO65HTr7xn0atKNATQs3SRArIiwPaRdxHrS1rbNVUEzlHi4K67g"
       },
       {
         "title": "『ビースト・オブ・リンカネーション』『ユニコーンオーバーロード』が2,178円！『サイレントヒルf』『真・女神転生VV』は3,278円に─ゲオ店舗のクリスマスセールを実地調査",
         "source": "インサイド",
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO9F1uDUmVFt4kyfD8eRW10o-D_y6HBR5RH7EpijtR0saebTjBZaVkZibftDE"
+      },
+      {
+        "title": "中古のSwitch2本体が特価！ゲオの「初売り 2027」元日より開催",
+        "source": "Excite エキサイト",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdftAC_pPwW3xT4c7e6C2MTJO9FALZvoIZ6yTU9-tdvNo3tfb0QSfRE04KYRI"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "93129ddc47c6f0c0",
-  "created_at": "2026-12-24T23:16:16.650733+05:30"
+  "created_at": "2026-12-25T01:21:45.155128+05:30",
+  "image": {
+    "path": "images/93129ddc47c6f0c0.jpg",
+    "image_version": 18,
+    "alt": "ゲオの「初売り 2027」が元日より開催、中古Switch2本体などが特価に",
+    "source": "GAME Watch",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 256,
+    "original_height": 197,
+    "output_width": 256,
+    "output_height": 197
+  }
 }

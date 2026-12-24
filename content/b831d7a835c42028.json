@@ -1,0 +1,90 @@
+{
+  "title": "Strong Winds Cause Power Outages Across Quebec",
+  "description": "High winds have left thousands of households in Quebec without electricity, with significant outages reported in Montérégie and Drummondville.",
+  "category": "News",
+  "image_query": "power lines storm damage Quebec, electrical repair crew, downed power lines",
+  "keywords": [
+    "panne d'électricité Québec",
+    "Montérégie pannes",
+    "Drummondville électricité",
+    "Hydro-Québec pannes",
+    "forts vents Québec"
+  ],
+  "paragraphs": [
+    "Strong winds have caused widespread power outages across Quebec, leaving more than 40,000 households without electricity, according to reports from Le Journal de Montréal. The Montérégie region has been particularly affected by the weather conditions.",
+    "In Drummondville, more than 2,400 addresses were reported to be without power as of Christmas Eve, as noted by Vingt55. Additionally, L'Express de Drummondville reported that a section of Boulevard Patrick was closed due to downed power lines caused by the severe weather."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Montréal - Forts vents: plus de 40 000 foyers sans électricité, majoritairement en Montérégie",
+      "url": "https://www.journaldemontreal.com/2026/12/24/forts-vents-plus-de-40-000-foyers-sans-electricite"
+    },
+    {
+      "title": "L'Express de Drummondville - Une portion du boulevard Patrick fermée en raison d’une chute de fils électriques",
+      "url": "https://www.journalexpress.ca/faits-divers/une-portion-du-boulevard-patrick-fermee-en-raison-dune-chute-de-fils-electriques/"
+    },
+    {
+      "title": "Vingt55 - Pannes de courant à Drummondville : plus de 2 400 adresses privées d’électricité à quelques heures de Noël en raison des forts vents – Vingt55",
+      "url": "https://vingt55.ca/pannes-de-courant-a-drummondville-plus-de-2-400-adresses-privees-delectricite-a-quelques-heures-de-noel-en-raison-des-forts-vents/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "électricité",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb3zTF5BtAqmjCtT4u_2QyEdq5_-lp8-wv-lUOhJNxPnl5mN0gIGJsw9C_bJs",
+    "source": "Le Journal de Montréal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Forts vents: plus de 40 000 foyers sans électricité, majoritairement en Montérégie",
+        "source": "Le Journal de Montréal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb3zTF5BtAqmjCtT4u_2QyEdq5_-lp8-wv-lUOhJNxPnl5mN0gIGJsw9C_bJs"
+      },
+      {
+        "title": "Une portion du boulevard Patrick fermée en raison d’une chute de fils électriques",
+        "source": "L'Express de Drummondville",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTesI8iS-YHs0AOYjiLOg0HrEco8QnjugLjNG6xOsbqio6yBE_SIPKwWL7_E3A"
+      },
+      {
+        "title": "Pannes de courant à Drummondville : plus de 2 400 adresses privées d’électricité à quelques heures de Noël en raison des forts vents – Vingt55",
+        "source": "Vingt55",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCAKEDUmnfwm8KM995l7A2knA8oJCxyPdAokLFirlRxJKRQhWYMCfRYFq_4EY"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "b831d7a835c42028",
+  "created_at": "2026-12-25T01:15:04.609150+05:30",
+  "image": {
+    "path": "images/b831d7a835c42028.jpg",
+    "image_version": 18,
+    "alt": "Strong Winds Cause Power Outages Across Quebec",
+    "source": "Le Journal de Montréal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
