@@ -1,42 +1,53 @@
 {
-  "title": "প্রধানমন্ত্রীর সম্ভাব্য ভারত সফর নিয়ে কূটনৈতিক আলোচনা",
-  "description": "বাংলাদেশের প্রধানমন্ত্রীর আসন্ন ভারত সফর এবং দুই দেশের দ্বিপাক্ষিক সম্পর্ক নিয়ে বিভিন্ন মহলে আলোচনা চলছে।",
-  "category": "রাজনীতি",
-  "image_query": "Bangladesh Prime Minister, India-Bangladesh flag, diplomatic meeting",
+  "title": "শেখ হাসিনার সম্ভাব্য ফেরা নিয়ে জল্পনা ও ভারত-বাংলাদেশ সম্পর্ক",
+  "description": "শেখ হাসিনার দেশে ফেরার দাবি এবং ভারত-বাংলাদেশ সম্পর্কের সাম্প্রতিক বিভিন্ন দিক নিয়ে প্রকাশিত খবরের সারসংক্ষেপ।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "Sheikh Hasina, Bangladesh India border, diplomatic relations",
   "keywords": [
-    "প্রধানমন্ত্রীর ভারত সফর",
+    "শেখ হাসিনা",
     "বাংলাদেশ ভারত সম্পর্ক",
-    "তারেক রহমানের ভারত সফর",
-    "দ্বিপাক্ষিক আলোচনা"
+    "পেট্রাপোল সীমান্ত",
+    "ভারত থেকে ডিজেল আমদানি",
+    "চিকিৎসা ভিসা"
   ],
   "paragraphs": [
-    "বাংলাদেশের প্রধানমন্ত্রীর ভারত সফর নিয়ে নতুন করে কূটনৈতিক মহলে আলোচনা শুরু হয়েছে। বিভিন্ন গণমাধ্যমের প্রতিবেদন অনুযায়ী, এই সফরটি ২০২৭ সালের শুরুর দিকে হতে পারে বলে ধারণা করা হচ্ছে। এর আগে থেকেই দুই দেশের দ্বিপাক্ষিক সম্পর্ক আরও সুদৃঢ় করার বিষয়ে বিভিন্ন পর্যায় থেকে প্রত্যাশা ব্যক্ত করা হয়েছে।",
-    "পাশাপাশি, বিএনপির ভারপ্রাপ্ত চেয়ারম্যান তারেক রহমানের ভারত সফর নিয়েও বিভিন্ন সংবাদমাধ্যমে আলোচনা উঠে এসেছে। তবে এসব বিষয়ে বিভিন্ন গণমাধ্যম ভিন্ন ভিন্ন প্রেক্ষাপট তুলে ধরলেও, সরকারিভাবে সফরের চূড়ান্ত সময়সূচী বা এজেন্ডা নিয়ে বিস্তারিত তথ্য এখনো নিশ্চিত করা হয়নি।"
+    "শেখ হাসিনার দেশে ফেরা নিয়ে বিভিন্ন মহলে জল্পনা তৈরি হয়েছে। আনন্দবাজার পত্রিকা ও বাংলা ট্রিবিউনের প্রতিবেদন অনুযায়ী, হাসিনার ঘনিষ্ঠ মহলের দাবি অনুযায়ী তিনি শনিবার দেশে ফিরতে পারেন এবং এ বিষয়ে পেট্রাপোল সীমান্তে জড়ো হওয়ার বার্তা দেওয়া হয়েছে। তবে বিবিসি বাংলার প্রতিবেদনে এই ঘোষণার বাস্তব ভিত্তি নিয়ে প্রশ্ন তোলা হয়েছে।",
+    "অন্যদিকে, ভারত ও বাংলাদেশের দ্বিপাক্ষিক সম্পর্কের বিভিন্ন দিক নিয়ে খবর পাওয়া গেছে। এর মধ্যে রয়েছে ভারতের নুমালিগড় থেকে ডিজেল আমদানি, চিকিৎসা ভিসার মেয়াদ এক বছর করা এবং সীমান্তে যুবদলের মিছিলের মতো ঘটনা। এছাড়া, সেনাপ্রধানের সঙ্গে অজিত দোভালের বৈঠকের খবরকে ভারত 'ভুয়া' বলে অভিহিত করেছে।"
   ],
-  "verified": true,
+  "verified": false,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    8,
-    12
+    3,
+    7,
+    9,
+    11
   ],
   "sources": [
     {
-      "title": "প্রথম আলো - তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা, সম্পর্ক স্বাভাবিক করার চেষ্টা",
-      "url": "https://www.prothomalo.com/bangladesh/oj5m6mifvn"
+      "title": "Anandabazar Patrika - ‘আমি আসব, শনিবার রাতের মধ্যে সবাই পেট্রাপোলে জড়ো হও’, বার্তা হাসিনার! ঘনিষ্ঠের দাবি, প্রত্যাবর্তন হবে সড়কপথে",
+      "url": "https://www.anandabazar.com/world/sheikh-hasina-may-return-to-bangladesh-on-saturday-claims-her-aide-awami-league-chief-shares-virtual-message-too-dgtl/cid/1735113"
     },
     {
-      "title": "The Daily Ittefaq - আবারও আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
-      "url": "https://www.ittefaq.com.bd/826924/%E0%A6%86%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%93-%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%B8%E0%A6%AB%E0%A6%B0"
+      "title": "Bangla Tribune - শনিবারই দেশে ফিরছেন শেখ হাসিনা, জানালো এএফপি",
+      "url": "https://www.banglatribune.com/foreign/asia/989423/%E0%A6%B6%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2%E0%A7%8B-%E0%A6%8F%E0%A6%8F%E0%A6%AB%E0%A6%AA%E0%A6%BF"
     },
     {
-      "title": "Jamuna Television - প্রধানমন্ত্রীর ভারত সফর নিয়ে ফের আলোচনা, সম্ভাব্য সময় জানুয়ারি - Jamuna Television",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhMzNmZjYzWUtleF9HN01OTU9QNzkxLU03NlcxaVpYYUhOSTJZSWFBLU5uTjBKaHlRN193cEhqNlV3cmt4Rms0Z0ZhRTBPLXZmOFBaeQ?oc=5"
+      "title": "BBC - শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o"
     },
     {
-      "title": "Ajker Patrika - ২০২৭ সালের শুরুতে ভারত সফরে যেতে পারেন প্রধানমন্ত্রী: এএনআই - Ajker Patrika",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ySFRobDFMVldBek5xOV9ENS1qc012bnliVGN5eWxuYjBpRnlYOFFXbkl3emN6bF9pQlpEaXlzVWhlTzRaNWlHT2gtczVJUkF5bndHRjA5cl90cnJuSHVrdUdjSGxNS19LWnZ3dDc0Y9IBdEFVX3lxTE1XYnFYRkRqRW1MVDdkYnhVWU5NemV5bmtxNnIxT0U2S0hzWVNNQTlWMHNlQ1FmWl9XTzZ3WjVYcUxGWGNLWWFIYi1fZnoyLVk0Tm9Lc2dVYzhQcmRJRmh4eUJ1MTlxRy1YVzh3dE1zVDhhWkJp?oc=5"
+      "title": "কালের কণ্ঠ - চিকিৎসা ভিসার মেয়াদ এক বছর করল ভারত - কালের কণ্ঠ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PNm8xQU9oQ0VYOW15UjQzN0ppdjgxYjNXbjlxTm5VejBIYTJtRVQzMm05bThiUjVweGpWZVJYNXRXUG84WlpsZTllUDlXcjE1RU9kVU5hMnRPTEtCdG9ZWndpY1JiNGdiQndN?oc=5"
+    },
+    {
+      "title": "প্রথম আলো - ভারতের নুমালিগড় থেকে ১ লাখ টন ডিজেল আমদানি করবে সরকার - প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVS0o1MmU1U1hISUVZNGpPX25fV25VTTR5N3lyRUd1SmdQSzhISWx2VHUxSXRxbm5Jcnp6U3BKSGVtaDdDWEdRRmdxUUdkVm85dG85bWZYZ1dhdUVsV2JWT0xfc0ZQSWfSAXRBVV95cUxOazFPUzJLZnd6YzZJbE9DeHZjTU54UmhCazRVa0hWTXVZX2Myb2c0bjdsaU55bzU1c0hScTNNRWlldmhUaUlXR2tRUFFLNGtfOFQyRlE2TFNwQ1pYejRtSFZZT2NjZ1BnUDFFbG1uaGxQaktYMw?oc=5"
+    },
+    {
+      "title": "Dhakatimes24 - সেনাপ্রধানের সঙ্গে অজিত দোভালের বৈঠকের খবর ভুয়া: ভারত - Dhakatimes24",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rWXE5bWNlbUhURW9zMWlyNnN0dVJTRmdwdVpiLU91eGVTQXEzaTY0Y3dmVTNzc0V3YjNmVlFVNXJ5OHdEWjdUUFZuRTZwYWVUZlpyRTY3cmdtUQ?oc=5"
     }
   ],
   "published": false,
@@ -45,32 +56,32 @@
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "ভারত",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Fri, 18 Dec 2026 06:30:00 -0800",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 17:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBpkCaIU0k7fIBSlZO9fju-arNcxSCsHyz90EhngaSRosMeuoqFiPpvXO72ME",
-    "source": "প্রথম আলো",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxj8ulsoi9mUmuxNMFrXjCCUwcXR9YcTb126TAO4J9z-a9hC8izMIRnF0Qho",
+    "source": "Anandabazar Patrika",
     "publish_allowed": false,
     "related": [
       {
-        "title": "তারেক রহমানের ভারত সফর নিয়ে আবার আলোচনা, সম্পর্ক স্বাভাবিক করার চেষ্টা",
-        "source": "প্রথম আলো",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBpkCaIU0k7fIBSlZO9fju-arNcxSCsHyz90EhngaSRosMeuoqFiPpvXO72ME"
+        "title": "‘আমি আসব, শনিবার রাতের মধ্যে সবাই পেট্রাপোলে জড়ো হও’, বার্তা হাসিনার! ঘনিষ্ঠের দাবি, প্রত্যাবর্তন হবে সড়কপথে",
+        "source": "Anandabazar Patrika",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxj8ulsoi9mUmuxNMFrXjCCUwcXR9YcTb126TAO4J9z-a9hC8izMIRnF0Qho"
       },
       {
-        "title": "আবারও আলোচনায় প্রধানমন্ত্রীর ভারত সফর",
-        "source": "The Daily Ittefaq",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSph5w1WGfZacBc6GXW8iGnffcrrfC5YZoHMfmjkYImiLEAK67lC-4dpqh9Nwc"
+        "title": "শনিবারই দেশে ফিরছেন শেখ হাসিনা, জানালো এএফপি",
+        "source": "Bangla Tribune",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW5aFyPa9vUv6p-rMZGb2ABREFWpFZGgZ3_owvi6FJaTLateHcO6Y8m34TyUY"
       },
       {
-        "title": "গঙ্গা চুক্তি শিগগিরই হবে, চুক্তি না হলে ভারতেরও অনেক ক্ষতি হবে : পানিসম্পদ মন্ত্রী",
-        "source": "দৈনিক ইনকিলাব",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBoK44cdsN9OYstpw30E3CZHP-6A6TiXlLF6keN_DPQzZixfXEN70rJtrTtLY"
+        "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwnmKWJ3XXtM6ntzfBzaaQquZC9GK8-c9zV19_Nsha-XHQdP4vTmtVYFClMng"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-24",
   "slug": "920a6ef79e2506ce",
-  "created_at": "2026-12-18T21:05:42.506625+05:30"
+  "created_at": "2026-12-24T09:18:22.206315+05:30"
 }

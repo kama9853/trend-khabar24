@@ -1,0 +1,85 @@
+{
+  "title": "Los Spurs remontan ante los Nets en un ajustado duelo de la NBA",
+  "description": "Los San Antonio Spurs lograron una victoria por 94-90 frente a los Brooklyn Nets tras remontar una desventaja de 15 puntos en el encuentro disputado este miércoles.",
+  "category": "Deportes",
+  "image_query": "San Antonio Spurs vs Brooklyn Nets NBA game action",
+  "keywords": [
+    "Spurs vs Nets",
+    "NBA resultados",
+    "San Antonio Spurs",
+    "Brooklyn Nets",
+    "NBA 2026"
+  ],
+  "paragraphs": [
+    "Los San Antonio Spurs consiguieron una victoria por 94-90 ante los Brooklyn Nets en el partido celebrado este miércoles 23 de diciembre de 2026. El equipo de San Antonio logró revertir un marcador adverso que llegó a ser de 15 puntos durante el transcurso del encuentro.",
+    "El resultado fue confirmado por diversas fuentes deportivas, incluyendo ESPN y medios locales, que destacaron la capacidad de reacción de los Spurs frente al conjunto dirigido por Jordi Fernández en Nueva York."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Spurs 94-90 Nets (Dec 23, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910176"
+    },
+    {
+      "title": "Momento Deportivo RD - Spurs remontan 15 puntos y vencen 94-90 a los Nets - Momento Deportivo RD",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnZ2V0pVUGpLVzA0V1pQU3BDeE44MUpEbnZUakZBX2g5N0J2czhBaGpBVHlnXzdkWkJKNWZqZmRlSFdzNWxkQWRDaEZlUDJtOXhOeFdvVjMteFJsWWl1ZTFkakV2MXEyOG1QOWNCWldvMjM4M0hQQ213ZlVSc3NIa2toQjhCVlYzN1E?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nets - spurs",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSezo8tLy6WH5_34jgHT9lgxAb-QiPQwrRmbwxeKMO0q8fG5G3lvLPD4cM280s",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Spurs 94-90 Nets (Dec 23, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSezo8tLy6WH5_34jgHT9lgxAb-QiPQwrRmbwxeKMO0q8fG5G3lvLPD4cM280s"
+      },
+      {
+        "title": "Licensable picture: NBA: San Antonio Spurs at Brooklyn Nets",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzjjNwfInb5gl1rtyLBc8nCwPP9dNL1Z3HoGJzrs0seSJ0YDZtE9eHkgd4Mmg"
+      },
+      {
+        "title": "It’s time for Basketball: San Antonio Spurs at Brooklyn Nets",
+        "source": "Pounding The Rock",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPOuihODYc3s3qg48mdVvjIWNpVqb6Am2Z33P2mkw4OtxH73rPRWREAuPw1m8"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "e5d71f23ee73f26b",
+  "created_at": "2026-12-24T09:26:19.723425+05:30",
+  "image": {
+    "path": "images/e5d71f23ee73f26b.jpg",
+    "image_version": 18,
+    "alt": "Los Spurs remontan ante los Nets en un ajustado duelo de la NBA",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

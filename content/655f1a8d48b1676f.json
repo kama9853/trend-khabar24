@@ -1,0 +1,84 @@
+{
+  "title": "NBA : Les Cleveland Cavaliers s'imposent face aux Washington Wizards",
+  "description": "Les Cleveland Cavaliers ont remporté leur match contre les Washington Wizards sur le score de 125 à 112. Retour sur cette rencontre de saison régulière NBA.",
+  "category": "Sport",
+  "image_query": "Cleveland Cavaliers vs Washington Wizards NBA game action",
+  "keywords": [
+    "Cavaliers Wizards score",
+    "résultat NBA Cavaliers Wizards",
+    "match NBA 23 décembre 2026",
+    "Cleveland Cavaliers Washington Wizards"
+  ],
+  "paragraphs": [
+    "Les Cleveland Cavaliers ont dominé les Washington Wizards lors de leur confrontation du 23 décembre 2026. La rencontre s'est soldée par une victoire des Cavaliers avec un score final de 125 à 112.",
+    "Ce résultat, rapporté par ESPN, confirme la tenue de cette opposition entre les deux franchises de la NBA, également documentée par des ressources photographiques disponibles via Reuters Connect."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Cavaliers 125-112 Wizards (Dec 23, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910174"
+    },
+    {
+      "title": "Reuters Connect - Licensable picture: NBA: Cleveland Cavaliers at Washington Wizards",
+      "url": "https://www.reutersconnect.com/item/nba-cleveland-cavaliers-at-washington-wizards/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NTc3MTQ"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wizards – cavaliers",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 16:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJJVrvVhaESmg0IUbp0B2zhxt6BtN_VtuIZhGv3dikdinCnXUoo4hEDNs-SJg",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cavaliers 125-112 Wizards (Dec 23, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJJVrvVhaESmg0IUbp0B2zhxt6BtN_VtuIZhGv3dikdinCnXUoo4hEDNs-SJg"
+      },
+      {
+        "title": "Licensable picture: NBA: Cleveland Cavaliers at Washington Wizards",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHBjg4BOh82WL2Wt2HZCiNnMA_CmMKc5YTyaWwHOZkpr2GMxgsWEZq9OK9xs4"
+      },
+      {
+        "title": "James Harden News: Double-doubles with two stocks",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnfODv0A84RYpmM1wPa3LsSUpoSQMu9VuW3g-yCJN1AwxjXGhTTkDKK2lvFY8"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "655f1a8d48b1676f",
+  "created_at": "2026-12-24T09:26:11.082172+05:30",
+  "image": {
+    "path": "images/655f1a8d48b1676f.jpg",
+    "image_version": 18,
+    "alt": "NBA : Les Cleveland Cavaliers s'imposent face aux Washington Wizards",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

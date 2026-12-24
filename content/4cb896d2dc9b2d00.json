@@ -1,0 +1,85 @@
+{
+  "title": "NBA-Ergebnis: Charlotte Hornets besiegen Orlando Magic",
+  "description": "Die Charlotte Hornets konnten sich in der NBA gegen die Orlando Magic durchsetzen. Brandon Miller glänzte dabei mit einer herausragenden Leistung.",
+  "category": "Sport",
+  "image_query": "NBA basketball game action, Charlotte Hornets vs Orlando Magic",
+  "keywords": [
+    "Charlotte Hornets",
+    "Orlando Magic",
+    "NBA Ergebnis",
+    "Brandon Miller",
+    "NBA Basketball"
+  ],
+  "paragraphs": [
+    "In der NBA-Partie zwischen den Charlotte Hornets und den Orlando Magic am 23. Dezember 2026 setzten sich die Hornets mit einem Endstand von 129:114 durch.",
+    "Wie unter anderem ESPN und NBC Sports berichten, war Brandon Miller der entscheidende Akteur der Begegnung. Er erzielte mit 35 Punkten den Höchstwert des Spiels und führte sein Team damit zum Sieg."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Hornets 129-114 Magic (Dec 23, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910173"
+    },
+    {
+      "title": "NBC Sports - Brandon Miller goes off for game-high 35 points",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/brandon-miller-goes-off-for-game-high-35-points"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "magic – hornets",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ84MaSoQgdNbDv_mHdANEhS-I0G1rbXOBY7TG5Pgb46E_PHKnoXXhM16SCpQ",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hornets 129-114 Magic (Dec 23, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ84MaSoQgdNbDv_mHdANEhS-I0G1rbXOBY7TG5Pgb46E_PHKnoXXhM16SCpQ"
+      },
+      {
+        "title": "Ryan Kalkbrenner News: Starting Wednesday",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUQn6z9sFznQToJ3XknszJKbYIaRp7t56A8sQsIphetFtCay8396Z1x8QRH68"
+      },
+      {
+        "title": "Brandon Miller goes off for game-high 35 points",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY46BE8Kweq2JEm-CiMSsFufujgkLbuQhju_WnXOpW21je3waV-TkT56YPcts"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "4cb896d2dc9b2d00",
+  "created_at": "2026-12-24T09:21:10.053802+05:30",
+  "image": {
+    "path": "images/4cb896d2dc9b2d00.jpg",
+    "image_version": 18,
+    "alt": "NBA-Ergebnis: Charlotte Hornets besiegen Orlando Magic",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

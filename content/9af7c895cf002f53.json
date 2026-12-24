@@ -1,17 +1,17 @@
 {
-  "title": "Fatal Shooting Reported at Ciudad Juárez Shopping Center",
-  "description": "Authorities are investigating a deadly attack in a Ciudad Juárez shopping center parking lot that left one man dead and a woman injured.",
+  "title": "Fatal Shooting Reported in Soledad Neighborhood",
+  "description": "Local authorities are investigating the murder of a 25-year-old man who was killed inside his home in the Las Colonias neighborhood of Soledad.",
   "category": "Crime",
-  "image_query": "Ciudad Juarez police tape, crime scene investigation, Mexico news",
+  "image_query": "police tape, crime scene, Soledad Colombia, investigation",
   "keywords": [
-    "Ciudad Juarez shooting",
-    "Plaza Juarez Mall incident",
-    "Ciudad Juarez crime news",
-    "fatal attack Ciudad Juarez"
+    "Soledad crime",
+    "Las Colonias shooting",
+    "homicide investigation Soledad",
+    "Colombia news"
   ],
   "paragraphs": [
-    "A violent incident occurred at a shopping center parking lot in Ciudad Juárez, resulting in the death of one man and injuries to a woman. According to reports from El Diario, N+, and Puente Libre, armed individuals targeted the couple at the Plaza Juárez Mall.",
-    "Local authorities have initiated an investigation into the attack. While the term 'sicario' is often associated with cartel-related violence in the region, official reports from the cited sources focus on the confirmed homicide and the ongoing police response at the commercial site."
+    "A 25-year-old man was killed inside his residence in the Las Colonias neighborhood of Soledad, according to reports from local news outlets. The incident occurred when an assailant reportedly entered the home and reached the second floor to carry out the attack.",
+    "The circumstances surrounding the homicide are currently being reported by multiple local sources, including El Heraldo, Impacto News, and Zona Cero. Authorities have not yet released further details regarding the identity of the perpetrator or a potential motive for the violence."
   ],
   "verified": true,
   "requires_review": true,
@@ -22,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "El Diario - Asesinan a hombre y lesionan a mujer en estacionamiento",
-      "url": "https://diario.mx/juarez/2026/dec/17/asesinan-a-hombre-y-lesionan-a-mujer-en-estacionamiento-1153609.html"
+      "title": "ELHERALDO.CO - Asesinan a hombre de 25 años dentro de su vivienda en el barrio Las Colonias, en Soledad",
+      "url": "https://www.elheraldo.co/judicial/2026/12/23/asesinan-a-hombre-de-25-anos-dentro-de-su-vivienda-en-el-barrio-las-colonias-en-soledad/"
     },
     {
-      "title": "N+ - Sujetos Armados Atacan a Pareja en Plaza Comercial de Ciudad Juárez; Hay un Muerto",
-      "url": "https://www.nmas.com.mx/chihuahua/seguridad/balaceras/sujetos-armados-atacan-a-pareja-en-plaza-comercial-de-ciudad-juarez-hay-un-muerto/"
+      "title": "impactonews.co - Reportan que sicario subió al segundo piso de una vivienda y mató a un hombre en Las Colonias, Soledad",
+      "url": "https://impactonews.co/reportan-que-sicario-subio-al-segundo-piso-de-una-vivienda-y-mato-a-un-hombre-en-las-colonias-soledad/"
     },
     {
-      "title": "Puente Libre - Lo asesinan en estacionamiento de Plaza Juárez Mall🎦",
-      "url": "https://puentelibre.mx/local/ciudadjuarez-sspm-homicidio-plaza-comercial-17-diciembre-2026/"
+      "title": "Zona Cero - Sicario subió hasta el segundo piso de una vivienda y asesinó a un joven en Las Colonias",
+      "url": "https://zonacero.com/judiciales/sicario-subio-hasta-el-segundo-piso-de-una-vivienda-y-asesino-un-joven-en-las-colonias"
     }
   ],
   "published": false,
@@ -40,32 +40,32 @@
   "geo": "US",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "sicario",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Thu, 17 Dec 2026 23:30:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 19:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjhJK6lMVg_DwH7HyHog3cNjrR9basU5I2MI3YI1oX2TY7lrWzggiZYxEKvs",
-    "source": "El Diario",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHlldegxgPJGpYWolrwkO07nXaSHL99h2pXvRIiqXUxPH6qqtc9E5XBVkZIPI",
+    "source": "ELHERALDO.CO",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Asesinan a hombre y lesionan a mujer en estacionamiento",
-        "source": "El Diario",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjhJK6lMVg_DwH7HyHog3cNjrR9basU5I2MI3YI1oX2TY7lrWzggiZYxEKvs"
+        "title": "Asesinan a hombre de 25 años dentro de su vivienda en el barrio Las Colonias, en Soledad",
+        "source": "ELHERALDO.CO",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHlldegxgPJGpYWolrwkO07nXaSHL99h2pXvRIiqXUxPH6qqtc9E5XBVkZIPI"
       },
       {
-        "title": "Sujetos Armados Atacan a Pareja en Plaza Comercial de Ciudad Juárez; Hay un Muerto",
-        "source": "N+",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-0xzdJBTfq9WNVjEKQdQ9DEEoOZPOvpz4nCCVDq_J1l9opK202mXy7NQB1CY"
+        "title": "Reportan que sicario subió al segundo piso de una vivienda y mató a un hombre en Las Colonias, Soledad",
+        "source": "impactonews.co",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRImDCdAQpc2PEQb54XBNFIu9vYqN_MnuwL_-I128AIJ37AusvmSDM14UtuTnA"
       },
       {
-        "title": "Lo asesinan en estacionamiento de Plaza Juárez Mall🎦",
-        "source": "Puente Libre",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kK89uYVATmW2NrNnZAn-EqxUrC9FGGVa_ltOJsJ3J6Re-KxC-YvAWVdm-aM"
+        "title": "Sicario subió hasta el segundo piso de una vivienda y asesinó a un joven en Las Colonias",
+        "source": "Zona Cero",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwsFEeInL1QxJDiz71m_xfvH_0G73Rl-eqrhtqBfSJ_Qp5LGTT_0_o5nXmvOE"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-24",
   "slug": "9af7c895cf002f53",
-  "created_at": "2026-12-18T14:36:08.794209+05:30"
+  "created_at": "2026-12-24T09:32:01.698996+05:30"
 }

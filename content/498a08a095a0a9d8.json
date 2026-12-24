@@ -1,0 +1,79 @@
+{
+  "title": "Donald Trump promulga la nueva ley agrícola de Estados Unidos",
+  "description": "El presidente Donald Trump ha firmado una nueva ley agrícola bipartidista en Estados Unidos, la primera desde 2018, en medio de las dificultades económicas de los productores.",
+  "category": "Internacional",
+  "image_query": "Donald Trump signing farm bill",
+  "keywords": [
+    "ley agrícola Estados Unidos",
+    "Donald Trump ley agrícola",
+    "farm bill 2026",
+    "agricultura Estados Unidos"
+  ],
+  "paragraphs": [
+    "El presidente Donald Trump ha promulgado una nueva ley agrícola bipartidista en Estados Unidos, marcando la primera legislación de este tipo desde el año 2018. La firma tuvo lugar este miércoles tras un prolongado periodo de negociaciones en el Congreso, según informan The New York Times y Reuters.",
+    "La nueva normativa llega en un momento en el que los productores agrícolas estadounidenses enfrentan desafíos significativos debido al aumento de los costes operativos. De acuerdo con la información reportada, la ley incluye disposiciones sobre el programa de asistencia nutricional SNAP, cuya implementación ha sido objeto de ajustes en el texto final."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+    },
+    {
+      "title": "Reuters - Trump signs first US farm bill since 2018 as growers struggle with high costs",
+      "url": "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSXuPLOgOrAvHUz5f4ErNLCctOkrWA-eruhxLi34w1i0Um8Vz2tUpo6p-eevs",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSXuPLOgOrAvHUz5f4ErNLCctOkrWA-eruhxLi34w1i0Um8Vz2tUpo6p-eevs"
+      },
+      {
+        "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQweBu6lcqEnIm1Hlkx80j1c3OsV1-Cq8t3AJuIfk9TtAqadVyiYFfKRpPxvo0"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "498a08a095a0a9d8",
+  "created_at": "2026-12-24T09:30:05.850213+05:30",
+  "image": {
+    "path": "images/498a08a095a0a9d8.jpg",
+    "image_version": 18,
+    "alt": "Donald Trump promulga la nueva ley agrícola de Estados Unidos",
+    "source": "The New York Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

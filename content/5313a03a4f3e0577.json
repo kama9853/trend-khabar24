@@ -1,35 +1,45 @@
 {
-  "title": "Hausse de 5 % de l'action Snap : analyse du marché",
-  "description": "L'action de la société Snap a enregistré une progression de 5 % sur les marchés financiers, suscitant l'intérêt des investisseurs.",
-  "category": "Économie",
-  "image_query": "Snap Inc stock market trading screen",
+  "title": "Donald Trump signe un décret pour renforcer le contrôle des fraudes au programme SNAP",
+  "description": "Le président Donald Trump a signé un décret visant à intensifier la lutte contre les erreurs et les fraudes au sein du programme d'aide alimentaire SNAP aux États-Unis.",
+  "category": "Politique internationale",
+  "image_query": "Donald Trump signing executive order, US government office, SNAP food stamps",
   "keywords": [
-    "Snap action",
-    "Snap cours bourse",
-    "Snap Inc actualités",
-    "marchés financiers Snap"
+    "Donald Trump SNAP",
+    "fraude programme SNAP",
+    "décret présidentiel SNAP",
+    "aide alimentaire États-Unis"
   ],
   "paragraphs": [
-    "L'action de la société Snap a connu une progression de 5 % sur les marchés financiers, selon les données rapportées par TradingView ce lundi 21 décembre 2026.",
-    "Cette hausse intervient dans un contexte où l'entreprise continue de se concentrer sur ses développements technologiques, bien que des analyses soulignent l'absence de bénéfices enregistrée par la société au cours des neuf dernières années."
+    "Le président américain Donald Trump a officiellement signé un décret visant à renforcer les mesures de contrôle contre les erreurs et les fraudes liées au programme d'aide alimentaire SNAP (Supplemental Nutrition Assistance Program). Cette initiative s'inscrit dans une volonté de l'administration de durcir la surveillance des bénéficiaires et de l'intégrité du programme.",
+    "Parallèlement, des sources indiquent que le président doit également ratifier un projet de loi agricole quinquennal. Ce texte législatif prévoit notamment de reporter le transfert des coûts du programme SNAP vers les États, offrant ainsi un répit financier temporaire aux autorités locales, comme en témoigne le cas récent de l'État de New York."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    4,
-    6
+    1,
+    2,
+    3,
+    7
   ],
   "sources": [
     {
-      "title": "TradingView - Snap Stock Jumps 5%: What's Happening? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHlYOGUwNzh3ZUZlNEZUQkZXZVZYaUNkMWw4eXN0MzNlWGMzVGRNdWhlVjgyUmdaVHFiRWhMSnJoTWRpNWFjam9aR0ZwTHMxV0ROSld6SE1XSlgyWGNYVFRnOVhHR2tjSjduLWRfOGdZZlZNMHpBZHhuS3R6VUVKUVRjRXlSNzg3dGRTckttWlBZeGRGRXBTcg?oc=5"
+      "title": "Politico - Trump will sign SNAP error enforcement executive order",
+      "url": "https://www.politico.com/news/2026/12/23/snap-benefitms-usda-enforcement-01225924"
     },
     {
-      "title": "深潮TechFlow - Snap, qui n’a pas dégagé de bénéfice depuis neuf ans, et son obsession, ininterrompue depuis dix ans, pour la réalité a… - 深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OR1lHR1p0UnhsaUpyU0pIcF9DYTNmREhrenZlek5wUHpJYzVMbUlJZEg4MklESmFiY0tjRGxuNWdtNkFQLXJLb1NzZ2tvaVlLOVItYTV5cW5mc1o3?oc=5"
+      "title": "NOTUS - Trump Signs an Executive Order He Says Will Address SNAP Fraud",
+      "url": "https://www.washingtonsun.com/whitehouse/trump-signs-executive-order-he-says-will-address-snap-fraud"
+    },
+    {
+      "title": "New York Post - Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+      "url": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/"
+    },
+    {
+      "title": "fr.qz.com - Trump va signer un projet de loi agricole de 5 ans reportant le transfert des coûts de SNAP aux États. - fr.qz.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kSHBCOFVUejlxYUk3OFRZUWY3dDNxYmhkeTlnWkhMYVUwc0JMRmZyaDBoMjA5c3pBaWprX1o4c2s0QnlJZmd0T09jdVkwSWc1UXNKYnpWekxoT2pDaE1Xc1F4aWpDUFE4dkp2WXNxM2xSSDJx?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "fr",
   "country": "France",
   "geo": "FR",
@@ -37,30 +47,48 @@
   "topic": "snap",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Tue, 22 Dec 2026 15:30:00 -0800",
+  "trend_date": "Wed, 23 Dec 2026 16:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt66Qy4jmbJO-4jJOEow6vfA2XfrLnin7EU23-wzaS1Jiuba-zKZa20I75U60",
-    "source": "CBS News",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVgXmAouSrPU6XWcegE0uWvQz8gbHUNzkdCIZ933vVd_IQOxiTjHDFpuMJSZM",
+    "source": "Politico",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Trump to sign first farm bill since 2018",
-        "source": "CBS News",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt66Qy4jmbJO-4jJOEow6vfA2XfrLnin7EU23-wzaS1Jiuba-zKZa20I75U60"
+        "title": "Trump will sign SNAP error enforcement executive order",
+        "source": "Politico",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVgXmAouSrPU6XWcegE0uWvQz8gbHUNzkdCIZ933vVd_IQOxiTjHDFpuMJSZM"
       },
       {
-        "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
-        "source": "The New York Times",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrd-Nhw3VhMgPiVqFdHI-ImskuIo6vD9QqIrPQxP-UuAVa9B6Ly8p5wBDwnew"
+        "title": "Trump Signs an Executive Order He Says Will Address SNAP Fraud",
+        "source": "NOTUS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOnYywlWOaa3EoRVI-3o4p_sHUFBvC0koX9YQ-Ww8eDUz-3nc89giAVaXLmF0"
       },
       {
-        "title": "Field Notes: Why Minnesota pheasant hunters are cheering the farm bill",
-        "source": "Star Tribune",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9uEw_2tmmLPbqKKem7BjmfYRR09VWAFnyYH4UJP_9CbunxXF2Y7O9LRrfhJA"
+        "title": "Trump targets food stamp fraud after bipartisan farm bill gave NY a $2.3B reprieve",
+        "source": "New York Post",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk3Hsc9IeMZvMK35bAJCZ3cEuMk7jMC3GhabNCX8TGiaeWI4Qw1yhrV9lMxkg"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "slug": "5313a03a4f3e0577",
-  "created_at": "2026-12-23T05:30:59.777867+05:30"
+  "created_at": "2026-12-24T09:29:56.922494+05:30",
+  "image": {
+    "path": "images/5313a03a4f3e0577.jpg",
+    "image_version": 18,
+    "alt": "Donald Trump signe un décret pour renforcer le contrôle des fraudes au programme SNAP",
+    "source": "Politico",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
 }

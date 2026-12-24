@@ -1,41 +1,56 @@
 {
-  "title": "Sam Altman y el futuro de la inteligencia artificial: ¿al borde de la singularidad?",
-  "description": "El CEO de OpenAI, Sam Altman, reflexiona sobre el control humano frente al avance de la IA y la posibilidad de estar cerca de la singularidad tecnológica.",
+  "title": "Sam Altman propone la creación de una agencia federal para regular la IA",
+  "description": "El CEO de OpenAI, Sam Altman, aboga por la creación de una agencia federal en EE. UU. para supervisar la seguridad y los límites de la inteligencia artificial.",
   "category": "Tecnología",
-  "image_query": "Sam Altman OpenAI portrait, artificial intelligence technology, futuristic digital concept",
+  "image_query": "Sam Altman OpenAI portrait",
   "keywords": [
     "Sam Altman",
     "OpenAI",
-    "singularidad tecnológica",
-    "inteligencia artificial",
-    "futuro de la IA"
+    "regulación inteligencia artificial",
+    "agencia federal IA",
+    "seguridad IA"
   ],
   "paragraphs": [
-    "El CEO de OpenAI, Sam Altman, ha señalado recientemente que la humanidad podría encontrarse en la antesala de la singularidad tecnológica, un punto de inflexión en el desarrollo de la inteligencia artificial. Según reporta Al Jazeera, estas declaraciones ponen de relieve el rápido avance de las capacidades computacionales actuales.",
-    "Por su parte, OpenAI ha enfatizado a través de sus canales oficiales que es imperativo que las personas mantengan el control sobre el futuro de estas tecnologías. Esta postura de cautela es compartida por otros sectores de la organización, donde figuras clave han sugerido la necesidad de establecer límites claros en el desarrollo de sistemas avanzados para garantizar la seguridad humana."
+    "Sam Altman, CEO de OpenAI, ha solicitado formalmente la creación de una agencia federal en Estados Unidos dedicada a la supervisión y regulación de la inteligencia artificial. Según reportan diversos medios, Altman sostiene que es un momento urgente para implementar medidas de control y límites de capacidad que garanticen un desarrollo seguro de esta tecnología.",
+    "El directivo ha enfatizado la necesidad de establecer marcos regulatorios, señalando que el mundo no podrá aprovechar plenamente los beneficios de la IA sin una intervención adecuada. Además, Altman ha expresado cautela sobre el uso de la IA para decisiones críticas, sugiriendo que el juicio humano sigue siendo superior en contextos complejos."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    1,
-    2,
-    3
+    4,
+    6,
+    8,
+    9,
+    10,
+    12
   ],
   "sources": [
     {
-      "title": "OpenAI - People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      "title": "Diario AS - Sam Altman, CEO de OpenAI: “El mundo no podrá disfrutar de los beneficios de la IA si no tomamos medidas ya” - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN3ItZDRVVG5QTWhybVF5SXZoUDJBb2FOVWdUbVgtMHA2ZVpoTUc1Uk1fdUNqbF8xMVNDbGpPUERkYndkYm8xN0MxUS1kNFJ4OHRDRzVrSENudXFVeXpGVlB6RTRBd0tlOGllTWhPY3doelVVdTN1RWZxcXh3bERzYlVjdmhoN2NfUDctSFhNZGdwdnMwYjVYd0g5TnZXWFZZT28wTWU5ZHJCaHpRMjVWQW9JSmFYRHc0WGI0UDdUV2N5TkR1RTNXTEptUDV0QlhNWXdZUTE3bzFmMW5KOWNWbnNyb9IB9wFBVV95cUxPLUFMTXUtOGExM2xZZGRGU0h2cUE2MmI0Y2VfMUZ4Z1JpSnh6bWJMVEg3cU9RRkxCTlNFS0s4by02TkxQVy1talY0U2ZRQVRzdHlpdFNwNjAxd3pnd0xFb3AyeUNlLVZ6RlRQX3UyUDVaYXBUdWs3QWR6YnpiLXVFWXp6RXZ0WnptRUc1eXMtZXBSaW13YWM1OGFnSVRpSGNET1hhQWVrUFVLNkpZR0FrSWxqVEsyWTlCVEt4UVQyWWtoWlBHbko3cTFObkNDalJ4RmNyV19aZkEwTUo0dGZ2blhoYWNfZDRIM054ckNhWnhQWHRIXzV3?oc=5"
     },
     {
-      "title": "Al Jazeera - OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-      "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+      "title": "Unite.AI - Sam Altman propone una agencia federal de IA con límites de capacidad - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNREFRTUszT2hhcXZPb25XY0VXQWVDMXBIS0h0VTRfZzZuYzBjZmVmNXNNRzlfM0RUY3BkbGNKNWc2MkhUMWZUTGFWUjdUV2VDbWl2dDJvdGVzeFNuNkRwcmIyYUdqZEtLMUY0cVV4OG5PQkVxVHdwem5SV2FjR1AzcFVxTzZ5dHlpYUNucGdR?oc=5"
     },
     {
-      "title": "MIT Technology Review - OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      "title": "El Ecosistema Startup - Sam Altman propone una agencia federal de IA en EEUU - El Ecosistema Startup",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWFV2SUthUGYxUTVXRFBnSEhiWktmeHJhVGQ5S0NpMVVTMjNlS05vWHk5Q2NJS3JzQU1GLXR3NWRBNUVhb0t0U01MUExwNkxGSVpLODBpTGRvS1R1R3Y4SUNuaF8zYTJVaW5YOXAyNWNIYWJ1LTRFb195UWx2S0J2dFVjREo3OHNDenFr?oc=5"
+    },
+    {
+      "title": "Infobae - “Los modelos ya son más inteligentes que las personas”: OpenAI pide una agencia federal para regular la IA - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR01sQ2FfSVlONW1xVGpWYkhWeEF0TmpMNDhBcy1US1R5MGlWQVlSeUczX1VHSmV2dEZuaTF4NGJNSllQOFBHaHZHZUNwYmVIR0ZxckZaQ3VXb0xLMnJCMHZOM196SnBOallDMkpqbHU3T0JmX1pwS2g1bFpLWUNkekN3Wmh4c0dHWXh1TVB5bEZHM05jWmU2aEUzbWFvU3BCN0NrUG00aHhyWlNONThVQlhBaGNNdUYxekJJLVFWSW1pRF9pelk0YVlXWXBoSU9kWnJoZ01Za291RDl5QXfSAfgBQVVfeXFMT0U1d2VROVZCeFVHZmVpdjlkUE0yYTBDSnY3VGRheFc1eW9hNGs5d1lPejhRU1VOLV94dHpDVF91NXZldG9fRklNOVVqSDZ6MDByclhOa3VkMThUX093OHk0SmZwUV90X1NaTjFNUjNXb0ppYzhLT01GRElsRDlrcmliWFFHdHNtaHpvQ2NsRW80a3dram9qNHNQY1pod0txQy04RmZwLWM1bTIyTEYxT2NKOFFLOWJraS03SnlncHpaeHZ4eTRLclBVcVhqQzRlYkQ5bWhjNTFkMFdhR1pRb1VZeXZyeVlZa3JDOXZINDRCNFQ1WTZnMFg?oc=5"
+    },
+    {
+      "title": "La 100 - Sam Altman, jefe de OpenAI, pidió una agencia que ponga límites a la inteligencia artificial - La 100",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd0ZmcEVQLTZBMVVQbFZVSFA1UlV3Nm03Y252dUNPQlE2VWc5Ny1mNVU1TG1YRmphX3ltYl8zVEdvN19oU3FLZkJ4a1RjMl9sUlQ2cVVEYlI2a2pSNDlpbXBXcFRZN1ZMZlQ4WjZyclB2YmZRcWl3eHlILS00OS1aVG5WeEFYVmU5YUJZdGRnLXFnM3hzOVRRdGUydFpKcXRKa0NpakR2em9aVnZ6VjZza21McS1LSWVSSmJqZWF2ZFFJWWtpNlZXeXlsOA?oc=5"
+    },
+    {
+      "title": "Cadena 3 Argentina - Sam Altman propone crear una agencia federal para garantizar la seguridad de la IA en EE.UU. - Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObE1DZEJ2Umx0MlVPU2xQNDB1RV9TODBITmlnWU8wblFZUThFZXprMUtMM2RFUjh2b2RUZGZzZjhGdk11TkRXLXk4MWN0UTBNeVRNcW1rTlVwYVozbFBqOHJkUlB2dVB0aGhuTkxQUUtfWEZMc21UQ3ZaUExUbHFBMGFZZnhhdmY5eGp0VndmUTJPQW5sQ3pBdVA1NHNYd2hyMDUxU0o4NDBwS3RXTjU0NjlwV0VYenJOdjFNMm45STR4UUhXWnJPTXVpZUM5R0RfaldSbWRfa9IB3AFBVV95cUxOZjJ4QXh4bnUtS0dJSE9nX1JVdGVTSW1DZkVGTWlWeTI5SVpMR3U0bzVOSUNFdnEyOWtRdDFzYlZLMElEdFNmT1BrWW5DeTM3eUVfTkR3UGF2czJlaUMxRVl0YTV4Q25jR1BHOEdGeVFvV1VzYWs1QWs0WHp0Z0NPNkNuNk9ET0ZjR2Z1VUZZV2x6clNtR2JZdGxZd0tXWFBmY1lqM1gxLWVGZFJ1enU2TmpPXzNEaG5CTFd2Q3pnTG9WSFBKZDFZNkVXckJVYlZGUEVPVlpFeUI4RHZZ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "es",
   "country": "Spain",
   "geo": "ES",
@@ -43,30 +58,48 @@
   "topic": "sam altman",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Tue, 8 Dec 2026 16:00:00 -0800",
+  "trend_date": "Wed, 23 Dec 2026 17:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjGH41kUgTZ8DYlhUx5Y3Vw4N9C15xJ9x2wkwQF-o6IWEx75P023OAF5s68vs",
-    "source": "OpenAI",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6VIZJWYEkeOSymPP1Z4EB1_e7LOCRwBcK6KrqwShhUEt6DZR1cIakP_DR-3c",
+    "source": "Fox News",
     "publish_allowed": false,
     "related": [
       {
-        "title": "People must remain in control of the future",
-        "source": "OpenAI",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjGH41kUgTZ8DYlhUx5Y3Vw4N9C15xJ9x2wkwQF-o6IWEx75P023OAF5s68vs"
+        "title": "OpenAI CEO Sam Altman calls for new federal AI agency, warns of 'urgent moment'",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6VIZJWYEkeOSymPP1Z4EB1_e7LOCRwBcK6KrqwShhUEt6DZR1cIakP_DR-3c"
       },
       {
-        "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-        "source": "Al Jazeera",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w"
+        "title": "Open AI AI Safety",
+        "source": "WV News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr4oZIksMUKmSNK6klg8njd6o24ZCcfc4KyBAxzM1JkzyitXX93ofbAh4Cn9g"
       },
       {
-        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "source": "MIT Technology Review",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOKi5K_kYjn48OkiVNpjSkM_KJtXFhY3medA2wGoP3elwRi8X1rToYYu8oV-c"
+        "title": "Landsman calls for AI oversight, wants Congress to create federal commission",
+        "source": "WLWT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPakXKyLaheGEl4Qs-mu_zCJFACZO8yxiqmVcSU2sSzGFTjVu4NeYz7Yej4js"
       }
     ]
   },
-  "date": "2026-12-09",
+  "date": "2026-12-24",
   "slug": "ad271c529b8fb113",
-  "created_at": "2026-12-09T08:31:42.844190+05:30"
+  "created_at": "2026-12-24T09:31:15.638412+05:30",
+  "image": {
+    "path": "images/ad271c529b8fb113.jpg",
+    "image_version": 18,
+    "alt": "Sam Altman propone la creación de una agencia federal para regular la IA",
+    "source": "Fox News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }
