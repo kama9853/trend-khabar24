@@ -1,0 +1,89 @@
+{
+  "title": "India vs Sri Lanka T20I Match Update",
+  "description": "Coverage of the India versus Sri Lanka T20I cricket match, including team changes and match results.",
+  "category": "Sport",
+  "image_query": "India vs Sri Lanka cricket match action",
+  "keywords": [
+    "India vs Sri Lanka scorecard",
+    "India vs Sri Lanka T20I result",
+    "Sri Lanka cricket team changes",
+    "India national cricket team match"
+  ],
+  "paragraphs": [
+    "The India national cricket team faced Sri Lanka in a T20I match, with Sri Lanka opting to bowl first after winning the toss. Sri Lanka made three changes to their lineup for the encounter, while India entered the match with an unchanged side, according to reports from ESPN and the ABC News cricket score centre.",
+    "The Canberra Times reported that the match concluded with a win for India, though the debut of a young player was noted as being overshadowed by the broader context of the victory."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Sri Lanka bowl, make three changes against unchanged India",
+      "url": "https://www.espn.com.au/cricket/story/_/id/50872822/ind-vs-sl-sri-lanka-bowl-make-three-changes-unchanged-india"
+    },
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - India v Sri Lanka - Sri Lanka in India 2026, 1st T20I - Cricket Score Centre - Live Cricket Scores",
+      "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-22/ind-srl/67396"
+    },
+    {
+      "title": "The Canberra Times - Wonder boy's home India debut overshadowed in T20 win",
+      "url": "https://www.canberratimes.com.au/story/9413434/wonder-boys-home-india-debut-overshadowed-in-t20-win/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 24 Dec 2026 05:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl8tbQeIDUEmY8OKZ8rgebpd0gSzQvOdKKEmhrN6UNBcvRl3SGSHQF1OWLcNA",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sri Lanka bowl, make three changes against unchanged India",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl8tbQeIDUEmY8OKZ8rgebpd0gSzQvOdKKEmhrN6UNBcvRl3SGSHQF1OWLcNA"
+      },
+      {
+        "title": "India v Sri Lanka - Sri Lanka in India 2026, 1st T20I - Cricket Score Centre - Live Cricket Scores",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYj97T42yM29X9mvWgHrkSM-A6-jXAb2vF7OQEujaJpU_PbnMgwj1lGPmfdSw"
+      },
+      {
+        "title": "Wonder boy's home India debut overshadowed in T20 win",
+        "source": "The Canberra Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4QxAg4VTwurx4JwJVp_1PDnS1Fh2V3oDZ89GeMj2YtYMn4kmP2IUdY6tnNAw"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "dfb6ffc9c414831a",
+  "created_at": "2026-12-24T23:06:10.183531+05:30",
+  "image": {
+    "path": "images/dfb6ffc9c414831a.jpg",
+    "image_version": 18,
+    "alt": "India vs Sri Lanka T20I Match Update",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

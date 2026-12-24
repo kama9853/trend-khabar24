@@ -1,0 +1,73 @@
+{
+  "title": "Mudanças nas regras do Pix: entenda o impacto para empreendedores",
+  "description": "O Banco Central anunciou novas diretrizes para o Pix, gerando debates sobre o impacto para pequenos empreendedores e mudanças no uso noturno a partir de 2027.",
+  "category": "Economia",
+  "image_query": "Banco Central do Brasil, Pix logo, digital banking, small business finance",
+  "keywords": [
+    "novas regras Pix",
+    "Banco Central Pix",
+    "Pix pequenos empreendedores",
+    "limite Pix noturno",
+    "mudanças Pix 2027"
+  ],
+  "paragraphs": [
+    "O Banco Central do Brasil estabeleceu novas diretrizes para o sistema de pagamentos instantâneos, que incluem limitações para o uso de valores recebidos durante o período noturno a partir de 2027, conforme reportado pelo G1. A medida tem gerado discussões sobre o alcance e as implicações operacionais para os usuários.",
+    "Segundo a revista Veja, as alterações nas normas do Pix podem impactar cerca de 14 milhões de pequenos empreendedores. Enquanto isso, veículos como a Exame buscam esclarecer o que as novas regras realmente determinam, diferenciando as mudanças efetivas de interpretações sobre uma suposta proibição do uso do Pix à noite ou aos finais de semana.",
+    "Vale ressaltar que o termo 'gaúchazh' presente na solicitação refere-se a um portal de notícias regional (GZH), que não possui relação direta com o conteúdo das novas regras do Banco Central abordadas nas fontes fornecidas."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "VEJA - Nova regra do Pix prejudica 14 milhões de pequenos empreendedores",
+      "url": "https://veja.abril.com.br/economia/nova-regra-do-pix-prejudicam-14-milhoes-de-pequenos-empreendedores/"
+    },
+    {
+      "title": "G1 - Novas regras PIX: Banco Central limita uso de dinheiro recebido à noite a partir de 2027",
+      "url": "https://g1.globo.com/pa/santarem-regiao/videos-bom-dia-tapajos/video/novas-regras-pix-banco-central-limita-uso-de-dinheiro-recebido-a-noite-a-partir-de-2027-15357979.ghtml"
+    },
+    {
+      "title": "Exame - BC proibiu Pix à noite e no fim de semana? Veja o que a nova regra realmente diz",
+      "url": "https://exame.com/invest/minhas-financas/bc-proibiu-pix-a-noite-e-no-fim-de-semana-veja-o-que-a-nova-regra-realmente-diz/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gaúchazh",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnvIwGkz4cQtPjXq739nMkS4SOk8PYz6CLaD3eA6Iv8uV-zShTXumbNqYpyXA",
+    "source": "VEJA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nova regra do Pix prejudica 14 milhões de pequenos empreendedores",
+        "source": "VEJA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnvIwGkz4cQtPjXq739nMkS4SOk8PYz6CLaD3eA6Iv8uV-zShTXumbNqYpyXA"
+      },
+      {
+        "title": "Novas regras PIX: Banco Central limita uso de dinheiro recebido à noite a partir de 2027",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdCpjEw9q8a2sPhmiWOOfmY0OZzEn1-3UM2LdGm6NRXsHtfpU6J8tYdX3Lywk"
+      },
+      {
+        "title": "BC proibiu Pix à noite e no fim de semana? Veja o que a nova regra realmente diz",
+        "source": "Exame",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8GHfTEj2407hxLl5DFyeDHg70HSBAex4HBsnEuzp9EHp1Pq6CXM3Okt7CiIM"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "c19d48b754f48719",
+  "created_at": "2026-12-24T23:25:16.782828+05:30"
+}

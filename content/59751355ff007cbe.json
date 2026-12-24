@@ -1,0 +1,84 @@
+{
+  "title": "El submarino S-81 Isaac Peral participa en maniobras de la Armada",
+  "description": "El submarino S-81 Isaac Peral de la Armada española ha formado parte de ejercicios antisubmarinos frente a las costas de Cartagena junto a diversas fragatas.",
+  "category": "Defensa",
+  "image_query": "S-81 Isaac Peral submarine Spanish Navy",
+  "keywords": [
+    "S-81 Isaac Peral",
+    "submarino S-81 Armada",
+    "maniobras Armada Cartagena",
+    "submarinos clase S-80"
+  ],
+  "paragraphs": [
+    "La Armada española ha llevado a cabo maniobras antisubmarinas frente a las costas de Cartagena, en las que ha participado el submarino S-81 Isaac Peral junto a cinco fragatas, según informa Infodefensa. Estos ejercicios incluyeron el lanzamiento de torpedos de ejercicio.",
+    "Por su parte, Confidencial Digital señala que la Armada ha logrado operar simultáneamente el S-81 Isaac Peral junto al S-82 Narciso Monturiol y el S-71, destacando la presencia de tres submarinos en la mar como parte de su estrategia de disuasión."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Infodefensa - La Armada reúne cinco fragatas y el S-81 Isaac Peral en unas maniobras antisubmarinas con torpedos de ejercicio frente a Cartagena",
+      "url": "https://www.infodefensa.com/texto-diario/mostrar/6144775/armada-reune-cinco-fragatas-s-81-isaac-peral-unas-maniobras-aguas-cartagena-lanzamiento-torpedos-ejercicio"
+    },
+    {
+      "title": "Confidencial Digital - El S-82 «Narciso Monturiol» navega a la vez que el S-71 y el S-81: “Nuestros tres submarinos en la mar” para la disuasión de la Armada",
+      "url": "https://www.elconfidencialdigital.com/defensa/armada-reune-3-submarinos-mar-refuerza-disuasion/202612241537111513369.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "isaac peral s-81",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 08:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0bqS-U3F_722lMjywL9zbXv-5RrexnwXb90rbA8keNXBoMhlqrWRWx5KqBkU",
+    "source": "Infodefensa",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Armada reúne cinco fragatas y el S-81 Isaac Peral en unas maniobras antisubmarinas con torpedos de ejercicio frente a Cartagena",
+        "source": "Infodefensa",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0bqS-U3F_722lMjywL9zbXv-5RrexnwXb90rbA8keNXBoMhlqrWRWx5KqBkU"
+      },
+      {
+        "title": "El S-82 «Narciso Monturiol» navega a la vez que el S-71 y el S-81: “Nuestros tres submarinos en la mar” para la disuasión de la Armada",
+        "source": "Confidencial Digital",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3MGl6UjmMhLR0-3rc2sGiz6TVmm2H3G8Nw5n7ReF4B69q0MyREQJ-j-FeJk0"
+      },
+      {
+        "title": "España tiene un submarino capaz de hundir barcos que amenaza con torpedear los presupuestos de 2027 con 1.000 millones de euros",
+        "source": "Motorpasión",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdsi9dAEg6summyYMaxEXmnjq0lLu_iKAc2zhVp26n4Mozvqh5BtyMQc11Yyo"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "59751355ff007cbe",
+  "created_at": "2026-12-24T23:31:25.334475+05:30",
+  "image": {
+    "path": "images/59751355ff007cbe.jpg",
+    "image_version": 18,
+    "alt": "El submarino S-81 Isaac Peral participa en maniobras de la Armada",
+    "source": "Infodefensa",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 278,
+    "original_height": 182,
+    "output_width": 278,
+    "output_height": 182
+  }
+}

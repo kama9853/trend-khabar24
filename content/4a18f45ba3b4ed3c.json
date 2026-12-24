@@ -1,43 +1,47 @@
 {
-  "title": "توترات سياسية واحتجاجات داخلية تشهدها إسرائيل",
-  "description": "تطورات المشهد السياسي في إسرائيل وسط انتقادات داخلية للحكومة، واحتجاجات مرتبطة باعتداءات عنصرية، ومواقف رسمية بشأن الملف النووي الإيراني.",
+  "title": "تطورات المشهد الإسرائيلي: تحذيرات أمنية وتحديات داخلية",
+  "description": "تقرير حول التوترات الأمنية بين إسرائيل وإيران، إلى جانب رصد التحديات الداخلية المتعلقة بالعنف العنصري وتأثيرها على المجتمع الإسرائيلي.",
   "category": "أخبار دولية",
-  "image_query": "Israeli government building, Knesset, political protest Israel",
+  "image_query": "Israeli flag, security meeting, Middle East geopolitics",
   "keywords": [
-    "إسرائيل",
-    "آيزنكوت",
-    "الحكومة الإسرائيلية",
-    "الاحتجاجات في إسرائيل",
-    "السياسة الإسرائيلية"
+    "إسرائيل وإيران",
+    "الأمن في إسرائيل",
+    "السياسة الإسرائيلية",
+    "التوترات في الشرق الأوسط"
   ],
   "paragraphs": [
-    "تشهد الساحة السياسية في إسرائيل حالة من التوتر، حيث وجه وزير الأمن انتقادات حادة لرئيس الوزراء بنيامين نتنياهو، في وقت تتواصل فيه النقاشات حول تمدد العنصرية داخل المجتمع الإسرائيلي. وقد أفادت تقارير إعلامية بتوقيف السلطات لعدد من المتظاهرين على خلفية اعتداءات استهدفت سائقين عرب، وهي أحداث وصفها مسؤولون بأنها تندرج تحت مسمى \"الإرهاب اليهودي\".",
-    "على الصعيد الخارجي، أكد آيزنكوت أن منع إيران من حيازة أسلحة نووية يظل على رأس أولويات إسرائيل. وفي سياق متصل، تتوالى التحركات الدبلوماسية والتقارير حول علاقات إسرائيل الإقليمية والدولية، بما في ذلك تقارير عن تقارب عسكري مع أوكرانيا، واستعدادات دبلوماسية في المنطقة، وسط متابعة دولية لهذه التطورات."
+    "تشهد الساحة الإسرائيلية حالة من التأهب الأمني في ظل تصاعد التوترات مع إيران، حيث حذر المسؤول الإسرائيلي آيزنكوت من دفع طهران \"ثمناً باهظاً\"، في وقت أشار فيه جهاز الأمن العام الإسرائيلي (الشاباك) إلى أن إيران تعمل على تأجيج الانقسام والعنف داخل المجتمع الإسرائيلي.",
+    "على الصعيد الداخلي، تتزايد المخاوف من تصاعد العنف العنصري، حيث ندد وزير إسرائيلي سابق بظاهرة \"الموت للعرب\"، وسط تحركات من الجامعات الإسرائيلية لتوفير الحماية للطلاب العرب من اعتداءات اليمين المتطرف، وذلك في ظل تقارير تشير إلى تراجع النظرة الشعبية تجاه إسرائيل في منطقة الخليج."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    3,
-    11,
-    12
+    7,
+    8,
+    10,
+    11
   ],
   "sources": [
     {
-      "title": "العربية - وزير الأمن الإسرائيلي يتوعد نتنياهو: لن تغسل يديك من الدماء",
-      "url": "https://www.alarabiya.net/arab-and-world/2026/12/18/%D9%8A%D8%A7%D8%A6%D9%8A%D8%B1-%D8%AC%D9%88%D9%84%D8%A7%D9%86-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%84%D9%86-%D8%AA%D8%BA%D8%B3%D9%84-%D9%8A%D8%AF%D9%8A%D9%83-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%A1-"
+      "title": "الشرق الأوسط - آيزنكوت يحذر إيران من «ثمن باهظ»... وترمب: لا خطة فورية لعمل عسكري",
+      "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5355894-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D9%86-%D8%AB%D9%85%D9%86-%D8%A8%D8%A7%D9%87%D8%B8-%D9%88%D8%AA%D8%B1%D9%85%D8%A8-%D9%84%D8%A7-%D8%AE%D8%B7%D8%A9-%D9%81%D9%88%D8%B1%D9%8A%D8%A9-%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
     },
     {
-      "title": "Euronews.com - إسرائيل توقف 10 متظاهرين إثر اعتداءات على سائقين عرب.. وغولان يصفها بـ\"الإرهاب اليهودي\"",
-      "url": "https://arabic.euronews.com/2026/12/17/israel-arrests-10-protesters-over-attacks-on-arab-drivers-as-golan-calls-the-assaults-je"
+      "title": "Anadolu Ajansı - إسرائيل.. إدانة زوجين بتهمة التجسس لصالح إيران - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQZDNMMl90Zm0xV0ZndGZ6eElfUFVWZ2tod0EwOE51cDkzS0d2Z3FiR0NOQ3lmbVVBV2ttTU9oVVJfMjFyOU42aFdVcTlfbXRyRi1rRzg4dlNNUWxsS1ljYTc1WjRCdHF4QzlTMnlRZ2lSWlI0T0k4bDUxdGkyc3B6RTI5a3JPSVhOU3BuMm56dWZXNGZHT0dRTVI3V2pNbjZLcjFQVmVYS1E1aFRFZDU2ZXJPLXRsOVVLUTkwMkhlcmVGM3FnY19EeTlqYy1mSEtsSW9yN216V3pfR2toTFlWa0FROTRPM3h0ekRvZ05ieVRUZmUwNzdMSERLRk1JOUY4OEZsVy1qX1hzUUZJVDRYd0JTY3RDYlhJM0FQY2dDYVVUSWEyQ2xVM0puZ0NwdHRxd2RDV1hmaFFCWW5Ld2ZsaTFPYTdTNkRqVVlrLUhRaE5xdWF6MU1ERENibDh4bEJoeTZwOFRFcmxTMU1xRzM2WHNmMlBTeWozNEY1SUVudHN1ZE5OXzhlTXpPZHdVdnB5QUhDaEgxQVVjUmtHNmlhc3pqc2JtZDlzblkzWTZDU0NIelRW?oc=5"
     },
     {
-      "title": "Anadolu Ajansı - آيزنكوت: منع إيران من امتلاك أسلحة نووية على رأس أولويات إسرائيل - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQb3V3clhIMGpMQXYtVXJnNF9vQWduVzFTVjhxdk5UalJhbm4tZ0YzZVAwY3I0MXdEUkxKZWZnUDE0REJKMkw4cWVEbEFmTnpiX2dZUTlsOWxkTHFpQ2dZWVEySzF4RWljZXdkWUVra19lX0FYSzF1ZDl5M29XZjctd190bVlyaHdabzlSS0VfemlLSDhGV1liT0lrd1E1ME9nR0ctQXNFNG1vc3diTV9ZMmxSdGl6akVMYnJFaURSZUNCTno4WG9vUzNKc3Qxbmh4NjdtdFZUQjBsSmExZG1KbVB3X3Nobm42VXIxbExiWGNqWVB2WVl5Z0x5ZzJWellhcTdaM0tVNThMaEEyeF9GZlhZTDFmMUt4ZUdnNFdFVG5wWkc0aGI5Z2Z0NTkwQ1lkSmlBYzY3Tzd2MkpJZ3ZIZ2FwWFRVNVRmU0sySld1WTh3MlFnSVVVaDE0NFdXOVcyZm5WNjZNQTJZVURmdl9tdHJnNWhFQnVxSXJTc0VHbkNXSmdaNW1YdWl0QlVyQzJGVFVPQzF4RWJnSnpyRVJGQWVVaVJlT3NGWUYzQmc2MVJFclNHY21IU0prellZOVNiVmd0QmFKYjM0eEhHa1BuNFRZU1JJVmJ3RUd4ODJ1R3VScGdIRmlIWHBtR2NWZVFlNEV1MF9RaURvcmF2T0ZYaG0wRi1yWjFFQ2pqNjJpVXhXT2VGb3h0MEV3?oc=5"
+      "title": "قناة الغد - الشاباك: إيران تحرض على العنف وتؤجج الانقسام داخل إسرائيل - قناة الغد",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQSll3U0lseGVVNnYzMi1uZ3QzU0RLcHhEZFRfTTVMSVpSOEU3THNoTWxwVUZMR0hfNWFRZlhWcjAwanJ6UVdLS2pDTE9VTXZSYjZ2dk5JZ2NtRWt2SzczdXAtbC1WVEdJdjUwRGFBNnoyY3ZvQ0kySEljNVI2bFZTb1Z0cmpyMnY1Rkh6dnBHNTMyX1JGYm1rdkFrOWxwT1NwcTJCbVRmREtFYWdfOGtqbXBvaGdITVFQbWktekFrU3VCUzFNcldJQ0tVcjVmQi02MkY3ZHo4aTlfUFczenpwU2ttdURwdWsyTm85TVgtQUVLVmJhTkdWZVZPT2V4cmpFMjJfTE5FQ0UxOGtCSVBaRnoyeVBPY1ZPLXpadVJILUloRHBZYUE2OWVpcnV6M1pkZjVYOGtYMkRsUWRHd0g4SG1DTDVJM182aWFJUEtaNmdQcjExV0tzYjdCdUM5NUZtWjFxbm5NUmFIT19sanBjUGNpZmloMUpmSmY4SjZ1UTJ3aWhtTVQ4VDBOenNaMlVLSW5zYTNJaE9uY0xQWkJINTNxZkJNZENvQ3ZMYjJ2cUZMeWpDME03eU5fT3RORXFYMnVUUWJJY2g3WEZ6VmpiWi1TNDVOQWZoWXBKUExwTlpnX25ScXBEUXZYbWxuZXdNT1loSGl3SGVDT09uaU5pcFBLd19tb2hidy1KNW5SaGFibGdCb2c?oc=5"
     },
     {
-      "title": "TRT عربي - بمشاركة بن غفير.. احتجاجات مناهضة للحكومة واعتداءات عنصرية ضد العرب في إسرائيل - TRT عربي",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ERXp5T2ZpdG4xaUhzdEpVUmpVSDlUcWp2WFpiU3lqMm5vR3NrWFN2TzV4WE8zaVd2LUs3Zk5QVFI1QTlOeXdWVWZpS043OUo1SGxQelhrSFo?oc=5"
+      "title": "i24NEWS - «الموت للعرب؟ أنا عربي».. وزير إسرائيلي سابق يندد بالعنف العنصري في إسرائيل - i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNc1FrMFpCNkNnVTFndklJM3dOR0VxbERpb2pWb0dFRDdFUUZ1dGw5VHR5U3NyLW4xY2lDYTNRVTJ1YmxmQUh3aDdXZTQwQ3J3bXRjY0YwR0hOdUx1d3pIeHA5R2gzZm5oMGdxa29SNl9MdmNmMWktTllTR3Z0a2luX1YtM3Eta29RMkRKV3BsME42V1NfbEQ4ck9YN1FFcTl5Sm1XUml1dHlOWnJ3YnoxQU1KNFdpNS1CczdFMW5XQkhTeTVEUmpiTnFTbjRGallfTnV4SURFa1VZZ0FtemdUX3FmNlg5LTMzWERHdWV6VnFkcHEyTjBhQU1Cb3EwUmVoWkh4TEtDOVRmYktxWWxwV1RNZ1V1dWV0T1o1STZuOVd6cjQ4?oc=5"
+    },
+    {
+      "title": "الشرق - جامعات إسرائيلية تتحرك لحماية طلابها العرب من اعتداءات اليمين المتطرف - الشرق",
+      "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPTWNQc3dOTjVmRFE5b3VDZXowRjFJaHVfUWMzQlY4VDA0UkdEYTl2SXlKeXU2TE9keGltZHVZU0dEUnhTZVBMMmtsZThWMmdEQlBDeTR1VUg5TVRTd1drR1RweDhWUXJNaFJBMDZPZ2oxbk03dnZfUlduUUwxVFFlTHdYOGZoT2dXQkhfOUtJQUNUenZKY25mZzRFUjZVYk45Vnc1cXEyLTN0YzQtLXFkRlhkVzFqOEhFa2dZSkxoMnFLSEJmNlJ3angwN0FZQW9KSUxvTHZFYzFDbmVBMjRWNTh4TGt4RnNBU0h6TXFzVEhoNnJoYnhlOHMtMXozVG1lVDBmN243Qk9lR0FKbjlsLWtUaGl1Nm1JQ1lFLWU5T1M2Y1VuNVcwN01TNXVHcmtRUm9RTUFkakt2OFNJbldVZHh0NHpzdnFQWS1FZ3ZEaG1pOGJ3YkZFY0g4SmZHX1FBSk9SZG1lczRGM2RhWDlIdWNScHptaUtRR2ZzYVlFNU56eHhEWkxVM2FGelpHTXlDa0plUk5GR0Zka1pRNExhWnZDR1RtMkpYTnpOdUQzNFZSdGNQNkVVZzBHRjdwTy1WMzlNbVZCLVhFZzBkYXlwT3d2UWF5SHBvVVMwS004bzN6X3gwY0JTUw?oc=5"
     }
   ],
   "published": false,
@@ -48,30 +52,30 @@
   "topic": "إسرائيل",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Fri, 18 Dec 2026 05:00:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 09:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiB8eT0m4XXHjujn_XwEBt1Ir4GoqXgu3UkF6KeI5AGA_8MWge7evzMUaV_hY",
-    "source": "العربية",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5NgwioYyZnldR1KgBbrif9sdgewY2MTOLKPWrO8WoeNFU9iTQg3lLl1J-idc",
+    "source": "الشرق الأوسط",
     "publish_allowed": false,
     "related": [
       {
-        "title": "وزير الأمن الإسرائيلي يتوعد نتنياهو: لن تغسل يديك من الدماء",
-        "source": "العربية",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiB8eT0m4XXHjujn_XwEBt1Ir4GoqXgu3UkF6KeI5AGA_8MWge7evzMUaV_hY"
+        "title": "آيزنكوت يحذر إيران من «ثمن باهظ»... وترمب: لا خطة فورية لعمل عسكري",
+        "source": "الشرق الأوسط",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5NgwioYyZnldR1KgBbrif9sdgewY2MTOLKPWrO8WoeNFU9iTQg3lLl1J-idc"
       },
       {
-        "title": "من شعار «الموت للمسيحيين» إلى «الموت للعرب».. هل يوقف آيزنكوت تمدد العنصرية في إسرائيل؟",
-        "source": "مونت كارلو الدولية",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM9KR_BMrK4jlD_uftKywPt2Im53pr60J3w1LwczmiJS0H0glRnVDo9V-s44U"
+        "title": "السلام في الشرق الأوسط يتطلب أكثر بكثير من مجرد مصافحة بين ترامب وآيزنكوت - الإندبندنت",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW6MrbXDLMtTMnNtlW9X8BF7tjTRnB8-UJqQ_RsSH6nl6-_Pzi0CFh6EXLAZc"
       },
       {
-        "title": "إسرائيل توقف 10 متظاهرين إثر اعتداءات على سائقين عرب.. وغولان يصفها بـ\"الإرهاب اليهودي\"",
-        "source": "Euronews.com",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Gbh466YtAuzuEpOxpkSHdm-LeyAQjVmcviTiM7TAxh_SaWmRZ7r1QS5UtVg"
+        "title": "تحليل: مصافحة طويلة وكلمات قليلة.. كيف كان أداء آيزنكوت في أول لقاء له مع ترامب؟",
+        "source": "CNN Arabic",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYZzYumxxCsGFJ83ktXoimeTqNC-t65Dz7_PoAE1GBOhpDq3qVRLyhdyF-aL8"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-24",
   "slug": "4a18f45ba3b4ed3c",
-  "created_at": "2026-12-18T21:16:04.146992+05:30"
+  "created_at": "2026-12-24T23:21:37.413346+05:30"
 }

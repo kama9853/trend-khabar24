@@ -1,0 +1,100 @@
+{
+  "title": "Nintendo übernimmt Software-Unternehmen PUX Corporation",
+  "description": "Nintendo stärkt seine Entwicklungskapazitäten durch die Übernahme der Mehrheit an der PUX Corporation, die ab April 2027 als Tochtergesellschaft agieren wird.",
+  "category": "Wirtschaft",
+  "image_query": "Nintendo logo, video game development, corporate acquisition",
+  "keywords": [
+    "Nintendo Übernahme",
+    "PUX Corporation",
+    "Nintendo Tochtergesellschaft",
+    "Nintendo News",
+    "Spieleentwicklung"
+  ],
+  "paragraphs": [
+    "Nintendo hat die Übernahme der Mehrheit an der PUX Corporation angekündigt. Wie verschiedene Branchenmedien berichten, soll das Unternehmen ab April 2027 als konsolidierte Tochtergesellschaft von Nintendo geführt werden.",
+    "Mit diesem Schritt beabsichtigt Nintendo, seine internen Kapazitäten in der Spieleentwicklung weiter zu stärken. Die PUX Corporation war bereits zuvor als Partner für den japanischen Videospielkonzern tätig."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Nintendo Life - Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+      "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development"
+    },
+    {
+      "title": "GoNintendo - PUX to become a consolidated subsidiary of Nintendo",
+      "url": "https://gonintendo.com/contents/68503-pux-to-become-a-consolidated-subsidiary-of-nintendo"
+    },
+    {
+      "title": "Instant Gaming News - Nintendo announces acquisition of software company PUX Corporation",
+      "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation"
+    },
+    {
+      "title": "jpgames.de - Weihnachts-Shopping mit Mario: Nintendo übernimmt Mehrheit an langjährigem Partner - jpgames.de",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1pEeEV1LXlwU3BNQ1l3QlAwNXB4VzNhY3VXcC14SkhkTmNfUVpQZTI3M0dvRFZPdjZUdjk1RW50bmFWYVV1U05wTk01bVk0cVVHVmpnbzFiNTdNZTRpTjdrd1NxWHljaDl6dUh1Q1ZvRUp4RUNLVXVFTDRPR2VTWTJJQm5PLUZTQ2I4bk9iWURiVHpQajhrRDZncE1USTNreWc?oc=5"
+    },
+    {
+      "title": "Nintendo Connect - Nintendo übernimmt Mehrheit an PUX: Neue Tochtergesellschaft ab April 2027 - Nintendo Connect",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOVFKSGJWRFB1SlQ5OVRkV2VEaE53Q2xYaFdjUmttQkhZbnVBYWxCQ0QxdWJNZmZiSHB2QXUwLUpjb19ENTZBNXRrSlp4WmFwLWx2ZXNHakhyc0YwUnZRczNYcnVET2hqTjJjMHludXpBTmpMd2J1TXEwNWI4cnlUUS0xOA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nintendo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH8d_wO2UCv5JY8h5TNy6UYvZiL3jD9pFfks2vMhhflof6sTj_xXE4h6tJuKM",
+    "source": "Nintendo Life",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+        "source": "Nintendo Life",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH8d_wO2UCv5JY8h5TNy6UYvZiL3jD9pFfks2vMhhflof6sTj_xXE4h6tJuKM"
+      },
+      {
+        "title": "PUX to become a consolidated subsidiary of Nintendo",
+        "source": "GoNintendo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwiaBTpF_rwVNDuhk96svS0-9spljwDKkPO3Ak4Io4_9Hvza0j6ZzkcndwNfQ"
+      },
+      {
+        "title": "Nintendo announces acquisition of software company PUX Corporation",
+        "source": "Instant Gaming News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNn1UkKG1ij1UX5ZFoEK4Utwi56l0pHa6HekHlR1HeB91raSuCwaW-HxEx1-I"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "0d20ec6d2f75ab59",
+  "created_at": "2026-12-24T23:26:27.366950+05:30",
+  "image": {
+    "path": "images/0d20ec6d2f75ab59.jpg",
+    "image_version": 18,
+    "alt": "Nintendo übernimmt Software-Unternehmen PUX Corporation",
+    "source": "Nintendo Life",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Blumenau enfrenta alerta de tempestade e calor extremo",
+  "description": "Blumenau está sob alerta amarelo do Inmet para tempestades com ventos de 60 km/h e granizo, após registrar dias de calor intenso com sensação térmica próxima de 50°C.",
+  "category": "Clima",
+  "image_query": "Blumenau city weather storm clouds",
+  "keywords": [
+    "previsão do tempo blumenau",
+    "alerta tempestade blumenau",
+    "calor extremo blumenau",
+    "Inmet alerta blumenau"
+  ],
+  "paragraphs": [
+    "A cidade de Blumenau, em Santa Catarina, encontra-se sob alerta amarelo emitido pelo Instituto Nacional de Meteorologia (Inmet). Segundo o portal O Tempo, a previsão indica a possibilidade de tempestades acompanhadas de ventos de até 60 km/h e queda de granizo.",
+    "O alerta de mau tempo ocorre após a região enfrentar uma onda de calor severa. De acordo com o NSC Total, a sensação térmica na cidade chegou a atingir 49,2°C, enquanto o portal AJ Notícias reportou que os termômetros poderiam marcar 41°C nesta quinta-feira."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "O Tempo - Tempestade com ventos de 60 km/h e granizo: Blumenau e mais 1 cidade de SC sob alerta amarelo do Inmet - O Tempo",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHMwWnZ2OXhTazZoeU80X0RkTzAya3JOWmJRaFpELUlJOGgzWVlPUVIyb0VqS012WEVWeFVaWGRxaEgzUEphcVBxVHNUcVBGNVhXTEQ4MlpZMnVfRUxvVy0yRTZSbk9MUVZTaklmdEpYUzhtalY1QnAwcFZBNkpQaVVmWmk5SEx0VzNkd3d3S1pmTGo4MzExWGVZdFRlc2ZCVV9SVzZYaGxrLXVZWG4yYlFFcW5LM1g3RVd5MThPV2pXQlZjTzJRLVppQ21zenUybURhQWllR1JaUmxt?oc=5"
+    },
+    {
+      "title": "AJ Notícias - Blumenau pode registrar 41°C nesta quinta-feira em meio à onda de calor - AJ Notícias",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGNMS0pGN1R3WngzZzY3OUtrWmdHMURRdmVUaUZDc2xNSy1xTXhvdEwyUTU1SDFVbm13M2d6X192Y3c1N25IMGIwRUNBMW5qTkZkSTFGNlFmOXBvMVVnNDlJSWtGTVYyOHRBS3B3V2VyMmZSUE9oN0p4VkZSZGZaODZ1aFdtcXRNMmloX0dkSzl6TmZ0cW9NSG9yQ3hoVmM2WFl5dGxnTDZ2UnNiRHdDUw?oc=5"
+    },
+    {
+      "title": "NSC Total - Sensação térmica bate 49,2°C em Blumenau em dia de sol e calorão extremo - NSC Total",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmZOQWZCYktPMXlvSjZjU09YTjRlQ09ZaEMwRjU3VHA1UzlBcFU2OVZ4NXctWGY1ZjQ0Ti0wazliLWJ3bTF2TEtrSkJHM0NOS3pBdVRKaDMwdGY2VVFzbVFGYWxjb3lVa05mRFZyTlRqN0JlTl82N0tid0plRXlZaXJOTGtPMzk0RW1zUWozWE5OQVVkSVF3OXA2ZGZOUWpmNFZNeTVtUjBzUTBu?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "previsão do tempo blumenau",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPnxboHVTRRKw2BIKpExKliu0KhuZe6R6jwPlZrkbM8RbSRPwL1JJCOVLCvOM",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para Pereiro (CE): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPnxboHVTRRKw2BIKpExKliu0KhuZe6R6jwPlZrkbM8RbSRPwL1JJCOVLCvOM"
+      },
+      {
+        "title": "Previsão do tempo hoje para Blumenau (SC): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsgZS-maI_pC6lfNzmsG1b5jUXpT3dG_7dGJOy5QBy18hW2djnjskbT9j2mzQ"
+      },
+      {
+        "title": "Previsão do tempo hoje para Tamboril (CE): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe2x2HI9vvkgSvp0nw3OvP5ODLxw-dbwI1mgUZRIq5G-thq4eoLSU8sP6ZWeE"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "9744f7caaa00d20d",
+  "created_at": "2026-12-24T23:26:56.160149+05:30",
+  "image": {
+    "path": "images/9744f7caaa00d20d.jpg",
+    "image_version": 18,
+    "alt": "Blumenau enfrenta alerta de tempestade e calor extremo",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
+  }
+}

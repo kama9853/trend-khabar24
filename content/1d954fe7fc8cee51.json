@@ -1,0 +1,89 @@
+{
+  "title": "Rugby : Ugo Pacome quitte La Rochelle pour le SA XV",
+  "description": "Le joueur de rugby Ugo Pacome quitte définitivement le Stade Rochelais pour s'engager avec le SA XV en Pro D2 pour les deux prochaines saisons.",
+  "category": "Sport",
+  "image_query": "Ugo Pacome rugby player, SA XV rugby, Stade Rochelais",
+  "keywords": [
+    "Ugo Pacome",
+    "SA XV",
+    "Stade Rochelais",
+    "transfert rugby Pro D2"
+  ],
+  "paragraphs": [
+    "Le joueur de rugby Ugo Pacome, qui évoluait cette saison au sein du SA XV sous forme de prêt, quitte définitivement le Stade Rochelais. Ce transfert marque la fin de son aventure avec le club maritime.",
+    "Selon plusieurs sources, dont L'Équipe et Charente Libre, le joueur s'est engagé avec le club de Soyaux-Angoulême (SA XV) pour les deux prochaines saisons en Pro D2."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Rugbyrama - Transferts / Pro D2 - Prêté par La Rochelle cette saison, Ugo Pacome quitte définitivement le club",
+      "url": "https://www.rugbyrama.fr/2026/12/24/transferts-pro-d2-prete-par-la-rochelle-cette-saison-ugo-pacome-quitte-definitivement-le-club-13718971.php"
+    },
+    {
+      "title": "Charente Libre - Rugby (Pro D2) : Ugo Pacôme s’engage définitivement avec le SA XV pour les deux prochaines saisons",
+      "url": "https://www.charentelibre.fr/sport/rugby/saxv/rugby-pro-d2-ugo-pacome-s-engage-definitivement-avec-le-sa-xv-pour-les-deux-prochaines-saisons-32025340.php"
+    },
+    {
+      "title": "L'Équipe - Ugo Pacome quitte définitivement le Stade Rochelais et rejoint Soyaux-Angoulême en Pro D2",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Ugo-pacome-quitte-definitivement-le-stade-rochelais-et-rejoint-soyaux-angouleme-en-pro-d2/1753094"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ugo pacome",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 09:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGokh9Ui0LpwwJTenGycUgrACedNwrAp-nwE4vPZCzCHPoODUSFaWt8ekmWM8",
+    "source": "Rugbyrama",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Transferts / Pro D2 - Prêté par La Rochelle cette saison, Ugo Pacome quitte définitivement le club",
+        "source": "Rugbyrama",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGokh9Ui0LpwwJTenGycUgrACedNwrAp-nwE4vPZCzCHPoODUSFaWt8ekmWM8"
+      },
+      {
+        "title": "Rugby (Pro D2) : Ugo Pacôme s’engage définitivement avec le SA XV pour les deux prochaines saisons",
+        "source": "Charente Libre",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSodi_JcYBygvXh-F7i4M7RKA17O2-v3ti3Yr3AVKQWG95JyzTNCQtUDS5uMCQ"
+      },
+      {
+        "title": "Ugo Pacome quitte définitivement le Stade Rochelais et rejoint Soyaux-Angoulême en Pro D2",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwHQmlFMbeLbTV9ktxEWmavUcQzHi32TjuQjJt3_5lDfTdfhQc4JobZjN034E"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "1d954fe7fc8cee51",
+  "created_at": "2026-12-24T23:21:09.412144+05:30",
+  "image": {
+    "path": "images/1d954fe7fc8cee51.jpg",
+    "image_version": 18,
+    "alt": "Rugby : Ugo Pacome quitte La Rochelle pour le SA XV",
+    "source": "Rugbyrama",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 348,
+    "original_height": 145,
+    "output_width": 348,
+    "output_height": 145
+  }
+}

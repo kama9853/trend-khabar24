@@ -1,0 +1,89 @@
+{
+  "title": "Le CNRS déconnecte plusieurs applications par mesure de précaution face aux cybermenaces",
+  "description": "Face à un risque inédit de cyberattaques, le CNRS a pris la décision de suspendre l'accès à une vingtaine d'applications de son système d'information.",
+  "category": "Actualités",
+  "image_query": "CNRS building, cybersecurity, digital security, server room",
+  "keywords": [
+    "CNRS cyberattaque",
+    "sécurité informatique CNRS",
+    "applications CNRS déconnectées",
+    "menace cyber CNRS"
+  ],
+  "paragraphs": [
+    "Le Centre national de la recherche scientifique (CNRS) a annoncé la déconnexion d'une vingtaine d'applications de son système d'information. Cette mesure préventive a été adoptée pour faire face à des menaces de cyberattaques, selon des informations rapportées par Franceinfo et 20 Minutes.",
+    "Cette décision intervient dans un contexte de vigilance accrue, alors que le ministère de l'Intérieur a également fait état d'activités malveillantes, comme le souligne L'Humanité. Le CNRS a choisi de maintenir ces applications hors ligne pendant la période des fêtes afin de sécuriser ses infrastructures face à ce risque jugé inédit."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - Le CNRS déconnecte \"une vingtaine d'applications de son système d'information\" face aux menaces de cyberattaque",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cnrs-deconnecte-une-vingtaine-d-applications-de-son-systeme-d-information-face-aux-menaces-de-cyberattaque_8342525.html"
+    },
+    {
+      "title": "20 Minutes - Le CNRS coupe une vingtaine d’applis par précaution cyber",
+      "url": "https://www.20minutes.fr/societe/4272044-20261224-menace-cyber-cnrs-debranche-vingtaine-applications-pendant-fetes-devant-risque-inedit-attaques"
+    },
+    {
+      "title": "L'Humanité - Cyberattaques : le ministère de l'Intérieur victime « d'activités malveillantes », le CNRS ferme ses applis - L'Humanité",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTXdPd1I5T1o0Rkh5bnQzeTB3WUMwWEtLY2hjWTdhQWl6NzVUejJ6MVlGME1aR2MzU0czX3NBbmdMcnRtbTYyZDM1bXI5T1lISzZZM1d3dnJGZlhPXzFUTEVKV2pCNlBEanlrR1ZUUkVpNXFzX1BzcFZ1RUV5YzhhZ3RnR0NBOTVpY2ZlZWowUWV5SkoxSXVPZ2NNbjF4SG9Pd01jWjV4Y2dWQmJmQ3NGNGlDanh6RmFyOVJFclE5UjhNSWYzenItclpvdllKeFFs?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "centre national de la recherche scientifique",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokPBAVMhSoEKLdhXQJX5nfeV1hQVX9rL_GgYdYvJ0TIioKGSVoWcbRZ4NlPY",
+    "source": "Selectra",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Caméra, babyphone ou enceinte connectée offerts à Noël : les 5 réglages à faire avant de les brancher",
+        "source": "Selectra",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTokPBAVMhSoEKLdhXQJX5nfeV1hQVX9rL_GgYdYvJ0TIioKGSVoWcbRZ4NlPY"
+      },
+      {
+        "title": "Le CNRS déconnecte \"une vingtaine d'applications de son système d'information\" face aux menaces de cyberattaque",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHigyNEn5mIETF0fEWRsEBC2M5ckV3qBEDMjPXLvunOcRzKozCuW0okWJcaOk"
+      },
+      {
+        "title": "Le CNRS coupe une vingtaine d’applis par précaution cyber",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXC-OMBr7ALLNdrc9CsaRySyxz-egw2bRVBAJAP9vC2Udv_SfXlL3y_7nfoJc"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "e4907053fbd2deba",
+  "created_at": "2026-12-24T23:24:58.266387+05:30",
+  "image": {
+    "path": "images/e4907053fbd2deba.jpg",
+    "image_version": 18,
+    "alt": "Le CNRS déconnecte plusieurs applications par mesure de précaution face aux cybermenaces",
+    "source": "Selectra",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

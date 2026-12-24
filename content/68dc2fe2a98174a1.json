@@ -1,0 +1,89 @@
+{
+  "title": "Onda de calor mantém temperaturas elevadas em Curitiba no Natal",
+  "description": "Curitiba enfrenta altas temperaturas durante a véspera de Natal, com registros que atingiram recordes locais e alertas de saúde devido ao calor excessivo.",
+  "category": "Clima",
+  "image_query": "Curitiba city skyline sunny weather, thermometer heat wave, people in Curitiba summer",
+  "keywords": [
+    "temperatura curitiba",
+    "previsão do tempo curitiba",
+    "onda de calor curitiba",
+    "recorde de calor curitiba"
+  ],
+  "paragraphs": [
+    "A cidade de Curitiba registrou temperaturas elevadas durante a véspera de Natal, mantendo o clima quente que tem afetado o Paraná. Segundo o Paranashop, a capital paranaense atingiu a marca de 33,7°C, estabelecendo um recorde para o ano de 2026.",
+    "Diante do cenário de calor intenso, a Prefeitura de Curitiba emitiu alertas de saúde para a população, recomendando cuidados redobrados com a hidratação e exposição ao sol nesta quinta e sexta-feira. A onda de calor, que também impactou outras regiões do estado, tem sido acompanhada por pancadas de chuva isoladas em alguns pontos da capital."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7
+  ],
+  "sources": [
+    {
+      "title": "G1 - Onda de calor mantém temperaturas elevadas em Curitiba no Natal",
+      "url": "https://g1.globo.com/pr/parana/videos-meio-dia-parana/video/onda-de-calor-mantem-temperaturas-elevadas-em-curitiba-no-natal-15361366.ghtml"
+    },
+    {
+      "title": "Prefeitura de Curitiba - Saúde alerta para excesso de calor nesta quinta e sexta-feira",
+      "url": "https://www.curitiba.pr.gov.br/noticias/saude-alerta-para-excesso-de-calor-nesta-quinta-e-sexta-feira/86614"
+    },
+    {
+      "title": "Paranashop - Calor em Curitiba: 33,7°C é o recorde do ano - Paranashop",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1I0eTZZVVZ2VjJxV3BUR09KZGVXT011bU9NRHdYUlNqcW9iUVZSZWo3ejdvcThhM29HdXpoemUzRFRZRkwzMU10SjNsUzhNempaWnV6bWx4Sk1pN1VINXlCNVFRSUcxd19TNERhYjhFSUVTVnZtUXBoSFdnWmprcGk2djRwZzdtRkZSb2lId2tIZjFVNk5nMUs4SmJPOVVVMGotVWZzdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "temperatura curitiba",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 09:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlWttnQXqjf0aWmdPff0TOGqe7u5Wjutq5sEOQNJrcRQEB8ReR-wlz8qNFQwk",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Onda de calor mantém temperaturas elevadas em Curitiba no Natal",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlWttnQXqjf0aWmdPff0TOGqe7u5Wjutq5sEOQNJrcRQEB8ReR-wlz8qNFQwk"
+      },
+      {
+        "title": "Litoral do Paraná registra temperaturas acima dos 40 graus",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUPE3WnADNTacY7AzSxV_kUVAUsD8mIJAH-xwh7PcvHbhIi_pO2Tf0gQpmOnE"
+      },
+      {
+        "title": "Saúde alerta para excesso de calor nesta quinta e sexta-feira",
+        "source": "Prefeitura de Curitiba",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGbOoNnZ4Xhu-2PPkbi-EAfQbFJJHLySwwOP4flkQGw8qOdW_TkiFQfD227fw"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "68dc2fe2a98174a1",
+  "created_at": "2026-12-24T23:10:54.535133+05:30",
+  "image": {
+    "path": "images/68dc2fe2a98174a1.jpg",
+    "image_version": 18,
+    "alt": "Onda de calor mantém temperaturas elevadas em Curitiba no Natal",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

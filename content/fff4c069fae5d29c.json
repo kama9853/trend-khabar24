@@ -1,0 +1,71 @@
+{
+  "title": "山梨県立中央病院の処置室で異臭騒ぎ、有毒ガスは検知されず",
+  "description": "山梨県立中央病院の救急患者処置室で異臭がするとの通報があり、消防が出動する騒ぎとなりました。現場で有毒ガスは検知されていません。",
+  "category": "社会",
+  "image_query": "Yamanashi Prefectural Central Hospital, emergency vehicle, fire department, hospital building",
+  "keywords": [
+    "山梨県立中央病院",
+    "異臭騒ぎ",
+    "山梨県 ニュース",
+    "救急患者処置室"
+  ],
+  "paragraphs": [
+    "山梨県甲府市にある山梨県立中央病院の救急患者処置室で「異臭がする」との通報があり、消防が駆けつける騒ぎがあったことが報じられました。日テレNEWS NNNおよびYBS山梨放送によると、消防が現場を確認しましたが、有毒ガスは検知されなかったとのことです。",
+    "この異臭騒ぎが発生した処置室は、死亡した救急患者がいた場所であると伝えられています。現時点で病院内での健康被害や詳細な原因については明らかにされていません。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 県立中央病院で“異臭騒ぎ” 死亡した救急患者の処置室 有毒ガスは検知されず 山梨（YBS山梨放送）",
+      "url": "https://news.yahoo.co.jp/articles/cfec5b64569ae58e5535d643cbe000ef83e56894"
+    },
+    {
+      "title": "日テレNEWS NNN - 【速報】県立中央病院で「異臭がする」と通報 消防が駆け付け詳しい状況を確認中 山梨",
+      "url": "https://news.ntv.co.jp/category/society/ys22c08ba2fd544ea1bfa0ca61cc8ae295"
+    },
+    {
+      "title": "au Webポータル - 県立中央病院で“異臭騒ぎ” 死亡した救急患者の処置室 有毒ガスは検知されず 山梨",
+      "url": "https://article.auone.jp/c546fb08-517a-4a31-ac29-382d44c86311"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "山梨県立中央病院",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 08:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9UBBGtofC98AnBTxkw8T_wcn7LzfT_f7Aj7_o-dkTSuyaf9AetZ0oLhF3bk",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "県立中央病院で“異臭騒ぎ” 死亡した救急患者の処置室 有毒ガスは検知されず 山梨（YBS山梨放送）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9UBBGtofC98AnBTxkw8T_wcn7LzfT_f7Aj7_o-dkTSuyaf9AetZ0oLhF3bk"
+      },
+      {
+        "title": "【速報】県立中央病院で「異臭がする」と通報 消防が駆け付け詳しい状況を確認中 山梨",
+        "source": "日テレNEWS NNN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq9UBBGtofC98AnBTxkw8T_wcn7LzfT_f7Aj7_o-dkTSuyaf9AetZ0oLhF3bk"
+      },
+      {
+        "title": "県立中央病院で“異臭騒ぎ” 死亡した救急患者の処置室 有毒ガスは検知されず 山梨",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQegHzvRfZk7kbE8gecApvqakMAyul4QUAwXtGtI5oU6hUuiYucZTZE1XkkRYk"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "fff4c069fae5d29c",
+  "created_at": "2026-12-24T23:25:34.426913+05:30"
+}
