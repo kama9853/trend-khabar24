@@ -1,0 +1,90 @@
+{
+  "title": "Krankenkassen in der Kritik: Hausärzte warnen vor Druck auf Patienten",
+  "description": "Hausärzte kritisieren zunehmenden telefonischen Druck durch Krankenkassen auf Patienten im Krankengeldbezug. Zudem stehen Änderungen bei Regeln und Beiträgen an.",
+  "category": "Gesundheit",
+  "image_query": "health insurance, doctor talking to patient, medical insurance office",
+  "keywords": [
+    "Krankenkasse",
+    "Krankengeld",
+    "Hausärzte Kritik",
+    "Gesundheitssystem Deutschland",
+    "Krankenkassenbeiträge"
+  ],
+  "paragraphs": [
+    "Hausärzte in Deutschland äußern zunehmend Kritik am Vorgehen gesetzlicher Krankenkassen gegenüber Patienten, die Krankengeld beziehen. Wie unter anderem der Spiegel und RP Online berichten, warnen Mediziner vor einem wachsenden telefonischen Druck, den Kassen auf erkrankte Versicherte ausüben.",
+    "Parallel dazu stehen für Versicherte zum Jahreswechsel und darüber hinaus Veränderungen an. Während einige Krankenkassen ihre Beiträge senken, bleiben die Kosten für viele Versicherte hoch. Zudem wurden neue Regelungen für das Krankengeld ab 2027 thematisiert, während gleichzeitig über strukturelle Anpassungen im deutschen Gesundheitssystem debattiert wird."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Anrufe von Krankenkassen: Hausärzte kritisieren wachsenden Druck auf kranke Patienten",
+      "url": "https://www.spiegel.de/wirtschaft/anrufe-von-krankenkassen-hausaerzte-kritisieren-wachsenden-druck-auf-kranke-patienten-a-3619ce0b-c60f-487c-be91-8e5c9e5500c1"
+    },
+    {
+      "title": "RP Online - Anrufe bei Krankengeld-Beziehern: Alles Faulenzer? Wenn Kassen die Kranken behelligen",
+      "url": "https://rp-online.de/politik/deutschland/krankengeld-hausaerzte-warnen-vor-kassen-anrufen_aid-160463591"
+    },
+    {
+      "title": "Oldenburger Online Zeitung - Hausärzte warnen vor telefonischem Druck durch Krankenkassen - Oldenburger Online Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWxyV3hJVGZHWC1XaVE1SU5QYW9CRFBlaVVOdlp1U09HVmo1T3ZsNFNuamN4b1FDeUZ0cy0yR1hqVTRNcmtDN1hhNWNubmZ3M1ladFdiS25jTFBTZEtCZWlnRThmU0NCRk5GaDFOZUI1cXRBdlFJaUE0YzE0NzRBQWhaQ0QzRWJFVll4ejJyeXJvQlYwUUZwYUUyTXBrU3VoMGxFd2dNUHU1RWg3MkQ3d3RhMmJDVl9lQmxTUjlIWTNwSkQ0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "krankenkasse",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 20:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRT9ZlajM5PFfLzbtZVNDUd0MVAykwjFHgHv7GmMGUheDjz8b3FXj7LGl3DZI",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Anrufe von Krankenkassen: Hausärzte kritisieren wachsenden Druck auf kranke Patienten",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRT9ZlajM5PFfLzbtZVNDUd0MVAykwjFHgHv7GmMGUheDjz8b3FXj7LGl3DZI"
+      },
+      {
+        "title": "Krankengeld ab 2027: Diese neuen Regeln müssen Versicherte kennen",
+        "source": "WEB.DE",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4UPa3udKdEsO97gyeh8QkQFzTkOVJb_IcxUJDznCUA_kHD2y9_oq7RVSzt5Q"
+      },
+      {
+        "title": "Anrufe bei Krankengeld-Beziehern: Alles Faulenzer? Wenn Kassen die Kranken behelligen",
+        "source": "RP Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKNQe_UtNen7IRw6hCxfLu2IXRDfxz5DqGGNaBs23L715RD8zhvM-YJawzKoQ"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "b8eeeadb546b283e",
+  "created_at": "2026-12-24T11:24:46.719955+05:30",
+  "image": {
+    "path": "images/b8eeeadb546b283e.jpg",
+    "image_version": 18,
+    "alt": "Krankenkassen in der Kritik: Hausärzte warnen vor Druck auf Patienten",
+    "source": "Spiegel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
+  }
+}

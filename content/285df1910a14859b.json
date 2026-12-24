@@ -1,0 +1,72 @@
+{
+  "title": "ओरेकल (Oracle) में बड़े पैमाने पर छंटनी की चर्चा, क्लाउड बिजनेस में बदलाव की तैयारी",
+  "description": "ओरेकल के क्लाउड डिवीजन में संभावित छंटनी और कार्यबल में कटौती की खबरों के बीच कंपनी की रणनीतियों पर चर्चा तेज हो गई है।",
+  "category": "Business News",
+  "image_query": "Oracle corporate office building, technology business news",
+  "keywords": [
+    "Oracle layoffs",
+    "ओरेकल छंटनी",
+    "Oracle cloud business",
+    "ओरेकल एआई निवेश",
+    "Oracle workforce reduction"
+  ],
+  "paragraphs": [
+    "मीडिया रिपोर्ट्स के अनुसार, ओरेकल (Oracle) अपने क्लाउड डिवीजन में बड़े बदलावों और संभावित छंटनी पर विचार कर रही है। लाइवमिंट की रिपोर्ट के मुताबिक, कंपनी अपने 95 बिलियन डॉलर के एआई निवेश के बीच अपने कार्यबल को 1,00,000 से नीचे लाने के लिए 41,000 से अधिक नौकरियों में कटौती करने पर विचार कर रही है।",
+    "वहीं, याहू फाइनेंस की रिपोर्ट में ओरेकल के को-सीईओ के हवाले से कहा गया है कि कंपनी का क्लाउड बिजनेस केवल 500 लोगों के साथ संचालित किया जा सकता है, जो वर्तमान में सूचीबद्ध संख्या से 93% कम है। इसके अतिरिक्त, CTech की रिपोर्ट में ओरेकल के क्लाउड डिवीजन में काम के भारी दबाव, लंबे कार्य घंटों और वरिष्ठ अधिकारियों के इस्तीफे की ओर भी इशारा किया गया है।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CTech - Oracle's cloud division faces 100-hour weeks, pay complaints and senior departures",
+      "url": "https://www.calcalistech.com/ctechnews/article/sp04ltcka"
+    },
+    {
+      "title": "Yahoo Finance - Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-co-ceo-says-500-230004784.html"
+    },
+    {
+      "title": "Livemint - Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+      "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "oracle",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQer68KmTqNfIdmTBABcm9mA93Sx67EGSh1V8pQpNbzdrHLST5dcUuSriWZhcY",
+    "source": "CTech",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Oracle's cloud division faces 100-hour weeks, pay complaints and senior departures",
+        "source": "CTech",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQer68KmTqNfIdmTBABcm9mA93Sx67EGSh1V8pQpNbzdrHLST5dcUuSriWZhcY"
+      },
+      {
+        "title": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8F2Lv07fPdMbD_E2NsQ4uef_u5wF8BbhCzMNsvJ42dY8qVwQ0WVoZL6Xlmvg"
+      },
+      {
+        "title": "Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
+        "source": "Livemint",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCpt7DQ3WulaKSg4t9v0ZhnQp_7sMkv-5rFIuhZBsDQiTJdoskTTudTrzZ64A"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "285df1910a14859b",
+  "created_at": "2026-12-24T11:26:43.148402+05:30"
+}

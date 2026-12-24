@@ -1,0 +1,100 @@
+{
+  "title": "KDDIの通信戦略と技術活用：5G競争からAI・衛星通信の実証実験まで",
+  "description": "KDDIの通信品質における優位性と、AI活用や衛星通信を用いた現場連絡手段の検証など、最新の取り組みを解説します。",
+  "category": "テクノロジー",
+  "image_query": "KDDI 5G technology, satellite communication, AI innovation",
+  "keywords": [
+    "KDDI",
+    "5G通信品質",
+    "衛星通信",
+    "AI活用",
+    "KDDI実証実験"
+  ],
+  "paragraphs": [
+    "KDDIは、豊富な周波数帯を有効活用することで通信品質において優位性を保っており、ソフトバンクとともに5G SA（スタンドアローン）技術で競合する「2強」の一角として評価されています。業界内では、ドコモなど他社と比較して2.5GHz帯や2.6GHz帯の活用が通信品質の差に寄与しているとの指摘があります。",
+    "通信インフラ以外の分野でも取り組みを拡大しています。九州電力送配電およびサイエンスアーツと連携し、衛星とスマートフォンを直接つなぐ通信技術を活用した現場連絡手段の検証を開始しました。また、経営戦略の核としてAI活用を推進しており、新卒向け研修資料の公開や、つくば市での自動運転バスにおける路車協調の実証実験など、多角的な価値創造を目指しています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "ケータイ Watch - [石川温の「スマホ業界 Watch」] 国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」",
+      "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html"
+    },
+    {
+      "title": "マイナビニュース - 豊富な周波数を有効活用し通信品質で優位のKDDI、競争力維持のため今後問われるのは",
+      "url": "https://news.mynavi.jp/techplus/article/evolution_networks-54/"
+    },
+    {
+      "title": "セレクトラ - ドコモがつながらない本当の理由、KDDIとソフトバンクだけが持つ2.5GHz帯｜ahamoユーザーが今できる対策",
+      "url": "https://selectra.jp/telecom/news/docomo-2-5ghz-band-5g-gap-december-2026"
+    },
+    {
+      "title": "Yahoo!ファイナンス - サイエンスアーツ－続伸 九州電力送配電、ＫＤＤＩと現場連絡手段の検証を開始(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2pJa0FBZWhWREROX25XSF9mY3dOVWxyMVZIVTltUkxiOU5XcHVLSEk5eE1RZ1ZzMEFHWUh3aW53N0QyUzMxYUViUzJnY0ZXNVhBTFBLOExqdHZkaGM4bTZfMk5UOWhEYVc4VmJpeV85bnZkTlQ4WFhUTUVyRnM0T043VHVUUmc?oc=5"
+    },
+    {
+      "title": "時事ドットコム - 九州電力送配電、KDDI、サイエンスアーツ、衛星とスマートフォンの直接通信を活用した現場連絡手段の検証を開始 - 時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybExlR1BGaWNCYVlCeVl4WUtldjQyT1o0RWYzSFRkMjhPSERiZ19aV25QbEhaSlBwVmJ2UlFCT1p4WXRQM2hlNVRScEhDU0JscFptYnBnY3VUOTFyWWtPYVctZjRCNFRVd3Fr?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kddi",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7-W2gh3Dzee1VbpecULoOohcNOP89diKeREvB5hW6GQBH9oPU3eMVomk6TkE",
+    "source": "ケータイ Watch",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "[石川温の「スマホ業界 Watch」] 国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」",
+        "source": "ケータイ Watch",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7-W2gh3Dzee1VbpecULoOohcNOP89diKeREvB5hW6GQBH9oPU3eMVomk6TkE"
+      },
+      {
+        "title": "豊富な周波数を有効活用し通信品質で優位のKDDI、競争力維持のため今後問われるのは",
+        "source": "マイナビニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-LxiNfhqQXoBX7U9FpSUGtWZdlZOok-XG8rIyc6PRUeuklDL3Oxh_pRAg9AA"
+      },
+      {
+        "title": "ドコモがつながらない本当の理由、KDDIとソフトバンクだけが持つ2.5GHz帯｜ahamoユーザーが今できる対策",
+        "source": "セレクトラ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAiQccHmejbuMhaGfxirq-thjb59KSi6bUNrgCraqCaWh27-qtjFUzIvJ97WI"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "5d986edadd85bb5e",
+  "created_at": "2026-12-24T11:38:50.347476+05:30",
+  "image": {
+    "path": "images/5d986edadd85bb5e.jpg",
+    "image_version": 18,
+    "alt": "KDDIの通信戦略と技術活用：5G競争からAI・衛星通信の実証実験まで",
+    "source": "ケータイ Watch",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

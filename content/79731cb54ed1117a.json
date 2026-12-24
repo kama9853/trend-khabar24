@@ -1,0 +1,76 @@
+{
+  "title": "IKEA Canada Investigates Data Breach Involving Third-Party Provider",
+  "description": "IKEA Canada has alerted customers to a data breach involving a third-party service provider, which resulted in the unauthorized access of customer information.",
+  "category": "Technology",
+  "image_query": "IKEA store sign, data security, cyber security, digital privacy",
+  "keywords": [
+    "IKEA Canada data breach",
+    "IKEA customer data security",
+    "Yotpo data breach",
+    "IKEA third-party provider breach"
+  ],
+  "paragraphs": [
+    "IKEA Canada is currently investigating a data breach that has impacted customer information. According to reports, the incident originated at a third-party service provider, Yotpo, which manages product reviews for the retailer.",
+    "The breach has affected IKEA customers globally, with reports confirming that personal details such as names, email addresses, and order information were exposed. The company has begun notifying affected customers and is advising them to remain vigilant against suspicious communications."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    9
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Ikea Canada alerts customers after data breach exposes personal information",
+      "url": "https://www.ctvnews.ca/sci-tech/article/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/"
+    },
+    {
+      "title": "Yahoo News Canada - IKEA customers' data exposed in 'breach' at third-party provider",
+      "url": "https://ca.news.yahoo.com/ikea-customers-data-exposed-breach-173142180.html"
+    },
+    {
+      "title": "CP24 - IKEA Canada investigating website data breach - CP24",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMy1RQXMtYWhCSDJZOFFzZGZqeDFiWGVwUTFxaGdrdW1CZmp4alh2SDUyZkFTb1Q0WlVvcEZzaXdUUUdZU3pyWGRnTERIczk2Q281LUI0YmNkNm1xYXVvNjdLTGpnRjFMT1FOZllTUW9JWDRPa2dfM0dCTldPc3BjanZlT0ZWS25Od1dSNA?oc=5"
+    },
+    {
+      "title": "eSecurity Planet - IKEA Confirms Yotpo Breach Exposed Customer Names, Emails and Order Details - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGdXVWtLMkNTMndoOC0tclh1MGVJMXpXSFR0RWE5cGlveG15VVJxX3RMc0dHRXJpVV9UdDFFdDl4eTl1cHNBYkU0XzUtNFBvVWt4Y2dfWlF2UGdoTy05d3h4SVE3YnNXVDc1SElCMnZaOW9QcWhUZmFlbWNFM3MyR3ZEZHpkR3BobXpTRzJkZURQMWRDbGp4WHlZeW0xVDRv?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ikea data breach",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 23 Dec 2026 20:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBQ9D0pPkft0C0X9TKv8B32hTh1GnwsGkJo-hSGsN8JSbvDcPJi9-MkeJJ1h0",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ikea Canada alerts customers after data breach exposes personal information",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBQ9D0pPkft0C0X9TKv8B32hTh1GnwsGkJo-hSGsN8JSbvDcPJi9-MkeJJ1h0"
+      },
+      {
+        "title": "IKEA customer data copied in data breach, company says",
+        "source": "insauga.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFYE5smqcCgvNmn8BchnLAOplWLNbCn9LNRzVhqoboCsU3agxfMZtbtdrc88g"
+      },
+      {
+        "title": "IKEA customers' data exposed in 'breach' at third-party provider",
+        "source": "Yahoo News Canada",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1RWC4MsA1U9IhX7fpGwal45w0y8rd1fkT02wDc1OJIEhsHjJA0h2wQtwdDLM"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "79731cb54ed1117a",
+  "created_at": "2026-12-24T11:18:41.868513+05:30"
+}

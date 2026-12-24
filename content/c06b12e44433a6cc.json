@@ -1,0 +1,94 @@
+{
+  "title": "European Gas Prices Experience Volatility Amid Supply Concerns",
+  "description": "European natural gas prices face fluctuations as mild weather and LNG imports compete with supply security concerns following recent maritime incidents.",
+  "category": "Energy",
+  "image_query": "natural gas infrastructure, European energy market, LNG tanker",
+  "keywords": [
+    "European gas prices",
+    "energy security Europe",
+    "natural gas market trends",
+    "LNG supply Europe"
+  ],
+  "paragraphs": [
+    "European natural gas prices have seen mixed movements recently. While some reports from the Financial Times and OilPrice.com indicate that mild weather and increased U.S. liquefied natural gas (LNG) imports have helped ease supply crunch fears, pushing prices toward four-month lows, other sources report sudden spikes.",
+    "Market volatility has been exacerbated by security concerns. PrimeXBT reported that gas prices jumped following incidents involving two LNG carriers on Tuesday. Analysts continue to monitor the situation, with Upstream Online noting that Europe's reliance on imported gas remains a significant point of vulnerability for its long-term energy security."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Financial Times - European gas prices tumble as mild weather eases fears of supply crunch",
+      "url": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Crude Oil Prices Today | OilPrice.com - European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html"
+    },
+    {
+      "title": "Upstream Online - Groundhog winters show gas remains Europe's energy security weak point - Upstream Online",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTndReTlHYVVUeUplQ180MHZDdXlSNU1JZUcyaThhRmsyN21KSUJ6SExaWk5WeERwTFlRcnEzOHhwSzJ2UXpyenF3RU0zUjZVajdwd2FLM1hFZmo4VEFVXy13VTdUV0dUTHVBWW1kRWdWOG95VHJiWUdFVFlaakw3R0d0NnlydkxiOFZXWUVXWFEzWmlia1pmanNwOFI5Yk9xTzRaRE5UOXVaNGx3Nno2STRneHJMdkJJT09FNg?oc=5"
+    },
+    {
+      "title": "PrimeXBT - European gas prices jump after two LNG carriers are hit on Tuesday - PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkRFbU9jeWhDN0VXUktQWE15SExhdjFmS2paU3BzTjlKYlY3ZkNGeU5rYXAwdjFLbEI1bDM5VkVlQ0l1UlVzYVNFVjVVbXBQT3VoZmFobWJpRTVWOGhNa1djakl0OFZybVpCQlh1bTZjbU56VVRqWE1VWGhJQ3VzTVl3elFGdkxXTF9nMk04MTVVZVdVY2ZKUg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gas prices",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4fanT8F8Q8tL84EuwG20mO2_16R_Qe9BGm47j6QHfEcW300o5kgRoAHYNzco",
+    "source": "Financial Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "European gas prices tumble as mild weather eases fears of supply crunch",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4fanT8F8Q8tL84EuwG20mO2_16R_Qe9BGm47j6QHfEcW300o5kgRoAHYNzco"
+      },
+      {
+        "title": "European Gas Prices Near Four-Month Low as U.S. LNG Floods In",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWKDo8ZZnGtEzXytRX3EnDjwUlhbPMJaK1iwRhECT6P4oLy-Z5Opjn6Zy_HJQ"
+      },
+      {
+        "title": "Will the world keep paying for energy security once the Iran war ends?",
+        "source": "EnterpriseAM",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ531Q5JXq-jw_dGM-ZlW066y8buFvixoVldbkt8D5F13BDKgR4jYz-VgMIt8I"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "c06b12e44433a6cc",
+  "created_at": "2026-12-24T11:34:52.171655+05:30",
+  "image": {
+    "path": "images/c06b12e44433a6cc.jpg",
+    "image_version": 18,
+    "alt": "European Gas Prices Experience Volatility Amid Supply Concerns",
+    "source": "Financial Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

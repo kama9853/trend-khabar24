@@ -1,0 +1,71 @@
+{
+  "title": "নিউ ইয়র্কের রকল্যান্ড কাউন্টিতে মৃদু ভূমিকম্প অনুভূত",
+  "description": "যুক্তরাষ্ট্রের নিউ ইয়র্কের রকল্যান্ড কাউন্টিতে একটি মৃদু ভূমিকম্প অনুভূত হয়েছে, যা পার্শ্ববর্তী কানেকটিকাট অঙ্গরাজ্যেও অনুভূত হয়েছে বলে জানা গেছে।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "earthquake, Rockland County, New York, seismic activity",
+  "keywords": [
+    "নিউ ইয়র্কে ভূমিকম্প",
+    "রকল্যান্ড কাউন্টি ভূমিকম্প",
+    "যুক্তরাষ্ট্রে ভূমিকম্পের খবর",
+    "ভূমিকম্পের প্রভাব"
+  ],
+  "paragraphs": [
+    "যুক্তরাষ্ট্রের নিউ ইয়র্ক অঙ্গরাজ্যের রকল্যান্ড কাউন্টিতে একটি মৃদু ভূমিকম্প আঘাত হেনেছে। এনবিসি নিউ ইয়র্ক এবং প্যাচ-এর প্রতিবেদন অনুযায়ী, এই ভূমিকম্পের কম্পন পার্শ্ববর্তী কানেকটিকাট অঙ্গরাজ্যের বাসিন্দারাও অনুভব করেছেন।",
+    "এবিসি সেভেন নিউ ইয়র্কের তথ্যমতে, এই ভূমিকম্পের ফলে ওই এলাকায় একটি নতুন ভূতাত্ত্বিক ফাটল বা ফল্ট লাইনের অস্তিত্ব সম্পর্কে জানা গেছে। তবে এই ঘটনায় বড় ধরনের কোনো ক্ষয়ক্ষতির তথ্য এখনো নিশ্চিত করা হয়নি।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC New York - Did you feel it? Small earthquake reported in New York's Rockland County",
+      "url": "https://www.nbcnewyork.com/westchester/new-york-earthquake-reported-rockland-westchester/6587925/"
+    },
+    {
+      "title": "Patch - Earthquake's Impact Felt In CT: Did You Feel It?",
+      "url": "https://patch.com/connecticut/across-ct/earthquakes-impact-felt-ct-did-you-feel-it"
+    },
+    {
+      "title": "ABC7 New York - Nyack earthquake reveals previously unknown fault line",
+      "url": "https://abc7ny.com/post/magnitude-24-earthquake-strikes-nyack-rockland-county-ny/20190323/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "earthquakes today",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpm0jjElqFm6F0NMnRZ5MM97gWSPcciOXbzXszr_PQbUOqv1ac5VRm4V-BUiw",
+    "source": "NBC New York",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Did you feel it? Small earthquake reported in New York's Rockland County",
+        "source": "NBC New York",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpm0jjElqFm6F0NMnRZ5MM97gWSPcciOXbzXszr_PQbUOqv1ac5VRm4V-BUiw"
+      },
+      {
+        "title": "Earthquake's Impact Felt In CT: Did You Feel It?",
+        "source": "Patch",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRouusXSGB2i1EFuiLjyLaMQVLM7afqBHkYhkYWAlv2KbFC2mJwmXWg7i4Q2M"
+      },
+      {
+        "title": "Nyack earthquake reveals previously unknown fault line",
+        "source": "ABC7 New York",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBzjRwfE2gR9S20XD7lRldHJl7sTjwzbS6gq0UjKFTk9QPPNsbA0zV4RoLEEE"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "b64b6e2c741a815e",
+  "created_at": "2026-12-24T11:23:17.155586+05:30"
+}

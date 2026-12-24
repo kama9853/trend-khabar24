@@ -1,0 +1,84 @@
+{
+  "title": "New Browser Extension Allows Users to Remove AI Overviews from Bing Search",
+  "description": "A new free tool from the Electronic Frontier Foundation (EFF) enables users to block AI-generated summaries from appearing in Google and Bing search results.",
+  "category": "Technology",
+  "image_query": "computer screen showing search engine interface, web browser technology",
+  "keywords": [
+    "Bing AI overviews",
+    "remove AI summaries from search",
+    "EFF browser extension",
+    "Bing search results"
+  ],
+  "paragraphs": [
+    "A new browser extension released by the Electronic Frontier Foundation (EFF) provides users with the ability to remove AI-generated summaries from their search results on platforms including Bing and Google, according to reports from gHacks and ZDNET.",
+    "The tool is designed to give users more control over their search experience by blocking the AI-driven overviews that have become increasingly prominent in major search engines."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "gHacks - Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results - gHacks",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbWw5RDZSYXNMSWc5ZEd1ZTN6M25vSWxFX3hpUW9OSFVxWmYtQUIzUGt3Z1Z3Y3I1TGVzZEpTdmczNGlTZWNadDQ3dnNpLTlwd1hua1p2UFpKSlNPWENvMHB1TEJDY1lYQlJTbkwxUU1WVjM2TTZCeWF0enF5WGFqeWVCRGs?oc=5"
+    },
+    {
+      "title": "ZDNET - This free EFF tool blocks AI summaries from Google and Bing – how to try it - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSGlmaC1WNHhmY3EteG11V3A5eDhjbXFEbmdKWlZLaFEyclh5bnVnSDI2Y3JnM2Q0dWNfWnlEX2xPRGQyNXpzMWEzcy1fN1ZWcVF1MGxSOEJZalR1aTYwQ29RRFhudEs4YkgyNVh1TzFsUDJiLTROcm9HRkFKUkpNaw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bing",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOkLnBEsJJZ3Y9W8XPTr8_57z6A4ZSipHkAfJJmEtpqOHyPpiPzVoGlF8C3c",
+    "source": "MLB.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "We can thank Bing Crosby for recording Game 7 of the 1960 World Series",
+        "source": "MLB.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHOkLnBEsJJZ3Y9W8XPTr8_57z6A4ZSipHkAfJJmEtpqOHyPpiPzVoGlF8C3c"
+      },
+      {
+        "title": "How Bing Crosby saved the broadcast of the Yankees’ 1960 World Series loss",
+        "source": "Fingerlakes1.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs1pdWn34J-CE4ENNIyvKuDgH7Qzc803rILNRdKBTFCD8GDMrPy_JM2uCCLiE"
+      },
+      {
+        "title": "Bing Crosby Preserved the 1960 World Series Game 7 Broadcast",
+        "source": "cwibc.co.id",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7f9rh2G7PMxJpG5grQ3vUfumcsXi-QWbWIbS8dKwr4Ps5ZLu_y-Z3p4gb4EQ"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "7d58290175849a51",
+  "created_at": "2026-12-24T11:27:00.680678+05:30",
+  "image": {
+    "path": "images/7d58290175849a51.jpg",
+    "image_version": 18,
+    "alt": "New Browser Extension Allows Users to Remove AI Overviews from Bing Search",
+    "source": "MLB.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

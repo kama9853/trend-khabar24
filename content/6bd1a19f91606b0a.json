@@ -1,81 +1,99 @@
 {
-  "title": "Over 1.8 Million Cases of Frozen Biscuits Recalled Due to Listeria Risk",
-  "description": "A massive recall involving more than 1.8 million cases of frozen biscuits has been issued, affecting major chains including Wendy's and Waffle House due to potential listeria contamination.",
-  "category": "Health and Safety",
-  "image_query": "frozen biscuits, food recall, Wendy's restaurant, Waffle House",
+  "title": "Wendy's Wins $53 Million Bid to Acquire 163 Franchisee Restaurants",
+  "description": "Wendy's has successfully bid $53 million to acquire 163 restaurants from a bankrupt franchisee, pending final court approval.",
+  "category": "Business",
+  "image_query": "Wendy's restaurant exterior signage",
   "keywords": [
-    "Wendy's biscuit recall",
-    "Listeria contamination recall",
-    "frozen biscuit recall 2026",
-    "Waffle House biscuit recall"
+    "Wendy's acquisition",
+    "Wendy's bankruptcy auction",
+    "Meritage Hospitality Group",
+    "Wendy's restaurant news"
   ],
   "paragraphs": [
-    "More than 1.8 million cases of frozen biscuits have been recalled due to potential listeria contamination, according to multiple reports. The affected products were reportedly supplied to major restaurant chains, including Wendy's and Waffle House.",
-    "Food Poison Journal reports that while Wendy's and Waffle House took action to remove the products from their supply chains in November, the recall was not widely publicized until mid-December. The manufacturer, C.H. Guenther & Son, has not yet issued a formal public announcement regarding the recall."
+    "Wendy's has emerged as the winning bidder for 163 franchised restaurants previously operated by Meritage Hospitality Group. According to reports from The Business Journals and Law Commentary, the company submitted a bid of approximately $53 million to acquire the locations following the franchisee's bankruptcy proceedings.",
+    "The acquisition remains subject to final court approval, as noted by AOL.ca. This move follows a broader restructuring involving Meritage, which had previously faced the closure of 93 other locations, according to Yahoo Finance. The purchase is expected to support Wendy's ongoing strategic growth initiatives."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    1,
     3,
-    6,
-    7,
-    11
+    4,
+    5,
+    8,
+    10
   ],
   "sources": [
     {
-      "title": "Fox Business - More than 1.8 million cases of Waffle House, Wendy's biscuits recalled over listeria contamination",
-      "url": "https://www.foxbusiness.com/economy/more-than-1-8-million-cases-waffle-house-wendys-biscuits-recalled-over-listeria-contamination"
+      "title": "The Business Journals - Wendy's places winning $53M bid for 163 franchised restaurants - Columbus Business First",
+      "url": "https://www.bizjournals.com/columbus/news/2026/12/22/wendys-franchised-restaurants-acquisition.html"
     },
     {
-      "title": "People.com - Over 1.8 Million Cases of Frozen Biscuits Recalled for Potential Listeria Contamination",
-      "url": "https://people.com/nearly-2-million-cases-of-frozen-biscuits-recalled-for-potential-listeria-contamination-12375701"
+      "title": "The Globe and Mail - Wendy's to Acquire 163 Meritage Restaurants, Boosts Dave's Way Plan - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSG8yeWdHY0FmT18ya05FYi1nTVFWNXFiUWlEaGJXOVZzb2FWbWpIM1FZc1ZGSkVXSG01bjBNREVTWUZYSWU2SkRYaXlveXBkeU9iOWxWYUFid2tKUDhhZVgzcmVGSlhvR3hiVzRfakdDd1EzRWNxOWxmdEJHQzlUQ2p3dThRNHJXTG5pVm9BR2I1dWd6ZkdrQkhNQ2JQS3E5VUJOVVJ3eUwzaVVjM2xINHBoWTkyVklRUVNJdEY3R1owWVp1TFFSbk9LMV9CNDNjb1d6Vmd5X0ZPYklCMzkyY2p3?oc=5"
     },
     {
-      "title": "Chowhound - Over 1.8 Million Cases Of Frozen Biscuits Sold At Wendy's, Waffle House, And Other Major Chains Recalled - Chowhound",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOelFBa3hZSm9sX1FoV19NTl92ZjBvdFZXTFQ2WklUY1NQb05kTy1scGFhV1ZFMUxsSnNMXzNnUDFfZkhadnF1cm9raERjajJ6NFJGaXJxXzRmLTQ3NDhBa2JCZnltb1hUb2pOZHB5eFdONEthZ21WaVFhWU5wRXhuYk1JWDl6RlNjRHJWM19qS1F2MWZFay10eFJNY1JBLWZuQm4tVFFBdDBCUUc3eXhiV1hFWWlJd3dFWDhNT0pn?oc=5"
+      "title": "Law Commentary - Wendy’s Wins Bankruptcy Auction for 163 Restaurants With $53 Million Bid - Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHBrbUZpM19aS1E3YnN3djlKOFp2M3VsUUNyWldKMlhBbGxUa3pydThUMzZFR2JZVzBkSHBJNzV5enUwYzJuZzd1Rzc3MXBxREduWFhYZzBBdGZTc2pQZC1jNUhaMzR1eDVLUHB0cEpOS2stX2tGNktpbkVsQ2tVWmhoTGdvaTZiUHpxX2ZRWlNZaXc?oc=5"
     },
     {
-      "title": "Food Poison Journal - Waffle House Pulled Its Biscuits on November 11. Wendy’s Threw Its Out in November. The Public Learned Both on December 11, 38 Days Into a 1.87-Million-Case Listeria Recall That C.H. Guenther & Son Has Still Not Announced. - Food Poison Journal",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOcGRmS0FEN0t4blhtdnFZdi1sRUk5YUxYN3hvMWltdTF1MkNGMUhuTDlKc29kaGlCWFFreFVBMnNVLXRfM3lua21vdVlVMUg2QVNNMkxVQy1CVThnVnNXelRiYnpPdTlMRjJLTXFDcFhhZUVIOVlpMGtkQXlvSGlWeDlKYWlHUHVheUFHS0diS3JYRHhqRFRJTVdnQl9qcHNEMW5iZFZDb1NlM0cyVFIxRmRLQzJqRERHeVNPSUk3UXlQTFZvZnc2UlZUWHlfOTNvc2NwSWJ3RFdBMFM2Q09Ob3R0MnRuSnItMmp3SlFrX08tS1gtTi1ZX25BSkswV2xOOEVON1ZTM00tb090eVhEbnViTmI1dFdTQktUY2tOUFNqRzg2Vmd6bFNScHlXbVRWRUdfOW5UVHlKTExZMFRRdWloRzRwMWdpY3VQX2MtUFNqMGEzaHBHRlFwQQ?oc=5"
+      "title": "Dealroom - Wendy's bids $53.1M for 163 restaurants from bankrupt franchisee - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEZGNllTalBMYTdDelNyTGpmRUQwSmp5UlU3azF2eGVOVHJvcnFlT1hoYXFnWnRmMVpQVjQ3S3ZUXzZIdk5HaGdHRmNnejdJUGpGSjNMdkpTM1lZb1BYMkoydHBPVVNuTWZ2cnJ0Z0V3bmstT0MxbEIwZGpUS0IxMzg1V0wxWWVXR2dNalVGbDJGU0lfeUl2Mmh0V2lNQQ?oc=5"
     },
     {
-      "title": "Local 3 News - More than 1.8 million cases of biscuits sold under Waffle House, Wendy’s brands recalled over Listeria risk - Local 3 News",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTXd6Zzl0VDBqNU5UVXQ5WkZBY2JRN0luLWR0VURmX0MtYTdGLW03VDBGc1I1Zk1yaUxFT2hETk9Ya2NYcHR5NEZBX1B4ekpKNkNfV1l1NHQ5VTUwNEdscHB5X0l2ampTVHJ1aFZkNWFPaks3MjhUcWh5RU1MdnRpb1dWeXRBZnZVdjMyRkh5aE9CNmhVQ29EYlhTZjBPd2ZES3U1UVFncncwalRIQ0FnbzU0Wkt3RC1LVXFDWEJtQmxmUFp2amx2Vlk5R3kxbkFYMlBhc0p2VmdZMm9OV3Y2Sm1JT0xnWHAxYkRBS0RHaWphQmdKcE1aRU1R?oc=5"
+      "title": "AOL.ca - Wendy’s to acquire 163 restaurants, pending court approval - AOL.ca",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOHp5S25KYkgteGJ0ZUJlTTR4V29POXNKR0dBNERPamVORjRpRDAzMnJJVTVsOFI2dFYtZmJfYlhSYTgtQmJMM0ZqSzhlSWdEaXZUT0RSLXZJVVdOWk9raFpkaVlnR0RZMVlHYTZZYmFuUnhsOUQ5R29oN2hwb2psZVZSSG5QZkU?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Canada",
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "wendys",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Mon, 14 Dec 2026 23:30:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 21:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKC2g2snHcRsRGXocjCC__8xvBiATSq4zWYoZhVzAgdNxEsOyIBPz1aolXWMc",
-    "source": "Fox Business",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs_1X-GvDZQYeI3E_FoyJwyIs1h3e9m6w-x3vGEEcDqxTPgaKGG2tlPMu3MuM",
+    "source": "Restaurant Dive",
     "publish_allowed": false,
     "related": [
       {
-        "title": "More than 1.8 million cases of Waffle House, Wendy's biscuits recalled over listeria contamination",
-        "source": "Fox Business",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKC2g2snHcRsRGXocjCC__8xvBiATSq4zWYoZhVzAgdNxEsOyIBPz1aolXWMc"
+        "title": "Meritage Hospitality Group to sell 215 Wendy’s restaurants for $90M",
+        "source": "Restaurant Dive",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs_1X-GvDZQYeI3E_FoyJwyIs1h3e9m6w-x3vGEEcDqxTPgaKGG2tlPMu3MuM"
       },
       {
-        "title": "A Massive Recall Is Affecting Some of America’s Favorite Fast-Food Chains—Here’s What to Know",
-        "source": "Yahoo",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm4OGmyZZwWPwQgvzenUWBSkOzu5WqQcDmm7AadDStXLspvb2T3mZJWulrwWo"
+        "title": "Bankrupt burger franchisee closes 93 locations, then sells 215",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcoYYynj-RxQRtRkA3Z3W3okOW58-TEHM-dyPgH7vljSG-0F8DyRJ-I6NL1-4"
       },
       {
-        "title": "Over 1.8 Million Cases of Frozen Biscuits Recalled for Potential Listeria Contamination",
-        "source": "People.com",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReuUY8GjXZR-uGookIugnb7Z7-nrWa4aVVi3lZLBbiUG-XHa9opCQNktPsHMw"
+        "title": "Wendy's places winning $53M bid for 163 franchised restaurants - Columbus Business First",
+        "source": "The Business Journals",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGMhZF0J8tQ8gkwvf2uVuQ2K1PRIAvCNYMYTIZmWf_haIIli2Nwx2Oo1UdPHI"
       }
     ]
   },
-  "date": "2026-12-15",
+  "date": "2026-12-24",
   "slug": "6bd1a19f91606b0a",
-  "created_at": "2026-12-15T14:44:52.323131+05:30"
+  "created_at": "2026-12-24T11:35:00.975239+05:30",
+  "image": {
+    "path": "images/6bd1a19f91606b0a.jpg",
+    "image_version": 18,
+    "alt": "Wendy's Wins $53 Million Bid to Acquire 163 Franchisee Restaurants",
+    "source": "Restaurant Dive",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

@@ -1,0 +1,84 @@
+{
+  "title": "मध्य प्रदेश के खंडवा में 4.4 तीव्रता का भूकंप दर्ज",
+  "description": "मध्य प्रदेश के खंडवा जिले में बुधवार को 4.4 तीव्रता का भूकंप महसूस किया गया। क्षेत्र में भूकंपीय गतिविधियों के बाद सुरक्षा और तैयारियों पर चर्चा तेज हो गई है।",
+  "category": "News",
+  "image_query": "seismograph earthquake monitoring india",
+  "keywords": [
+    "खंडवा भूकंप",
+    "मध्य प्रदेश भूकंप",
+    "भूकंप की तीव्रता",
+    "Khandwa earthquake"
+  ],
+  "paragraphs": [
+    "मध्य प्रदेश के खंडवा जिले में बुधवार, 23 दिसंबर 2026 को भूकंप के झटके महसूस किए गए। 'वोलकैनो डिस्कवरी' और 'सीडर न्यूज' की रिपोर्ट के अनुसार, इस भूकंप की तीव्रता रिक्टर पैमाने पर 4.4 मापी गई।",
+    "भूकंप का केंद्र खंडवा से 6 किलोमीटर उत्तर में स्थित था। फिलहाल इस घटना से किसी बड़े नुकसान की आधिकारिक पुष्टि नहीं हुई है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Volcano Discovery - Moderate mag. 4.4 earthquake - 6 km north of Khandwa, Khandwa district, Madhya Pradesh, India, on Wednesday, Dec 23, 2026, at 11:51 am (Kolkata time)",
+      "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/23878151/mag4quake-Dec-23-2026-Madh-Pradesh-Maharashtra-India.html"
+    },
+    {
+      "title": "cedarnews.net - M4.4 earthquake strikes near Khandwa, India",
+      "url": "https://cedarnews.net/newstasks/1325355/m4-4-earthquake-strikes-near-khandwa-india/"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "earthquake",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 21:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAkwNMLyLEaYVWIwGnDrMdIQNwqVRMDkPE_1-tR9M-i-0bUNnRx7psuAuB2fU",
+    "source": "Popular Mechanics",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Are Earthquake-Proof Buildings Possible? A California Hospital Is Betting on Surviving the Big One.",
+        "source": "Popular Mechanics",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAkwNMLyLEaYVWIwGnDrMdIQNwqVRMDkPE_1-tR9M-i-0bUNnRx7psuAuB2fU"
+      },
+      {
+        "title": "Moderate mag. 4.4 earthquake - 6 km north of Khandwa, Khandwa district, Madhya Pradesh, India, on Wednesday, Dec 23, 2026, at 11:51 am (Kolkata time)",
+        "source": "Volcano Discovery",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8CZhoqJaTzHXj4LG58ISVClalmUQ0iahBbdehW5CEc1a3EvZ47l5VxRCci5A"
+      },
+      {
+        "title": "M4.4 earthquake strikes near Khandwa, India",
+        "source": "cedarnews.net",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEyjY7PEk-snduxU5QC2oCLJ2ymincTwm-QPPei-PeTyWh7-OAdrvBdx0SlYs"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "7bf1076073d21027",
+  "created_at": "2026-12-24T11:20:49.499835+05:30",
+  "image": {
+    "path": "images/7bf1076073d21027.jpg",
+    "image_version": 18,
+    "alt": "मध्य प्रदेश के खंडवा में 4.4 तीव्रता का भूकंप दर्ज",
+    "source": "Popular Mechanics",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

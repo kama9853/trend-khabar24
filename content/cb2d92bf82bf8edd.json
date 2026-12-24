@@ -1,0 +1,76 @@
+{
+  "title": "চীনে মার্স ভাইরাসের সংক্রমণ: উৎস নিয়ে ধোঁয়াশা",
+  "description": "চীনে নতুন করে মার্স (MERS-CoV) ভাইরাসের সংক্রমণ শনাক্ত হওয়ার পর বিশ্বজুড়ে উদ্বেগ তৈরি হয়েছে। সংক্রমণের উৎস এখনো অজানা বলে জানিয়েছে বিভিন্ন আন্তর্জাতিক গণমাধ্যম।",
+  "category": "স্বাস্থ্য",
+  "image_query": "MERS-CoV virus medical laboratory research",
+  "keywords": [
+    "চীনে মার্স ভাইরাস",
+    "মার্স সংক্রমণ",
+    "MERS-CoV আতঙ্ক",
+    "মার্স ভাইরাসের উৎস"
+  ],
+  "paragraphs": [
+    "দীর্ঘ এক দশকেরও বেশি সময় পর চীনে নতুন করে মার্স (MERS-CoV) ভাইরাসে আক্রান্ত হওয়ার ঘটনা শনাক্ত হয়েছে। এবিসি নিউজ এবং বিবিসি-র প্রতিবেদন অনুযায়ী, দেশটিতে এই ভাইরাসে আক্রান্তের সংখ্যা এবং মৃত্যুর বিষয়টি সামনে আসার পর স্বাস্থ্যখাতে নতুন করে উদ্বেগ দেখা দিয়েছে। তবে এই সংক্রমণের সুনির্দিষ্ট উৎস এখনো অজানা বলে জানিয়েছে বিবিসি।",
+    "চ্যানেল আই অনলাইন এবং বাংলা হান্ট-এর তথ্যমতে, চীনে এই ভাইরাসে আক্রান্তের সংখ্যা এবং একজনের মৃত্যুর খবর পাওয়া গেছে। সংক্রমণের উৎস শনাক্ত না হওয়ায় বিশ্ব স্বাস্থ্য সংস্থা (WHO) এবং সংশ্লিষ্ট কর্তৃপক্ষ সতর্কতামূলক ব্যবস্থা গ্রহণের পরামর্শ দিয়েছে। ভিয়েতনাম ডট ভিএন-এর প্রতিবেদন অনুযায়ী, এই পরিস্থিতি মোকাবিলায় স্বাস্থ্য মন্ত্রণালয় প্রতিরোধমূলক সুপারিশ জারি করেছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ABC News - Breaking News, Latest News and Videos - What to know about MERS cases in China after 1st cases reported in more than a decade",
+      "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934"
+    },
+    {
+      "title": "BBC - Source of Mers virus cases in China remains unexplained",
+      "url": "https://www.bbc.com/news/articles/cjn55ze74y5vo"
+    },
+    {
+      "title": "Channel i Online - চীনে মার্স ভাইরাস: সংক্রমণের উৎস অজানা - Channel i Online",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96cDJxVWQ3dkhwcHJTR2tKQUtRdlVHUG9sLVljYUc0S3YtM0E2YzNiWE51UUdXUnpjVTZMRzRQOXctSkJsM0R5d0NPcHJydkdyampXcUc1czN1cHdPZ3gtWjN4OEdWbVFuTmtHMmFhRGRSa1dhdmp4Y3g5cw?oc=5"
+    },
+    {
+      "title": "Bangla Hunt - China: কোভিডের স্মৃতি উসকে চিনে ফিরল ‘মার্স’ আতঙ্ক! মৃত ১, আক্রান্ত ৩, সংক্রমণের উৎস অজানা - Bangla Hunt",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOGVUUW5ad0RGUzVDQS0weDFLc1pZcV9JV003UWZfWHJZY05mQzVteUZSc1k1dzM3OXZ6eUNzamtpdWdEMF9hcmZCWThPdGs3Q0tUS19HMy15WUhxT1Q4djJ1SlQ3SnBMYlBKQTFCQW5UZTR1Q2plYWRSUXZMUFJpbzlBeFh0Z1F0WmZfWnBidGpoMzho?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "china mers coronavirus",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 23 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQivRWm-PXMbt_Ttwq183jUrrd3cr0TM2jzjr0hrgb6iGlZF3Ux2zqPryyuQPQ",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "What to know about MERS cases in China after 1st cases reported in more than a decade",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQivRWm-PXMbt_Ttwq183jUrrd3cr0TM2jzjr0hrgb6iGlZF3Ux2zqPryyuQPQ"
+      },
+      {
+        "title": "Source of Mers virus cases in China remains unexplained",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfYyUDwtKqhRppSPxmg-zFE16CRqvcP7Xzf9Y_vHK4SFL5S0WRS8szbNQAW6A"
+      },
+      {
+        "title": "Kazakhstan’s health ministry issues key warning over MERS-CoV",
+        "source": "Qazinform",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrNPSmpbeMcZTClAlcEb7lnyO37zNMJoByiPF0yKP9DUYhwGMi9mBx8mQcvAY"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "cb2d92bf82bf8edd",
+  "created_at": "2026-12-24T11:31:50.587285+05:30"
+}

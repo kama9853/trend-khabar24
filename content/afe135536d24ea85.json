@@ -1,0 +1,89 @@
+{
+  "title": "NBA-Duell: Sacramento Kings gegen Dallas Mavericks",
+  "description": "Die Sacramento Kings treffen in der NBA auf die Dallas Mavericks. Vor der Partie gibt es personelle Fragezeichen bei den Kings.",
+  "category": "Sport",
+  "image_query": "Sacramento Kings vs Dallas Mavericks NBA game",
+  "keywords": [
+    "Sacramento Kings",
+    "Dallas Mavericks",
+    "NBA Spielplan",
+    "Kings Mavericks Verletzungen"
+  ],
+  "paragraphs": [
+    "In der NBA steht das Aufeinandertreffen zwischen den Sacramento Kings und den Dallas Mavericks an. Vor der Begegnung gibt es laut Berichten des Dallas Hoops Journal personelle Unsicherheiten bei den Kings: Domantas Sabonis wird als fraglich geführt, während Keegan Murray bereits für das Spiel gegen die Mavericks ausgeschlossen wurde.",
+    "Die Partie wird von verschiedenen Medien als Teil der aktuellen NBA-Spielwoche begleitet, wobei Fans das Spiel über Liveticker und Übertragungsdienste verfolgen können."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Dallas Hoops Journal - Kings List Sabonis Questionable, Rule Out Murray vs. Mavericks",
+      "url": "https://dallassportsjournal.com/kings-injury-report-sabonis-murray-mavericks/"
+    },
+    {
+      "title": "News.de - Sacramento Kings vs. Dallas Mavericks heute live: NBA-Liveticker & Spielstand - News.de",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlk3QUJVYmktSUxTdnd4NlVCd0ZZd3ZVeW14VDA0VmF1dlh3S3dyYW9OSVNMYVNsOXpTY0ctSFBxaXlXNlo2bURKSVAzTE5sNGdOV3E3SG5JUkJfeElMLWladUJGUUlQYV9CeThyV25lN0RfRWdUbWdtQi1NbGN6ejFCczNKbjRrZ09rc2JXcF9KcU92TkRCZFlLUEJ0cWZqUnRYY0ZnVTRqcklIOEpTYw?oc=5"
+    },
+    {
+      "title": "Sport.de - Liveticker Sacramento Kings - Dallas Mavericks 0:0 LIVE | 10. Spielwoche, NBA 2026/2027 - Sport.de",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFZYdHdsRkMzTWxxeElQUVU4N3pINWgyOUtwZ1RicDh4S1hxZ2dVZ2F0OXp1cG5TNFRFV2w3aDYtU0VpNHN3R19SR2hqY0dnRTd1OFJ4ek9SVTFLT0xtak55YXBQZnNVNnIyTHQtRHUtckx1TWdtTUJnYWg0RDVtS3NvSWNocmYxRzYyelEyeXV0T29yZ0kxWEVGZ0c?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kings – mavericks",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzjYOpdCmDHKVDps6Yz4Kje6d863Y_G-TyGHqAyKMqIDP0SoDaVpzfX7h35KA",
+    "source": "Dallas Hoops Journal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Kings List Sabonis Questionable, Rule Out Murray vs. Mavericks",
+        "source": "Dallas Hoops Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzjYOpdCmDHKVDps6Yz4Kje6d863Y_G-TyGHqAyKMqIDP0SoDaVpzfX7h35KA"
+      },
+      {
+        "title": "MMBets: Picks for Mavs at Kings and every game on the NBA slate",
+        "source": "Mavs Moneyball",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJT1703A1fp-feSucBhUBjNr94MQj_-TL07PwKTPkLkgW9L7TY0qgGU4G_Vyk"
+      },
+      {
+        "title": "Mavs At Kings Preview: Is Kyrie Irving's Backup Healthy Enough For Comeback?",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSURBWQMhqa_smmd3to967TfPZgBRljRxOEJfJyJTtyptVAJ-Y86fq0_aL_pbA"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "afe135536d24ea85",
+  "created_at": "2026-12-24T11:36:53.262680+05:30",
+  "image": {
+    "path": "images/afe135536d24ea85.jpg",
+    "image_version": 18,
+    "alt": "NBA-Duell: Sacramento Kings gegen Dallas Mavericks",
+    "source": "Dallas Hoops Journal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

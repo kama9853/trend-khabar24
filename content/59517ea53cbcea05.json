@@ -1,0 +1,84 @@
+{
+  "title": "NBA : Les Pacers dominent les Suns de Phoenix",
+  "description": "Les Indiana Pacers ont remporté leur match contre les Phoenix Suns sur le score de 111 à 82, portés par une performance notable d'Obi Toppin.",
+  "category": "Sport",
+  "image_query": "Obi Toppin Indiana Pacers basketball action",
+  "keywords": [
+    "Pacers Suns score",
+    "résultat NBA Pacers Suns",
+    "Obi Toppin Pacers",
+    "NBA 23 décembre 2026"
+  ],
+  "paragraphs": [
+    "Les Indiana Pacers se sont imposés face aux Phoenix Suns avec un score final de 111 à 82 lors de la rencontre disputée le 23 décembre 2026, selon les informations rapportées par ESPN.",
+    "Au cours de cette victoire, Obi Toppin s'est particulièrement illustré en inscrivant 25 points, dont cinq paniers à trois points, comme l'indique NBC Sports."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Pacers 111-82 Suns (Dec 23, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910183"
+    },
+    {
+      "title": "NBC Sports - Obi Toppin has 25 points, five threes in win",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/obi-toppin-has-25-points-five-threes-in-win"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "suns – pacers",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwTvHTOK9hrUAzFkaVFH8FR39yr6kQzw8UcPq9vYkOAnE0ikneQyWfRIWz6Vs",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pacers 111-82 Suns (Dec 23, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwTvHTOK9hrUAzFkaVFH8FR39yr6kQzw8UcPq9vYkOAnE0ikneQyWfRIWz6Vs"
+      },
+      {
+        "title": "Obi Toppin has 25 points, five threes in win",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fDfPZDcvxJubzPHtJ1g44lUxYZMn7guSTHXGaNSNsGGQQSEUkx2cm19qHsc"
+      },
+      {
+        "title": "‍‍‍☑︎!+! [ＬＩＶＥ ＯＮ ＣＨＡＮＮＥＬ] ☑︎ LA Lakers vs Denver Nuggets Game 24 December 2026",
+        "source": "The Enterprise Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxEI0qRHK_R5wqJYmmuDZC54fcfDjKTk0LEN171cSEDYrJGTxF4SDLrNR6xhQ"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "59517ea53cbcea05",
+  "created_at": "2026-12-24T11:42:28.256878+05:30",
+  "image": {
+    "path": "images/59517ea53cbcea05.jpg",
+    "image_version": 18,
+    "alt": "NBA : Les Pacers dominent les Suns de Phoenix",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

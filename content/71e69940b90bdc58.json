@@ -1,0 +1,89 @@
+{
+  "title": "Kings vs Mavericks : Le point sur les blessures avant la rencontre",
+  "description": "À l'approche du match entre les Sacramento Kings et les Dallas Mavericks, le point sur l'état de santé des effectifs, notamment Domantas Sabonis et Keegan Murray.",
+  "category": "Sport",
+  "image_query": "Domantas Sabonis, Keegan Murray, Sacramento Kings, Dallas Mavericks NBA game",
+  "keywords": [
+    "Kings Mavericks blessures",
+    "Domantas Sabonis incertain",
+    "Keegan Murray absent",
+    "NBA pronostics Mavericks Kings"
+  ],
+  "paragraphs": [
+    "À l'approche de la confrontation entre les Sacramento Kings et les Dallas Mavericks, la disponibilité de certains joueurs clés reste incertaine. Selon le Dallas Hoops Journal, la participation de Domantas Sabonis est jugée incertaine pour cette rencontre.",
+    "Par ailleurs, les Kings ont d'ores et déjà confirmé le forfait de Keegan Murray pour ce match. Ces absences et incertitudes marquent les préparatifs de cette affiche de NBA, alors que les analyses et pronostics autour de la rencontre se multiplient dans la presse spécialisée, notamment sur Mavs Moneyball et Yahoo Sports."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Dallas Hoops Journal - Kings List Sabonis Questionable, Rule Out Murray vs. Mavericks",
+      "url": "https://dallassportsjournal.com/kings-injury-report-sabonis-murray-mavericks/"
+    },
+    {
+      "title": "Mavs Moneyball - MMBets: Picks for Mavs at Kings and every game on the NBA slate",
+      "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64848/fanduel-sportsbook-picks-for-mavs-at-kings-and-every-game-on-the-nba-slate"
+    },
+    {
+      "title": "Yahoo Sports - Mavs At Kings Preview: Is Kyrie Irving's Backup Healthy Enough For Comeback?",
+      "url": "https://sports.yahoo.com/nba/articles/mavs-kings-preview-kyrie-irvings-220808102.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kings – mavericks",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 23 Dec 2026 20:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzjYOpdCmDHKVDps6Yz4Kje6d863Y_G-TyGHqAyKMqIDP0SoDaVpzfX7h35KA",
+    "source": "Dallas Hoops Journal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Kings List Sabonis Questionable, Rule Out Murray vs. Mavericks",
+        "source": "Dallas Hoops Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzjYOpdCmDHKVDps6Yz4Kje6d863Y_G-TyGHqAyKMqIDP0SoDaVpzfX7h35KA"
+      },
+      {
+        "title": "MMBets: Picks for Mavs at Kings and every game on the NBA slate",
+        "source": "Mavs Moneyball",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJT1703A1fp-feSucBhUBjNr94MQj_-TL07PwKTPkLkgW9L7TY0qgGU4G_Vyk"
+      },
+      {
+        "title": "Mavs At Kings Preview: Is Kyrie Irving's Backup Healthy Enough For Comeback?",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSURBWQMhqa_smmd3to967TfPZgBRljRxOEJfJyJTtyptVAJ-Y86fq0_aL_pbA"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "71e69940b90bdc58",
+  "created_at": "2026-12-24T11:37:06.877354+05:30",
+  "image": {
+    "path": "images/71e69940b90bdc58.jpg",
+    "image_version": 18,
+    "alt": "Kings vs Mavericks : Le point sur les blessures avant la rencontre",
+    "source": "Dallas Hoops Journal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

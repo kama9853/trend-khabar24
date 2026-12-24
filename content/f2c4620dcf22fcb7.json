@@ -1,0 +1,89 @@
+{
+  "title": "إشراك حسين يحتفل بزفافه في دكا",
+  "description": "يستعد إشراك حسين لإقامة مراسم زفافه من خلال حفلات استقبال في العاصمة دكا، وفقاً لما تداولته تقارير إعلامية.",
+  "category": "أخبار اجتماعية",
+  "image_query": "Ishraque Hossain wedding ceremony Dhaka",
+  "keywords": [
+    "إشراك حسين",
+    "زفاف إشراك حسين",
+    "حفل زفاف إشراك حسين في دكا",
+    "أخبار إشراك حسين"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية صادرة عن \"بنغلا تلغراف\" و\"سي إن آي\" أن إشراك حسين بصدد إتمام مراسم زفافه، مع التخطيط لإقامة حفلي استقبال في العاصمة دكا.",
+    "كما أشارت \"ذا ديلي كامبس\" إلى تحديد مواعيد الاحتفالات اللاحقة للزفاف في يومي 26 و29 ديسمبر، دون تقديم تفاصيل إضافية حول المواقع المحددة لهذه الفعاليات."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "বাংলা টেলিগ্রাফ - বিয়ের আনুষ্ঠানিকতা সারছেন ইশরাক হোসেন, ঢাকায় দুই দফা সংবর্ধনা",
+      "url": "https://www.banglatelegraph.com/article/246702"
+    },
+    {
+      "title": "CNI | CREATIVE NEWS INTERNATIONAL - বিয়ের আনুষ্ঠানিকতা সারছেন এমপি ইশরাক হোসেন জাতীয়",
+      "url": "https://cniasia.news/post-details/208529"
+    },
+    {
+      "title": "The Daily Campus - ইশরাক-নুসরাতের বিবাহোত্তর অনুষ্ঠান ২৬ ও ২৯ ডিসেম্বর, কোথায় কখন আয়োজন?",
+      "url": "https://thedailycampus.com/politics/288704"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ইশরাক হোসেন",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 23 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1TL6NuwSlNBVced1J8tVsE5_JWdJL563yL_FICQeBRcpQaZ4ZxFwZYxhHSRM",
+    "source": "বাংলা টেলিগ্রাফ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "বিয়ের আনুষ্ঠানিকতা সারছেন ইশরাক হোসেন, ঢাকায় দুই দফা সংবর্ধনা",
+        "source": "বাংলা টেলিগ্রাফ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1TL6NuwSlNBVced1J8tVsE5_JWdJL563yL_FICQeBRcpQaZ4ZxFwZYxhHSRM"
+      },
+      {
+        "title": "বিয়ের আনুষ্ঠানিকতা সারছেন এমপি ইশরাক হোসেন জাতীয়",
+        "source": "CNI | CREATIVE NEWS INTERNATIONAL",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0mQYZ4FjcoSPvi0nItDgqDdUniVXoxD3kzS-UnYun-samvf89cJWJ-BYi1e8"
+      },
+      {
+        "title": "ইশরাক-নুসরাতের বিবাহোত্তর অনুষ্ঠান ২৬ ও ২৯ ডিসেম্বর, কোথায় কখন আয়োজন?",
+        "source": "The Daily Campus",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRazjiLqgr-tyTf_69fXNMB5VSLKW8dYTYJQOqyswuHR1QPf636Dui-TbrKOPg"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "f2c4620dcf22fcb7",
+  "created_at": "2026-12-24T11:42:45.486794+05:30",
+  "image": {
+    "path": "images/f2c4620dcf22fcb7.jpg",
+    "image_version": 18,
+    "alt": "إشراك حسين يحتفل بزفافه في دكا",
+    "source": "বাংলা টেলিগ্রাফ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

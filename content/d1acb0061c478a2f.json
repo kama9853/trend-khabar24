@@ -1,0 +1,76 @@
+{
+  "title": "রাজধানীসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূত",
+  "description": "রাজধানী ঢাকাসহ বাংলাদেশের বিভিন্ন অঞ্চলে মৃদু ভূমিকম্প অনুভূত হয়েছে। বিভিন্ন সংবাদমাধ্যমের তথ্যানুযায়ী, এই কম্পন দেশের বেশ কিছু এলাকায় টের পাওয়া গেছে।",
+  "category": "জাতীয়",
+  "image_query": "earthquake in Dhaka city, seismograph, earthquake tremor, Bangladesh earthquake",
+  "keywords": [
+    "ভূমিকম্প",
+    "ঢাকা ভূমিকম্প",
+    "বাংলাদেশে ভূমিকম্প",
+    "ভূমিকম্পের খবর"
+  ],
+  "paragraphs": [
+    "রাজধানী ঢাকাসহ দেশের বিভিন্ন স্থানে ভূমিকম্প অনুভূত হয়েছে। বৃহস্পতিবার (২৪ ডিসেম্বর ২০২৬) সকালে এই কম্পন অনুভূত হয় বলে বিভিন্ন সংবাদমাধ্যম সূত্রে জানা গেছে।",
+    "ডেইলি স্টার এবং জাগো নিউজের প্রতিবেদন অনুযায়ী, ঢাকা ও দেশের অন্যান্য কিছু অঞ্চলে এই ভূমিকম্পের প্রভাব টের পাওয়া গেছে। তবে তাৎক্ষণিকভাবে কোনো ক্ষয়ক্ষতির খবর পাওয়া যায়নি।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "The Daily Star - Earthquake jolts Dhaka, some parts of Bangladesh",
+      "url": "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431"
+    },
+    {
+      "title": "Jagonews24 - Earthquake shakes Dhaka, other parts",
+      "url": "https://www.jagonews24.com/en/national/news/99943"
+    },
+    {
+      "title": "Somoy News - রাজধানীসহ সারা দেশে ভূমিকম্প অনুভূত - Somoy News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DbEhFZko1Y1F5MjRMWWhrX0tjVmlieGJwMUREcTZpTnVpTUtDVEVHQm5iYnQ4YWxmUmc0ZXpiRFJVbmF2LUQxajJfcmFzaTBFVzlmQUFIVF9hbjJ1Z1pMNUVNOA?oc=5"
+    },
+    {
+      "title": "dhakapost.com - রাজধানীতে ভূমিকম্প - dhakapost.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BZm9SNnFkM1ZpZ0JxQ3Zma09ldi1PcjlzaWJMTklKTk9lbUxGMTJDcnBzTXMwbExvbTBvb1BhbmNaaHFNWDFJUHpDdGJtTGh5M2dj?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "earthquake",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Wed, 23 Dec 2026 21:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmZHqMeZNQd2sLLRw8py6IfvyCptZ5XHw3FoPNMYPK8dsV0AkBCKdQpO-EnhE",
+    "source": "The Daily Star",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Earthquake jolts Dhaka, some parts of Bangladesh",
+        "source": "The Daily Star",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmZHqMeZNQd2sLLRw8py6IfvyCptZ5XHw3FoPNMYPK8dsV0AkBCKdQpO-EnhE"
+      },
+      {
+        "title": "Earthquake shakes Dhaka, other parts",
+        "source": "Jagonews24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm9MfrhE2N0oiIsAebxWhjqXmi2zpViYYy6jUwgc3vbrxnHZgxrCPBISbSYTY"
+      },
+      {
+        "title": "4.1-magnitude earthquake felt in capital, different parts of country",
+        "source": "Daily Times Of Bangladesh",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbdeFmf-VyoJtj5ag0XN-Zlb_5UkKeny5ybskCE_VyomhyWW0h8Y1UcRiE7Kg"
+      }
+    ]
+  },
+  "date": "2026-12-24",
+  "slug": "d1acb0061c478a2f",
+  "created_at": "2026-12-24T11:20:40.765005+05:30"
+}
