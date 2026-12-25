@@ -1,0 +1,97 @@
+{
+  "title": "マイナポータルで不正アクセス、マイナンバー含む約30万人分の個人情報流出の可能性",
+  "description": "デジタル庁は、マイナポータルへの不正アクセスにより、マイナンバーを含む約30万人分の個人情報が流出した可能性があると発表しました。",
+  "category": "社会",
+  "image_query": "Mynaportal, digital agency, cyber security, data breach",
+  "keywords": [
+    "マイナポータル",
+    "不正アクセス",
+    "個人情報流出",
+    "マイナンバー",
+    "デジタル庁"
+  ],
+  "paragraphs": [
+    "デジタル庁は、マイナポータルに対する不正アクセスが発生し、マイナンバーを含む約30万人分の個人情報が流出した可能性があると発表しました。複数の報道機関が報じています。",
+    "この事態を受け、一部の自治体ではマイナポータルを利用したオンライン申請サービスの一時停止や緊急メンテナンスを行うなどの対応がとられています。情報の流出範囲や詳細については、引き続き調査が進められています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - マイナポータル 30万人分漏えいか",
+      "url": "https://news.yahoo.co.jp/pickup/6607560"
+    },
+    {
+      "title": "NHKニュース - マイナポータル 不正アクセス 約30万人分の個人情報漏えいか",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443"
+    },
+    {
+      "title": "日本経済新聞 - マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス",
+      "url": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/"
+    },
+    {
+      "title": "朝日新聞 - 30万人分漏洩か、マイナンバーも 「マイナポータル」不正アクセス [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fS183bHdvQ1JyZjgwZktXYno3WVhkbEV4QktPYmxwN2RoWGxvUWlEM1Z3WFlaaEVRbzZ2a1NOVDkxTkpCSEFqSU9JaVlKZk9sb18zSFZsd0JIb1pmaVVyZFh0QnRWLWM?oc=5"
+    },
+    {
+      "title": "テレ朝NEWS - 【速報】マイナポータル不正アクセス マイナンバー含む30万件漏洩か - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pRDJIaFZwZUJxNGFvaUVoTUMzbFJ6OFpqbzRjRFl5c2pVN0V1bkhDRUZ2YURyc0N5M2lYRVlPVVVlWGNUWXRCZUtVRjh0M1VyOFBHOS05aWYyR2h0ckFNbjRHX01MbXBfTXJMcVk2aDQxQQ?oc=5"
+    },
+    {
+      "title": "読売新聞 - 「マイナポータル」への不正アクセスで、マイナンバーを含む３０万人分の情報が漏えいか - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZXpqYnQwalpHOHdfZE1uZjU0YlJvcUdmQzNCbUI5LUQxeUxpYjcyRTRYd2lQVnczUm1jS0Y5VFBkUHhLSzVRclVsX0FPdTBUNXZTV3FSWDBIdXBpOFdmYWlsR2Y?oc=5"
+    },
+    {
+      "title": "時事ドットコム - 【速報】デジタル庁は、マイナポータルへの不正アクセスで個人情報３０万人分が流出した可能性があると発表した - 時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WTWtRdWJYWHFZbl9pYS1ydEluUnJxT093dUtINTRKTXRSWF9PaVV1X2JfZTNFdkprRVJUdThnLVBvSU5IU1dPM0kwd1A1TlJFN1ZDUTJtOGQtX1gwUlc0NFh0WnZTUQ?oc=5"
+    },
+    {
+      "title": "CNET Japan - マイナポータルに不正アクセス、約30万人の個人情報流出か マイナンバーや口座番号も - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91QVZKVFp3cTRkc0IwQS0zTmwwUlEyaVVhdGR5UnNrNGducTRENEpudlQ0aEdFUGNsSjVKWG85anFZUnpNUWZrdnpMU3g5eXROeFE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "マイナポータル",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Thu, 24 Dec 2026 20:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVVMXt-j4GGVrOhGqrYa_Vgs0FjGS7dYiyoOYCZqriN3_9g_zqT-88Nebbpp8",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "マイナポータル 30万人分漏えいか",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVVMXt-j4GGVrOhGqrYa_Vgs0FjGS7dYiyoOYCZqriN3_9g_zqT-88Nebbpp8"
+      },
+      {
+        "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOaAE3HUcxNuEA_pFNGnXdQcKx_zGtuCk3bfAbA6r38JJmmhLr2_Y2jjmPL_8"
+      },
+      {
+        "title": "マイナンバー含む30万人分情報漏洩か マイナポータル不正アクセス",
+        "source": "日本経済新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb4H7VEGhOYqo7JwUUEPI-SwJQTxGoZc_56kM5jSQVY62IOqbJ74yx-qKM6c4"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "18ea9da0675c9263",
+  "created_at": "2026-12-25T11:10:38.715024+05:30"
+}

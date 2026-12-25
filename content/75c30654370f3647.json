@@ -1,0 +1,66 @@
+{
+  "title": "Kündigung in der Probezeit: Rechtliche Hürden bei der Zustellung",
+  "description": "Rechtliche Unsicherheiten bei der Kündigung in der Probezeit: Warum das Einwurf-Einschreiben als Zustellnachweis vor Gericht oft nicht ausreicht.",
+  "category": "Recht",
+  "image_query": "legal document, mailbox, termination letter, German labor law",
+  "keywords": [
+    "Kündigung Probezeit",
+    "Einwurf-Einschreiben Zustellung",
+    "Arbeitsrecht Kündigung",
+    "BAG Urteil Kündigung"
+  ],
+  "paragraphs": [
+    "Die Zustellung einer Kündigung während der Probezeit mittels Einwurf-Einschreiben ist rechtlich umstritten. Wie das Bundesarbeitsgericht (BAG) laut Berichten von 'Bürger & Geld' feststellte, bietet diese Versandart keinen sicheren Beweis für den tatsächlichen Zugang des Schreibens beim Empfänger.",
+    "Rechtsexperten auf 'Anwalt.de' weisen darauf hin, dass dies insbesondere dann problematisch wird, wenn die Kündigung am letzten Tag der Probezeit zugestellt werden soll. Da der Zugang des Schreibens im Streitfall vom Arbeitgeber bewiesen werden muss, kann die Wahl der Zustellungsart über die Wirksamkeit der Kündigung entscheiden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Anwalt.de - Kündigung per Einwurf-Einschreiben – reicht „zugestellt“ am letzten Tag der Probezeit?",
+      "url": "https://www.anwalt.de/rechtstipps/kuendigung-per-einwurf-einschreiben-reicht-zugestellt-am-letzten-tag-der-probezeit-295213.html"
+    },
+    {
+      "title": "Bürger & Geld - Einwurf-Einschreiben: BAG sieht keinen sicheren Beweis für den Zugang",
+      "url": "https://www.buerger-geld.org/news/arbeit/einwurf-einschreiben-bag-sieht-keinen-sicheren-beweis-fuer-den-zugang/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "probezeit",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 19:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtV2886Wk800XROhFakVocl0UnJDi5rxBmm5s22OE974b_1hWZDvDGTIauYG0",
+    "source": "Anwalt.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Kündigung per Einwurf-Einschreiben – reicht „zugestellt“ am letzten Tag der Probezeit?",
+        "source": "Anwalt.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtV2886Wk800XROhFakVocl0UnJDi5rxBmm5s22OE974b_1hWZDvDGTIauYG0"
+      },
+      {
+        "title": "Einwurf-Einschreiben: BAG sieht keinen sicheren Beweis für den Zugang",
+        "source": "Bürger & Geld",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4g3o8seN_LWCF08R83sZ2scDeR5lS4-G4_lh9ve2ppY4toUvmOEsjhu8IYUA"
+      },
+      {
+        "title": "Kündigung in der Probezeit – Jobcenter fordert über 5.000 Euro Bürgergeld zurück",
+        "source": "Buergergeld.org",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSILNxVSmaPriaT1FBu_hAWqhmWg3LaPoz0QWcKdqYs89p0Bu961bmuoUY2wGg"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "75c30654370f3647",
+  "created_at": "2026-12-25T11:18:27.863759+05:30"
+}

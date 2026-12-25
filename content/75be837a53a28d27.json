@@ -1,0 +1,89 @@
+{
+  "title": "Savoie : deux skieurs de randonnée secourus après une avalanche",
+  "description": "Deux skieurs de randonnée ont été retrouvés vivants en Savoie après avoir été emportés par une avalanche, grâce à l'intervention de deux témoins.",
+  "category": "Faits divers",
+  "image_query": "snowy mountain rescue operation, ski touring, French Alps",
+  "keywords": [
+    "avalanche Savoie",
+    "secours skieurs Savoie",
+    "accident montagne Savoie",
+    "skieurs de randonnée avalanche"
+  ],
+  "paragraphs": [
+    "Deux skieurs de randonnée ont été secourus en Savoie après avoir été ensevelis sous une avalanche. Selon Le Dauphiné Libéré et France 3 Régions, les deux victimes ont été retrouvées vivantes, une issue qualifiée de « miracle » par les secours.",
+    "L'opération de sauvetage a été rendue possible grâce à l'intervention rapide de deux témoins, identifiés comme étant des Lyonnais, qui ont porté secours aux randonneurs avant l'arrivée des autorités."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Dauphiné Libéré - « C'est un miracle » : emportés par une avalanche, deux skieurs de randonnée retrouvés vivants",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/c-est-un-miracle-emportes-par-une-avalanche-deux-skieurs-de-randonnees-retrouves-vivants"
+    },
+    {
+      "title": "ici.fr - Savoie : ensevelis sous une avalanche, deux randonneurs secourus par deux Lyonnais",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/saint-francois-longchamp/savoie-ensevelis-sous-une-avalanche-deux-randonneurs-secourus-par-deux-lyonnais-9988652"
+    },
+    {
+      "title": "France 3 Régions - \"Ils leur ont sauvé la vie\" : deux jeunes Lyonnais secourent des skieurs emportés par une avalanche en Savoie",
+      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/savoie/ils-leur-ont-sauve-la-vie-deux-jeunes-lyonnais-secourent-des-skieurs-emportes-par-une-avalanche-en-savoie-3471392.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "avalanche",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOFIxVotkxBe8vjg0u4FB6wlPHYbGA8pr29rlIBezKb2QCXw83HambtKhvdo",
+    "source": "Le Dauphiné Libéré",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« C'est un miracle » : emportés par une avalanche, deux skieurs de randonnée retrouvés vivants",
+        "source": "Le Dauphiné Libéré",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOFIxVotkxBe8vjg0u4FB6wlPHYbGA8pr29rlIBezKb2QCXw83HambtKhvdo"
+      },
+      {
+        "title": "Savoie : ensevelis sous une avalanche, deux randonneurs secourus par deux Lyonnais",
+        "source": "ici.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZZAasdMCx3SDLv4N8y_ZcnMJs_lI0f_S4hwS7UUt-jR2I-WWhANyriQ5wTgg"
+      },
+      {
+        "title": "\"Ils leur ont sauvé la vie\" : deux jeunes Lyonnais secourent des skieurs emportés par une avalanche en Savoie",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-D82Rul0kHNZebt0PvpSdKarkYzFyxxuNYRWcBLrKvqfiQvXmdAgfSlMLn9s"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "75be837a53a28d27",
+  "created_at": "2026-12-25T11:24:19.223463+05:30",
+  "image": {
+    "path": "images/75be837a53a28d27.jpg",
+    "image_version": 18,
+    "alt": "Savoie : deux skieurs de randonnée secourus après une avalanche",
+    "source": "Le Dauphiné Libéré",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}

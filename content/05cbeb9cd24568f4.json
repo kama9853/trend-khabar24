@@ -1,0 +1,89 @@
+{
+  "title": "توقعات الطقس في روسيا: أمطار وثلوج متوقعة في نهاية ديسمبر",
+  "description": "تشير تقارير الأرصاد الجوية إلى توقعات بهطول أمطار وتساقط ثلوج خفيفة في عدة مدن روسية خلال عطلة نهاية الأسبوع الأخيرة من شهر ديسمبر.",
+  "category": "أخبار الطقس",
+  "image_query": "winter weather in Russia, snow in Moscow, rainy weather city",
+  "keywords": [
+    "حالة الطقس في روسيا",
+    "توقعات الطقس نهاية ديسمبر",
+    "طقس موسكو",
+    "تساقط الثلوج في روسيا"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية نقلاً عن مصادر متخصصة في الأرصاد الجوية أن مدن موسكو وسانت بطرسبرغ وكالينينغراد ومنطقة الأورال ستشهد تقلبات جوية تشمل هطول أمطار خلال الفترة المقبلة.",
+    "وفي سياق متصل، أشارت توقعات أخرى إلى أن عطلة نهاية الأسبوع الأخيرة من شهر ديسمبر قد تشهد أجواءً باردة مصحوبة بتساقط ثلوج خفيفة، وفقاً لما نقلته مصادر الأرصاد الجوية."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "newizv.ru - Суперлуние и дожди придут в Москву, Петербург, Калининград и на Урал",
+      "url": "https://newizv.ru/news/2026-12-24/superlunie-i-dozhdi-pridut-v-moskvu-peterburg-kaliningrad-i-na-ural-450865"
+    },
+    {
+      "title": "Погода Mail - Синоптик рассказал о погоде в Москве на последние выходные декабря",
+      "url": "https://pogoda.mail.ru/news/73604540/"
+    },
+    {
+      "title": "Метеоновости - Предстоящие выходные обещают легкий снежок и морозец",
+      "url": "https://www.hmn.ru/index.php?index=1&nn=66078"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "погода",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 20:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCwC47ThVml_c-DMYgecODafLPB5qZc5Q5g0XOM3j9V1PzSZ1nnN6W-8BHehQ",
+    "source": "newizv.ru",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Суперлуние и дожди придут в Москву, Петербург, Калининград и на Урал",
+        "source": "newizv.ru",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCwC47ThVml_c-DMYgecODafLPB5qZc5Q5g0XOM3j9V1PzSZ1nnN6W-8BHehQ"
+      },
+      {
+        "title": "Синоптик рассказал о погоде в Москве на последние выходные декабря",
+        "source": "Погода Mail",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzC1KHA3mZqEP90w3VpoNDDxnhEwutXl-bmgq2Lh6LUf7gybwbmbnvmZHec4"
+      },
+      {
+        "title": "Предстоящие выходные обещают легкий снежок и морозец",
+        "source": "Метеоновости",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSovOfa29F_1N0iXavvStdAT_thFfliR9v6PaFjYNiqewzSYhCxgd-6T4lEuOs"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "05cbeb9cd24568f4",
+  "created_at": "2026-12-25T11:29:26.785344+05:30",
+  "image": {
+    "path": "images/05cbeb9cd24568f4.jpg",
+    "image_version": 18,
+    "alt": "توقعات الطقس في روسيا: أمطار وثلوج متوقعة في نهاية ديسمبر",
+    "source": "newizv.ru",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

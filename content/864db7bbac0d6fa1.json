@@ -1,0 +1,89 @@
+{
+  "title": "न्यूयॉर्क में भारी बर्फबारी के कारण बिजली गुल, हजारों लोग प्रभावित",
+  "description": "न्यूयॉर्क के बफ़ेलो में भारी बर्फबारी के चलते 11,800 से अधिक लोग बिजली कटौती का सामना कर रहे हैं। नेशनल ग्रिड की टीमें बहाली कार्य में जुटी हैं।",
+  "category": "International News",
+  "image_query": "New York power outage, Buffalo snow storm, utility crews working",
+  "keywords": [
+    "न्यूयॉर्क बिजली कटौती",
+    "बफ़ेलो बर्फबारी",
+    "अमेरिका में बिजली संकट",
+    "न्यूयॉर्क पावर आउटेज अपडेट"
+  ],
+  "paragraphs": [
+    "द इकोनॉमिक टाइम्स की रिपोर्ट के अनुसार, न्यूयॉर्क के बफ़ेलो में भारी बर्फबारी के कारण 11,800 से अधिक लोग बिजली की समस्या से जूझ रहे हैं। इस स्थिति को देखते हुए गवर्नर कैथी होचुल ने पहले ही चेतावनी जारी कर दी थी।",
+    "WRGB और NEWS10 ABC की रिपोर्ट के मुताबिक, क्रिसमस की पूर्व संध्या पर आए तूफान के बाद नेशनल ग्रिड की टीमें बिजली आपूर्ति बहाल करने के लिए लगातार काम कर रही हैं और कैपिटल रीजन में बिजली कटौती की स्थिति पर नजर रखी जा रही है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Economic Times - New York power outage update: Over 11,800 without electricity, Buffalo faces 24 inches of snow - here's wh",
+      "url": "https://m.economictimes.com/world/us/new-york-power-outage-update-over-11800-without-electricity-buffalo-faces-24-inches-of-snow-heres-what-gov-kathy-hochul-warned-ahead-of-christmas/articleshow/137018064.cms"
+    },
+    {
+      "title": "WRGB - Inside National Grid's control center as crews respond to Christmas Eve storm",
+      "url": "https://cbs6albany.com/news/local/inside-national-grids-control-center-as-crews-respond-to-christmas-eve-storm-power-outages"
+    },
+    {
+      "title": "NEWS10 ABC - Tracking power outages around the Capital Region",
+      "url": "https://www.news10.com/news/local-news/tracking-power-outages-around-the-capital-region-2/?utm_medium=social&utm_source=facebook_WTEN"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "power outage",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 21:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS54vxKbBP0VZ_BoczvSj0yL6BdeAYz86yEUQpryK649iozRM56fUus3a_B3oE",
+    "source": "The Economic Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "New York power outage update: Over 11,800 without electricity, Buffalo faces 24 inches of snow - here's wh",
+        "source": "The Economic Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS54vxKbBP0VZ_BoczvSj0yL6BdeAYz86yEUQpryK649iozRM56fUus3a_B3oE"
+      },
+      {
+        "title": "Inside National Grid's control center as crews respond to Christmas Eve storm",
+        "source": "WRGB",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYRY-l1lIlwokhhAFOnETTzLNq8NAuRYYI_O7ab1XpY9CtM8f1MEePOdJV4lc"
+      },
+      {
+        "title": "Tracking power outages around the Capital Region",
+        "source": "NEWS10 ABC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIEnH8GILFMjE-_RH5ezFVrTQkJ0IdhXneONJTylTKi0p4hbzXynhlvPpT9bQ"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "864db7bbac0d6fa1",
+  "created_at": "2026-12-25T11:21:39.427908+05:30",
+  "image": {
+    "path": "images/864db7bbac0d6fa1.jpg",
+    "image_version": 18,
+    "alt": "न्यूयॉर्क में भारी बर्फबारी के कारण बिजली गुल, हजारों लोग प्रभावित",
+    "source": "The Economic Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

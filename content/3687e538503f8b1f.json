@@ -1,0 +1,66 @@
+{
+  "title": "Google enfrenta una demanda por la recopilación de datos de estudiantes a través de Gemini",
+  "description": "Una demanda presentada en Estados Unidos acusa a Google de recopilar datos de estudiantes mediante su chatbot de inteligencia artificial Gemini.",
+  "category": "Tecnología",
+  "image_query": "Google Gemini AI logo, data privacy concept, smartphone with AI interface",
+  "keywords": [
+    "Google Gemini demanda",
+    "privacidad datos estudiantes Google",
+    "Google inteligencia artificial educación",
+    "demanda Google Gemini"
+  ],
+  "paragraphs": [
+    "Google se enfrenta a una acción legal iniciada por un padre en el estado de Washington, Estados Unidos, bajo la acusación de que su chatbot de inteligencia artificial, Gemini, recopila datos de estudiantes. Según reportes de The Seattle Times y KING5, la demanda sostiene que la compañía ha estado obteniendo información de menores a través de esta herramienta.",
+    "Hasta el momento, la empresa ha enfatizado la importancia de proporcionar controles adecuados tanto a las escuelas como a los padres en relación con sus productos de inteligencia artificial. La situación pone de relieve el creciente escrutinio sobre el manejo de datos personales en entornos educativos por parte de las grandes plataformas tecnológicas."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Seattle Times - WA parent sues Google over Gemini AI chatbot collecting student data",
+      "url": "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/"
+    },
+    {
+      "title": "KING5.com - Pierce County parent sues Google over data collected from Washington students",
+      "url": "https://www.king5.com/article/news/local/pierce-county-parent-sues-google-data-collected-washington-students/281-0c77ae58-12d6-426f-a110-4f49186b1b0a"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy3hEzxC_zcVH8fcGl2NOeJ3WlN_BibR737yeoYbV_2Ou2HDVzUO4I24haGjs",
+    "source": "The Seattle Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "WA parent sues Google over Gemini AI chatbot collecting student data",
+        "source": "The Seattle Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy3hEzxC_zcVH8fcGl2NOeJ3WlN_BibR737yeoYbV_2Ou2HDVzUO4I24haGjs"
+      },
+      {
+        "title": "Pierce County parent sues Google over data collected from Washington students",
+        "source": "KING5.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9QCcDA-mYm0g1zKD4mNzoaV7LGd5-_0rOcxpUtcXB8kxDhhfBJqEEUfgU-qs"
+      },
+      {
+        "title": "Providing schools and parents controls for AI products",
+        "source": "blog.google",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1_ckdq1jukTINWG_nzU_pTagYS4JTkybrHNjJvNfOWkrNiJpPTU5BntqSEZ8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "3687e538503f8b1f",
+  "created_at": "2026-12-25T11:18:48.372169+05:30"
+}

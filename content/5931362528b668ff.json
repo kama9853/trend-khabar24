@@ -1,20 +1,20 @@
 {
-  "title": "H-1B Visa Regulations and Legal Developments",
-  "description": "An overview of recent developments regarding H-1B visa regulations, including legal cases involving fraud and updates to federal pay rate requirements.",
-  "category": "Immigration News",
-  "image_query": "US immigration visa document",
+  "title": "Donald Trump Signs Memo to Curb White-Collar Job Offshoring",
+  "description": "US President Donald Trump has issued a directive aimed at investigating and preventing the offshoring of white-collar employment, with reports noting specific scrutiny of companies like Kroger.",
+  "category": "Politics",
+  "image_query": "Donald Trump, US White House, business office, corporate offshoring",
   "keywords": [
-    "H-1B visa fraud",
-    "H-1B visa pay rates",
-    "H-1B visa grace period",
-    "US immigration policy"
+    "Donald Trump offshoring",
+    "white-collar job offshoring",
+    "Trump administration jobs",
+    "Kroger offshoring news"
   ],
   "paragraphs": [
-    "Recent reports highlight significant legal and regulatory developments concerning the H-1B visa program. A tech CEO in San Jose has pleaded guilty to charges involving H-1B visa fraud and PPP loan fraud, as reported by California Globe. Meanwhile, federal authorities have finalized new, increased pay rate requirements for H-1B visa holders and other foreign workers, according to Higher Ed Dive.",
-    "In addition to enforcement and wage updates, guidance continues to emerge regarding the practical application of visa rules. Immigration-analytics.com has provided information regarding the 60-day grace period for H-1B visa holders during periods of 'garden leave,' clarifying when the clock begins for those affected."
+    "President Donald Trump has signed a memorandum directing his administration to explore strategies to prevent the offshoring of white-collar jobs. According to reports from Reuters and The Hill, the initiative seeks to address concerns regarding the movement of professional roles to overseas markets.",
+    "Newsweek reports that the administration is also targeting specific corporations, including Kroger, as part of this broader effort to curb the practice of offshoring white-collar positions. The move marks a significant step in the administration's stated policy to protect domestic professional employment."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
@@ -22,19 +22,19 @@
   ],
   "sources": [
     {
-      "title": "California Globe - San Jose Tech CEO Pleads Guilty to H-1B Visa Fraud and PPP Loan Fraud",
-      "url": "https://californiaglobe.com/fr/san-jose-tech-ceo-pleads-guilty-to-h-1b-visa-fraud-and-ppp-loan-fraud/"
+      "title": "Reuters - Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+      "url": "https://www.reuters.com/world/us/trump-signs-memo-seeking-ways-prevent-offshoring-white-collar-jobs-2026-12-24/"
     },
     {
-      "title": "immigration-analytics.com - H-1B Garden Leave: When the 60-Day Grace Period Clock Starts",
-      "url": "https://immigration-analytics.com/2026/12/21/h-1b-garden-leave-grace-period/"
+      "title": "Newsweek - Trump Targets Kroger as He Moves Against White-Collar Job Offshoring",
+      "url": "https://www.newsweek.com/trump-targets-kroger-moves-against-white-collar-job-offshoring-12866851"
     },
     {
-      "title": "Higher Ed Dive - Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
-      "url": "https://www.highereddive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-other-foreign-work/886372/"
+      "title": "The Hill - Trump directs administration to explore ways to curb white-collar job offshoring",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "United Kingdom",
   "geo": "GB",
@@ -42,30 +42,48 @@
   "topic": "h",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Mon, 21 Dec 2026 17:30:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 17:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2iYyfECOWFyh0gOEzCLRB2BRNviRkDoF91rdn-nxi8Tuqzx9RvZdE3W_R1_o",
-    "source": "California Globe",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa2r25uqQJ_2Fdn6fhL519Q1nkQWMR2Dp3RAA7LKFfjVD2Gz9ExlECDzS4nI8",
+    "source": "Reuters",
     "publish_allowed": false,
     "related": [
       {
-        "title": "San Jose Tech CEO Pleads Guilty to H-1B Visa Fraud and PPP Loan Fraud",
-        "source": "California Globe",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2iYyfECOWFyh0gOEzCLRB2BRNviRkDoF91rdn-nxi8Tuqzx9RvZdE3W_R1_o"
+        "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa2r25uqQJ_2Fdn6fhL519Q1nkQWMR2Dp3RAA7LKFfjVD2Gz9ExlECDzS4nI8"
       },
       {
-        "title": "H-1B Garden Leave: When the 60-Day Grace Period Clock Starts",
-        "source": "immigration-analytics.com",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdebDg4G1Up8H0SBvrLdAt-FOWfpUHK06e44iOIxFehef8mbgsVTxLcnGUZY"
+        "title": "Trump Targets Kroger as He Moves Against White-Collar Job Offshoring",
+        "source": "Newsweek",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREcGZzAyHqNrlOD0MTeoFY_6qxpUjlPQOuDmvERfv2Lrz73XR47wHa45zwweQ"
       },
       {
-        "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
-        "source": "Higher Ed Dive",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAB7u5kHAEEGYFBkZzaDZeah8fziY99JOIU0wVyBs7v0sT6-zm5QjURaVZEFo"
+        "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+        "source": "The Hill",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTroVQ8EQ_rgM2fR7VPUMZwZnPsG3upoSNfrb1uZ4zsOIylXq7L7L3gceG7WDc"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "slug": "5931362528b668ff",
-  "created_at": "2026-12-22T10:05:09.930144+05:30"
+  "created_at": "2026-12-25T11:19:55.437755+05:30",
+  "image": {
+    "path": "images/5931362528b668ff.jpg",
+    "image_version": 18,
+    "alt": "Donald Trump Signs Memo to Curb White-Collar Job Offshoring",
+    "source": "Reuters",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
 }

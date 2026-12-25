@@ -1,72 +1,84 @@
 {
-  "title": "Tennis-Finals 2026: Aktuelle Entwicklungen und Ausblick",
-  "description": "Ein Überblick über die aktuellen Entwicklungen im Tennis, einschließlich der VTF Finals 2026 und der Diskussionen um Alexander Zverev.",
+  "title": "Tennis-Rivalitäten und Entwicklungen: Zverev und Alcaraz im Fokus",
+  "description": "Ein Rückblick auf die Tennis-Saison 2026: Die Rivalität zwischen Alexander Zverev und Carlos Alcaraz sowie die sportliche Entwicklung der Top-Spieler.",
   "category": "Sport",
-  "image_query": "professional tennis match, tennis court, tennis tournament",
+  "image_query": "Alexander Zverev Carlos Alcaraz tennis match",
   "keywords": [
-    "Tennis Finals 2026",
-    "VTF Finals",
     "Alexander Zverev",
-    "Tennis Nachrichten",
-    "ATP Tennis"
+    "Carlos Alcaraz",
+    "Tennis Saison 2026",
+    "Tennis Rivalitäten"
   ],
   "paragraphs": [
-    "Im Rahmen der VTF Finals 2026 kommen laut Berichten von Vietnam.vn 16 der besten Tennisspieler Vietnams zusammen, um ihre nationalen Titelträger zu ermitteln.",
-    "Parallel dazu steht der deutsche Tennisprofi Alexander Zverev im Fokus der Sportberichterstattung. Er wird von verschiedenen Medien, darunter Sky.de und RP Online, als einer der Topfavoriten für die Auszeichnung zum „Sportler des Jahres 2026“ gehandelt, nachdem er Erfolge als Grand-Slam-Sieger feiern konnte."
+    "Die Tennis-Saison 2026 war geprägt von intensiven sportlichen Duellen, wobei die Rivalität zwischen Alexander Zverev und Carlos Alcaraz laut der ATP Tour besonders hervorstach. Während Zverev auf ein ereignisreiches Jahr zurückblickt, das von verschiedenen Erfolgen und Herausforderungen geprägt war, wie die RP Online berichtet, steht Alcaraz weiterhin im Zentrum der Aufmerksamkeit.",
+    "Trotz der starken Leistungen von Spielern wie Alcaraz und Jannik Sinner betonte Andrej Rubljow laut Tennis World DE, dass diese noch nicht das Niveau der sogenannten „Big Three“ erreicht hätten. Unterdessen wird über die wachsende Rolle Saudi-Arabiens im Tennissport diskutiert, wie die NZZ berichtet, während die Branche weiterhin auf die sportliche Entwicklung der jungen Generation blickt."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    6,
+    1,
     7,
-    8
+    10
   ],
   "sources": [
     {
-      "title": "Sky.de - Sportler des Jahres 2026: Alexander Zverev gehört zu den Topfavoriten - Sky.de",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGdFclRZVkNINmhDWF9wWEV5bGlDcXF2SjI5WFdSVkk2UThjZHBRbmF2MjFjbERZU1lhbDFDT2FiRDhhand3bFh6V2JFUGg2dTFWU1NNZm1CWkJhYmw0ZFlPMjVIcUFZSWdFaTRyM3RseHVxMlQ1TS1VY2pKcFRHWVdlSkkwYnZIV0JqOUQzTklUT1BJTHdJdGhfbDJvTUlKSFFxdlhZVDBzWFpVRUIydGZKWmRMalRqNk1CRg?oc=5"
+      "title": "ATP Tour - Best of 2026 Rivalries: Zverev vs. Alcaraz",
+      "url": "https://www.atptour.com/en/video/best-of-2026-rivalries-zverev-vs-alcaraz"
     },
     {
-      "title": "RP Online - Grand-Slam-Sieger und Nummer eins: Wird Zverev „Sportler des Jahres“? Das spricht für und gegen den Tennisstar - RP Online",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVdqQkFuWlloemRMQnA0U0RSdXlYSkxlTW85SlVpSi1XajFqMkpnbk9xeW4zekFPdlZtQmktcnBoTVFabmF2a3VObFVldjRHQUh1MXptdDFDVkNFUmZfdW1QS0x4MnJwMGJPM25NaEJuMTFoNFZocnhiaE1wVWdPOUpkTjV4VGwxcXQxRk1admhOMVZleXFkRUhseU1tanhVTkU1NFNQRkRmcnRoWm1obnhrU01RVXJmUVg0?oc=5"
+      "title": "Tennis World DE - Andrej Rubljow: Carlos Alcaraz und Jannik Sinner sind noch nicht besser als die „Big Three“ - Tennis World DE",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObUV1M05NUXdmOHppeHJ1X0tmZ04yLUtNUC02MDgyTnNORkR1TjlIM1FielA5QVNtcnlEVlcyZjFCODRyZUhXcUFLNEltOERBREZzUTJUYXRCUWpDLVhxb1FWWmZBNXRWY2Jnd0RSRVJBMkE3YXRwelloRDZoS3dqS04wMTlWTUpuX05pTUVQV2p4SS02dkx0V2o1azZPaTFrZHF3TzUyaVYtYTZRYklGRGdGbVpLOVc5aGR6cGJuazQ5Sl9rMlRDT1RSbFRaZlNMSEJ5aDgtSTZ4QWZWZ0VpQWNRdVFObkk?oc=5"
     },
     {
-      "title": "Vietnam.vn - Bei den VTF Finals 2026 werden 16 der besten Tennisspieler Vietnams zusammenkommen. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzhwZjl3ZVdxbDhKOTlzSnViM2t3d3JTOVVPSUJMU1FTQ0VfS1Q1dE9SZDZCMFd4NExBSEhJNTB3ZndhN3lFaHg5SEhpYmhKMFBBb0tCaVMzZ01IdEFGcjJHWnp3U3hoaTdTakhyajdRLTcxU0xkNTUtTmJMYXJzTmdFNjFINy01cFRlS2Z4R3RsZXRt?oc=5"
+      "title": "RP Online - Von Melbourne bis Bologna: Erfolge und Enttäuschungen – diese Bilder erzählen mehr als Zverevs Tennisjahr 2026 - RP Online",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkhUYmNGajBXdW1TOGF6TVc3QVNTVFRhOEdvVDRnVHFUOEtISmRyM0pOOHpwazdSLWVSXzBMcVlPZ1JaNlY1aDB2NGo5OEpJbjRucU1XY3lVdWdsVUphTlNaSHUzQ2tDNmpncDF5UDA2S1JRREU0dHZTaEh1U0k3QmMwWjZzdVAyMEZ2Z1QtXzlya3p2TVhHMGlBbzR5b0M1WGQ3b21saUhzYWkxWktqMTQyV1ZuZw?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "de",
   "country": "Germany",
   "geo": "DE",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "tennis finals",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sat, 19 Dec 2026 19:30:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 19:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgPVgmXU1PLHl7veSceN-qRcAx7jXE2z6n_USA1Yj_Vgn1r2og9XDoNLPC6Tw",
-    "source": "Ojai Valley News",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhrfjzWTThVnmEx9D-4JVX9hfzbWiq3yZ-SrFdyjNpTppKN8HO5Garelw4xFY",
+    "source": "ATP Tour",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Holiday Feast by Nordhoff FFA",
-        "source": "Ojai Valley News",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgPVgmXU1PLHl7veSceN-qRcAx7jXE2z6n_USA1Yj_Vgn1r2og9XDoNLPC6Tw"
+        "title": "Best of 2026 Rivalries: Zverev vs. Alcaraz",
+        "source": "ATP Tour",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhrfjzWTThVnmEx9D-4JVX9hfzbWiq3yZ-SrFdyjNpTppKN8HO5Garelw4xFY"
       },
       {
-        "title": "Toads on a roll",
-        "source": "Ojai Valley News",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ--pB6VVi6dGcpLExuVy7Xs9n-b-uEuetTEILZaBhfFZQEvq72_8ZPX04bPGo"
-      },
-      {
-        "title": "County Fire seeks reimbursement for overtime during storm response",
-        "source": "Ojai Valley News",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2qBjR2QFp8J_DVV34MvirP7038IpZSSJofPrKcOv2uGaiqQTb8WoHJIfN1uc"
+        "title": "‘Like playing a junior’: tennis executive on Alcaraz’s rout of Tiafoe",
+        "source": "TennisTemple",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3WD9S7Ym6DbAYsl4Y3xgmX5fUI5e0JtEbnzrEkzMUpajZ4wVFih0dcblvYRI"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-25",
   "slug": "cb9929c5a5ad20e6",
-  "created_at": "2026-12-20T11:13:16.075272+05:30"
+  "created_at": "2026-12-25T11:15:42.507697+05:30",
+  "image": {
+    "path": "images/cb9929c5a5ad20e6.jpg",
+    "image_version": 18,
+    "alt": "Tennis-Rivalitäten und Entwicklungen: Zverev und Alcaraz im Fokus",
+    "source": "ATP Tour",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

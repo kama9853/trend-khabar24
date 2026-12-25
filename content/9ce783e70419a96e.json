@@ -1,33 +1,38 @@
 {
-  "title": "الكويت: الحكم بسجن الشيخ أحمد الفهد الصباح 7 سنوات في قضية فساد",
-  "description": "أصدر القضاء الكويتي حكماً بالسجن لمدة سبع سنوات بحق وزير الدفاع السابق الشيخ أحمد الفهد الأحمد الصباح في قضية تتعلق بمصروفات وزارة الدفاع.",
-  "category": "أخبار دولية",
-  "image_query": "Sheikh Ahmad Al-Fahad Al-Sabah Kuwait",
+  "title": "الكويت: الحكم بسجن الشيخ أحمد الفهد 7 سنوات في قضية مصروفات الدفاع",
+  "description": "أصدر القضاء الكويتي حكماً بالسجن لمدة 7 سنوات بحق وزير الدفاع السابق الشيخ أحمد الفهد الأحمد الصباح في قضية تتعلق بمصروفات الدفاع.",
+  "category": "أخبار الخليج",
+  "image_query": "Sheikh Ahmad Al-Fahad Al-Sabah Kuwait court",
   "keywords": [
     "أحمد الفهد الأحمد الصباح",
     "قضية مصروفات الدفاع الكويت",
-    "أخبار الكويت",
-    "الشيخ أحمد الفهد الصباح"
+    "حكم سجن أحمد الفهد",
+    "أخبار الكويت"
   ],
   "paragraphs": [
-    "أفادت تقارير إعلامية صادرة عن صحف 'جلف نيوز' و'أراب تايمز' بأن محكمة كويتية أصدرت حكماً بالسجن لمدة سبع سنوات بحق وزير الدفاع السابق الشيخ أحمد الفهد الأحمد الصباح، وذلك على خلفية إدانته في قضية تتعلق بمصروفات وزارة الدفاع.",
-    "يأتي هذا الحكم القضائي في إطار سلسلة من الإجراءات القانونية المتعلقة بقضايا الفساد في الكويت، حيث أكدت المصادر ذاتها صدور الحكم بحق المسؤول السابق، دون تقديم تفاصيل إضافية حول حيثيات القضية أو مسار الاستئناف."
+    "أصدرت محكمة كويتية حكماً بالسجن لمدة سبع سنوات بحق وزير الدفاع السابق الشيخ أحمد الفهد الأحمد الصباح، وذلك على خلفية تورطه في قضية تتعلق بمصروفات الدفاع.",
+    "وأفادت تقارير إعلامية، من بينها صحيفة الشرق الأوسط وعرب تايمز، أن الحكم شمل أيضاً مبارك الحمود، حيث يأتي هذا القرار في إطار إجراءات قضائية تتعلق بملفات فساد مالي في الكويت."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "sources": [
     {
-      "title": "Gulf News - Kuwait: Former defence minister sentenced to seven years in corruption case",
-      "url": "https://gulfnews.com/world/gulf/kuwait/kuwait-former-defence-minister-sentenced-to-seven-years-in-corruption-case-1.500793990"
+      "title": "ASHARQ AL-AWSAT English - Kuwait Sentences Ahmad Al-Fahad, Mubarak Al-Humoud to 7 Years in 'Defense Expenses' case",
+      "url": "https://english.aawsat.com/gulf/5356311-kuwait-sentences-ahmad-al-fahad-mubarak-al-humoud-7-years-defense-expenses-case"
     },
     {
       "title": "Arab Times Kuwait News - Kuwait Court Jails Former Defense Minister Sheikh Ahmad Al-Fahad for 7 Years",
       "url": "https://www.arabtimesonline.com/news/kuwait-court-jails-former-defense-minister-sheikh-ahmad-al-fahad-for-7-years/"
+    },
+    {
+      "title": "Gulf News - Kuwait: Former defence minister sentenced to seven years in corruption case",
+      "url": "https://gulfnews.com/world/gulf/kuwait/kuwait-former-defence-minister-sentenced-to-seven-years-in-corruption-case-1.500793990"
     },
     {
       "title": "https://www.alwathaq.com/ - الحكم بحبس أحمد الفهد ومبارك الصباح 7 سنوات في قضية مصروفات الدفاع بالكويت - https://www.alwathaq.com/",
@@ -42,25 +47,30 @@
   "topic": "ahmed al-fahad al-ahmed al-sabah",
   "trend_search_volume": "500+",
   "trend_search_min": 500,
-  "trend_date": "Wed, 23 Dec 2026 23:40:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 20:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzPoEjwr-kmQVo2e8_q3zwcgbylt8lb0L8TKtt1SQSYtJmuEwxREA-SYXomjw",
-    "source": "Gulf News",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT6SUrHh4kvQDVM9V6Xm73T4SxP7yKZCAAMI7UD186blsO1NPezlph6yK_jK8",
+    "source": "ASHARQ AL-AWSAT English",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Kuwait: Former defence minister sentenced to seven years in corruption case",
-        "source": "Gulf News",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzPoEjwr-kmQVo2e8_q3zwcgbylt8lb0L8TKtt1SQSYtJmuEwxREA-SYXomjw"
+        "title": "Kuwait Sentences Ahmad Al-Fahad, Mubarak Al-Humoud to 7 Years in 'Defense Expenses' case",
+        "source": "ASHARQ AL-AWSAT English",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT6SUrHh4kvQDVM9V6Xm73T4SxP7yKZCAAMI7UD186blsO1NPezlph6yK_jK8"
       },
       {
         "title": "Kuwait Court Jails Former Defense Minister Sheikh Ahmad Al-Fahad for 7 Years",
         "source": "Arab Times Kuwait News",
         "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_i4QJxvifW_aLsmNLWyuFhXPvH5EzubVQtm0S9DnXQUI8A7-Audh0yMigs2A"
+      },
+      {
+        "title": "Kuwait: Former defence minister sentenced to seven years in corruption case",
+        "source": "Gulf News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzPoEjwr-kmQVo2e8_q3zwcgbylt8lb0L8TKtt1SQSYtJmuEwxREA-SYXomjw"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "9ce783e70419a96e",
-  "created_at": "2026-12-24T16:37:57.008522+05:30"
+  "created_at": "2026-12-25T11:11:50.326637+05:30"
 }

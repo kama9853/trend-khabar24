@@ -1,0 +1,94 @@
+{
+  "title": "Großeinsatz der Feuerwehr nach Brand an Supermarkt in Dorfen",
+  "description": "In Dorfen kam es zu einem Feuer an einem Supermarkt in der Haager Straße. Die Feuerwehr konnte ein Übergreifen der Flammen verhindern.",
+  "category": "Lokales",
+  "image_query": "fire department operation supermarket fire, fire truck, Dorfen",
+  "keywords": [
+    "Brand Dorfen",
+    "Feuerwehr Großeinsatz Dorfen",
+    "Supermarkt Brand Dorfen",
+    "Haager Straße Dorfen"
+  ],
+  "paragraphs": [
+    "In Dorfen sorgte ein Brand an einem Supermarkt in der Haager Straße für einen Großeinsatz der Feuerwehr. Wie unter anderem Merkur.de und Rosenheim24 berichten, löste das Feuer am 23. Dezember Alarm aus.",
+    "Laut Innsalzach24 brannte ein Container auf dem Gelände des Supermarktes. Die Einsatzkräfte der Feuerwehr konnten ein Übergreifen der Flammen auf das Gebäude verhindern und den Brand unter Kontrolle bringen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Innsalzach24 - Container brennt bei Supermarkt in Dorfen – Feuerwehr verhindert Schlimmeres",
+      "url": "https://www.innsalzach24.de/innsalzach/polizeimeldungen/container-brennt-in-dorfen-feuerwehr-verhindert-schlimmeres-94653460.html"
+    },
+    {
+      "title": "Rosenheim24 - Großalarm in Dorfen: Brand an Supermarkt am 23. Dezember",
+      "url": "https://www.rosenheim24.de/bayern/grossalarm-in-dorfen-brand-an-supermarkt-am-23-dezember-94653613.html"
+    },
+    {
+      "title": "Merkur.de - Sirenenalarm in Dorfen: Brand an einem Supermarkt in der Haager Straße sorgt für Großeinsatz",
+      "url": "https://www.merkur.de/lokales/erding/dorfen-ort28598/dorfen-brand-an-supermarkt-sorgt-fuer-feuerwehr-grosseinsatz-94653818.html"
+    },
+    {
+      "title": "ED-live - Großalarm in Dorfen (Dorfen) - ED-live",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQdVlSVzhFUXp4N3ljb0RkdWtNZnhzQmxQaWxZLURLXzItb0RYRWMyQTR3R2FTeXdiSk1RQlBsYVRkbk1IM3dHdC1EcUdNOERKOWJBcVZydG9jc01KblJmbTdR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dorfen",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 20:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgRWhCgJY-tT2zoG4IzmIMmuCnfzkSwa3w_CSqfmPMcM66A6vJMM0EsXDu4tA",
+    "source": "Innsalzach24",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Container brennt bei Supermarkt in Dorfen – Feuerwehr verhindert Schlimmeres",
+        "source": "Innsalzach24",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgRWhCgJY-tT2zoG4IzmIMmuCnfzkSwa3w_CSqfmPMcM66A6vJMM0EsXDu4tA"
+      },
+      {
+        "title": "Großalarm in Dorfen: Brand an Supermarkt am 23. Dezember",
+        "source": "Rosenheim24",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQptlVfe_m1j0jrhRUUB2895UYdp-2PmzQY7j-0D5k1cEA2VQc93MAe4PYSs0A"
+      },
+      {
+        "title": "Sirenenalarm in Dorfen: Brand an einem Supermarkt in der Haager Straße sorgt für Großeinsatz",
+        "source": "Merkur.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIWhva7hDBnNL1cCOutt_e2Mf6lBVC7jMfkmXPrH5t63IfBV0NqmhyjW6ovCU"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e4a382ec41dae64b",
+  "created_at": "2026-12-25T11:22:52.615714+05:30",
+  "image": {
+    "path": "images/e4a382ec41dae64b.jpg",
+    "image_version": 18,
+    "alt": "Großeinsatz der Feuerwehr nach Brand an Supermarkt in Dorfen",
+    "source": "Innsalzach24",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

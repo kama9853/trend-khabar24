@@ -1,0 +1,84 @@
+{
+  "title": "Universidade Gregoriana criará cátedra dedicada ao Papa Francisco",
+  "description": "A Pontifícia Universidade Gregoriana anunciou a criação de uma cátedra acadêmica em homenagem ao pontificado do Papa Francisco.",
+  "category": "Religião",
+  "image_query": "Pope Francis, Pontifical Gregorian University, Vatican",
+  "keywords": [
+    "Papa Francisco",
+    "Universidade Gregoriana",
+    "cátedra Papa Francisco",
+    "pontificado de Francisco"
+  ],
+  "paragraphs": [
+    "A Pontifícia Universidade Gregoriana, em Roma, anunciou a criação de uma cátedra dedicada ao Papa Francisco. A iniciativa visa aprofundar os estudos e a reflexão sobre o pontificado do atual líder da Igreja Católica.",
+    "O projeto será conduzido pelo padre Antonio Spadaro, colaborador próximo do pontífice, conforme reportado por veículos como o Vatican News e a Canção Nova. A cátedra busca consolidar o legado intelectual e pastoral desenvolvido pelo Papa Francisco ao longo de seu ministério."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Vatican News - Universidade Gregoriana, pe. Spadaro criará uma cátedra dedicada ao Papa Francisco",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/padre-spadaro-missao-construir-catedra-francisco-gregoriana.html"
+    },
+    {
+      "title": "Notícias - Canção Nova - Universidade Gregoriana dedicará uma cátedra ao Papa Francisco",
+      "url": "https://noticias.cancaonova.com/especiais/pontificado/francisco/universidade-gregoriana-dedicara-uma-catedra-ao-papa-francisco/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "papa francisco",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 19:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCN7vwVl5SRC9C0ZRzV88yWoE3WbcraS-Tro3paAAyHGESYbwyx0pnsBDIqV0",
+    "source": "Vatican News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Universidade Gregoriana, pe. Spadaro criará uma cátedra dedicada ao Papa Francisco",
+        "source": "Vatican News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCN7vwVl5SRC9C0ZRzV88yWoE3WbcraS-Tro3paAAyHGESYbwyx0pnsBDIqV0"
+      },
+      {
+        "title": "Padre Spadaro, colaborador próximo do papa Francisco, deixa cargo na Santa Sé",
+        "source": "ACI Digital",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ6_RSlrbnjEOgpNI3XLnEe_L-FQ7h1ax8F5AFOhJ5RZuTI5ZBuY-2f-c5DgU"
+      },
+      {
+        "title": "Universidade Gregoriana dedicará uma cátedra ao Papa Francisco",
+        "source": "Notícias - Canção Nova",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdWws7JPiwMH0B8d2cM25Nz4EWnYNC-u2iEbMMRVQlTg_0r2Tba561GmHvMD8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "5661cb8a182558ac",
+  "created_at": "2026-12-25T11:10:12.331073+05:30",
+  "image": {
+    "path": "images/5661cb8a182558ac.jpg",
+    "image_version": 18,
+    "alt": "Universidade Gregoriana criará cátedra dedicada ao Papa Francisco",
+    "source": "Vatican News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

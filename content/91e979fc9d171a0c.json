@@ -1,0 +1,104 @@
+{
+  "title": "中部電力が役員人事に関する臨時記者会見を実施へ",
+  "description": "中部電力は、役員人事に関する臨時記者会見を本日午後に実施する予定です。同社を巡っては、採用選考辞退者の個人情報流出などの事案も報じられています。",
+  "category": "経済",
+  "image_query": "Chubu Electric Power headquarters building",
+  "keywords": [
+    "中部電力",
+    "役員人事",
+    "記者会見",
+    "個人情報流出"
+  ],
+  "paragraphs": [
+    "中部電力は、役員人事に関する臨時記者会見を本日午後に実施することを明らかにしました。共同通信や福井新聞など複数のメディアが報じています。",
+    "同社を巡っては、採用管理システムへの不正アクセスにより、採用選考を辞退した3,914人の個人情報が流出したことが日本経済新聞や株式会社アクト等の報道で明らかになっています。今回の会見でこれらの事案や人事に関する詳細が説明される見通しです。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 中部電社長、役員人事で午後に臨時記者会見（共同通信）",
+      "url": "https://news.yahoo.co.jp/articles/82db1ace67e92d1ffb7f9c5979d7559927207eb5"
+    },
+    {
+      "title": "福井新聞社 - 中部電、役員人事で会見",
+      "url": "https://www.fukuishimbun.co.jp/articles/-/2781548"
+    },
+    {
+      "title": "中国新聞デジタル - 中部電、役員人事で会見",
+      "url": "https://www.chugoku-np.co.jp/articles/-/945533"
+    },
+    {
+      "title": "日本経済新聞 - 中部電力、採用辞退者らの個人情報流出 タレントXに不正アクセスで - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qU2FnbjFhR1pyMWtWMVBQRkdKTngzVl9ZbDg0Uk1FZC1Wdm5zX2k3Y2NraERaYVdpMDh0Z2hpeExSMlBacWhfb1pIRXloYzd1anl2UERIRXYwTVg4RnR0aHZkMVNyZU5WUjNIaw?oc=5"
+    },
+    {
+      "title": "株式会社アクト - 中部電力、採用選考を辞退した3,914人の情報が漏えい 委託先TalentXの採用管理システム「MyTalent CRM」に不正アクセス - 株式会社アクト",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YWmpwMzdjRFZJOVV1UTdmYXpXZUFBRndKVDhra2FELXh2cXBNX3FEMFFHcHZKZEtkMUgzNER5VUJlRWlqS1JwVQ?oc=5"
+    },
+    {
+      "title": "47NEWS - 【速報】中部電社長、役員人事で午後に臨時記者会見 - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5MmtwN2N4NjBEU0F4blB5RkF3c01kbmV1Wnljd3lDTTRjNXg3cDBCb184SzhjSTY1SlE4MUV0bFplSmhsT3NRLVAzZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "中部電力",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "中部電社長、役員人事で午後に臨時記者会見（共同通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk"
+      },
+      {
+        "title": "中部電、役員人事で会見",
+        "source": "福井新聞社",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCQNA6TjcNyAznPPWngrFhS_0IgP20FbeslVZYuJmOcJpDnoN8slym4NVoLHo"
+      },
+      {
+        "title": "中部電、役員人事で会見",
+        "source": "中国新聞デジタル",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmm0QZ8ZIzVRICX9n_l6363KZtfvVCafKXj-tci78pI26iTjPAkpwzTSPcCgM"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "91e979fc9d171a0c",
+  "created_at": "2026-12-25T11:27:58.933555+05:30",
+  "image": {
+    "path": "images/91e979fc9d171a0c.jpg",
+    "image_version": 18,
+    "alt": "中部電力が役員人事に関する臨時記者会見を実施へ",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 224,
+    "original_height": 224,
+    "output_width": 224,
+    "output_height": 224
+  }
+}
