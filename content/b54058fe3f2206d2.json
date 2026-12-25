@@ -1,47 +1,47 @@
 {
-  "title": "iPhone 18e এবং iPhone 18 সিরিজ নিয়ে বাজারে গুঞ্জন",
-  "description": "অ্যাপলের আসন্ন iPhone 18 সিরিজ এবং iPhone 18e মডেল নিয়ে বিভিন্ন প্রযুক্তি বিষয়ক সংবাদমাধ্যমে নানা জল্পনা-কল্পনা ও গুঞ্জন শোনা যাচ্ছে।",
+  "title": "অ্যাপলের আসন্ন iPhone 18e মডেল নিয়ে নতুন তথ্য ও জল্পনা",
+  "description": "অ্যাপলের আসন্ন iPhone 18e মডেলের ডিজাইন এবং এর সম্ভাব্য বৈশিষ্ট্য নিয়ে বিভিন্ন প্রযুক্তি বিষয়ক সংবাদমাধ্যমে নানা তথ্য উঠে এসেছে।",
   "category": "প্রযুক্তি",
-  "image_query": "Apple iPhone 18 concept design",
+  "image_query": "Apple iPhone 18 series concept design",
   "keywords": [
     "iPhone 18e",
-    "iPhone 18 স্পেসিফিকেশন",
+    "iPhone 18 ডিজাইন",
     "অ্যাপল নতুন আইফোন",
-    "iPhone 18 গুজব"
+    "iPhone 18e স্পেসিফিকেশন"
   ],
   "paragraphs": [
-    "অ্যাপলের আসন্ন স্মার্টফোন সিরিজ 'iPhone 18' এবং এর সম্ভাব্য 'iPhone 18e' মডেল নিয়ে প্রযুক্তি বিশ্বে বিভিন্ন তথ্য ও গুঞ্জন ছড়িয়ে পড়েছে। বিভিন্ন আন্তর্জাতিক সংবাদমাধ্যমের প্রতিবেদন অনুযায়ী, অ্যাপল তাদের নতুন এই সিরিজে হার্ডওয়্যার বা স্পেসিফিকেশনে কিছু পরিবর্তন এনে দাম নিয়ন্ত্রণের চেষ্টা করতে পারে।",
-    "তবে এই তথ্যগুলো মূলত বিভিন্ন সূত্রের অনুমান এবং গুঞ্জনের ওপর ভিত্তি করে প্রকাশিত হয়েছে। এখন পর্যন্ত অ্যাপল আনুষ্ঠানিকভাবে iPhone 18e বা এই সিরিজের কোনো মডেলের স্পেসিফিকেশন সম্পর্কে কোনো তথ্য নিশ্চিত করেনি। তাই এই সংক্রান্ত প্রতিবেদনগুলোকে চূড়ান্ত হিসেবে গণ্য করার সুযোগ নেই।"
+    "অ্যাপলের আসন্ন স্মার্টফোন সিরিজ iPhone 18 এবং এর সাশ্রয়ী সংস্করণ iPhone 18e নিয়ে প্রযুক্তি বিশ্বে বিভিন্ন তথ্য ও জল্পনা ছড়িয়ে পড়েছে। বিভিন্ন আন্তর্জাতিক সংবাদমাধ্যমের প্রতিবেদন অনুযায়ী, নতুন এই মডেলগুলোর ডিজাইন এবং হার্ডওয়্যার নিয়ে বেশ কিছু তথ্য ফাঁস হয়েছে।",
+    "iPhone Mania এবং GAZLOG-এর মতো বিভিন্ন সূত্রের দাবি, iPhone 18e মডেলটি সাধারণ iPhone 18-এর কাছাকাছি ডিজাইনের হতে পারে। এছাড়া ডামি মডেলের ছবিতে দেখা গেছে যে, নতুন এই সিরিজের ক্যামেরার ডিজাইনে পরিবর্তন আসতে পারে, যেখানে ক্যামেরার উঁচু অংশ বা বাম্প না থাকার সম্ভাবনা রয়েছে। তবে এই তথ্যগুলো এখনো আনুষ্ঠানিকভাবে নিশ্চিত করা হয়নি।"
   ],
-  "verified": false,
-  "requires_review": true,
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
-    1,
     2,
-    3
+    3,
+    4
   ],
   "sources": [
     {
-      "title": "セレクトラ - iPhone 18は中身を削って値上げを避けるか、メモリ9GB・背面フラットの説｜iPhone 17を今買うか春まで待つか",
-      "url": "https://selectra.jp/telecom/news/iphone-18-spec-downgrade-no-price-hike-rumor-2027"
+      "title": "iPhone Mania - iPhone18と18eに新情報〜高的中率リーカーが最新モックアップ画像を公開 - iPhone Mania",
+      "url": "https://iphone-mania.jp/iphone18-610842/"
     },
     {
-      "title": "iPhone Mania - iPhone18標準モデルは価格が武器に？仕様を削っても売れるとの見方 - iPhone Mania",
-      "url": "https://iphone-mania.jp/iphone18-610786/"
+      "title": "GAZLOG - 無印iPhone 18は背面が平らになり最も安いiPhone 18eに近い見た目に。違いはほぼレンズの数だけか",
+      "url": "https://gazlog.jp/entry/iphone-18-flat-back-looks-similar-to-iphone-18e/"
     },
     {
-      "title": "MATTU SQUARE - iPhone 18・iPhone 18e もうすぐ発売？最新情報・うわさ・スペックまとめ！",
-      "url": "https://sunmattu.jp/archives/81464"
+      "title": "news.lavx.hu - ডামি মডেলের ছবিতে Apple-এর iPhone 18-এ ক্যামেরার উঁচু অংশ নেই - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVW0yc3drTkhOcm92ajZDZHB4U2MzelE2WVlLOUs1Um5IREhUTllYdVo5WEJaYXJ2SUN4Z3VFOExhbjd3WUlqVGdUTGNRN2dNRTdBU05RbUFjNHZ6NDJpXzdOcmp3ZGpSMnhMZ2pEcUNVQnZGVlN0a0FrNHB1c0laX3U0bHBib0tEY3J3aGlxbXREOVFIU0RkdmlvUlVyUQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "iphone 18e",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
   "trend_date": "Fri, 25 Dec 2026 08:10:00 -0800",
   "trend_image_reference": {
     "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZMZIuSRfEQCSBr70fLGwamUtwv0qgBJZwUPL5ahv2mK0FB3M3U55C664zFg",
@@ -54,18 +54,36 @@
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZMZIuSRfEQCSBr70fLGwamUtwv0qgBJZwUPL5ahv2mK0FB3M3U55C664zFg"
       },
       {
-        "title": "iPhone18標準モデルは価格が武器に？仕様を削っても売れるとの見方 - iPhone Mania",
+        "title": "iPhone18と18eに新情報〜高的中率リーカーが最新モックアップ画像を公開 - iPhone Mania",
         "source": "iPhone Mania",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcnRRhs9tFnh0rEhk5ewvfH9PdJFIurbf_vDM_Y6GDNmlbwMb5x7r7bmaccHo"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZGdNZz8hV5R3hlQejn5KV7jJi7PhB5qSxcD_JLroGvUr4i78837cc-K2XvjI"
       },
       {
-        "title": "iPhone 18・iPhone 18e もうすぐ発売？最新情報・うわさ・スペックまとめ！",
-        "source": "MATTU SQUARE",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi1yU6cuMGIJw2PqRfUDi6q7TET4uB37iOsupAj5OBpAla60g_rQzQnmOhnbc"
+        "title": "無印iPhone 18は背面が平らになり最も安いiPhone 18eに近い見た目に。違いはほぼレンズの数だけか",
+        "source": "GAZLOG",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyNjdgk7mlqV9QxNMkYUHlF9bWMOpPtfOUrMfBZ9NeUwh539CP5Lym7VWftoM"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "b54058fe3f2206d2",
-  "created_at": "2026-12-25T22:21:44.422047+05:30"
+  "created_at": "2026-12-26T00:53:10.796385+05:30",
+  "image": {
+    "path": "images/b54058fe3f2206d2.jpg",
+    "image_version": 18,
+    "alt": "অ্যাপলের আসন্ন iPhone 18e মডেল নিয়ে নতুন তথ্য ও জল্পনা",
+    "source": "セレクトラ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
 }

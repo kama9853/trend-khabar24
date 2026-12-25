@@ -1,20 +1,21 @@
 {
-  "title": "جدل واسع حول فيديو قديم للفنانة أصالة نصري",
-  "description": "تداول رواد مواقع التواصل الاجتماعي مقطع فيديو قديم للفنانة أصالة نصري أثار موجة من الجدل والانتقادات، وسط تساؤلات حول سياق الفيديو وعلاقته ببعض الشخصيات الفنية.",
+  "title": "رامي صبري يكرم محمد منير بأغنية يا لاللي في الكويت",
+  "description": "الفنان رامي صبري يقدم أغنية يا لاللي للفنان محمد منير خلال حفله الأخير في الكويت، في لفتة تكريمية لاقت تفاعلاً واسعاً.",
   "category": "فن",
-  "image_query": "Assala Nasri singer, concert performance, celebrity news",
+  "image_query": "Ramy Sabry concert Kuwait, Mohamed Mounir Ya Lally",
   "keywords": [
-    "أصالة نصري",
-    "فيديو أصالة القديم",
-    "جدل الفنانة أصالة",
-    "أخبار الفنانين"
+    "رامي صبري",
+    "محمد منير",
+    "يا لاللي",
+    "حفل رامي صبري في الكويت",
+    "أخبار الفن"
   ],
   "paragraphs": [
-    "أثار مقطع فيديو قديم للفنانة أصالة نصري حالة من الجدل عبر منصات التواصل الاجتماعي، حيث واجهت الفنانة انتقادات واسعة بعد إعادة تداول هذا المقطع. وتناولت التقارير الإعلامية، ومنها ما نشرته صحيفة عكاظ ومجلة لها والمصري اليوم، تساؤلات حول توقيت انتشار الفيديو وما إذا كان يتضمن إساءة للفنان الراحل محمد منير أو يرتبط بمواقف سابقة للفنانة تيسير فهمي.",
-    "وتشير المصادر إلى أن الفيديو أثار ردود فعل متباينة بين المتابعين، حيث تضمن تعليقات حادة تجاه الفنانة أصالة. وتأتي هذه الضجة في ظل ربط البعض بين محتوى الفيديو وأحداث فنية سابقة، مما دفع الجمهور للتساؤل عن حقيقة السياق الذي قيلت فيه تلك العبارات المثيرة للجدل."
+    "قدم الفنان رامي صبري أغنية «يا لاللي» للفنان القدير محمد منير خلال حفله الغنائي الأخير الذي أقيم في دولة الكويت، وذلك في خطوة لتكريم مسيرة «الكينج» الفنية.",
+    "وقد تناولت تقارير إعلامية من صحيفة «عكاظ» و«المصري اليوم» وموقع «فوشيا» هذا الأداء، مشيرة إلى أن رامي صبري اختار تقديم هذه الأغنية الشهيرة تقديراً لمكانة محمد منير الفنية، وذلك بعد أن قدمها الفنان عمرو دياب في وقت سابق."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
@@ -22,50 +23,68 @@
   ],
   "sources": [
     {
-      "title": "عكاظ - «أصالة لا يشرفنا وجودك بيننا».. ما علاقة تيسير فهمي بفيديو قديم؟",
-      "url": "https://www.okaz.com.sa/culture/art/2282164"
+      "title": "عكاظ - بعد عمرو دياب.. رامي صبري يكرّم محمد منير بأغنية «يا لاللي»",
+      "url": "https://www.okaz.com.sa/culture/art/2282608"
     },
     {
-      "title": "مجلة لها - فيديو قديم لأصالة يثير الجدل بعد وفاة محمد منير... هل أهانته؟",
-      "url": "https://www.lahamag.com/article/244008-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%82%D8%AF%D9%8A%D9%85-%D9%84%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B9%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%87%D9%84-%D8%A3%D9%87%D8%A7%D9%86%D8%AA%D9%87"
+      "title": "المصري اليوم - بعد عمرو دياب.. رامي صبري يغني «يا لالي» لـ محمد منير في حفله بالكويت «فيديو»",
+      "url": "https://www.almasryalyoum.com/news/details/4447923"
     },
     {
-      "title": "المصري اليوم - «لا يشرفنا وجودك بيننا».. هجوم على أصالة بسبب فيديو قديم مثير للجدل",
-      "url": "https://www.almasryalyoum.com/news/details/4445754"
+      "title": "فوشيا - \"يا لاللي\" تعيد محمد منير إلى المسرح بصوت رامي صبري في الكويت",
+      "url": "https://www.foochia.com/celebrities/pyq4l3t"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "ar",
   "country": "Saudi Arabia",
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "صحيفة عكاظ",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Tue, 22 Dec 2026 19:00:00 -0800",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Fri, 25 Dec 2026 08:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnb1EgHNyIEIMIQMxlOJ7ekoFsuOfVssh7_nqVMDz2N_2qfRLALifUql3sbFw",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWYzA8cSFSp8qkf-8cuz8w9bfUXwkIr_LK1gebNy_USFoQnX4tfKR2_x8zmv4",
     "source": "عكاظ",
     "publish_allowed": false,
     "related": [
       {
-        "title": "«أصالة لا يشرفنا وجودك بيننا».. ما علاقة تيسير فهمي بفيديو قديم؟",
+        "title": "بعد عمرو دياب.. رامي صبري يكرّم محمد منير بأغنية «يا لاللي»",
         "source": "عكاظ",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnb1EgHNyIEIMIQMxlOJ7ekoFsuOfVssh7_nqVMDz2N_2qfRLALifUql3sbFw"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWYzA8cSFSp8qkf-8cuz8w9bfUXwkIr_LK1gebNy_USFoQnX4tfKR2_x8zmv4"
       },
       {
-        "title": "فيديو قديم لأصالة يثير الجدل بعد وفاة محمد منير... هل أهانته؟",
-        "source": "مجلة لها",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUBeMqZIekBQaasdw7aOQgarJdQwqHtKddtaes5-PUilg30RAaeWjIn3J6Fko"
-      },
-      {
-        "title": "«لا يشرفنا وجودك بيننا».. هجوم على أصالة بسبب فيديو قديم مثير للجدل",
+        "title": "بعد عمرو دياب.. رامي صبري يغني «يا لالي» لـ محمد منير في حفله بالكويت «فيديو»",
         "source": "المصري اليوم",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFQz8fcXs_z0R-i9JXWfntXVaDNug2Nru9gLYS35OJ856WKn405zKk-kMpdUE"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8HZqqHfzD4MmYej-yE2sMHgR3lax0I-HDJJiLQiC34gs4-8yHlURzrGVqHBo"
+      },
+      {
+        "title": "\"يا لاللي\" تعيد محمد منير إلى المسرح بصوت رامي صبري في الكويت",
+        "source": "فوشيا",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR02ki2HUCkpD_xLKxErpeupb8Mx1spi0fMWVZ3M6jGSXWdTMJivx9NAjmJYH0"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "slug": "08e89bbeac4d0295",
-  "created_at": "2026-12-23T10:22:49.027249+05:30"
+  "created_at": "2026-12-26T00:38:18.873857+05:30",
+  "image": {
+    "path": "images/08e89bbeac4d0295.jpg",
+    "image_version": 18,
+    "alt": "رامي صبري يكرم محمد منير بأغنية يا لاللي في الكويت",
+    "source": "عكاظ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 296,
+    "original_height": 170,
+    "output_width": 296,
+    "output_height": 170
+  }
 }

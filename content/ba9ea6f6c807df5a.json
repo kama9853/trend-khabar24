@@ -1,0 +1,89 @@
+{
+  "title": "Atualizações sobre a lesão de Victor Wembanyama no San Antonio Spurs",
+  "description": "Confira as informações mais recentes sobre a situação física de Victor Wembanyama e seu status nos jogos do San Antonio Spurs após preocupações com o tornozelo.",
+  "category": "Esportes",
+  "image_query": "Victor Wembanyama San Antonio Spurs basketball game",
+  "keywords": [
+    "Victor Wembanyama lesão",
+    "Wembanyama tornozelo",
+    "San Antonio Spurs notícias",
+    "Wemby status jogo"
+  ],
+  "paragraphs": [
+    "O jogador Victor Wembanyama, do San Antonio Spurs, tem sido alvo de atenção devido a preocupações com uma lesão no tornozelo. Publicações como o San Antonio Express-News e o Heavy.com destacaram o estado físico do atleta e as implicações para as próximas partidas da equipe na NBA.",
+    "O The Union Star também reportou sobre o histórico recente de descanso do jogador e os planos da franquia para o período de festas. A situação do atleta segue sendo monitorada pela equipe técnica dos Spurs para determinar sua disponibilidade em quadra."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "San Antonio Express-News - Why Victor Wembanyama has ankles of Flubber",
+      "url": "https://www.expressnews.com/sports/spurs/article/victor-wembanyama-ankle-injury-mitch-johnson-bucks-22591818.php"
+    },
+    {
+      "title": "Heavy.com - Victor Wembanyama Injury Update Drops for Spurs vs. Knicks",
+      "url": "https://heavy.com/sports/nba/san-antonio-spurs/victor-wembanyama-injury-update-painful-spurs/"
+    },
+    {
+      "title": "The Union Star - Is Wemby Injured? Victor Wembanyama Injury Update After Ankle Scare and Rest Night as Spurs Reveal Christmas Day Plan",
+      "url": "https://www.theunionstar.com/is-wemby-injured-victor-wembanyama-injury-update-after-ankle-scare-and-rest-night-as-spurs-reveal-christmas-day-plan/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wembanyama",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWXvh8Hui4JBJydq48-by9XNgpFfo3IdjgCDenzY8AWkF-65pcbQvKdSRzMBI",
+    "source": "San Antonio Express-News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Why Victor Wembanyama has ankles of Flubber",
+        "source": "San Antonio Express-News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWXvh8Hui4JBJydq48-by9XNgpFfo3IdjgCDenzY8AWkF-65pcbQvKdSRzMBI"
+      },
+      {
+        "title": "Victor Wembanyama Injury Update Drops for Spurs vs. Knicks",
+        "source": "Heavy.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTJZPwFbnhBmm2oNWifjU2rNjlvoeDscpt_Z4O4pTrFjffuTkJhkA6LpxtXrM"
+      },
+      {
+        "title": "Is Wemby Injured? Victor Wembanyama Injury Update After Ankle Scare and Rest Night as Spurs Reveal Christmas Day Plan",
+        "source": "The Union Star",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ782Kjr4eNpnannhl-vfM8KXtXu7HChwmRw2D7VAfrlYE-moGJXbVYaaYcbPA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "ba9ea6f6c807df5a",
+  "created_at": "2026-12-26T01:01:02.521934+05:30",
+  "image": {
+    "path": "images/ba9ea6f6c807df5a.jpg",
+    "image_version": 18,
+    "alt": "Atualizações sobre a lesão de Victor Wembanyama no San Antonio Spurs",
+    "source": "San Antonio Express-News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

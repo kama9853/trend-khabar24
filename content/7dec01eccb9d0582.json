@@ -1,0 +1,89 @@
+{
+  "title": "Fallece a los 58 años Emilio González, entrenador del Centro Asturiano de Oviedo",
+  "description": "El mundo del baloncesto regional se encuentra de luto tras el fallecimiento de Juan Emilio González Fernández, técnico del Centro Asturiano de Oviedo.",
+  "category": "Deportes",
+  "image_query": "basketball coach mourning tribute",
+  "keywords": [
+    "Emilio González entrenador",
+    "fallecimiento entrenador baloncesto",
+    "Centro Asturiano de Oviedo baloncesto",
+    "Juan Emilio González Fernández"
+  ],
+  "paragraphs": [
+    "El baloncesto asturiano atraviesa un momento de profundo pesar tras confirmarse el fallecimiento de Juan Emilio González Fernández a los 58 años de edad. González desempeñaba su labor como entrenador en el Centro Asturiano de Oviedo.",
+    "La noticia ha sido confirmada por diversos medios regionales, entre ellos La Nueva España y El Comercio, que han destacado la trayectoria del técnico y el impacto de su pérdida en el ámbito deportivo local durante estas fechas navideñas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Nueva España - Luto en el baloncesto regional: fallece a los 58 años Emilio González, entrenador del Centro Asturiano de Oviedo",
+      "url": "https://www.lne.es/oviedo/2026/12/25/luto-baloncesto-regional-fallece-58-137829946.html"
+    },
+    {
+      "title": "El Comercio - Muere a los 58 años, Juan Emilio González Fernández, entrenador de baloncesto del Centro Asturiano de Oviedo",
+      "url": "https://www.elcomercio.es/obituarios/muere-juan-emilio-gonzalez-fernandez-entrenador-baloncesto-oviedo-20261225181608-nt.html"
+    },
+    {
+      "title": "MiOviedo - El baloncesto asturiano, roto de dolor en Navidad: fallece Juan Emilio González a los 58 años",
+      "url": "https://mioviedo.com/el-baloncesto-asturiano-roto-de-dolor-en-navidad-fallece-juan-emilio-gonzalez-a-los-58-anos/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "entrenador de baloncesto",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaf6aeEEDUt5tK54jHAitEdCiobRjdsfPsiaWul-9023qSuqqqL9JxaWmkAm4",
+    "source": "La Nueva España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Luto en el baloncesto regional: fallece a los 58 años Emilio González, entrenador del Centro Asturiano de Oviedo",
+        "source": "La Nueva España",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaf6aeEEDUt5tK54jHAitEdCiobRjdsfPsiaWul-9023qSuqqqL9JxaWmkAm4"
+      },
+      {
+        "title": "Muere a los 58 años, Juan Emilio González Fernández, entrenador de baloncesto del Centro Asturiano de Oviedo",
+        "source": "El Comercio",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVOxr3nqim3SYWWc4RhK18qCxmuGSJwe7sSY0yvtdcCsRpSPsX7rziykRox-k"
+      },
+      {
+        "title": "El baloncesto asturiano, roto de dolor en Navidad: fallece Juan Emilio González a los 58 años",
+        "source": "MiOviedo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzZl4aQakRrqziWAInbqMLLFk3a3XilmNHPxqRZsh_kuP7oDjnu6E_23uI_jY"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "7dec01eccb9d0582",
+  "created_at": "2026-12-26T00:44:35.471076+05:30",
+  "image": {
+    "path": "images/7dec01eccb9d0582.jpg",
+    "image_version": 18,
+    "alt": "Fallece a los 58 años Emilio González, entrenador del Centro Asturiano de Oviedo",
+    "source": "La Nueva España",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

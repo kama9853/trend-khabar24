@@ -1,0 +1,100 @@
+{
+  "title": "Hydro One Outages Reported Across Ontario Due to Christmas Eve Storm",
+  "description": "High winds and severe weather conditions on Christmas Eve have caused power outages across various regions of Ontario, with Hydro One crews working on restoration efforts.",
+  "category": "News",
+  "image_query": "Hydro One utility truck, power line repair, winter storm damage, Ontario power outage",
+  "keywords": [
+    "Hydro One outage",
+    "Ontario power outages",
+    "Christmas Eve power outage",
+    "winter storm Ontario",
+    "Hydro One restoration"
+  ],
+  "paragraphs": [
+    "Severe weather conditions, including high winds and rain, have resulted in power outages across multiple regions in Ontario on Christmas Eve. According to reports from CTV News and local outlets, the storm has caused significant damage, including downed hydro poles, prompting Hydro One to deploy crews to address the service disruptions.",
+    "The outages have affected several areas, including parts of West Parry Sound and rural sections of Thunder Bay. While utility crews are actively working to restore power, residents are advised to monitor official updates as the weather continues to impact electrical infrastructure across the province."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "CTV News - High winds knock over hydro poles Christmas Eve",
+      "url": "https://www.ctvnews.ca/northern-ontario/article/high-winds-knock-over-hydro-poles-christmas-eve/"
+    },
+    {
+      "title": "My Parry Sound Now - Winter storm knocks out power across portions of West Parry Sound",
+      "url": "https://www.myparrysoundnow.com/78504/news/community/winter-storm-knocks-out-power-across-portions-of-west-parry-sound/"
+    },
+    {
+      "title": "Nacionale - Is there a Hydro One outage? Wind and rain cut power in pockets of Ontario on Christmas Eve - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGs1bUhJUXNNWGRjRDVINzZwT3RCelZvM0NwWklldVd0SVpldHdrVGkxR3lqRzRTRVBMcF8yZjlBVHNMRXJPV3huR1BZY3hwZVZLcDlTRVMweXBlbURJQjlXLTJHMEgydkF0a014VUVwdkY5VlBDdzltMTZxYXI0bTN6UTdXZlVIWkxUZEk5U01Vb3lXS1RQZ2l1S1NqTmpjdGIyak9XSzB2ZGtCWkh5alhIbkc?oc=5"
+    },
+    {
+      "title": "Hunters Bay Radio - Hydro One responding to power outages - Hunters Bay Radio",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUzFvUHQzVUVsb084WUxobHFwWXJkaEFNQWhHMTdWWVNuLVBKS1ptTzNaWmU1aC1rcHlsU0kyYTNfS2NIMy1BSDlLMnRHV0VEN2VWcWM1Z09KdDJicGFmNVpFWDlid1dPSlRfaDFzU1F4clFITnZvMHJDN1Q2MHdOa0VMSmg?oc=5"
+    },
+    {
+      "title": "cwibc.co.id - Hydro One Works to Restore Rural Power in Thunder Bay - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tZmdoalIyZlhRTHhCNU8zdTlaa2t1QkFTcnJ3ekpzQThLTHNLU2luMjZLY3RnbE9OdE5nb1ZnTGFNZExkZnNHVklvVzhmS0JWN1FaSTBVdWpRWllQaGFjXzhGNTJTdWFmeEhQc0xqaw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hydro one outage",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYDnc7X6jK8xa4_9UnL9HIlwrqDEIzD7OhF_jkKgYe-nuCAHWFIna-nedPKY0",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "High winds knock over hydro poles Christmas Eve",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYDnc7X6jK8xa4_9UnL9HIlwrqDEIzD7OhF_jkKgYe-nuCAHWFIna-nedPKY0"
+      },
+      {
+        "title": "Strange brew of weather causing string of power outages",
+        "source": "My Bancroft Now",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH7aFx4hzlvDp1qUKkyPdSAqhUrZqkHAOWxJzj2mycJETE8IWOWkm8loK0AjM"
+      },
+      {
+        "title": "Winter storm knocks out power across portions of West Parry Sound",
+        "source": "My Parry Sound Now",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCh6y6zVHDu9iNxDdP2Gzyz8_6uVkivAba3kNf7VCaH0rgeNKXRs31eJOURHU"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "6f7bb990aef9eb64",
+  "created_at": "2026-12-26T00:58:43.397084+05:30",
+  "image": {
+    "path": "images/6f7bb990aef9eb64.jpg",
+    "image_version": 18,
+    "alt": "Hydro One Outages Reported Across Ontario Due to Christmas Eve Storm",
+    "source": "CTV News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

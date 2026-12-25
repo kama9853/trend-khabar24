@@ -1,37 +1,42 @@
 {
-  "title": "Expansão do McDonald's e novidades no McLanche Feliz",
-  "description": "Confira as novidades do McDonald's, incluindo a abertura de novas unidades em Curitiba e lançamentos globais de colecionáveis no McLanche Feliz.",
+  "title": "McDonald's testa parcelamento de lanches em até 3 vezes no Brasil",
+  "description": "Rede de fast-food McDonald's inicia fase de testes permitindo o parcelamento de compras a partir de R$ 85 em até 3 vezes sem juros em lojas selecionadas.",
   "category": "Economia",
-  "image_query": "McDonald's restaurant exterior, Happy Meal toys",
+  "image_query": "McDonald's restaurant interior, fast food meal, credit card payment",
   "keywords": [
-    "McDonald's Curitiba",
-    "novas unidades McDonald's",
-    "McLanche Feliz brinquedos",
-    "McDonald's expansão"
+    "McDonald's parcelamento",
+    "parcelar lanche McDonald's",
+    "McDonald's 3 vezes sem juros",
+    "novas formas de pagamento McDonald's"
   ],
   "paragraphs": [
-    "A rede de fast-food McDonald's segue em expansão no Brasil, com a inauguração de duas novas unidades em Curitiba, conforme reportado pelo portal Banda B. Os novos restaurantes ampliam a presença da marca na capital paranaense, oferecendo novas opções de atendimento aos consumidores locais.",
-    "No cenário internacional, a marca continua investindo em colecionáveis para o McLanche Feliz. De acordo com o Geek Publicitário, os Estados Unidos receberam uma edição especial com o tema UNO e animes. Paralelamente, o Portal Mie informou que o McDonald's lançou no Japão uma coleção composta por oito brinquedos inspirados nos personagens My Melody e Kuromi."
+    "O McDonald's iniciou uma fase de testes no Brasil que permite aos clientes parcelar o valor de suas compras em até 3 vezes sem juros. A nova modalidade de pagamento é válida para gastos a partir de R$ 85, conforme reportado por diversos veículos de comunicação.",
+    "A iniciativa, que está sendo implementada em lojas selecionadas, gerou repercussão sobre os hábitos de consumo no país. Veículos como UOL Economia e Exame confirmaram que a rede está avaliando a aceitação do parcelamento para pedidos de fast-food, uma prática que anteriormente era restrita a bens de maior valor."
   ],
-  "verified": false,
-  "requires_review": false,
+  "verified": true,
+  "requires_review": true,
   "source_ids": [
     2,
     3,
-    4
+    4,
+    5
   ],
   "sources": [
     {
-      "title": "Portal Mie - McDonald’s lança coleção de oito brinquedos da My Melody e Kuromi no Japão",
-      "url": "https://portalmie.com/atualidade/2026/12/mcdonalds-lanca-colecao-de-oito-brinquedos-da-my-melody-e-kuromi-no-japao/"
+      "title": "UOL Economia - McDonald's testa parcelamento em até 3 vezes para gastos a partir de R$ 85",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/21/nova-forma-de-pagamento-mcdonalds-testa-parcelamento-em-3x-e-viraliza.ghtm"
     },
     {
-      "title": "GKPB - Geek Publicitário - McDonald’s EUA anuncia UNO x Animes no McLanche Feliz - GKPB - Geek Publicitário",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zRC16cGlSY1h4Vm16ak5fZ201aWRnYzI5X1hrZWo0TVJqckViTVVvMTAySk9XZnlYVXJieS1oVnZJYXp2cWx5T3RRamZqNlM4djh4ZktoQVNucDNTNFpIcG1ESQ?oc=5"
+      "title": "Exame - McDonald’s testa parcelamento de lanches em até 3x sem juros no Brasil",
+      "url": "https://exame.com/invest/minhas-financas/mcdonalds-parcelamento-lanches-3x-sem-juros/"
     },
     {
-      "title": "Banda B - Dois novos McDonald’s chegam a Curitiba; veja os bairros e as opções de atendimento - Banda B",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMmUybTl1Z3B4UC1xVDVBQXBCUElNWlMzaEZ4bHBaZnVsekhEc1NISGpzcnNuTHBLQWd2ck9oR3hvejFnQnBvREVkWGlMOU9iQ2pNZFlBMmU5ZlJkVXpmdWtsWGgyakUzQ21lZDdFLXNpRnVrQlhJTzFyVTRZT1ByNU5PNEwyV3JiNTJpUnBqemw5eTFnOWt2Tjd6NGpVNlZJRzU4blZyRmJodHBXMXJxWE5aTllJX2xTeWR6RHhSTQ?oc=5"
+      "title": "TNH1 - Mcdonalds inicia parcelamento de lanches em 3x em lojas selecionadas para \"testes\" - TNH1",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWtvdV9qTFZPWFBlRGFBbXZXMlZXcnkyNzVDS3FNTHMtUkJHQ3BEOHNmc3B1OWJSYVMxemJqV1llWEF4V1lCVTZOUlVFMWZwVlg4SG5NbFdNaVlBVTBzVnVKOFh6WUZ3ODRzLUZOYnJ5b2hINWdRbVBDMEktV2liN2dlV295VGZVQ3d3cy0tNDJWcUt1enFHNklRTlJjcDU2VTNpcFVrS25XN3MzSTQ5YThjTWcyZUpT0gGzAUFVX3lxTE1LZV9ZZDFWR1VBUDhBQmVSU2FaWmZfZTA3Vld3Z0xjQjlsTFU0VmI5Y1RaMlJxdWlwT3V3NFNlenV0ei1hc1Utb0poTmh0YzJ5dzlUWHRfT3BHTi1WS052VnVjUnNBZ3hLT1hodGNHeVZuUHh1OEZjOW9MbnVoN1ZQWUhxc1ZCUGVxWVBfTGk5UDlCdW1lWkRVMVFMSFV3N1l2WmNQYmVJNlBSc0dyQTVHOW1z?oc=5"
+    },
+    {
+      "title": "Blog do Gustavo Negreiros - McDonald’s testa parcelamento de lanches em até 3 vezes - Blog do Gustavo Negreiros",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnBlTEVUdHJIc1ZNTnhjdTJHb1ozR2VuOXZOZDhLUXdWZTljTFI0TUtoV2NWWUlMRklxd3J1NmxrX3NCTkx5elNBYWYtRGRXUkhIQ09SWEZMcXBfTXpIR1FBalVIOG1jOEpNcFpjM2Y4SlJYYXNVZExaM2g3cmdhRThteVNWeExFbHMzSFExUUo2a1NZQWJWTnJYODNOa3dkQ2NldF9vNWJhdnJn?oc=5"
     }
   ],
   "published": false,
@@ -42,30 +47,30 @@
   "topic": "mc donalds",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 12 Dec 2026 22:40:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 10:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoaC9d3YwTopCwm5fkqVo_b7N3YNu5TwCy5_QMI4mlzCiXgJ0goN53-jx_qFs",
-    "source": "O GLOBO",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUTTg95ZJWeETHPVCXx-ugCOzyDQA4C_-dWePUk7nuGgJ-SvwmKYkWSmVGE-c",
+    "source": "R7 Entretenimento",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Marcas dos Cariocas 2026: restaurantes",
-        "source": "O GLOBO",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoaC9d3YwTopCwm5fkqVo_b7N3YNu5TwCy5_QMI4mlzCiXgJ0goN53-jx_qFs"
+        "title": "Antes brasileiro financiava casa própria, carro e geladeira, mas agora parcela fast-food",
+        "source": "R7 Entretenimento",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUTTg95ZJWeETHPVCXx-ugCOzyDQA4C_-dWePUk7nuGgJ-SvwmKYkWSmVGE-c"
       },
       {
-        "title": "Marcas dos Cariocas 2026: fast-food",
-        "source": "O GLOBO",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmLZxb3EsKDQyX86iye14PDKBU8kT1jxKTWjMxwvXFQxKgb2nMosr1RBQJkRk"
+        "title": "McDonald's testa parcelamento em até 3 vezes para gastos a partir de R$ 85",
+        "source": "UOL Economia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7kPA-jOzP-vYSkQ4zjmHR41faQ8MPn934xwXtygiRcQ0yVTU-JrYG_weUpm4"
       },
       {
-        "title": "McDonald’s lança coleção de oito brinquedos da My Melody e Kuromi no Japão",
-        "source": "Portal Mie",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTENmUC3nx9mFF3PZOKZnLhI8wQ25ln335zLLQYy31zGnsCpXf78F19Ay_gmbg"
+        "title": "McDonald’s testa parcelamento de lanches em até 3x sem juros no Brasil",
+        "source": "Exame",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3GRUFVShfkrf_lIzszfUXsL6qmtvfOYj6qF0X3_AU7nAtCIQebOUPRYLbRjc"
       }
     ]
   },
-  "date": "2026-12-13",
+  "date": "2026-12-26",
   "slug": "7c2b8cf396491c26",
-  "created_at": "2026-12-13T13:49:10.580031+05:30"
+  "created_at": "2026-12-26T00:59:18.739342+05:30"
 }

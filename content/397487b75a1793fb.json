@@ -1,0 +1,71 @@
+{
+  "title": "Incident en vol : un copilote de United Airlines victime d'un malaise",
+  "description": "Un vol de la compagnie United Airlines à destination de Denver a dû être assisté après qu'un copilote a perdu connaissance en plein vol.",
+  "category": "Actualités",
+  "image_query": "United Airlines airplane cockpit",
+  "keywords": [
+    "United Airlines",
+    "incident vol",
+    "malaise copilote",
+    "atterrissage Denver"
+  ],
+  "paragraphs": [
+    "Un incident médical est survenu à bord d'un vol de la compagnie United Airlines se dirigeant vers Denver. Selon plusieurs sources, le copilote a été victime d'un malaise en plein vol, perdant connaissance.",
+    "Face à cette situation d'urgence, un membre de l'équipage est intervenu pour prêter main-forte au pilote resté seul aux commandes, permettant ainsi de mener l'appareil à bon port, comme le rapportent Le Parisien et Le Tribunal du Net."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Parisien - « Je suis seul dans le cockpit » : après le malaise du copilote, un membre d’équipage vient en aide au pilote pour atterrir à Denver",
+      "url": "https://www.leparisien.fr/international/etats-unis/je-suis-seul-dans-le-cockpit-apres-le-malaise-du-copilote-un-membre-dequipage-vient-en-aide-au-pilote-pour-atterrir-a-denver-25-12-2026-457RNISAQZA3VHXPC6CTRQUILE.php"
+    },
+    {
+      "title": "Le Tribunal du Net - Le copilote perd connaissance en plein vol : une hôtesse de l’air rejoint le cockpit",
+      "url": "https://www.letribunaldunet.fr/faits-divers/copilote-united-hotesse-cockpit.html"
+    },
+    {
+      "title": "KarloBag.eu - Malaise d'un copilote United Airlines sur un vol vers Denver",
+      "url": "https://karlobag.eu/fr/voyages/un-copilote-de-united-airlines-victime-d-un-malaise-en-vol-vers-denver-une-hotes-vys6p/"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pilote",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 09:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5ajWcPJuOC4F8eKGZKE8xeN1hp70ZalG-WrYRycQyqkK5u3MMUIVm4W1yeuA",
+    "source": "Le Parisien",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« Je suis seul dans le cockpit » : après le malaise du copilote, un membre d’équipage vient en aide au pilote pour atterrir à Denver",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5ajWcPJuOC4F8eKGZKE8xeN1hp70ZalG-WrYRycQyqkK5u3MMUIVm4W1yeuA"
+      },
+      {
+        "title": "Le copilote perd connaissance en plein vol : une hôtesse de l’air rejoint le cockpit",
+        "source": "Le Tribunal du Net",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQonD3zIgWTumTDmxo6pY7hvYSgiZ_Xb4A2SSDUk_2zRkcLchBqM2yv21pmmOA"
+      },
+      {
+        "title": "Malaise d'un copilote United Airlines sur un vol vers Denver",
+        "source": "KarloBag.eu",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ5f73aPSaA6FiOcggNbYFr06CkJEHmcpRFl6LiQypEzrpjwRVVOgNpP-eLmk"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "397487b75a1793fb",
+  "created_at": "2026-12-26T01:07:43.964122+05:30"
+}

@@ -1,0 +1,86 @@
+{
+  "title": "ゆうちょ銀行の国際送金サービスで不正アクセス、約4万5千人の情報漏えいの可能性",
+  "description": "ゆうちょ銀行の国際送金サイトが不正アクセスを受け、利用者の氏名や住所、口座番号などの個人情報が漏えいした可能性があることが判明しました。",
+  "category": "経済",
+  "image_query": "Japan Post Bank logo, bank security, cyber security",
+  "keywords": [
+    "ゆうちょ銀行",
+    "不正アクセス",
+    "情報漏えい",
+    "国際送金サービス"
+  ],
+  "paragraphs": [
+    "ゆうちょ銀行は、同社の国際送金サービスサイトに対して不正アクセスが発生し、利用者の個人情報が漏えいした可能性があると発表しました。影響を受けた可能性があるのは、送金側の利用者約4万5千人分とされています。",
+    "漏えいした可能性がある情報には、氏名、住所、口座番号などが含まれます。これを受け、同社は24日から当該の国際送金サイトを停止する措置をとっています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "47NEWS - 【速報】ゆうちょ銀、不正アクセスで顧客情報漏えい",
+      "url": "https://www.47news.jp/15436238.html"
+    },
+    {
+      "title": "Yahoo!ニュース - ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性（ビジネス＋IT）",
+      "url": "https://news.yahoo.co.jp/articles/537bd686b7e883089930f9262a93a3603b305d05"
+    },
+    {
+      "title": "産経ニュース - ゆうちょ銀行、4万5000人分の情報漏洩か 不正アクセスで氏名や住所、口座番号など",
+      "url": "https://www.sankei.com/article/20261225-EMY274TVZFMGPE27AUNGEISAY4/"
+    },
+    {
+      "title": "読売新聞 - ゆうちょ銀行の「国際送金」ネットサービスに不正アクセス…利用者の口座番号など漏えいの可能性 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vQ1M0YkhfWFdFcV9fZERpYWlqbkJTWFlDbmtWTWRyU1AxaW9HQWFyOURsN2V3R2RPTlhFVklNU2I2WTZ4Ym5fMjVkY3RLeFFYT3RnY20xZ3UzcHBEcFZ4N1hRMFQ?oc=5"
+    },
+    {
+      "title": "ビジネス+IT - ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性 ｜FinTech Journal - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YNXBTZHNoZTB6ZUVZTFBwWUszaGl4b1huVG9WeWhVYmYyVFBHVFhqSTZDLUNxb0V3c0xMa2N4b2xZN2xYdnN3M1J0a01MRlk?oc=5"
+    },
+    {
+      "title": "TBS NEWS DIG - ゆうちょ銀行 利用者の個人情報の一部が漏えい 国際送金サービスに不正アクセス - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hRnRFOXpCRWRCX0FNcEhrMVVpTUhQaXBlSDhfUlA2TDhWdmNkN2hoaE1tT0hvQUlmRzBLSjhlU3lMMS1SQ1VSbmdjRk9PaEs2Q0NVSmt2WQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ゆうちょ銀行 不正アクセス",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E",
+    "source": "47NEWS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【速報】ゆうちょ銀、不正アクセスで顧客情報漏えい",
+        "source": "47NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoxzwJ_ZtQ0eXInKS61bLhMWqJBNorv9M953ibwwd6PsJU7SRkRAr-hdnVm8E"
+      },
+      {
+        "title": "ゆうちょ銀行、国際送金サイトを24日から停止 送金側で約4万5千人分漏えいの可能性（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2w_BaQYA1B9ySUc5tjshZMX_XWuvJkcDr4jSMM9wnVKEChaislfhgaj7ampE"
+      },
+      {
+        "title": "ゆうちょ銀行、4万5000人分の情報漏洩か 不正アクセスで氏名や住所、口座番号など",
+        "source": "産経ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4mEpbiw5yzoW9Z5vZPMGo7est4c9TQJnULvdfQYzXQajLaVnTSP3a1rGAkvs"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "d1459063852b32dc",
+  "created_at": "2026-12-26T00:41:35.961714+05:30"
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Amazon Shelves $45 Million Film About OpenAI Amid Growing Business Ties",
+  "description": "Amazon has reportedly declined to release a high-profile film centered on OpenAI and Sam Altman, following reports of deepening corporate partnerships between the two entities.",
+  "category": "Business",
+  "image_query": "Amazon logo, film production, OpenAI, corporate office",
+  "keywords": [
+    "Amazon OpenAI film",
+    "Amazon Artificial movie",
+    "Sam Altman movie Amazon",
+    "Amazon business news"
+  ],
+  "paragraphs": [
+    "Amazon has reportedly decided against releasing a $45 million film titled 'Artificial,' which focuses on OpenAI and its CEO, Sam Altman. According to reports from The Hollywood Reporter and The Wall Street Journal, the decision to shelve the project followed a viewing of the film by Amazon CEO Andy Jassy.",
+    "Industry analysts suggest the move may be linked to Amazon's strengthening business relationship with OpenAI. The American Bazaar and Marketscreener report that the company's growing ties with the AI developer have raised questions regarding the potential conflict of interest in distributing a film about the organization."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "WSJ - Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+      "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672"
+    },
+    {
+      "title": "The Hollywood Reporter - Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/"
+    },
+    {
+      "title": "marketscreener.com - Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
+      "url": "https://www.marketscreener.com/news/amazon-declines-to-release-45-million-film-about-openai-following-growing-business-ties-ce7959dbd981f325"
+    },
+    {
+      "title": "The American Bazaar - Did Amazon’s OpenAI deal complicate the release of its Sam Altman movie? - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS19XMTRFSzZXZ3NzRGNMYnRnV1ZsX3NjYzdmWHFncXJQSUtuWGN1RUtRa1ZSWWF0SjhZRldiZjNKT1NVTEdBVkxVOU5zb0t6WGhrd3Q3TGd3T2stak9raTdmcGs3ZWNWX2psREVGVGx3TFdUYy04NkhVRGxIcTRwNWFFZjBOVXlOTHZITk5KX0U1VU1tMFdIaHNBQXJZTmpoU19HV3d3Vzc2dnpRZkotWg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "amazon",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz-2mUAWm4B9GjiIQ40ZnvAwIvFiPfQSZ8GdBBQy4fUotqlNEdHs7b3MUbD4k",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz-2mUAWm4B9GjiIQ40ZnvAwIvFiPfQSZ8GdBBQy4fUotqlNEdHs7b3MUbD4k"
+      },
+      {
+        "title": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
+        "source": "The Hollywood Reporter",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP3YLqFvCjDvXPQmuQN7V6V5V8dw5vgsyf6I1SQMKfkJmqWITuo-wqkLKSotM"
+      },
+      {
+        "title": "Amazon Declines to Release $45 Million Film About OpenAI Following Growing Business Ties",
+        "source": "marketscreener.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQggIYNED8Q-e5hbIkCMCMxzqd0c7lfhOIrvOgflDhztGzyN2EgX8Sp1QHCE6I"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "635df758062eb94b",
+  "created_at": "2026-12-26T01:00:27.802766+05:30",
+  "image": {
+    "path": "images/635df758062eb94b.jpg",
+    "image_version": 18,
+    "alt": "Amazon Shelves $45 Million Film About OpenAI Amid Growing Business Ties",
+    "source": "WSJ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 306,
+    "original_height": 165,
+    "output_width": 306,
+    "output_height": 165
+  }
+}
