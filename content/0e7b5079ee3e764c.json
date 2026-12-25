@@ -1,0 +1,70 @@
+{
+  "title": "Keine Verbindung zwischen Victoria's Secret und Vorfällen in Chattanooga",
+  "description": "Berichte über eine Schlägerei in der Hamilton Place Mall in Chattanooga stehen in keinem Zusammenhang mit der Marke Victoria's Secret.",
+  "category": "Nachrichten",
+  "image_query": "Hamilton Place Mall Chattanooga building exterior",
+  "keywords": [
+    "Hamilton Place Mall Chattanooga",
+    "Polizeiermittlungen Chattanooga",
+    "Mall Schlägerei Vorfall"
+  ],
+  "paragraphs": [
+    "Medienberichten zufolge untersucht die Polizei von Chattanooga einen Vorfall in der Hamilton Place Mall, bei dem es zu einer Schlägerei kam. Die Behörden bezeichneten das Verhalten der Beteiligten als inakzeptabel und sprachen in der Folge lebenslange Hausverbote für das Gelände aus.",
+    "Obwohl der Suchbegriff 'Victoria's Secret' im Zusammenhang mit aktuellen Nachrichtenanfragen auftauchte, gibt es in den vorliegenden Quellen keine Informationen, die die Marke mit den polizeilichen Ermittlungen oder dem Vorfall in der Hamilton Place Mall in Verbindung bringen."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Local 3 News - UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
+      "url": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html"
+    },
+    {
+      "title": "WSMV - Viral mall brawl in Chattanooga results in lifetime bans from property",
+      "url": "https://www.wsmv.com/2026/12/23/viral-mall-brawl-chattanooga-results-lifetime-bans-property/"
+    },
+    {
+      "title": "WTVC - CPD continues investigation into Hamilton Place fight, works to hold suspects accountable",
+      "url": "https://newschannel9.com/news/local/chattanooga-police-respond-to-fight-involving-multiple-women-at-hamilton-place"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "victoria secret",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9YtKrCfd3JXhujejcx2Xek4xBQTTvnVsUtMBzI9H1NxMBQ8P9cPXxKPTZzaQ",
+    "source": "Local 3 News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
+        "source": "Local 3 News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9YtKrCfd3JXhujejcx2Xek4xBQTTvnVsUtMBzI9H1NxMBQ8P9cPXxKPTZzaQ"
+      },
+      {
+        "title": "Viral mall brawl in Chattanooga results in lifetime bans from property",
+        "source": "WSMV",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEk-4aUtM2JzWvQmLO4xy7YqCeVvmUEXbAFqw9ljBOo_rk1ruLy7E_V0v8F1Q"
+      },
+      {
+        "title": "CPD continues investigation into Hamilton Place fight, works to hold suspects accountable",
+        "source": "WTVC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSltb77dkM1xrEJxtyk1lWmYDSuEFRohVJJO64xs3hGpKyVFNDcbWGG6RowCQE"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "0e7b5079ee3e764c",
+  "created_at": "2026-12-25T05:25:48.128846+05:30"
+}

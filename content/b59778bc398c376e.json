@@ -1,0 +1,76 @@
+{
+  "title": "Health Canada Investigates Peptide Retailer Amid Safety Concerns",
+  "description": "Health Canada is investigating a London, Ontario, peptide store following reports of contaminated, unauthorized injectable products and false claims regarding enforcement actions.",
+  "category": "Health",
+  "image_query": "Health Canada logo, laboratory testing, medical vials",
+  "keywords": [
+    "Health Canada peptide investigation",
+    "TGM Pure Peptides",
+    "unauthorized injectable drugs",
+    "London Ontario peptide store"
+  ],
+  "paragraphs": [
+    "Health Canada has launched an investigation into a peptide retailer based in London, Ontario, following reports of contaminated and unauthorized injectable drugs. The agency issued a public advisory regarding products seized from TGM Pure Peptides, warning that these substances may contain harmful bacteria and fungus.",
+    "The regulatory body also addressed recent reports concerning its enforcement activities, clarifying that claims of a raid on the facility were false. Health Canada continues to monitor the situation as it evaluates the risks associated with the unauthorized sale of these substances."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Global News - Health Canada says these peptides sold online may have bacteria, fungus",
+      "url": "https://globalnews.ca/news/12205762/peptide-seizure-bacteria-fungus-health-canada/"
+    },
+    {
+      "title": "CBC - Health Canada investigating London, Ont., peptide store after agency says claims of a raid are false",
+      "url": "https://www.cbc.ca/news/canada/london/london-peptide-store-health-canada-9.7474384"
+    },
+    {
+      "title": "PR Newswire Canada - Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides",
+      "url": "https://www.newswire.ca/fr/news-releases/public-advisory-health-canada-warns-about-contaminated-unauthorized-injectable-drugs-seized-from-tgm-pure-peptides-884160159.html"
+    },
+    {
+      "title": "unpublished.ca - Health Canada investigating London, Ont., peptide store after agency says claims of a raid are false - unpublished.ca",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmZKRzNGSTFwUklXOE5mb2kxNWtxcXdBT0hKSDlOcGtjTnlsU0VoeEFQZEdwdE5GTmhZTXEwOWwyS2VwU1g2V0tteXNnRjh1dFlGS1Y1ZTlaZG5jUzUzNW5HT1N1WC1BOFA0ZHhKWUpHbFZSekNvOWZ1bTZ0ZmNkRFktc2prMFJCeTNadEhWc3FRVm94QU5QaHE2TUV0NVhBRXB4T1c0bldzNnZNSU1rUG12WlFWSk55dC1kSU1RRzJwZ2NzeWpv?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "peptide",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfRQxtHT2VNHcodEBcUjhnAIHB9sXlSbsVXFYhoyuN9_EojpHbrYuJYmoaMjY",
+    "source": "Global News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Health Canada says these peptides sold online may have bacteria, fungus",
+        "source": "Global News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfRQxtHT2VNHcodEBcUjhnAIHB9sXlSbsVXFYhoyuN9_EojpHbrYuJYmoaMjY"
+      },
+      {
+        "title": "Health Canada investigating London, Ont., peptide store after agency says claims of a raid are false",
+        "source": "CBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHo1GI_SD78sbkGsEIPm_cGDpVw1rH_sOLmxXfnWhB1TjnS1YtFldJlFY_GYA"
+      },
+      {
+        "title": "Public advisory - Health Canada warns about contaminated unauthorized injectable drugs seized from TGM Pure Peptides",
+        "source": "PR Newswire Canada",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYDrlPGmfwX_xKJdyc6B4rQGxNKL6oPdO3Rb8cMQqRrN5rKck8LH4nQecQ9yQ"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "b59778bc398c376e",
+  "created_at": "2026-12-25T05:35:44.808739+05:30"
+}

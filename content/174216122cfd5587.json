@@ -1,0 +1,84 @@
+{
+  "title": "Ciryl Gane nommé parmi les candidats au titre de champion de l'année 2026 en Vendée",
+  "description": "Le combattant de MMA Ciryl Gane figure parmi les sportifs sélectionnés pour le titre de champion de l'année 2026 en Vendée, selon la presse locale.",
+  "category": "Sport",
+  "image_query": "Ciryl Gane MMA fighter portrait",
+  "keywords": [
+    "Ciryl Gane",
+    "champion de l'année 2026 Vendée",
+    "sportifs vendéens",
+    "MMA France"
+  ],
+  "paragraphs": [
+    "Le combattant de MMA Ciryl Gane a été sélectionné parmi les prétendants au titre de champion de l'année 2026 en Vendée. Cette nomination, rapportée par Ouest-France et maville.com, place l'athlète aux côtés d'autres sportifs tels que Jordan Jegat, Manon Deketer et Chloé Trespeuch.",
+    "Le public est invité à participer au vote pour désigner les lauréats de cette distinction honorifique récompensant les performances sportives locales pour l'année en cours."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - Ciryl Gane, Jordan Jegat, Manon Deketer, Chloé Trespeuch… Votez pour votre championne et votre champion de l’année 2026 en Vendée",
+      "url": "https://www.ouest-france.fr/pays-de-la-loire/vendee/ciryl-gane-jordan-jegat-manon-deketer-chloe-trespeuch-votez-pour-votre-championne-et-votre-champion-de-lannee-2026-en-vendee-635dbbe8-fead-11f1-83ca-55352d6cd7ec"
+    },
+    {
+      "title": "maville.com - Ciryl Gane, Jordan Jegat, Manon Deketer, Chloé Trespeuch… Votez pour votre championne et votre champion de l’année 2026 en Vendée",
+      "url": "https://lessablesdolonne.maville.com/sport/detail_-ciryl-gane-jordan-jegat-manon-deketer-chloe-trespeuch-votez-pour-votre-championne-et-votre-champion-de-l-annee-2026-en-vendee_filinfotest-7625032_actu.Htm"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ciryl gane",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcoiBnxXxjtkwFADyGp_OoNyL6jaJPxI2QmAlqMaj6IDcoo6YOrlyDadrsNpc",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ciryl Gane, Jordan Jegat, Manon Deketer, Chloé Trespeuch… Votez pour votre championne et votre champion de l’année 2026 en Vendée",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcoiBnxXxjtkwFADyGp_OoNyL6jaJPxI2QmAlqMaj6IDcoo6YOrlyDadrsNpc"
+      },
+      {
+        "title": "Ciryl Gane, Jordan Jegat, Manon Deketer, Chloé Trespeuch… Votez pour votre championne et votre champion de l’année 2026 en Vendée",
+        "source": "maville.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfTFG3gIi6uAX6wYhtlzd5ee-OBM_CMMAowCik-OuQ5T3YAkalsnkq2zd6Qq4"
+      },
+      {
+        "title": "Ciryl Gane to become first active UFC champion to compete in RAF",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT40nS5xMsSgBfqCTNWViOqmMyK9UuC9LiuytrFVHDqOLY5oSIlui3pkG27wig"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "174216122cfd5587",
+  "created_at": "2026-12-25T05:30:03.853069+05:30",
+  "image": {
+    "path": "images/174216122cfd5587.jpg",
+    "image_version": 18,
+    "alt": "Ciryl Gane nommé parmi les candidats au titre de champion de l'année 2026 en Vendée",
+    "source": "Ouest-France",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,26 +1,67 @@
 {
-  "title": "熊本県で震度4を観測する地震が発生",
-  "description": "熊本県で震度4を観測する地震が発生しました。気象庁によると、この地震による津波の心配はありません。",
+  "title": "東京23区や多摩東部で震度3を観測する地震が発生",
+  "description": "2026年12月25日午前8時ごろ、東京23区や多摩東部などで最大震度3を観測する地震が発生しました。気象庁によると津波の心配はありません。",
   "category": "国内ニュース",
-  "image_query": "Kumamoto earthquake, seismic intensity map, Japan Meteorological Agency",
+  "image_query": "seismometer, earthquake alert, Tokyo city skyline",
+  "keywords": [
+    "地震速報",
+    "東京 震度3",
+    "地震情報",
+    "気象庁 地震"
+  ],
   "paragraphs": [
-    "気象庁の発表によると、熊本県で震度4を観測する地震が発生しました。この地震による津波の心配はないとのことです。",
-    "ウェザーニュースやNHKニュースなどの報道機関が伝えており、地震発生後の状況について注意が呼びかけられています。"
+    "2026年12月25日午前8時ごろ、関東地方で地震が発生しました。気象庁の発表によると、東京都の23区や多摩東部などで最大震度3を観測しています。",
+    "千葉日報オンラインなどの報道によれば、震源は神奈川県東部とされ、マグニチュードは4.3と推定されています。この地震による津波の心配はありません。"
   ],
   "verified": true,
   "requires_review": false,
   "source_ids": [
-    3,
-    5
+    1,
+    2,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "ウェザーニュース - 熊本県熊本地方でM4.5の地震 熊本県で震度4 津波の心配なし",
-      "url": "https://weathernews.jp/news/202612/031301quake/"
+      "title": "NHKニュース - 【地震速報】東京 千代田区と町田市で震度3 津波の心配なし - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zTlo1Y05MLTFNWUtEQzB3eE1MQk5kMUstcTJPZEowUDNJUnlwLVhSZWswQmQ5MDJ4Wk9zdkxwZEU3VVl6NExFcE04UW50V0hUci0tTjZXQzBEUjBWMWxZ?oc=5"
     },
     {
-      "title": "NHKニュース - 【地震情報】熊本で震度4 津波の心配なし - NHKニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13el94aHFLMW8tclNwRlhIRzJiREF6QUFWaVhXb2plbDhocW85eE1oTkZmRkNIMXBYWnlxOEFzMU1YYnJqbEl1cGtVRjRnRE51UDFZYWtnVWpWRWg0VDYw?oc=5"
+      "title": "テレ朝NEWS - 【地震速報】東京23区、多摩東部で震度3 津波の心配なし - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tWHU1cmFHRWpWVnpnb0N1RG0xYmNFQjU4WENNQ1BNdEJ3VHRaWWdhY1pXTGRRNnc3bkRFanZsS3hFcjM1VjBkYTN1MDJMbW5wd3M1dGlpd013MFlxNGpudTBhX1BPNmk2Umd0VWFDQWpSUQ?oc=5"
+    },
+    {
+      "title": "Yahoo!ニュース - 【地震速報】東京23区、多摩東部で震度3 津波の心配なし（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pZnBCQnRrQUhHUm53UTFJWUh6YnkwTFZIblVqam5COVVEZS1OR1ZXS0pFbkNQUGFmczF1UmpCc2k5Y0s5OWVTSHl5NV9IWjkxNDU5c0ZJb3lnSS03MHd3cTZzdEV3MWswTm0wQ3o4cWhqMWVXT0ZmdzVfYWJUcm8?oc=5"
+    },
+    {
+      "title": "千葉日報オンライン - 【速報】関東・中部で地震 Ｍ４．３ 東京、神奈川、埼玉、千葉、静岡などで揺れ 最大震度３ 震源は神奈川県東部 地震が及んだ地域人口４１８０万人 - 千葉日報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mMDBVX1RNLWE4Q0xFQ0hYM0ZYWjdPYXFERVd3NHYyWnRwUWJIVDB2c2NZRnRUYU9XVXlfOUVQSTZzeUkyTV9ORzRVOFZnYnU4SHROOHRKLTE?oc=5"
+    },
+    {
+      "title": "福井新聞社 - 東京で震度3の地震…神奈川や埼玉でも揺れ観測 各市区町村の震度一覧 12月25日午前8時ごろ発生 - 福井新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpSUt4cVVXNkwwY3VxZDdldFBidFY5eWVDQXVWcS1UbDI2YXBhMFdYZjZVWGl0QU8tRFJWV29heXdla21IWmZTYmVISG9oVkVXWkdsX0RmSGRzUjV6bXc?oc=5"
+    },
+    {
+      "title": "沖縄タイムス社 - 震度速報＝気象庁発表（２５日８時２分） ：地震（震度３以上） - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WV0hpM1RKTnNnOVc5U0hNMi1hdXpMUmpjNUZOX3hseVZVN1JQMy0zWFZiMFItYkFqM2JMZFZGX1dnNjVfM2tLNFdJajJMR3Z3Z1kxR0E1V1ZDLW1CY2c?oc=5"
+    },
+    {
+      "title": "中国新聞デジタル - 震度速報＝気象庁発表（２５日８時３分） ：地震（震度３以上） - 中国新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uN2NZb2wtQnRKYklQVXFrME9GQnNXQko0eDEtTVRKX2pNZ0N1bWpzS2ZTSnFBMTZGZ3JjbTdaV0VLM0FUemllYzR1cjJXVjZGVTFFRmgyTEVIUQ?oc=5"
+    },
+    {
+      "title": "信濃毎日新聞デジタル - 震度速報＝気象庁発表（25日8時2分） ：地震（震度3以上） - 信濃毎日新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VdjFfdkdUdXNPVGF4R3NfQ0xSb0JJMWNKRHhyNG43X21JNHRnOFdUWktFLWJ1WUUxQ01aR08zNkVSSERyN1dzM3dfazBIQl9YU3h2OVM2b3RRMlNsX1RCRGlZZ3BuQXVQbFNz?oc=5"
+    },
+    {
+      "title": "佐賀新聞 - 震度速報＝気象庁発表（２５日８時３分） ：地震（震度３以上） - 佐賀新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QVFlmSzdLb0lhN3dLbGhKQi1kaF9HUG9BRlJGbTJBZFpxMjhIZFB0TDd5TE8tQVl6S1RwWVFvODZrNU14bk0wR09nUjNzOFJQTDJNY3V3?oc=5"
     }
   ],
   "published": false,
@@ -29,7 +70,16 @@
   "geo": "JP",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "地震速報",
-  "date": "2026-12-04",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Thu, 24 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-25",
   "slug": "de18f07d1c4701f9",
-  "created_at": "2026-12-04T23:17:49.835910+05:30"
+  "created_at": "2026-12-25T05:24:17.568222+05:30"
 }

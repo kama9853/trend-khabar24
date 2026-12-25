@@ -1,36 +1,38 @@
 {
-  "title": "Tesla Faces Regulatory Hurdles and Merger Speculation Following Annual Meeting",
-  "description": "Tesla has received partial approval for driver assistance technology in China, while investors continue to speculate on a potential merger with SpaceX.",
-  "category": "Business",
-  "image_query": "Tesla electric vehicle, Elon Musk, Tesla logo, Tesla factory",
-  "paragraphs": [
-    "Tesla has secured partial approval from Chinese regulators for its advanced driver assistance technology, according to a report from Bloomberg. Meanwhile, the company's recent annual meeting concluded with shareholders approving executive pay and the appointment of directors, though it left investors seeking more clarity on broader corporate strategy.",
-    "Market speculation regarding a potential merger between Tesla and SpaceX remains a significant point of discussion among analysts. While Reuters reports that the two companies have yet to reach an agreement on a deal, other outlets like Barron's have highlighted the ongoing interest in the possibility. Additionally, CEO Elon Musk has recently commented on the operational challenges facing the company's future 'Cybercab' project, describing the taxi business as a difficult endeavor."
+  "title": "Tesla Faces Canadian Class-Action Lawsuit Over Self-Driving Technology",
+  "description": "A new class-action lawsuit in Canada challenges Tesla's self-driving technology claims as the company navigates ongoing market performance and software updates.",
+  "category": "Technology",
+  "image_query": "Tesla electric vehicle charging station",
+  "keywords": [
+    "Tesla Canada class-action",
+    "Tesla self-driving lawsuit",
+    "Tesla stock performance",
+    "Tesla software updates",
+    "Tesla Cybercab"
   ],
-  "verified": false,
+  "paragraphs": [
+    "Tesla is currently facing a class-action lawsuit in Canada regarding its self-driving technology, according to reports from Driving. The legal challenge comes as the company continues to manage its vehicle lineup and software ecosystem, including the recent rollout of the 2026.44.25.4 holiday update which integrates Grok messaging.",
+    "In the financial sector, Tesla shares have seen activity around the $400 mark, with The Globe and Mail and Kalkine Media noting the stock's recent performance. Meanwhile, the company continues to develop its future vehicle offerings, including the Cybercab, which has been the subject of recent delivery reports and discussions regarding its unique charging requirements."
+  ],
+  "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
-    7,
-    11,
+    9,
+    10,
     12
   ],
   "sources": [
     {
-      "title": "Bloomberg.com - Tesla Gets Partial China Nod for Advanced Driver Assistance",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/tesla-gets-partial-china-nod-for-advanced-driver-assistance"
+      "title": "Driving - Canadian class-action targets Tesla's self-driving tech - Driving",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVTV0QUtud0NZTHNDamhoVDlTR2w2Z3dWNUpQMVVLNGFIb1JjWmhtbmM5Ym9VdWR4VjJWd2Z1QmxNQmgwcEZ4dHVxWVhYWk1kLW1QbWZySnJTUkk5V3RvWWhkenJrcHN1Rm8ta0o5Z2NjZXN4YUJ2VVlWOUZjbnkwbEhQQ0NLLXJWQUgyZW93WlNsci1XS295c0ZvdnFPT0dGWUE0Z3A4bw?oc=5"
     },
     {
-      "title": "Reuters - Tesla, SpaceX yet to agree on mega merger - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5"
+      "title": "The Globe and Mail - Tesla at $392: Still My Most Annoying, Unshakeable Buy - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2FpVm5CT2t0Skw4UktoZVlhcmJ5aE9FcGM1U1l0Qk1RbEo4UnRUOTJOZjdHOTZBa2o3Zjk0UHV3QUNvazR1dnljU0ZFQU5IQmk5WnowWFQzbnc0Tktac1AwSy1uUjVtRVVlcEs3aWpBR0pCOHFmb3RLdEtZZWR1ckNDRHRHclc3NkxFM0VjVjVkcGR2TFIyYkZsbWxFTU5aTEN2OVJMMWVqRVA4TE1vOWNtRms2dk1Gd3N0RXFRczZxcDhyNUQ2ZXBCSmFKcmhXNUE?oc=5"
     },
     {
-      "title": "Barron's - Tesla Annual Meeting 2026: No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5"
-    },
-    {
-      "title": "Investing.com Canada - Tesla shareholders approve directors, executive pay, and auditor at annual meeting - Investing.com Canada",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3pFMmdCWDVaSV8zWjNnUkVZUXZjbzBULVVhZHNtaVBhNy1jWGhaaF9nckhhQmdtWVNKTXlUNlQ0TmxzRE1kYndva2lsQ0hibFRVTE5aQ1RfV1BwYktPN1lFY0JKdDdHMVZjNWFmdE5RZGlaUXVNMXZvdGlnSUUweWU5Nkh5TUFDNXBkN2YyQ04wYVFDQmtLbmNZNXlDUWdSQ2pmLUxhSnRQVURQU3J2VFZtVm5fY29MV2QzdjdtWVJEQ1RSM2gzMzVOVUZDRnNBMEV2a2NXa2Q?oc=5"
+      "title": "kalkine.ca - Tesla (NASDAQ:TSLA) Edges Lower to $393.52 as Shares Linger Around $400 After a Strong December - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYS1pR1VlOVd0ZjVOVEF1Slp3NDA0elBKbElzYjhhNXhtblNFUVRNeUVwdHVBYnBaLXFpekFrelo1RnNyZ1N3cGpzci0xZm5JUXlwaWhRREMzODFXUGxEQXhYU01mN0RvbjVLdzB6ejlxc1M3aFBJSDVPVm5yVHVtMUVWZ1lxeHpObWFBWllrSHhqdXFpQWZrWUxYdHlRLTNnSTR2TTU2dVlXWTFYbWNaVnBsckxERE1helE2dVYyOA?oc=5"
     }
   ],
   "published": false,
@@ -39,7 +41,32 @@
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "tesla",
-  "date": "2026-12-04",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUiTCQBHf0yL8wuTlD8yJYShp-7ebrUbFxlOWGZTFDWcfdZEaH1dUbHioHlBA",
+    "source": "Yahoo Finance",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUiTCQBHf0yL8wuTlD8yJYShp-7ebrUbFxlOWGZTFDWcfdZEaH1dUbHioHlBA"
+      },
+      {
+        "title": "Tesla Delivers First Cybercab to Win Elon Musk's MKBHD Bet",
+        "source": "Gizmodo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuJ72CVodkREvU9E-thdZ_stV6YQmCZHhRCQsoPXh7X2vF9htXdoC042oVMBo"
+      },
+      {
+        "title": "Tesla Has An Unusual Solution To The Self-Driving Cybercab's Charging Problem",
+        "source": "InsideEVs",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFLNFEvy-kzlKUV_VREcLt7YRtVcPl5WM2AeOWWgfwLJLImt6hM-D6x-CSSVM"
+      }
+    ]
+  },
+  "date": "2026-12-25",
   "slug": "38ea75b9392c593f",
-  "created_at": "2026-12-04T17:24:32.354245+05:30"
+  "created_at": "2026-12-25T05:28:20.610937+05:30"
 }

@@ -1,0 +1,94 @@
+{
+  "title": "Rain and Mild Temperatures Forecast for Eagles vs. Texans Christmas Eve Game",
+  "description": "Heavy rain and mild temperatures are expected at Lincoln Financial Field for the Philadelphia Eagles' Thursday Night Football matchup against the Houston Texans.",
+  "category": "Sports",
+  "image_query": "Lincoln Financial Field rain, Philadelphia Eagles game weather, NFL football rain game",
+  "keywords": [
+    "weather in philadelphia for eagles game",
+    "Eagles vs Texans weather forecast",
+    "Lincoln Financial Field rain",
+    "Thursday Night Football weather"
+  ],
+  "paragraphs": [
+    "The Philadelphia Eagles' Christmas Eve game against the Houston Texans at Lincoln Financial Field is expected to be impacted by heavy rain. According to reports from Yahoo Sports and USA Today, the inclement weather is set to affect the Thursday Night Football matchup.",
+    "FOX 29 Philadelphia reports that conditions will start with mild temperatures in the 60s at kickoff. However, local outlets including 6abc Philadelphia note that temperatures are expected to drop as the rain continues throughout the event, ahead of colder weather arriving on Christmas Day."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Sports - NFL weather report, Texans-Eagles: Heavy rain to impact TNF",
+      "url": "https://sports.yahoo.com/nfl/articles/nfl-weather-report-week-16-153300347.html"
+    },
+    {
+      "title": "USA Today - Eagles vs. Texans live weather updates as rain impacts 'TNF' on Christmas Eve",
+      "url": "https://www.usatoday.com/story/sports/nfl/2026/12/24/eagles-texans-weather-updates-rain-tnf-christmas-eve/93374700007/"
+    },
+    {
+      "title": "FOX 29 Philadelphia - Philadelphia Weather: Rain, mild 60s for Eagles kickoff before cold Christmas Day arrives - FOX 29 Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BeGVoUERWcWFzQUl0TFhhQTRWU084WG1fQnAwMUZYc2JXYTBMMWlPdG1mcnlPWkwtWG12SjBGZHM5UVNyUGRWNjdXZGFvb3dSakM1Z21ZbVVFcW040gFiQVVfeXFMUFlnV0NZYW9UU1ItUGpVc1FXamNVY0M3blhqRnJhcmZTN3JRci10RVRScWVRRWFPcG5XUVpxc2F2dVFrQzVoMXZ2WDI3V2laLV8xbVVXeXVwLUV2R3NfNlczVUE?oc=5"
+    },
+    {
+      "title": "6abc Philadelphia - Eagles Christmas Eve game forecast: Temps drop, rain continues - 6abc Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIT1dIMTNURVg3eVIyRTd3MjdMX1RKREJLTkxmaGh3UElkZXpzUEFJX2tjMVJXRG5LQnpnV3otcjlVOGI2dlgxbjhhbG0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather in philadelphia for eagles game",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMNQduW5EvNFpdOxwYjZBptZ_mEyrGE3zo6B47VTcSjD-Xqog6pQbt2b4qmPQ",
+    "source": "The Weather Channel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tailgate forecast: Christmas NFL games and college bowl games",
+        "source": "The Weather Channel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMNQduW5EvNFpdOxwYjZBptZ_mEyrGE3zo6B47VTcSjD-Xqog6pQbt2b4qmPQ"
+      },
+      {
+        "title": "NFL weather report, Texans-Eagles: Heavy rain to impact TNF",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4itXYTdJ3Zr9BlEHYW6YPwkHkyC9p57WPxPIj4anYRryoKyoP8v6c8alk7x8"
+      },
+      {
+        "title": "Eagles vs. Texans live weather updates as rain impacts 'TNF' on Christmas Eve",
+        "source": "USA Today",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2RLKEtnVgsnQ1sJmn2XMCkAc5vWbqGq59H7A2CJwzrHO1JoxiOS5Dwt4b_Ds"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "03d7c298416b3bde",
+  "created_at": "2026-12-25T05:24:45.647465+05:30",
+  "image": {
+    "path": "images/03d7c298416b3bde.jpg",
+    "image_version": 18,
+    "alt": "Rain and Mild Temperatures Forecast for Eagles vs. Texans Christmas Eve Game",
+    "source": "The Weather Channel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

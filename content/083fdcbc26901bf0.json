@@ -1,0 +1,71 @@
+{
+  "title": "Erdbeben in der Türkei: Hunderte Menschen in Notunterkünften",
+  "description": "Nach einem Erdbeben im Osten der Türkei mussten hunderte Menschen bei winterlichen Temperaturen in Notunterkünften untergebracht werden.",
+  "category": "Nachrichten",
+  "image_query": "earthquake aftermath Turkey, emergency shelter, winter conditions",
+  "keywords": [
+    "Erdbeben Türkei",
+    "Notunterkünfte Türkei",
+    "Erdbeben Osten Türkei",
+    "Erdbebenopfer Türkei"
+  ],
+  "paragraphs": [
+    "Nach einem Erdbeben im Osten der Türkei sind hunderte Menschen auf Notunterkünfte angewiesen. Wie unter anderem TAG24 und salzburg24 berichten, wurden etwa 800 Betroffene aufgrund der herrschenden Minusgrade in Unterkünften untergebracht.",
+    "Die Situation der Erdbebenopfer wird durch die winterliche Kälte verschärft. Berichte von DIE ZEIT deuten zudem auf Proteste hin, die im Zusammenhang mit der Unterbringungssituation in Hotels stehen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "DIE ZEIT - Erdbeben in der Türkei: 800 Erdbebenopfer nach Protesten in Hotels in der Türkei untergebracht",
+      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte"
+    },
+    {
+      "title": "TAG24 - Hunderte Menschen in Notunterkünften nach Erdbeben im Osten der Türkei - TAG24",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLWtaV29JSHJOdHB5YTdGTjgtMFhaQ2ZGSzVWWEVWLVhSeFJaVWp1TGYxaTZHWVBQMTdYeWRJb3VUTE9feHI2Q0RvandrZFV2Z2ZPUG9jdlB1R09DOThCc0pOY2tBaG9ZTHpVS0stVVE5U3BmZXZrZDVpMlJ6MWEwMDNvaDlJSXhVVzZGTmVRdHA4bHA3UktXQ0RlRWNxX2hMOW1mYXUtS29GQlNHV0ZmU0FqdVg0SXpYSThMX09uVQ?oc=5"
+    },
+    {
+      "title": "salzburg24 - 800 Menschen nach Erdbeben in der Türkei bei Minusgraden in Notunterkünften - salzburg24",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkVPMS1MRTZBVHhUcGlkLWFZWWtEM3BJbzEybENNNjlyTHBCUUdJcndlQU9aYUJHSld6cWxxdnhJWUM4UElQeGNGOG1DUl9yOHU4dDctbXJkTDkzRFhJV1k2XzNMZTQ2VTB4dGg1a2t0ekpLdC1vdi1uUVYzV09ESVJjYlVKLXlvd0wyVkF6UW81QlF5emNMc1Zna0dpOFk0MEdYY1lwc25uTGpoQlVUejNIT0pKb3Z4dFN5UENxaV9yZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "erdbeben türkei",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Thu, 24 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3b-B9OrgA5sb36MS--LAdBhdR5BCpWsxvqarHvYWVoFD3CQeU7M-8bC_9Yr4",
+    "source": "DIE ZEIT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Erdbeben in der Türkei: 800 Erdbebenopfer nach Protesten in Hotels in der Türkei untergebracht",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3b-B9OrgA5sb36MS--LAdBhdR5BCpWsxvqarHvYWVoFD3CQeU7M-8bC_9Yr4"
+      },
+      {
+        "title": "Türkei: Mehrere Verletzte durch Erdbeben mit Stärke 5,7",
+        "source": "wetter.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTnMZCsrkldjIxEDwhupyGD9cKI8H_MMV7-viDJzG49H_bf76n9PcmEzRGho"
+      },
+      {
+        "title": "Erdbeben in der Türkei: Wie verhalten sich Urlauber im Ernstfall richtig?",
+        "source": "Augsburger Allgemeine",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmN27Pc9LEhx_KeY-fO9x-DyKknn6HpozV1Qabh-Vh0LazmzZruxQAn-6PXBo"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "083fdcbc26901bf0",
+  "created_at": "2026-12-25T05:21:30.101063+05:30"
+}

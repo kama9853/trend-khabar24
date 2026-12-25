@@ -1,0 +1,61 @@
+{
+  "title": "IKEA Canada Shoppers Targeted in Recent Data Security Incident",
+  "description": "Reports indicate that personal information belonging to IKEA Canada customers has been compromised in a recent hacking incident.",
+  "category": "Technology",
+  "image_query": "IKEA Canada store, cybersecurity, data breach, digital security",
+  "keywords": [
+    "IKEA Canada data breach",
+    "hacker IKEA Canada",
+    "customer information compromised",
+    "cybersecurity news Canada"
+  ],
+  "paragraphs": [
+    "Customers of IKEA Canada have been impacted by a data security incident, according to reports from the Toronto Sun. The breach involved the unauthorized access of shopper information.",
+    "While details regarding the scope of the incident remain limited, the event highlights ongoing concerns regarding data protection for major retailers operating in Canada."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    9
+  ],
+  "sources": [
+    {
+      "title": "Toronto Sun - Hackers nab IKEA Canada shoppers’ info, no Allen key needed - Toronto Sun",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBENTZ5N0U2aTk1STlQbXA1czZONHUxRDl5ZFlkZnkwTTV4U2xVUnllWW42QjZVNzZ3RGhFUDAyeXM4MkRyOUc2VEEtU0pXamJUckl0ZWswcVRISzJJREFwTGsxemlhODNVYV9ONzZCQ2JpMzVsOVlj?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hacker",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu9wz4_YxU3OEmIUsAosLMFogFTqADN06ScEA7DXKlEwZvmEph-_9PhfI39ks",
+    "source": "The Hacker News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+        "source": "The Hacker News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu9wz4_YxU3OEmIUsAosLMFogFTqADN06ScEA7DXKlEwZvmEph-_9PhfI39ks"
+      },
+      {
+        "title": "Watch out, credit card skimmers are now showing up online",
+        "source": "PCWorld",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwaTYOnkkXk2jbI56wUDbdPcvNwIWZQW4Cn1P425pg7t9gajqcT_A7sFavWks"
+      },
+      {
+        "title": "Hackers plant credit card-stealing code on Lowe’s, Spectrum sites",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1bHwLoavtNJAoSK0x4uJMyIP3GQdlGXye0sRZs3TFKL44N9FnTTgD7VANO-Q"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "252ca51a0e6aa8b8",
+  "created_at": "2026-12-25T05:29:35.403670+05:30"
+}

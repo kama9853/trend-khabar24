@@ -1,0 +1,71 @@
+{
+  "title": "শেখ হাসিনার দেশে ফেরার পরিকল্পনা নিয়ে রাজনৈতিক বিতর্ক",
+  "description": "সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণা এবং ভারত-বাংলাদেশ সীমান্তে উদ্ভূত পরিস্থিতি নিয়ে রাজনৈতিক মহলে আলোচনা ও উদ্বেগ তৈরি হয়েছে।",
+  "category": "রাজনীতি",
+  "image_query": "Sheikh Hasina, Bangladesh border, political tension",
+  "keywords": [
+    "শেখ হাসিনা",
+    "বাংলাদেশ রাজনীতি",
+    "ভারত-বাংলাদেশ সীমান্ত",
+    "শেখ হাসিনার প্রত্যাবর্তন"
+  ],
+  "paragraphs": [
+    "সাবেক প্রধানমন্ত্রী শেখ হাসিনা তার নির্বাসন শেষ করে ২৬ ডিসেম্বর দেশে ফেরার পরিকল্পনা করছেন বলে দ্য হিন্দু-এর প্রতিবেদনে উল্লেখ করা হয়েছে। তবে তার এই ফেরার ঘোষণা নিয়ে বাংলাদেশে রাজনৈতিক বিভাজন ও বিতর্ক তৈরি হয়েছে বলে বিবিসি জানিয়েছে।",
+    "এদিকে, সীমান্ত এলাকায় অস্থিরতার খবর পাওয়া গেছে। প্রোথম আলো ইংলিশের প্রতিবেদন অনুযায়ী, সীমান্তের বিভিন্ন পয়েন্টে পলাতক নেতাদের জড়ো হওয়ার খবর পাওয়া গেছে এবং ভোমরা বন্দরে উত্তেজনা বিরাজ করছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.com/news/articles/crn44yd9q1d5o"
+    },
+    {
+      "title": "Prothom Alo English - Reports of fugitive leaders gathering across border, tension at Bhomra port",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/h4o82igwn9"
+    },
+    {
+      "title": "The Hindu - Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+      "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bangla",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4"
+      },
+      {
+        "title": "Reports of fugitive leaders gathering across border, tension at Bhomra port",
+        "source": "Prothom Alo English",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjSL6AWnqnIYeiebbXjex943QDgKTvfBhXCZxxBj3cFvUVRyPjlz7FnSsFRZQ"
+      },
+      {
+        "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+        "source": "The Hindu",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsP8S2On3VUprdRFhgruxKwzoQ5aOrhlmieRAfkqM-46zf-PqF270jL4vAAc"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "d2e006350e37110b",
+  "created_at": "2026-12-25T05:22:37.128459+05:30"
+}

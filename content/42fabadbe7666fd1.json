@@ -1,0 +1,76 @@
+{
+  "title": "Police investigate incident involving stolen car in Newman, Western Australia",
+  "description": "Authorities are investigating a fatal incident in Newman, Western Australia, where a police officer was struck by a vehicle before the driver died in custody.",
+  "category": "News",
+  "image_query": "police vehicle, Newman Western Australia, emergency services",
+  "keywords": [
+    "Newman police incident",
+    "Western Australia death in custody",
+    "stolen car police incident",
+    "Newman WA news"
+  ],
+  "paragraphs": [
+    "Police in Western Australia have laid charges following an incident in Newman where a stolen car struck a police officer. According to reports from ABC News and Nine.com.au, footage shows the officer being hit by the vehicle prior to the driver's subsequent death in custody.",
+    "The incident is currently under investigation as part of broader reports regarding deaths in custody in the region. The Guardian noted that two Indigenous people died in custody in Western Australia on the same day, highlighting the gravity of the situation in the state."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Video shows police officer mown down by car before death in custody",
+      "url": "https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490"
+    },
+    {
+      "title": "The Guardian - Two Indigenous people die in custody on the same day in Western Australia",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb"
+    },
+    {
+      "title": "Nine.com.au - Newman Western Australia: Confronting footage of police officer being run down by speeding car before driver dies",
+      "url": "https://www.nine.com.au/australia-news/wa/newman-western-australia-man-dies-in-custody-after-violent-clash-with-police-20261223-p61ogq.html"
+    },
+    {
+      "title": "Mirage News - Police Lay Charges After Stolen Car Strikes Police - Mirage News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWGYtYWhESW1CYS0td21Xa1RldzNCU0Q2SDFmRmxiVm9sSnlDTXh5ekdpcFRYUFZyQXZoWVdiN2VibHBpOWpKN25xTkZEbTV5eXNlcU9RSERxcVBxZUtjR3hrUFFPQXZSbVNZb0Nvb2dDVEFRV0FFVlFOZFJPYTBjdmRIMXZCZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "car",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUvgPT-SSkX0ieJZLDh53i6FuJB6oDJVX4kuM18fLix5ec9d0W1AFP4boqh8",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Video shows police officer mown down by car before death in custody",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuUvgPT-SSkX0ieJZLDh53i6FuJB6oDJVX4kuM18fLix5ec9d0W1AFP4boqh8"
+      },
+      {
+        "title": "Two Indigenous people die in custody on the same day in Western Australia",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVBshrImYO5uRu5hfqBCgaCpmjARfCPG1zbsX25zg0PMrvKq5JJVoAQfnqm1Q"
+      },
+      {
+        "title": "Newman Western Australia: Confronting footage of police officer being run down by speeding car before driver dies",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlXV9MdBvUV1zHyNK_tyMNujzCNEKEr_tq6g6DnANGle5PksWdiCZfzm6I4NU"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "42fabadbe7666fd1",
+  "created_at": "2026-12-25T05:25:39.677903+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Tesla Delivers First Cybercab Amidst Ongoing US Regulatory Scrutiny",
+  "description": "Tesla has officially delivered its first Cybercab to a private customer, marking a milestone for the autonomous vehicle as it faces increased regulatory attention in the United States.",
+  "category": "Technology",
+  "image_query": "Tesla Cybercab autonomous vehicle",
+  "keywords": [
+    "Tesla Cybercab delivery",
+    "Tesla autonomous vehicle",
+    "Elon Musk Cybercab",
+    "Tesla US regulatory scrutiny"
+  ],
+  "paragraphs": [
+    "Tesla has completed the delivery of its first Cybercab to a private customer. According to reports from Reuters and Gizmodo, the delivery comes as the autonomous vehicle platform faces heightened scrutiny from United States regulators.",
+    "The delivery of the single unit has drawn attention to Tesla's progress in the autonomous vehicle sector. While the company continues to navigate regulatory challenges, industry observers are monitoring how this development impacts Tesla's competitive standing in the self-driving market."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Reuters - Tesla delivers first Cybercab to private customer amid US scrutiny",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+    },
+    {
+      "title": "Gizmodo - Tesla Delivers First Cybercab to Win Elon Musk's MKBHD Bet",
+      "url": "https://gizmodo.com/tesla-delivers-exactly-one-cybercab-to-technically-win-bet-with-youtuber-2000856502"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tesla",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAsGmDoXAYzSuPOYidWUVwyuFck5mZtXrsSFiNRiKr3LBsFCSBqScpt8lMOWg",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAsGmDoXAYzSuPOYidWUVwyuFck5mZtXrsSFiNRiKr3LBsFCSBqScpt8lMOWg"
+      },
+      {
+        "title": "Tesla Delivers First Cybercab to Win Elon Musk's MKBHD Bet",
+        "source": "Gizmodo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuJ72CVodkREvU9E-thdZ_stV6YQmCZHhRCQsoPXh7X2vF9htXdoC042oVMBo"
+      },
+      {
+        "title": "Tesla Has An Unusual Solution To The Self-Driving Cybercab's Charging Problem",
+        "source": "InsideEVs",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFLNFEvy-kzlKUV_VREcLt7YRtVcPl5WM2AeOWWgfwLJLImt6hM-D6x-CSSVM"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "c828e7a367f79e0b",
+  "created_at": "2026-12-25T05:29:46.901578+05:30",
+  "image": {
+    "path": "images/c828e7a367f79e0b.jpg",
+    "image_version": 18,
+    "alt": "Tesla Delivers First Cybercab Amidst Ongoing US Regulatory Scrutiny",
+    "source": "Reuters",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
