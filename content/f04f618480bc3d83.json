@@ -1,0 +1,71 @@
+{
+  "title": "Rivière Montmorency Flooding Forces Christmas Evacuations in Quebec",
+  "description": "Heavy rainfall has caused the Rivière Montmorency to rise, leading to emergency evacuations for residents in the Quebec City region on Christmas Day.",
+  "category": "Environment",
+  "image_query": "Rivière Montmorency flooding, Sainte-Brigitte-de-Laval flood, Quebec emergency evacuation",
+  "keywords": [
+    "Rivière Montmorency flooding",
+    "Sainte-Brigitte-de-Laval evacuations",
+    "Quebec flood news",
+    "Rivière Montmorency water levels"
+  ],
+  "paragraphs": [
+    "Heavy rainfall in the Quebec City region has caused the Rivière Montmorency to rise significantly, prompting emergency evacuations on Christmas Day. According to reports from the Journal de Québec, approximately 80 residents living along the river were forced to leave their homes due to the rising water levels.",
+    "La Presse and Radio-Canada confirm that the flooding has necessitated multiple evacuations across the region, with specific impacts reported in Sainte-Brigitte-de-Laval. Authorities are managing the situation as residents face displacement during the holiday period due to the flood risk."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Journal de Québec - Fortes pluies: la montée du niveau de la rivière Montmorency a forcé l'évacuation de 80 résidents riverains",
+      "url": "https://www.journaldequebec.com/2026/12/25/fortes-pluies-la-montee-du-niveau-de-la-riviere-montmorency-a-force-levacuation-de-80-residents-riverains"
+    },
+    {
+      "title": "La Presse - Région de Québec | De nombreuses évacuations causées par des inondations",
+      "url": "https://www.lapresse.ca/actualites/2026-12-25/region-de-quebec/de-nombreuses-evacuations-causees-par-des-inondations.php"
+    },
+    {
+      "title": "Radio-Canada - Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+      "url": "https://ici.radio-canada.ca/article/info/2309581/inondations-sinistres-pluie-evacuations-noel"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rivière montmorency",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ0wQB1Ca0sjPPqKNx_c-qRzFD8rzC1p8T6um3PATYGH3K1CnHtfJCSbae0KY",
+    "source": "Journal de Québec",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fortes pluies: la montée du niveau de la rivière Montmorency a forcé l'évacuation de 80 résidents riverains",
+        "source": "Journal de Québec",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ0wQB1Ca0sjPPqKNx_c-qRzFD8rzC1p8T6um3PATYGH3K1CnHtfJCSbae0KY"
+      },
+      {
+        "title": "Région de Québec | De nombreuses évacuations causées par des inondations",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROTI6YlIE7IM4BmcOO37tawhPgR0CpWm-Jlx1MzE38maUjZrxmgpmSENFs3hU"
+      },
+      {
+        "title": "Évacuation pour Noël à Sainte-Brigitte-de-Laval face au risque d’inondations",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6-ncExzAyQedASV52VKXhybOH-0-fc3NndLpk7Os8mGRq9DqTqaGWny4hGsY"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "f04f618480bc3d83",
+  "created_at": "2026-12-26T03:30:45.764539+05:30"
+}

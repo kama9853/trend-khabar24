@@ -1,0 +1,76 @@
+{
+  "title": "Bebê de dois meses morre em acidente com capotamento no Rio Grande do Sul",
+  "description": "Um acidente envolvendo um capotamento na ERS-404, em Rondinha, resultou na morte de um bebê de dois meses durante a madrugada de Natal.",
+  "category": "Notícias",
+  "image_query": "car accident, emergency services, highway, police tape",
+  "keywords": [
+    "capotamento RS",
+    "acidente ERS-404",
+    "Rondinha acidente",
+    "capotamento fatal bebê"
+  ],
+  "paragraphs": [
+    "Um bebê de dois meses morreu após um acidente de trânsito envolvendo um capotamento na ERS-404, em Rondinha, no Rio Grande do Sul. O caso ocorreu durante a madrugada de Natal, conforme reportado por veículos como GZH, ND Mais e Rádio Alto Uruguai.",
+    "As circunstâncias exatas da colisão e do capotamento na rodovia estão sendo acompanhadas pelas autoridades locais. A tragédia marcou o feriado de Natal na região, com diversos veículos de imprensa confirmando o óbito da criança no local do acidente."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "GZH - Bebê de dois meses morre após capotamento na RS-404, em Rondinha",
+      "url": "https://gauchazh.clicrbs.com.br/passo-fundo/transito/noticia/2026/12/bebe-de-dois-meses-morre-apos-capotamento-na-rs-404-em-rondinha-cmy2wg2yu01c9017mp2a9kigb.html"
+    },
+    {
+      "title": "ND Mais - Bebê de 2 meses morre após carro capotar em acidente em rodovia do RS na madrugada de Natal",
+      "url": "https://ndmais.com.br/transito/bebe-de-2-meses-morre-apos-carro-capotar-em-acidente-em-rodovia-do-rs-na-madrugada-de-natal/"
+    },
+    {
+      "title": "Rádio Alto Uruguai - Bebê de dois meses morre após colisão na ERS-404, em Rondinha",
+      "url": "https://radioaltouruguai.com.br/bebe-de-dois-meses-morre-apos-colisao-na-ers-404-em-rondinha/"
+    },
+    {
+      "title": "Rádio Guaíba - Bebê de dois meses morre em acidente com capotamento no Norte do RS - Rádio Guaíba",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWpOVTJJTFZrV0hWeWVjeXVIaS14bmFBNS1WTEtPWHlRSG4waWh4dWxBTFFPWjVIeUpRSUtWU3ZpeFFJTmQzVWpnd2NERXRwcmdnMHZ4dk9kN21Zc0dLZHFodFdBb2NnZlFJOWxBVEZkeXlCQ3dwS0x6SEk1NTY1MVEydFU5NWpnWUFGdUFDdHd5dkk?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "capotamento",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxPdKYbuXfMNgvz1as0CbpEO41d-L6YuoxePW1IOXNfWfasTS-7L39YEJAQOc",
+    "source": "GZH",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bebê de dois meses morre após capotamento na RS-404, em Rondinha",
+        "source": "GZH",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxPdKYbuXfMNgvz1as0CbpEO41d-L6YuoxePW1IOXNfWfasTS-7L39YEJAQOc"
+      },
+      {
+        "title": "Bebê de 2 meses morre após carro capotar em acidente em rodovia do RS na madrugada de Natal",
+        "source": "ND Mais",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOt2MJhmb7fILbN4uutJTt4_l1INdmZ7GsYWv3hWVGQiVc6kjvlVymV3X0lOw"
+      },
+      {
+        "title": "Bebê de dois meses morre após colisão na ERS-404, em Rondinha",
+        "source": "Rádio Alto Uruguai",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkkpQkWAk-3J4UX91fqL476k_OPh5XzLqKa75Z5G5JUNyZhtZn88Ui61qGf4k"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "52ae1e8db6303314",
+  "created_at": "2026-12-26T03:26:28.883529+05:30"
+}

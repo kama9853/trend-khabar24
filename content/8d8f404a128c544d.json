@@ -1,0 +1,84 @@
+{
+  "title": "El emotivo reencuentro de María Lamela con su primera profesora",
+  "description": "La periodista María Lamela protagoniza un emotivo reencuentro con su primera maestra, doña Carmen, tras 28 años sin verse, recordando sus años escolares.",
+  "category": "Sociedad",
+  "image_query": "Maria Lamela journalist",
+  "keywords": [
+    "María Lamela",
+    "reencuentro María Lamela",
+    "María Lamela profesora",
+    "noticias María Lamela"
+  ],
+  "paragraphs": [
+    "La periodista María Lamela ha compartido un emotivo reencuentro con doña Carmen, quien fuera su primera profesora hace 28 años. Según informan medios como El Progreso de Lugo y la revista Semana, el encuentro estuvo marcado por la emoción y el recuerdo de su etapa escolar.",
+    "Lamela ha recordado las condiciones de su antigua escuela, donde compartía aula con apenas ocho alumnos y carecían de servicios básicos como agua potable o comedor. Por su parte, su antigua maestra ha destacado el carácter cariñoso de la periodista desde su infancia."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "El Progreso de Lugo - María Lamela se reencuentra con su primera profesora 28 años después: \"Siempre fue una niña cariñosa y muy riquiña\"",
+      "url": "https://www.elprogreso.es/a-chaira/reencuentro-otra-vida-siempre-fue-nina-carinosa-muy-riquina/202612231805262022906.html"
+    },
+    {
+      "title": "Semana - María Lamela: \"Me he reencontrado con doña Carmen, mi primera profesora, 28 años después. Nos pusimos a llorar al vernos. Éramos 8 alumnos en total, no teníamos agua potable y mucho menos comedor\"",
+      "url": "https://www.semana.es/corazon/maria-lamela-me-he-reencontrado-dona-carmen-mi-primera-profesora-28-anos-despues-nos-pusimos-llorar-vernos-eramos-alumnos-total-no-teniamos-agua-potable-mucho-menos-comedor_2824191"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "maria lamela",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 12:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1U4p5QQtz8BZHtJv2AASFjYDsofg91w_MgGWqm2un-kY1Nu65PMpw__rkkF8",
+    "source": "El Progreso de Lugo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "María Lamela se reencuentra con su primera profesora 28 años después: \"Siempre fue una niña cariñosa y muy riquiña\"",
+        "source": "El Progreso de Lugo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1U4p5QQtz8BZHtJv2AASFjYDsofg91w_MgGWqm2un-kY1Nu65PMpw__rkkF8"
+      },
+      {
+        "title": "María Lamela: \"Me he reencontrado con doña Carmen, mi primera profesora, 28 años después. Nos pusimos a llorar al vernos. Éramos 8 alumnos en total, no teníamos agua potable y mucho menos comedor\"",
+        "source": "Semana",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgJA-6zRz-3RrDpFBsOKIQqoVmFvuPkPKvBaQAGVrG2EGrqIMxsd1NvMbPZpw"
+      },
+      {
+        "title": "María Lamela nos descubre dos nuevos looks para las Campanadas 2026: las cinco marcas españolas que ha elegido",
+        "source": "Vanitatis",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKvpM7LCpuP2dtCrtBM_6sEE_5AGAr_rlvh_ruuCcdkIfIxsfiQPsGXzaRnGk"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "8d8f404a128c544d",
+  "created_at": "2026-12-26T03:23:18.970933+05:30",
+  "image": {
+    "path": "images/8d8f404a128c544d.jpg",
+    "image_version": 18,
+    "alt": "El emotivo reencuentro de María Lamela con su primera profesora",
+    "source": "El Progreso de Lugo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

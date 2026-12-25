@@ -1,0 +1,84 @@
+{
+  "title": "Green Bay Packers fora dos playoffs após derrota para o Chicago Bears",
+  "description": "Após derrota no confronto de Natal, o Green Bay Packers perdeu a chance de classificação para os playoffs da NFL, confirmando a vaga do Chicago Bears.",
+  "category": "Esportes",
+  "image_query": "Green Bay Packers vs Chicago Bears NFL game",
+  "keywords": [
+    "classificações de green bay packers",
+    "Green Bay Packers playoffs",
+    "NFL resultados",
+    "Chicago Bears playoffs"
+  ],
+  "paragraphs": [
+    "O Green Bay Packers foi eliminado da disputa por uma vaga nos playoffs da NFL após uma derrota para o Chicago Bears no dia de Natal. O resultado negativo consolidou a situação da equipe na temporada regular.",
+    "Segundo informações da NFL.com e da ESPN, a vitória do Chicago Bears garantiu a classificação da equipe de Chicago para a pós-temporada, enquanto o revés confirmou a ausência do Green Bay Packers na fase seguinte do campeonato."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NFL.com - Bears, Lions clinch playoffs berths after Chicago's Christmas win over Packers",
+      "url": "https://www.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss"
+    },
+    {
+      "title": "ESPN - Bears clinch playoff berth with wild win over Packers",
+      "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classificações de green bay packers",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4ocuaRr39PhLkIjokCrk0sefaYrZ7BleBkM6Xcr6uTAY1HARYBnie-UOr9jo",
+    "source": "NFL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bears, Lions clinch playoffs berths after Chicago's Christmas win over Packers",
+        "source": "NFL.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4ocuaRr39PhLkIjokCrk0sefaYrZ7BleBkM6Xcr6uTAY1HARYBnie-UOr9jo"
+      },
+      {
+        "title": "Packers.com, the official website of the Green Bay Packers",
+        "source": "Green Bay Packers – packers.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSRmoo7hZsx0HhWb3xuO9g9qWaC3hEscBNsYibEtHLfqytalUmQK9OMpa1-0g"
+      },
+      {
+        "title": "Bears clinch playoff berth with wild win over Packers",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSpOLvUWuSUZDDIBFldlVEVjmvkobU0687737QVsJ74IYAsw_ID0ne_31Z1zc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "78f8e1c8687e3d1b",
+  "created_at": "2026-12-26T03:21:57.557852+05:30",
+  "image": {
+    "path": "images/78f8e1c8687e3d1b.jpg",
+    "image_version": 18,
+    "alt": "Green Bay Packers fora dos playoffs após derrota para o Chicago Bears",
+    "source": "NFL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

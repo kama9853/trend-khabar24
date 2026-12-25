@@ -1,0 +1,71 @@
+{
+  "title": "Anglo American verlängert Stilllegung chilenischer Kupfermine nach Umweltvorfällen",
+  "description": "Der Bergbaukonzern Anglo American setzt den Betrieb einer Kupfermine in Chile fort, während Untersuchungen zu einem toxischen Fluss-Zwischenfall andauern.",
+  "category": "Wirtschaft",
+  "image_query": "Anglo American copper mine Chile, environmental protest, industrial site",
+  "keywords": [
+    "Anglo American Chile",
+    "Kupfermine Stilllegung",
+    "Umweltkrise Chile",
+    "Anglo American Flussverschmutzung"
+  ],
+  "paragraphs": [
+    "Der Bergbaukonzern Anglo American hat die vorübergehende Stilllegung einer Kupfermine in Chile verlängert. Wie das Wall Street Journal berichtet, dauern die Arbeiten zur Behebung von Leckagen an, die den Betrieb beeinträchtigen.",
+    "Der Vorfall hat zu einer Umweltkrise geführt, da Berichten von The Guardian und Al Jazeera zufolge giftige Stoffe in einen chilenischen Fluss gelangten. Während die Aufräumarbeiten laufen, stehen die Verantwortlichen von Anglo American zudem in der Kritik, da Vorwürfe im Raum stehen, die Ursachen der Verschmutzung könnten verschleiert worden sein."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WSJ - Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+      "url": "https://www.wsj.com/business/anglo-american-extends-chile-copper-mine-suspension-as-work-on-spills-continues-456e419d"
+    },
+    {
+      "title": "Al Jazeera - Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill"
+    },
+    {
+      "title": "The Guardian - Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aal",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYeh30_EW_OZHfdgj4c4iL_KSNyPaMXS7ZJuiav5TpRMps64dnz7OgVeYbyDw",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYeh30_EW_OZHfdgj4c4iL_KSNyPaMXS7ZJuiav5TpRMps64dnz7OgVeYbyDw"
+      },
+      {
+        "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzPAAEMjK9XURj1ccBvSYhkkNJpi80TX70GaYNnBQNjlVW8rXB0GlspmAj5TA"
+      },
+      {
+        "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY5gEqVkKO5woH6ozhe_y6klEcBN4hDFzwqeu8J1RSFo4DeOBnBRtZxsbSnuA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "bc82f6bb55fe3854",
+  "created_at": "2026-12-26T03:21:40.457250+05:30"
+}

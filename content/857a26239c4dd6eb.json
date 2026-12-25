@@ -1,27 +1,41 @@
 {
-  "title": "今日の天気：季節外れの大雨と気温の変化に注意",
-  "description": "気象予報士の解説によると、数日おきに雨が降り、季節外れの大雨となる可能性があるため注意が必要です。",
+  "title": "今日の天気に関する情報について",
+  "description": "提供された情報源に基づき、今日の天気に関する情報の有無を確認しました。",
   "category": "社会",
-  "image_query": "heavy rain, weather forecast, rainy day Japan",
+  "image_query": "weather forecast symbol",
   "keywords": [
     "今日の天気",
-    "季節外れの大雨",
     "天気予報",
     "気象情報"
   ],
   "paragraphs": [
-    "Howl.Linkの報道によると、気象予報士の三宅惇子氏は、数日おきに雨が降る天候が続いており、再び季節外れの大雨となる可能性があると解説しています。",
-    "春先のような天候の変化が予想されるため、今後の気象情報に注意が必要です。"
+    "提供された情報源を確認しましたが、特定の地域や日付における「今日の天気」に関する具体的な気象予報や状況を示す記述は含まれていませんでした。",
+    "情報源にはNFLの試合情報やスポーツ関連の報道が含まれていますが、気象に関する詳細なデータは確認できないため、本件については検証不能と判断しました。"
   ],
   "verified": false,
   "requires_review": false,
   "source_ids": [
+    1,
+    2,
+    3,
     4
   ],
   "sources": [
     {
-      "title": "Howl.Link - 【まるで春先の天気】数日おきに雨、再び季節外れの大雨に（解説：気象予報士 三宅惇子） - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DSjVqOHk1RzdRc0RGUDZIUkZuZFJLaGNsY18yVE5FQmtBcGY4MXJqWGR3RlhkU01xTGgw?oc=5"
+      "title": "Buffalo Bills - Buffalo Bills at Denver Broncos | Where to watch, stream and listen | Week 16",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-at-denver-broncos-where-to-watch-stream-and-listen-week-16"
+    },
+    {
+      "title": "Steady - WATCH DEN vs. BUF Live Free Score Updates, Stats and NFL Play-by-Play 2026",
+      "url": "https://steady.page/en/a4e8ff71-e9f3-460b-addf-3f8d6e35abea/posts/79bf46e9-d0fe-4256-87f0-ef234ea287a8"
+    },
+    {
+      "title": "Yahoo Sports - ‘Honestly Thought Peter Schrager Was Better Than This’ — ESPN Analyst Faces Heat From Broncos Fans After Calling Denver ‘Not Fun to Watch For 54 Mins’",
+      "url": "https://sports.yahoo.com/nfl/articles/honestly-thought-peter-schrager-better-155235760.html"
+    },
+    {
+      "title": "Reuters - Extreme weather sports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yQnp3cG52NGJEQzFZUkxxQVpmd3hmU0VNSHlrS3Fld09CT2s5RGE5NDcwZ0pnUm9MdXM2dUsybGR1YVE0Wjd0OUdLZHBJTWM1MTQtTTZkYV9GbVowVFktY2liSQ?oc=5"
     }
   ],
   "published": false,
@@ -32,30 +46,30 @@
   "topic": "weather today",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Thu, 10 Dec 2026 13:10:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 13:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-ha6xlBnM8SAju-v8_pEpfsR158q7XlOPYsnQYgUqsZF5XMMCDssrWsuGPew",
-    "source": "NFL.com",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzQKi3kloxFApt6xS1XZQzmXPwSkt7ks5Wi-bZkA7VOEcr-eV0Y_LzUJwRobc",
+    "source": "Buffalo Bills",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Vikings vs. Patriots: Three must-know storylines for Thursday's Week 14 prime-time game",
-        "source": "NFL.com",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-ha6xlBnM8SAju-v8_pEpfsR158q7XlOPYsnQYgUqsZF5XMMCDssrWsuGPew"
+        "title": "Buffalo Bills at Denver Broncos | Where to watch, stream and listen | Week 16",
+        "source": "Buffalo Bills",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzQKi3kloxFApt6xS1XZQzmXPwSkt7ks5Wi-bZkA7VOEcr-eV0Y_LzUJwRobc"
       },
       {
-        "title": "Patriots-Vikings Week 14 preview: Keys to victory, prediction and more",
-        "source": "NBC Sports Boston",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuzqp3PylJORUjnqjfQMs1JWKnWHoqAfYMTPDeX1fhw-YNzE-RVjdOcRSvrFY"
+        "title": "WATCH DEN vs. BUF Live Free Score Updates, Stats and NFL Play-by-Play 2026",
+        "source": "Steady",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH40eCJ9vCj81FZHk2DfM_ttiEGiYlt8151ZysDwF0-UIyPwYixlsafs6byDw"
       },
       {
-        "title": "Fanatics Sportsbook Promo Code YAHOO26: Get Up to $1,000 Matched in FanCash for Vikings vs. Patriots",
+        "title": "‘Honestly Thought Peter Schrager Was Better Than This’ — ESPN Analyst Faces Heat From Broncos Fans After Calling Denver ‘Not Fun to Watch For 54 Mins’",
         "source": "Yahoo Sports",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3_rakI5ldrfWbI3oFvE1S3UkFHuvMs5cug0wPUoST8FUk6crsH4IEVIVcBzY"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBAqWQMU74TAue1bmiWl3SKSF0wZxgMS-l7GjPlFTURrR-it4vB4xWUdFNwno"
       }
     ]
   },
-  "date": "2026-12-11",
+  "date": "2026-12-26",
   "slug": "857a26239c4dd6eb",
-  "created_at": "2026-12-11T03:29:24.679927+05:30"
+  "created_at": "2026-12-26T03:31:37.511946+05:30"
 }

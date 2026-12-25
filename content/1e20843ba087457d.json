@@ -1,0 +1,80 @@
+{
+  "title": "苫小牧の天気に関する情報について",
+  "description": "苫小牧の天気予報に関する情報をお探しの方へ。提供されたニュースソースに基づき、現時点での苫小牧の天気に関する情報の有無を解説します。",
+  "category": "社会",
+  "image_query": "Tomakomai city landscape",
+  "keywords": [
+    "苫小牧 天気",
+    "苫小牧市 気象情報",
+    "北海道 天気"
+  ],
+  "paragraphs": [
+    "提供されたニュースソースを確認したところ、苫小牧市の天気予報に関する直接的な報道や情報は含まれていませんでした。",
+    "ソースには大崎市や栃木県の天気予報、および北海道内の他の地域に関するニュースが含まれていますが、苫小牧市の天気予報を裏付ける情報は確認できませんでした。"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【大崎市】12/25 最高4℃、冷え込み、昼間は雪、夜も雪の可能性がある予想【朝版】",
+      "url": "https://news.yahoo.co.jp/articles/d3784ddbe6c0d2be85de77b5d27c5ac2c3e95b07"
+    },
+    {
+      "title": "FNNプライムオンライン - 【栃木県】12/25の天気予報",
+      "url": "https://www.fnn.jp/articles/-/1178470"
+    },
+    {
+      "title": "tenki.jp - 道南の過去のアメダス実況(2026年12月25日)(積雪深) - tenki.jp",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iUFVHOWtocDBMbGF5SmE1RmRRRzdCcmQyd1VPUndPOG80eUNyaFhhWEs0Z2hkWWxya3ZsVE5RcjJKZlhJdFpvM2Nublk0eE9kdEg1X3NkN0FJYngwbV9qa0h6SQ?oc=5"
+    },
+    {
+      "title": "北海道新聞デジタル - 浦河の道道、通行止め解除 野深－上向別間の5.1キロ 3カ月半ぶり復旧 - 北海道新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wc0dlOS1hZFljY09UdVFERkx1QS1jb3lQYUVST2ZxY2dtdkpYcmtra2tpVGxkMllMU3h2Q2lHTFcyUEhYOVRjNzNaTXpQYnQ4d3NoRy1IVm93Zw?oc=5"
+    },
+    {
+      "title": "47NEWS - 【独自】苫小牧東港にLNG船対応桟橋 北海道電力が整備検討 新設火発向け - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZTEFPN2dxUjlmdjJDczRBTlRyalp4S2hubEwzN3EtTU1NdFYxTk8xY0VCNXJOdEJjNnRfOUNqRlN1UHZuZkt1b2FjQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "苫小牧 天気",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-d-WeNorqGU-dQfDZb6rDO1sk3IFFW2trUbFTnlqJzfGpNhB5qywQZ88qTbs",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【大崎市】12/25 最高4℃、冷え込み、昼間は雪、夜も雪の可能性がある予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-d-WeNorqGU-dQfDZb6rDO1sk3IFFW2trUbFTnlqJzfGpNhB5qywQZ88qTbs"
+      },
+      {
+        "title": "【栃木県】12/25の天気予報",
+        "source": "FNNプライムオンライン",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbhToJquUXS506EdlHGnn6UJ12xS8k7yCDjyef7_gMgATequZZK1Dkl3ZgBMg"
+      },
+      {
+        "title": "【奥州市】12/25 最高4℃、冷え込み、昼間から夜は雪の予想【朝版】",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBm9EjR4fIBxRyECivZ4lER7BSobHyYQYGAu--NfwXR-v33qg0kgAnt7WXYl4"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "1e20843ba087457d",
+  "created_at": "2026-12-26T03:33:59.974857+05:30"
+}

@@ -1,0 +1,90 @@
+{
+  "title": "JR各社、強風や大雪の影響で26日に計画運休や運転取り止めを発表",
+  "description": "JR東日本やJR西日本は、強風や大雪が予想される26日に向けて、在来線や特急列車の運休や運転取り止めを発表しました。利用者は最新の運行情報の確認が求められています。",
+  "category": "社会",
+  "image_query": "JR train in snow, Japanese railway station, winter train travel",
+  "keywords": [
+    "JR 運休",
+    "JR東日本 運行情報",
+    "JR西日本 計画運休",
+    "大雪 鉄道影響",
+    "強風 鉄道運休"
+  ],
+  "paragraphs": [
+    "JR東日本およびJR西日本は、26日にかけて予想される強風や大雪の影響により、一部の路線で運転の取り止めや計画運休を実施すると発表しました。新潟県内のJR在来線や特急「いなほ」、上越線、飯山線の一部区間などで運休が見込まれています。",
+    "また、JR西日本管内でも大雪予報を受け、京都駅を発着する特急「きのさき」などの計画運休が決定しました。JR東日本は羽越線や五能線などでも遅れや運休が発生する可能性があるとしており、利用者は各社の公式サイトなどで最新の運行状況を確認するよう呼びかけています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【鉄道情報】強風や大雪の見込み 26日のJR在来線で運転の取り止めや運休を発表（25日午後5時発表）《新潟》",
+      "url": "https://news.yahoo.co.jp/articles/86121979e621b244d13f74cb52c32cf7184944df"
+    },
+    {
+      "title": "新潟日報 - ［鉄道運行情報］特急いなほ、上越線、飯山線の一部区間、26日の運休を発表 強風や大雪予想のため",
+      "url": "https://www.niigata-nippo.co.jp/articles/-/968705"
+    },
+    {
+      "title": "ｄメニューニュース - 強風が見込まれる26日　羽越線・五能線などで遅れや運休の可能性　JR東日本が運行計画と見通しを発表　25日(正午発表)",
+      "url": "https://topics.smt.docomo.ne.jp/article/abs/region/abs-2026122504325869"
+    },
+    {
+      "title": "神戸新聞 - JR西、大雪予報で26日に計画運休 「きのさき」など京都駅発着の特急|社会 - 神戸新聞",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10MTR2ZF9leXVfNnp0dWNaTVZncE01MkRVVFI5QW9kWEdmYU53RUROSWVLanFnaXU2MDJYcmlHWGl3RzREZjJZOEk0bG5LdmdxSDI1cmtrQ3I5cHFMRmR0WFI0Y2l5d0xVanBoTllB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jr",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiJJgOnPB2ekqZXQwosZeil-lkKCC6WOz9aM3lrzwkyVXKwT0ZhZyvvsnj1qc",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【鉄道情報】強風や大雪の見込み 26日のJR在来線で運転の取り止めや運休を発表（25日午後5時発表）《新潟》",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiJJgOnPB2ekqZXQwosZeil-lkKCC6WOz9aM3lrzwkyVXKwT0ZhZyvvsnj1qc"
+      },
+      {
+        "title": "［鉄道運行情報］特急いなほ、上越線、飯山線の一部区間、26日の運休を発表 強風や大雪予想のため",
+        "source": "新潟日報",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtz3jNDY52D8EWpSsOmQ2LMoKYncVJLnkaMvrTs1epPIGkaUExPdqKnFlA8Zs"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "7aa136a0d7ccd7fd",
+  "created_at": "2026-12-26T03:26:37.814137+05:30",
+  "image": {
+    "path": "images/7aa136a0d7ccd7fd.jpg",
+    "image_version": 18,
+    "alt": "JR各社、強風や大雪の影響で26日に計画運休や運転取り止めを発表",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 244,
+    "original_height": 206,
+    "output_width": 244,
+    "output_height": 206
+  }
+}

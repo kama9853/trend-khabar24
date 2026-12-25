@@ -1,53 +1,42 @@
 {
-  "title": "احتجاجات واسعة في تل أبيب وتصاعد التوتر بين نتنياهو وحكومة آيزنكوت",
-  "description": "تشهد تل أبيب احتجاجات عنيفة وسط تصاعد حدة الخلافات السياسية، حيث يتوعد بنيامين نتنياهو بإسقاط حكومة آيزنكوت، وسط اتهامات متبادلة بجر البلاد نحو حرب أهلية.",
+  "title": "بنيامين نتنياهو يواجه دعوات للتحقيق الجنائي وانتقادات حادة",
+  "description": "تتزايد الضغوط السياسية والقانونية على بنيامين نتنياهو وسط مطالبات بفتح تحقيق جنائي بشأن خطط عسكرية ضد إيران واتهامات بإفشاء أسرار أمنية.",
   "category": "أخبار دولية",
-  "image_query": "Benjamin Netanyahu protests Tel Aviv, Israeli political crisis",
+  "image_query": "Benjamin Netanyahu",
   "keywords": [
     "بنيامين نتنياهو",
-    "احتجاجات تل أبيب",
-    "حكومة آيزنكوت",
-    "السياسة الإسرائيلية",
-    "أزمة إسرائيل"
+    "تحقيق جنائي مع نتنياهو",
+    "نتنياهو وإيران",
+    "أزمة الحكومة الإسرائيلية"
   ],
   "paragraphs": [
-    "تشهد مدينة تل أبيب احتجاجات حاشدة وعنيفة للأسبوع الثاني على التوالي، تخللتها عمليات اعتقال وإصابات، وذلك في ظل تصاعد التوتر السياسي في إسرائيل. وتأتي هذه التحركات في وقت يتوعد فيه رئيس الوزراء السابق بنيامين نتنياهو بإسقاط حكومة آيزنكوت، داعياً مناصريه إلى مواجهتها في كل مكان.",
-    "من جانبها، اتهمت الحكومة الإسرائيلية نتنياهو بمحاولة جر البلاد إلى حرب أهلية، في حين تشير تقارير إعلامية إلى أن نتنياهو يسعى للعودة إلى الساحة السياسية عبر محاولة شق الائتلاف الحاكم. وقد تضمنت الاحتجاجات محاصرة رئيس الكنيست، وسط حالة من الانقسام السياسي الحاد."
+    "يواجه رئيس الوزراء الإسرائيلي بنيامين نتنياهو دعوات متصاعدة لفتح تحقيق جنائي ضده، حيث طالب أفيغدور ليبرمان بإجراء تحقيق رسمي يتعلق بالعمليات العسكرية المتوخاة ضد إيران، وفقاً لما أوردته سكاي نيوز عربية وi24NEWS والجزيرة نت.",
+    "تأتي هذه المطالبات في ظل تقارير إعلامية تشير إلى اتهامات موجهة لنتنياهو تتعلق بإفشاء أسرار عسكرية، بالإضافة إلى تساؤلات حول استقراره النفسي، وذلك في وقت تشهد فيه الساحة السياسية الإسرائيلية توترات متزايدة بشأن إدارة الملفات الأمنية والسياسية."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
     2,
     3,
-    6,
-    7,
-    11
+    5,
+    7
   ],
   "sources": [
     {
-      "title": "العربية - تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
-      "url": "https://www.alarabiya.net/arab-and-world/2026/12/20/%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%AA%D8%B4%D8%AA%D8%B9%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%88%D8%AB%D9%82"
+      "title": "عربي21 - اتهامات لنتنياهو بإفشاء أسرار عسكرية وعدم استقرار وضعه النفسي",
+      "url": "https://arabi21.com/story/1811096/%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A8%D8%A5%D9%81%D8%B4%D8%A7%D8%A1-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%B9%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%88%D8%B6%D8%B9%D9%87-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A"
     },
     {
-      "title": "سكاي نيوز عربية - نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
-      "url": "https://www.skynewsarabia.com/middle-east/1912390-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%AA%D9%87%D9%85%D9%87-%D8%A8%D8%AC%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+      "title": "سكاي نيوز عربية - بسبب إيران.. ليبرمان يطالب بتحقيق جنائي مع نتنياهو",
+      "url": "https://www.skynewsarabia.com/world/1913708-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%84%D9%8A%D8%A8%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88"
     },
     {
-      "title": "الجزيرة نت - اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها",
-      "url": "https://www.aljazeera.net/news/2026/12/19/%D8%B9%D8%A7%D8%AC%D9%84-%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1"
+      "title": "i24NEWS - أفيغدور ليبرمان يطالب بفتح تحقيق جزائي ضد بنيامين نتنياهو حول موضوع العملية المتوخاة ضد إيران - i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlZ0WHc5VzlXaFJOMjFEZjZVOVdmYlhZbHdMTzI1U1l6WVA1YzlzNkhUbUFMU0lIRFp4eEhmc3RCYUFZVGVPcjVRS1BPVUZacjdHSFJ0UVR5RW1hOFQ5QWZKcnBtV1dHTmtncFJ1c2lCMXQyYllJM1VKc1pEeW1qbV9ZNTBqcHltV0E?oc=5"
     },
     {
-      "title": "Reuters - نتنياهو يدعو لإسقاط حكومة آيزينكوت مع تحول احتجاجات تل أبيب إلى العنف - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRVzItYVVmd3JRbjdNbk50dXBuSHVnaF9Oby1XcjBkYk8wVVhnREhJSFVuaHR4dmdOcU5SRnFNWnpZTkdHWGhVc3RvMEluM3l1YXhYYjl0dzQ1Y0VlMXN6XzRmem85Y2NFd3F0YTRIS3laT0ZNQWdnOGxsUQ?oc=5"
-    },
-    {
-      "title": "الشرق - محتجون يحاصرون رئيس الكنيست 4 ساعات.. ونتنياهو يدعو إلى إسقاط الحكومة - الشرق",
-      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNMmxNN2g4a1pOdnFWRkJDeVltaWtJZkpISDdFdUM0bzFZMHFLNzBlWjAxV05pT0lycjVHQWhNeFRPUzFNYW0tY2MyMlo0QjVQeUR0UHd6eDVIV0xfMHltWkxwRWVqWWVxMG1ELVU0MUI0Z0xnOE9pUmh3cVJUdmc0UzdIcC0wZWNDY0V4UW1peFpYMm5HcjR1UWhaVEpwZ1ZwZjdQalpWN1ZIMi1icm0wbktja1BXOW13MXdJZmxFeE5BdXlNdTZzcFlxaldKZnktdXFrWXppbUE0NkpUQ3QxRmI2cEFvVlg0R0ZOTUFaOE9jRkVHUGxmS3hLSDh3RVJmLWNkRUlfVTl3clNOSXNjUG14M2lEMFZhQWN1M1ZxN25nY21ZR3g1V29PUzVRdWlrenk5N0Jjek5ZeXdzOXJ1XzYtVUNvS3QtQ2pBbEZleUFLbWlUSjJuUDNJSkx4Y18xUjVuTUFSZVp0MEhtR3dtVmRFb00xMy1ZeHRZeXpmY2U4V3JpRndwSF9SLXdlMWU1OTQxYnRyeWNpT3hfamc2TkZFRmdUNmF2WWZwcnB5ZTlvX2NSeDk5b0hRS0xvbk9kU0xuWmJVMWNldXI5VDcxZ3JnN1Q1UkVPRXpVOVRB?oc=5"
-    },
-    {
-      "title": "التلفزيون العربي - احتجاجات واسعة في تل أبيب.. نتنياهو يتوعد بإسقاط حكومة آيزنكوت | التلفزيون العربي - التلفزيون العربي",
-      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPNDdpQjhmeDZxeGtiTmFoXzhCbHJlOFduUDYwUll1d1AzMlBnNUdLTzFrOS10SlBocnV4LW5QbGRHS29LcHdleG9pMUdGdVFRTjNYbXdKajJySm41bjFxYUpUelBUZmdJTmt0SlEwUnJ0N05POV84OWhpWVVicjQ3aE5NVFhZSEFaQWEwNUROM3VGci1yWDlqVlRZUGZMV1IzTnRGWXFraUtOWG1tVHYyUnhlU1RxTHBWTVp2bFZfOEpHSXlGamwxd1Y3V2lWSDFzNTNzazE2LXNSUVprelZaNGZwSDRXc1RjYmZmdVR0MVBmOTdBMkowaDVNMTZhNGNHMlRyMDJabU1VcTVxLXd4OWxvV3Q3Z3NYWDlqUGFCNkk4cG1WNzEyMTZubjdBRVlXUGlqQ2VOUk1XWWwxamZIczYxc1cwTFUyRDVqd1k1c2pMSVpYMkdTVmlTb3BPb25reTFaQ25JT1RWQ1diNENmd0k0Z0Z2aGZLWS1MdTdaRTVPQktCc3cxdG5YSkExR3ZrdERHbVNoS2VFNGx3c2dtZ21JazNpYXkzZkRpdjlldUVBNnlTLTZXdGRBZFlOcEVWZnFWXzZGVUxvSHBZdXRnemZ2OE9IZ2RNMzFMQmlfMVF1b0t6bE0w0gHsA0FVX3lxTFBlcE1iN2taTVF5b1BXVWNiVDVXQ3Fia3ZfNVhURlBwSjRLQ05Ndy1Db1Rjc0FoVTZJMVg5T3MtLVd1N0FQLUlFMU9TQ1JvWHBNNmdOcDBUb3c4LTY1QTVkZjNQNGtwa1dyZExxRk11aENpM2YyVG5GU0FBa1RmVGphMFJ4M0UtU2wxYzhhQ0RhcGl1VUtMVjdpUXJNcjlFSHVyNGV3YVN0WjNZN0hsNnlzdVdYSWhXYnhLT21YUXdtNEFMVUoyejdESTRmUTJTTlJZZ203Q0Y0aVN6Q1cyNnAwUThtbnM0VS13S1NIWFZMbUhTS1hTcjFtVW4zNXVOYWRUc0RndWVNd0otY2Q5MHBFVC1WQnMyaFl3Q0pVbzl0U3A0S0tISTVoczk2R2JCQ0NBX21hZDhLNUk2NkM1MWlwYjJBMjc3TE1MMzU3Sl9IYVR5cjlmQWtSWjhyOG5wNVRqVjJjSUh3VUJPRjdvVkxHZmxfY3JtTURfLTlDYTJkU0wtT1NvMlJkNGNjb1NfTm9nTDh5ZllmeW84OTVRVmVhbjFORzZqSnd0TjViQ0NkcHR6bTdpTHU1WGlxSkthVDE0X3VvZkxCRXpsTkZ6TEtqVXVZd0tiSmxLQUV2dkF6Z2hFcFFvdnNZY3ZPWg?oc=5"
+      "title": "الجزيرة نت - وزير دفاع إسرائيل يسعى لملاحقة نتنياهو جنائيا بسبب خطة لمهاجمة إيران - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxObTY0eENHN0FURF9GU0xURlFSdXozMkxGdC1wYUhBaExPLUh1UHNxakROMEhaTUk0ckFLTzA5dTJoaml1VVdtLS1jeldGWUZWcHBpbG50aVJDblpWZEh6TkdQU010b2NyUzZtejVydTdVZjF6a1k5ZFctT2JsLXVjNXFWV3dBNzRWenJQemtCU1VocnJZaTNVVjFJSXhaNVhicTdDeHpxSFVFMXpHb05UUUJlZ2t3QmtSZElfQkRBemVJSXpRenp1N213WmMwU1d6U0g5ODRjbXFQaldxME9mcUNWSDRvRWhtNno3X0YzMHkwV2VzUERVY2dsYWx1OFRxLTV1YS15a2QyQXNVVy1UZVhzM3dzQ2hKODhhNE4wbURpSUU?oc=5"
     }
   ],
   "published": false,
@@ -56,32 +45,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "بنيامين نتنياهو",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Sat, 19 Dec 2026 20:00:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 12:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1AR0hjoOPMgHdeEjjF3YifsiC0eqvJapRLQmcLhRBgyWUlcOQc-2H3jWD7T0",
-    "source": "العربية",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ilPjzJ60ciyBoOkDV4rTUL3Dhz_wLNjvygBzCHdiPdBqPvFRmPQGML0kY_4",
+    "source": "صحيفة سبق الإلكترونية",
     "publish_allowed": false,
     "related": [
       {
-        "title": "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
-        "source": "العربية",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1AR0hjoOPMgHdeEjjF3YifsiC0eqvJapRLQmcLhRBgyWUlcOQc-2H3jWD7T0"
+        "title": "نتنياهو: حكومة آيزنكوت \"خطيرة\".. وأنا مستعدٌ لضرب إيران منفردًا",
+        "source": "صحيفة سبق الإلكترونية",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6ilPjzJ60ciyBoOkDV4rTUL3Dhz_wLNjvygBzCHdiPdBqPvFRmPQGML0kY_4"
       },
       {
-        "title": "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
+        "title": "اتهامات لنتنياهو بإفشاء أسرار عسكرية وعدم استقرار وضعه النفسي",
+        "source": "عربي21",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUGCjbmkzCWA4QmB4nqzmsy16iViClU9dtIVVLvAYD2j4J5XKXh30q-NTvXw"
+      },
+      {
+        "title": "بسبب إيران.. ليبرمان يطالب بتحقيق جنائي مع نتنياهو",
         "source": "سكاي نيوز عربية",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCh7HcXUFBGYMZvFV7kE1EZ84ZYaY9IPDNHgIxHDY7lQ44kOAH5C8uGHs9SJ4"
-      },
-      {
-        "title": "اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها",
-        "source": "الجزيرة نت",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4DvrntQ9-pktxtJH3kkYPZ-R6jKbFyAXLX-r4zYi_klBG5b2SJ5SECJY-iQ"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqFqHsFFA6jUAtnReVb7C1SGTDZ75_AaWvmWmkUBuS_PG6zcpnnuuJfhsDH90"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "slug": "daef558d3e736fe1",
-  "created_at": "2026-12-20T11:05:39.378111+05:30"
+  "created_at": "2026-12-26T03:35:17.625649+05:30"
 }

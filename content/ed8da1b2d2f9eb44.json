@@ -1,0 +1,89 @@
+{
+  "title": "Denver Weather Conditions for Christmas Day",
+  "description": "Denver experiences mild weather on Christmas Day following a period of arctic air, with forecasts indicating sun and clouds for the holiday.",
+  "category": "Weather",
+  "image_query": "Denver Colorado skyline winter, Christmas weather, sunny winter day",
+  "keywords": [
+    "Denver weather",
+    "Christmas Day weather Denver",
+    "Denver holiday forecast",
+    "Colorado weather update"
+  ],
+  "paragraphs": [
+    "Following a period of arctic air that impacted the region earlier in the week, Denver saw a shift to milder conditions on Christmas Day. Local reports from KDVR and Denver7 indicate that the city experienced a mix of sun and clouds for the holiday, marking a departure from the extreme cold that affected parts of Colorado.",
+    "The warming trend is expected to continue through the weekend, with temperatures potentially reaching the 40s. While mountain regions faced dangerous wind chills earlier in the week, conditions in the Denver area have stabilized for the holiday."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "KDVR - Denver weather: Sun and clouds for Christmas - KDVR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1NlWEktVmFuVzhLUmduNzBtYWFsME52d1pkbmJCc3FNdG4tU25ZN1lwdG00R0pvX2FzUnFOUEpUTUVPWm5WdnR1U0JESldvLWpIbEFSQ1hNT05HdzRMRmhPT2pJZEtSTk9zTk5feGlNcE5kZG9KSU1nb20yaUU3cllFeUVKLTdMdnRnY0V6b9IBlAFBVV95cUxNTXN6aFFKYWZMZ0xoYWlQSHp2T3c3MmhzZzlfSUt6VEhOQkRRVVZoN2xmV3psV010Vjk2VHN6Qm53cGZzcmk5RXFlVWFOV0hGcVNQTTIwUlQ2QlBVY0NiYTdhZWx0RkRGMzRUX1FUWEZQa0JqWjVWUkg2WFJndW4zZU11UVFmOFZDVURiTjNmSnR5cTFl?oc=5"
+    },
+    {
+      "title": "Denver7 - Arctic air exits on Thursday as warmer weather arrives Christmas Day - Denver7",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEVlenJvQm9NM0lsTlBSUmRNM3pvUzlYMlFLanZRRXNZNUNSa3AtRHVFMWRwei1CeGREWnlQTlVudDNFakRpd25fLWdiZjNFRVQzcjd2S2J1elEyLXJ1emg2dy03TndoM2N0MTBNQm5xZ29nTWo5b2hxeXJsaXIxNHhONk42cUNMYS1oOVdsMFlOMjdrNi1MSzNwV2l6dnlySnF1cHlDeVlTaHBraHNMUEMxWTRVQQ?oc=5"
+    },
+    {
+      "title": "KKCO 11 News - Christmas starts warming that means 40s by this weekend - KKCO 11 News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2pvbjR6VjRHSno0TldsLVBycm1YVWplVzB2MERwb0kzQ1FmM3RIVmNNQ2t5bWRjbnIxWG9rNHhfRjVsTXgtc3p2WDhtRmE0Nld5eGYxZTNDR0owcFJrR2pVN3FXXzhrMVFHRTdTMy0xU2ozSEZGeERlNFh2Ukhrbm5QTW83OUdfUnhWa3kxWEl6VUE3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "denver colorado weather",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSoh4Wf8TAUCSPQlUdX4jeKf9owwXfMwHa0lyMZJltx1-WDFKnHS3pfwIVGMA",
+    "source": "Denver Gazette",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wind chill could hit -41 degrees in Colorado mountain town tonight",
+        "source": "Denver Gazette",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSoh4Wf8TAUCSPQlUdX4jeKf9owwXfMwHa0lyMZJltx1-WDFKnHS3pfwIVGMA"
+      },
+      {
+        "title": "Southern Colorado weather: ‘Downright dangerous’ wind chills to hit Wednesday night",
+        "source": "The Denver Post",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs-JtU8pmixMEIekHBqQLx1Im_EMWxVTSEaAKQ-PpJ3AYRGEZB8vDZ-anw6BE"
+      },
+      {
+        "title": "Colorado’s Christmas snow may arrive fashionably late to mountain resorts",
+        "source": "SummitDaily.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsk9g-ptyyqLb24S3KhWhzkmu4CsY17OmAVXNM2qS9b-RD6GJ_iPs3oSiB-YA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "ed8da1b2d2f9eb44",
+  "created_at": "2026-12-26T03:28:37.687838+05:30",
+  "image": {
+    "path": "images/ed8da1b2d2f9eb44.jpg",
+    "image_version": 18,
+    "alt": "Denver Weather Conditions for Christmas Day",
+    "source": "Denver Gazette",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

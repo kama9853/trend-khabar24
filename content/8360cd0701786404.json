@@ -1,35 +1,60 @@
 {
-  "title": "Neemias Queta planeja presentear família caso Celtics vençam a NBA Cup",
-  "description": "O jogador Neemias Queta revelou planos de comprar um carro e presentes de Natal para sua família caso o Boston Celtics conquiste o título da NBA Cup.",
+  "title": "Neemias Queta brilha com duplo-duplo na vitória dos Boston Celtics",
+  "description": "O jogador português Neemias Queta destacou-se pelos Boston Celtics ao registar 17 pontos e 16 ressaltos na vitória sobre os Portland Trail Blazers.",
   "category": "Esportes",
-  "image_query": "Neemias Queta Boston Celtics basketball player",
+  "image_query": "Neemias Queta Boston Celtics basketball game",
   "keywords": [
     "Neemias Queta",
     "Boston Celtics",
-    "NBA Cup",
-    "Neemias Queta família"
+    "NBA",
+    "duplo-duplo Neemias Queta"
   ],
   "paragraphs": [
-    "O jogador Neemias Queta, do Boston Celtics, compartilhou seus planos pessoais caso a equipe conquiste o título da NBA Cup. Segundo informações do Yahoo Sports, o atleta pretende utilizar a premiação para comprar um carro e presentes de Natal para seus familiares.",
-    "Enquanto o elenco do Boston Celtics busca manter o bom desempenho na temporada, o foco de Queta se divide entre os objetivos coletivos da equipe e o desejo de beneficiar sua família com as possíveis recompensas do torneio."
+    "O basquetebolista português Neemias Queta teve uma atuação de destaque na vitória dos Boston Celtics sobre os Portland Trail Blazers, por 107-104, após prolongamento. Segundo o Flashscore.pt e o Observador, o poste registou um duplo-duplo com 17 pontos e 16 ressaltos durante a partida realizada na última quarta-feira.",
+    "A performance de Queta foi amplamente noticiada pela imprensa, com o O Jogo e a RTP a sublinharem o impacto do jogador no triunfo da equipa de Boston. Além da contribuição estatística, a NBA destacou a capacidade atlética do jogador em jogadas de finalização, enquanto publicações como o MassLive apontam que o desenvolvimento de novas competências do atleta tem criado novas possibilidades táticas para os Celtics."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
-    2
+    2,
+    3,
+    5,
+    9,
+    10,
+    11
   ],
   "sources": [
     {
-      "title": "CelticsBlog - How Celtics used NBA Cup and travel to rally and save season",
-      "url": "https://www.celticsblog.com/boston-celtics-news/152084/how-celtics-used-nba-cup-and-travel-to-rally-and-save-season"
+      "title": "NBA.com - Neemias Queta slams home the alley-oop",
+      "url": "https://www.nba.com/watch/video/neemias-queta-slams-home-the-alley-oop-10"
     },
     {
-      "title": "Yahoo Sports - Neemias Queta plans to buy a car and Christmas gifts for his family if Celtics win NBA Cup",
-      "url": "https://sports.yahoo.com/nba/articles/neemias-queta-plans-buy-car-134853691.html"
+      "title": "MassLive - Celtics center’s unexpected skill creates new possibilities for Boston",
+      "url": "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html"
+    },
+    {
+      "title": "FantasyPros - Neemias Queta posts double-double Wednesday against Trail Blazers",
+      "url": "https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php"
+    },
+    {
+      "title": "RTP - Neemias Queta brilha com duplo-duplo na vitória dos Celtics - RTP",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUE9jdGpWNFplWnc2MnBEdUpvMXZJM3R5T2hEVEpJdDFaWXlzeUFxZ2QwcVhVdzBTVXdzQzNkUUFQdGpRNlU4OHBfM1B1d0pBa1lrWWhtRG5TbHFPcXVUN3FvTm05S0t6dzlkQjZWbjNZV3pLTnUzTlF4LTI1VEJlZ212QlJxc0ZpLVFCNi1acHEwSk5sT1RYdWZ1UkppNEJkRWNkdF9nQ2g5akNiOUpjMjRFZk1NZw?oc=5"
+    },
+    {
+      "title": "Flashscore.pt - NBA: Neemias Queta brilha e Celtics vencem pela 10.ª vez consecutiva frente aos Blazers (107-104, ap) - Flashscore.pt",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS1pqMUxZM1psQmZuRDktWTR5YjhfOXpvVmloeThDbFVsUkJVNF9veVEzbl9VVTVXTVN4TGZEY3B6QW9yWGdia29Vb2tBSUhrdThiazdzdjRJQWxnOHNnbUlWc0RhWU1HeDltY3lFcXhMektXQjA0S1Z0UlNsZWNNRzJhazBvbWpfTkc2RDROZU5yUDEzRm5SNVRmM3BMLXdXRXNOMzBXTHZwbmlIT09DQzBtekx6VDFuUS00WDRFZ3lTaGZ1TlFNZGFkTlE5THFMRTVoRExONktfNUV0bVdveTRzUXZ2aGNoT1Y3SA?oc=5"
+    },
+    {
+      "title": "O Jogo - Neemias Queta brilha com 17 pontos e 16 ressaltos em novo triunfo dos Celtics - O Jogo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakE4T2p0UGZpdjhsa3Y4ZnZkTEhYNXlQMEpuTkx3MEpweDlrbE04RnQ4Q2syX2RqeGR1WnpsWVJWZW5aUzJRekl1bGFkWFU2ci10c2hwR1lDNVh1c3o1SExheXZrQkYyMUYybjlmakhFb2g3amw3clJ5enBEMEd6NTVMZms1TWZ1MGJBb2F2OUl6dlFCLXpHY1Y5RGYzWkd4UmxwV3gzOC1sdEJMdzd2RzNtcnlZMjg2NkUxclBLVU0teFNm?oc=5"
+    },
+    {
+      "title": "Observador - Neemias soma 17 pontos e 16 ressaltos no triunfo dos Celtics face aos Blazers - Observador",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU25TZ2dTYU1IejN0SV9pQndndW81enJud2hGQzI1X1pyNEVQalU0Q2x5V0F6MEtTbk13VGZXbTJTbnh2b2VMRTJOWjhTZFowaHBXQ1ozRGFDc1pZMzN2NVhzMXZwckxOMWtEdHE3YTNnNjhfakFtbTVfZTBOOVo3ZzRzQXp6R25BbFRNSkxKdllkOUZzLVBRVEdsVjlUTFBXcE5iYlVpWk1jSVBmVy1Rag?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "pt",
   "country": "Brazil",
   "geo": "BR",
@@ -37,30 +62,48 @@
   "topic": "neemias queta",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Fri, 11 Dec 2026 19:20:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 13:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI",
-    "source": "CelticsBlog",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqtRfT6_h2XdF3Zj0mudl8KRXTY28m25w1Kn0q1HPey3RmBhfVXxIbOyAU22I",
+    "source": "NBA.com",
     "publish_allowed": false,
     "related": [
       {
-        "title": "How Celtics used NBA Cup and travel to rally and save season",
-        "source": "CelticsBlog",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQathhz5jjAIOQKn4YXh1gcT1Ewhn7qD80OziaX7EXZL2Hwo0WxTf-FDmi11qI"
+        "title": "Neemias Queta slams home the alley-oop",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqtRfT6_h2XdF3Zj0mudl8KRXTY28m25w1Kn0q1HPey3RmBhfVXxIbOyAU22I"
       },
       {
-        "title": "Neemias Queta plans to buy a car and Christmas gifts for his family if Celtics win NBA Cup",
-        "source": "Yahoo Sports",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQvQwjuH4jFyQt71EcxnqvOn3NbQpmbF_bxz9MGfHsctaxOpJQsEGcmdS3oVU"
+        "title": "Celtics center’s unexpected skill creates new possibilities for Boston",
+        "source": "MassLive",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRlM6t3K_DnYBSvDIiJ8rSD51hy-4JWwHGqkYTQlAptkxHqZyjjRzlyEAXRtA"
       },
       {
-        "title": "Baylor Scheierman explains how Celtics got back on winning track",
-        "source": "AOL.com",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgpVpJk8joQUaE17iybW4LAIlFsRveX_pla0ViRWPUSFibFsVeM0yKwWbzjr4"
+        "title": "Neemias Queta posts double-double Wednesday against Trail Blazers",
+        "source": "FantasyPros",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVbi0lj1vKeHM50iJFe5_jV4GdsgoSWLV1L_XD7F33dbndAGstDUfEgRsGU9w"
       }
     ]
   },
-  "date": "2026-12-12",
+  "date": "2026-12-26",
   "slug": "8360cd0701786404",
-  "created_at": "2026-12-12T10:59:38.789079+05:30"
+  "created_at": "2026-12-26T03:31:29.235477+05:30",
+  "image": {
+    "path": "images/8360cd0701786404.jpg",
+    "image_version": 18,
+    "alt": "Neemias Queta brilha com duplo-duplo na vitória dos Boston Celtics",
+    "source": "NBA.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

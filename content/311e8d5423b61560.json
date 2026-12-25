@@ -1,0 +1,77 @@
+{
+  "title": "Google Discovers Year-Long Root Backdoor in Anacron Linux Package",
+  "description": "Security researchers have identified a critical backdoor in the upstream Anacron package, impacting users of Debian, Ubuntu 26.10, and Kali Linux.",
+  "category": "Technology",
+  "image_query": "Linux terminal security vulnerability cyber security",
+  "keywords": [
+    "ubuntu anacron backdoor",
+    "CVE-2026-159651",
+    "linux security vulnerability",
+    "debian anacron issue",
+    "ubuntu 26.10 security"
+  ],
+  "paragraphs": [
+    "Google security researchers have uncovered a critical supply-chain backdoor within the upstream Anacron package, a tool used for scheduling periodic tasks on Linux systems. According to reports from BleepingComputer and The Hacker News, the vulnerability, tracked as CVE-2026-159651, has been present for approximately one year and allows unauthorized code to be executed with root-level privileges.",
+    "The affected distributions include Debian, Kali Linux, and Ubuntu 26.10. While Debian has reportedly issued a fix for the vulnerability, updates for Ubuntu are currently pending. Security experts advise users to monitor for official patches and upgrade their systems immediately once they become available to mitigate the risk of remote exploitation."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    7,
+    11
+  ],
+  "sources": [
+    {
+      "title": "BleepingComputer - Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "title": "The Hacker News - Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1l2QjZxeE1zeGNCWkZfcUxhSVFkakVOZVRDYVRGQWViWVExSy1sNlJqRHRKRlEtOXNzRFhjNzNGTlJfYm43c29wcWJpU0p1eFlWS3NZWDVTZnhoWHo5NW96RkROSjgxcnFtMWd0dllLNk93Zzlld3lIM0owY3BUUWN3?oc=5"
+    },
+    {
+      "title": "OrcaRouter - CVE-2026-159651 anacron backdoor: Debian fix, Ubuntu pending - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGJIcUhjMXc0VEF5TGJfQzcyb084ckJkellSSW9JR1NSaVNwSERkT3RBek9uS1hkVmE2LVJsSWNnUHoyY0lHeElOX0k3TGhBdDZyX21vMWFfRmtVQmYyaENCZklicFUyOUFjNmxleUVQMXhSa1NiY0FkVHB0VXdmQ2ZUZm5tV3gxUmF3VzY0Nlg4bGpIVmZjMHpIaGtIcTRQcVE?oc=5"
+    },
+    {
+      "title": "Meteora Web - Anacron backdoor CVE-2026-159651 gives root on Debian and Ubuntu 26.10 - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2hQbE42azgtTnA1aEgzVXpjNENPdGc4RFhKYlhzWnliSXQtTWtzejZfQkVfcXFXUHpINWFUOXJiOVhDUDJIc2V0VW84dW4xa2xsLTN1SDdMQU9Zd3piZHN4RFVQRE1IWG5OVVFsQWdpZVdqcUJ0RFphU0VkcTZOeTk4X1RENmRjaWc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ubuntu anacron",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcCwOGDW1nN4uQMufa6o02FG1_sh6n-tEimmXSxxJxokaMzkzgYqS85hYKFEA",
+    "source": "BleepingComputer",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "source": "BleepingComputer",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcCwOGDW1nN4uQMufa6o02FG1_sh6n-tEimmXSxxJxokaMzkzgYqS85hYKFEA"
+      },
+      {
+        "title": "Google Security uncovers year-long root backdoor in upstream Debian anacron",
+        "source": "MLQ.ai",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm86StNQy6_KW7i-VUChq5PiDf9RtIgnU9FkOlQ3h-dtFDlDm5EFx_t1JwlxU"
+      },
+      {
+        "title": "Google Researchers Find Root-Level Backdoor in Linux Scheduler",
+        "source": "TOKENPOST",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwoAMlFUBmKW6fVHHUUdnc1AmwIXjNluyjfManoUGjk-1Iw0JCqpMymEZjYmc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "311e8d5423b61560",
+  "created_at": "2026-12-26T03:30:54.532683+05:30"
+}
