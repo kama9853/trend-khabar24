@@ -1,17 +1,17 @@
 {
-  "title": "Lyon : un chien attaque deux passants dans le quartier de la Guillotière",
-  "description": "Deux personnes ont été blessées par un chien dans le quartier de la Guillotière à Lyon, nécessitant l'intervention des forces de l'ordre qui ont ouvert le feu.",
+  "title": "Démantèlement d'un réseau de proxénétisme à Lyon",
+  "description": "Un réseau de proxénétisme opérant dans un bar à hôtesses du quartier de Perrache à Lyon a été démantelé, entraînant plusieurs interpellations et la saisie de près de 300 000 euros.",
   "category": "Faits divers",
-  "image_query": "Lyon Guillotiere street police intervention",
+  "image_query": "Lyon police station, Perrache district, French police investigation",
   "keywords": [
-    "Lyon Guillotière",
-    "attaque chien Lyon",
-    "police Lyon",
-    "faits divers Lyon"
+    "réseau de proxénétisme Lyon",
+    "démantèlement réseau prostitution Lyon",
+    "faits divers Lyon Perrache",
+    "justice Lyon"
   ],
   "paragraphs": [
-    "Une intervention policière a eu lieu dans le quartier de la Guillotière à Lyon après qu'un chien, décrit par plusieurs sources comme étant de type pitbull, a attaqué et blessé deux passants sur la voie publique.",
-    "Face à la dangerosité de l'animal, les policiers ont été contraints d'ouvrir le feu. Les circonstances précises de l'incident font l'objet d'une attention particulière suite aux signalements rapportés par Le Progrès, Actu.fr, Lyon Capitale et Radio SCOOP."
+    "Un réseau de proxénétisme a été démantelé à Lyon, plus précisément au sein d'un bar à hôtesses situé dans le quartier de Perrache. Selon les informations rapportées par plusieurs sources, cette opération policière a permis la saisie de près de 300 000 euros.",
+    "Les autorités ont procédé à plusieurs interpellations dans le cadre de cette affaire. Si le nombre exact de personnes mises en cause varie selon les sources, entre quatre et cinq individus ont été interpellés, et quatre personnes ont été écrouées selon Franceinfo et ici.fr."
   ],
   "verified": true,
   "requires_review": true,
@@ -19,24 +19,34 @@
     1,
     2,
     3,
-    11
+    4,
+    10,
+    12
   ],
   "sources": [
     {
-      "title": "Le Progrès - Lyon. Un chien incontrôlable blesse deux passants à la Guillotière, la police ouvre le feu",
-      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/20/un-chien-incontrolable-blesse-deux-passants-a-la-guillotiere-la-police-ouvre-le-feu"
+      "title": "Franceinfo - Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées",
+      "url": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-a-lyon-quatre-personnes-ecrouees_8344181.html"
     },
     {
-      "title": "Actu.fr - Un chien de type pitbull mord deux passants sur une place à Lyon, les policiers ouvrent le feu",
-      "url": "https://actu.fr/auvergne-rhone-alpes/lyon_69123/un-chien-de-type-pitbull-mord-deux-passants-sur-une-place-a-lyon-les-policiers-ouvrent-le-feu_65204203.html"
+      "title": "Lyon Mag - Lyon : un réseau de proxénétisme démantelé dans un bar à hôtesses, près de 300 000 euros saisis",
+      "url": "https://www.lyonmag.com/article/155626/lyon-reseau-proxenetisme-demantele-bar-hotesses-300-000-euros-saisis"
     },
     {
-      "title": "Lyon Capitale - Un chien attaque deux passants près de la Guillotière, la police ouvre le feu",
-      "url": "https://www.lyoncapitale.fr/actualite/un-chien-attaque-deux-passants-pres-de-la-guillotiere-la-police-ouvre-le-feu"
+      "title": "Le Progrès - Lyon. Un réseau de proxénétisme démantelé, cinq personnes interpellées",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/24/un-reseau-de-proxenetisme-demantele-cinq-personnes-interpellees"
     },
     {
-      "title": "Radio SCOOP - Lyon : un chien attaque deux passants à la Guillotière, la police ouvre le feu - Radio SCOOP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVBKOVFTU1FNMzFCZ0FZRjRiR0xvUThvWW5EWWRCRHRLeWlOeVpuV1VNWHJ4REF0TW0xdFhyOV8zMlZWZlVTUzVfcjhfZnFUZVIwenJTQ3FOUy01bXBXU3djR010Q1Nvdm84MmVqOXRoUkc0bUpPQjlDNjRrVlNlS1pETC13S0VOaVR2XzIzN3V1cVRSTnhjU1QtbjlmWTZvMGt6clhBay1PclNQSUtPR0xsZGU2UQ?oc=5"
+      "title": "France 3 Régions - Lyon : un réseau de proxénétisme démantelé dans un bar à hôtesses de Perrache, près de 300 000 euros saisis - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORDNYbnJtZE9od1dQbFpZTkl6dUJ4LUlHUjVaaDJodVhBRWROc3BhZG9nVFhqNUgyMFNTNE1sQWxCUkZDZXZ4cUtVR1BKOTMtdzJmQ3VyLTZrWnFwNjRuUElpNUc5U2RqdG1UTEpVcEN1MjRGa0c1THRKSlZhRHV1T1RORkI0MmVHQnZIUHNWRDd4V3JMaVAzcE41aHJJUU85bXZwVkV6bEZ3RFhtakFWSm5XNFFBcUQzeV91TDZkQktVbmhlSHhPVkVnSEVpekVBR3IxZnZ5bTRBUGRCQXVwOGVualFfcjdBam54X0xXSUpHTm5DTk83MHBvVWVyeVVUTkpscVdnTmRCbkNVTmdPMnpFM0t0UQ?oc=5"
+    },
+    {
+      "title": "ici.fr - Lyon : un réseau de prostitution démantelé dans le quartier de Perrache, quatre personnes écrouées - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdFZLVWZEX3g3ejJ4OG5iek5NYjFFM295T3FlTUZNY3BTU2p4Y2RMZzFHZTdrUVNBSW5wbEVwNWh2cGhRZ0k0QVNRcW1KOUtQbU1ud3Z5N1hHbFdKRUlmN1d2Q3RCZTl4NUgwOU13MFFpazFwSXNpWjFwS0JaR0QxQTBhNDBpVmdRN28zVEctTy10YlJ6LU0yNHpLMklDcWJwNG40WjNTVTFNaEsxUkJqNVF2c0R5M2xwQkZHT3JZY0dhRzBMVF9HMmY4UDVoWGs0cFdoN2VvVDZyRFd5b2RiSGdlb1FrWi1vejhnXzZ3?oc=5"
+    },
+    {
+      "title": "Radio SCOOP - Lyon : un réseau de proxénétisme démantelé, cinq personnes interpellées - Radio SCOOP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNck4wSGFoQmNuSEY4NkV1cV84UUpLQ0F2dFpoMU9TZDMwWnA2WE0xMUE0RERIMGd0cUh3TUFsM01NYko5b2oxTmszVXhwUHFFYnZSNnlQa1JXeEdIbUpZTzlfeUhrVl9reGVVcUNxc2pRWlRpLUJiYlotNHctQUlzeGQ3S0w2QjZpMnB3d3ZvZjVIOG5pa1BBSEpMbFVOWXB4QU8wRkgwdkpUem1h?oc=5"
     }
   ],
   "published": false,
@@ -47,30 +57,30 @@
   "topic": "lyon",
   "trend_search_volume": "500+",
   "trend_search_min": 500,
-  "trend_date": "Sun, 20 Dec 2026 07:40:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 13:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3gF5h-99KvBkxu7aR5ptSbuw4UfjzZCMoYfYEEU1OBZvuJ3qEhG8wLhn5ERI",
-    "source": "Le Progrès",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTIRwmWvx_pdIqAMH5UfnII9VNkxY8D-SjRFrivHxqPlyCScn9AUBUU9ntOeI",
+    "source": "Franceinfo",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Lyon. Un chien incontrôlable blesse deux passants à la Guillotière, la police ouvre le feu",
+        "title": "Un réseau de prostitution démantelé à Lyon, quatre personnes écrouées",
+        "source": "Franceinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTIRwmWvx_pdIqAMH5UfnII9VNkxY8D-SjRFrivHxqPlyCScn9AUBUU9ntOeI"
+      },
+      {
+        "title": "Lyon : un réseau de proxénétisme démantelé dans un bar à hôtesses, près de 300 000 euros saisis",
+        "source": "Lyon Mag",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYuWsVaKvpK8GxWX662Idwjq8kt3j0Slba0nRQR494hw1Jqtr4rCXPqrzxYsE"
+      },
+      {
+        "title": "Lyon. Un réseau de proxénétisme démantelé, cinq personnes interpellées",
         "source": "Le Progrès",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3gF5h-99KvBkxu7aR5ptSbuw4UfjzZCMoYfYEEU1OBZvuJ3qEhG8wLhn5ERI"
-      },
-      {
-        "title": "Un chien de type pitbull mord deux passants sur une place à Lyon, les policiers ouvrent le feu",
-        "source": "Actu.fr",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTagHjzEsLwC3o5VihcoAtlLMFkG6xJJLEyWMr5stjPWrE0uVpk9zpX9W699Nw"
-      },
-      {
-        "title": "Un chien attaque deux passants près de la Guillotière, la police ouvre le feu",
-        "source": "Lyon Capitale",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo0U3z2kLJJLqa8isN0FNk1kvQHtZuVxMCGQpTcKjZBDKU_uppTEFOQ5FdAOs"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDAXRA3lLIojmMon-ho9W4aekNCF1qQhnhMkTP8d4Hm6hdBTuvDEVgPzKpRw"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "slug": "c029f42fcb4f1aab",
-  "created_at": "2026-12-20T21:38:17.089669+05:30"
+  "created_at": "2026-12-26T05:07:39.398552+05:30"
 }

@@ -1,37 +1,37 @@
 {
-  "title": "Homem morre após ser atingido por raio em Goiás",
-  "description": "Um homem de 26 anos faleceu após ser atingido por um raio em Goiás. O incidente também deixou sua esposa e filha feridas.",
-  "category": "Notícias",
-  "image_query": "lightning strike, storm, emergency services, weather safety",
+  "title": "Tragédia na África do Sul: raio mata seis pessoas durante partida de futebol",
+  "description": "Um raio atingiu um campo de futebol na África do Sul, resultando na morte de seis pessoas e deixando 11 feridos durante um torneio local.",
+  "category": "Notícias Internacionais",
+  "image_query": "lightning strike soccer field South Africa",
   "keywords": [
-    "raio em Goiás",
-    "homem morre atingido por raio",
-    "acidente com raio Goiás",
-    "família atingida por raio"
+    "raio África do Sul",
+    "raio mata jogadores",
+    "acidente campo de futebol",
+    "tempestade África do Sul"
   ],
   "paragraphs": [
-    "Um homem de 26 anos morreu após ser atingido por um raio no estado de Goiás. De acordo com informações divulgadas por veículos de imprensa, o incidente também resultou em ferimentos na esposa e na filha da vítima, que estavam com ele no momento da descarga elétrica.",
-    "O caso foi reportado por diversos meios de comunicação, incluindo G1, R7 e iG Último Segundo, confirmando a fatalidade envolvendo a família. As autoridades locais não forneceram detalhes adicionais sobre o estado de saúde dos sobreviventes até o momento."
+    "Um incidente climático grave na África do Sul resultou na morte de seis pessoas e deixou outras 11 feridas. O caso ocorreu durante a realização de um torneio de futebol na região de Limpopo, quando um raio atingiu o campo onde a partida era disputada.",
+    "A informação foi confirmada por diversos veículos de comunicação, incluindo o Goal.com, a Gazeta Esportiva e o jornal O Tempo, que reportaram o impacto da descarga elétrica sobre os participantes do evento esportivo."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
-    2,
-    3
+    8,
+    10,
+    11
   ],
   "sources": [
     {
-      "title": "G1 - Homem morre após ser atingido por raio quando estava com a esposa e a filha",
-      "url": "https://g1.globo.com/go/goias/videos-bom-dia-go/video/homem-morre-apos-ser-atingido-por-raio-quando-estava-com-a-esposa-e-a-filha-15345236.ghtml"
+      "title": "Goal.com - Tragédia em Limpopo: raio mata seis e deixa 11 feridos em torneio de futebol na África do Sul - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNa18xYVd0ZkN1d2Z6R1lWRzl2am5kem9XSHdQM2M5UWpGS0RULWp5VWZJYnhkTFNxcHdyQXlIekhZTV9iRlAtcTgycDhoTGxvRzkyelROT2ZLNEtNVkRIR2kzNVJMdnNKNTJQQXZDc1lBQm9nZnJ0NW9ja0FyTTVsWW9KVVZaOGh3d1otTXNhM2ZyWm1qQXNhUVdXWGMtVTQyMkpKZkFjcGRZc29LM2d6YTdEVnB1ZDI3c1VwV1c1TEVCaDRUbEdFRmFQT1R4YjJadmk5VGxwcnp1MWRFT3Yxal9BMEU?oc=5"
     },
     {
-      "title": "R7 - Família é atingida por raio e homem morre em Goiás #shorts #falabrasil",
-      "url": "https://record.r7.com/fala-brasil/familia-e-atingida-por-raio-e-homem-morre-em-goias-shorts-falabrasil-18122026/"
+      "title": "Gazeta Esportiva - Raio mata seis pessoas em partida de futebol na África do Sul - Gazeta Esportiva",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZmtxVGI5RnBhMTV6bUVEOEwyVVdyNHdqYTU1LWtQeWwwUE52T19naDduZ0ROYUJHakZkNWVzZHpReV95UVhJZi12TnRPMVpMdTRrS2pIenFyV2hXTUVPbXFsZUl6VUhQWWs4YnBDbmphMU9lcHg5aEYxWUlFOU9pMUpFQzdCMW0xM2N3dG1BNmxobHlfYVNtZjQ4T05PSmZuZjMzUGhBaE40T2JBNkZzQl85Q0Z0TG_SAbwBQVVfeXFMT21vYTMtcG81NnA1cUhnQVhEaTN6RXZkc0pzZ1A5MWFlcGN1M3lVNGZTekVKdkFEbWIxZzFPSnYwV2lZQ25pX2h6eHR1LWd3YlJ4Q1NOdWNucmxRYkcxeXpzdkVTOG1qRkd2TGNiRUZxVGp4NDNCN1ZSN0VGX253LWVCM1RrUEV2bUxPal9ROERqeTltYnRXV3lsMmV4aV84T3UtcUZlcm1yTUNGMHZRNHViQVBRQnVVZkdPSDI?oc=5"
     },
     {
-      "title": "iG Último Segundo - Raio mata jovem de 26 anos e fere mulher e filha em Goiás",
-      "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-18/raio-mata-jovem-de-26-anos-e-fere-mulher-e-filha-em-goias.html"
+      "title": "O Tempo - Raio atinge campo de futebol, mata seis pessoas e deixa 11 feridos na África do Sul - O Tempo",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZFV1c2I1MkVkUWZKTFZ6OWhKSGhsTUQ5Q1JxZ3JxY3FoeV9wXzNQTTNBUmpLNmNEWUpvOEZBT014WVJCeE4yeWJzcnpGaTlmdkdoaHhOaDlmcHpHR3VGVGJQV1owLUFpYXF0aHFkRVRMV0RpN2RYT3lDTUx0V2ZPSUowbGd0V09ERnZSaEZjOGF6anFzUDhNY3pacy1OLS1WQXg2c0dnYjVManhPNDdqUXlNd09iU3l3dm42Q1gyLTRjMnRvY3VsSFJGOGNoaFR6enhmd01tdlFfWDlsMlBkdm13?oc=5"
     }
   ],
   "published": false,
@@ -40,32 +40,32 @@
   "geo": "BR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "raio",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Sat, 19 Dec 2026 15:30:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 14:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUYJ5jHtp9PVeAU0BsHe0NnJ0QpeKoDNH3p_e_cEUGi5LXW1bqNv7G_Z6SHvg",
-    "source": "G1",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE4oR_qmeyx2kWUMYVJoeb_b7Wg5MGZkMOoKaM_tRO7JL2JC5Lg4gZ8aQmMiE",
+    "source": "GZH",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Homem morre após ser atingido por raio quando estava com a esposa e a filha",
-        "source": "G1",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUYJ5jHtp9PVeAU0BsHe0NnJ0QpeKoDNH3p_e_cEUGi5LXW1bqNv7G_Z6SHvg"
+        "title": "Raios vermelhos são vistos no céu do RS durante tempestade na quinta-feira; veja imagens",
+        "source": "GZH",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE4oR_qmeyx2kWUMYVJoeb_b7Wg5MGZkMOoKaM_tRO7JL2JC5Lg4gZ8aQmMiE"
       },
       {
-        "title": "Família é atingida por raio e homem morre em Goiás #shorts #falabrasil",
-        "source": "R7",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThHtw7fPjOexoADAjQhddTsl1OlUScbcT6d1GBA00sL8uj3MJs0Z2JEqcglpE"
+        "title": "Raios vermelhos brilham acima da atmosfera e chamam atenção de astronauta no espaço; conheça fenômeno 'red sprites'",
+        "source": "CNN Brasil",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBLb7aph3IYWsCpoEQoFYGyYtpoDmiTCTG9_CNzmph_F1iTtj7kyZ8PKGmt9w"
       },
       {
-        "title": "Raio mata jovem de 26 anos e fere mulher e filha em Goiás",
-        "source": "iG Último Segundo",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVUdJFGWSW2ZK361oXGGxNA8tsLDnkg_bfblfGQ7H0TymS2A6tOQEb0BFe-Qk"
+        "title": "Sprites vermelhos: o raio acima das nuvens visto no RS",
+        "source": "SpaceMoney",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPse9Tr5uQubsGUInWDqhNFEFF9Eg2MnDuFXlOpSffU0rLRrdf_uvlzcieKWo"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "slug": "a856e000742803ef",
-  "created_at": "2026-12-20T05:51:16.670890+05:30"
+  "created_at": "2026-12-26T05:05:04.648501+05:30"
 }

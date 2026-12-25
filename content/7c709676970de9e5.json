@@ -1,0 +1,79 @@
+{
+  "title": "Álvaro Morata y Alice Campello comparten una Navidad en familia",
+  "description": "Álvaro Morata y Alice Campello celebran la Navidad junto a sus cuatro hijos, mostrando detalles de su decoración festiva en sus residencias.",
+  "category": "Sociedad",
+  "image_query": "Alvaro Morata Alice Campello Christmas family",
+  "keywords": [
+    "Álvaro Morata",
+    "Alice Campello",
+    "Navidad Álvaro Morata",
+    "familia Álvaro Morata"
+  ],
+  "paragraphs": [
+    "El futbolista Álvaro Morata y Alice Campello han compartido un momento familiar durante estas fiestas navideñas, apareciendo juntos en una fotografía junto a sus cuatro hijos. Según reporta la revista ¡Hola!, esta imagen marca una diferencia significativa respecto a la celebración del año anterior.",
+    "Por otro lado, el medio Semana ha destacado los detalles de la decoración navideña en las residencias de la pareja tanto en Madrid como en Italia, caracterizada por árboles nevados de gran tamaño, adornos en tonos dorados y blancos, y una iluminación cálida."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "HOLA - El emocionante abrazo de Álvaro Morata a sus 4 hijos y Alice Campello: una foto navideña radicalmente distinta a la del año pasado",
+      "url": "https://www.hola.com/actualidad/20261225942979/alvaro-morata-alice-campello-4-hijos-navidad-reconciliados/"
+    },
+    {
+      "title": "Semana - Así es la decoración navideña de la casa que Alice Campello y Álvaro Morata en Madrid y en Italia: árbol nevado XL, bolas doradas gigantes y adornos blancos con luces cálidas",
+      "url": "https://www.semana.es/living/asi-es-decoracion-navidena-casa-que-alice-campello-alvaro-morata-madrid-italia-arbol-nevado-xl-bolas-doradas-gigantes-adornos-blancos-luces-calidas_2824210"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "álvaro morata",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI0mnZGB6D-6XFZwjiSwlJ9Me1RtmOCT4bL-ZcnfzI89fT9g3-lvexwIinNgM",
+    "source": "HOLA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El emocionante abrazo de Álvaro Morata a sus 4 hijos y Alice Campello: una foto navideña radicalmente distinta a la del año pasado",
+        "source": "HOLA",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI0mnZGB6D-6XFZwjiSwlJ9Me1RtmOCT4bL-ZcnfzI89fT9g3-lvexwIinNgM"
+      },
+      {
+        "title": "Así es la decoración navideña de la casa que Alice Campello y Álvaro Morata en Madrid y en Italia: árbol nevado XL, bolas doradas gigantes y adornos blancos con luces cálidas",
+        "source": "Semana",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgSvjA-ORGjxkKMJxzrTYuBhj6uLLNIAtOOZAGS-Iazrz80NDrCW9RTcJLqTQ"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "7c709676970de9e5",
+  "created_at": "2026-12-26T05:01:57.405973+05:30",
+  "image": {
+    "path": "images/7c709676970de9e5.jpg",
+    "image_version": 18,
+    "alt": "Álvaro Morata y Alice Campello comparten una Navidad en familia",
+    "source": "HOLA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Binance lanza un fondo de protección de 1 millón de dólares tras incidentes en puentes cross-chain",
+  "description": "Binance Wallet ha anunciado la creación de un programa de protección dotado con 1 millón de dólares destinado a apoyar a los usuarios afectados por exploits en puentes cross-chain.",
+  "category": "Tecnología y Finanzas",
+  "image_query": "Binance logo, cryptocurrency security, digital wallet, blockchain technology",
+  "keywords": [
+    "Binance",
+    "Binance Wallet",
+    "seguridad cripto",
+    "puentes cross-chain",
+    "protección de activos"
+  ],
+  "paragraphs": [
+    "Binance Wallet ha puesto en marcha un programa de protección dotado con 1 millón de dólares, diseñado específicamente para ofrecer apoyo a los usuarios que han sufrido pérdidas debido a exploits en puentes cross-chain (cross-chain bridge hacks).",
+    "La iniciativa busca mitigar el impacto de incidentes de seguridad en el ecosistema descentralizado. Esta medida se suma a las recomendaciones de seguridad de la plataforma, que recientemente instó a los usuarios a revocar permisos antiguos tras incidentes como el exploit de Butter Network, el cual resultó en pérdidas superiores a los 3 millones de dólares, según reportes de medios especializados."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Crypto News - Binance Wallet launches $1 million bridge protection plan — who qualifies?",
+      "url": "https://crypto.news/binance-wallet-1m-bridge-protection-plan/"
+    },
+    {
+      "title": "bloomingbit - Binance to Set Aside $1 Million to Support Victims of Cross-Chain Bridge Hacks",
+      "url": "https://en.bloomingbit.io/feed/news/127363"
+    },
+    {
+      "title": "Crypto Briefing - Binance Wallet launches $1M program to cover cross-chain bridge exploit losses",
+      "url": "https://cryptobriefing.com/binance-wallet-1m-bridge-protection-program/"
+    },
+    {
+      "title": "Incrypted - El exploit de Butter Network provocó pérdidas de más de $3 millones: Binance Wallet instó a los usuarios a revocar permisos antiguos - Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVmNtYWhZak1JRUo3Rk9naS1BR1pGNUVjVkxEaUpJelRFQ2VoWVdCaWZjbjVzOXNOVzlhUFZjbllwWmN3MC1nYlBJZzNhMy01U0RjVnk3d3dLYVd2YlNCcmJOWW5nMTNxZ0I0Q2JHazltUDdaSXVvVUJVaFNNd1JnU2xlMlhmYnkyRk5yRVkxQW5iMVIwczRvX1ctQXJ0V0FhLWJHeW9rQS13ZktjSHpmZk5tS1dCTUZaQ3RZaGJBVHYxWWJMZVlPd0xMeWZPY0tjZU5jS2ZWOFZwT3htU01KX1ZCd05SeU9peFhiUA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "binance",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGJwY6fLOGvqctXLE0NAaTBXhcpF-IE7QlhqCCS5fkTjxIQIPIofsmEqqHmMQ",
+    "source": "Crypto News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Binance Wallet launches $1 million bridge protection plan — who qualifies?",
+        "source": "Crypto News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGJwY6fLOGvqctXLE0NAaTBXhcpF-IE7QlhqCCS5fkTjxIQIPIofsmEqqHmMQ"
+      },
+      {
+        "title": "Binance to Set Aside $1 Million to Support Victims of Cross-Chain Bridge Hacks",
+        "source": "bloomingbit",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4J6-xivU77RysWkEhbCy49v-YnACDqymtuQWxsVV_0gK2g74G2g73ZW9LoQ"
+      },
+      {
+        "title": "Binance Wallet launches $1M program to cover cross-chain bridge exploit losses",
+        "source": "Crypto Briefing",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQafRfsL3ZYVcw84ddYvpQbHexjOW-p49xvrNrTH_G6atr4cex-8XisGLkxats"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "293b286373433acb",
+  "created_at": "2026-12-26T05:09:02.680996+05:30",
+  "image": {
+    "path": "images/293b286373433acb.jpg",
+    "image_version": 18,
+    "alt": "Binance lanza un fondo de protección de 1 millón de dólares tras incidentes en puentes cross-chain",
+    "source": "Crypto News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 291,
+    "original_height": 173,
+    "output_width": 291,
+    "output_height": 173
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "এনআরবি ব্যাংকের অর্থ চুরির ঘটনা ও সাইবার নিরাপত্তা নিয়ে উদ্বেগ",
+  "description": "বাংলাদেশের একটি ব্যাংকে সাইবার হামলার মাধ্যমে অর্থ স্থানান্তরের ঘটনা এবং দেশের অনলাইন ব্যাংকিং খাতের নিরাপত্তা পরিস্থিতি নিয়ে বিভিন্ন গণমাধ্যমের প্রতিবেদন।",
+  "category": "অর্থনীতি",
+  "image_query": "Bangladesh banking security, cyber security, digital banking, bank server room",
+  "keywords": [
+    "এনআরবি ব্যাংক সাইবার হামলা",
+    "বাংলাদেশের ব্যাংকিং নিরাপত্তা",
+    "অনলাইন ব্যাংকিং ঝুঁকি",
+    "ব্যাংক থেকে অর্থ স্থানান্তর"
+  ],
+  "paragraphs": [
+    "দ্য ডেইলি ইনকিলাবের প্রতিবেদন অনুযায়ী, একটি সাইবার হামলার মাধ্যমে দেশের একটি ব্যাংক থেকে প্রায় ৪,০০০ এমএফএস (মোবাইল ফিন্যান্সিয়াল সার্ভিস) অ্যাকাউন্টে অর্থ স্থানান্তরের ঘটনা ঘটেছে। তবে এই ঘটনায় এনআরবি ব্যাংকের নাম সরাসরি উল্লেখ করা হয়নি।",
+    "দ্য ডেইলি স্টার এবং দৈনিক শিক্ষার প্রতিবেদন অনুযায়ী, দেশের ব্যাংকিং খাতে সাইবার নিরাপত্তা জোরদার করার প্রয়োজনীয়তা নিয়ে আলোচনা চলছে। অর্থমন্ত্রী জানিয়েছেন, অনলাইন ব্যাংকিং নিরাপত্তায় বড় কোনো সংকট নেই। তবে সাইবার হামলা মোকাবিলায় ব্যাংকগুলোর সক্ষমতা বাড়ানোর ওপর গুরুত্বারোপ করা হয়েছে।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Daily Star - Cyberattacks On Banks In Bangladesh | To fight off the hackers, our banks need more than an off switch",
+      "url": "https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916"
+    },
+    {
+      "title": "Dainik Shiksha - No major crisis in online banking security: Finance Minister",
+      "url": "https://www.dainikshiksha.com/en/news/no-major-crisis-in-online-banking-security-finance-minister-394724"
+    },
+    {
+      "title": "The Daily Inqilab - Cyberattack Triggers Fund Transfers to Nearly 4,000 MFS Accounts from a Single Bank",
+      "url": "https://en.dailyinqilab.com/cyberattack-triggers-fund-transfers-to-nearly-4000-mfs-accounts-from-a-single-bank/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nrb bank stolen funds recovered",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRonoVyHUrCQ0KRnCRmlVwn8kGFGOb__NrCrDGxiRAJd9FUThVyxvPR_B2ZBHU",
+    "source": "The Daily Star",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cyberattacks On Banks In Bangladesh | To fight off the hackers, our banks need more than an off switch",
+        "source": "The Daily Star",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRonoVyHUrCQ0KRnCRmlVwn8kGFGOb__NrCrDGxiRAJd9FUThVyxvPR_B2ZBHU"
+      },
+      {
+        "title": "No major crisis in online banking security: Finance Minister",
+        "source": "Dainik Shiksha",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrFPp5Jf_gJCo5ulMpvZRWgB15GGtV66WehR08--Dueh9kprn44wVN3PwW0qA"
+      },
+      {
+        "title": "Cyberattack Triggers Fund Transfers to Nearly 4,000 MFS Accounts from a Single Bank",
+        "source": "The Daily Inqilab",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-0FwCJLTA9qB-n0CIzxc466vXownI3d5FLuUjUkMAOpKxpAlLJ3mBD_S1DhA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "51802af882d73995",
+  "created_at": "2026-12-26T05:06:53.791568+05:30"
+}

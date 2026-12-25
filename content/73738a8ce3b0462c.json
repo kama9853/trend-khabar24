@@ -1,32 +1,42 @@
 {
-  "title": "El 'caso Montoro' se ralentiza ante la complejidad de los recursos judiciales",
-  "description": "La investigación judicial conocida como 'caso Montoro' enfrenta retrasos debido a la acumulación de recursos presentados por las defensas y dudas sobre la competencia jurisdiccional.",
+  "title": "El caso Montoro continuará bajo la jurisdicción del juzgado de Tarragona",
+  "description": "La investigación judicial conocida como el caso Montoro permanecerá en Tarragona tras resolverse la competencia territorial, descartando su traslado a Madrid.",
   "category": "Política",
-  "image_query": "Cristobal Montoro Spanish politics court building",
+  "image_query": "Cristóbal Montoro, Spanish courthouse, legal proceedings Spain",
   "keywords": [
     "caso Montoro",
-    "Cristóbal Montoro investigación",
-    "recursos judiciales caso Montoro",
-    "actualidad política España"
+    "juzgado de Tarragona",
+    "competencia territorial caso Montoro",
+    "investigación judicial Montoro"
   ],
   "paragraphs": [
-    "La instrucción del denominado 'caso Montoro' se encuentra actualmente ralentizada debido a una intensa actividad procesal. Según reportan medios como El País, la acumulación de recursos presentados por las defensas ha provocado un estancamiento en el avance de la causa, inundando el proceso de trámites burocráticos.",
-    "Paralelamente, el procedimiento judicial enfrenta una incertidumbre técnica respecto a la determinación de qué instancia debe asumir la competencia para investigar los hechos. De acuerdo con infoLibre, el caso se encuentra en una fase en la que se intenta despejar la incógnita sobre el órgano judicial encargado de liderar las diligencias."
+    "La investigación judicial vinculada al exministro Cristóbal Montoro seguirá tramitándose en Tarragona. Diversos medios han confirmado que se ha resuelto la cuestión de la competencia territorial, lo que implica que el caso no será trasladado a Madrid, tal como se había intentado anteriormente.",
+    "Tras la resolución sobre la competencia, se espera que el juez a cargo del caso proceda a citar a los principales imputados en el marco de esta causa judicial, según reportan fuentes como elDiario.es y La Vanguardia."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2
+    3,
+    4,
+    8
   ],
   "sources": [
     {
-      "title": "EL PAÍS - El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado”",
-      "url": "https://elpais.com/espana/2026-12-21/el-papeleo-inunda-el-caso-montoro-las-defensas-lo-han-paralizado.html"
+      "title": "elDiario.es - El caso Montoro espera a Montoro: con la competencia resuelta, el juez citará a los principales imputados",
+      "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html"
     },
     {
-      "title": "infoLibre - El 'caso Montoro' trata de despejar la incógnita sobre quién debe investigarlo",
-      "url": "https://www.infolibre.es/politica/caso-montoro-trata-despejar-incognita-debe-investigarlo_1_2242362.html"
+      "title": "La Vanguardia - La investigación del caso Montoro seguirá en manos del juez de Tarragona",
+      "url": "https://www.lavanguardia.com/politica/20261223/11715766/investigacion-caso-montoro-seguira-manos-juez-tarragona.html"
+    },
+    {
+      "title": "Fuentes Informadas - El caso Montoro se queda en Tarragona: fracasa el intento de llevarlo a Madrid - Fuentes Informadas",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWdfaW14Wm1fR3R3NEtCN3NUWnNOd3laQUJpdEFndmdyRGNYcXk5aWNWZ1RuMWxlLThKeW4tQjBKSG5GbGVsOHE0bmVQbWtSZzI4UzZnYTVDWmlablE3WTdjUDNrU0FnT0tHdEo1Y1RwdlZiMlhQYVcxYWNFaDYwcEFCYjV4LVdRSFliTGZpZ2c4WWUzVEloaEdTa2ZZMmxNcWM2OWFGTk1qd2M?oc=5"
+    },
+    {
+      "title": "BeritaJejaring.co.id - La Audiencia de Tarragona mantiene el caso Montoro - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN1dpUWwwSUtiVFFtVGp3N2UwY09Xb24xR2VqdmNWS0xwYkYyeUZ5eEVCYmJrZ1NlN1Ezb1BUa25mNENvV29zZVFKejdQa1FWUV9TM3UyTk9zaEpNQ3ZWZGw5STRDUUdFWDZEOGhnZm03UXhjZEd6MmwtMW1EUTJxT2dNTGdvNzVzQ1E?oc=5"
     }
   ],
   "published": false,
@@ -35,32 +45,32 @@
   "geo": "ES",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "cristóbal montoro",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sun, 20 Dec 2026 23:50:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 15:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9usximA4GBYdP8sSZqpSRP4eheLL4EfkUS6pXPekFk423NxZcJlN_0qsCQY",
-    "source": "EL PAÍS",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26UBZ4XfsI9mpoJyaZip8I3m8Ael6WYvk7UQBM7LhPtJAbB6AUWKqUvzPQIE",
+    "source": "elDiario.es",
     "publish_allowed": false,
     "related": [
       {
-        "title": "El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado”",
-        "source": "EL PAÍS",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9usximA4GBYdP8sSZqpSRP4eheLL4EfkUS6pXPekFk423NxZcJlN_0qsCQY"
+        "title": "El caso Montoro espera a Montoro: con la competencia resuelta, el juez citará a los principales imputados",
+        "source": "elDiario.es",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26UBZ4XfsI9mpoJyaZip8I3m8Ael6WYvk7UQBM7LhPtJAbB6AUWKqUvzPQIE"
       },
       {
-        "title": "El 'caso Montoro' trata de despejar la incógnita sobre quién debe investigarlo",
-        "source": "infoLibre",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp_219fxex5KuqtfdSW3RnH6U__PYokPJPBc7zRQ5hxdmoW7VBezVP1cjQ2_o"
+        "title": "Cuatro autos y una doctrina del Supremo: por qué el «caso Montoro» se queda en Tarragona y no viaja a Madrid",
+        "source": "Confilegal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5xIU3J1mCGrf3aq1Iri4k8vjYpiNykl4KzYI9clVQguMZH2Dq8mnbGfWmugo"
       },
       {
-        "title": "No ha sido este el comienzo soñado por Feijóo",
-        "source": "Vozpopuli",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9vi3Oz2ey_IfOSvsTpf_niLMTX_HF6s2GJJM1jt1bFKiBvDHQGnXSQI0czlw"
+        "title": "La investigación del caso Montoro seguirá en manos del juez de Tarragona",
+        "source": "La Vanguardia",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQbQewTOYfui7cpqq8085PIZbNE5KGRoNo-FAzTpIf0U58Cu4akcmAgaeL26Q"
       }
     ]
   },
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "slug": "73738a8ce3b0462c",
-  "created_at": "2026-12-21T14:12:18.386404+05:30"
+  "created_at": "2026-12-26T05:06:15.842909+05:30"
 }
