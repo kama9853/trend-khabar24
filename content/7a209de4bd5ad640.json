@@ -1,0 +1,67 @@
+{
+  "title": "Tensions rise as Iran faces international warnings and regional instability",
+  "description": "Amid reports of a tanker attack and ongoing regional conflict, international leaders have issued warnings to Iran as the nation continues to face scrutiny over its military activities.",
+  "category": "International News",
+  "image_query": "Iran military drone, Middle East oil tanker, international diplomacy",
+  "keywords": [
+    "Iran news",
+    "Middle East conflict",
+    "Iran tanker attack",
+    "international relations Iran",
+    "Iran military"
+  ],
+  "paragraphs": [
+    "Regional tensions have escalated following reports of a tanker attack near Oman, which the UK Maritime Trade Operations (UKMTO) stated resulted in multiple casualties. The incident occurs against a backdrop of broader instability in the Middle East, with reports of intercepted missiles and ongoing military posturing in the region.",
+    "International leaders have responded to the situation, with reports indicating that warnings have been issued regarding further potential strikes. Meanwhile, Iranian officials have maintained a defiant stance, asserting that the country will not surrender to external pressure or sanctions as it continues to showcase its military capabilities."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News - Breaking News, Latest News and Videos - Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    },
+    {
+      "title": "Gulf News - Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile",
+      "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iran news",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5D2FI163X4uZOlYGPiaQrpf_hAuaIYQC7AI_8A6Ml6WPJ3wENF-olEfd_wIQ",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5D2FI163X4uZOlYGPiaQrpf_hAuaIYQC7AI_8A6Ml6WPJ3wENF-olEfd_wIQ"
+      },
+      {
+        "title": "Trump issues chilling Christmas Eve warning to Iran: ‘They won’t be around very long’",
+        "source": "New York Post",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV0jV4G6IP6RHeufdqlhUtqK0gwEgLRc2mrnE8X_jsMhm21A7ThbZCCSQsZ34"
+      },
+      {
+        "title": "Middle East war: Trump warns Iran of further strikes as Saudi Arabia intercepts Houthi missile",
+        "source": "Gulf News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSItdR_NsvBLrqy8p-fZGjW580i2TUyqC9kd-X8dnw8vRvibenxAC5PJ_W6y84"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "7a209de4bd5ad640",
+  "created_at": "2026-12-25T08:10:59.874642+05:30"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "NHS Staff Continue Essential Care Across the UK This Christmas",
+  "description": "As the nation celebrates, NHS staff across the UK remain on duty to provide essential patient care throughout the Christmas period.",
+  "category": "Health",
+  "image_query": "NHS staff working Christmas Day, hospital ward, medical professionals",
+  "keywords": [
+    "NHS Christmas shift",
+    "working on Christmas Day",
+    "NHS heroes",
+    "hospital staff Christmas"
+  ],
+  "paragraphs": [
+    "Across the United Kingdom, medical professionals are continuing to provide essential services throughout the Christmas period. Staff at various NHS trusts are working through the holiday to ensure patients receive necessary care, with reports highlighting the dedication of those on the front line.",
+    "The commitment of healthcare workers remains a focal point of the season, as teams in locations including Warrington and across Northern Ireland continue their duties to support patients, emphasizing that illness does not pause for the holidays."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - What it's like to work the Christmas shift - by those on the NHS front line",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o"
+    },
+    {
+      "title": "Belfast Live - 'Illness doesn't take a holiday': Meet the staff putting patients first on Christmas Day",
+      "url": "https://www.belfastlive.co.uk/news/northern-ireland/illness-doesnt-take-holiday-meet-35099287"
+    },
+    {
+      "title": "Warrington Guardian - Meet the Warrington NHS heroes working on Christmas Day",
+      "url": "https://www.warringtonguardian.co.uk/news/26830276.warrington-hospital-staff-working-christmas-day-care-patients/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "christmas",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Thu, 24 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqA9K8-YR6eWNHEI21lDaq2BCEjwxovsER5Oc4s_MzRm1-llyyO7KkB0iSwuU",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqA9K8-YR6eWNHEI21lDaq2BCEjwxovsER5Oc4s_MzRm1-llyyO7KkB0iSwuU"
+      },
+      {
+        "title": "'Illness doesn't take a holiday': Meet the staff putting patients first on Christmas Day",
+        "source": "Belfast Live",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGmWXoRqmZL7TBcGCRFR1xehAi6RPv6QHgd0e6DhgwbVFumum8ZfCftWjeg64"
+      },
+      {
+        "title": "Meet the Warrington NHS heroes working on Christmas Day",
+        "source": "Warrington Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUdPQyAoonqtKd9yNp5mze7Tepl2ZqoBlBIxksIICBO5wKR-7iFvSFTAbEORQ"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "59bd277d690f6b3e",
+  "created_at": "2026-12-25T08:10:42.704098+05:30",
+  "image": {
+    "path": "images/59bd277d690f6b3e.jpg",
+    "image_version": 18,
+    "alt": "NHS Staff Continue Essential Care Across the UK This Christmas",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

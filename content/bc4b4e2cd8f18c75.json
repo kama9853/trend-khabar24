@@ -1,0 +1,89 @@
+{
+  "title": "NASA Identifies 'Christmas Tree' Star Cluster in Deep Space",
+  "description": "NASA has released imagery of a cosmic star cluster resembling a Christmas tree, located 2,500 light-years from Earth, as captured by the Chandra X-ray Telescope.",
+  "category": "Science",
+  "image_query": "NASA Christmas Tree star cluster space imagery",
+  "keywords": [
+    "NASA Christmas tree star cluster",
+    "cosmic Christmas tree space",
+    "Chandra X-ray Telescope Christmas tree",
+    "space news"
+  ],
+  "paragraphs": [
+    "NASA has unveiled a celestial formation known as a 'Christmas Tree' star cluster, situated approximately 2,500 light-years away from Earth. The discovery was documented by the Chandra X-ray Telescope, which captured the cluster's unique structure.",
+    "According to reports from the BBC and the Malay Mail, the space agency shared the imagery on the eve of the holiday, highlighting the cluster's resemblance to the festive decoration. PetaPixel further noted that the telescope also identified other space phenomena in the vicinity, including a formation referred to as 'Rudolph'."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo"
+    },
+    {
+      "title": "Malay Mail - Forget fairy lights: Nasa unveils a cosmic Christmas tree 2,500 light-years from Earth",
+      "url": "https://www.malaymail.com/news/life/2026/12/25/forget-fairy-lights-nasa-unveils-a-cosmic-christmas-tree-2500-light-years-from-earth/248395"
+    },
+    {
+      "title": "PetaPixel - Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
+      "url": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "christmas tree",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 24 Dec 2026 16:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeCN_yqy4Bf3qAlkEb5Ui8iB10uoAUbmB9yFocLHwfzH-Yg5UNfR4IWYHKA7s",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeCN_yqy4Bf3qAlkEb5Ui8iB10uoAUbmB9yFocLHwfzH-Yg5UNfR4IWYHKA7s"
+      },
+      {
+        "title": "Forget fairy lights: Nasa unveils a cosmic Christmas tree 2,500 light-years from Earth",
+        "source": "Malay Mail",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKoMQbLmbDUG2jiMEBB5xRYPn91CvcQecjM2gEnzvjRqACcFt2SI42Q5OgNaI"
+      },
+      {
+        "title": "Chandra X-ray Telescope Finds a Cosmic Christmas Tree and Rudolph in Space",
+        "source": "PetaPixel",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkCGAed3BqVOlABSVyPOVvQja0MjzchkW6_3PQO7BDRlImU-6V6zjZKRl_zxA"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "bc4b4e2cd8f18c75",
+  "created_at": "2026-12-25T08:11:53.763035+05:30",
+  "image": {
+    "path": "images/bc4b4e2cd8f18c75.jpg",
+    "image_version": 18,
+    "alt": "NASA Identifies 'Christmas Tree' Star Cluster in Deep Space",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 184,
+    "original_height": 274,
+    "output_width": 184,
+    "output_height": 274
+  }
+}

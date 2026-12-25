@@ -1,0 +1,89 @@
+{
+  "title": "Adoption d'animaux âgés : une tendance solidaire face aux défis économiques",
+  "description": "Alors que les refuges mettent en avant l'adoption de chiens seniors, le contexte économique actuel soulève des questions sur la gestion des coûts liés aux animaux de compagnie.",
+  "category": "Société",
+  "image_query": "senior dog in animal shelter",
+  "keywords": [
+    "adoption chien senior",
+    "refuge pour animaux",
+    "coût possession animal",
+    "adoption responsable"
+  ],
+  "paragraphs": [
+    "Plusieurs initiatives mettent en lumière l'importance de l'adoption de chiens âgés, offrant à ces animaux une fin de vie entourée d'affection. Des rapports récents soulignent des gestes touchants, comme celui d'un homme ayant choisi d'adopter les deux chiens les plus âgés d'un refuge, illustrant l'engagement croissant envers les seniors canins.",
+    "Parallèlement, le secteur fait face à des défis structurels. Selon le Boston Globe, la hausse des coûts liés à la possession d'un animal de compagnie et la situation économique actuelle pèsent sur les capacités d'accueil et d'adoption, créant une pression accrue sur les refuges dans certaines régions."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Davis Journal - Rescue provides loving, final homes for senior dogs",
+      "url": "https://www.davisjournal.com/2026/12/22/595390/rescue-provides-loving-final-homes-for-senior-dogs"
+    },
+    {
+      "title": "AOL.com - Man Walks Into Animal Shelter and Asks To Adopt the 2 Oldest Dogs, and Hearts Are Melting",
+      "url": "https://www.aol.com/articles/man-walks-animal-shelter-asks-200800000.html"
+    },
+    {
+      "title": "The Boston Globe - Blame the economy or soaring pet ownership costs, but Mass. has a dog problem",
+      "url": "https://www.bostonglobe.com/2026/12/24/metro/dog-adoption-massachusetts/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "adopt",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkpdTmm95nDnXm3iYZACHmYsOleknpft2RSMT0raefpc9UMXfErM3vBgmmlqs",
+    "source": "Davis Journal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rescue provides loving, final homes for senior dogs",
+        "source": "Davis Journal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkpdTmm95nDnXm3iYZACHmYsOleknpft2RSMT0raefpc9UMXfErM3vBgmmlqs"
+      },
+      {
+        "title": "Man Walks Into Animal Shelter and Asks To Adopt the 2 Oldest Dogs, and Hearts Are Melting",
+        "source": "AOL.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-4wHG_ZH2yp_LlCieuR1fI-_7iH5Gw8CNEbWoJIdQKhHnpifp76uidgZYE2o"
+      },
+      {
+        "title": "Blame the economy or soaring pet ownership costs, but Mass. has a dog problem",
+        "source": "The Boston Globe",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlIwNpZLa_H9mVbW4Q4UsCydJAhr1vqGCjz7Q7Ws4jMdhoCrN4Pa83eH--y_o"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "d697e32901ecdf5f",
+  "created_at": "2026-12-25T08:21:55.020337+05:30",
+  "image": {
+    "path": "images/d697e32901ecdf5f.jpg",
+    "image_version": 18,
+    "alt": "Adoption d'animaux âgés : une tendance solidaire face aux défis économiques",
+    "source": "Davis Journal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 207,
+    "original_height": 243,
+    "output_width": 207,
+    "output_height": 243
+  }
+}

@@ -1,20 +1,21 @@
 {
-  "title": "विराट कोहली को पाकिस्तान सुपर लीग में खेलने के लिए 462 करोड़ रुपये का ऑफर?",
-  "description": "पाकिस्तान सुपर लीग (PSL) में विराट कोहली के खेलने की खबरों और उन्हें 462 करोड़ रुपये के कथित ऑफर की सच्चाई जानें।",
+  "title": "पाकिस्तान सुपर लीग (PSL) पर उठे सवाल: खिलाड़ियों की मांग और घरेलू विरोध",
+  "description": "पाकिस्तान सुपर लीग (PSL) को लेकर खिलाड़ियों की वित्तीय मांगों और घरेलू स्तर पर हो रहे विरोध के बीच लीग की चुनौतियों पर एक रिपोर्ट।",
   "category": "Sports",
-  "image_query": "Virat Kohli cricket match, Pakistan Super League logo, cricket stadium",
+  "image_query": "Pakistan Super League cricket match, Haris Rauf, Babar Azam",
   "keywords": [
-    "विराट कोहली पाकिस्तान सुपर लीग",
-    "विराट कोहली 462 करोड़ ऑफर",
-    "PSL विराट कोहली खबर",
-    "पाकिस्तान सुपर लीग"
+    "पाकिस्तान सुपर लीग",
+    "PSL विवाद",
+    "हैरिस रऊफ PSL",
+    "बाबर आजम PSL",
+    "पाकिस्तान क्रिकेट समाचार"
   ],
   "paragraphs": [
-    "बीबीसी तमिल, हिंदू तमिल दिसई और दिनामणि की रिपोर्टों के अनुसार, पाकिस्तान सुपर लीग (PSL) में भारतीय क्रिकेटर विराट कोहली को खेलने के लिए 462 करोड़ रुपये का प्रस्ताव दिए जाने की चर्चा है। यह दावा हैदराबाद किंग्समैन टीम के मालिक फवाद सर्वर से जुड़ा बताया जा रहा है।",
-    "हालांकि, इन मीडिया रिपोर्ट्स में इस दावे की आधिकारिक पुष्टि नहीं की गई है और यह केवल एक कथित प्रस्ताव के रूप में सामने आया है। विराट कोहली या बीसीसीआई की ओर से इस संबंध में कोई आधिकारिक प्रतिक्रिया नहीं दी गई है।"
+    "बीबीसी की रिपोर्ट के अनुसार, पाकिस्तान सुपर लीग (PSL) में कई प्रमुख खिलाड़ियों के शामिल होने की चर्चा है, जिससे यह लीग अंतरराष्ट्रीय स्तर पर अपनी पहचान बनाने की कोशिश कर रही है। हालांकि, लीग के सामने कई आंतरिक चुनौतियां भी खड़ी हैं।",
+    "डेली थांथी के अनुसार, तेज गेंदबाज हैरिस रऊफ ने पीएसएल टीमों के खर्च करने के तरीके पर सवाल उठाते हुए खिलाड़ियों के लिए बेहतर वित्तीय मुआवजे की मांग की है। वहीं, पुथियथलैमुराई की रिपोर्ट के मुताबिक, पाकिस्तान के पूर्व खिलाड़ियों ने भी लीग के संचालन और बाबर आजम जैसे खिलाड़ियों की भूमिका को लेकर घरेलू स्तर पर विरोध जताया है।"
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
@@ -22,50 +23,68 @@
   ],
   "sources": [
     {
-      "title": "BBC - பாகிஸ்தான் சூப்பர் லீக்கில் கோலி விளையாட ரூ.462 கோடி தர தயார் என்று கூறும் ஃபவாத் சர்வர் யார்?",
-      "url": "https://www.bbc.com/tamil/articles/cm9d7d6858llo"
+      "title": "BBC - பாகிஸ்தான் சூப்பர் லீக்கில் இணையும் முன்னணி வீரர்கள் - ஐபிஎல் ஆதிக்கத்துக்கு சவால் விட முடியுமா?",
+      "url": "https://www.bbc.com/tamil/articles/crgj33dzjnw1o"
     },
     {
-      "title": "Hindu Tamil Thisai - ‘பாகிஸ்தான் சூப்பர் லீக் வந்தால் ரூ.462 கோடி’ - கோலிக்கு மெகா ஆஃபர்!",
-      "url": "https://www.hindutamil.in/news/sports/ready-to-pay-rs-462-crore-if-kohli-plays-in-the-pakistan-super-league-owner-of-the-hyderabad-kingsmen-team"
+      "title": "Daily Thanthi - “எங்களுக்கும் பணம் கொடுங்கள்” - பிஎஸ்எல் அணிகளுக்கு ஹாரிஸ் ராப் கோரிக்கை",
+      "url": "https://www.dailythanthi.com/sports/cricket/give-us-money-as-well-haris-raufs-blunt-remark-on-pakistan-super-leagues-spending-spree"
     },
     {
-      "title": "DinaMani - பாகிஸ்தான் சூப்பர் லீக்ஸ் தொடரில் விளையாட விராட் கோலிக்கு ரூ. 462 கோடி சம்பளமா?",
-      "url": "https://www.dinamani.com/sports/sports-news/2026/Dec/19/virat-kohli-gets-rs-462-cr-to-play-in-psl"
+      "title": "Puthiyathalaimurai - பாபர் அசாம் என்ன தக்காளித் தொக்கா ? PSL-க்கு சொந்த நாட்டிலேயே எதிர்ப்பு: முன்னாள் வீரர் போர்க்குரல்!",
+      "url": "https://www.puthiyathalaimurai.com/sports/opposition-to-psl-in-its-own-home-countryformer-player-raises-his-voice-in-protest"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "hi",
   "country": "India",
   "geo": "IN",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "பாகிஸ்தான் சூப்பர் லீக்",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Sun, 20 Dec 2026 17:20:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 18:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKfkcR6U2DV-5ACp_L8aGAjcEnflPc7Z5daOUfX5lHu8fbVZ-Ttb99fbCoAqI",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2lSLNwAde7dT1a3f-2hK-eQpKC3vAVSgUXFLcLLTrDOuc391TvyIersqoEk",
     "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "பாகிஸ்தான் சூப்பர் லீக்கில் கோலி விளையாட ரூ.462 கோடி தர தயார் என்று கூறும் ஃபவாத் சர்வர் யார்?",
+        "title": "பாகிஸ்தான் சூப்பர் லீக்கில் இணையும் முன்னணி வீரர்கள் - ஐபிஎல் ஆதிக்கத்துக்கு சவால் விட முடியுமா?",
         "source": "BBC",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKfkcR6U2DV-5ACp_L8aGAjcEnflPc7Z5daOUfX5lHu8fbVZ-Ttb99fbCoAqI"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz2lSLNwAde7dT1a3f-2hK-eQpKC3vAVSgUXFLcLLTrDOuc391TvyIersqoEk"
       },
       {
-        "title": "‘பாகிஸ்தான் சூப்பர் லீக் வந்தால் ரூ.462 கோடி’ - கோலிக்கு மெகா ஆஃபர்!",
-        "source": "Hindu Tamil Thisai",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKz8-YFV-42UVlrwAmUEliHS3soWVapnc18ftmiJCEZ_p9_0bwO5dNGgCHYMg"
+        "title": "“எங்களுக்கும் பணம் கொடுங்கள்” - பிஎஸ்எல் அணிகளுக்கு ஹாரிஸ் ராப் கோரிக்கை",
+        "source": "Daily Thanthi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAX-oqkIkPYaLfePy6e27GSvRiWfgh0q4WoLnW_xNu2MYtyOJctCTMLZjWxvg"
       },
       {
-        "title": "பாகிஸ்தான் சூப்பர் லீக்ஸ் தொடரில் விளையாட விராட் கோலிக்கு ரூ. 462 கோடி சம்பளமா?",
-        "source": "DinaMani",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKjgXzPud8g9fybzGfw0p1-L_K5cDT_E7B45JTdA_-uptWmce1DB2OexMs98U"
+        "title": "பாபர் அசாம் என்ன தக்காளித் தொக்கா ? PSL-க்கு சொந்த நாட்டிலேயே எதிர்ப்பு: முன்னாள் வீரர் போர்க்குரல்!",
+        "source": "Puthiyathalaimurai",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn86Vrm8JJ3HcMWtOTy5Mc-OoltfPfn_IOlBj3Yfi63kwac-aL17IcjQq24r0"
       }
     ]
   },
-  "date": "2026-12-21",
+  "date": "2026-12-25",
   "slug": "7229704abd3772db",
-  "created_at": "2026-12-21T07:25:37.169872+05:30"
+  "created_at": "2026-12-25T08:16:27.968030+05:30",
+  "image": {
+    "path": "images/7229704abd3772db.jpg",
+    "image_version": 18,
+    "alt": "पाकिस्तान सुपर लीग (PSL) पर उठे सवाल: खिलाड़ियों की मांग और घरेलू विरोध",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

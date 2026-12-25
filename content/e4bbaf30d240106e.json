@@ -1,0 +1,85 @@
+{
+  "title": "Météo pour demain : Prévisions et conditions météorologiques",
+  "description": "Consultez les dernières informations sur les prévisions météo pour demain, incluant les tendances nuageuses et les précipitations attendues.",
+  "category": "Météo",
+  "image_query": "weather forecast, clouds and rain, meteorological map",
+  "keywords": [
+    "météo pour demain",
+    "prévisions météorologiques",
+    "temps nuageux",
+    "précipitations",
+    "bulletin météo"
+  ],
+  "paragraphs": [
+    "Les prévisions météorologiques pour la journée de demain indiquent un ciel majoritairement nuageux accompagné de précipitations pluvieuses, selon les rapports de Dukagjini. Dans les zones d'altitude, des chutes de neige sont également attendues.",
+    "Par ailleurs, le site Periskopi a également publié des prévisions pour la journée de vendredi, bien que les détails spécifiques sur les conditions locales varient selon les régions géographiques couvertes par les différentes sources."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Periskopi - Prévisions météo pour vendredi",
+      "url": "https://periskopi.com/fr/2026/12/previsions-meteo-vendredi"
+    },
+    {
+      "title": "www.dukagjini.com - Aujourd’hui, le temps sera nuageux avec des précipitations pluvieuses ; de la neige est attendue dans les zones d’altitude",
+      "url": "https://www.dukagjini.com/fr/2026/12/temps-nuageux-precipitations-pluvieuses-neige-attendue-zones-daltitude/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "météo pour demain",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Thu, 24 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApNKTdi7ybvhVvFWf5i4ldu5CPmmOYO3ljCwwdT6Vqs_tCxw7DEBlPohoITI",
+    "source": "Periskopi",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Prévisions météo pour vendredi",
+        "source": "Periskopi",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQApNKTdi7ybvhVvFWf5i4ldu5CPmmOYO3ljCwwdT6Vqs_tCxw7DEBlPohoITI"
+      },
+      {
+        "title": "Brouillard le matin, pluie et neige le soir – prévisions météo pour aujourd’hui",
+        "source": "Periskopi",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpvPNnU6B2ka_7rn0JuJez-Fq92gFUnMZExyVhiZM_Vpaj1AyE4pZjy_5pvN0"
+      },
+      {
+        "title": "Aujourd’hui, le temps sera nuageux avec des précipitations pluvieuses ; de la neige est attendue dans les zones d’altitude",
+        "source": "www.dukagjini.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhtOasA5xByJ4k1Jz-1wM4VGmdx-hR3HsUJJOJTcKGXt98M7LtnnVwuIsjssQ"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e4bbaf30d240106e",
+  "created_at": "2026-12-25T08:07:44.978796+05:30",
+  "image": {
+    "path": "images/e4bbaf30d240106e.jpg",
+    "image_version": 18,
+    "alt": "Météo pour demain : Prévisions et conditions météorologiques",
+    "source": "Periskopi",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 296,
+    "original_height": 171,
+    "output_width": 296,
+    "output_height": 171
+  }
+}

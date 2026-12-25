@@ -1,0 +1,71 @@
+{
+  "title": "Extreme Cold Forecast for Irkutsk Region",
+  "description": "Meteorologists warn of severe freezing temperatures in the Irkutsk region, with forecasts predicting extreme cold reaching -47 degrees Celsius.",
+  "category": "Weather",
+  "image_query": "Irkutsk winter landscape, extreme cold weather, snow covered street",
+  "keywords": [
+    "Irkutsk weather forecast",
+    "extreme cold Irkutsk",
+    "Irkutsk temperature December",
+    "weather in Irkutsk region"
+  ],
+  "paragraphs": [
+    "Meteorologists have issued warnings for the Irkutsk region as temperatures are expected to drop significantly. According to reports from Irk.ru, forecasts for December 24 indicate that temperatures could plummet to as low as -47 degrees Celsius.",
+    "Further reports from Usolie.Info and Pogoda Mail confirm that weather experts are monitoring the situation closely, identifying the coldest days expected for the region throughout the month of December."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Твой Иркутск - Морозы до -47 прогнозируют в Иркутской области 24 декабря",
+      "url": "https://www.irk.ru/news/20261223/frost/"
+    },
+    {
+      "title": "Погода Mail - Синоптики рассказали, какой день станет самым холодным в декабре в Иркутске",
+      "url": "https://pogoda.mail.ru/news/73581919/"
+    },
+    {
+      "title": "Usolie.Info - Синоптики рассказали о погоде в Иркутской области на 25 декабря",
+      "url": "https://usolie.info/news/109859"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "погода завтра",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 18:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKLAlKPRTQa-tRC1k4P0GZlZeVokWpycdrNeli2Rdwk2ve_juTrP6TSwCi_qg",
+    "source": "Твой Иркутск",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Морозы до -47 прогнозируют в Иркутской области 24 декабря",
+        "source": "Твой Иркутск",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKLAlKPRTQa-tRC1k4P0GZlZeVokWpycdrNeli2Rdwk2ve_juTrP6TSwCi_qg"
+      },
+      {
+        "title": "Синоптики рассказали, какой день станет самым холодным в декабре в Иркутске",
+        "source": "Погода Mail",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqRi_G2cpRi_LTZt8UyEGZ0du39HxKrvdf7hl42DsCzSFNBtrNuOLwESn53lA"
+      },
+      {
+        "title": "Синоптики рассказали о погоде в Иркутской области на 25 декабря",
+        "source": "Usolie.Info",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qMyw7BjTTlJZwSumYAzn8bfLD4dd1mlUb126dYk3Uh1cpWQf737Rj158MX0"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "5eb5cba4243143c5",
+  "created_at": "2026-12-25T08:10:51.032059+05:30"
+}

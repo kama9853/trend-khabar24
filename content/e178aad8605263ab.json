@@ -1,0 +1,71 @@
+{
+  "title": "Weather Forecast and Temperature Changes in Egypt",
+  "description": "Meteorological reports indicate upcoming weather shifts in Egypt, including warnings of fog and significant temperature drops.",
+  "category": "Weather",
+  "image_query": "Egypt weather forecast, meteorological map, climate change",
+  "keywords": [
+    "الطقس غدًا",
+    "حالة الطقس في مصر",
+    "توقعات الأرصاد الجوية",
+    "انخفاض درجات الحرارة"
+  ],
+  "paragraphs": [
+    "Meteorological authorities in Egypt have issued warnings regarding weather conditions, specifically highlighting the presence of fog and a notable decrease in temperatures. According to reports from Sada El Balad and Roayah News, citizens are advised to remain cautious due to these atmospheric changes.",
+    "Further reports from Masrawy indicate a significant shift in temperature, noting a potential drop of six degrees as the weather transitions from warmer conditions to colder temperatures. These forecasts cover the coming days, with authorities monitoring the situation closely."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "صدى البلد - طقس الأيام المقبلة: تعرف على خريطة الظواهر الجوية حتى الثلاثاء",
+      "url": "https://www.elbalad.news/7230772"
+    },
+    {
+      "title": "شبكة رؤية الإخبارية - حالة الطقس غدًا في مصر.. الأرصاد تحذر من الشبورة وانخفاض الحرارة",
+      "url": "https://roayahnews.com/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%BA%D8%AF%D9%8B%D8%A7-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86/"
+    },
+    {
+      "title": "Masrawy - من دفء الخميس إلى برد الجمعة.. الحرارة تهبط 6 درجات دفعة واحدة",
+      "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/25/3099044/%D9%85%D9%86-%D8%AF%D9%81%D8%A1-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A5%D9%84%D9%89-%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%AA%D9%87%D8%A8%D8%B7-6-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%AF%D9%81%D8%B9%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "الطقس غدًا",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjWuf1u3n0XzcQEu_oYlyQM7FYLCkqvcipa7KHhY_YNtwdwelG0gRBSs6OY3g",
+    "source": "صدى البلد",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "طقس الأيام المقبلة: تعرف على خريطة الظواهر الجوية حتى الثلاثاء",
+        "source": "صدى البلد",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjWuf1u3n0XzcQEu_oYlyQM7FYLCkqvcipa7KHhY_YNtwdwelG0gRBSs6OY3g"
+      },
+      {
+        "title": "حالة الطقس غدًا في مصر.. الأرصاد تحذر من الشبورة وانخفاض الحرارة",
+        "source": "شبكة رؤية الإخبارية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgnNqlTUDGTNSfEocmI9jeaUogURVWnHj-nwbnfE59FobTYje8K8kIgkKs1lw"
+      },
+      {
+        "title": "من دفء الخميس إلى برد الجمعة.. الحرارة تهبط 6 درجات دفعة واحدة",
+        "source": "Masrawy",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bfzmBEbz4uFIsUB0Aa5_Ccsm5QoQruGOZSayBoOiwaOq0azfl8nTxCgPHRI"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e178aad8605263ab",
+  "created_at": "2026-12-25T08:12:02.029709+05:30"
+}

@@ -1,30 +1,45 @@
 {
-  "title": "Ricky Martin y su conexión con los fans: el secreto de su éxito",
-  "description": "El artista Ricky Martin comparte detalles sobre la relación duradera con sus seguidores, quienes mantienen su apoyo incondicional a lo largo de su carrera.",
+  "title": "Ricky Martin celebra su 55 cumpleaños: un repaso a su trayectoria",
+  "description": "El artista internacional Ricky Martin cumple 55 años este 24 de diciembre, celebrando una exitosa carrera en la música y su vida personal.",
   "category": "Entretenimiento",
-  "image_query": "Ricky Martin performing on stage",
+  "image_query": "Ricky Martin portrait",
   "keywords": [
-    "Ricky Martin",
-    "Ricky Martin fans",
-    "carrera de Ricky Martin",
-    "noticias Ricky Martin"
+    "Ricky Martin cumpleaños",
+    "Ricky Martin 55 años",
+    "carrera Ricky Martin",
+    "biografía Ricky Martin"
   ],
   "paragraphs": [
-    "El cantante Ricky Martin ha revelado recientemente cuál es su secreto para mantener una conexión tan estrecha con sus seguidores, logrando que el cariño de su público se mantenga intacto como el primer día, según reporta Cadena Dial.",
-    "A pesar de la constante evolución en la industria musical, el artista puertorriqueño continúa siendo una figura central para sus fans, quienes siguen respaldando su trayectoria artística con la misma intensidad que en sus inicios."
+    "El cantante y figura del pop latino, Ricky Martin, celebra este 24 de diciembre su 55 cumpleaños. La fecha es especialmente significativa, ya que coincide con el aniversario de nacimiento de su hija, Lucía, según reporta HOLA.",
+    "Con una trayectoria que abarca cuatro décadas, el artista ha sido reconocido por su impacto en la música pop a nivel mundial, desde sus inicios en el grupo Menudo hasta consolidarse como una estrella internacional con éxitos como 'Livin' la Vida Loca' y 'Vente Pa' Ca', tal como destacan diversas fuentes informativas."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    4
+    1,
+    2,
+    6,
+    10
   ],
   "sources": [
     {
-      "title": "Cadena Dial - El secreto de Ricky Martin para que sus fans lo amen como el primer día: Él mismo lo cuenta - Cadena Dial",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNHRUQjVUdk44dm8xLVFCd3hET0h6ZFVuVE1ETjc2V0JxNjdtdFdUazVaeV8zclB5QS14c3NNd1ItTHJjU0VCYlFkVEx1NW1SaWc1dGdYTWJrNWJfeTVoYjRKMkdSTTFVcU84UVVySHgxUU91WEpFUTFpOFR6LVUzQkZ0OFBKNDctWnVIUHJiWVZrQ05xRGoyMDNyVDFDNXBNVVJRcW56Uk1TNkF1SVpfLTgwWU50TGtMaVZaNlVyZnBnN1ZPNDdvbTFHUkVVdmPSAdQBQVVfeXFMTzZzMVBOb1RpejJPbkZBQS1RVURORWZJWkRxdl93aDd0YlpNdkhUSzVHcVJRLU1wZ1g1Tkh6RzFFZl9mSldmbnlNajdHb0pOTXVNRWFHRHA3S1FzSGhab0o1OS1QWHVNUFJ5Vlh1NVRnRFIwTXotallzQ1ZxMnl3OGN3eVF2RXBRZVl6YW81VlVRVjc3djhfVHVCd01DMDJyRExkUTBNU3dUVjFobXZSYmx0MGl3eEtHdEg5ZjJJN0llNDZVMkc1ajZjRkcyNXdYUmNmbjY?oc=5"
+      "title": "HOLA - Ricky Martin celebra sus 55 años en una fecha que comparte con su hija Lucía",
+      "url": "https://www.hola.com/us-es/celebrities/20261224942916/ricky-martin-hija-lucia-cumpleanos-mismo-dia-pastel-festejos/"
+    },
+    {
+      "title": "Cadena 100 - Ricky Martin cumple 55 años y en Nochebuena tenemos cinco motivos para bailar sin parar: de 'Livin' la Vida Loca' a 'Vente Pa' Ca'",
+      "url": "https://www.cadena100.es/al-dia/noticias/ricky-martin-cumple-55-anos-nochebuena-cinco-motivos-bailar-parar-livin-vida-loca-vente-pa-ca-20261224_160124.html"
+    },
+    {
+      "title": "El Universo - Ricky Martin cumple 55 años en Navidad: cuatro décadas de música, éxitos y ritmo latino - El Universo",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV09sSGJRcmZQSEpLRExfVUZLQ3JRTncyYmtfQk91YTJncVc1eVBfTlgzSHU4VUNIWC15LWFQY0M5VC1qRW5xWmx4QlNYc0NYelRJYVhJUnZBVmZXWmMzckJLcHVaVnk1bV9UX1YwdWZsU1NFTVJiN2Z6VVM5VWVnUnZteHpiYmlEYVVHcmlaSFY1WjItUG5NM2FEUzRpVW5DMEp5eVhqU1FBRHJ4Z3hOYnJfRFJvYm9BSHEyXzhubmZjdWh1REhxcng2NFV2dGpfdDhkcGFyTdIB6wFBVV95cUxQQlpLLWtXY3ZzaGsyeHpQcTJ6RDd4S1RJYUVQQ1FlRFF2SXBoOTlIY0d0NlZsZkZfXzk5MllYMzNYVXpxTHZ2Z1pRMG5kZVNqdVR3cGwwR3JaTUNWQXJoV05DSHpwZ2w0cjlKcHdiM3FVMVlUdkVKZ1BQR2h1YzJ3MUN0VVl2VGZHTWlabHluMk9HdW1zelNlNm8xZHFDeUFQclRMb3l3OUlGTWstTWZaMDNsOVNmZGVzbUVhcGdQS2hCemdTU0VCdEVCQmpFSkU4M0tTRU5qbEQtRzFxZmo4dmw1Wkx2UFFKM3I4?oc=5"
+    },
+    {
+      "title": "Cadena 3 Argentina - Ricky Martin cumple 55 años: de Menudo a convertirse en figura mundial del pop latino - Cadena 3 Argentina",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNDRib09JVjFJeWxrckwwb1JRTFA4OWYyNk1HSG9MeEQ2WjdVTzEtWllrM2sxdW9mYVFRRENNU2xUMXJiZGlTS2lmR0RUZDMwdFZGUGNTTXNZRndEREdQb1VIRGpaQ0hDeDBNTHZCVFhLOXZGdEpWTURnUmhfaEp2RS1PanJuUzl2akM2RTJZLUt0U3N6NmtDTlJjWGg0ZmRWa2Y0T1YzUnVfcWFNUmFCQ0tUWUJfRDVURFhqcU91SGVabFVCRHJWQmJEa9IB0AFBVV95cUxNRGNPUHk3UUUyZnNiNHZEY0ZsaDFseUZFVGEtQXlFYXRuSDBXVnNYQnhhNFlQci1nUC01UFhROV9ES3gwTVpfcHItS0R4RkdkdXpGdkoyS0M0RmQwQ2E0bFV4Yi1oeHBIRUJJSmctb0xfMEpFM2VNM1FWbGtNVzBkcjY0a3gtSTJYajFOamk2cnExV3ViQWtZOGRvRmtLeXVXVmR4MDJ1ZmV2NnBnTzBFa1h4Qm9ERnRyalE1ZUZiVmo0cFo4b0hQOU92Z09RelRs?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "es",
   "country": "Spain",
   "geo": "ES",
@@ -32,30 +47,48 @@
   "topic": "ricky martin",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 19 Dec 2026 15:50:00 -0800",
+  "trend_date": "Thu, 24 Dec 2026 16:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh75hmqZ1PLHDj2ZsNnLRsGZ8GtlPKn0ly-oOsKJW2ZqIUJU8TqOHIWsiZFRE",
-    "source": "Variety",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoSYSWIgQQDB79d-_eJJVLzx5J62vZmqPtx4q499pu-BrrLK6WQyFcgDGayo4",
+    "source": "HOLA",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Andy Cohen and Anderson Cooper Officially Returning to CNN for 10th New Year’s Eve Special Together",
-        "source": "Variety",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh75hmqZ1PLHDj2ZsNnLRsGZ8GtlPKn0ly-oOsKJW2ZqIUJU8TqOHIWsiZFRE"
+        "title": "Ricky Martin celebra sus 55 años en una fecha que comparte con su hija Lucía",
+        "source": "HOLA",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoSYSWIgQQDB79d-_eJJVLzx5J62vZmqPtx4q499pu-BrrLK6WQyFcgDGayo4"
       },
       {
-        "title": "CNN's 'New Year's Eve Live' To Feature Performances By Tim McGraw, Ashe & More",
-        "source": "RTTNews",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsBnkKHk1xYHgqDJ7rQvzGJYnEe1OJPU_iFUgc0YxIrQ8yiYDZssLu8rphbY8"
+        "title": "Ricky Martin cumple 55 años y en Nochebuena tenemos cinco motivos para bailar sin parar: de 'Livin' la Vida Loca' a 'Vente Pa' Ca'",
+        "source": "Cadena 100",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQxih_yLfbOWZAcvb9d7EFleROQrx3kHW6AoEn3DlZqbO5QE8hmkiwolFX-o"
       },
       {
-        "title": "CNN Expands New Years Eve Coverage for 2027 Celebration",
-        "source": "bsinews.id",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzYVft8eMUzru5KmV9XXXS4YEOhQhlzYobz4GqmB6NX0HUGEDXukAopPiCPb4"
+        "title": "Ricky Martin cumple 55 años: por qué nadie domina la elegancia masculina como él",
+        "source": "Infobae",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0zLKD4orcY31xUzgOZWuI5dyGTCaFcppXEkC8Qv85f18ZzvWWqpwJH1RDBMk"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-25",
   "slug": "93091b54702c283f",
-  "created_at": "2026-12-20T05:58:50.974704+05:30"
+  "created_at": "2026-12-25T08:17:10.612282+05:30",
+  "image": {
+    "path": "images/93091b54702c283f.jpg",
+    "image_version": 18,
+    "alt": "Ricky Martin celebra su 55 cumpleaños: un repaso a su trayectoria",
+    "source": "HOLA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

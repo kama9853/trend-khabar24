@@ -1,0 +1,89 @@
+{
+  "title": "UNESCO Warns of High Probability of Mediterranean Tsunami",
+  "description": "UNESCO has issued a warning regarding the high likelihood of a tsunami occurring in the Mediterranean region within the next 30 years.",
+  "category": "Science and Environment",
+  "image_query": "Mediterranean Sea, UNESCO headquarters, tsunami warning sign, ocean waves",
+  "keywords": [
+    "Mediterranean tsunami warning",
+    "UNESCO tsunami risk",
+    "tsunami probability Mediterranean",
+    "natural disaster warning"
+  ],
+  "paragraphs": [
+    "UNESCO has issued a warning regarding the risk of a tsunami in the Mediterranean Sea, with reports suggesting that the probability of such an event occurring within the next 30 years is close to 100%.",
+    "The warning, cited by Science Daily and KarloBag.eu, highlights the potential for significant wave activity in the region. While these reports focus on the Mediterranean, global tsunami preparedness remains a subject of ongoing international attention, including recent funding pledges for warning systems and reflections on the anniversary of the 2004 Indian Ocean tsunami."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Science Daily - UNESCO warns that a Mediterranean tsunami is inevitable",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm"
+    },
+    {
+      "title": "KarloBag.eu - Mediterranean tsunami risk: UNESCO issues warning",
+      "url": "https://karlobag.eu/en/technology/unesco-warns-of-near-certain-mediterranean-tsunami-risk-as-waves-could-reach-the-kqjay/"
+    },
+    {
+      "title": "UA.NEWS - UNESCO: Probability of a tsunami in the Mediterranean within 30 years is close to 100% — ScienceDaily",
+      "url": "https://ua.news/en/dovkolo-svitu/iunesko-imovirnist-tsunami-v-seredzemnomu-mori-za-30-rokiv-blizka-do-100-sciencedaily"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tsunami",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 24 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsq5enWVGfs0fmmL3YJHiklRSfzjP0eAZPukOx7q21zNA2k9LaeHoenMIcf4I",
+    "source": "Science Daily",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+        "source": "Science Daily",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsq5enWVGfs0fmmL3YJHiklRSfzjP0eAZPukOx7q21zNA2k9LaeHoenMIcf4I"
+      },
+      {
+        "title": "Mediterranean tsunami risk: UNESCO issues warning",
+        "source": "KarloBag.eu",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPif6E9p9JnqYThBTyXsdUFsmiLX6EvuRGr0MyEtxn7ZQ_yaD5v6GohbQMmWQ"
+      },
+      {
+        "title": "UNESCO: Probability of a tsunami in the Mediterranean within 30 years is close to 100% — ScienceDaily",
+        "source": "UA.NEWS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5_CJlOKv1QsIUO4mn5z3aBqy3CB3fG-qPiq3-pS6Lj2kCFfRjZ195TYULGpw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "f265bb8ca2fbb31b",
+  "created_at": "2026-12-25T08:12:10.549172+05:30",
+  "image": {
+    "path": "images/f265bb8ca2fbb31b.jpg",
+    "image_version": 18,
+    "alt": "UNESCO Warns of High Probability of Mediterranean Tsunami",
+    "source": "Science Daily",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "ボートレース宮島で注目レーサーが躍動、前検や調整で好感触",
+  "description": "ボートレース宮島で開催されるレースに向け、吉原快誓や小宮涼雅、松本一毅ら注目レーサーの近況や調整状況をまとめました。",
+  "category": "スポーツ",
+  "image_query": "boat race Miyajima, Japanese boat racer, motorboat racing",
+  "keywords": [
+    "ボートレース宮島",
+    "宮島競艇",
+    "吉原快誓",
+    "小宮涼雅",
+    "松本一毅"
+  ],
+  "paragraphs": [
+    "ボートレース宮島において、出場レーサーたちの調整が順調に進んでいる。マクールによると、ルーキーの吉原快誓が前検から軽快な動きを見せており、地元選手の小宮涼雅はエース候補のエンジンに対して好感触を得ていると報じられている。",
+    "また、東スポWEBによると、松本一毅は2節連続で優出中と好調を維持しており、「早い段階で仕上げられたのは大きかった」と現在の仕上がりについてコメントしている。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - ルーキー吉原快誓が前検から軽快な動きを披露/ボートレース宮島（マクール）",
+      "url": "https://news.yahoo.co.jp/articles/dd8cb4970ea8954b03f6914fa1ac6c85dac42643"
+    },
+    {
+      "title": "競艇マクール - 地元・小宮涼雅がエース候補のエンジンに好感触",
+      "url": "https://sp.macour.jp/news/197832/"
+    },
+    {
+      "title": "東スポWEB - 【宮島ボート】松本一毅 ２節連続優出中と好調モード「早い段階で仕上げられたのは大きかった」",
+      "url": "https://www.tokyo-sports.co.jp/articles/-/414368"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "宮島競艇",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 24 Dec 2026 18:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScQAXMTfDww0AaUUdY3kGdtQFqkXssVJQs_VHIYkzlo2qNDmjs7BrwbeGOlJE",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ルーキー吉原快誓が前検から軽快な動きを披露/ボートレース宮島（マクール）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScQAXMTfDww0AaUUdY3kGdtQFqkXssVJQs_VHIYkzlo2qNDmjs7BrwbeGOlJE"
+      },
+      {
+        "title": "地元・小宮涼雅がエース候補のエンジンに好感触",
+        "source": "競艇マクール",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1kjReMS46MxiN-jkL907oqITSNTvw5GSoiZ1CYcH6Fg0cgRgKvpImvfjb2B0"
+      },
+      {
+        "title": "【宮島ボート】松本一毅 ２節連続優出中と好調モード「早い段階で仕上げられたのは大きかった」",
+        "source": "東スポWEB",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuQSTXa_VD40q6IAfAnxLJzRzbkmP7XIN4nHXPnN3x8gakdEOL6ETdquz7yok"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "0b8f6375ccc9fb40",
+  "created_at": "2026-12-25T08:19:12.099640+05:30",
+  "image": {
+    "path": "images/0b8f6375ccc9fb40.jpg",
+    "image_version": 18,
+    "alt": "ボートレース宮島で注目レーサーが躍動、前検や調整で好感触",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
