@@ -1,0 +1,89 @@
+{
+  "title": "Singapur presenta su primer F-35B, el modelo de caza que interesa a la Armada española",
+  "description": "Singapur ha presentado oficialmente su primer caza F-35B, convirtiéndose en el quinto operador de este modelo, una aeronave que también es objeto de interés para la Armada española.",
+  "category": "Defensa",
+  "image_query": "Lockheed Martin F-35B Lightning II aircraft",
+  "keywords": [
+    "F-35B",
+    "Lockheed Martin F-35",
+    "Armada española",
+    "Singapur defensa"
+  ],
+  "paragraphs": [
+    "Singapur ha presentado formalmente su primer caza F-35B, consolidando su posición como el quinto operador internacional de esta aeronave de despegue corto y aterrizaje vertical. Según informan medios especializados como Infodefensa y Defensa.com, la adquisición de este modelo es de particular interés para la Armada española, que busca un sustituto para sus capacidades de ala fija embarcadas.",
+    "Aunque el hito marca un paso importante para la modernización de las fuerzas aéreas de Singapur, se estima que las unidades no estarán operativas en el país hasta el año 2029, según reporta Aviación Digital. El F-35B continúa siendo una pieza clave en las estrategias de defensa global, destacando su versatilidad para operar en plataformas navales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Infodefensa - Singapur presenta su primer F-35B, el caza embarcable que quiere la Armada española",
+      "url": "https://www.infodefensa.com/texto-diario/mostrar/6143050/singapur-presenta-primer-f-35b-caza-embarcable-quiere-armada-espanola"
+    },
+    {
+      "title": "Defensa.com - Singapur se convertirá en el quinto operador del F-35B",
+      "url": "https://www.defensa.com/africa-asia-pacifico/singapur-convertira-quinto-operador-f-35b"
+    },
+    {
+      "title": "Aviación Digital - Singapur estrena su primer F-35B, aunque no llegará a casa hasta 2029",
+      "url": "https://aviaciondigital.com/f-35b-singapur-primer-caza/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lockheed martin f-35 lightning ii",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 08:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW5dP5SHOf2HfIva_lU5Nz8fhsKejtauwJ4jaVqN38UZ9hGZr5AYKbJANXCU",
+    "source": "Infodefensa",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Singapur presenta su primer F-35B, el caza embarcable que quiere la Armada española",
+        "source": "Infodefensa",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW5dP5SHOf2HfIva_lU5Nz8fhsKejtauwJ4jaVqN38UZ9hGZr5AYKbJANXCU"
+      },
+      {
+        "title": "Singapur se convertirá en el quinto operador del F-35B",
+        "source": "Defensa.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGkLBztGjxlhOaFl64o5zHGiPsrwb3ti-oT6-u73ZA4qvS6H9kUQ3Vw1J3o4o"
+      },
+      {
+        "title": "Singapur estrena su primer F-35B, aunque no llegará a casa hasta 2029",
+        "source": "Aviación Digital",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5FJDVMBqQc5N-Y2xKlaGlGq-S0oUtcCm99IK0mgxocYN_3yM70USJVxNJQc8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "3074a45449dc3e03",
+  "created_at": "2026-12-25T22:30:51.619826+05:30",
+  "image": {
+    "path": "images/3074a45449dc3e03.jpg",
+    "image_version": 18,
+    "alt": "Singapur presenta su primer F-35B, el modelo de caza que interesa a la Armada española",
+    "source": "Infodefensa",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

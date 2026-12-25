@@ -1,0 +1,94 @@
+{
+  "title": "Ladendieb in Bautzen durch Passanten gestellt",
+  "description": "In Bautzen konnte ein mutmaßlicher Ladendieb dank des Eingreifens von Passanten festgehalten werden, nachdem er zuvor einen Mitarbeiter angegriffen hatte.",
+  "category": "Nachrichten",
+  "image_query": "Bautzen city street, police tape, German police car",
+  "keywords": [
+    "Bautzen Ladendieb",
+    "Ladendiebstahl Bautzen",
+    "Passanten stellen Dieb",
+    "Polizeimeldung Bautzen"
+  ],
+  "paragraphs": [
+    "In Bautzen kam es zu einem Vorfall, bei dem ein mutmaßlicher Ladendieb durch das beherzte Eingreifen von Passanten gestellt werden konnte. Wie unter anderem 'Die Sachsen News' und 'Antenne Sachsen' berichten, leistete der Tatverdächtige Widerstand und verletzte dabei einen Mitarbeiter sowie einen der helfenden Passanten.",
+    "Der Vorfall wurde von mehreren Medien, darunter 'WELT' und 'STERN.de', aufgegriffen. Weitere Details zum Tathergang oder zum Zustand der verletzten Personen wurden in den vorliegenden Berichten nicht weiter spezifiziert."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "WELT - Ladendieb mit Hilfe von Passanten gestellt",
+      "url": "https://www.welt.de/regionales/sachsen/article6b2d1cde5a25007e0a36a59c/ladendieb-mit-hilfe-von-passanten-gestellt.html"
+    },
+    {
+      "title": "Die Sachsen News - Mutmaßlicher Ladendieb in Bautzen von Passanten gestellt",
+      "url": "https://www.diesachsen.de/blaulicht/bautzen-ladendieb-schlaegt-mitarbeiter-und-verletzt-helfer-3215792"
+    },
+    {
+      "title": "Antenne Sachsen - Passanten stellen Ladendieb in Bautzen",
+      "url": "https://www.antennesachsen.de/beitrag/passanten-stellen-ladendieb-in-bautzen-897075/"
+    },
+    {
+      "title": "STERN.de - Kriminalität: Ladendieb mit Hilfe von Passanten gestellt - STERN.de",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlhDb2J2dFN5dTZyUlJPZmpyc21qUnMwMk9nbUh0RGM1cWxjZkxQWlZPeTAtLUMtc3lSdWVja2RvUy1IV2ViS1ktalFUN0VSQWVTd0hnblYwRkZENnZpazVrSjVfenRwczBPTF82Yy1iZXQ2VldWeWNnckRETEpkTG9kaTBBYTNZWE9ic2c5X0gzdm40S3hJdmxZeWh4UHB4UjdmM0RmWjZ6RS1kMVBRTkM4LWxoakZIcEhwaFE1SQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bautzen",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 08:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1rdfN0a9ogfrLw0GLgst5NEznhffU6PNbpIa8UJ7Ert-amj0YwoO_f1bgItc",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ladendieb mit Hilfe von Passanten gestellt",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1rdfN0a9ogfrLw0GLgst5NEznhffU6PNbpIa8UJ7Ert-amj0YwoO_f1bgItc"
+      },
+      {
+        "title": "Mutmaßlicher Ladendieb in Bautzen von Passanten gestellt",
+        "source": "Die Sachsen News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE6jbmK46isXCN_M0mA3YbDeycOPhd4Fo9_co_LTrlI7-3t3rG-nL-37O2W6w"
+      },
+      {
+        "title": "Passanten stellen Ladendieb in Bautzen",
+        "source": "Antenne Sachsen",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8w8-ukeGpExlxLN3BAzHkJV0ZSzx0OZ-Qmso27FN94N0FMY2wfit4De3Pkw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "001bb48de5a6079c",
+  "created_at": "2026-12-25T22:35:12.136033+05:30",
+  "image": {
+    "path": "images/001bb48de5a6079c.jpg",
+    "image_version": 18,
+    "alt": "Ladendieb in Bautzen durch Passanten gestellt",
+    "source": "WELT",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 272,
+    "original_height": 185,
+    "output_width": 272,
+    "output_height": 185
+  }
+}

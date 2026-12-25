@@ -1,0 +1,71 @@
+{
+  "title": "Finland Investigates Likely Russian Missile Breach of Airspace",
+  "description": "Finnish authorities are investigating an aerial object, suspected to be a Russian cruise missile carrying explosives, that was intercepted over the country.",
+  "category": "International News",
+  "image_query": "Finnish flag, military radar, missile defense, Helsinki",
+  "keywords": [
+    "Finland Russia missile",
+    "Russian airspace violation",
+    "Helsinki security",
+    "missile intercepted Finland"
+  ],
+  "paragraphs": [
+    "Finnish officials are investigating an aerial object intercepted over the country on Wednesday, which they believe was a Russian cruise missile equipped with explosives. According to reports from La Presse, Le Monde, and Franceinfo, Helsinki has characterized the incident as a grave and exceptional violation of its sovereign airspace.",
+    "In response to the incursion, Finland has summoned the Russian ambassador to address the incident. Meanwhile, NATO has pledged to bolster the defense of its eastern flank as regional tensions remain high following the event."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Presse - Finlande | L’engin volant abattu probablement un missile russe chargé d’explosifs, selon Helsinki",
+      "url": "https://www.lapresse.ca/international/europe/2026-12-25/finlande/l-engin-volant-abattu-probablement-un-missile-russe-charge-d-explosifs-selon-helsinki.php"
+    },
+    {
+      "title": "Le Monde.fr - EN DIRECT, guerre en Ukraine : l’OTAN promet de renforcer la défense du flanc est de l’Europe, après qu’un missile, « probablement » russe, a été abattu mercredi au-dessus de la Finlande",
+      "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html"
+    },
+    {
+      "title": "franceinfo - La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+      "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "russie",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 08:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfthT8TZ9ZY9u0lEW_M7XsOdi-orZhRSrPLIUPH2s784WiPLhSc69kgqCmS0I",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Finlande | L’engin volant abattu probablement un missile russe chargé d’explosifs, selon Helsinki",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfthT8TZ9ZY9u0lEW_M7XsOdi-orZhRSrPLIUPH2s784WiPLhSc69kgqCmS0I"
+      },
+      {
+        "title": "EN DIRECT, guerre en Ukraine : l’OTAN promet de renforcer la défense du flanc est de l’Europe, après qu’un missile, « probablement » russe, a été abattu mercredi au-dessus de la Finlande",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2T_YSEuiK7c6-xe0RD23oVeD12QV8LR1fGggMJGLOfYr2mOxFcrGYAy8l7W0"
+      },
+      {
+        "title": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx_sU280KhgkWDw4dnIDoTC2mxlmp0KQ7gcmdhtWbOzwmKepE86cPF61gQl5g"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e3e5e1930199b006",
+  "created_at": "2026-12-25T22:30:25.462750+05:30"
+}

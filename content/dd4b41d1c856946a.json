@@ -1,0 +1,84 @@
+{
+  "title": "অস্ট্রেলিয়া বনাম নিউজিল্যান্ড: মেলবোর্ন টেস্ট নিয়ে বাড়ছে উত্তেজনা",
+  "description": "মেলবোর্ন ক্রিকেট গ্রাউন্ডে (MCG) অস্ট্রেলিয়া এবং নিউজিল্যান্ডের মধ্যকার আসন্ন টেস্ট ম্যাচটি উভয় দলের জন্যই অত্যন্ত গুরুত্বপূর্ণ বলে বিবেচিত হচ্ছে।",
+  "category": "ক্রীড়া",
+  "image_query": "Australia vs New Zealand cricket match MCG",
+  "keywords": [
+    "অস্ট্রেলিয়া জাতীয় ক্রিকেট দল",
+    "অস্ট্রেলিয়া বনাম নিউজিল্যান্ড টেস্ট",
+    "মেলবোর্ন ক্রিকেট গ্রাউন্ড",
+    "অস্ট্রেলিয়া নিউজিল্যান্ড সিরিজ"
+  ],
+  "paragraphs": [
+    "মেলবোর্ন ক্রিকেট গ্রাউন্ডে (MCG) অস্ট্রেলিয়া এবং নিউজিল্যান্ডের মধ্যকার আসন্ন টেস্ট ম্যাচটি উভয় দলের জন্যই একটি গুরুত্বপূর্ণ মাইলফলক হতে পারে বলে মনে করছেন ক্রিকেট বিশ্লেষকরা। ক্রিকইনফো এবং ক্রিকবাজের প্রতিবেদন অনুযায়ী, এই ম্যাচটি দুই দলের জন্যই অত্যন্ত তাৎপর্যপূর্ণ।",
+    "নিউজিল্যান্ড দল মেলবোর্নে বক্সিং ডে টেস্টের স্মৃতি রোমন্থন করতে প্রস্তুত। এই ম্যাচটি নিয়ে ক্রিকেটপ্রেমীদের মধ্যে ব্যাপক আগ্রহ তৈরি হয়েছে এবং এটি উভয় দলের জন্য একটি নির্ণায়ক লড়াই হিসেবে দেখা হচ্ছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - MCG could be a defining Test for New Zealand, and Australia",
+      "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-preview"
+    },
+    {
+      "title": "Cricbuzz - New Zealand back MCG for grander Boxing Day Test memories",
+      "url": "https://www.cricbuzz.com/cricket-news/141432/new-zealand-return-to-mcg-for-grander-boxing-day-test-memories"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "australia national cricket team",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 08:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "MCG could be a defining Test for New Zealand, and Australia",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA"
+      },
+      {
+        "title": "New Zealand back MCG for grander Boxing Day Test memories",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5VYYufmHZ54ob5BF8_telXMrTmbNChBvR8Im-yBtZOIaB_R0XFAFZ_FqrANo"
+      },
+      {
+        "title": "Australia v New Zealand 3rd Test odds",
+        "source": "news.bet365.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT26TnKBla01xwrEmSLib5cmLdBnskWwC_lAXRKxdpFF7P5Rw_kFLdBvrb447Y"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "dd4b41d1c856946a",
+  "created_at": "2026-12-25T22:38:52.582572+05:30",
+  "image": {
+    "path": "images/dd4b41d1c856946a.jpg",
+    "image_version": 18,
+    "alt": "অস্ট্রেলিয়া বনাম নিউজিল্যান্ড: মেলবোর্ন টেস্ট নিয়ে বাড়ছে উত্তেজনা",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

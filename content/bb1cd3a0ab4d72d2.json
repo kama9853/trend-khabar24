@@ -1,0 +1,131 @@
+{
+  "title": "Registran varios terremotos en España durante el día de Navidad",
+  "description": "Durante la jornada de Navidad se han registrado diversos movimientos sísmicos en las provincias de Granada, León y en el Golfo de Cádiz.",
+  "category": "Sociedad",
+  "image_query": "seismograph, earthquake epicenter map, Spain seismic activity",
+  "keywords": [
+    "terremoto en España",
+    "terremoto en Granada",
+    "terremoto en El Bierzo",
+    "terremoto Golfo de Cádiz",
+    "actividad sísmica Navidad 2026"
+  ],
+  "paragraphs": [
+    "La jornada de Navidad de 2026 ha estado marcada por diversos movimientos sísmicos registrados en distintos puntos de la geografía española. En la provincia de Granada, múltiples fuentes como Granada Hoy, Europa Press y 101TV han confirmado un terremoto de magnitud 2 con epicentro en el municipio de Padul.",
+    "Simultáneamente, en la comarca de El Bierzo (León), se ha registrado un seísmo de magnitud 2,1, un evento reportado por medios como Elbierzonoticias, León 24 Horas y Onda Cero. Por otro lado, el Golfo de Cádiz también ha sido escenario de actividad sísmica, con un movimiento de magnitud 2,6 registrado este viernes, según informan El Mundo y el Diario de Cádiz.",
+    "Asimismo, se ha reportado un terremoto de magnitud 2,3 frente a las costas de Tenerife, según Teneriffa News. Las autoridades y expertos continúan monitoreando estas series sísmicas en las distintas regiones afectadas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - Registrado este viernes un terremoto de magnitud 2.6 en el Golfo de Cádiz",
+      "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2e44e5e85ece6e528b4574.html"
+    },
+    {
+      "title": "Granada Hoy - Un terremoto de magnitud 2 hace temblar el municipio granadino de Padul",
+      "url": "https://www.granadahoy.com/provincia/terremoto-magnitud-2-temblar-municipio-granadino-padul_0_2008817145.html"
+    },
+    {
+      "title": "Diario de Cádiz - Registrado un terremoto de magnitud 2,6 en el Golfo de Cádiz tres días después del que sacudió Granada - Diario de Cádiz",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVERheG9oUDVGM1FHS3htWkkxM3dCVzdwd1d2VHEyWjhzcFg3Q1ZSS3FwWlFVaVlSMC1pSFFKY24zWGtQWXozaGwtTENaa0pxWVJ3Wllhb3g1OXRhQ1o1dXBtenJuZXExcThoeVZGdnQ1LWVBT2VGOFMtMjdFU1phbFdMM2Rkd2JTekRYRV9jdFhEMzhQVU9jV2lLbVdoQ2dzQkRuLWZHRm5LQUpDT0dzd1F30gG3AUFVX3lxTE1YeGUxYzk2QlFHYlJqUlRqdHBHdC15ejl5UXBzOThBVmF1Yy1SVlBhS0FBOVM4ejNLR2c2UVk4MzhyS1A5cW0xaUtLQUhmc0dLd1NIVUo2cFd2QlpSV2d6ZVBRTHNMTkxhQWVRNzVxMWM4Vjk3U0R6MTh5Z3lUbHBGMkhTUG5DWTk1WVNyR0UxWXRLYTZmWjVzZk5uZmQtS2JyeXgxVkw1eTZ2M0FfcVJmU0JDN0daSQ?oc=5"
+    },
+    {
+      "title": "Elbierzonoticias - Un terremoto sacude El Bierzo el día de Navidad - Elbierzonoticias",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTlNlQWh6TU04VXI2RV9XUnFuRGZRWFVaN1ZQOWZBTGN2SjUzVl83NS1nbFM0RFpOTHhiMjVvMk0tVzJDXzRjYU9UNC1HTG05eFpRVnAxZ1BvS2JYYzhBRHJ0NzNRZHY5eGY5WlpKRU1saUkxLXJVaDFIUU9WcEVlRHpNN25XVkswRmhZUkVUdU85dEFGRldLVm1uOGt4WG_SAaQBQVVfeXFMTVZoVDBnR2t6VGMzTUNJSWd1d2ZDUl85dEpKSGZDRGdld1UzNjBNeUlGN0RKRldLeG1uY2JTSkVDaEs1OFQ3SmQ1SHRVLVNXdS1jMFBob0xtd1Jyb0cyaXE3Vk41UkI5Z1h1NXk0S0lDMWZYTWZQWHNMY05Mc016WXZRUG1RbmR5VG1mQ2JaVmhwSExUeWxxR1V3bG9WRkRvZ0hCMXc?oc=5"
+    },
+    {
+      "title": "León 24 Horas - El Bierzo registra un pequeño terremoto de magnitud 2,1 en la mañana de Navidad - León 24 Horas",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEw1Ukd1N2Yta0Z1YXU4WE9QZGVJU00yb2RqWmluUUV4c2gzNGlQQUhLbVk0Y1FHUzdyOE1SRGxjYkFDX01sVXhoTjVVZzNpeDVKOG9KREJ6ZGhkWEt3N08wbDF6YWFqd3BfYmNySTFyZnpTWVBBR3lDQ3pkRlNCMTBEUHotREFjckZ4SHlhTm9zWGFicWhLa2pUR0U2VUROTl9FcHI5QlpwYzhKNktwOWtGUk9NOUEySnVSUjBn?oc=5"
+    },
+    {
+      "title": "Onda Cero - El Bierzo registra un nuevo terremoto de magnitud 2,1 en pleno día de Navidad - Onda Cero",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSE40QnFZVE5xdTFQbms2dzZuOEVrUFNabm9qaERObnIySWJILVdIdEhIWEl5UTg3bHdHUTdnTGxCUGU0VkliNTYzYUc5eDZmRDZPVnNnOWpmdjY0STRsa2VFMmFEQ3hKWm02Zm1pc2N0QlZNYXpzU3A5d2dJVkQ5NFNNbmFRMWw4LVBwc2RXdDZsSExlcDJ3QlpTZWZXbHRUUUJZejE3OVZTOWlxS1J3U3ZhbW5uRl9ZZmExdXRHa2RVQ09jZUhQTFlTSlU3TGtwLWZyNjluV3DSAdgBQVVfeXFMT3ZSdGxmMjUzcTF5aTd5T0xqa0lsZFJhVjZPY1hlQlhNemQwNWdrdW0wQko3YTQxdWdIWlpZR0JOY3ZZRFZLVkltbGxlcEkwTlNxZ3RxYTVJbkZGOWVqWmYtaXk4UHczSWVHb1RpMnhJTUt3SWNZSi13SEJCWVNYQjdaaGRWQU1ycFZNellwY0U5WmlEQnFseFpDUWJUTm00UHhxdjRRMVVnNWxTVi15RUlfOUhhcnkyTzE3ZnFhRUc4dW9XZ3AwdFR4VkFLeWhhaGJ6UFhENEhH?oc=5"
+    },
+    {
+      "title": "Europa Press - Registrado este viernes un terremoto de magnitud 2 en el municipio granadino de Padul - Europa Press",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY3lIdlFaY2pKdVhTeGVaTWJQX0tta3NDR2lTZE9rZDQxYXN6N1A0bDl0Njd4ODRHZmQxZTFqS0NnaWRRcERrZ0tIOUN2LVJyNkx5SHlCbG5HRTRnMEdMb0JYNmtUWVJxM0N3QkRaTGZDdUNwSGNxRGR4UXZ2dmh3Y1YtNGM1Y09fTkJBSldlSHlsM1NxYVhKQUhKMlhNOFJjcThXMW1aR1VuM0VCWWhjX0ZmT19WaDVacUtweXkxRWliODcyWS1N?oc=5"
+    },
+    {
+      "title": "GranadaDigital - Registrado un terremoto de magnitud 2 en Padul - GranadaDigital",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBZkdZRWRKbWxkb0tSYkpSVktuNEhNWVktMV9GdjZnbzhsZjUzbjh4NHRfNEdiT21HenF6eno1bldNRmJZdnBvelEyTlNfWHZxd0Z6T2o5NmRVblhjc3VFNGNHVURxdXJJc0luUkZ4TV82WGg2M2I0?oc=5"
+    },
+    {
+      "title": "Teneriffa News - Registrado un terremoto de magnitud 2,3 frente a Tenerife - Teneriffa News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWDViSXY1aXNtajJzSmZ1TE45RmdQMFBDR0FJYk04ZEpDbHd2SXVUMTFtUU5mdXQtczg5VWNBaENMal92S1Nndm41S212elA1T0lHNU42eElGZ3VmZXZ6cVlUZDVLSUk5V1liaDlKVjFsa2dmaF9NblRyRHJRTzYweDhPWUlHSXlpdTlSQmpoaElfd0VoREgtUjNmQnltcEdBT2VuWFUwVlQ3SFF1NFlQMlRrTVd4c0F2RklKNFdBVmhJUGVRTW1GNkJkZ2M1WHB3?oc=5"
+    },
+    {
+      "title": "Dxtadaptado - Nuevo terremoto en Priaranza del Bierzo el día de Navidad: qué dice la Universidad de León de la serie sísmica - Dxtadaptado",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHRwMW82Wm9tVE5Lb2ZOeE5WNWg0aXkwdEQwS3RQYTZiam1UcVdEWlA0VHFRV2NkQVFKUEtLdTFuTFhxbWx6MGlraEhkTGhKNWE1c2N0MXJmMUNsbWZKNkRpZjA3SEc5MUpvcXZCa2F4bjNDUDhRUW5WbUNPWlU1cTBLT2stbXFrcU1vdGM3eVJ4RUlL?oc=5"
+    },
+    {
+      "title": "101TV - Registrado un terremoto de magnitud 2 en el municipio granadino de Padul - 101TV",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHRFVkhpREhLRDdQTUh2a2Fvb2sybF9vVHRlM2o4QlQ2WTlyclUwd19NN2lxSzJLWk5Sd0NseDZHMFJYV2wxUEw3S2FYODYzUVVRR3V3X0RIV0tDZkF3eklBdldUSXd0c3JUdDhLS0xsRnVwZEVUNTM5Q3hvcVh1LVlPdVZaamFwd1hBN05xSTcwM3hZTTNtb3pYTkZXOF9SWVlHam5xRm5CY3R2czI0aTZ3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "terremoto",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 08:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCCQlFFO3ZVWAnuCNGzSdAFqXbpBeIE0ZHBaJIW_6VE9r8FA3vjoDWDaFIQc",
+    "source": "20 Minutos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un nuevo terremoto sacude Granada tres días después del seísmo que se sintió en seis provincias",
+        "source": "20 Minutos",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCCQlFFO3ZVWAnuCNGzSdAFqXbpBeIE0ZHBaJIW_6VE9r8FA3vjoDWDaFIQc"
+      },
+      {
+        "title": "Registrado este viernes un terremoto de magnitud 2.6 en el Golfo de Cádiz",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShS502_m5-Fdn24vE4WUKtT0IgefLvbXouD61wYIVYGEAlRzGQHU4i4Ji-qLQ"
+      },
+      {
+        "title": "Un terremoto de magnitud 2 hace temblar el municipio granadino de Padul",
+        "source": "Granada Hoy",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFjNl-0aOF2n5YLizktN3XbcVxIq25-xXDf5U_ZLOWIn6W2l1DW8drKU_TeUo"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "bb1cd3a0ab4d72d2",
+  "created_at": "2026-12-25T22:19:40.168716+05:30",
+  "image": {
+    "path": "images/bb1cd3a0ab4d72d2.jpg",
+    "image_version": 18,
+    "alt": "Registran varios terremotos en España durante el día de Navidad",
+    "source": "20 Minutos",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

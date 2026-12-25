@@ -1,0 +1,104 @@
+{
+  "title": "Nasses Weihnachtsfest: Dauerregen und Hochwassergefahr in Deutschland",
+  "description": "Anhaltende Regenfälle sorgen über die Weihnachtsfeiertage in weiten Teilen Deutschlands für Hochwassergefahr und schwierige Wetterbedingungen.",
+  "category": "Wetter",
+  "image_query": "heavy rain flooding Germany winter",
+  "keywords": [
+    "Dauerregen Deutschland",
+    "Hochwassergefahr Weihnachten",
+    "Wetterwarnung Regen",
+    "Wetterlage Weihnachten 2026"
+  ],
+  "paragraphs": [
+    "Das Weihnachtsfest 2026 ist in weiten Teilen Deutschlands von ergiebigen Regenfällen geprägt. Wie unter anderem der Deutsche Wetterdienst (DWD) und verschiedene Medien berichten, führen die anhaltenden Niederschläge in mehreren Regionen zu einer erhöhten Hochwassergefahr. Besonders betroffen sind Gebiete in Ostbayern und am Alpenrand, wo der Regen zudem die Lawinengefahr durch aufgeweichten Neuschnee verschärft.",
+    "Auch in anderen Bundesländern wie Hessen und Franken führen die Wetterbedingungen zu Einschränkungen. Während in einigen Regionen mildere Temperaturen herrschen, warnen Meteorologen vor den Folgen der Regenmengen, die lokal zu Straßensperrungen und schwierigen Verkehrsverhältnissen führen können. Die Wetterlage bleibt laut Berichten auch nach den Feiertagen unbeständig, wobei neben Regen auch Wind und Glätte im Bergland erwartet werden."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "BR - Wetterdienst warnt vor Dauerregen in Ostbayern und am Alpenrand",
+      "url": "https://www.br.de/nachrichten/bayern/o-du-verregnete-wo-weihnachten-ins-wasser-faellt,VenT11Y"
+    },
+    {
+      "title": "inFranken.de - Hochwasserlage in Franken: Hier wird aktuell gewarnt, Autofahrer ignorieren Hinweise",
+      "url": "https://www.infranken.de/lk/franken/hochwasserlage-in-franken-hochwasserwarnungen-ueberschwemmungen-strassensperrung-regen-art-6420968"
+    },
+    {
+      "title": "Frankfurter Rundschau - Wetter-Ausblick für Hessen: Nach mildem Feiertag folgen mehr Regen, Wind und Bergland-Glätte - Frankfurter Rundschau",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlRwQWgxd05YeDdXUVNLcUhLeFk3SFp5aFVWLXN4ZktocWIwZW9TcWM5b2dpeXUyeThZNmItVnl4NHFMZmsyRkwyX2dGSlNjbi1nVm9YVEIwYlFxTF9OTzZsVW90ZTROZHByTEpWMjNEOTBkWHEwTGM2aEY4cXpTY2piUlFyQWVFV3JabEJOSXVCM1NneU0zeWlMcw?oc=5"
+    },
+    {
+      "title": "n-tv.de - Bayern: Nasse Weihnacht: Regen, Hochwasser und Lawinengefahr - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2thUnhxakR0MWRPVnlKSlZ0eU1ENXVHZnlrS1o3NVBhcVhON0diRzhxdUhFZW51aHdUcGotcjI2STF0bGJhTGdUOEljZzVSbWNxQ1BsUkhBSmtXRXg0TWJXZ3kxcTZZVnRIcHBaRmlaem5hQTFPUkI2eEhwZWZtVEJ1ZzdYNHh2QjAwbVkyQjVCWGVGSmJLUjZ0Q25JenpiekEzSmZoRQ?oc=5"
+    },
+    {
+      "title": "wetter.net - Lawinengefahr in Bayerns Alpen: Regen macht den Neuschnee schwer - wetter.net",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVE1sWkRzUVVmY1JIMmN4N3lFaUxsODhjWWVlZE4yNFRLODcxb3FoUnVMU1hXWU0yUmNodjE1Mmtaa2JTT2RGN0k4WWdGQnRqZmFYdHdCXzlWYVk0aThLWGJRbmNmWTZwUUJuQ3BTZWcxM3JTZ0ZZWk8zWUVfYUE4MWJUMFZ3RExGR3BXbzFWMDJtWGVyRkxxYzNBbi01Z00?oc=5"
+    },
+    {
+      "title": "Berliner Kurier - DWD warnt vor Dauerregen: Bis zu 180 Liter Regen an Weihnachten - Berliner Kurier",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXZSNi1iV0dVaG9nbzJkeFh2Z0xReGVqdzdIMExqRlVEX1hwbGRCUnlHZkdyeFU4QTJIZFlYZmt2T0xRMW42SjVBUkpGMTRHd3B6UmVnLTU4Nkh2blg1RjJHa2c2dnJOcmhBajVkNTM2a3UxU05saU94a2FPRnI3V0w5bWVTalgtMUE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "regen",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 08:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnH__N8DI7dYwm1-0fKFdWqCBUt_N6nCACQzF-8RQMy04z57GnCACrl_3juoo",
+    "source": "BR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wetterdienst warnt vor Dauerregen in Ostbayern und am Alpenrand",
+        "source": "BR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnH__N8DI7dYwm1-0fKFdWqCBUt_N6nCACQzF-8RQMy04z57GnCACrl_3juoo"
+      },
+      {
+        "title": "Hochwasserlage in Franken: Hier wird aktuell gewarnt, Autofahrer ignorieren Hinweise",
+        "source": "inFranken.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGwSDxRVPhFF0eQLXMKUHQgI2L-vhd85R9bdSo0FZm9NX4pWHzILGDilyVzok"
+      },
+      {
+        "title": "Wetter zu Weihnachten: Weihnachten 2026 wird nass statt weiß",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjYMb_WPx520XYhVmW7eU1xvm1iYxNHzhjzUNZJ-VeR4RaFzl_1jGYwjqHdMU"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e4f039b384a34fe9",
+  "created_at": "2026-12-25T22:20:50.737625+05:30",
+  "image": {
+    "path": "images/e4f039b384a34fe9.jpg",
+    "image_version": 18,
+    "alt": "Nasses Weihnachtsfest: Dauerregen und Hochwassergefahr in Deutschland",
+    "source": "BR",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

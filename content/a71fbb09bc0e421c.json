@@ -1,0 +1,89 @@
+{
+  "title": "مباراة أستراليا ونيوزيلندا في اختبار الملاكمة 2026",
+  "description": "تستعد أستراليا لمواجهة نيوزيلندا في اختبار الملاكمة (Boxing Day Test) ضمن سلسلة مباريات الكريكيت لعام 2026، مع ترقب لأهمية هذه المواجهة الحاسمة.",
+  "category": "رياضة",
+  "image_query": "Australia vs New Zealand cricket match MCG Boxing Day Test",
+  "keywords": [
+    "منتخب أستراليا للكريكيت",
+    "مباراة أستراليا ونيوزيلندا للكريكيت",
+    "اختبار الملاكمة 2026",
+    "جدول مباريات الكريكيت"
+  ],
+  "paragraphs": [
+    "تتجه الأنظار نحو ملعب ملبورن للكريكيت (MCG) الذي يستضيف الاختبار الثالث بين المنتخب الأسترالي ونظيره النيوزيلندي، في مواجهة توصف بأنها حاسمة ومصيرية لكلا الفريقين.",
+    "تأتي هذه المباراة ضمن فعاليات يوم الملاكمة (Boxing Day) لعام 2026، حيث تتوفر تغطية إعلامية شاملة للمباراة عبر قنوات البث المباشر، وفقاً لما أوردته تقارير رياضية من Cricinfo وYahoo Sports وSportstar."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - MCG could be a defining Test for New Zealand, and Australia",
+      "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-preview"
+    },
+    {
+      "title": "Yahoo Sports - Boxing Day cricket schedule 2026: Complete list of matches on Dec 26, timings, TV channels & live streaming",
+      "url": "https://sports.yahoo.com/cricket/articles/boxing-day-cricket-schedule-2026-074337494.html"
+    },
+    {
+      "title": "Sportstar - Australia vs New Zealand, 3rd Test Live streaming info: When, where to watch the Boxing Day Test?",
+      "url": "https://sportstar.thehindu.com/cricket/australia-vs-new-zealand-live-streaming-info-aus-nz-in-india-boxing-day-test/article71856653.ece"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "australia national cricket team",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "MCG could be a defining Test for New Zealand, and Australia",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA"
+      },
+      {
+        "title": "Boxing Day cricket schedule 2026: Complete list of matches on Dec 26, timings, TV channels & live streaming",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-d6QdXqQlGwqKCG_QwepkhBjeqk1Z4rqO1U1ot3cUGzklKD_j4-WXhq1_Vs"
+      },
+      {
+        "title": "Australia vs New Zealand, 3rd Test Live streaming info: When, where to watch the Boxing Day Test?",
+        "source": "Sportstar",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcLkQg7vw4W0mU_0GT4uW59ckGAg87TmwiY64kdJ_PFuJRxTGtDwrlJ6TwTpo"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "a71fbb09bc0e421c",
+  "created_at": "2026-12-25T22:38:35.324423+05:30",
+  "image": {
+    "path": "images/a71fbb09bc0e421c.jpg",
+    "image_version": 18,
+    "alt": "مباراة أستراليا ونيوزيلندا في اختبار الملاكمة 2026",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

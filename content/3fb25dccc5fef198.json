@@ -1,0 +1,95 @@
+{
+  "title": "Kollision am Flughafen Vancouver: Air Canada Flug nach Auckland gestrichen",
+  "description": "Am Flughafen Vancouver kam es zu einer Kollision zwischen einem Flugzeug von Air Canada und einer geparkten Maschine von Air New Zealand. Der Flug nach Auckland wurde daraufhin annulliert.",
+  "category": "Luftfahrt",
+  "image_query": "Air Canada airplane, Vancouver International Airport, tarmac, airport ground incident",
+  "keywords": [
+    "Air Canada",
+    "Flughafen Vancouver",
+    "Air New Zealand",
+    "Flugstörung",
+    "Kollision am Boden"
+  ],
+  "paragraphs": [
+    "Am internationalen Flughafen Vancouver kam es zu einem Zwischenfall auf dem Rollfeld, bei dem ein Flugzeug von Air Canada mit einer geparkten Maschine von Air New Zealand kollidierte. Wie unter anderem CBC und der NZ Herald berichten, führte dieser Vorfall zur Annullierung eines geplanten Fluges nach Auckland.",
+    "Air Canada hat den Vorfall bestätigt und eine interne Überprüfung eingeleitet. Die betroffenen Fluggesellschaften untersuchen derzeit die Umstände des Kontakts zwischen den beiden Maschinen, während Passagiere von den daraus resultierenden Flugstörungen betroffen sind."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "CBC - Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094"
+    },
+    {
+      "title": "Yahoo! Finance Canada - Air Canada reviewing contact with parked Air New Zealand airplane in Vancouver",
+      "url": "https://ca.finance.yahoo.com/news/air-canada-reviewing-contact-parked-145415205.html"
+    },
+    {
+      "title": "NZ Herald - Christmas flight disruptions after Air New Zealand plane struck by jet at Canada airport",
+      "url": "https://www.nzherald.co.nz/nz/auckland/air-canada-jet-collides-with-air-new-zealand-plane-on-tarmac-at-vancouver-international-airport/A2QYE5W4XNC5PFRJSWGBRNYMOQ/"
+    },
+    {
+      "title": "KarloBag.eu - Flugzeugkontakt in Vancouver: Flug nach Auckland entfällt - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORndFeXVkTW5TcVhNUlkxRnRUNDhFcXNhSkc4M3hTel9OTzRqM09IdTlRaWlhWnh6TkR2aXhKdEpDN1RBcld0SDFWSnhBWjdfR0pqa0dSMFdtd1lqVUtIcUVlbTBfaFgxLU9ReEZmY0FxNThQcjNjTHQwSGpZNV9VR0xoWUlHb0pZaDFjQnJZVHNKVU9iNzBzZ2FVZ3YtclZBbHhxUGdBcEVEN21Ud3pQcGRlNWlyQ29N?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "air canada",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 08:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRMPk0LjWE2kUNpiOK3sEEZ_X875BiTjyPeiluKJ4GaSV04q6aMvkb63ZZqTI",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRMPk0LjWE2kUNpiOK3sEEZ_X875BiTjyPeiluKJ4GaSV04q6aMvkb63ZZqTI"
+      },
+      {
+        "title": "Air Canada reviewing contact with parked Air New Zealand airplane in Vancouver",
+        "source": "Yahoo! Finance Canada",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbQnUxdmB3Z5AyzJFE4izxkEHnjjUgZph36ntDpYAir03SkgJ9-zIm9gic5m4"
+      },
+      {
+        "title": "Christmas flight disruptions after Air New Zealand plane struck by jet at Canada airport",
+        "source": "NZ Herald",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7wNvd2vyXDw5hRA88uhOeCC2nKCPykP1J4aFGfUWOWC5wzZv-XpXkokHCaDs"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "3fb25dccc5fef198",
+  "created_at": "2026-12-25T22:38:00.229354+05:30",
+  "image": {
+    "path": "images/3fb25dccc5fef198.jpg",
+    "image_version": 18,
+    "alt": "Kollision am Flughafen Vancouver: Air Canada Flug nach Auckland gestrichen",
+    "source": "CBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
