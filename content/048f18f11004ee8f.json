@@ -1,0 +1,87 @@
+{
+  "title": "Canadian Banks Experience Cash Withdrawal Spikes Following Cyberattack Warnings",
+  "description": "Canadian financial institutions are reporting increased demand for cash and isolated ATM shortages following federal warnings regarding potential cyber disruptions.",
+  "category": "Finance",
+  "image_query": "Canadian bank ATM, cash withdrawal, Bank of Canada, financial security",
+  "keywords": [
+    "Canadian banks cash shortage",
+    "Bank of Canada withdrawal demand",
+    "cyberattack warning Canada",
+    "ATM cash availability Canada",
+    "emergency preparedness Canada"
+  ],
+  "paragraphs": [
+    "Canadian banks have experienced a surge in cash withdrawals, leading to reports of some ATMs running low on funds. According to the Bank of Canada, this spike in demand exceeds typical holiday patterns and follows recent government warnings regarding potential cyber disruptions.",
+    "While some reports indicate localized shortages of cash, the Bank of Canada has stated that there is sufficient currency available to meet public demand. The situation has prompted criticism of federal messaging, as the Emergency Management Minister previously urged the public to prepare for potential service disruptions."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CBC - Why some Canadian banks have run low on cash this week",
+      "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491"
+    },
+    {
+      "title": "Global News - Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+      "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/"
+    },
+    {
+      "title": "The Globe and Mail - Emergency Management Minister urges the public to prepare for disruptions",
+      "url": "https://www.theglobeandmail.com/canada/article-emergency-management-minister-urges-public-prepare-disruptions/"
+    },
+    {
+      "title": "Castanet - Bank of Canada says there's enough cash to go around as withdrawal demand jumps - Castanet",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFFucnB5V0QxT3dpOWxTbGMwMVl6VXhxeGI1UmZlYm5DS1VLVTFuQUFvUUpuZkVwRmhOc3ZhUzlqNDlOOFhGbkg4Z0pnQk8tbjVSd0ZFSjVjbWZFQmZ5UEpBTDFZVHdKVUM4Mk1zWDd2djBzUFlsNl9jZERfQWo3QVFaSmlZZF94V1pRSjVRS0pteVVPQ3pMU2lkTjIzbWRBc1lYOFpUMTA1c0dBQm8xNkZCd0RpdEJkeExxdFlTbnc?oc=5"
+    },
+    {
+      "title": "Toronto Star - Cash crunch: Bank of Canada sees spike in demand as some ATMs run out after cyberattack warnings - Toronto Star",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUdBU1ZzSFNaYUlzTjB6NGx2MFpLdU9NenVnRG1SZ0FNRVgzenJqMlJNbEl5ekdCS0pmQWx6M3JYaDRHV2VNSWJlN0toRk0wVGV4LThsRVo2dUFqWEhkanNIbnNzaVZVYnhQR0c0SHBKcnh2U04tdEhHMTMwajNjQWJ4VGZTR1pPMGVDUWFUUnowa3Z6aG5xcGpEbTRKY1lYcWJEXzVYcHM2T3dLdjN1MFBvbXNSNnJBcDZfMGJERGN2eXlXVVBIc2EtQ1BtQUw2N0JGUWhIWEVrWUwyZlJOWVBnNi14WVl0?oc=5"
+    },
+    {
+      "title": "Reuters - Warnings of cyber disruptions spur demand for cash at Canadian ATMs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "canada banks",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Thu, 24 Dec 2026 22:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkU7Vfqjt0IWq7ND7DyYTiTITQv_tWWxtNVp45kwSN5ZkKTBrfdMPQ5r_77GQ",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Why some Canadian banks have run low on cash this week",
+        "source": "CBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkU7Vfqjt0IWq7ND7DyYTiTITQv_tWWxtNVp45kwSN5ZkKTBrfdMPQ5r_77GQ"
+      },
+      {
+        "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+        "source": "Global News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQf4Q3agMYXfy4m3axSSUirEAelUBkm03CgscpjTeDum8zUAX4fQ5r08Heuqo"
+      },
+      {
+        "title": "Emergency Management Minister urges the public to prepare for disruptions",
+        "source": "The Globe and Mail",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwcDIVXe1iu4GuGGsZ5iwrOTfsJnkJBat8VdaOkuw-pf9bOhAR9OadnYrtck"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "048f18f11004ee8f",
+  "created_at": "2026-12-25T15:02:48.113753+05:30"
+}

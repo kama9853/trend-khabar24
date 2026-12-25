@@ -1,0 +1,89 @@
+{
+  "title": "PS5 Proの国内市場における品薄状況と価格高騰について",
+  "description": "PS5 Proの国内における品薄状況と価格高騰の現状を解説。メモリ価格の高騰が影響し、年明け以降も供給不足が続く見通しです。",
+  "category": "Technology",
+  "image_query": "PlayStation 5 Pro console retail store",
+  "keywords": [
+    "PS5 Pro",
+    "PS5 Pro 在庫",
+    "PS5 Pro 価格",
+    "PS5 Pro 品薄"
+  ],
+  "paragraphs": [
+    "2026年12月下旬の報道によると、PlayStation 5 Pro（PS5 Pro）の国内市場における価格が高騰しており、一部では定価の約2倍となる28万円で取引されるケースも確認されています。この背景にはメモリ価格の高騰があり、専門メディアのGAZLOGは、この品薄状態が年明け以降も継続する見通しであると報じています。",
+    "海外メディアのMashableやTechRadarでも、年末商戦に向けたPS5 Proの在庫状況や小売店での販売状況が追跡されており、世界的に供給が注目される状況が続いています。国内においても、供給不足による影響が依然として大きいことが示唆されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Mashable - PS5 Pro restock retailers: Where to buy the best console for GTA 6",
+      "url": "https://mashable.com/tech/ps5-pro-retailers-restock-live-tracker-where-to-buy"
+    },
+    {
+      "title": "TechRadar - I'm tracking the final PS5 and PS5 Pro stock before Christmas — live news and updates on the latest console availability",
+      "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14"
+    },
+    {
+      "title": "GAZLOG - PS5 Proの国内最安値が定価の約2倍となる28万円に。メモリ高騰による品薄は年明け以降も続く見通し - GAZLOG",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42SW5VTlZyaXRqM2VhcDFQaGk5VlpyTzljOVVFLS1HbWR4RTROZUdTbUR2UXk4eWJBdGxqQllOZUxsbERmN2V2dlV0MkJKRGRHTXFqb0lKbHI4M3RPSWFUSGVuODRGMGNBMVRDem1SOHBZMEFERnc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ps5 pro",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ek2-BvAS-Hq9aYvIA3c8uJuZ7glDZGeCqLGQAVxkFRisYEHCbks8N9K1BZk",
+    "source": "Mashable",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PS5 Pro restock retailers: Where to buy the best console for GTA 6",
+        "source": "Mashable",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ek2-BvAS-Hq9aYvIA3c8uJuZ7glDZGeCqLGQAVxkFRisYEHCbks8N9K1BZk"
+      },
+      {
+        "title": "Where to Buy PS5: Restocks and Stock (December 2026)",
+        "source": "Sole Retriever",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQnnQSAasW5VUA4gqdaooDwGbQqmsz4ELCeLObiTP4Z34zvujGL757FY6W6mY"
+      },
+      {
+        "title": "I'm tracking the final PS5 and PS5 Pro stock before Christmas — live news and updates on the latest console availability",
+        "source": "TechRadar",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUY8r_UvdZJWMaJItcni3qoYAjeHGeVBuo5ACrk74mXWEPUFmgM3TbxsBdgD4"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "c4d42a0160d9c33f",
+  "created_at": "2026-12-25T15:14:03.946885+05:30",
+  "image": {
+    "path": "images/c4d42a0160d9c33f.jpg",
+    "image_version": 18,
+    "alt": "PS5 Proの国内市場における品薄状況と価格高騰について",
+    "source": "Mashable",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

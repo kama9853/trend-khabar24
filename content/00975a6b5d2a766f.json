@@ -1,0 +1,88 @@
+{
+  "title": "Harry Potter Serie: Berichte über Start und Veröffentlichung",
+  "description": "Verschiedene Medien berichten über den Start einer neuen Harry-Potter-Serie. Während einige Quellen von einer Veröffentlichung sprechen, thematisieren andere mögliche Hindernisse.",
+  "category": "Unterhaltung",
+  "image_query": "Harry Potter series production, J.K. Rowling, television adaptation",
+  "keywords": [
+    "Harry Potter Serie",
+    "Harry Potter Neuverfilmung",
+    "Harry Potter TV-Serie Start"
+  ],
+  "paragraphs": [
+    "Berichten von Championat.ru zufolge soll eine neue Harry-Potter-Serie am 25. Dezember starten. Die Publikation Fontanka.ru meldet zudem, dass bereits die ersten beiden Episoden veröffentlicht wurden.",
+    "Gleichzeitig weist Gazeta.spb.ru darauf hin, dass Kontroversen um die Autorin J.K. Rowling den Neustart des Harry-Potter-Franchise zur Weihnachtszeit beeinflussen könnten."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "https://www.championat.ru/ - Сериал «Гарри Поттер» стартует 25 декабря — точная дата выхода в России",
+      "url": "https://www.championat.ru/cybersport/news-6752916-vo-skolko-vyjdet-serial-garri-potter-v-rossii.html"
+    },
+    {
+      "title": "ФОНТАНКА.ру - Вышли первые две серии нового «Гарри Поттера»",
+      "url": "https://www.fontanka.ru/2026/12/25/76857767/"
+    },
+    {
+      "title": "Газета.СПб - Скандалы с Роулинг могут помешать перезапуску «Гарри Поттера» в Рождество",
+      "url": "https://gazeta.spb.ru/2675741-skandaly-s-rouling-mogut-pomeshat-perezapusku-garri-pottera-v-rozhdestvo/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "гарри поттер сериал",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtmespGfLs7PpPX0vUIlAbMKcFMm51KFxHh7z0h6RVB0Ve5swSh-oA-2pCvaM",
+    "source": "https://www.championat.ru/",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Сериал «Гарри Поттер» стартует 25 декабря — точная дата выхода в России",
+        "source": "https://www.championat.ru/",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtmespGfLs7PpPX0vUIlAbMKcFMm51KFxHh7z0h6RVB0Ve5swSh-oA-2pCvaM"
+      },
+      {
+        "title": "Вышли первые две серии нового «Гарри Поттера»",
+        "source": "ФОНТАНКА.ру",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP-eeiri8r7FHyM8ZJhhXKA7b99PWGWcndIcshlRUfAYUg5vhsChSxWJrxx-c"
+      },
+      {
+        "title": "Скандалы с Роулинг могут помешать перезапуску «Гарри Поттера» в Рождество",
+        "source": "Газета.СПб",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQflpEuh0pxH1Jt2OfjYgsgaBb4zURLmiqOkR5Xjst46uQ8d9TpntoeInon_fw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "00975a6b5d2a766f",
+  "created_at": "2026-12-25T15:24:37.294201+05:30",
+  "image": {
+    "path": "images/00975a6b5d2a766f.jpg",
+    "image_version": 18,
+    "alt": "Harry Potter Serie: Berichte über Start und Veröffentlichung",
+    "source": "https://www.championat.ru/",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

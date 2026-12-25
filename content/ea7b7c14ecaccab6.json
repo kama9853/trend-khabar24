@@ -1,0 +1,66 @@
+{
+  "title": "Accidente múltiple en la A-8 a la altura de Caviedes deja dos heridos graves",
+  "description": "Un choque en cadena que involucró a seis vehículos en la autovía A-8, cerca de Caviedes, ha resultado en dos personas con heridas de gravedad.",
+  "category": "Sucesos",
+  "image_query": "A-8 motorway accident, emergency vehicles, traffic collision Spain",
+  "keywords": [
+    "accidente A-8 Caviedes",
+    "choque múltiple A-8",
+    "heridos graves accidente Cantabria",
+    "El Diario Montañés sucesos"
+  ],
+  "paragraphs": [
+    "Un accidente múltiple ocurrido en la autovía A-8, a la altura de la localidad de Caviedes, ha dejado un saldo de dos personas heridas de gravedad. Según informa El Diario Montañés, el siniestro ha requerido la intervención de los servicios de emergencia en la zona.",
+    "El portal BeritaJejaring.co.id confirma que en la colisión se vieron implicados un total de seis vehículos. Las autoridades competentes trabajan en el lugar del suceso para esclarecer las causas del impacto y gestionar el tráfico en la vía afectada."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "El Diario Montañés - Dos heridos graves en un accidente múltiple en la A-8 a la altura de Caviedes",
+      "url": "https://www.eldiariomontanes.es/cantabria/dos-heridos-graves-accidente-multiple-altura-caviedes-20261224203522-nt.html"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Una colisión de seis vehículos deja dos heridos graves en la A-8",
+      "url": "https://beritajejaring.co.id/es/accidente-seis-vehiculos-caviedes-a8"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "el diario montañes",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 00:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQIILL3s8qdZ42_mzaePiCYigVTqk66yM-BKSTVNZCidKb-n-wd7UeRQ5Bv7o",
+    "source": "El Diario Montañés",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dos heridos graves en un accidente múltiple en la A-8 a la altura de Caviedes",
+        "source": "El Diario Montañés",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQIILL3s8qdZ42_mzaePiCYigVTqk66yM-BKSTVNZCidKb-n-wd7UeRQ5Bv7o"
+      },
+      {
+        "title": "Una colisión de seis vehículos deja dos heridos graves en la A-8",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8dXQYTQCDU50wTod11TdZsBadPt5kAUiEgUOXq1IolQxpwerwiqgfKykJS9A"
+      },
+      {
+        "title": "Las imágenes del accidente",
+        "source": "El Diario Montañés",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOqReMHuqAYyRDyDFrU10wB589f0gqCUR5GcUBtxB6vKaHW7UV2mUUFIdMxg0"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "ea7b7c14ecaccab6",
+  "created_at": "2026-12-25T15:15:20.966163+05:30"
+}

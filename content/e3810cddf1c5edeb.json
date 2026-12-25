@@ -1,0 +1,89 @@
+{
+  "title": "Darts-Welt trauert um Felix McBrearty",
+  "description": "Der ehemalige Darts-WM-Teilnehmer Felix McBrearty ist im Alter von 63 Jahren verstorben. Die Darts-Gemeinschaft nimmt Abschied von dem Sportler.",
+  "category": "Sport",
+  "image_query": "Felix McBrearty darts player, professional darts tournament",
+  "keywords": [
+    "Felix McBrearty gestorben",
+    "Darts WM Teilnehmer Felix McBrearty",
+    "Nachruf Felix McBrearty",
+    "Darts Sport Nachrichten"
+  ],
+  "paragraphs": [
+    "Die Darts-Welt trauert um Felix McBrearty. Wie unter anderem Sport1 berichtet, ist der ehemalige Teilnehmer der Darts-Weltmeisterschaft im Alter von 63 Jahren verstorben.",
+    "Auch Dartsnews.de würdigt den verstorbenen Sportler, der in seiner Karriere unter anderem Erfolge bei PDC-Turnieren feierte. Eine offizielle Todesanzeige des Bestattungsunternehmens McAtee Funeral Directors bestätigt den Tod von Felix McBrearty aus Dromore."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "SPORT1 - Ehemaliger Darts-WM-Teilnehmer Felix McBrearty gestorben",
+      "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-felix-mcbrearty-mit-63-jahren-gestorben"
+    },
+    {
+      "title": "Dartsnews.de - Die Dartswelt trauert um früheren PDC-Titelgewinner, der Michael van Gerwen bei seinem märchenhaften Triumph in der Heimat besiegte",
+      "url": "https://dartsnews.de/pdc/die-dartswelt-trauert-um-fruheren-pdc-titelgewinner-der-michael-van-gerwen-bei-seinem-marchenhaften-triumph-in-der-heimat-besiegte"
+    },
+    {
+      "title": "McAtee Funeral Directors, Fintona, Omagh - The death has occurred of Felix Mc Brearty, Dromore",
+      "url": "https://mcatee-fds.com/the-death-has-occurred-of-felix-mc-brearty-dromore/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "felix mcbrearty",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH1WvzKUAKKJ3JOcO38-qYKy7Gad7zBDCNgBSMv9hR68X1EbxjGQd6Fz_OKfo",
+    "source": "SPORT1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ehemaliger Darts-WM-Teilnehmer Felix McBrearty gestorben",
+        "source": "SPORT1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH1WvzKUAKKJ3JOcO38-qYKy7Gad7zBDCNgBSMv9hR68X1EbxjGQd6Fz_OKfo"
+      },
+      {
+        "title": "Die Dartswelt trauert um früheren PDC-Titelgewinner, der Michael van Gerwen bei seinem märchenhaften Triumph in der Heimat besiegte",
+        "source": "Dartsnews.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3fHv0fDKfmpu5T17KSDL9bHjkrb9PxK9hyduizzHNwvv0f-ktlIYRz5lmNV0"
+      },
+      {
+        "title": "The death has occurred of Felix Mc Brearty, Dromore",
+        "source": "McAtee Funeral Directors, Fintona, Omagh",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxoeePaUj6SZWtp-RRyZr_iEHgSfuGLCeT3tKUnTIhCOLeHBvYCvrinM-eiC0"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "e3810cddf1c5edeb",
+  "created_at": "2026-12-25T15:13:29.064271+05:30",
+  "image": {
+    "path": "images/e3810cddf1c5edeb.jpg",
+    "image_version": 18,
+    "alt": "Darts-Welt trauert um Felix McBrearty",
+    "source": "SPORT1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Brand in Burkartshain: Carport und zwei Autos zerstört",
+  "description": "In Burkartshain bei Wurzen kam es zu einem Feuerwehreinsatz, bei dem ein Carport sowie zwei Fahrzeuge in Flammen aufgingen.",
+  "category": "Blaulicht",
+  "image_query": "fire department car fire carport",
+  "keywords": [
+    "Burkartshain",
+    "Wurzen Brand",
+    "Feuerwehreinsatz Burkartshain",
+    "Auto brennt Burkartshain"
+  ],
+  "paragraphs": [
+    "In Burkartshain, einem Ortsteil von Wurzen, kam es zu einem Brand, bei dem ein Carport sowie zwei darin befindliche Fahrzeuge in Flammen aufgingen. Die Feuerwehr war vor Ort im Einsatz, um den Brand zu löschen und eine weitere Ausbreitung der Flammen zu verhindern.",
+    "Berichten der Leipziger Volkszeitung und weiteren lokalen Medien zufolge konnte durch das Eingreifen der Einsatzkräfte Schlimmeres verhindert werden. Die genauen Umstände des Vorfalls sind Teil der polizeilichen Berichterstattung."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "LVZ - Leipziger Volkszeitung - Feuer in Wurzen: Zwei Autos und Carport brennen in Burkartshain",
+      "url": "https://www.lvz.de/lokales/leipzig-lk/wurzen/feuer-in-wurzen-zwei-autos-und-carport-brennen-in-burkartshain-ILWTXPPBNRCNRI6Z32WPTS2SVQ.html"
+    },
+    {
+      "title": "Medienportal Grimma - Carport und zwei Autos in Flammen: Feuerwehr verhindert Schlimmeres - Medienportal Grimma",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW52dG9JanJ5dU90LVYydmZGVHFGWmEwQUFvdnhDMjcyZHR2dFBuYi1abHVvc3gySXhxdjQyRTM1bG5SU3Zhd3dOb3Q5cXVvNDRKcDVpRS1TeGtYc0NfUHR6dkctRWlFWWJYV2NPSUNUTFQ2TnJpck55bXlIbXpCczgtcWx5VlFFdDh5RjV5NGduaEtBUW13THFSbHczMEx5aFBtd2g5UQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "burkartshain",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhG1ZnNFv9VO7ScudVfWHYZNxNbe_wSmzQVHXUa4HNtpVoHAePpmQ6oI2TLHk",
+    "source": "LVZ - Leipziger Volkszeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Feuer in Wurzen: Zwei Autos und Carport brennen in Burkartshain",
+        "source": "LVZ - Leipziger Volkszeitung",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhG1ZnNFv9VO7ScudVfWHYZNxNbe_wSmzQVHXUa4HNtpVoHAePpmQ6oI2TLHk"
+      },
+      {
+        "title": "Polizeibericht 24. Dezember: Fußgänger bei Unfall schwer verletzt, Brand von zwei Gartenlauben, Brand von zwei Fahrzeugen",
+        "source": "Leipziger Zeitung",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTMpPZZNK41Zy9AJ88SUHBOrhx_HfwmPjyWI3V68TRFqW6ICzKWF-12begmvM"
+      },
+      {
+        "title": "Beinahe-Katastrophe kurz vor Weihnachten? Autos brennen, Flammen breiten sich rasend schnell aus",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6i9AMPymgv_oCCbUGWeMqFYBTYAefQymbVFMmTl4707-dSNJaEwTAtmgPbNE"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "b04e89ea658b0b74",
+  "created_at": "2026-12-25T15:22:22.700721+05:30"
+}

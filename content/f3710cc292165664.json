@@ -1,32 +1,32 @@
 {
-  "title": "Toulouse : un homme de 38 ans tué par balles",
-  "description": "Un homme de 38 ans a été mortellement blessé par balles lors d'une fusillade survenue à Toulouse, près d'un point de deal.",
+  "title": "Enlèvement d'une conductrice près de Toulouse : une enquête ouverte",
+  "description": "Une femme a été enlevée de force après une collision entre sa voiture et une camionnette près de Toulouse, dans un contexte de conflit conjugal.",
   "category": "Faits divers",
-  "image_query": "Toulouse police investigation crime scene",
+  "image_query": "police tape, crime scene, Toulouse street, investigation",
   "keywords": [
-    "Toulouse fusillade",
-    "fait divers Toulouse",
-    "meurtre Toulouse",
-    "actualité Toulouse"
+    "enlèvement Toulouse",
+    "Bruguières fait divers",
+    "camionnette Toulouse",
+    "conflit conjugal Toulouse"
   ],
   "paragraphs": [
-    "Un homme âgé de 38 ans a été tué par balles à Toulouse. Selon les informations rapportées par 20 Minutes et Le Parisien, le drame s'est déroulé à proximité d'un point de deal.",
-    "Les autorités ont constaté la présence d'une demi-douzaine d'impacts sur la victime. Une enquête est en cours pour faire la lumière sur les circonstances de cette fusillade."
+    "Une enquête a été ouverte suite à un enlèvement survenu près de Toulouse. Selon La Dépêche, une camionnette a percuté une voiture, permettant aux occupants du véhicule de forcer la conductrice à monter avec eux.",
+    "D'après les informations rapportées par Head Topics, cet événement survenu à Bruguières s'inscrirait dans le cadre d'un conflit conjugal."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    2,
-    3
+    1,
+    2
   ],
   "sources": [
     {
-      "title": "20 Minutes - Toulouse : Un homme de 38 ans tué par balles dans une nouvelle fusillade pr…",
-      "url": "https://www.20minutes.fr/faits_divers/4269582-20261212-toulouse-homme-38-ans-tue-balles-nouvelle-fusillade-pres-point-deal"
+      "title": "ladepeche.fr - Enlèvement près de Toulouse : une camionnette percute une voiture avant que sa conductrice ne soit emmenée de force",
+      "url": "https://www.ladepeche.fr/2026/12/25/enlevement-pres-de-toulouse-une-camionnette-percute-une-voiture-avant-que-sa-conductrice-ne-soit-emmenee-de-force-13719054.php"
     },
     {
-      "title": "Le Parisien - « Une demi-douzaine d’impacts » : un homme de 38 ans tué par balles près d’un point de deal à Toulouse",
-      "url": "https://www.leparisien.fr/haute-garonne-31/une-demi-douzaine-dimpacts-un-homme-de-38-ans-tue-par-balles-pres-dun-point-de-deal-a-toulouse-12-12-2026-HPIXZGLG6JG6RIMKJU32J4LD4I.php"
+      "title": "Head Topics - Conflit conjugal à Bruguières: une conductrice d'Audi contrainte à l'enlèvement",
+      "url": "https://fr.headtopics.com/news/conflit-conjugal-a-bruguieres-une-conductrice-d-audi-91028302"
     }
   ],
   "published": false,
@@ -35,32 +35,32 @@
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "toulouse",
-  "trend_search_volume": "2000+",
-  "trend_search_min": 2000,
-  "trend_date": "Mon, 14 Dec 2026 23:50:00 -0800",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 25 Dec 2026 01:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkY1iGpCQKqTj-AILy3NbXj2Xzqn56AYafDl0lN7D0T-UBvlc8RsJx_uGOEUs",
-    "source": "Actu.fr",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9bElKRcLyRQkkXMdxVWxEgDmnXzzeXpC4h6b0XBx7ZLxMjETRuzxakFszpBE",
+    "source": "ladepeche.fr",
     "publish_allowed": false,
     "related": [
       {
-        "title": "\"Une institution à Toulouse\" : les clients surpris de voir cette boutique fermée avant Noël, ce qui va la remplacer",
+        "title": "Enlèvement près de Toulouse : une camionnette percute une voiture avant que sa conductrice ne soit emmenée de force",
+        "source": "ladepeche.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9bElKRcLyRQkkXMdxVWxEgDmnXzzeXpC4h6b0XBx7ZLxMjETRuzxakFszpBE"
+      },
+      {
+        "title": "Conflit conjugal à Bruguières: une conductrice d'Audi contrainte à l'enlèvement",
+        "source": "Head Topics",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbI25HxQt_go-9S7VIkVjfZE3-PRirv7X3TT6CXhKK8U2azT3PeYHqm9o0_Tg"
+      },
+      {
+        "title": "Issue d'un projet urbain ambitieux, cette halle couverte de Toulouse est la seule à avoir conservé son état d'origine",
         "source": "Actu.fr",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkY1iGpCQKqTj-AILy3NbXj2Xzqn56AYafDl0lN7D0T-UBvlc8RsJx_uGOEUs"
-      },
-      {
-        "title": "Toulouse : Un homme de 38 ans tué par balles dans une nouvelle fusillade pr…",
-        "source": "20 Minutes",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS70536DWwJayCZY2uwjOwHZZVuJGokvtte_Fu3IhrAT48PjA5Beoly6aggeCs"
-      },
-      {
-        "title": "« Une demi-douzaine d’impacts » : un homme de 38 ans tué par balles près d’un point de deal à Toulouse",
-        "source": "Le Parisien",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNh96aRbQOpVYoW9yMJj1nyRxLljfPDQfybAkESelvnydWYfTR8jLOTP2utvg"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBs1BzeXLxWgrU6WkbkFXffxdWenwS2xMtLsQ65B5PKnOKu8jWXBDnF5VN7Wg"
       }
     ]
   },
-  "date": "2026-12-15",
+  "date": "2026-12-25",
   "slug": "f3710cc292165664",
-  "created_at": "2026-12-15T14:28:56.759810+05:30"
+  "created_at": "2026-12-25T15:08:33.453984+05:30"
 }

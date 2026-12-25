@@ -1,0 +1,89 @@
+{
+  "title": "Reestructuración en la Secretaría de Agricultura: cambios en la jerarquía estatal",
+  "description": "El Gobierno argentino ha iniciado una reorganización en la Secretaría de Agricultura, modificando áreas y reduciendo la jerarquía de diversas dependencias.",
+  "category": "Política",
+  "image_query": "Argentine government building, agriculture ministry office, administrative reorganization",
+  "keywords": [
+    "reestructuración Secretaría de Agricultura",
+    "cambios jerarquía Agricultura Argentina",
+    "reorganización Ministerio de Economía",
+    "política agropecuaria Argentina"
+  ],
+  "paragraphs": [
+    "El Gobierno de Argentina ha llevado a cabo una reestructuración en la Secretaría de Agricultura, según informaron medios locales. Esta medida implica cambios en la distribución de funciones y una reducción en la jerarquía de algunas de las dependencias que integran el área.",
+    "De acuerdo con lo reportado por Clarín y Diario El Norte, esta reorganización se enmarca en un proceso más amplio de cambios dentro del Ministerio de Economía, el cual busca reducir cargos y optimizar recursos, con un ahorro proyectado de más de 5.000 millones de pesos anuales según fuentes oficiales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Argentina.gob.ar - El Gobierno reduce 127 cargos y ahorrará más de $5.000 millones anuales con la reorganización del Ministerio de Economía",
+      "url": "https://www.argentina.gob.ar/noticias/el-gobierno-reduce-127-cargos-y-ahorrara-mas-de-5000-millones-anuales-con-la-reorganizacion"
+    },
+    {
+      "title": "Diario El Norte - San Nicolás - Milei y Caputo reestructuraron Agricultura: cuáles son los principales cambios en el área",
+      "url": "https://diarioelnorte.com.ar/milei-caputo-reestructuracion-agricultura-cambios/"
+    },
+    {
+      "title": "Clarin.com - El Gobierno reestructura la Secretaría de Agricultura: cambia áreas, redistribuye funciones y baja la jerarquía de algunas dependencias - Clarin.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1hMY1pJMVl3cWdRQVVNU2NrbXkySkdwQVFUMGwwT2VPcFFTTVBDT1ZXLXdCLTY0dkV5MlJnXzZzRjRpQXNHQWphVW1hM0RzSHdVVWxZem5hVGZoNXBsazVSdzV4RExnVldUZGRmX2ZSSVprVVdkRVpOTTFFQUgwWHFmQURReDBQLXRscmRNZWxKbS16TmtwcmhOYWN5OVpYRjhDaEhDTXlsSFJWSmZTZzFjNGU3VTBuTDZIOUctdjZ6WjY3RjZ4NXdfYTRQREJDT1FGMTlKcFVOcThidDlaUExRWVFDWHBWelc0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jerarquía",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ__PBfpEsIFMOj8zGw0DLBJtcqCr2IgKY_5PvK-5RacBH9AlfdS7d-MPf_ioA",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ__PBfpEsIFMOj8zGw0DLBJtcqCr2IgKY_5PvK-5RacBH9AlfdS7d-MPf_ioA"
+      },
+      {
+        "title": "El Gobierno reduce 127 cargos y ahorrará más de $5.000 millones anuales con la reorganización del Ministerio de Economía",
+        "source": "Argentina.gob.ar",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd3-RPhdmA9XNBtUsqDVZvulmX1420rfDrQLJZhh2Q7Vea3LaRvqfA2rGiZkY"
+      },
+      {
+        "title": "Milei y Caputo reestructuraron Agricultura: cuáles son los principales cambios en el área",
+        "source": "Diario El Norte - San Nicolás",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfPf7d4Q-dFkD8uHeubcu15DqKtJPK4uIoTPLTNcL8AmE8eJUCHUEuqxoq2G4"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "5082e5528fe1bbf3",
+  "created_at": "2026-12-25T15:20:54.790890+05:30",
+  "image": {
+    "path": "images/5082e5528fe1bbf3.jpg",
+    "image_version": 18,
+    "alt": "Reestructuración en la Secretaría de Agricultura: cambios en la jerarquía estatal",
+    "source": "EL PAÍS",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

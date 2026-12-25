@@ -1,0 +1,71 @@
+{
+  "title": "Iraq reports over $700 million in damages following tanker drone attacks",
+  "description": "Iraqi authorities estimate significant financial losses after drone strikes targeted oil tankers near Basra, leading to a temporary halt in exports.",
+  "category": "International News",
+  "image_query": "oil tankers Basra Iraq port",
+  "keywords": [
+    "Iraq oil tanker attacks",
+    "Basra drone strikes",
+    "Iraq crude oil exports",
+    "Iraq economic damage"
+  ],
+  "paragraphs": [
+    "Iraqi officials have reported that recent drone attacks targeting oil tankers near Basra have resulted in more than $700 million in damages. The strikes, which prompted a temporary suspension of oil exports from the region, have caused significant economic disruption, according to reports from The Times of Israel, The Arab Weekly, and Middle East Online.",
+    "While crude exports have reportedly begun to recover, the security situation remains a point of concern. The incident follows broader regional tensions, with various reports noting ongoing security challenges and military activity within the country, including discussions regarding the state's control over armed groups."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    6,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The Times of Israel - Iraq says tanker attacks have caused more than $700 million in damage",
+      "url": "https://www.timesofisrael.com/liveblog_entry/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/"
+    },
+    {
+      "title": "The Arab Weekly - Iraq estimates damage from recent tanker attacks at more than $700 million - The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVmNBdkk3NkpBdjNGWUpwazFRWVlISnhJUlViaDdZSVlQQVFLcFBuS1I0RWx2Sm9kRmZ5MXJOUlh4R2xaMmlfaWFlYjdteENLaE5WNGFzdVdIWGVrY2ptRUJwTjBSNmQ5U1Z1TjZ2RVg3clBvLVVqejAtT1d4M1JFYUZ4MDQwT0ZCNGFxSTMtcw?oc=5"
+    },
+    {
+      "title": "Middle East Online - Iraq reports over $700 million in damage from drone attacks on tankers - Middle East Online",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzJQVC12NWwzWElIWndKZktQLTVwRmJLWm5HZk9XZ1J4WFJiTzhILTlxSDA1NVNnTzBFQkxnRlYyYk9QRjc3TVkwNGFaYTh6SVFmUGNDLW9rMVNFR1hzb1VsZHdQUTNRdmFtQ18xdjZ2ME9Sa24yZFhhX3RmaGR4M2RkcTN4RXZEQkU4Zi1XbHMzTWxtQS1r?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iraq",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 01:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX3XIUZCw__XfXa-nu_mIg-Irbu-ScmEjQYJExVWfYqdhR0-t0YBDdnE0Sm7M",
+    "source": "Al Jazeera",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX3XIUZCw__XfXa-nu_mIg-Irbu-ScmEjQYJExVWfYqdhR0-t0YBDdnE0Sm7M"
+      },
+      {
+        "title": "Iraq says tanker attacks have caused more than $700 million in damage",
+        "source": "The Times of Israel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY"
+      },
+      {
+        "title": "Ship attacks resume in Iraqi waters as crude exports recover",
+        "source": "Seatrade Maritime News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSto7kQCyzhJiEMgVdouy8RrPON6e2o90bYv5RUFG_5fFsVaVvo4XHSHhi423Q"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "aa78d5736cdb5e95",
+  "created_at": "2026-12-25T15:08:16.077528+05:30"
+}
