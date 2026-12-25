@@ -1,45 +1,40 @@
 {
-  "title": "Weather Forecast: Temperature Fluctuations and Morning Fog Expected",
-  "description": "Reports indicate varying weather conditions with morning fog and temperature shifts, as experts advise caution regarding seasonal changes.",
+  "title": "Weather Forecast: Temperature Drop and Wind Activity Expected",
+  "description": "Meteorological authorities report a significant drop in temperatures and active winds, with warnings issued for specific regions regarding upcoming weather conditions.",
   "category": "Weather",
-  "image_query": "weather forecast, morning fog, thermometer, climate change",
+  "image_query": "weather forecast, meteorology, wind storm, temperature drop",
   "keywords": [
     "weather forecast",
-    "temperature changes",
-    "morning fog",
-    "weather update"
+    "temperature drop",
+    "wind activity",
+    "meteorological warning"
   ],
   "paragraphs": [
-    "Recent reports from various sources highlight shifting weather patterns, with forecasts noting the presence of dense morning fog in some regions. While some outlets report temperatures reaching 24 degrees Celsius in Cairo, others have suggested potential fluctuations, with some projections mentioning temperatures approaching 30 degrees Celsius.",
-    "Meteorological experts, including Mahmoud El-Qayati, have cautioned the public against being misled by temporary warmth, emphasizing that winter conditions persist despite the current temperature readings. Travelers are advised to stay updated on local weather developments as conditions evolve."
+    "Meteorological authorities have issued warnings regarding a shift in weather patterns, characterized by a notable drop in temperatures and increased wind activity. According to reports from Youm7 and Masrawy, temperatures are expected to decrease by up to 6 degrees, transitioning from warmer conditions to a colder climate.",
+    "In addition to the temperature decline, sources including Youm7 and Sada El Balad indicate the presence of suspended particles and active winds affecting various regions. Residents are advised to stay updated on the latest weather maps and official guidance as these atmospheric conditions develop."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
     2,
-    3,
-    6
+    3
   ],
   "sources": [
     {
-      "title": "اليوم السابع - الطقس اليوم.. شبورة كثيفة صباحا والعظمى بالقاهرة 24 والصغرى 12 درجة",
-      "url": "https://www.youm7.com/story/2026/12/22/%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B4%D8%A8%D9%88%D8%B1%D8%A9-%D9%83%D8%AB%D9%8A%D9%81%D8%A9-%D8%B5%D8%A8%D8%A7%D8%AD%D8%A7-%D9%88%D8%A7%D9%84%D8%B9%D8%B8%D9%85%D9%89-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-24-%D9%88%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-12/7663378"
+      "title": "اليوم السابع - شوائب عالقة ونشاط رياح وانخفاض حرارة.. الأرصاد تحذر وتكشف المناطق المتأثرة",
+      "url": "https://www.youm7.com/story/2026/12/25/%D8%B4%D9%88%D8%A7%D8%A6%D8%A8-%D8%B9%D8%A7%D9%84%D9%82%D8%A9-%D9%88%D9%86%D8%B4%D8%A7%D8%B7-%D8%B1%D9%8A%D8%A7%D8%AD-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%88%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B7%D9%82/7668123"
     },
     {
-      "title": "المصري اليوم - بيان عاجل بشأن تغير حالة الطقس: درجة الحرارة تقترب من 30 مئوية",
-      "url": "https://www.almasryalyoum.com/news/details/4445099"
+      "title": "صدى البلد - طقس الأيام المقبلة: تعرف على خريطة الظواهر الجوية حتى الثلاثاء",
+      "url": "https://www.elbalad.news/7230772"
     },
     {
-      "title": "جريدة الطريق - ماتنخدعوش بالدفا.. محمود القياتي يحذر: 24 درجة في القاهرة والشتا لسه مكمل|فيديو",
-      "url": "https://www.altreeq.com/554067"
-    },
-    {
-      "title": "SSBCrack - الطقس غدًا الثلاثاء 22 ديسمبر 2026.. ارتفاع درجات الحرارة وشبورة مائية كثيفة صباحًا - SSBCrack",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQM0dMMDM0WU9XcnhNUmhacFN1aE00ck9OaEVEM2JMWExtRDV1WE50UG1nSC1MZ2ZwaFdrYXR4SG5QXzJKVGpWLW83VW5STm9uVUNRWktubWNESllhTU9makZlT3BnRWE3NVBuTy1YVEVRemlwSjRXcFhGNXlxRmE5NFM0aW01alVUdUt6RjVWSjZodzlvYVZpYXZzWVhwRnhOdU1fcEJDOHZBd3Yya201STRtYWs1X3Y5MUpiT0N1Y1g1dkhGRXJzU0JNaThZV2dYenNTNWd6RDJwSVplTm9hY0VIbHZBTzYtcVJPSGJmaWpoR2l4YnpKdmpGY096UmVQTDdnVDc3NFV0dmhxVFNSVzhVQU90cDl0THpoSEFrQ0J1Y3g1RFhHLWc0ZmpNN3Q1cE5tLXFuQWVhWlJDa1ZVc1RR?oc=5"
+      "title": "Masrawy - من دفء الخميس إلى برد الجمعة.. الحرارة تهبط 6 درجات دفعة واحدة",
+      "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/25/3099044/%D9%85%D9%86-%D8%AF%D9%81%D8%A1-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%A5%D9%84%D9%89-%D8%A8%D8%B1%D8%AF-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%AA%D9%87%D8%A8%D8%B7-6-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%AF%D9%81%D8%B9%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Australia",
   "geo": "AU",
@@ -47,30 +42,48 @@
   "topic": "الطقس غدًا",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Tue, 22 Dec 2026 02:10:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 03:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjabZkPBMoQ8ocz0FGXes2O2tBtypDrrP56nai1R7rlxLDr3fVjVlw8aksZbs",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGrdbYbkPHi5DEwfAvQBW12kXWiiZQFsCqQpO53QYs15lFCQMMZcRwjwRwrs",
     "source": "اليوم السابع",
     "publish_allowed": false,
     "related": [
       {
-        "title": "الطقس اليوم.. شبورة كثيفة صباحا والعظمى بالقاهرة 24 والصغرى 12 درجة",
+        "title": "شوائب عالقة ونشاط رياح وانخفاض حرارة.. الأرصاد تحذر وتكشف المناطق المتأثرة",
         "source": "اليوم السابع",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjabZkPBMoQ8ocz0FGXes2O2tBtypDrrP56nai1R7rlxLDr3fVjVlw8aksZbs"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGrdbYbkPHi5DEwfAvQBW12kXWiiZQFsCqQpO53QYs15lFCQMMZcRwjwRwrs"
       },
       {
-        "title": "بيان عاجل بشأن تغير حالة الطقس: درجة الحرارة تقترب من 30 مئوية",
-        "source": "المصري اليوم",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwx7zm-Ll8nr741QN4Ck9zKvB00X5f3HaZKFE9hksxMQNezFHhMkQGduTWXkc"
+        "title": "طقس الأيام المقبلة: تعرف على خريطة الظواهر الجوية حتى الثلاثاء",
+        "source": "صدى البلد",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjWuf1u3n0XzcQEu_oYlyQM7FYLCkqvcipa7KHhY_YNtwdwelG0gRBSs6OY3g"
       },
       {
-        "title": "ماتنخدعوش بالدفا.. محمود القياتي يحذر: 24 درجة في القاهرة والشتا لسه مكمل|فيديو",
-        "source": "جريدة الطريق",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlbROftU9RVePs5p2j3CpUd91mQyo99t0RzRSFN-Qp64-YHkgG2q9Yb-XjrKs"
+        "title": "من دفء الخميس إلى برد الجمعة.. الحرارة تهبط 6 درجات دفعة واحدة",
+        "source": "Masrawy",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bfzmBEbz4uFIsUB0Aa5_Ccsm5QoQruGOZSayBoOiwaOq0azfl8nTxCgPHRI"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2026-12-25",
   "slug": "d6b787597e0e2ce3",
-  "created_at": "2026-12-22T17:48:25.798448+05:30"
+  "created_at": "2026-12-25T18:25:19.829711+05:30",
+  "image": {
+    "path": "images/d6b787597e0e2ce3.jpg",
+    "image_version": 18,
+    "alt": "Weather Forecast: Temperature Drop and Wind Activity Expected",
+    "source": "اليوم السابع",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
 }

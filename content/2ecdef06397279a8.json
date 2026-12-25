@@ -1,0 +1,82 @@
+{
+  "title": "Widespread power outages impact multiple Canadian provinces on Christmas Eve",
+  "description": "Severe weather and localized incidents caused power outages across several Canadian regions, including Ontario and Quebec, during the Christmas holiday.",
+  "category": "News",
+  "image_query": "Canadian power lines, winter storm, utility repair truck, electrical grid",
+  "keywords": [
+    "power outage Canada",
+    "Ontario power outage",
+    "Quebec power outage",
+    "Hydro One outage",
+    "Christmas Eve power loss"
+  ],
+  "paragraphs": [
+    "Residents across several Canadian provinces faced power disruptions on Christmas Eve as a combination of severe weather and localized incidents impacted the electrical grid. According to CTV News, thousands of customers in Quebec were left without electricity, while Nacionale reported that wind and rain caused scattered outages throughout Ontario, affecting Hydro One service areas.",
+    "Localized disruptions were also reported in various communities. Kingston Daily noted an outage affecting Kingston and Gananoque, while Oakville News reported that Town Hall reopened following a power interruption. In the Northwest Territories, APTN News confirmed that power was restored to a community following a six-day outage. Additionally, CP24 reported a power outage in Moose Jaw linked to a train derailment, and Fraser Valley Today reported that a vehicle collision with a hydro pole caused a temporary outage in Chilliwack."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    5,
+    8,
+    9,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Thousands in Quebec without power on Christmas Eve - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZFVlQUVEMU9uM2JlblFPSkU0M3hGSTJFUkFvVGRYVG0zbGJTN0dCVndldHFreHVtMG1zS21PUXNwVG84d2tydHlEZ2F6dXpLNUwyZDAyZExWVVRUcS1zalpXT0xrRUhtUjBEUjljZGotM1FpQlp5Vm40ZlM3VXl1ZUJicElnZDhTamFPcGRqUTZLbHBBWE4yT1FR?oc=5"
+    },
+    {
+      "title": "Nacionale - Is there a Hydro One outage? Wind and rain cut power in pockets of Ontario on Christmas Eve - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGs1bUhJUXNNWGRjRDVINzZwT3RCelZvM0NwWklldVd0SVpldHdrVGkxR3lqRzRTRVBMcF8yZjlBVHNMRXJPV3huR1BZY3hwZVZLcDlTRVMweXBlbURJQjlXLTJHMEgydkF0a014VUVwdkY5VlBDdzltMTZxYXI0bTN6UTdXZlVIWkxUZEk5U01Vb3lXS1RQZ2l1S1NqTmpjdGIyak9XSzB2ZGtCWkh5alhIbkc?oc=5"
+    },
+    {
+      "title": "Kingston Daily - Power outage affecting Gananoque and Kingston - Kingston Daily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3JUWkptcG5HZDVqWmRvdTBvYW5ORzFZSmZVSDFBRERSU2g0YWR3RzRDS0VtaGxKSEw1NWRpdUNBVm1UNWxjZzl0dFZLTU0zSFVadlhpTnhlM3lxRmtKQjlVY0JDdTdudmpOeUNQYkZxc0FUZFR1dll0N0pmWUxhMVg1NnBmVHlmNmc3cFdkUTd4RG9qNGdVUWZPcFU2dU5Y?oc=5"
+    },
+    {
+      "title": "Oakville News - Town Hall reopens following power outage - Oakville News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFpoYjFtR0M1cE1QNDRZOUM1TzJoWG9HV1RsOUVpeGtjMi1lNDNJc0NHa2pUUW1QZEhwSEJpVTEwM1ZLdktDcjVJVVQxdHhQSExHS3Y4MHp0Wmk1SS04Qnl2cVV4ZWYyeHFlZm9lcEtkVTFDVm9jQmtNd2lhV2NXMXV6N092Ul9qUzJuaU5iOTdiQjQ?oc=5"
+    },
+    {
+      "title": "APTN News - Power returns to community in Northwest Territories after six-day outage - APTN News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWRaM1hIbnJjM0tBczBDMF9YdVpabmRBbU1zR3E1eFo5bm9wTW1VVmVlX0NpUFV1NXltcWJHdmt0bTJ5ZjZ0Q3dDZFM0UXN2R3BxTUVhM0NuRHBjVGhwb3k0R05CTHhzT2FvdVNRZWYzOWltSU04VjkzZnNieUR6NksxV3pFalo2Y3BWTXp1ZTgyX2tRMlNfZ2t4a05acFJfV3JMUVhCWQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "power outage",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 02:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVL4kpWl9ycf82xfw91Sb1Z6LPwkh70UZDcOV_-eP5LmwhR8wNphzqij0S9KU",
+    "source": "SooToday.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Here's the culprit behind this morning's power outage",
+        "source": "SooToday.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVL4kpWl9ycf82xfw91Sb1Z6LPwkh70UZDcOV_-eP5LmwhR8wNphzqij0S9KU"
+      },
+      {
+        "title": "Over 1,000 without power in SWLA following overnight storms",
+        "source": "KPLC 7 News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdv7sv165ClG8g3u6kfLVu8ArzxDbBMK8hLlbw8WDRSo2S2EimH4iGVMWBbH0"
+      },
+      {
+        "title": "More than 700 customers without power in the east end",
+        "source": "SooToday.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7MgdnfV_OkfCclbBusJyRZxPM3iKLynZCYX_5A1gqxeciL8I4r9i7o2OBK6s"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "2ecdef06397279a8",
+  "created_at": "2026-12-25T18:27:10.590877+05:30"
+}

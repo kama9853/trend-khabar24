@@ -1,81 +1,89 @@
 {
-  "title": "Accidents et contrôles routiers : le point sur l'actualité des ambulances",
-  "description": "Plusieurs incidents impliquant des ambulances ont été rapportés récemment, allant d'accidents de la route à des contrôles de police, tandis que des questions sur les interventions d'urgence persistent.",
-  "category": "Faits divers",
-  "image_query": "ambulance on road, emergency vehicle, traffic accident",
+  "title": "Enjeux et actualités du transport en ambulance : entre innovation et contrôles",
+  "description": "Le secteur du transport médical fait l'actualité avec l'émergence de nouveaux services innovants, tandis que les autorités renforcent la surveillance des pratiques des ambulances privées.",
+  "category": "Santé",
+  "image_query": "ambulance, emergency medical services, medical transport",
   "keywords": [
-    "accident ambulance",
-    "ambulancier contrôle police",
-    "intervention ambulance",
-    "sécurité routière ambulance"
+    "ambulance privée",
+    "transport médical",
+    "innovation ambulance",
+    "contrôle ambulance"
   ],
   "paragraphs": [
-    "La circulation des ambulances a été marquée par plusieurs incidents ces derniers jours. Selon La Dépêche et Le Petit Journal, deux accidents distincts impliquant des ambulances ont causé des blessés légers, nécessitant le transport des victimes vers des centres hospitaliers. Parallèlement, dans le Loiret, un ambulancier a été épinglé par la police nationale pour des infractions au code de la route, notamment l'usage du téléphone au volant et un défaut d'assurance, comme le rapportent La République du Centre et Actu.fr.",
-    "Par ailleurs, des interrogations sur les protocoles d'urgence ont été soulevées. Le Parisien rapporte le cas d'une adolescente de 14 ans décédée après une décision de non-intervention du Samu, un événement qui suscite des questionnements sur les critères de déploiement des secours."
+    "Le secteur du transport médical connaît des évolutions contrastées. D'un côté, l'innovation est portée par de jeunes entrepreneurs, comme dans les Yvelines où un service inspiré des plateformes numériques cherche à moderniser le transport sanitaire.",
+    "Parallèlement, les autorités maintiennent une vigilance accrue sur les opérateurs privés. Des signalements récents, notamment dans le Loiret, ont mis en lumière des manquements aux règles de conduite et des infractions administratives, poussant les forces de l'ordre à intervenir pour réguler ces pratiques."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
-    3,
-    4,
-    5
+    3
   ],
   "sources": [
     {
-      "title": "ladepeche.fr - Accident sur l'autoroute entre un poids lourd et une ambulance : deux hommes de 30 et 28 ans transportés à l'hôpital, légèrement blessés",
-      "url": "https://www.ladepeche.fr/2026/12/21/accident-sur-lautoroute-entre-un-poids-lourd-et-une-ambulance-deux-hommes-de-30-et-28-ans-transportes-a-lhopital-legerement-blesses-13714180.php"
+      "title": "Le Parisien - Yvelines : après une adolescence chaotique, cet entrepreneur de 25 ans crée le « Uber des ambulances » et révolutionne le transport médical",
+      "url": "https://www.leparisien.fr/yvelines-78/yvelines-apres-une-adolescence-chaotique-cet-entrepreneur-de-25-ans-cree-le-uber-des-ambulances-et-revolutionne-le-transport-medical-25-12-2026-57GLO7EJURFQTHJ5JLEN42VKQA.php"
     },
     {
-      "title": "Le Petit Journal - Une ambulance percute un véhicule, deux blessés légers dans l’accident",
-      "url": "https://www.lepetitjournal.net/82-tarn-et-garonne/2026/12/21/une-ambulance-percute-un-vehicule-deux-blesses-legers-dans-laccident/"
+      "title": "Actu.fr - Cette ambulance privée du Loiret va devoir soigner sa conduite d'urgence, la Police lui dresse une sacrée ordonnance",
+      "url": "https://actu.fr/centre-val-de-loire/orleans_45234/cette-ambulance-privee-du-loiret-va-devoir-soigner-sa-conduite-d-urgence-la-police-lui-dresse-une-sacree-ordonnance_65214340.html"
     },
     {
-      "title": "La République du Centre - Véhicule pas assuré, téléphone au volant… Un ambulancier épinglé par la police nationale à Orléans",
-      "url": "https://www.larep.fr/orleans-45000/faits-divers/vehicule-pas-assure-telephone-au-volant-un-ambulancier-epingle-par-la-police-nationale-a-orleans_15115932/"
-    },
-    {
-      "title": "Actu.fr - Cette ambulance privée du Loiret va devoir soigner sa conduite d'urgence, la Police lui dresse une sacrée ordonnance - Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV2I4eTlFQ3VZRlVDQXdwT2xiQ040aDJ6OTVyVWp6QUZvMTgxYkMyY3o4ZnNXdjBxYTV0SEVYQ0VXVTdKVHB1cENCNTNvZ2FwS0I1YTRsaUlUcjdkVS1uakc0MnI1VkxCNnlsQVM3aXlVbDZBRkJidnM3VXU3eUpiNmxfOU1tb2pqUFhGZ1lsOWNIWTdNUUJHak9DZ1RyUGUwc18zc0lrVHpLcjBvYU5hbGdYeERxdTh3cXBCTXZmcXRjemd0RnhlWkE4WEQ5VnRwdjVoRUZ5QUNXekZIaWNwWnVRdWQwRjFpTHJ6czBscUxDX2JObFBTNkpCR3ZHajg2c1ItUlZLc3dRb28?oc=5"
-    },
-    {
-      "title": "Le Parisien - « Pourquoi le Samu a-t-il décidé de ne pas intervenir ? » : Zahyna, privée de l’envoi d’une ambulance, était morte à 14 ans - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRjZXRUVjenpEaDBmT3VwNmZqcTNwTFFKWW80M3kwZnozVXdqejNfY1dUaU0xaWlaRFh6dmNkazJmNXRvckFEVy1qN1Y2RW1ac2ZndnQ3dG5VaGRBc0QtU25sckhBOGpKMkM1UTRBVzBVODRxeWVSdUY2eWRhWlFwU0JKNzB3NDc3UGV5eGxJUHdGbGhqb0xHTXB2LVFxM0NLemFZd0FSejFyWkhmM3F3RGVEX3RPMXFjczdDOTlkalNTV0dvMTRXbTF6cUpQZG45b004MkUtYWlfWkZtQXRQa0RqcElfNlFWdGpNWlBKMF95YlAwbDhWMVpMXzBtb2dnVUlsWmZTVzNJWWdRYkNYOXVvNkpFMGphYTNYdA?oc=5"
+      "title": "Autonews - ‎Téléphone au volant, défaut d'assurance, cette ambulance privée collectionnait les infractions",
+      "url": "https://www.autonews.fr/buzz/telephone-au-volant-defaut-dassurance-cette-ambulance-privee-collectionnait-les-infractions-152571"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "fr",
   "country": "France",
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "ambulance",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Tue, 22 Dec 2026 10:50:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 03:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKZGA2Bwj7PxAze86LkQyJd99ANEFQmCP8tebwULz8kEScXTDIznlxLL67vfE",
-    "source": "ladepeche.fr",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrBm0iZanGDx2ouQgIoysp1kmrZq9YNLUNO9S92Cpt5HehfIv-12BJjT3e-z8",
+    "source": "Le Parisien",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Accident sur l'autoroute entre un poids lourd et une ambulance : deux hommes de 30 et 28 ans transportés à l'hôpital, légèrement blessés",
-        "source": "ladepeche.fr",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKZGA2Bwj7PxAze86LkQyJd99ANEFQmCP8tebwULz8kEScXTDIznlxLL67vfE"
+        "title": "Yvelines : après une adolescence chaotique, cet entrepreneur de 25 ans crée le « Uber des ambulances » et révolutionne le transport médical",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrBm0iZanGDx2ouQgIoysp1kmrZq9YNLUNO9S92Cpt5HehfIv-12BJjT3e-z8"
       },
       {
-        "title": "Une ambulance percute un véhicule, deux blessés légers dans l’accident",
-        "source": "Le Petit Journal",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1O5O7ovzmV_s8sdZnUBWtES28QfA6ZiADga9A0PYZWkOSQ8BzaUIaREPfPsc"
+        "title": "Cette ambulance privée du Loiret va devoir soigner sa conduite d'urgence, la Police lui dresse une sacrée ordonnance",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzYTTd7RAr3q1-4nmOcY4xtWThPT8BdWvD0tJvdQdndCPLImeU1NFXvntmnbM"
       },
       {
-        "title": "Véhicule pas assuré, téléphone au volant… Un ambulancier épinglé par la police nationale à Orléans",
-        "source": "La République du Centre",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR55vLwOgjyB0b9al154PBTnRu84kK0Y-_UWgNl5hs4DEvNP62t-V98_rCqRI"
+        "title": "‎Téléphone au volant, défaut d'assurance, cette ambulance privée collectionnait les infractions",
+        "source": "Autonews",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgmGmubLXLERumZ_oi7JzlRI6E41i2XkdtoP2-2pbV4RzqWze-35XWwO9P6TM"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "slug": "f1f414fe5ceae175",
-  "created_at": "2026-12-23T00:59:04.579630+05:30"
+  "created_at": "2026-12-25T18:38:35.385499+05:30",
+  "image": {
+    "path": "images/f1f414fe5ceae175.jpg",
+    "image_version": 18,
+    "alt": "Enjeux et actualités du transport en ambulance : entre innovation et contrôles",
+    "source": "Le Parisien",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 284,
+    "original_height": 177,
+    "output_width": 284,
+    "output_height": 177
+  }
 }

@@ -1,0 +1,89 @@
+{
+  "title": "Community Initiatives Address Holiday Isolation in Montreal",
+  "description": "As the holiday season approaches, various community efforts in Montreal and surrounding regions are focused on supporting seniors and combating social isolation.",
+  "category": "Social Issues",
+  "image_query": "Montreal community center holiday dinner, seniors celebrating Christmas, social isolation awareness",
+  "keywords": [
+    "Montreal holiday isolation",
+    "seniors Christmas dinner Montreal",
+    "combating social isolation Quebec",
+    "community support for seniors"
+  ],
+  "paragraphs": [
+    "As the holiday season arrives, community organizations are intensifying efforts to support seniors facing social isolation. According to reports from Le Journal de Montréal, some elderly individuals have expressed significant distress regarding the prospect of spending the holidays alone.",
+    "In response, local initiatives are organizing events to foster connection. TVA Nouvelles reported on a Christmas dinner specifically designed to counter isolation in Montreal, while Radio-Canada highlighted similar efforts in Rimouski, where a large holiday meal is being prepared to bring seniors together."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Montréal - « J'ai hâte que ce soit fini»: à 78 ans, il redoute de passer Noël seul",
+      "url": "https://www.journaldemontreal.com/2026/12/23/jai-hate-que-ce-soit-fini-a-78-ans-il-redoute-de-passer-noel-seul"
+    },
+    {
+      "title": "Radio-Canada - La préparation d’un grand dîner de Noël pour les aînés",
+      "url": "https://ici.radio-canada.ca/article/info/segment/2564604/diner-noel-petits-freres-rimouski-aines"
+    },
+    {
+      "title": "TVA Nouvelles - Un dîner de Noël pour contrer l’isolement à Montréal",
+      "url": "https://www.tvanouvelles.ca/2026/12/24/un-diner-de-noel-pour-contrer-lisolement"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "journal de montreal",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5cfrpQlmDWU5_Org65wjv9F6r9lWx2pQa_7jkcVdJtr4psBDlwpZxTVS1Bkw",
+    "source": "Le Journal de Montréal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« J'ai hâte que ce soit fini»: à 78 ans, il redoute de passer Noël seul",
+        "source": "Le Journal de Montréal",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5cfrpQlmDWU5_Org65wjv9F6r9lWx2pQa_7jkcVdJtr4psBDlwpZxTVS1Bkw"
+      },
+      {
+        "title": "La préparation d’un grand dîner de Noël pour les aînés",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRDl5xRI2siw_id87thm5bkh-W5FkaqhgfTFhS4AaA9T8ueEVrl34yg_cWA5w"
+      },
+      {
+        "title": "Un dîner de Noël pour contrer l’isolement à Montréal",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5ABEp1LkT7SLEVdAxfku8A0FcgzafiaTzLtkCvabxSWkUfAI3RZRrfTIwa6s"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "05ec422b6acfa58f",
+  "created_at": "2026-12-25T18:19:11.796868+05:30",
+  "image": {
+    "path": "images/05ec422b6acfa58f.jpg",
+    "image_version": 18,
+    "alt": "Community Initiatives Address Holiday Isolation in Montreal",
+    "source": "Le Journal de Montréal",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

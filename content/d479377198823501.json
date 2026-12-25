@@ -1,0 +1,85 @@
+{
+  "title": "تمديد تعليق رحلات الاتحاد للطيران إلى الرياض والدمام",
+  "description": "أعلنت شركة الاتحاد للطيران عن تمديد تعليق رحلاتها المجدولة إلى مدينتي الرياض والدمام في المملكة العربية السعودية حتى 20 يناير.",
+  "category": "أخبار الطيران",
+  "image_query": "Etihad Airways airplane at airport",
+  "keywords": [
+    "الاتحاد للطيران",
+    "رحلات الاتحاد للطيران",
+    "تعليق رحلات السعودية",
+    "طيران الإمارات السعودية",
+    "السفر بين الإمارات والسعودية"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إخبارية بأن شركة الاتحاد للطيران قامت بتمديد فترة تعليق رحلاتها المتجهة إلى كل من الرياض والدمام في المملكة العربية السعودية، وذلك حتى تاريخ 20 يناير المقبل.",
+    "يأتي هذا الإجراء في سياق تحديثات حركة السفر بين دولة الإمارات والمملكة العربية السعودية، حيث تواصل شركات الطيران مراجعة جداول رحلاتها في المنطقة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Gulf News - UAE - Saudi Arabia travel update: Etihad extends flight cancellations to Riyadh, Dammam until January 20",
+      "url": "https://gulfnews.com/business/aviation/uae-saudi-arabia-travel-update-etihad-extends-flight-cancellations-to-riyadh-dammam-until-january-20-1.500795813"
+    },
+    {
+      "title": "Air Traveler Club - KLM extends Riyadh and Dammam cancellations to March 2027 as Emirates suspends Riyadh flights",
+      "url": "https://www.airtraveler.club/news/klm-extends-riyadh-dammam-cancellations-march-2027-emirates-suspends-riyadh/"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "etihad airways",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 01:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTudCu3Zu7AflmzagMPxEwNaIVCmzXTxYqqvaWggAGKGP3lIAr854LrLbMg3Us",
+    "source": "Financial Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "How the Gulf conflict reshaped the global airline map",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTudCu3Zu7AflmzagMPxEwNaIVCmzXTxYqqvaWggAGKGP3lIAr854LrLbMg3Us"
+      },
+      {
+        "title": "UAE - Saudi Arabia travel update: Etihad extends flight cancellations to Riyadh, Dammam until January 20",
+        "source": "Gulf News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIvpTRcEiubrIeVu-s1BOaucDbov32G5nuaQ9cJHlIO8UMHeVt5iDtS3PRZr0"
+      },
+      {
+        "title": "KLM extends Riyadh and Dammam cancellations to March 2027 as Emirates suspends Riyadh flights",
+        "source": "Air Traveler Club",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiUh4Z0UtfVvNs0NxLwxHuFNNrMwzJovW26TREudueL_7L3kIhIQ5sbfXlhTw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "d479377198823501",
+  "created_at": "2026-12-25T18:26:07.933126+05:30",
+  "image": {
+    "path": "images/d479377198823501.jpg",
+    "image_version": 18,
+    "alt": "تمديد تعليق رحلات الاتحاد للطيران إلى الرياض والدمام",
+    "source": "Financial Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

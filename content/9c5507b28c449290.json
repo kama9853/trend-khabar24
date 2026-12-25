@@ -1,0 +1,94 @@
+{
+  "title": "Polizeiinspektion Leer/Emden: Aktuelle Polizeimeldungen aus der Region",
+  "description": "Ein Überblick über aktuelle Polizeimeldungen aus dem Zuständigkeitsbereich der Polizeiinspektion Leer/Emden, darunter Einbrüche und Verkehrsdelikte.",
+  "category": "Regionales",
+  "image_query": "German police car, police station sign, police officer patrol",
+  "keywords": [
+    "Polizeiinspektion Leer/Emden",
+    "Polizeimeldungen Leer",
+    "Einbrüche Kreis Leer",
+    "Polizei Emden aktuell"
+  ],
+  "paragraphs": [
+    "Die Polizeiinspektion Leer/Emden verzeichnete zuletzt eine Reihe von Vorfällen in ihrem Zuständigkeitsbereich. Laut Berichten der NOZ kam es im Kreis Leer zu insgesamt sieben Einbrüchen oder Einbruchsversuchen, von denen unter anderem Bunde betroffen war.",
+    "Zusätzlich meldeten verschiedene Quellen weitere Vorfälle, darunter einen Einbruch in Emden mit Diebesgut im vierstelligen Wert sowie eine Flucht vor einer Polizeikontrolle in Rhauderfehn. Die Polizeiinspektion Leer/Emden fasst regelmäßig Meldungen aus Orten wie Rhauderfehn, Uplengen und Leer zusammen, um die Öffentlichkeit über das aktuelle Geschehen zu informieren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "noz.de - Sieben Einbrüche oder Versuche im Kreis Leer: Fall auch in Bunde",
+      "url": "https://www.noz.de/lokales/rheiderland/regional/artikel/einbrueche-im-kreis-leer-sieben-objekte-betroffen-51933102"
+    },
+    {
+      "title": "Regionalupdate.de - Polizei Leer/Emden: Meldungen aus Rhauderfehn, Uplengen, Leer und weiteren Orten vom 22.12.",
+      "url": "https://regionalupdate.de/2026/12/22/polizei-leer-emden-2026-12-22/"
+    },
+    {
+      "title": "Nordwest-Zeitung - Einbruch in Emden: Unbekannte stehlen Diebesgut im vierstelligen Wert",
+      "url": "https://www.nwzonline.de/print-only/einbruch-in-emden-diebe-stehlen-beute-im-vierstelligen-wert-QJ5BKJYWD5ENJFX5DTMY4EC2XU.html"
+    },
+    {
+      "title": "Newsflash24 - Leer: Fahrer flieht vor Kontrolle in Rhauderfehn - Newsflash24",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmhOWE4zUDZHYjVpZlN5OEQ4UEdzdnBaVW13b3ZNbWdhSTVEbTRwdEZlQmlFWVdITDJkVk9UMUdyTThILXVhVEVlOWM0Q1poM0haYzVMTmRkMDBNMTM3U0lrZjltREJkVU5Ud1RzdExSamNtM0sxSlNQVEJlNlBrellISnRjZnh6Z3hXS1AtWFIxU1BNbmZsS3g4aw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "polizeiinspektion leer/emden",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJDukLl5tKDeDfsA0504r08qgxe7ENkBUO2bp3wKcK7xWRIykpNgeHbM-g3ck",
+    "source": "noz.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sieben Einbrüche oder Versuche im Kreis Leer: Fall auch in Bunde",
+        "source": "noz.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJDukLl5tKDeDfsA0504r08qgxe7ENkBUO2bp3wKcK7xWRIykpNgeHbM-g3ck"
+      },
+      {
+        "title": "Polizei Leer/Emden: Meldungen aus Rhauderfehn, Uplengen, Leer und weiteren Orten vom 22.12.",
+        "source": "Regionalupdate.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8qiA7NbzmoAlpY1x8-ri6bj3lFiTQ4K5QCLMadBCF3GKfy5GdVAd1tQGRbI0"
+      },
+      {
+        "title": "Einbruch in Emden: Unbekannte stehlen Diebesgut im vierstelligen Wert",
+        "source": "Nordwest-Zeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvmmgL83UMDzFa_d5geNzmtwSjbjf9CZRNrK6rlp-DbHS4euSbqb52KVNH3Co"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "9c5507b28c449290",
+  "created_at": "2026-12-25T18:19:31.663297+05:30",
+  "image": {
+    "path": "images/9c5507b28c449290.jpg",
+    "image_version": 18,
+    "alt": "Polizeiinspektion Leer/Emden: Aktuelle Polizeimeldungen aus der Region",
+    "source": "noz.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

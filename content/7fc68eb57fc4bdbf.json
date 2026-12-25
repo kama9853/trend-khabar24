@@ -1,0 +1,94 @@
+{
+  "title": "Rugby : Le MHR privé de Billy Vunipola pour plusieurs semaines",
+  "description": "Le Montpellier Hérault Rugby devra se passer de Billy Vunipola, blessé au genou, pour une durée estimée à six semaines.",
+  "category": "Sport",
+  "image_query": "Billy Vunipola Montpellier rugby player",
+  "keywords": [
+    "Billy Vunipola blessure",
+    "MHR rugby",
+    "Montpellier Hérault Rugby",
+    "Top 14"
+  ],
+  "paragraphs": [
+    "Le Montpellier Hérault Rugby (MHR) enregistre un nouveau coup dur dans son effectif. Le troisième ligne Billy Vunipola, touché au genou, sera indisponible pour une période estimée à six semaines, selon les informations rapportées par L'Équipe et Rugbyrama.",
+    "Cette absence vient s'ajouter à celle de Yacouba Camara, compliquant la préparation du club montpelliérain avant ses prochaines échéances en Top 14, notamment face à Bayonne et au RCT, comme le souligne Blog RCT. Le Figaro précise que le joueur ne devrait pas retrouver les terrains avant le mois de février."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Nouveau coup dur pour Montpellier : après Yacouba Camara, Billy Vunipola se blesse aussi et sera absent pour six semaines",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/Nouveau-coup-dur-pour-montpellier-apres-yacouba-camara-billy-vunipola-se-blesse-aussi-et-sera-absent-pour-six-semaines/1753126"
+    },
+    {
+      "title": "Rugbyrama - Top 14 - Billy Vunipola, blessé au genou, sera absent plusieurs semaines",
+      "url": "https://www.rugbyrama.fr/2026/12/24/top-14-billy-vunipola-blesse-au-genou-sera-absent-plusieurs-semaines-13718921.php"
+    },
+    {
+      "title": "Blog RCT - Gros coup dur pour Montpellier avant de défier Bayonne et le RCT",
+      "url": "https://www.blog-rct.com/gros-coup-dur-pour-montpellier-avant-de-defier-bayonne-et-le-rct/"
+    },
+    {
+      "title": "Le Figaro - Top 14 : Montpellier privé de Vunipola jusqu’en février - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWlaa1VxaDlaZUhlZ2FRMXpsMTJyamRfemRBOTJmSFEwcU5BOW9BNGxfWFlOU3I2SWlXeHJDWkdVdWwyRzRpNFI1RlIybXIxUmlYeWFQVkJmMjRGWk50VGR2Y1V6TnVOM2dmUDNaS1B3LXhfUTR3ZXllOVZtYXFZT2ZFb3ZjT0J6OEUwT1JkOWFMUWRXRlB3cjFVRm9jQUg3UUxEWjV3cEtidw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "montpellier",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX-E0MiaV1eGfsVxvBV7Rhneie2f12cBT8T44Q-ow9VxY1qxuujoVvYI0PRmM",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nouveau coup dur pour Montpellier : après Yacouba Camara, Billy Vunipola se blesse aussi et sera absent pour six semaines",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX-E0MiaV1eGfsVxvBV7Rhneie2f12cBT8T44Q-ow9VxY1qxuujoVvYI0PRmM"
+      },
+      {
+        "title": "Top 14 - Billy Vunipola, blessé au genou, sera absent plusieurs semaines",
+        "source": "Rugbyrama",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQO3CCoBxAi5EHj530BdGBcgxlgUY6LlD13jibkpQUYQSnT4eb0B8Of2YH604I"
+      },
+      {
+        "title": "Gros coup dur pour Montpellier avant de défier Bayonne et le RCT",
+        "source": "Blog RCT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFnb9tv9Kw9KENMLIWMjzmi3RRmKPpsER9ZKbtH1203be9sGrzTP7F_Fmg5no"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "7fc68eb57fc4bdbf",
+  "created_at": "2026-12-25T18:30:37.771074+05:30",
+  "image": {
+    "path": "images/7fc68eb57fc4bdbf.jpg",
+    "image_version": 18,
+    "alt": "Rugby : Le MHR privé de Billy Vunipola pour plusieurs semaines",
+    "source": "L'Équipe",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

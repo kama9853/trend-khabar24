@@ -1,0 +1,84 @@
+{
+  "title": "تحليل سياسي يرصد تحولات خطاب عبد الملك الحوثي تجاه السعودية",
+  "description": "تتناول تقارير إعلامية رصداً لتحولات لغة خطاب زعيم جماعة الحوثي عبد الملك الحوثي تجاه المملكة العربية السعودية في ظل التطورات الإقليمية الراهنة.",
+  "category": "أخبار سياسية",
+  "image_query": "Abdul-Malik al-Houthi, political analysis, Saudi Arabia Yemen relations",
+  "keywords": [
+    "عبد الملك الحوثي",
+    "خطاب الحوثي والسعودية",
+    "تحليل سياسي للحوثيين",
+    "تطورات اليمن"
+  ],
+  "paragraphs": [
+    "أشارت تقارير إعلامية، من بينها هيئة الإذاعة البريطانية (BBC) وموقع مراقبون برس، إلى وجود تحول لافت في لغة الخطاب التي يستخدمها زعيم جماعة الحوثي، عبد الملك الحوثي، تجاه المملكة العربية السعودية. وتأتي هذه القراءات التحليلية في سياق رصد التغيرات في المواقف السياسية للجماعة وتأثيراتها على المشهد الإقليمي.",
+    "من جانبها، تناولت مصادر أخرى مثل صحيفة الوطن وبوابة الحركات الإسلامية، جوانب تتعلق بسياسات الجماعة وتوجهاتها الإقليمية، مشيرة إلى استمرار التوترات في المنطقة. وتظل هذه التحليلات في إطار القراءات السياسية للمشهد اليمني وتفاعلاته مع دول الجوار."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
+      "url": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no"
+    },
+    {
+      "title": "مراقبون برس - محليات - بي بي سي: تحول لافت في خطاب الحوثي تجاه السعودية",
+      "url": "https://www.moragboon-press.net/news/43018"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "عبد الملك الحوثي",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 03:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD4RHMGNGe-21dtshPFpf70OGnfBK7YrhPZnv2-CY68IhZYT4kueyBxpKSlF4",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD4RHMGNGe-21dtshPFpf70OGnfBK7YrhPZnv2-CY68IhZYT4kueyBxpKSlF4"
+      },
+      {
+        "title": "الحوثي يقصف المدن اليمنية ويمنع الإنجليزية عن الأطفال",
+        "source": "صحيفة الوطن",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO2BR92L-lnX0_Kw7lxrnMR3xWv2nMzQMjF0lUhumbxLf11JYzGnYRemuAOEw"
+      },
+      {
+        "title": "محليات - بي بي سي: تحول لافت في خطاب الحوثي تجاه السعودية",
+        "source": "مراقبون برس",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrqvaFiPio-m16zPkk4zCED7rw31CSwqCpCzADc5BHLocxv6i5T4-PNehmEew"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "6eb6765bbe087e44",
+  "created_at": "2026-12-25T18:16:41.535184+05:30",
+  "image": {
+    "path": "images/6eb6765bbe087e44.jpg",
+    "image_version": 18,
+    "alt": "تحليل سياسي يرصد تحولات خطاب عبد الملك الحوثي تجاه السعودية",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

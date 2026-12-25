@@ -1,0 +1,92 @@
+{
+  "title": "State of Emergency Declared as Wildfires Impact Christchurch and Selwyn",
+  "description": "Local states of emergency have been declared in Christchurch and Selwyn as uncontrolled wildfires, including the West Melton blaze, force hundreds to evacuate on Christmas.",
+  "category": "Emergency News",
+  "image_query": "wildfire smoke Christchurch West Melton emergency services",
+  "keywords": [
+    "wildfires christchurch",
+    "West Melton fire",
+    "Selwyn state of emergency",
+    "Canterbury wildfires",
+    "Christchurch evacuations"
+  ],
+  "paragraphs": [
+    "A local state of emergency has been declared for Christchurch and the Selwyn district as uncontrolled wildfires continue to burn across the region. The situation has forced hundreds of residents to spend Christmas away from their homes, with reports confirming that some properties have been destroyed by the flames.",
+    "The West Melton fire has grown significantly, reaching an estimated 2,900 hectares. Authorities have expressed concern regarding public safety, with officials warning evacuees against breaching established cordons. Emergency services remain on the scene as the region deals with the impact of the blaze."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "RNZ - Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
+      "url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled"
+    },
+    {
+      "title": "NZ Herald - Minister blasts evacuees breaching wildfire cordons, warns of tragedy",
+      "url": "https://www.nzherald.co.nz/nz/selwyn-state-of-emergency-declared-as-west-melton-wildfire-prompts-evacuations/VMZ6P3GFEFGSXIDKFVUOVPXAHQ/"
+    },
+    {
+      "title": "1News - 'Like the apocalypse': Canterbury blaze grows to 2900ha",
+      "url": "https://www.1news.co.nz/2026/12/25/like-the-apocalypse-canterbury-blaze-grows-to-2900ha/"
+    },
+    {
+      "title": "Chris Lynch Media - Homes destroyed as West Melton fire grows to 2,900 hectares, hundreds spend Christmas away from home - Chris Lynch Media",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNnVSUWhRUlotR1dIRlZhWTFhOFJSUXJyVzkxZjdiS0RBc3J1dU9SeU1PdjFQd25CeVNoZi05UFhpcndfSXlHR1NYZ2JNUV9aVmNpUjRROFM0TmFsZE9nT19WNkZ5NnU3elVGUE5GZ3I1RjJObHVZNnVyQkhmSDVFb2dHOF9XWHE3TEZLZjZmQk1sM2RBZGJoajMxeFI5b1ZYMkdlWGdxbEVrdnVVc0tJMHB6aktRdjRsejFJMEh6UEtzNUFyb21WUVc0SFlURGZoVlNFUGJsU3VUZw?oc=5"
+    },
+    {
+      "title": "Newstalk ZB - State of emergencies declared for Christchurch, Selwyn as Canterbury wildfires prompt evacuations - Newstalk ZB",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZlU4N041bDB2UDhBUkV5WFJxb2ZudXluTUtnSGtzby1GbzRJQ054WXA3WF9oMV90SHc5Y19VT1Z1MnV4a2dxQXkwZUowZExvR3Nfcnk0NmF2QWxfV25nNm90Qksta1RjM2JPdXVQR1o3MjRGRDRGdkZrMDJxeWRTWjFJT1NQUDI5Uk8wZmEtVXJDTlFxbXRISzZESzRMdXBzU0dDV2RldEs2dmdnckwtN2VZM3pBTTNrMnBfRkQxeUJQeDl5WDJzbVhvQXlMb1dlZVBWbGVSYmVVSno1Q1E?oc=5"
+    },
+    {
+      "title": "ODT - Christchurch and Selwyn under local state of emergency as fires still uncontrolled - ODT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWEZYWnhENU96Sk50NnJ0T014S0pzdzRNMUVXeHllZERVczJ5WXR6NnRPQ201eV9JMzlKN2NWYWlaajk2NUpzQXpzSFh6dVJtQmhpMFo0VnFCM1Riak1pdjhwWTRzOW9sOGFEMGwwN3dIUm0yc3gyWU5uNGFYTFRjSEpIMFNMb3hCd3NMLTFaekY0UWE4bDM3UQ?oc=5"
+    },
+    {
+      "title": "The Press - Hundreds spend Christmas evacuated from homes amid one of biggest wildfires in Canterbury’s history - The Press",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaU8wZEZ5ajJFQVNBUEdVS2RVd1FsbEFpcTRQbk81ZmFLNUJXdFMwbUQ1bDZFaS1UZ0Ezbzg5M1VwRWU3eUE3OXZtazdBTWtWLXN6Sk9EbUd0bnZHUFZYTTJ3MkZhR0h6dnJqNC1jRlNVTWtDb0FwV0c5Ni1rc0Q0OVpjWVdRdWNWLWZqeGRJQlR1aXNNMmVGTVBFQ2JsSzlFbUVhNnplclM0ZTByMEl4QTRPVzlxbURDenRRZktOSGdsa1R5dDVUWXlRc3RLQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wildfires christchurch",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0vdu_QvaChHrTFrQ-xDt0CD85Yn53wQYbvriv7eO-slicvxu6QIpH-tHmgxo",
+    "source": "RNZ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
+        "source": "RNZ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0vdu_QvaChHrTFrQ-xDt0CD85Yn53wQYbvriv7eO-slicvxu6QIpH-tHmgxo"
+      },
+      {
+        "title": "Minister blasts evacuees breaching wildfire cordons, warns of tragedy",
+        "source": "NZ Herald",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQddaGUGdCyzC7l2i6rXnc6ooRPUwT2HeWtWDEEpvkNhjII8Bg6S4joeLGeOBo"
+      },
+      {
+        "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
+        "source": "1News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX2JRITHKfVx2JvK3mknZua8yIy2YwdW8BeFrEg5EmgXqA63IVN-riL3ZcG8A"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "81142c81c707a7d2",
+  "created_at": "2026-12-25T18:19:20.854745+05:30"
+}

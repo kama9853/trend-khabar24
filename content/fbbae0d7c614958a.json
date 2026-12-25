@@ -1,0 +1,71 @@
+{
+  "title": "Südsudan: Drohende Hungersnot und humanitäre Krise",
+  "description": "Berichten zufolge droht dem Südsudan Anfang 2027 eine Hungersnot, die durch klimatische Bedingungen und eine anhaltende Krise verschärft wird.",
+  "category": "Politik",
+  "image_query": "South Sudan landscape, humanitarian aid, drought, United Nations",
+  "keywords": [
+    "Südsudan Hungersnot",
+    "humanitäre Krise Südsudan",
+    "Südsudan aktuelle Lage",
+    "Hungerkrise 2027"
+  ],
+  "paragraphs": [
+    "Dem Südsudan droht nach Informationen von ZDFheute offenbar zum ersten Quartal 2027 eine Hungersnot. Die humanitäre Lage im Land bleibt angespannt, wobei WEB.DE berichtet, dass sich die Krise unter anderem aufgrund eines Klimaphänomens weiter verschärft.",
+    "Die Vereinten Nationen warnen zudem allgemein vor einer Verschärfung der weltweiten Hungerkrise, wie ref.ch berichtet. Die Situation im Südsudan bleibt damit ein kritischer Punkt innerhalb der globalen Bemühungen zur humanitären Hilfe."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ZDFheute - Südsudan droht offenbar Hungersnot zum ersten Quartal 2027",
+      "url": "https://www.zdfheute.de/politik/ausland/suedsudan-hungersnot-droht-100.html"
+    },
+    {
+      "title": "WEB.DE - Die Krise verschärft sich – auch wegen eines Klimaphänomens",
+      "url": "https://web.de/magazine/unicef/krise-verschaerft-klimaphaenomens-43074524"
+    },
+    {
+      "title": "ref.ch - Vereinte Nationen: Hungerkrise verschärft sich weltweit - ref.ch",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVc5bTI4SXlSakdWUzktS3pER3hVV1pQMjhfNzZNSVpNdTlMbWZZOURfcE8tMTFQcHpZRDVoNWdXTmNmMjVrenI3YUNyWXBWMVBqY2VsSjFzeVpGX0F0cmE3WXAyd1pCdHhCd0NyelNWLUMxcURvTWdjLWxiNkZhNXZLU3c0bGhCcUNIcDdNUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "südsudan",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcWPsmxWJYZjgtJN14VeljbItFzON0_UOj1i0Mp42hoEWjXp_dh1CtVLxJtUI",
+    "source": "Reisereporter",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dieses Land hat (fast) keine Sehenswürdigkeiten – und Fotografieren ist auch verboten",
+        "source": "Reisereporter",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcWPsmxWJYZjgtJN14VeljbItFzON0_UOj1i0Mp42hoEWjXp_dh1CtVLxJtUI"
+      },
+      {
+        "title": "Südsudan droht offenbar Hungersnot zum ersten Quartal 2027",
+        "source": "ZDFheute",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTkHR9Z74KdI6GvdW92QJKaBcG1SdgsZ3-biBS11TCjfJMAfcX6li1P7P47PY"
+      },
+      {
+        "title": "Die Krise verschärft sich – auch wegen eines Klimaphänomens",
+        "source": "WEB.DE",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOjP1h7d1xL0QHLcz37V0GwZJ9HpOp2gzHP8wzGpNbvYp4S3qiEee1mJv6JXw"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "fbbae0d7c614958a",
+  "created_at": "2026-12-25T18:30:26.870773+05:30"
+}

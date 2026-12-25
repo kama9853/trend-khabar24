@@ -1,0 +1,82 @@
+{
+  "title": "進化する「移動式オービス」の実態と取り締まりの現状",
+  "description": "近年導入が進む移動式オービスの運用実態や、生活道路および高速道路における速度違反自動取締装置の活用状況について解説します。",
+  "category": "社会",
+  "image_query": "mobile speed camera, traffic enforcement, police radar",
+  "keywords": [
+    "移動式オービス",
+    "速度違反自動取締装置",
+    "可搬式オービス",
+    "交通取り締まり",
+    "速度超過"
+  ],
+  "paragraphs": [
+    "近年、全国で導入が進んでいる「移動式オービス（可搬式速度違反自動取締装置）」は、従来の固定式とは異なり、設置場所を柔軟に変更できる点が特徴です。WEB CARTOPなどの報道によると、警告看板が設置されないケースや、超過速度が15km/h未満であっても取り締まりの対象となる可能性があるなど、その運用実態には注意が必要です。",
+    "また、生活道路における安全確保を目的とした導入や、高速道路での継続的な運用など、地域によって活用状況は様々です。FNNプライムオンラインや乗りものニュースの報道では、住民からの要望による生活道路での取り締まり強化や、高速道路における可搬式オービスの運用継続といった事例が報告されており、警察は速度を守った安全な走行を呼びかけています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 超過速度15km/h未満でも光る＆警告看板なし？ 進化する「移動式オービス」の意外な実態と注意点（WEB CARTOP）",
+      "url": "https://news.yahoo.co.jp/articles/eb416e1aae097436628546637d2f1ab5a7dc620e?page=2"
+    },
+    {
+      "title": "WEB CARTOP - 超過速度15km/h未満でも光る＆警告看板なし？　進化する「移動式オービス」の意外な実態と注意点",
+      "url": "https://www.webcartop.jp/2026/12/1906967/"
+    },
+    {
+      "title": "乗りものニュース - 大分県警が「高速道路での可搬式オービス運用」を継続 以前はSNSで批判の的に…今回の市民の反応は（1/2 ページ）",
+      "url": "https://trafficnews.jp/post/738896"
+    },
+    {
+      "title": "FNNプライムオンライン - 「車が信号に合わせて加速する」“速度違反自動取締装置”で取り締まり 住民が要望「スピードを出す車が多い」 “生活道路”の法定速度30キロに引き下げ…警察「住民が行き来する道路、速度を守り安全に走行を」【2026年読まれた記事】 - FNNプライムオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16Unp1SUZIckVWYVptczFQY2d0dWdGSGxRZG1WMklDQnVtcUFicVg4TXAzVndtOXVHb3RET2pwSW1sNzNpaFM3MlRvRFhNdw?oc=5"
+    },
+    {
+      "title": "ライブドアニュース - 超過速度15km/h未満でも光る＆警告看板なし？ 進化する「移動式オービス」の意外な実態と注意点 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45T0ZrRzBPRjlPZDVCS2M5NWFmX05tNnk5WXRzUUFBTkp4QmZBM0IzLU5UWlZuWjd0ZWNoanM5UDh6X3JfeWxJU0Yxcm16QnZqYnE1NlQ5R1ZIbjMzU3JZ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "速度違反自動取締装置",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0HsC6td2Wj13Sv8O8q7hu-mJBJs5fWxGbuAU3iyJBcAcfLCWOe7Cu4BY2kCI",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "超過速度15km/h未満でも光る＆警告看板なし？ 進化する「移動式オービス」の意外な実態と注意点（WEB CARTOP）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0HsC6td2Wj13Sv8O8q7hu-mJBJs5fWxGbuAU3iyJBcAcfLCWOe7Cu4BY2kCI"
+      },
+      {
+        "title": "超過速度15km/h未満でも光る＆警告看板なし？　進化する「移動式オービス」の意外な実態と注意点",
+        "source": "WEB CARTOP",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIDDZpnkE1cxxhFmYVkFEfoGAsD9HuHp2Fhu1bOqAAtAbT0a-dZWRY0PAS4ek"
+      },
+      {
+        "title": "大分県警が「高速道路での可搬式オービス運用」を継続 以前はSNSで批判の的に…今回の市民の反応は（1/2 ページ）",
+        "source": "乗りものニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOXKz7m3DZKS8vDFWbUImAelCr3foCrUxZUFs-g07yo8R83MiGkhrykGO50z8"
+      }
+    ]
+  },
+  "date": "2026-12-25",
+  "slug": "b6d432563e2dee87",
+  "created_at": "2026-12-25T18:37:35.153280+05:30"
+}
