@@ -1,0 +1,95 @@
+{
+  "title": "ISS : une nouvelle sortie spatiale prévue pour réparer le système de refroidissement",
+  "description": "Des astronautes de la NASA s'apprêtent à effectuer une seconde sortie dans l'espace pour résoudre une panne sur le système de refroidissement de la Station spatiale internationale.",
+  "category": "Sciences et Espace",
+  "image_query": "ISS astronauts spacewalk repair",
+  "keywords": [
+    "NASA",
+    "ISS",
+    "sortie spatiale",
+    "Station spatiale internationale",
+    "panne refroidissement"
+  ],
+  "paragraphs": [
+    "La NASA a programmé une nouvelle intervention à l'extérieur de la Station spatiale internationale (ISS) pour remédier à une panne persistante sur son système de refroidissement. Cette opération fait suite à une première sortie effectuée le soir du réveillon de Noël.",
+    "Selon les informations rapportées par France 24 et La Releve.ma, les astronautes doivent retourner dans l'espace ce dimanche afin de finaliser le remplacement de la pompe défectueuse, une mission cruciale pour assurer le bon fonctionnement des équipements de la station."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Le Monde.fr - ISS astronauts take Christmas Eve spacewalk to replace failed cooling pump",
+      "url": "https://www.lemonde.fr/en/science/article/2026/12/24/iss-astronauts-take-christmas-eve-spacewalk-to-replace-failed-cooling-pump_6812269_10.html"
+    },
+    {
+      "title": "France 24 - Astronauts to take second spacewalk to replace ISS cooling pump",
+      "url": "https://www.france24.com/en/live-news/20261226-astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
+    },
+    {
+      "title": "La Releve.ma - Panne sur l’ISS : la NASA programme une nouvelle sortie spatiale dimanche - La Releve.ma",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBCZFkzYzA3NExFQUg2akoxOTFVYThRNF9HR1JlV05IQjV1MVA1YmtSOHEtT2R1SXJXNkxxQXhKS0M?oc=5"
+    },
+    {
+      "title": "Actu.fr - Une panne sévit sur l'ISS : deux astronautes sortent à nouveau dans l'espace pour trouver une solution - Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPakhPTGFIaU5UYXpTTW40ejVJcmp4R0EweEtBU2ZRVVRtQ2RQQ2xGZ2NHclVLUGdpc3RZWUhzYVRhYXIwQXE4ajNCTHgwOTFqV0ZCWkhpRW5OSmFhWjNxR1ZHczdlXzczakw1ek0tcXYycnM4eGt6dEhncW1nbG5IMTZJNVRZcEdiU19tbFkyZ0Y4MF9aM0sxOUNEYU1Pc1E1UU5LQWxSVDFlOWhDQ09EOXE4bGpfS3hUSy05cTZRWUVTd0ZENVZSVGQ3QzVucUNMV3pKZ2hqeUVQaHdSYk1VSQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nasa",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS57Xu2CDv00MaEnyI9gTizEQ7HUnRn6Esl7Vfjr-BUn9XWFlfk_ZqkxZ9mu4Q",
+    "source": "Le Monde.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ISS astronauts take Christmas Eve spacewalk to replace failed cooling pump",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS57Xu2CDv00MaEnyI9gTizEQ7HUnRn6Esl7Vfjr-BUn9XWFlfk_ZqkxZ9mu4Q"
+      },
+      {
+        "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+        "source": "France 24",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH800XwpAexV5eX38l7ptQ1vlXzgRiYymCRCa9ygr2g_SZo4mZ9bRZ-YZTMmE"
+      },
+      {
+        "title": "NASA troubleshoots cooling system after failure",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJSjUkAgqu8NuTWZA7Ob-EL-VhPQEBCXbsOPqKU9hThXzpH_VY8xuKJuJs0Gw"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "58b9f4c1f84ddc37",
+  "created_at": "2026-12-27T04:32:16.355241+05:30",
+  "image": {
+    "path": "images/58b9f4c1f84ddc37.jpg",
+    "image_version": 18,
+    "alt": "ISS : une nouvelle sortie spatiale prévue pour réparer le système de refroidissement",
+    "source": "Le Monde.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

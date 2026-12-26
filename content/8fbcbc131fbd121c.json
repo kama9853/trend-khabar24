@@ -1,0 +1,67 @@
+{
+  "title": "भारतीय बैंकों पर साइबर हमलों का खतरा: बैंक ऑफ इंडिया और अन्य बैंक प्रभावित",
+  "description": "भारत में कई प्रमुख बैंकों पर साइबर हमलों की खबरें सामने आई हैं, जिससे बैंकिंग सुरक्षा और ग्राहकों के डेटा को लेकर चिंताएं बढ़ गई हैं।",
+  "category": "Technology",
+  "image_query": "Indian bank cyber security, digital banking safety, cyber attack warning",
+  "keywords": [
+    "भारतीय बैंकों पर साइबर हमला",
+    "Banking cyber attacks India",
+    "बैंक सुरक्षा और साइबर खतरा",
+    "Cyber security in Indian banks",
+    "बैंक डेटा लीक"
+  ],
+  "paragraphs": [
+    "हाल ही में भारत के कई प्रमुख बैंकों पर साइबर हमलों की खबरें सामने आई हैं। द हिंदू और लाइवमिंट की रिपोर्ट के अनुसार, बैंक ऑफ इंडिया (BoI) और सीएसबी बैंक सहित कई अन्य बैंकों ने सुरक्षा उल्लंघनों की सूचना दी है। इन हमलों ने बैंकिंग प्रणाली की सुरक्षा और ग्राहकों के डेटा की गोपनीयता को लेकर गंभीर सवाल खड़े कर दिए हैं।",
+    "मीडिया रिपोर्ट्स के अनुसार, इन साइबर हमलों के दायरे में भारतीय स्टेट बैंक (SBI) और कोटक महिंद्रा बैंक जैसे बड़े नाम भी शामिल बताए जा रहे हैं। विशेषज्ञों और बैंकों ने ग्राहकों को सतर्क रहने की सलाह दी है और डिजिटल लेनदेन के दौरान सुरक्षा प्रोटोकॉल का पालन करने पर जोर दिया है। फिलहाल, प्रभावित बैंकों द्वारा सुरक्षा प्रणालियों को मजबूत करने के प्रयास किए जा रहे हैं।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Hindu - Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece"
+    },
+    {
+      "title": "Livemint - Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
+      "url": "https://www.livemint.com/industry/banking/cyberattacks-hit-sbi-boi-6-other-indian-banks-is-your-bank-on-the-list-what-happened-how-to-keep-your-money-safe-11798292058625.html"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "banking cyber attacks",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmjrgz4vnIa6uHzpCj9KZ0-jRyUl0pqJOu1XeMYgt_vMWMc5bvxrmvvTsR1hU",
+    "source": "The Hindu",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+        "source": "The Hindu",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmjrgz4vnIa6uHzpCj9KZ0-jRyUl0pqJOu1XeMYgt_vMWMc5bvxrmvvTsR1hU"
+      },
+      {
+        "title": "Cyberattacks hit SBI, BoI, 6 other Indian banks: Is your bank on the list? What happened? How to keep your money safe",
+        "source": "Livemint",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOOVRDNpBElVEB78dIWrJ8lWakgfuRZ0Y3ScKmQC0J4g3I9WPa4BLEob7SjE"
+      },
+      {
+        "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
+        "source": "NDTV",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbSE4c2qgc6KABIr1RXualD8JC3HalaD3tXYt5r2Sfkt63z8w1yp-ujgBKREQ"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "8fbcbc131fbd121c",
+  "created_at": "2026-12-27T04:24:35.160042+05:30"
+}

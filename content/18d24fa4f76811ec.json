@@ -1,0 +1,89 @@
+{
+  "title": "Mercato PSG : La situation de Cher Ndour au cœur des discussions",
+  "description": "Le milieu de terrain du PSG, Cher Ndour, suscite l'intérêt de plusieurs clubs alors que des clauses contractuelles compliquent les négociations avec la Fiorentina.",
+  "category": "Sport",
+  "image_query": "Cher Ndour PSG football player",
+  "keywords": [
+    "Cher Ndour",
+    "Mercato PSG",
+    "Cher Ndour Fiorentina",
+    "transfert Cher Ndour"
+  ],
+  "paragraphs": [
+    "Le milieu de terrain Cher Ndour, sous contrat avec le Paris Saint-Germain, fait l'objet de nombreuses spéculations sur le marché des transferts. Selon Foot01, le joueur peine à s'imposer au sein du club parisien, ce qui alimente les rumeurs sur son avenir.",
+    "La situation est rendue complexe par des clauses contractuelles, notamment une clause de revente de 50 % qui freinerait les négociations avec la Fiorentina, d'après DailyMercato. Parallèlement, Tu Futbolero rapporte que la Juventus ainsi que plusieurs clubs de Premier League auraient manifesté un intérêt pour le joueur, bien que la Fiorentina ait décliné certaines approches."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Foot01 - Flop au PSG, Paris se passionne pour Cher Ndour",
+      "url": "https://www.foot01.com/paris/flop-au-psg-paris-se-passionne-pour-cher-ndour"
+    },
+    {
+      "title": "DailyMercato - Mercato PSG : 50 % sur Ndour, la clause qui bloque la Fiorentina",
+      "url": "https://www.dailymercato.com/news/mercato-psg-cher-ndour-revente-50-fiorentina"
+    },
+    {
+      "title": "Tu Futbolero - Juventus and Premier clubs ask about Cher Ndour; Fiorentina say no",
+      "url": "https://www.tufutbolero.com/en/news/juventus-and-premier-clubs-ask-about-cher-ndour-fiorentina-9683af"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cher ndour",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReDFyOPzCsCfexVlcUSIKbDcWa6TfIXpp82DBu5CTRuAWXQZztxifVAyso-2Y",
+    "source": "Foot01",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Flop au PSG, Paris se passionne pour Cher Ndour",
+        "source": "Foot01",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReDFyOPzCsCfexVlcUSIKbDcWa6TfIXpp82DBu5CTRuAWXQZztxifVAyso-2Y"
+      },
+      {
+        "title": "Mercato PSG : 50 % sur Ndour, la clause qui bloque la Fiorentina",
+        "source": "DailyMercato",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH8FtRu0gCj_LEFr5zU5gLtv3gYwO3rZye07psFlYsXHXhN4JN7WD9iSltcz0"
+      },
+      {
+        "title": "Juventus and Premier clubs ask about Cher Ndour; Fiorentina say no",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnIb6tZRbJCDPwnV6ZIlMhy2se5KUAbn0T9q8DK_1xX4ZjWZ4JRsOcDIOqgHk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "18d24fa4f76811ec",
+  "created_at": "2026-12-27T04:37:21.507879+05:30",
+  "image": {
+    "path": "images/18d24fa4f76811ec.jpg",
+    "image_version": 18,
+    "alt": "Mercato PSG : La situation de Cher Ndour au cœur des discussions",
+    "source": "Foot01",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

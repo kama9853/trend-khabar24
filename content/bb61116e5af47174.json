@@ -1,0 +1,72 @@
+{
+  "title": "Berlusconi: Aktuelle Entwicklungen rund um Familie und politische Erbe",
+  "description": "Ein Überblick über aktuelle Berichte zu den Aktivitäten der Familie Berlusconi, von wirtschaftlichen Herausforderungen bei Mediaset bis hin zu politischen Spekulationen.",
+  "category": "Politik",
+  "image_query": "Silvio Berlusconi, Pier Silvio Berlusconi, Marina Berlusconi, Mediaset headquarters",
+  "keywords": [
+    "Berlusconi Familie",
+    "Pier Silvio Berlusconi Mediaset",
+    "Marina Berlusconi Politik",
+    "Italienische Politik",
+    "Mediaset Werbemarkt"
+  ],
+  "paragraphs": [
+    "Die Familie Berlusconi bleibt in Italien ein zentrales Thema in Wirtschaft und Politik. Pier Silvio Berlusconi, CEO von Mediaset, äußerte sich besorgt über den Werbemarkt und erklärte, dass die Konkurrenz durch globale Internet-Giganten das Unternehmen zu einer strategischen Neuausrichtung zwinge.",
+    "Gleichzeitig kursieren in italienischen Medien Spekulationen über die politische Zukunft von Marina Berlusconi. Berichte über ein mögliches politisches Engagement oder eine Rolle als Nachfolgerin im Amt des Staatspräsidenten werden jedoch als spekulativ eingeordnet. Zudem wird die Regierungsdauer von Silvio Berlusconi in historischen Vergleichen mit aktuellen politischen Amtszeiten thematisiert."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Il Giornale d'Italia - Marina Berlusconi presidente della Repubblica dopo Mattarella: il patto segreto con Meloni. Fantapolitica? Mai dire mai",
+      "url": "https://www.ilgiornaleditalia.it/news/politica/847006/marina-berlusconi-presidente-della-repubblica-dopo-mattarella-il-patto-segreto-con-meloni-fantapolitica-mai-dire-mai.html"
+    },
+    {
+      "title": "Affaritaliani - Dal record di Berlusconi al primato di Meloni: quali sono i governi che sono rimasti più a lungo a Palazzo Chigi",
+      "url": "https://www.affaritaliani.it/politica/dal-record-di-berlusconi-al-primato-di-meloni-quali-sono-i-governi-che-sono-rimasti-piu-a-lungo-a-palazzo-chigi.html"
+    },
+    {
+      "title": "Corriere della Sera - Pubblicità, l'allarme di Pier Silvio Berlusconi: «I giganti del web ci sottraggono investimenti, Mediaset dovrà cambiare pelle»",
+      "url": "https://www.corriere.it/economia/aziende/26_dicembre_16/pubblicita-l-allarme-di-pier-silvio-berlusconi-i-giganti-del-web-ci-sottraggono-investimenti-mediaset-dovra-cambiare-pelle-cce4ccc6-3f47-4a6e-83ee-551ae9ae5xlk.shtml"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "berlusconi",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW-roJdP2wkAZOvhV_VpqVWE9hVegXC4L0FnJYLqKBZKrw-U5oDpBdqkxxgnc",
+    "source": "Il Giornale d'Italia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Marina Berlusconi presidente della Repubblica dopo Mattarella: il patto segreto con Meloni. Fantapolitica? Mai dire mai",
+        "source": "Il Giornale d'Italia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW-roJdP2wkAZOvhV_VpqVWE9hVegXC4L0FnJYLqKBZKrw-U5oDpBdqkxxgnc"
+      },
+      {
+        "title": "Dal record di Berlusconi al primato di Meloni: quali sono i governi che sono rimasti più a lungo a Palazzo Chigi",
+        "source": "Affaritaliani",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVDdSWoqAt24swKkpDJ4vThqjxq-Qc6rPPF8v-JOmGt-OCNvPQxaCMdoBcgWE"
+      },
+      {
+        "title": "Pubblicità, l'allarme di Pier Silvio Berlusconi: «I giganti del web ci sottraggono investimenti, Mediaset dovrà cambiare pelle»",
+        "source": "Corriere della Sera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqFCY54idWWR1RX0f-ACGxBnNx4HPj2_KNu2wFkgjIVDdOlNcY-wNRkDh6H3E"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "bb61116e5af47174",
+  "created_at": "2026-12-27T04:33:43.071096+05:30"
+}

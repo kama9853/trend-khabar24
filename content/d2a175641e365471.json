@@ -1,0 +1,89 @@
+{
+  "title": "Cambio meteorológico en Francia: de temperaturas suaves a la llegada de nieve",
+  "description": "Tras un periodo de temperaturas inusualmente cálidas durante la Navidad, los pronósticos meteorológicos en Francia anticipan un cambio hacia el frío y la nieve para el inicio de 2027.",
+  "category": "Meteorología",
+  "image_query": "winter weather in France, snow landscape, cold weather forecast",
+  "keywords": [
+    "tiempo en Francia",
+    "previsión meteorológica Francia",
+    "nieve en Francia",
+    "clima enero 2027"
+  ],
+  "paragraphs": [
+    "Después de registrar temperaturas inusualmente altas durante la jornada de Navidad, que alcanzaron los 25°C en algunas zonas, Francia se prepara para un cambio significativo en las condiciones meteorológicas. Según informan Le Figaro y Le Point, se espera que el tiempo evolucione hacia un ambiente más frío con la llegada de precipitaciones en forma de nieve para el inicio del año 2027.",
+    "Este cambio marca una transición respecto al periodo navideño, durante el cual se reportaron condiciones de calma y temperaturas suaves, llegando a registrarse hasta 22°C el 25 de diciembre, según datos de La Chaîne Météo. Las autoridades meteorológicas advierten que los primeros días del nuevo año estarán marcados por un descenso térmico generalizado."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Figaro - De 25°C à Noël à de la neige pour le Nouvel An… La météo s’apprête à changer en France",
+      "url": "https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226"
+    },
+    {
+      "title": "Le Point - Météo : froid, neige, pluie… Ce qui nous attend pour les premiers jours de 2027",
+      "url": "https://www.lepoint.fr/environnement/meteo-froid-neige-pluie-ce-qui-nous-attend-pour-les-premiers-jours-de-2027-WIOT7KP77FA3LPKWBMTKLRUVVM/"
+    },
+    {
+      "title": "La Chaîne Météo - Météo de Noël 2026 : un réveillon au calme, jusqu'à 22 °C le 25 décembre",
+      "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-20/noel-la-meteo-de-votre-reveillon-95360"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "figaro",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 26 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZC0tBad3Qme_obM5TZdi9cH6U3dC27JklfjUVA_PO485RLS9ZGy-0KHyfs_g",
+    "source": "Le Figaro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "De 25°C à Noël à de la neige pour le Nouvel An… La météo s’apprête à changer en France",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZC0tBad3Qme_obM5TZdi9cH6U3dC27JklfjUVA_PO485RLS9ZGy-0KHyfs_g"
+      },
+      {
+        "title": "Météo : froid, neige, pluie… Ce qui nous attend pour les premiers jours de 2027",
+        "source": "Le Point",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQfjG0prRNQFR8tOGUrOM_kNXnpAWS_X1iJ6s4cf3W3OMc3lWdVfrlt4iObyk"
+      },
+      {
+        "title": "Météo de Noël 2026 : un réveillon au calme, jusqu'à 22 °C le 25 décembre",
+        "source": "La Chaîne Météo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8t4SY8I9vFGlKem9LCO9a6WZAWuU_Pt1hDxiy94vDCj_UvLCWJk5x2C2uuFA"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "d2a175641e365471",
+  "created_at": "2026-12-27T04:24:16.639315+05:30",
+  "image": {
+    "path": "images/d2a175641e365471.jpg",
+    "image_version": 18,
+    "alt": "Cambio meteorológico en Francia: de temperaturas suaves a la llegada de nieve",
+    "source": "Le Figaro",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

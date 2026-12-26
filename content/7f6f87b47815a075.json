@@ -1,0 +1,71 @@
+{
+  "title": "Rechtliche Schritte gegen Ford nach Rückruf wegen Kohlenmonoxid-Lecks",
+  "description": "Ford sieht sich mit Klagen konfrontiert, nachdem Rückrufe für über 700.000 Fahrzeuge aufgrund von Kohlenmonoxid-Lecks eingeleitet wurden. Fahrer werden bei Symptomen zur Vorsicht gemahnt.",
+  "category": "Wirtschaft",
+  "image_query": "Ford Bronco Sport SUV, car recall, carbon monoxide warning",
+  "keywords": [
+    "Ford Rückruf",
+    "Ford Klage",
+    "Kohlenmonoxid Leck Ford",
+    "Bronco Sport Rückruf"
+  ],
+  "paragraphs": [
+    "Der Automobilhersteller Ford steht derzeit im Zentrum rechtlicher Auseinandersetzungen. Wie unter anderem das Wall Street Journal und Fox Business berichten, wurde das Unternehmen im Zusammenhang mit einem Rückruf von über 704.000 Fahrzeugen verklagt. Hintergrund der Klagen sind Vorwürfe, wonach Kohlenmonoxid-Lecks in den betroffenen SUVs, darunter der Ford Bronco Sport, zu Todesfällen geführt haben sollen.",
+    "Ford hat betroffene Fahrzeughalter dazu aufgerufen, bei Anzeichen von Benommenheit oder Unwohlsein während der Fahrt umgehend medizinische Hilfe in Anspruch zu nehmen. Die New York Times bestätigt, dass das Unternehmen aufgrund der Leckagen mit Klagen konfrontiert ist, die den Tod von zwei Personen thematisieren."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WSJ - Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+      "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561"
+    },
+    {
+      "title": "Fox Business - Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
+      "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall"
+    },
+    {
+      "title": "The New York Times - Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+      "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ford",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX5JeuR6GqRITFospZM5ZjvNvFS0AE-F-C2Xg16c012Jo8Hsmejm2V2C9Tbaw",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX5JeuR6GqRITFospZM5ZjvNvFS0AE-F-C2Xg16c012Jo8Hsmejm2V2C9Tbaw"
+      },
+      {
+        "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
+        "source": "Fox Business",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj8RwHgYy9lxZkbua14gf_COJ1H46ZxTOohzqr3e8piEkKZQDcIB86w0fVod8"
+      },
+      {
+        "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1D7Rxnp69ZV_fgyh5s4oVLkB7ZD0vcP4s7gH3iC20CKWDS6FVgM4yGnxhUO8"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "7f6f87b47815a075",
+  "created_at": "2026-12-27T04:30:38.173334+05:30"
+}

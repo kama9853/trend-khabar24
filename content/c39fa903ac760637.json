@@ -1,0 +1,84 @@
+{
+  "title": "Rafael Nadal elege os 10 maiores esportistas da história",
+  "description": "O tenista espanhol Rafael Nadal divulgou sua lista pessoal com os 10 maiores atletas da história, incluindo apenas um representante do tênis.",
+  "category": "Esportes",
+  "image_query": "Rafael Nadal tennis player portrait",
+  "keywords": [
+    "Rafael Nadal",
+    "maiores esportistas da história",
+    "lista de atletas de Nadal",
+    "tênis"
+  ],
+  "paragraphs": [
+    "O tenista Rafael Nadal revelou recentemente sua lista dos 10 maiores esportistas da história. Segundo informações do Tenis News e do SpaceMoney, o espanhol selecionou nomes de diversas modalidades, destacando-se o fato de ter incluído apenas um outro tenista em seu ranking pessoal.",
+    "A escolha de Nadal reflete sua visão sobre o cenário esportivo global, embora o atleta não tenha detalhado os critérios específicos para a seleção dos nomes que compõem sua lista."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Tenis News - Nadal monta seu top 10 de maiores esportistas da história, com apenas um tenista",
+      "url": "https://www.tenisnews.com.br/nadal-top-10-maiores-esportistas/"
+    },
+    {
+      "title": "SpaceMoney - Nadal lista 10 maiores esportistas e cita só um tenista",
+      "url": "https://www.spacemoney.com.br/esportes/rafael-nadal-top-10-maiores-esportistas-da-historia/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rafael nadal",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDMc2byNfXO2ffgZPLoREU8mRvfoyyOoR-NojlTQfw0xrnsui2JtYyW4PprQM",
+    "source": "Tenis News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nadal monta seu top 10 de maiores esportistas da história, com apenas um tenista",
+        "source": "Tenis News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDMc2byNfXO2ffgZPLoREU8mRvfoyyOoR-NojlTQfw0xrnsui2JtYyW4PprQM"
+      },
+      {
+        "title": "Nadal lista 10 maiores esportistas e cita só um tenista",
+        "source": "SpaceMoney",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-QeNifMCKZHXH_YivL2LcdKVBOLSUfZHfuqsQA3y761t7Ege1OgkOcq1_uSw"
+      },
+      {
+        "title": "Jódar evita comparações com Nadal e Alcaraz: \"Caminho próprio\"",
+        "source": "TenisBrasil",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK2dwXKjiChdLyZzYtJZO2jISMOwrSJptjU_OHUkhyMu9gNLoYU3tFH8zu1zI"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "c39fa903ac760637",
+  "created_at": "2026-12-27T04:35:56.549467+05:30",
+  "image": {
+    "path": "images/c39fa903ac760637.jpg",
+    "image_version": 18,
+    "alt": "Rafael Nadal elege os 10 maiores esportistas da história",
+    "source": "Tenis News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
