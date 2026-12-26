@@ -1,0 +1,89 @@
+{
+  "title": "Pixar : un premier aperçu du nouveau film d'animation dévoilé",
+  "description": "Le studio Pixar a partagé un nouvel aperçu de son prochain film d'animation original à l'occasion des fêtes de fin d'année.",
+  "category": "Cinéma",
+  "image_query": "Pixar animation studio logo, upcoming Pixar movie concept art",
+  "keywords": [
+    "Pixar",
+    "nouveau film Pixar",
+    "actualité cinéma Pixar",
+    "Gatto Pixar"
+  ],
+  "paragraphs": [
+    "Le studio d'animation Pixar a profité de la période des fêtes pour offrir au public un premier aperçu de son prochain long-métrage original. Cette annonce, relayée par Yahoo, intervient alors que le studio continue de susciter l'intérêt autour de ses futurs projets.",
+    "Parmi les titres évoqués dans l'actualité récente, le projet intitulé « Gatto » fait l'objet de discussions, bien que les détails officiels sur sa distribution et sa date de sortie restent à confirmer par les sources spécialisées comme IMDb et The Main Street Mouse."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "IMDb - “Gatto”",
+      "url": "https://www.imdb.com/news/ni66168054/?ref_=nm_nwr_1"
+    },
+    {
+      "title": "Yahoo - Pixar Celebrates the Holidays With New Look at Upcoming Original Movie",
+      "url": "https://www.yahoo.com/entertainment/movies/articles/pixar-celebrates-holidays-look-upcoming-181812509.html"
+    },
+    {
+      "title": "The Main Street Mouse - Pixar's Gatto: Release Date, Cast and the New Finding Nemo Short Playing Before It",
+      "url": "https://themainstreetmouse.com/2026/12/26/pixar-gatto-release-date-cast-loving-dory-short/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pixar",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVjGFAT68aY2CJE0UottMGSW5gB894DP1eU9pNkKNz1zLerehISL-FiN2w1jE",
+    "source": "IMDb",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "“Gatto”",
+        "source": "IMDb",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVjGFAT68aY2CJE0UottMGSW5gB894DP1eU9pNkKNz1zLerehISL-FiN2w1jE"
+      },
+      {
+        "title": "Pixar Celebrates the Holidays With New Look at Upcoming Original Movie",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZbF6ICiodQbyhgiHfQnusBS9wpOb9KdyVGQVzIX1BKt2OeOA73u_kQgEOiMM"
+      },
+      {
+        "title": "Pixar's Gatto: Release Date, Cast and the New Finding Nemo Short Playing Before It",
+        "source": "The Main Street Mouse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5BX5rV2DgCdvC-YnEBqb0Tw1OmF1NS4xdy4IV-qahvJytuZJxA0dpQvCTVZ4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "8230106ff22304d5",
+  "created_at": "2026-12-27T01:08:38.488879+05:30",
+  "image": {
+    "path": "images/8230106ff22304d5.jpg",
+    "image_version": 18,
+    "alt": "Pixar : un premier aperçu du nouveau film d'animation dévoilé",
+    "source": "IMDb",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 140,
+    "original_height": 207,
+    "output_width": 140,
+    "output_height": 207
+  }
+}

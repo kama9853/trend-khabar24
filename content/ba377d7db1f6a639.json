@@ -1,50 +1,94 @@
 {
-  "title": "Jessica Biel's Fitness Routine and Justin Timberlake's Recent Headlines",
-  "description": "Jessica Biel updates her fitness approach while reports circulate regarding Justin Timberlake's professional and personal life.",
+  "title": "Jessica Biel Discusses Impact of Justin Timberlake's Past Drinking Struggles",
+  "description": "Jessica Biel opens up about how Justin Timberlake's past substance abuse issues affected her, noting that the drinking problems were more painful than public rumors.",
   "category": "Entertainment",
-  "image_query": "Jessica Biel, Justin Timberlake, fitness training, celebrity news",
-  "paragraphs": [
-    "Actress Jessica Biel has reportedly shifted her approach to physical training, moving away from focusing solely on strength-based glute exercises. According to reports from Yahoo and Woman & Home, the star has adopted new training methods recommended by her fitness coach to enhance her routine.",
-    "Separately, Justin Timberlake has been the subject of recent media attention regarding a forthcoming Apple TV documentary and reports of tensions with his former *NSYNC bandmates. While some outlets have speculated on the status of his marriage to Biel, these claims remain unverified."
+  "image_query": "Jessica Biel and Justin Timberlake red carpet",
+  "keywords": [
+    "Jessica Biel",
+    "Justin Timberlake",
+    "Jessica Biel interview",
+    "Justin Timberlake drinking"
   ],
-  "verified": false,
-  "requires_review": true,
+  "paragraphs": [
+    "Actress Jessica Biel has spoken publicly about the emotional toll of Justin Timberlake's past struggles with substance abuse. According to reports from multiple outlets, including Complex and ARYnews.tv, Biel stated that the singer's drinking problems were a significant source of pain for her, noting that the issue was more distressing than various rumors surrounding their relationship.",
+    "In separate reporting, Entertainment Weekly noted that Timberlake has commented on his family life, mentioning that his children sometimes feel uncomfortable when Biel dresses up for red carpet events. The couple continues to be a subject of media interest regarding their personal history and public appearances."
+  ],
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
     1,
-    2,
-    6,
-    7,
-    10
+    3,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "Yahoo - Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
-      "url": "https://www.yahoo.com/lifestyle/food-drink/articles/jessica-biel-stopped-doing-glute-180000816.html"
+      "title": "Entertainment Weekly - Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet",
+      "url": "https://ew.com/justin-timberlake-kids-uncomfortable-jessica-biel-red-carpet-12382871"
     },
     {
-      "title": "Woman & Home - Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
-      "url": "https://www.womanandhome.com/health-wellbeing/health-wellbeing-news/jessica-biel-glute-exercise-upgrades/"
+      "title": "Complex - Jessica Biel on Justin Timberlake's Past Drinking Problems: 'It Just Broke My Heart' - Complex",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR095UlIwSVppX2hrWVZOMmlRNk9DMENCUUNJaDl3SEotMDJxeDllaEh4UDczOGl4ZV81b0lncGtSOGZnd3ZMXzFyODlLN3BwM1hRSEtnZUxxWkZjTkE5czVCVTVQSkJ2ZWNpdU5wbzY5YXRkdlMyYXpKMmx3bllHLTRyZUpwSTdJRE9NaHdfLWpCZGlmN2R5d1AtcmItQTdMVUJRZWtVUVl0MmR5YmFHMEpCcW8?oc=5"
     },
     {
-      "title": "AOL.com - Justin Timberlake's Apple TV documentary revisits his biggest highs and lows. Here's what to expect. - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONGVWWWNSV0tjUFJFOWJTZHpJUUg5Nl9HTXFpaGxUaEFzQnh3X29ZQjhGXzVNVEZ0eUJQU3NKZEQ5dUdjM05XOFhMTU1yUjVKRVdybGQ5Nkl2SjRpUGI0SnFkVEtSZ0o5U18wbzNpeWNmVTJaWHZUazdieFUwTUhmdVBYa2JWZ3RBREdz?oc=5"
+      "title": "primetimer.com - \"It just broke my heart\": Jessica Biel addresses Justin Timberlake's 2019 \"substance abuse\" and Alisha Wainwright photos in docuseries - primetimer.com",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTG5wR0l0aDRlTDJNZ2tNUG1LNkd1MEFITXNERWIySTNpU2RlUzZBWkVTd1NDVGh2WTlQelhzbDFlOHI2TDcwV0R5MElwRk1pZ2U2YnhQQ3dmZFhKNUM1RHlkSGJKVGRHd01hclVXRzNRRXFHaFF0eG40RWh5bnRRWTJxNzU5cVFnV3hxRlFmZ3FocVdlemdiRENlcjhmOENMSG1DajRCNEZKR1JvbXk4cmY2b1VOOEd5VGJ5QVFtd0pLcXFLNFVobzFqbk42aDd3TlRmM25GQ3FJLXJPV1cxXzB6c0JQdGVTWkJJeWdKZHIxUQ?oc=5"
     },
     {
-      "title": "Bota Sot - Martesa 12-vjeçare e Justin Timberlake dhe Jessica Biel, drejt fundit?! - Bota Sot",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU0Y5Mlo1S2pCMElRZzY3NXJrNWJ3OGlzSUk3MUFYUVQ0LTQ5RkN1cGVGdEtzN000ZVYyREwxZklKSWR3ekdnM0tOaUFBZXpQTHhMQTlvWVhjcV82Vmh0SEVnNE5zNGpSbE0wQ0ZEeTlIRW5qNWlWREktWFVOcGFGNG5DOVVKcndkN1pKMlJ2d2kydGNvVEZodElJMVhNMnpqV1dENVRiSm1pNkJwZG1KZmd5a2s2eVNWN2s3VDBrS0NRTzQ?oc=5"
-    },
-    {
-      "title": "intouchweekly.com - Justin Timberlake Barely Communicating With ’NSync Bandmates After Dashed Reunion Plans - intouchweekly.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYWhfZEtORVIzMFl1NjRnRkdMM3hLa2RnbEl1b1BhcFVCZUFfcUFFWTJVcFRtTXc0UE84WnBrdXpIT1pSMTI3aTRYc2JXdC1mRFZONU9nNEhSS2w0Rkw2TWQ4YklPVnNEZDJfeEV0c3R5WW1GVW51dUt2VWkwbkRvVUZtUTFGWFplazhfT1UtSkxCQkdEMXlBT1JoX0FtOF93M3VrUW1sNTFnTEVvYXpiSTZncw?oc=5"
+      "title": "ARYnews.tv - \"It just broke my heart\": Jessica Biel reveals drinking, not affair rumors, hurt most in Justin Timberlake scandal - ARYnews.tv",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc21HQ1diaWNLM0ZYNkxTQjFZcEsxUUlTeVlBWW9RLWpJRkVhZVhBc0w0NmhEYjFyekNEUTJXM0lVRFh1NTYwRjVYX0pwczFra2FmSGwtLTRQTGxCcVU5UzhfNVRZNFdtb0lKWmEtTFRmQVZVajVkdEMwbnpGWFM0YmU0Wm43NzlpUGM4dndLOUNkZ0JpZGQ5S2gwRnUtcVhqdkxJMnVCenZfbDRfQ012U3pmMGYwdUdlRlEtblBkTUluZ05SYzB3?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "United States",
   "geo": "US",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "jessica biel",
-  "date": "2026-12-05",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 10:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfqaNcgJk8TAeLedqM8bJQwaqkQTJF4YOhsF7KKgMPY-hlPSmPTsI7eY-_490",
+    "source": "Entertainment Weekly",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Justin Timberlake says his kids get ‘uncomfortable’ when Jessica Biel dresses up for the red carpet",
+        "source": "Entertainment Weekly",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfqaNcgJk8TAeLedqM8bJQwaqkQTJF4YOhsF7KKgMPY-hlPSmPTsI7eY-_490"
+      },
+      {
+        "title": "Justin Timberlake opens up about Palmer controversy, speculation he cheated with costar in docuseries",
+        "source": "Entertainment Weekly",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3kFLZNt65dv3U-fi_TJgoZ0VErMeDcUvxpYBzxMRixb5_3G7GLwxrBg_Akso"
+      },
+      {
+        "title": "Justin Timberlake says he’s had a ‘breakup’ with alcohol",
+        "source": "CNN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6Yrs6Ugzr_lovfWSGVrIYN5s2Ycpliafk1zAdXL7DsUR5xbhdDVL4BPKiLc4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
   "slug": "ba377d7db1f6a639",
-  "created_at": "2026-12-05T11:50:53.658045+05:30"
+  "created_at": "2026-12-27T00:51:23.322569+05:30",
+  "image": {
+    "path": "images/ba377d7db1f6a639.jpg",
+    "image_version": 18,
+    "alt": "Jessica Biel Discusses Impact of Justin Timberlake's Past Drinking Struggles",
+    "source": "Entertainment Weekly",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
 }

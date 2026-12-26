@@ -1,42 +1,31 @@
 {
-  "title": "পলিমার্কেট বাজি ও আইনি জটিলতা: মার্কিন সেনার বিরুদ্ধে রায়",
-  "description": "ভেনেজুয়েলার মাদুরোকে নিয়ে পলিমার্কেটে বাজি ধরায় মার্কিন সেনার বিরুদ্ধে আইনি পদক্ষেপ ও রায়ের বিস্তারিত তথ্য।",
-  "category": "আন্তর্জাতিক সংবাদ",
-  "image_query": "Polymarket logo, US soldier, courtroom, betting platform",
+  "title": "পলিমার্কেট প্রমো কোড এবং বোনাস অফার সংক্রান্ত তথ্য",
+  "description": "পলিমার্কেট প্ল্যাটফর্মে প্রমো কোড ব্যবহারের মাধ্যমে বোনাস অফার সংক্রান্ত বিভিন্ন প্রতিবেদনের সারসংক্ষেপ।",
+  "category": "Technology",
+  "image_query": "Polymarket logo, online prediction market interface, digital finance",
   "keywords": [
-    "পলিমার্কেট",
-    "মার্কিন সেনা",
-    "মাদুরো বাজি",
-    "Polymarket news"
+    "পলিমার্কেট প্রমো কোড",
+    "পলিমার্কেট বোনাস",
+    "অনলাইন প্রেডিকশন মার্কেট"
   ],
   "paragraphs": [
-    "ভেনেজুয়েলার নেতা নিকোলাস মাদুরোর ক্ষমতাচ্যুতি নিয়ে পলিমার্কেটে বাজি ধরার ঘটনায় এক মার্কিন সেনার বিরুদ্ধে আইনি প্রক্রিয়া সম্পন্ন হয়েছে। নিউ ইয়র্ক টাইমস এবং ডেসারেট নিউজের প্রতিবেদন অনুযায়ী, ওই সেনাকে অধিকাংশ অভিযোগ থেকে খালাস দেওয়া হলেও, হেনরি হেরাল্ডের তথ্যমতে তাকে তারের জালিয়াতি বা ওয়্যার ফ্রডের দায়ে দোষী সাব্যস্ত করা হয়েছে।",
-    "এই ঘটনাটি অনলাইন বেটিং প্ল্যাটফর্ম পলিমার্কেটের ব্যবহার এবং এর সাথে জড়িত আইনি ঝুঁকি নিয়ে নতুন করে আলোচনার জন্ম দিয়েছে। এদিকে, বাংলাদেশের প্রেক্ষাপটে পলিমার্কেটে শেখ হাসিনার দেশে ফেরা নিয়ে বাজি ধরার বিষয়টিও সম্প্রতি গণমাধ্যমে উঠে এসেছে, যেখানে ডিসেম্বরের মধ্যে তার ফেরার সম্ভাবনা ৯ শতাংশ দেখানো হয়েছে বলে দ্য বিজনেস স্ট্যান্ডার্ড জানিয়েছে।"
+    "ওয়াশিংটন সিটি পেপার এবং দ্য নিউজ-স্টার-এর প্রতিবেদন অনুযায়ী, পলিমার্কেট প্ল্যাটফর্মে নির্দিষ্ট প্রমো কোড ব্যবহারের মাধ্যমে ব্যবহারকারীদের জন্য বোনাস অফারের তথ্য প্রচার করা হয়েছে।",
+    "এই প্রতিবেদনগুলোতে বিভিন্ন ক্রীড়া ইভেন্টকে কেন্দ্র করে প্রমোশনাল বোনাসের উল্লেখ থাকলেও, এই অফারগুলোর শর্তাবলী এবং কার্যকারিতা সম্পর্কে বিস্তারিত তথ্যের জন্য সংশ্লিষ্ট প্ল্যাটফর্মের অফিসিয়াল ওয়েবসাইটের সহায়তা নেওয়ার পরামর্শ দেওয়া হচ্ছে।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2,
-    3,
-    4
+    3
   ],
   "sources": [
     {
-      "title": "The New York Times - Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html"
+      "title": "Washington City Paper - Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Suns vs. Mavericks (Dec. 26)",
+      "url": "https://washingtoncitypaper.com/article/800451/polymarket-promo-code-wcpvip-70-bonus-suns-vs-mavericks-december-26-2026/"
     },
     {
-      "title": "Deseret News - He placed his last bet before the raid. Now he’s on trial",
-      "url": "https://www.deseret.com/u-s-world/2026/12/18/what-a-soldier-knew-before-maduros-capture-is-now-before-a-jury/"
-    },
-    {
-      "title": "Henry Herald - US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
-      "url": "https://www.henryherald.com/news/world_nation/us-soldier-convicted-of-wire-fraud-in-case-involving-polymarket-bets-on-maduro-s-ouster/article_0222f16c-c7ce-5903-9d3b-a1da98f55583.html"
-    },
-    {
-      "title": "The Business Standard - পলিমার্কেটে হাসিনার দেশে ফেরা নিয়ে কোটি টাকার জুয়া: ডিসেম্বরের মধ্যে ফেরার সম্ভাবনা ৯% - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqZG9pS2hlZDduQ1BlX1ZlbUlBTGVNSC1mTTRkVWp3cld0V0Rmczh6X1hXVG5MUDI4aXZtOUx4dlNDTXozVDNIVTZ6czYwT0pBSVdtUnMzYk1GREdfT3R3bmVSTll6QzVHRVhsTEVn?oc=5"
+      "title": "The News-Star - Polymarket Christmas Bonus | $70 Offer with Polymarket Promo Code SBWIRE",
+      "url": "https://www.thenewsstar.com/story/prediction-markets/2026/12/26/polymarket-christmas-special-promo/93353045007/"
     }
   ],
   "published": false,
@@ -47,30 +36,30 @@
   "topic": "polymarket",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Fri, 18 Dec 2026 11:00:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 09:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDFwT8dvwJ_qVAbYsAXSP_xzGgvzCOcBuNfvxlI_6PaxOXOC6zcTRGe0e5ovg",
-    "source": "The New York Times",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJLyfPPMd7LJ7b5pGjs6flBK5dmDoXaqkbm9R4d8CkEAF7qq_7xMG06Un0Ms",
+    "source": "Washington City Paper",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
-        "source": "The New York Times",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDFwT8dvwJ_qVAbYsAXSP_xzGgvzCOcBuNfvxlI_6PaxOXOC6zcTRGe0e5ovg"
+        "title": "Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Suns vs. Mavericks (Dec. 26)",
+        "source": "Washington City Paper",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOJLyfPPMd7LJ7b5pGjs6flBK5dmDoXaqkbm9R4d8CkEAF7qq_7xMG06Un0Ms"
       },
       {
-        "title": "He placed his last bet before the raid. Now he’s on trial",
-        "source": "Deseret News",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsuYDz-mKW_Eg8k4_c4FSNlCpJl_Thkmd_Pl8wQ_458rhGpoJLWiwtDqwGCVo"
+        "title": "Kalshi Promo Code ROCKY: Extended $55 bonus for 76ers vs. Lakers on Christmas Day",
+        "source": "Rocky Top Insider",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEXmGYYMigAiOmFfTmLdPY59WNtxZI8WLN9qRmtubhKsclcTXRIcu7CUppA-Y"
       },
       {
-        "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
-        "source": "Henry Herald",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCNGBovnTyfegpl5S8bkbUYYs3De6azimLsDDYJFDK1Rd2QBkPIoiWzJHfEE0"
+        "title": "Polymarket Christmas Bonus | $70 Offer with Polymarket Promo Code SBWIRE",
+        "source": "The News-Star",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6-7b8fVG_HdODc7xIN2mt__0rlBm0eD51Xq2NbU06UQ9RODBXaoIHjYF6Jaw"
       }
     ]
   },
-  "date": "2026-12-19",
+  "date": "2026-12-27",
   "slug": "c1dcd656d921db63",
-  "created_at": "2026-12-19T05:23:33.228767+05:30"
+  "created_at": "2026-12-27T01:09:13.200957+05:30"
 }

@@ -1,0 +1,77 @@
+{
+  "title": "Spannungen im Irak: Miliz droht mit Angriffen auf US-Botschaft in Bagdad",
+  "description": "Nach Drohungen einer pro-iranischen Miliz gegen die US-Botschaft in Bagdad haben die irakischen Sicherheitskräfte die Alarmbereitschaft erhöht.",
+  "category": "Politik",
+  "image_query": "US Embassy Baghdad, Iraq security forces, Kataib Hezbollah",
+  "keywords": [
+    "Irak",
+    "US-Botschaft Bagdad",
+    "Kataib Hisbollah",
+    "Sicherheitslage Irak",
+    "Iran"
+  ],
+  "paragraphs": [
+    "Die Sicherheitslage im Irak hat sich verschärft, nachdem die pro-iranische Miliz Kataib Hisbollah Bewohner und Personal in der Nähe der US-Botschaft in Bagdad dazu aufgerufen hat, sich von dem Gelände fernzuhalten. Wie unter anderem Reuters und der Spiegel berichten, reagierten die irakischen Sicherheitskräfte darauf mit der Ausrufung der höchsten Alarmstufe.",
+    "Während die Miliz mit Angriffen droht, rief der Iran laut n-tv offiziell zu Zurückhaltung auf. Die Situation bleibt jedoch angespannt, da laut Berliner Zeitung derzeit keine Fortschritte bei den Waffenstillstandsgesprächen zwischen Teheran und den USA erkennbar sind."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera - Iran war live: Kataib Hezbollah issues warning over US embassy in Baghdad",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+    },
+    {
+      "title": "Reuters - Iraq puts security forces on highest alert after militia threat",
+      "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/"
+    },
+    {
+      "title": "n-tv.de - Iran ruft zu Zurückhaltung auf: Miliz ruft zum Verlassen der Gegend um US-Botschaft in Irak auf - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGxRazZrbHdWaWRvTWRDRjFmX1lHR1VhelkxenJsSTVFV2NjeF9jUVRKUEpPaUQyclNCNDd0U3pnWlpnSENfcDFLUmdydkF5YlhsV3gtY2NncG9pdjYtQkhuMjQ2SUgtRkRqRXgtRGpIbC10ZjV0TkVkTFdmZV9vMzBFakpzRGQ5Z092Znc0Nk9CT3YzTFBKa1Iyd2RZa2hNeC1WY2ZsZ1o0ZkU?oc=5"
+    },
+    {
+      "title": "Spiegel - Proiranische Miliz droht mit Angriff auf US-Botschaft in Bagdad - Spiegel",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRjZDMmdQRTBpc0pBNFYzSVUyM1RLWmZwNjB1eFVSdUFwNHM1SnAza3lPdDVpcV9ybTc5MV9Ea2hSZk0xbFdCWTA2dWJHZ1EwZjlCSE9OZ2FwRFdqWjdfZkR6eDBQaXBjQlhwaEFaSnFfSXpJaXlxdjJ0TERDa3d5cVg2NERIVjJLa1BWbFN3alJIQU5sQWhLZ09iTGk1Y1FObk1DSkwtYVFPRnU1YzBhcGxobjlCbnBmbm5ERjh2QmhfT2JiZXh1bmhVOUh1bFU?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iran",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 26 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQat4GyRrcY-egFYl5H9hiw9--gUg_O7yDf2W4ZKNyfIdt6LnYl3fyUa_85Yxo",
+    "source": "Al Jazeera",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Iran war live: Kataib Hezbollah issues warning over US embassy in Baghdad",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQat4GyRrcY-egFYl5H9hiw9--gUg_O7yDf2W4ZKNyfIdt6LnYl3fyUa_85Yxo"
+      },
+      {
+        "title": "Iraq puts security forces on highest alert after militia threat",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRILnALngcQ_FHvSUGzNn5dOhMU8UHkCUiHKYFajXti7r0JrV5LcinoCNu4hNA"
+      },
+      {
+        "title": "Live - Iran-backed groups raise regional tensions as Iraq pushes back against militias",
+        "source": "Iran International",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6j8hRxlOS-eGwJK1aytu1AoH4wS4FGKrvoVv4_mY48_Iv2xtwP_7w1FgqB4A"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "d5408a575522d037",
+  "created_at": "2026-12-27T00:54:13.752413+05:30"
+}

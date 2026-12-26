@@ -1,0 +1,99 @@
+{
+  "title": "Previsão do tempo em Florianópolis: calor intenso e alerta de tempestades",
+  "description": "Acompanhe a previsão do tempo para Florianópolis, com alerta de calor extremo, sensação térmica elevada e risco de temporais isolados na região.",
+  "category": "Clima",
+  "image_query": "Florianopolis beach summer weather storm clouds",
+  "keywords": [
+    "previsão do tempo florianópolis",
+    "calor em florianópolis",
+    "alerta de tempestade florianópolis",
+    "clima santa catarina"
+  ],
+  "paragraphs": [
+    "A cidade de Florianópolis enfrenta um período de calor intenso, com registros que podem atingir os 39°C, acompanhados de trovoadas, segundo informações da Brasil 61. O clima na capital catarinense tem sido marcado por temperaturas elevadas, com relatos anteriores de sensação térmica chegando aos 40°C.",
+    "Além das altas temperaturas, a região está sob atenção meteorológica. O portal O Tempo reportou que Florianópolis e outras cidades de Santa Catarina entraram em alerta amarelo para tempestades, com previsão de granizo e ventos que podem alcançar 60 km/h. A previsão indica a continuidade do calor forte até a virada do ano, com risco de temporais isolados, conforme apontado pelo Portal do Holanda e pela Agência Sertão."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Brasil 61 - Previsão do tempo na Região Sul neste sábado (26): Florianópolis dispara para 39°C com trovoadas e Porto Alegre cai para 30°C - Brasil 61",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNV2FVRlktcWgyR0p4aVhDSWdDNEJncmhhRExfeWNWYnI5LVJYTERXeUZZeVdlUXNzTDNZci1CU0dZRWdwTEdIOWwwcHZNWGdUQjU2NlNVOXNaTm5oZmY1X0hlaXNsTUdZd0dQRUdaSk53TUZ0SHZSdktqVVNRTUJmeHJsRkZDajRfWG04UFdnSDFoazRxckZWclNPeENOaDgzV3BTcVE3UERJbndEUTRGcW9oNHpWMTI3aktIZU55LWV0RE5pQ29UbHN5VlNEUWRnQVVOS3BxQWFSeDNTVnRobDlVVlJIYlFOYXJTZtIB8gFBVV95cUxOa3l5dFFxR2tzc2RVclFTWUZoMlRzcnVGeVhVczZ6a0o5emFQZ2djd2lsQ0t1V3RFWjVOaEdicWkxZDVaMDBxNkhZMVhVNFMxTHJDN0txTG1BMFBkaUE5YmFWWnVnV0hTOWg5M1RfdlZPRG43UzdxWEZqVWFtaU9UdVhELVkxbEl2clN5eUFOQ1UtQzd1cUpBeHhEYXVzRjdVa0dEZmJnRWlJU2F0ZU05dUR0SHdJMWUyMEZwcmNIWDFXSWlhSV9WLXBTc0dINmJXT0MtZFhmMFNqajJfSzNqV2o1M3pqaTY5dm9kbDJMNlN6UQ?oc=5"
+    },
+    {
+      "title": "O Tempo - Florianópolis e mais 2 cidades de SC entram em alerta amarelo de tempestade com granizo e ventos de 60 km/h - O Tempo",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbXNwbHhnNDJ1WGtrS1k2NzI2aV9RcGdqR20zRnhHUGJMZkM3WmtuRUVZaE1PZkVGN0JUdnI2YWNvbmFBVDh4YjI3VWpXNlpVcU1PdHM3eDk3U0oxYldfRzRQOWkyS3I2YUx6RGVtU0NvSURidjh5Um1PN3ZMd0puUXh3dkh1MElEUEk3a3FmVjl2S0R2YTQwNHVCRjY2aWp0ZjVvM3Y4MVVxbVFvUjZ1d0c3bTMzLWhrU25HbllmckRqcm5PQkEzdXNUYzJMajhuRFZUQTVVRW12dFROTktyOHZCdXg?oc=5"
+    },
+    {
+      "title": "Portal do Holanda - Clima para amanhã em Florianópolis: calor úmido com risco de temporais isolados - Portal do Holanda",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSVdhSWF2MEw3dkNBWmt4ZzFxTzlQLTZzWTBrbFItQTZhMXhEVmNaQ19TVjRGYmplY2ppcTB3SEx4RmVSVWxZVXAzS2pZM1RtbVZENE5DejAyNWxiNzQ2aWJScFMybndFaFFrdGwyaC0yX0JsLXAtTkVBRjFOaHowREY2UEtWTUROdXVjN3JNeS1LN2hpVTRidGFpbnRRVWFaR19KaDBzeUFqRzlucDNpV1kzUWdTXzR5WmFXcWc1T0M2RUxZOFdQUUIwY2Y?oc=5"
+    },
+    {
+      "title": "OCP News - Natal terá calor de 35°C e sensação térmica de 40°C em Florianópolis - OCP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkdkNGh6YVUzeXdIZHZQRDFnMGhqRWE0RmhKcHVfaXFRd0lqajl6OVhTVFE5VTVtVWFCdXk2eWE5T1l4R0gzalhqRWRiWVFQUXloc3hMektGNGVwM2xBeWFNZWtHNWQ5b3JfdElha041dVJNR003V3Z6cVNTYzRMZ3ZxNHpSNy1oTHdIck9DeDVpVEd2TjVzdQ?oc=5"
+    },
+    {
+      "title": "Agência Sertão - Florianópolis e região: calor forte até a virada e chuva que tende a voltar - Agência Sertão",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pQ1NydUt0c1M3YWgtOUdjLVp5OTA0R3o3RE0yRDNDZUFmbHBFME9SZDk0YW14UmdKZlowQWlMRzBGMWNNRmpkZTcwU3Z5T1p4MFdzd1Zzc21QREU0dmkxdzFUN2pyMnllZmRleG90N2Z4dmVuZ0lR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "previsão do tempo florianopolis",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 11:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8R43IVz-dG7776kSZkq3DpKXsxngq5De73C5p9p7ZmyIl_PPKog_0kfJxWSw",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para Rio dos Cedros (SC): Muitas nuvens o dia todo, com aberturas de sol",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8R43IVz-dG7776kSZkq3DpKXsxngq5De73C5p9p7ZmyIl_PPKog_0kfJxWSw"
+      },
+      {
+        "title": "Previsão do tempo hoje para Almirante Tamandaré (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqUjJErRivz5LcTARhI5yqMmOFysHjQuNc4dCvz6RThEV1Rp6BYCZ_n0qnRd0"
+      },
+      {
+        "title": "Previsão do tempo hoje para Severiano de Almeida (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp5wCXbI0Qbf_6ugRMkAFksVUm87IMVC_r2pRaQVUA8IgJkq8vqswTiDyexCg"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "b52b4d4249a57874",
+  "created_at": "2026-12-27T00:58:32.258883+05:30",
+  "image": {
+    "path": "images/b52b4d4249a57874.jpg",
+    "image_version": 18,
+    "alt": "Previsão do tempo em Florianópolis: calor intenso e alerta de tempestades",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
+  }
+}

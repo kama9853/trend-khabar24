@@ -1,0 +1,72 @@
+{
+  "title": "Ozempic और Mounjaro के उपयोग से जुड़ी स्वास्थ्य संबंधी चिंताएं",
+  "description": "अमेरिकी एफडीए सुरक्षा डेटा के अनुसार, Ozempic और Mounjaro जैसी वजन घटाने वाली दवाओं के उपयोग से जुड़ी अग्नाशयशोथ (pancreatitis) के कारण 68 मौतों की रिपोर्ट सामने आई है।",
+  "category": "Health",
+  "image_query": "Ozempic medication box, medical safety warning, weight loss drugs",
+  "keywords": [
+    "Ozempic",
+    "Mounjaro",
+    "pancreatitis",
+    "weight loss drugs",
+    "FDA safety data"
+  ],
+  "paragraphs": [
+    "अमेरिकी एफडीए (FDA) के सुरक्षा डेटा के हवाले से कई मीडिया रिपोर्ट्स में दावा किया गया है कि Ozempic और Mounjaro जैसी वजन घटाने वाली दवाओं का सेवन करने वाले मरीजों में अग्नाशयशोथ (pancreatitis) के मामले देखे गए हैं। इन रिपोर्ट्स के अनुसार, इन दवाओं से जुड़ी स्वास्थ्य जटिलताओं के चलते अमेरिका में 68 लोगों की मृत्यु हुई है।",
+    "Health and Me, The New York Sun और Times Now की रिपोर्टों में इन दवाओं के उपयोग और स्वास्थ्य जोखिमों के बीच संभावित संबंध का उल्लेख किया गया है। हालांकि, इन दावों की पुष्टि के लिए विस्तृत चिकित्सा जांच और आधिकारिक स्वास्थ्य दिशानिर्देशों का पालन करना आवश्यक है।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Health and Me - Ozempic, Mounjaro Linked To 68 US Deaths Associated With Pancreatitis",
+      "url": "https://www.healthandme.com/health-wellness/ozempic-mounjaro-linked-to-68-us-deaths-associated-with-pancreatitis-article-156724178"
+    },
+    {
+      "title": "The New York Sun - 68 Deaths From Pancreatitis Linked to Patients Taking Ozempic, Other Weight Loss Drugs",
+      "url": "https://www.nysun.com/article/68-deaths-from-pancreatitis-linked-to-patients-taking-ozempic-other-weight-loss-drugs"
+    },
+    {
+      "title": "Times Now - Ozempic, Mounjaro Linked To 68 Deaths In The US, Reveals FDA Safety Data",
+      "url": "https://www.timesnownews.com/health/ozempic-mounjaro-linked-to-68-deaths-in-the-us-reveals-fda-safety-data-article-156727830"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ozempic",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtXkgzn9nRNeYXjCfYrAt7G26Ncsrr3FbsYtKdZbLZSk8RJ5gW6XtiANyzI5U",
+    "source": "Health and Me",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ozempic, Mounjaro Linked To 68 US Deaths Associated With Pancreatitis",
+        "source": "Health and Me",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtXkgzn9nRNeYXjCfYrAt7G26Ncsrr3FbsYtKdZbLZSk8RJ5gW6XtiANyzI5U"
+      },
+      {
+        "title": "68 Deaths From Pancreatitis Linked to Patients Taking Ozempic, Other Weight Loss Drugs",
+        "source": "The New York Sun",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDczK9cvFOZNOBPQ8LLn4lH9xi91UqzApqJJfNYUyqFlvHGTn9-WtjUI-SrmE"
+      },
+      {
+        "title": "Ozempic, Mounjaro Linked To 68 Deaths In The US, Reveals FDA Safety Data",
+        "source": "Times Now",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTYZk_LAIbRKh3SRz3DlWaP5Jj6d4VTMtHTASovq4P1N8Z5vhAN-eHhyv7QWQ"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "36575fc4ca6dd9a7",
+  "created_at": "2026-12-27T01:07:35.800843+05:30"
+}

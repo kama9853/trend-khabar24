@@ -1,16 +1,17 @@
 {
-  "title": "डोमिनिक सोबोसलाई और लिवरपूल के संदर्भ में जानकारी का अभाव",
-  "description": "लिवरपूल के खिलाड़ियों और अनुबंधों से जुड़ी हालिया खबरों में डोमिनिक सोबोसलाई का कोई उल्लेख नहीं है।",
-  "category": "Sports",
-  "image_query": "Dominik Szoboszlai Liverpool FC",
+  "title": "डोमिनिक सोबोस्लाई के प्रदर्शन पर चर्चा और लिवरपूल मैच का अपडेट",
+  "description": "लिवरपूल के खिलाड़ी डोमिनिक सोबोस्लाई के हालिया प्रदर्शन और हल सिटी के खिलाफ मैच में उनकी भूमिका पर एक संक्षिप्त रिपोर्ट।",
+  "category": "खेल",
+  "image_query": "Dominik Szoboszlai Liverpool football match",
   "keywords": [
-    "डोमिनिक सोबोसलाई",
+    "डोमिनिक सोबोस्लाई",
     "लिवरपूल एफसी",
-    "फुटबॉल ट्रांसफर समाचार"
+    "डोमिनिक सोबोस्लाई प्रदर्शन",
+    "प्रीमियर लीग"
   ],
   "paragraphs": [
-    "हालिया मीडिया रिपोर्ट्स में लिवरपूल के खिलाड़ी वर्जिल वैन डाइक के अनुबंध और भविष्य को लेकर चर्चा की गई है, जिसमें बार्सिलोना की रुचि और एलन शियरर की टिप्पणियों का उल्लेख है।",
-    "उपलब्ध स्रोतों में डोमिनिक सोबोसलाई के संबंध में कोई जानकारी या समाचार उपलब्ध नहीं है, इसलिए इस विषय पर कोई भी दावा सत्यापित नहीं किया जा सकता है।"
+    "द एम्पायर ऑफ द कॉप की रिपोर्ट के अनुसार, बीबीसी के एक पंडित ने हल सिटी के खिलाफ लिवरपूल के मैच के दौरान एलेक्सिस मैक एलिस्टर के गोल से ठीक पहले डोमिनिक सोबोस्लाई के खेल की सराहना की है।",
+    "द गार्जियन ने हल सिटी और लिवरपूल के बीच हुए प्रीमियर लीग मुकाबले की लाइव कवरेज प्रदान की, जबकि गोल डॉट कॉम के अनुसार, डोमिनिक सोबोस्लाई को लेकर इराओला से कुछ सवाल पूछे गए थे।"
   ],
   "verified": false,
   "requires_review": false,
@@ -21,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "Everything Barca - Barcelona officially enter the race for Virgil van Dijk if Liverpool fail to renew his contract",
-      "url": "https://everythingbarca.com/barcelona-enter-race-virgil-van-dijk-liverpool-contract-update"
+      "title": "The Empire of The Kop - BBC pundit hails Liverpool wizard for ‘brilliant’ moment just before Alexis Mac Allister goal",
+      "url": "https://www.empireofthekop.com/2026/12/26/mac-allister-goal-hull-liverpool-robinson-szoboszlai/"
     },
     {
-      "title": "Liverpool.com - Virgil van Dijk sent contract warning as Alan Shearer makes Liverpool point clear",
-      "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/virgil-van-dijk-contract-shearer-35072704"
+      "title": "The Guardian - Hull City v Liverpool: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
     },
     {
-      "title": "Anfield Watch - Fabrizio Romano confirms massive Virgil van Dijk decision",
-      "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-massive-virgil-van-dijk-decision/"
+      "title": "Goal.com - Iraola responds to questions over Szoboszlai",
+      "url": "https://www.goal.com/en-in/news/iraola-responds-to-questions-over-szoboszlai/blt6d7cb14bf0780dd1"
     }
   ],
   "published": false,
@@ -41,30 +42,30 @@
   "topic": "dominik szoboszlai",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Sat, 19 Dec 2026 10:30:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 10:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrrxxueZ80eYyL4_Z5Owm2NCfnZPiGj9aIqUKidDAhpxckuQGY-U4B6YKU-N8",
-    "source": "Everything Barca",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLO9YTg6NSabT6OYLIz_Fty97Wpp6PS4_aNHtJP04E5TM3dk-evFsiCuLJkeY",
+    "source": "The Empire of The Kop",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Barcelona officially enter the race for Virgil van Dijk if Liverpool fail to renew his contract",
-        "source": "Everything Barca",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrrxxueZ80eYyL4_Z5Owm2NCfnZPiGj9aIqUKidDAhpxckuQGY-U4B6YKU-N8"
+        "title": "BBC pundit hails Liverpool wizard for ‘brilliant’ moment just before Alexis Mac Allister goal",
+        "source": "The Empire of The Kop",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLO9YTg6NSabT6OYLIz_Fty97Wpp6PS4_aNHtJP04E5TM3dk-evFsiCuLJkeY"
       },
       {
-        "title": "Virgil van Dijk sent contract warning as Alan Shearer makes Liverpool point clear",
-        "source": "Liverpool.com",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVocDAyoAKuTyOhi_WMoZTM2rzRMjm1K_DnBOy2bJeaUue0SDq3HGo9pSl9Ro"
+        "title": "Hull City v Liverpool: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYOvQHkUVe7ttyDFSdza3hN9P1JF2lrmmPLqDE1l2Ablkv1j2-S6WP_LuQ2Vc"
       },
       {
-        "title": "Fabrizio Romano confirms massive Virgil van Dijk decision",
-        "source": "Anfield Watch",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPo3XwAOFpMxx2mfNfiEcEOHazvJLZc4sBSd85vMLUPozDFGHsXObb_2qKwLo"
+        "title": "Iraola responds to questions over Szoboszlai",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwGBw82HnYD1Irs0qudCIrDVwwFidKp9nF7XX8X32yIUugP9_rxBmm4AdIb8U"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "slug": "45d7a60002840164",
-  "created_at": "2026-12-20T00:31:26.186581+05:30"
+  "created_at": "2026-12-27T01:06:00.881465+05:30"
 }

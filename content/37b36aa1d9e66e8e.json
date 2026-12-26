@@ -1,0 +1,85 @@
+{
+  "title": "Washington Wizards vs Portland Trail Blazers NBA Matchup Update",
+  "description": "The Washington Wizards face the Portland Trail Blazers in an NBA game as team news emerges regarding player availability and injury updates.",
+  "category": "Sports",
+  "image_query": "Washington Wizards vs Portland Trail Blazers NBA game action",
+  "keywords": [
+    "Wizards vs Trail Blazers",
+    "Washington Wizards",
+    "Portland Trail Blazers",
+    "NBA game today",
+    "Kyshawn George injury"
+  ],
+  "paragraphs": [
+    "The Washington Wizards are scheduled to face the Portland Trail Blazers in an NBA matchup on Saturday, December 26, 2026. Ahead of the game, Washington's Kyshawn George has been ruled out due to a groin injury, according to reports from NBC Sports and RotoBaller.",
+    "The contest has drawn attention from various sports outlets, with analysts providing predictions and previews for the game. NBA.com has provided coverage of the early stages of the match, while other sources have focused on team news and betting analysis for the encounter."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC Sports - Kyshawn George (groin) downgraded to out vs. POR",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/kyshawn-george-groin-downgraded-to-out-vs-por"
+    },
+    {
+      "title": "RotoBaller - Kyshawn George Uncertain to Face Portland - NBA News | Fantasy Basketball",
+      "url": "https://www.rotoballer.com/player-news/kyshawn-george-uncertain-to-face-portland/2031256"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wizards vs trail blazers",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 10:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU"
+      },
+      {
+        "title": "Kyshawn George (groin) downgraded to out vs. POR",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ-fHCMc0axsWBWwY2B6O8qPiFqlQawYpB7TSs1D8Y8xdxlRwGk_IKdLo9OI4"
+      },
+      {
+        "title": "Kyshawn George Uncertain to Face Portland - NBA News | Fantasy Basketball",
+        "source": "RotoBaller",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7uv9K6eCGxpL1j2jh90Zux3kLqj2p20jP96f1Mdh85syLifkN8qGvslf-lKI"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "37b36aa1d9e66e8e",
+  "created_at": "2026-12-27T00:57:57.104030+05:30",
+  "image": {
+    "path": "images/37b36aa1d9e66e8e.jpg",
+    "image_version": 18,
+    "alt": "Washington Wizards vs Portland Trail Blazers NBA Matchup Update",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

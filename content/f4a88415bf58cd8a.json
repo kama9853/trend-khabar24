@@ -1,0 +1,84 @@
+{
+  "title": "Hull City - Liverpool : Le point sur le match de Premier League",
+  "description": "Retour sur la rencontre de Premier League entre Hull City et Liverpool lors du Boxing Day, marquée par des absences notables dans les compositions d'équipe.",
+  "category": "Sport",
+  "image_query": "Hull City vs Liverpool football match stadium",
+  "keywords": [
+    "Hull City Liverpool",
+    "Premier League Boxing Day",
+    "résultat Hull City Liverpool",
+    "compositions Hull City Liverpool"
+  ],
+  "paragraphs": [
+    "À l'occasion du traditionnel Boxing Day de Premier League, Hull City a affronté Liverpool ce samedi 26 décembre 2026. La rencontre a suscité une attention particulière en raison des choix tactiques et des absences au sein des effectifs.",
+    "Selon L'Équipe, la feuille de match a révélé les absences de Bradley Barcola et Cody Gakpo, tandis que Florian Wirtz a débuté la rencontre sur le banc des remplaçants côté Liverpool. Par ailleurs, des sources comme jadwallive.com ont rapporté que Mac Allister a permis aux Reds de prendre l'avantage durant la partie."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    5,
+    11
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - Hull City - Liverpool : Barcola et Gakpo absents de la feuille de match, Wirtz sur le banc des Reds - L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVm9XeFhMWnE4NkdJRG9MOWVYMjJXLVlqZU9vdzg3N2JJTWRtWjdMNnR6STBVLU42c0RDUWdnT2tiRDhMZlVHTWF3ak8xNzdzVTd5VVZZZm41dGlaYTE4TEZuM3JSMGt3MS1oLVRBeUkwLVk2cnlXdTVDa1dxUUFTeVNGMnhxQ2tyTG9BLTNwUWJMQkFIenNDRVRWYVpzSC1SaGl5WFBaTkdsbVBBbnQxSlJzSUVTa2g2QzJGQVFXczBHSENUemRNWldhbFh2NEpfM01nbDdJMGlSX2VNTDMtRF9sYm5vUFpWbmc?oc=5"
+    },
+    {
+      "title": "jadwallive.com - Mac Allister place Liverpool devant à Hull City - jadwallive.com",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uek9xbHFySVNncl9ET3dpclp5dF9RWkxOVU9WX3VBNVFxWTFGSk1ubTB3LVRHdHpMR3pyQThVckJIOTZHemhlY0hMemY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hull city",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 26 Dec 2026 09:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN3yfT5Kw2MMYhfXJUOjvsaA6A5iV5h11Fj9q2phPfYA_AGtzAiv-rfsu_Fjs",
+    "source": "Hürriyet",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "CANLI İZLE || Hull City - Liverpool maçı ne zaman, saat kaçta, hangi kanalda? Premier Lig Hull City Liverpool muhtemel 11'ler",
+        "source": "Hürriyet",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN3yfT5Kw2MMYhfXJUOjvsaA6A5iV5h11Fj9q2phPfYA_AGtzAiv-rfsu_Fjs"
+      },
+      {
+        "title": "Hull City-Liverpool maçı hangi kanalda? Maç saati ve canlı yayın bilgileri belli oldu",
+        "source": "GZT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShtBBvBzx3knRV96Vv3sJGikn78QXVntTfmr8-820vdCLdwxOV3ys78DsGm2Y"
+      },
+      {
+        "title": "Sebebi hastalık mı? Florian Wirtz, Boxing Day'de Liverpool'un ilk 11'inde yok",
+        "source": "Goal.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvrA7SKb8oZCOlXr5Fk1lyL7KB3lsW8LtFdlml1Dqajv9Eu0t_aJjw5S2PsmE"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "f4a88415bf58cd8a",
+  "created_at": "2026-12-27T00:51:58.564994+05:30",
+  "image": {
+    "path": "images/f4a88415bf58cd8a.jpg",
+    "image_version": 18,
+    "alt": "Hull City - Liverpool : Le point sur le match de Premier League",
+    "source": "Hürriyet",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}
