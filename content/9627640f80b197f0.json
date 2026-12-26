@@ -1,37 +1,33 @@
 {
-  "title": "Artificial Intelligence Developments and Regulatory Debates in Canada",
-  "description": "An overview of the evolving landscape of artificial intelligence in Canada, covering regional implementation, regulatory calls, and public safety discussions.",
+  "title": "Public Distrust and Security Concerns Surround Rapid Artificial Intelligence Growth",
+  "description": "Recent reports highlight growing public skepticism and security challenges, including AI-powered cyberattacks and concerns over autonomous system communication.",
   "category": "Technology",
-  "image_query": "artificial intelligence technology, digital innovation, Canadian technology sector",
+  "image_query": "artificial intelligence technology digital network security",
   "keywords": [
-    "artificial intelligence Canada",
-    "AI regulation Canada",
-    "AI public safety",
-    "AI technology trends"
+    "artificial intelligence",
+    "AI security concerns",
+    "public opinion on AI",
+    "AI cyberattacks",
+    "AI development"
   ],
   "paragraphs": [
-    "The integration of artificial intelligence continues to influence various sectors across Canada, with regional developments highlighting both potential and challenges. In Prince Albert, discussions are underway regarding the use of AI-powered surveillance for public safety, though officials note significant hurdles to implementation. Meanwhile, in Nunavut, artificial intelligence is being identified as a key factor in the territory's changing landscape for 2026.",
-    "On a national level, the conversation surrounding AI governance is intensifying. Sam Altman has publicly advocated for the establishment of a new federal agency dedicated to artificial intelligence oversight. These discussions occur alongside broader societal concerns, as activists have utilized AI-related content in public demonstrations, and researchers continue to examine the role of AI in specialized fields such as patient information for celiac disease."
+    "Public sentiment toward artificial intelligence is increasingly defined by distrust, according to recent findings. As the technology advances, experts have raised alarms regarding the emergence of 'Neuralese,' a language used by AI agents to communicate with one another, prompting questions about whether human oversight of these intelligent systems remains feasible.",
+    "Beyond theoretical concerns, practical security threats are also escalating. Reports indicate that financial institutions are facing a surge in cyberattacks powered by artificial intelligence. Meanwhile, the rapid pace of the industry continues to draw attention, with major corporate investments in AI hardware and competitive challenges between industry leaders shaping the current landscape."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": true,
   "source_ids": [
-    5,
-    11,
-    12
+    6,
+    10
   ],
   "sources": [
     {
-      "title": "The National Desk - Sam Altman calls for creation of new federal agency for artificial intelligence - The National Desk",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZVRwbjE5clU1SWE2cXlkNWdMS3NkWmtvY2loVnBoQWtXc1BtUi1vSkJ3djdCTG5MRlNxSmNUYUtxd0JqWWlGYTVJNENGaUVPRnZlMEhrdDNkclNkY0R0VndnUjRBR254SVNYZUE4Q2pHbVhUZW5fSjE0MUFUZld0TWttRHRTcm1COGJGMFJJeERzOVdTVEV4QmlTXzlPNHRsUFc5d1huX0xYU1pNcktZdm1ralMyRlN1MEp3LUc2NjNhMHFQQi1JT3RRZ0o2Y1JURHB2U0dDbDFtWjVUTmJGMGZpUWpla2xFVXprZ2VESQ?oc=5"
+      "title": "A News - Banks face surge in cyberattacks powered by artificial intelligence - A News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5"
     },
     {
-      "title": "paNOW - AI-powered surveillance could change public safety in Prince Albert, but there are hurdles - paNOW",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUhkazVUNVJKcVIzcnExUkdicmZCTS00U1BMWURDVjhOempuRWhhcF9RUk1SeHhGeGFzeE1zRWhYczhrenR1VHBhb2VRNDhUaDVfb2Fkalp2WWVUSDVRbjhQQ3RvNkxMZEhENXJXa3RpWW9XX1NrcDA1dllWMmdaSnk1Y3RhTFBaeHdHQ2FqWklIbjNIQVd6ckhvMWFEc28tdnRtWXdJb0loQlhMak4zTGswNzREajFtZHg4?oc=5"
-    },
-    {
-      "title": "Nunatsiaq News - Nunavut’s 2026: Change on horizon with major projects and artificial intelligence - Nunatsiaq News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0ctYmdxWTlCcy1hVlI1RXFIQi1JZ0JlX2RlWFU4SVpfV3N0WUlJVVF4SVpMa01KOWI2bWhUb3h2Q0tXZHh2bHpYM0lMaUJZSEpndVp5Rm1IRVpSS1NYYnRMdGpuMXJsSVNoemxsSHlPWUpVelNya3BCR3g5LVB0N01kLWwwQ0xuSHQ0RUx2NUNGQ1laV2laSnYzTTU1Zm9ZLXA3emloWlhqUWVFVWF3TGtLWWJpVUVpVHc?oc=5"
+      "title": "The Guardian - Western public opinion towards AI defined by distrust, survey finds - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjRxWF82LWtLZkZUNkJpT1dPT2hVWWV2M0U5d1ltZS1fSnFHZV93YlZuTFBrWWhfelpZaUhkdFc3c2JabHA0ekJpa3hIeEFFUTA5ZjVtTTNId1dyUENjbnJMZXFkUmc0QkM4ZTBsUHhhTVpRbkhjYWdFUXlSaHRxbUI4YTVZZXV6aDRsYXVaeDVoSFFYZU8wcUNrN1o0UWtyY1BDb2twWGVyMmpRaVNTQ1h6U2dkMEwy?oc=5"
     }
   ],
   "published": false,
@@ -40,32 +36,32 @@
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "artificial intelligence",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Thu, 24 Dec 2026 18:00:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 02:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsfjH5BtWBdMPP1g37ZKc3yccnxuA9pgW9BCmbmUJfoGnanNRPoqm98683WRk",
-    "source": "Futurism",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9x1Q81UL7R042eOfASt1Ub2AzmXmh8KKMC1WzFkkmCm63ANgAYWkZZiYg7Q",
+    "source": "CBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Signs Are Growing of a Massive AI Backlash",
-        "source": "Futurism",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsfjH5BtWBdMPP1g37ZKc3yccnxuA9pgW9BCmbmUJfoGnanNRPoqm98683WRk"
+        "title": "AI agents are talking to each other and humans are getting scared",
+        "source": "CBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9x1Q81UL7R042eOfASt1Ub2AzmXmh8KKMC1WzFkkmCm63ANgAYWkZZiYg7Q"
       },
       {
-        "title": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
-        "source": "The Guardian",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY3iaGjQfFkL3tVOiXPdlPY5j_Wrv_531aQf2sdbAPuHIx--E8FoY-F03yf_I"
+        "title": "The Neuralese language raises concerns among AI experts.. Will humans lose the ability to monitor intelligent systems?",
+        "source": "arabcanadanews.ca",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyaIzELkat9NlRiGQY-1icQJbDX6o5uSIhHCDaoBXl_PsmW61xDlaVPTpKqfU"
       },
       {
-        "title": "Opinion | The terrifying crisis lurking behind Timothée Chalamet’s surprising ‘SNL’ sign-off",
-        "source": "MS NOW",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPEksGLjva_WotnaSXQsig9A8FchG8jl5-DNx4gc1dpgzGqlVott-a2o8ADgU"
+        "title": "Why 'neuralese' has AI safety experts so worried",
+        "source": "CBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80VxeyaZ2Rw4UZwYR6shPeWjRkhuLuat5oh27SmwSqV6fh5zxGIP6g_Cghys"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "9627640f80b197f0",
-  "created_at": "2026-12-25T08:09:25.350081+05:30"
+  "created_at": "2026-12-26T16:04:49.664655+05:30"
 }

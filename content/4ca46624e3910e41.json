@@ -1,0 +1,66 @@
+{
+  "title": "Sucesos en España durante la Navidad: balance de incidentes",
+  "description": "Repaso a la actualidad sobre los sucesos, investigaciones policiales y accidentes registrados en España durante las fechas navideñas.",
+  "category": "Sucesos",
+  "image_query": "Spanish police patrol, emergency services Spain, news reporting",
+  "keywords": [
+    "sucesos en España hoy",
+    "última hora sucesos España",
+    "investigaciones policiales España",
+    "incidentes Navidad España"
+  ],
+  "paragraphs": [
+    "La actualidad informativa en España recoge durante estas fechas navideñas diversos incidentes, incluyendo investigaciones policiales y sucesos de diversa índole, según informa El Periódico en su seguimiento en directo de la crónica de sucesos.",
+    "Por su parte, el portal BeritaJejaring.co.id señala que el periodo navideño ha dejado un balance de víctimas mortales y heridos en el territorio nacional, vinculados a episodios de violencia e incendios."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "El Periódico - Sucesos en España hoy, en directo: todos los crímenes, detenciones e investigaciones policiales del día",
+      "url": "https://www.elperiodico.com/es/sucesos/20261226/sucesos-hoy-ultima-hora-directo-137466836"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Los sucesos de Navidad dejan muertos y heridos en España",
+      "url": "https://beritajejaring.co.id/es/sucesos-navidad-espana-incendios-violencia"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "el periódico",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQORL0cliSOzjXDigVGH_RhWRP1niQGFRkYY0ChpZtQdEpUJJn3t9yBK2jwbBU",
+    "source": "El Periódico",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sucesos en España hoy, en directo: todos los crímenes, detenciones e investigaciones policiales del día",
+        "source": "El Periódico",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQORL0cliSOzjXDigVGH_RhWRP1niQGFRkYY0ChpZtQdEpUJJn3t9yBK2jwbBU"
+      },
+      {
+        "title": "Los sucesos de Navidad dejan muertos y heridos en España",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB_khBCm2SBXHRF3DvjmCTK_cEcKg2Bcg23tHlW9Iknnl_Ajax9NchOKEyzzM"
+      },
+      {
+        "title": "Álvaro, quiosquero, con apenas tres días de fiesta al año: “Ni sábados ni domingos, ni fiestas nacionales ni nada\"",
+        "source": "El Periódico",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVb-qCGwcR3DSwnIvVtNd8eKORYD7vfo7mp_GKUsqJeHJVEqggtFpPuBRdYIE"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "4ca46624e3910e41",
+  "created_at": "2026-12-26T16:18:51.733251+05:30"
+}

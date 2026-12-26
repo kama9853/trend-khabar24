@@ -1,0 +1,61 @@
+{
+  "title": "تنبيهات الأرصاد الجوية في حائل: رياح نشطة وأتربة مثارة",
+  "description": "أصدرت الجهات المعنية بالأرصاد الجوية تنبيهاً لسكان منطقة حائل بشأن حالة الطقس المتوقعة، متضمنة رياحاً نشطة وأتربة مثارة.",
+  "category": "أخبار الطقس",
+  "image_query": "weather forecast Saudi Arabia Hail, dust storm, wind",
+  "keywords": [
+    "الأرصاد الجوية حائل",
+    "حالة الطقس في السعودية",
+    "رياح نشطة حائل",
+    "تنبيهات الأرصاد السعودية"
+  ],
+  "paragraphs": [
+    "أصدرت هيئة الأرصاد تنبيهاً لسكان منطقة حائل، يفيد بتأثر المنطقة برياح نشطة وأتربة مثارة، وذلك وفقاً لما أوردته صحيفة أحوال الإلكترونية.",
+    "ومن المتوقع أن تستمر هذه الحالة الجوية في منطقة حائل حتى الساعة الثامنة من مساء اليوم السبت، وسط دعوات للمواطنين والمقيمين بأخذ الحيطة والحذر."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    5
+  ],
+  "sources": [
+    {
+      "title": "صحيفة أحوال الإلكترونية - «الأرصاد» ينبّه من أتربة مثارة ورياح نشطة على منطقة حائل حتى الثامنة مساءً - صحيفة أحوال الإلكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80Nl9VXzhXS1JGcVJTMDhKdVJHdVk1X0tkbWRnbkFWMVFVQnN3RGRKZnFrVzVUUE1XdHZfaXlzbzl5c3c3SEZB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "علم الأرصاد الجوية",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl6QwvKC3aPnfmY_PXbRa-xQwpDlmYZVtRt9GzUUSRByqVh4KBwdinomuLTc4",
+    "source": "العربية",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "عاصفة شتوية تشل حركة السفر في أميركا وتلغي مئات الرحلات خلال موسم الأعياد",
+        "source": "العربية",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl6QwvKC3aPnfmY_PXbRa-xQwpDlmYZVtRt9GzUUSRByqVh4KBwdinomuLTc4"
+      },
+      {
+        "title": "فيضانات وثلوج كثيفة.. عاصفة تضرب أمريكا وتربك رحلات عيد الميلاد",
+        "source": "CNN Arabic",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7tNPGr5t7CmaeAOGE6pYedwHUjkZnI8cm7gnoiLVlbD1pYdo88XXrqqktm1c"
+      },
+      {
+        "title": "العواصف الثلجية تلغي وتؤجل مئات الرحلات الجوية في أميركا",
+        "source": "جريدة الرياض",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOvc33yTOMKZQrmOeFnRHgvR-StDakRxpJHeY5UGX05dAbem7Izm9w6GfhuGE"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "611725a0411ab113",
+  "created_at": "2026-12-26T16:20:33.865403+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "El zarapito esquimal es declarado oficialmente extinto",
+  "description": "Canadá ha clasificado al zarapito esquimal como una especie extinta a escala mundial, marcando la primera desaparición de un ave canadiense en más de un siglo.",
+  "category": "Medio ambiente",
+  "image_query": "Eskimo curlew bird nature",
+  "keywords": [
+    "zarapito esquimal",
+    "especies extintas",
+    "biodiversidad",
+    "extinción de aves"
+  ],
+  "paragraphs": [
+    "El zarapito esquimal ha sido declarado oficialmente extinto, convirtiéndose en la primera ave canadiense en recibir esta clasificación en más de un siglo. La decisión responde a la ausencia de registros de la especie durante más de seis décadas.",
+    "Según reportan elDiario.es y Diario de Tabasco, Canadá ha formalizado esta clasificación a escala mundial, confirmando la pérdida de esta ave tras un prolongado periodo sin avistamientos que permitieran constatar su supervivencia."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "elDiario.es - El zarapito esquimal desaparece oficialmente: la primera ave canadiense declarada extinta en más de un siglo",
+      "url": "https://www.eldiario.es/spin/mundo-animal/zarapito-esquimal-desaparece-oficialmente-primera-ave-canadiense-declarada-extinta-siglo-pm_1_13750645.html"
+    },
+    {
+      "title": "www.diariodetabasco.mx - Canadá clasifica al zarapito esquimal como extinto a escala mundial tras más de seis décadas sin registros",
+      "url": "https://www.diariodetabasco.mx/mundo/2026/12/24/canada-clasifica-al-zarapito-esquimal-como-extinto-a-escala-mundial-tras-mas-de-seis-decadas-sin-registros/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "extinción",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXBybfeTWSbJGJh4Ze05GH4Irr5aZq2_i54OScflR7ylgUUE0X2EI15byrTc0",
+    "source": "El Confidencial",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Marta García, ganadera: \"Empecé con 33 vacas y 12 yeguas monchinas salvajes. Una raza autóctona en peligro de extinción, 800 ejemplares en el mundo\"",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXBybfeTWSbJGJh4Ze05GH4Irr5aZq2_i54OScflR7ylgUUE0X2EI15byrTc0"
+      },
+      {
+        "title": "El zarapito esquimal desaparece oficialmente: la primera ave canadiense declarada extinta en más de un siglo",
+        "source": "elDiario.es",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxWjEYHdNKkpy3WF3yJ8JqSxoBZQiyrPleV8ss4KaE0A89Vmx0draPuajxKbU"
+      },
+      {
+        "title": "Canadá clasifica al zarapito esquimal como extinto a escala mundial tras más de seis décadas sin registros",
+        "source": "www.diariodetabasco.mx",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGDCiS9GZb4hG7OqXyLFQInKUf96d6qLZ_rj4zdXECd5y7CTsgb5e0RtsxFNo"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "e40f7706ab65f4cb",
+  "created_at": "2026-12-26T16:20:16.752177+05:30",
+  "image": {
+    "path": "images/e40f7706ab65f4cb.jpg",
+    "image_version": 18,
+    "alt": "El zarapito esquimal es declarado oficialmente extinto",
+    "source": "El Confidencial",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Pesquisadores reencontram árvore considerada extinta na Mata Atlântica",
+  "description": "Cientistas localizam exemplar de espécie de árvore dada como extinta em reserva ambiental no Rio de Janeiro.",
+  "category": "Ciência e Meio Ambiente",
+  "image_query": "Atlantic Forest nature reserve tree",
+  "keywords": [
+    "árvore extinta Mata Atlântica",
+    "espécie reencontrada Rio de Janeiro",
+    "pesquisa Mata Atlântica",
+    "preservação ambiental Brasil"
+  ],
+  "paragraphs": [
+    "Pesquisadores localizaram um exemplar de uma espécie de árvore que era considerada extinta na Mata Atlântica. A descoberta ocorreu em uma reserva ambiental situada no estado do Rio de Janeiro.",
+    "A informação foi reportada por diversos veículos de comunicação, confirmando o reencontro da planta em uma área de preservação, o que representa um marco importante para a conservação da biodiversidade local."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/pesquisadores-encontram-arvore-considerada-extinta-na-mata-atlantica.ghtml"
+    },
+    {
+      "title": "Jornal de Brasília - Cientistas acham árvore dada como extinta no Rio",
+      "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/cientistas-acham-arvore-dada-como-extinta-no-rio/"
+    },
+    {
+      "title": "Agenda do Poder - Árvore dada como extinta é reencontrada em reserva no Rio de Janeiro",
+      "url": "https://agendadopoder.com.br/arvore-extinta-reserva-poco-antas/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jornal nacional",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZH4-_tzUcc0ANB4GjAdAcgi-tsNOK5CatzddTutFhz4ABMUEY616Ul-d9-Gc",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZH4-_tzUcc0ANB4GjAdAcgi-tsNOK5CatzddTutFhz4ABMUEY616Ul-d9-Gc"
+      },
+      {
+        "title": "Cientistas acham árvore dada como extinta no Rio",
+        "source": "Jornal de Brasília",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1d5MdNXbZnBC9mUkzw9F0-EPv4IbMeRyWPOYBcLa_aooaX_IVxjlFzPEhMNI"
+      },
+      {
+        "title": "Árvore dada como extinta é reencontrada em reserva no Rio de Janeiro",
+        "source": "Agenda do Poder",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSguPmlZv4CUS5ZXhf-Lb81hlaapr7uXcILFAux8gxDOGX3eTU09X7QrVZNKBA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "bf64c8ff85c8a80f",
+  "created_at": "2026-12-26T16:22:58.016440+05:30",
+  "image": {
+    "path": "images/bf64c8ff85c8a80f.jpg",
+    "image_version": 18,
+    "alt": "Pesquisadores reencontram árvore considerada extinta na Mata Atlântica",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

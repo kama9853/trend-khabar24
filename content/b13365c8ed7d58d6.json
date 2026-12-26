@@ -1,0 +1,84 @@
+{
+  "title": "Potential Bomb Cyclone Nor'easter Threatens Northeast Following Christmas Storm",
+  "description": "Forecasters are monitoring a developing nor'easter that could intensify into a bomb cyclone, bringing potential wind, rain, and flooding to the Northeast early next week.",
+  "category": "Weather",
+  "image_query": "winter storm, nor'easter, snow and wind, East Coast weather",
+  "keywords": [
+    "nor'easter bomb cyclone",
+    "Northeast weather forecast",
+    "East Coast storm",
+    "bomb cyclone December 2026"
+  ],
+  "paragraphs": [
+    "Meteorologists are tracking a developing nor'easter expected to impact the Northeast early next week, with some forecasts suggesting the system could intensify into a 'bomb cyclone.' This potential storm follows a separate weather event that occurred over the Christmas holiday.",
+    "While forecasters remain split on whether the system will officially meet the criteria for a bomb cyclone, there is consensus that the region should prepare for significant wind and rain. According to reports from AccuWeather and The Weather Channel, the storm poses risks of flooding and damaging winds, with travel disruptions possible in major hubs like New York and Boston."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "AccuWeather - ‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+      "url": "https://www.accuweather.com/en/winter-weather/nasty-noreaster-may-become-a-bomb-cyclone-delivering-a-second-jolt-to-northeast-after-christmas-storm/1980356"
+    },
+    {
+      "title": "The Weather Channel - Potential East Coast bomb cyclone to hit Northeast Monday",
+      "url": "https://weather.com/2026/12/25/sports-recreation/ski/east-coast-bomb-cyclone-winds-flooding-northeast"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nor easter bomb cyclone",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5bbWHMYmHlHOY5xlEJ_nTw81pRx3TTFjxxc0liZS_jYn9-FV_cnTq1r4-vQQ",
+    "source": "AccuWeather",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "‘Nasty Nor’easter’ may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+        "source": "AccuWeather",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5bbWHMYmHlHOY5xlEJ_nTw81pRx3TTFjxxc0liZS_jYn9-FV_cnTq1r4-vQQ"
+      },
+      {
+        "title": "Next storm system looks to bring more rain, winds to New England on Monday",
+        "source": "The Boston Globe",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRruWsWKBib-dPRxr3kNlSrzom7Zc1qrRPmVqqvCkebw6Kddt4-h8i505lFRoM"
+      },
+      {
+        "title": "Potential East Coast bomb cyclone to hit Northeast Monday",
+        "source": "The Weather Channel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAPdjmnTLRYIKq3lacwu3uVBTnBu-g1p6RFttwPSv5geKMIp3vNNPe3-Y-Y"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "b13365c8ed7d58d6",
+  "created_at": "2026-12-26T16:06:16.952421+05:30",
+  "image": {
+    "path": "images/b13365c8ed7d58d6.jpg",
+    "image_version": 18,
+    "alt": "Potential Bomb Cyclone Nor'easter Threatens Northeast Following Christmas Storm",
+    "source": "AccuWeather",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

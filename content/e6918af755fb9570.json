@@ -1,66 +1,94 @@
 {
-  "title": "নিকো পাজ: ক্যারিয়ারের নতুন মোড় ও মেসির সাথে অভিজ্ঞতার স্মৃতি",
-  "description": "কোমো ক্লাবে দুর্দান্ত সময় কাটানো নিকো পাজ তার ক্যারিয়ারের বর্তমান অবস্থা এবং লিওনেল মেসির সাথে কাটানো মুহূর্তগুলো নিয়ে মুখ খুলেছেন।",
+  "title": "ইউরোপীয় ফুটবলে আলোচনার কেন্দ্রে নিকো পাজ",
+  "description": "সেরি আ-তে দুর্দান্ত পারফরম্যান্সের সুবাদে ইউরোপের শীর্ষ ক্লাবগুলোর নজরে উঠে এসেছেন আর্জেন্টাইন ফুটবলার নিকো পাজ।",
   "category": "Sports",
-  "image_query": "Nico Paz Como football player",
+  "image_query": "Nico Paz football player",
   "keywords": [
     "নিকো পাজ",
-    "কোমো ফুটবল ক্লাব",
-    "লিওনেল মেসি",
-    "Nico Paz"
+    "আর্জেন্টাইন ফুটবলার",
+    "ইউরোপীয় ফুটবল",
+    "সেরি আ"
   ],
   "paragraphs": [
-    "আর্জেন্টাইন ফুটবলার নিকো পাজ বর্তমানে ইতালিয়ান ক্লাব কোমোর হয়ে দুর্দান্ত সময় পার করছেন। বিভিন্ন আন্তর্জাতিক গণমাধ্যমের প্রতিবেদন অনুযায়ী, ব্যক্তিগত পারফরম্যান্সের দিক থেকে তিনি একটি চমৎকার বছর শেষ করছেন এবং তার দল বর্তমানে চ্যাম্পিয়ন্স লিগ জোনের লড়াইয়ে টিকে থাকার সম্ভাবনা তৈরি করেছে।",
-    "সম্প্রতি এক সাক্ষাৎকারে নিকো পাজ লিওনেল মেসির সাথে কাটানো সময়ের কথা স্মরণ করেছেন। তিনি জানিয়েছেন, মেসির কাছ থেকে শেখা প্রতিটি মুহূর্ত তার কাছে অত্যন্ত মূল্যবান। এছাড়া তার ক্যারিয়ারের বিভিন্ন সিদ্ধান্ত এবং রিয়াল মাদ্রিদ সংক্রান্ত বিভিন্ন গুঞ্জন নিয়েও ফুটবল বিশ্বে আলোচনা চলছে।"
+    "আর্জেন্টাইন ফুটবলার নিকো পাজ বর্তমানে ইউরোপীয় ফুটবলে অন্যতম আলোচিত নাম। ডায়ারিও এএস এবং টোডোমেরকাডোওয়েব-এর প্রতিবেদন অনুযায়ী, তার পারফরম্যান্সে মুগ্ধ হয়ে বায়ার্ন মিউনিখসহ ইউরোপের বড় ক্লাবগুলো তাকে দলে ভেড়ানোর আগ্রহ প্রকাশ করেছে।",
+    "মুন্দিয়ারিও-এর তথ্যমতে, সেরি আ-তে বর্তমানে অন্যতম মূল্যবান খেলোয়াড় হিসেবে বিবেচিত হচ্ছেন তিনি। এছাড়া মাইখেল-এর বর্ষসেরা ফুটবল তারকাদের তালিকায় স্থান পেয়েছেন এই তরুণ তুর্কি, যা তার ক্রমবর্ধমান জনপ্রিয়তার প্রমাণ দেয়।"
   ],
-  "verified": false,
-  "requires_review": true,
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
     1,
+    2,
+    3,
     4
   ],
   "sources": [
     {
-      "title": "Olé - Nico Paz: el cierre de un año fantástico a nivel personal y la chance de terminar en zona de Champions con el Como",
-      "url": "https://www.ole.com.ar/futbol-internacional/italia/nico-paz-milan-seleccion-argentina-ano-serie-partido_0_NXoTZo7ZIq.html"
+      "title": "Diario AS - Obsesión Nico Paz",
+      "url": "https://as.com/futbol/internacional/obsesion-nico-paz-f202612-n/"
     },
     {
-      "title": "Bangla Tribune - মেসির কাছ থেকে শেখা প্রতিটি মুহূর্ত মনে রাখবেন নিকো পাজ - Bangla Tribune",
-      "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPQ29FdUc3bkpBanJhbFUwNC13UlB6QmJhUC1VV1QxckphVGNjeFVLMHU1R1ZfcHVicGEyYjJXTmNNNExaT0pZUWFaTFVtcWlaMDN6NGVDUFhFT25TZzFHN3A0M2xPdVk4aDZEUUxwa3ZFbEZBV1doVU9IeVpSMG9abGNOcEFRbWV2TkRGczlVc3BrZVp6c1JyWUVLSE9wejhaZVA5aUFLc3JFN29xMDVNbWpua3dCam1RcG84Y3lnaURkY0J1NGNnUXRyVHRXVjZmSGo1YS1ZTUlIMER4SlVNVUlLa0V0Wl9TTmRmc3NFbG1Wd01pX2FIek5RTDljYWI4SDV5U1ktX1p2ZUVKX0cxRG8wdE15NlZKY28tRjNqdE5OQWNyWGlONGRSM1Nqbkd4RXZJeGxGUVFYcHd4WlIwZHhHdy1SaG91QlYzSTdhMlNjLWxFVUhYRDlSNk9EN1A1OVVwdnVUTFk1UEx4V3VHZHAyOW9BbDhMQVIwLS1maWtpOU05TVpuY2diTnNUdW51Q3lmdTRzV0thYTNFZUVFdlprSzVZcmRJOF90bTFsbFBEcDJ5YnhPMVJQOTlSdV9NNE8yWXdtOEp0REp5YmJjT01ZdnBmVEU1cjM4X0hsLTB1emVSdnRRVXBkVFdJU3BKVGVFTDhXVExYRm1sMTU0VTVCd2xFeUdnc29KMUxhcmM4ZlBaQlg2Q3VPVEFkbWxaQnpENUR5VjUtenlXRk1FRjhNa1hZLXdDdm1IeUh3RdIBxARBVV95cUxNTEo1OVFTWDJoTEVlajM4RnRIb1NaYmVDblJFOEhZeHBDb0RCcmFac1p1dkQwaFlhUVp6c0JYSnlIcDM3bGdOUWRFd05QV1F3VjFSS3BEZGU2MmlDOFdZOXZtZHR5Vld3WHhIRGFjWU53ZDFzTUtpekdxMmtETnI0WllaRk10WTV4bTZYRkN0OVc4NEhncHNZcC1fT1lPejN2dDc2MjN2QVUteXkzRDlPMGhXTkNjZW4tSlBYRi11R0JQRE5ESUllWUZ3UUdfbjRTYURwYnZuamF5UU9GU01mYjdORXVlRjZNNEV5MTFJel8ycndtbHFHXzhEbnRyZlpXWVVqLTdzb050ZUpFVjFyTWZIRTg2Zk96YnY1SUp1Z0NpNzZsSHBfb2V1NkJ2aFhyS1Zkdy14VXUtTWpnRlNxeDRSUkhMcWw2Y25XclpJbmlkTDJWSWZNZzgyNi1oTVJEdV91RDNZMFNaSkhVby1YeWJEdGpMeGFvUmxxX2hYV3pVd2o1Y1FtUnRORm12bnI3RG43U0tmWEhyTkVIekF4VUFvUk9ocVRqTUpyWXBmTDdJY21xWTA2ek9OdHRkT2FocloybHZiQ1MxX0NNcmJoRWZKdTktWGhtZXM4bmtHTVl2R1BRWHhQanowbUpUQ3hSNUdURDhfYzJIV2FXMG1ITHV6R0xvYkJ3cG5nSmNLclFhVlRfOXFHUTFNN3ExNTlscVJvWjdIQ2JwblU4bTFRbVRHZUNMZlU5dE1Nb1dpMklPS2hC?oc=5"
+      "title": "TODOmercadoWEB.es - El Bayern se suma a la carrera por Nico Paz: el argentino es opción para Kompany",
+      "url": "https://www.todomercadoweb.es/serie-a/bayern-suma-carrera-nico-paz-argentino-opcion-kompany-552597"
+    },
+    {
+      "title": "MUNDIARIO - Nico Paz, el futbolista más valioso de la Serie A con 100 millones",
+      "url": "https://www.mundiario.com/deportes/nico-paz-talento-que-conquista-italia-despierta-interes-europa/20261225142823460591.html"
+    },
+    {
+      "title": "myKhel - Year Ender 2026: From Pau Cubarsí To Nico Paz – 5 Football Stars Who Stole The Spotlight - myKhel",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0pobnI0bk5KV1VKT2JZX3VPd1gtUmotUkNYVUwtc1ZqRUVsQ3YyV1pEa1ZjZDEtbm84bmdtYnh4dHppQmRubjBoOU5fSjJtMXRRYmtMM29QZ25MZ3k4WFlmcTFJNXFSc080YkdFY2w1SVpCMENwRUh1MnZ4ajFsOHNQaHFBZG9kUlF0YnhDV0NZMVgzcjNTOVpSZ01UakFGelk3WEZnY296TEFLeUZnTUR5TTBuaG1BSGIxaU9OOGVNQ3N3dzJaQUh4MVdlV0lCQmc?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "nico paz",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Sat, 19 Dec 2026 09:30:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 26 Dec 2026 00:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlVq1kA33nHOwjLrqn50hD2hAsts1dBie4A3fKcoBHKQDD50f4pEZ2mHd14BI",
-    "source": "Olé",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUFKXNcKbPvR86oh1a_wdhWANWwLNAKpORZCJRYwAFkrrtgRtmi7VzxpxwICY",
+    "source": "Diario AS",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Nico Paz: el cierre de un año fantástico a nivel personal y la chance de terminar en zona de Champions con el Como",
-        "source": "Olé",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlVq1kA33nHOwjLrqn50hD2hAsts1dBie4A3fKcoBHKQDD50f4pEZ2mHd14BI"
+        "title": "Obsesión Nico Paz",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUFKXNcKbPvR86oh1a_wdhWANWwLNAKpORZCJRYwAFkrrtgRtmi7VzxpxwICY"
       },
       {
-        "title": "Vota en la encuesta, ¿venderías a Endrick para fichar a Nico Paz con ese dinero?",
-        "source": "Defensa Central",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6R20HW8wWYwoD9lv6aKWRJOK3p_oNwFtnIbmUaD-On-PLQKY_9ct0132XYIo"
+        "title": "El Bayern se suma a la carrera por Nico Paz: el argentino es opción para Kompany",
+        "source": "TODOmercadoWEB.es",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDgjCI2nnUzltbS3YI1FMFcsGRJWNpTpLNdohw3Ujh6-09uCH2eF606RERp_8"
       },
       {
-        "title": "Nico Paz reveló por qué rechazó a Real Madrid",
-        "source": "El Crack Deportivo",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvO8oqNd5jgUE81f6XPI7S7gxt7yJyelo4O6fCqjVzMe772r_KSERTNhRzIs"
+        "title": "Nico Paz, el futbolista más valioso de la Serie A con 100 millones",
+        "source": "MUNDIARIO",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDC9tfD8aptL4hMTj1lTUNXICZCtVtJPpdiFV_oUQqmzLsV-Hgbhw7r611oQw"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "slug": "e6918af755fb9570",
-  "created_at": "2026-12-20T00:34:29.902779+05:30"
+  "created_at": "2026-12-26T16:12:20.499716+05:30",
+  "image": {
+    "path": "images/e6918af755fb9570.jpg",
+    "image_version": 18,
+    "alt": "ইউরোপীয় ফুটবলে আলোচনার কেন্দ্রে নিকো পাজ",
+    "source": "Diario AS",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

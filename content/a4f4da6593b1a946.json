@@ -1,0 +1,76 @@
+{
+  "title": "Recent Sports Tournament Results and Championship Updates",
+  "description": "A summary of recent sports championship results across various leagues and tournaments, including high school basketball and regional competitions.",
+  "category": "Sports",
+  "image_query": "basketball championship trophy, sports tournament winners",
+  "keywords": [
+    "championship tournament results",
+    "high school basketball champs",
+    "sports tournament winners",
+    "regional sports championships"
+  ],
+  "paragraphs": [
+    "Various sports organizations and tournaments have recently crowned new champions. According to the Orlando Sentinel, Windermere Prep, Montverde, and SE Prep have secured titles in boys' basketball. Additionally, the Commonwealth Motors Christmas Classic announced its girls' tournament champions and MVPs, as reported by the Eagle-Tribune.",
+    "In other regional competitions, Marianas Press noted that teams named 'Slim Reapers' and 'No Skills Just God' emerged as winners in a Christmas tournament. Meanwhile, the State Champs Sports Network continues to provide coverage of Michigan high school athletics."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Orlando Sentinel - Windermere Prep, Montverde, SE Prep are boys basketball champs | Varsity Weekly",
+      "url": "https://www.orlandosentinel.com/2026/12/24/windermere-prep-montverde-span-are-boys-basketball-champs-varsity-weekly/"
+    },
+    {
+      "title": "Marianas Press - Slim Reapers, No Skills Just God are Christmas tourney champs - Marianas Press",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWFJYm9YcThRekpma0xscFcwMTM5S19yVEt1UUJ2ZXZFTGtfMmN4aTZxWDJSZ0pIT0FVN1JlSTJhc1M1ZGJNSEN3S243NF96ZER0TnVSYm9MNkp5N0J1NFUzc2g4a2F2U0ZwVkVZTno1Z0FnWUtuTURtVlBjRWxucTd0TUx3Q3U2OHhubUdiNjVObE1BcF9HNVZRUWhoRzNU?oc=5"
+    },
+    {
+      "title": "State Champs Sports Network - Watch Michigan High School Sports Live - State Champs Sports Network",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LblJiNGRtMXFlNm5jS0pYLVhpVHBQbndxaUs5UjJ1dXNJbFExSWVHNXgyQmZkWVZsZU9hU1NZd1pMbFBMQmFjdzQ4cFA5bFNMWnc?oc=5"
+    },
+    {
+      "title": "Eagle-Tribune - Commonwealth Motors Christmas Classic: Girls Tourney Champs, MVPs - Eagle-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1hRQ1JJcXhBYnVDcEFvbk1CT2drb181WFV3d09ITnV3SXM5RjhiMVNpajdmYnZCSVQ4ZGU2MkNLcGctSS1ZZHhITVNQN3E2RUprV0VPWThLTzR5S0Q2aW5Fa1FzbFVKN2tpMDNPWm91bC1ieWlVVWx0dkFEaUdyUEQ4RXNOQkJoSV9wNGRFZGtmTnF3MDBUbDZFYmQwUFlfbVVFNHpVM2w0NGYtVGQ2UVZlRWNHdmRtTU5BS3hIR2pSTEE3ek4xd1Vndmk3Mlo4NUswZzQ2QTdzT2xYZzdFT1J6SQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "champs",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSS2FzUwgC-ofgKPkm6sqpT66UIVKOaDCeQQKnZKY-e0bHKi0TDWzN3nxeIk",
+    "source": "Orlando Sentinel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Windermere Prep, Montverde, SE Prep are boys basketball champs | Varsity Weekly",
+        "source": "Orlando Sentinel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSS2FzUwgC-ofgKPkm6sqpT66UIVKOaDCeQQKnZKY-e0bHKi0TDWzN3nxeIk"
+      },
+      {
+        "title": "Towns says he was surprised to get Knicks extension after delayed talks",
+        "source": "Sportsnet.ca",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdns9x7FndSBKxYQtEa2sbI4CmNeHmhMukzTHJkZuIRtBd9R5KX38g7n2vMjc"
+      },
+      {
+        "title": "Knicks deliver early Christmas present to fans with Karl-Anthony Towns extension",
+        "source": "DAZN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi-KTDoOAj4lMWVV-Hu98hlEzVj9EI0LQNYoZHxDlWZzbuvzMp64RpY8wRmgs"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "a4f4da6593b1a946",
+  "created_at": "2026-12-26T16:19:38.159914+05:30"
+}

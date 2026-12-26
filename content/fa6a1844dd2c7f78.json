@@ -1,0 +1,66 @@
+{
+  "title": "Fallece la princesa Mashael de Arabia Saudí",
+  "description": "La familia real de Arabia Saudí despide a la princesa Mashael, hermana del rey, reconocida por su labor en el ámbito energético.",
+  "category": "Internacional",
+  "image_query": "Saudi Arabia royal family flag",
+  "keywords": [
+    "princesa Mashael",
+    "Arabia Saudí",
+    "familia real saudí",
+    "fallecimiento princesa Mashael"
+  ],
+  "paragraphs": [
+    "La Casa Real de Arabia Saudí ha confirmado el fallecimiento de la princesa Mashael, hermana del monarca saudí. Según informan medios como HOLA y 20 Minutos, la princesa fue una figura destacada, siendo reconocida por su papel como impulsora de la participación de la mujer en el sector energético del país.",
+    "Este suceso ocurre un año después de la muerte del conocido como 'príncipe durmiente'. La noticia del deceso ha generado una solemne despedida en el reino, marcando un momento de luto para la monarquía saudí."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "HOLA - Muere la princesa Mashael, hermana del rey de Arabia Saudí: su solemne despedida un año después de la trágica muerte del príncipe durmiente",
+      "url": "https://www.hola.com/realeza/20261224942876/muere-princesa-mashael-hermana-rey-arabia-saudi-principe-durmiente/"
+    },
+    {
+      "title": "20 Minutos - Muere la princesa Mashael, hermana del rey de Arabia Saudí, e impulsora de la mujer en el ámbito energético",
+      "url": "https://www.20minutos.es/gente/muere-princesa-mashael-hermana-rey-arabia-saudi-impulsora-mujer-ambito-energetico_7077605_0.html"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arabia saudita",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM19Hi9o_WYCdbD6RbOCWkaFCOcio_EuMeVEAenO3OkK1JX-kXBanYjHl8C6k",
+    "source": "MarketScreener España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Las importaciones chinas de petróleo procedente de Arabia Saudí se disparan un 60% interanual en noviembre",
+        "source": "MarketScreener España",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM19Hi9o_WYCdbD6RbOCWkaFCOcio_EuMeVEAenO3OkK1JX-kXBanYjHl8C6k"
+      },
+      {
+        "title": "Muere la princesa Mashael, hermana del rey de Arabia Saudí: su solemne despedida un año después de la trágica muerte del príncipe durmiente",
+        "source": "HOLA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1e7xCJjnJT2jyNFqec1fM_-UE47yT4CCFDxjXcirNsor6_RYTvIbRUSduHis"
+      },
+      {
+        "title": "Muere la princesa Mashael, hermana del rey de Arabia Saudí, e impulsora de la mujer en el ámbito energético",
+        "source": "20 Minutos",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrvBBD2KQX_atnj0LiAPxLCzOPjfOWDApBXDEVk17WI4-RQEOqLP8Zk6xfYl8"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "fa6a1844dd2c7f78",
+  "created_at": "2026-12-26T16:17:14.997416+05:30"
+}

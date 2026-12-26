@@ -1,37 +1,32 @@
 {
-  "title": "تقارير حول لقاءات الشيخة حسينة في الهند وتوجه ساجد واجد جوي إلى نيودلهي",
-  "description": "تتناول التقارير الإعلامية أنباء عن لقاءات الشيخة حسينة مع مسؤولين هنود، بالإضافة إلى مزاعم حول توجه ساجد واجد جوي إلى نيودلهي.",
+  "title": "تطورات المشهد السياسي حول عودة الشيخ حسينة",
+  "description": "تقارير إعلامية تتناول الجدل الدائر حول احتمالية عودة رئيسة وزراء بنغلاديش السابقة الشيخ حسينة إلى البلاد وسط ترقب لإعلانات جديدة.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Sajeeb Wazed Joy, New Delhi, India politics",
+  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka political scene",
   "keywords": [
-    "الشيخة حسينة",
-    "ساجد واجد جوي",
+    "الشيخ حسينة",
     "أخبار بنغلاديش",
-    "الشيخة حسينة في الهند"
+    "حزب رابطة عوامي",
+    "السياسة في بنغلاديش"
   ],
   "paragraphs": [
-    "أفادت تقارير إعلامية نقلاً عن مصادر متفرقة بأن الشيخة حسينة عقدت اجتماعات مع ممثلين عن الحكومة الهندية، حيث أشارت المصادر إلى رفض مقترح يتعلق بعودتها إلى بنغلاديش.",
-    "وفي سياق متصل، تداولت وسائل إعلام مزاعم منسوبة لراشد خان تفيد بأن ساجد واجد جوي في طريقه من الولايات المتحدة إلى نيودلهي، وهو ما أكدته تقارير إخبارية أخرى حول توجهه إلى العاصمة الهندية."
+    "تشير تقارير إعلامية إلى وجود حالة من الترقب والجدل بشأن احتمالية عودة رئيسة وزراء بنغلاديش السابقة، الشيخ حسينة، إلى البلاد. وتتداول وسائل إعلام أنباءً متضاربة حول هذا الملف، حيث تشير بعض المصادر إلى عدم وجود نية للعودة في الوقت الراهن مع انتظار إعلانات جديدة.",
+    "في المقابل، تتابع منصات إخبارية أخرى التطورات السياسية المتعلقة بحزب رابطة عوامي، وسط تقارير تتحدث عن ضغوط سياسية متزايدة في بنغلاديش. وتظل هذه الأنباء في إطار المتابعة الإعلامية للوضع السياسي الراهن دون تأكيدات رسمية حول الخطوات القادمة."
   ],
   "verified": false,
   "requires_review": true,
   "source_ids": [
     1,
-    2,
-    3
+    2
   ],
   "sources": [
     {
-      "title": "কালের কণ্ঠ - ভারত সরকারের প্রতিনিধিদের সঙ্গে হাসিনার বৈঠক, বাংলাদেশে ফেরার প্রস্তাব নাকচ",
-      "url": "https://www.kalerkantho.com/online/social-media/2026/12/16/1781255"
+      "title": "কালবেলা - ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
+      "url": "https://www.kalbela.com/politics/365274"
     },
     {
-      "title": "DesheBideshe - যুক্তরাষ্ট্র থেকে নয়াদিল্লি যাচ্ছেন সজীব ওয়াজেদ জয়—দাবি রাশেদ খাঁনের",
-      "url": "https://www.deshebideshe.com/465838/from-the-united-states-to-new-delhi/"
-    },
-    {
-      "title": "দৈনিক এদিন - নয়াদিল্লির পথে সজীব ওয়াজেদ জয়",
-      "url": "https://dailyadin.com/politics/34818"
+      "title": "Anandabazar Patrika - হাসিনার প্রত্যাবর্তন ঘিরে টানাপড়েন। শুভেন্দুর কর্মসূচি। জাঁকিয়ে শীতের দেখা মিলবে কি। নজরে কী কী",
+      "url": "https://www.anandabazar.com/world/todays-news-headlines-26-december-2026-dgtl/cid/1735491"
     }
   ],
   "published": false,
@@ -42,30 +37,25 @@
   "topic": "শেখ হাসিনা",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Thu, 17 Dec 2026 21:50:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 00:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhCNAqUI84RdAqLZFs6deG2Wt7nhkCjr8vvesNIjfuPsIKFXkuY-oaVixGMU",
-    "source": "কালের কণ্ঠ",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ22HhPWY_le5bdNNjnnI6UlhFfEHh3jacHImfS2yqxz0pHv1-ufXjrPOK6Iw0",
+    "source": "কালবেলা",
     "publish_allowed": false,
     "related": [
       {
-        "title": "ভারত সরকারের প্রতিনিধিদের সঙ্গে হাসিনার বৈঠক, বাংলাদেশে ফেরার প্রস্তাব নাকচ",
-        "source": "কালের কণ্ঠ",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYhCNAqUI84RdAqLZFs6deG2Wt7nhkCjr8vvesNIjfuPsIKFXkuY-oaVixGMU"
+        "title": "ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
+        "source": "কালবেলা",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ22HhPWY_le5bdNNjnnI6UlhFfEHh3jacHImfS2yqxz0pHv1-ufXjrPOK6Iw0"
       },
       {
-        "title": "যুক্তরাষ্ট্র থেকে নয়াদিল্লি যাচ্ছেন সজীব ওয়াজেদ জয়—দাবি রাশেদ খাঁনের",
-        "source": "DesheBideshe",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb4NZhMi6vymavivgokyVzX0sXSyCncMFwVylqr3hXmCy8Fi_mcqri86wOM3c"
-      },
-      {
-        "title": "নয়াদিল্লির পথে সজীব ওয়াজেদ জয়",
-        "source": "দৈনিক এদিন",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBi7HafisKz1QmfhBiZhKPUBqlbsJmF992APfpm7VIoqLYQrMh4MAg4QKojos"
+        "title": "হাসিনার প্রত্যাবর্তন ঘিরে টানাপড়েন। শুভেন্দুর কর্মসূচি। জাঁকিয়ে শীতের দেখা মিলবে কি। নজরে কী কী",
+        "source": "Anandabazar Patrika",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXWI_bucxMtmnEdW_RLAG6tmmifp0MqFyDVCnn7rfNzqT3DF8Vwesgbr8uGQ"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-26",
   "slug": "e73da12e23856986",
-  "created_at": "2026-12-18T14:35:34.761172+05:30"
+  "created_at": "2026-12-26T16:17:46.900853+05:30"
 }
