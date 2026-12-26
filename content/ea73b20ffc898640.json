@@ -1,0 +1,89 @@
+{
+  "title": "Cricket : Le troisième test Australie vs Nouvelle-Zélande perturbé par la pluie au MCG",
+  "description": "Le troisième test match de cricket entre l'Australie et la Nouvelle-Zélande au Melbourne Cricket Ground est marqué par des conditions météorologiques difficiles.",
+  "category": "Sport",
+  "image_query": "Australia vs New Zealand cricket match MCG",
+  "keywords": [
+    "Australie vs Nouvelle-Zélande cricket",
+    "test match cricket MCG",
+    "résultat Australie Nouvelle-Zélande",
+    "cricket Boxing Day"
+  ],
+  "paragraphs": [
+    "Le troisième test match de cricket opposant l'Australie à la Nouvelle-Zélande au Melbourne Cricket Ground (MCG) a débuté dans un contexte météorologique instable. Selon France 24, l'Australie a atteint le score de 50-2 au moment de la pause déjeuner, lors d'une première journée fortement perturbée par la pluie.",
+    "Cet affrontement est considéré comme une rencontre déterminante pour les deux nations, comme le souligne Cricinfo. Le Guardian confirme également que le déroulement de cette première journée de compétition a été directement impacté par les conditions climatiques sur le terrain emblématique de Melbourne."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - MCG could be a defining Test for New Zealand, and Australia",
+      "url": "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204"
+    },
+    {
+      "title": "France 24 - Australia 50-2 at lunch in rain-affected 3rd New Zealand Test",
+      "url": "https://www.france24.com/en/live-news/20261226-australia-50-2-at-lunch-in-rain-affected-3rd-new-zealand-test"
+    },
+    {
+      "title": "The Guardian - Australia v New Zealand: third men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aus vs nz",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "MCG could be a defining Test for New Zealand, and Australia",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA"
+      },
+      {
+        "title": "Australia 50-2 at lunch in rain-affected 3rd New Zealand Test",
+        "source": "France 24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBYOCA4HVTmSZWZ_DNdr9XGYrNm8-_sBKq2O_cVJbVnqQ-fjPAq8s_ueJ_Q8k"
+      },
+      {
+        "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl3v1A8z4FKC2gB8krlgWM-9SFgQYxiUKWhKOomRlw6zvF5c2lTSc32JJdRNo"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "ea73b20ffc898640",
+  "created_at": "2026-12-26T07:45:09.867606+05:30",
+  "image": {
+    "path": "images/ea73b20ffc898640.jpg",
+    "image_version": 18,
+    "alt": "Cricket : Le troisième test Australie vs Nouvelle-Zélande perturbé par la pluie au MCG",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

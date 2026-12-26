@@ -1,0 +1,89 @@
+{
+  "title": "Weihnachtsmärkte in Deutschland: Öffnungszeiten nach Heiligabend",
+  "description": "Nach den Feiertagen bleiben einige Weihnachtsmärkte in Deutschland für Besucher geöffnet. Hier finden Sie Informationen zu den Angeboten nach Heiligabend.",
+  "category": "Freizeit",
+  "image_query": "Christmas market Germany winter atmosphere",
+  "keywords": [
+    "Weihnachtsmärkte nach Weihnachten",
+    "Weihnachtsmarkt Öffnungszeiten",
+    "Weihnachtsmärkte Hessen",
+    "Glühwein nach den Feiertagen"
+  ],
+  "paragraphs": [
+    "Auch nach dem Heiligabend haben Besucher in verschiedenen Regionen Deutschlands weiterhin die Möglichkeit, Weihnachtsmärkte zu besuchen. Wie unter anderem hessenschau.de und Travelbook berichten, bleiben ausgewählte Standorte über die Feiertage hinaus geöffnet, um Gästen weiterhin Glühwein und festliche Atmosphäre zu bieten.",
+    "Die Regelungen variieren dabei je nach Standort. Während einige Märkte ihre Pforten schließen, halten andere Städte an ihren Angeboten fest. Besucher werden gebeten, sich vorab über die spezifischen Termine und Öffnungszeiten der jeweiligen Weihnachtsmärkte in ihrer Region zu informieren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "hessenschau.de - Weihnachtsmärkte in Hessen nach Heiligabend: Termine, Orte und Öffnungszeiten 2026",
+      "url": "https://www.hessenschau.de/freizeit/weihnachtsmaerkte-in-hessen-nach-heiligabend-termine-orte-und-oeffnungszeiten-2026-v5,weihnachtsmaerkte-2026-hessen-102.html"
+    },
+    {
+      "title": "Travelbook - Weihnachten vorbei? Diese Weihnachtsmärkte bleiben geöffnet",
+      "url": "https://www.travelbook.de/service/weihnachten-vorbei-diese-weihnachtsmaerkte-bleiben-geoeffnet-6b291b5df553008fdbbe0163"
+    },
+    {
+      "title": "WELT - Glühwein nach den Feiertagen - diese Märkte bleiben offen",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b2deb1ea11b8fcd31848521/gluehwein-nach-den-feiertagen-diese-maerkte-bleiben-offen.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "markt",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 17:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdERl_woH7k9msY90K9hrGvfW5cIpvEF7HnXByuryjZn-oLS96vm4r36N0BXs",
+    "source": "hessenschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Weihnachtsmärkte in Hessen nach Heiligabend: Termine, Orte und Öffnungszeiten 2026",
+        "source": "hessenschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdERl_woH7k9msY90K9hrGvfW5cIpvEF7HnXByuryjZn-oLS96vm4r36N0BXs"
+      },
+      {
+        "title": "Weihnachten vorbei? Diese Weihnachtsmärkte bleiben geöffnet",
+        "source": "Travelbook",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWEnlBvO2eriM-6IF_m4hMPHv1WJNc8XMNL638NfT04wlJs36Bear_svZWI_g"
+      },
+      {
+        "title": "Glühwein nach den Feiertagen - diese Märkte bleiben offen",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE4j2GA7X6ygAi2BfuJkCAr9-U5xi9b-A9NRLRxjpAEy1x2gJefbsYtQmj0oE"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "bcc17311d9d56163",
+  "created_at": "2026-12-26T07:36:42.677903+05:30",
+  "image": {
+    "path": "images/bcc17311d9d56163.jpg",
+    "image_version": 18,
+    "alt": "Weihnachtsmärkte in Deutschland: Öffnungszeiten nach Heiligabend",
+    "source": "hessenschau.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

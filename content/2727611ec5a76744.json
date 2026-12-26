@@ -1,0 +1,71 @@
+{
+  "title": "Jornalista é morto a tiros em emboscada no interior de São Paulo",
+  "description": "Um jornalista foi assassinado após ser baleado dentro de seu carro enquanto aguardava em um semáforo na cidade de Itu, interior de São Paulo.",
+  "category": "Notícias",
+  "image_query": "police tape crime scene, yellow police tape, city street, investigation",
+  "keywords": [
+    "jornalista morto em Itu",
+    "jornalista baleado interior SP",
+    "crime contra jornalista",
+    "emboscada jornalista Itu"
+  ],
+  "paragraphs": [
+    "Um jornalista foi morto após ser atingido por disparos de arma de fogo enquanto estava dentro de seu carro, em Itu, no interior de São Paulo. Segundo informações divulgadas por veículos como G1, Folha de S.Paulo e Band, o profissional foi alvo de uma emboscada no momento em que o veículo estava parado em um semáforo.",
+    "O caso está sendo acompanhado pelas autoridades locais. Até o momento, as circunstâncias exatas do atentado e a motivação por trás do crime seguem sob investigação, com relatos de que a vítima estava acompanhada pelo filho no momento do ataque."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Folha de S.Paulo - Jornalista morre após ser baleado dentro de carro no interior de SP",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/jornalista-morre-apos-ser-baleado-dentro-de-carro-no-interior-de-sp.shtml"
+    },
+    {
+      "title": "G1 - Morre jornalista que foi baleado em emboscada ao parar carro no semáforo em Itu",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/videos-tem-noticias-2-edicao/video/morre-jornalista-que-foi-baleado-em-emboscada-ao-parar-carro-no-semaforo-em-itu-15363924.ghtml"
+    },
+    {
+      "title": "Band - Jornalista morre após ser baleado em semáforo ao lado do filho em Itu (SP)",
+      "url": "https://www.band.com.br/nacional/brasil/jornalista-morre-apos-ser-baleado-em-semaforo-ao-lado-do-filho-em-itu-sp"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jornalista",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeuJROrjmH4FGBBSqKEJp2149ksSbvUuRfgfXwq2qqnloVqSLc7YeY96TsANI",
+    "source": "Folha de S.Paulo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jornalista morre após ser baleado dentro de carro no interior de SP",
+        "source": "Folha de S.Paulo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeuJROrjmH4FGBBSqKEJp2149ksSbvUuRfgfXwq2qqnloVqSLc7YeY96TsANI"
+      },
+      {
+        "title": "Morre jornalista que foi baleado em emboscada ao parar carro no semáforo em Itu",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYvZyVjTVt5PwKs_KnI_jARTfymhQSN38lSA8sLVXjeqr74yspddxXPsE2Uk0"
+      },
+      {
+        "title": "Jornalista morre após ser baleado em semáforo ao lado do filho em Itu (SP)",
+        "source": "Band",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpWF68raDEF-mJue0_tGjHA8gT72YiS-Qw6o6gx5hBfkOH1vbHQu2T9Ito6Ts"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "2727611ec5a76744",
+  "created_at": "2026-12-26T07:32:51.355061+05:30"
+}

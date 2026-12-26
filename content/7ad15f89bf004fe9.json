@@ -1,0 +1,94 @@
+{
+  "title": "President Trump Issues Christmas Message Focusing on Crime and Immigration",
+  "description": "In a recent Christmas message, President Trump addressed national concerns including crime rates and immigration policy, while also engaging in holiday traditions.",
+  "category": "Politics",
+  "image_query": "Donald Trump Christmas message, US President speaking, White House holiday",
+  "keywords": [
+    "President Trump Christmas message",
+    "Trump on crime and immigration",
+    "US politics news",
+    "President Trump holiday address"
+  ],
+  "paragraphs": [
+    "President Trump released a Christmas message that centered on themes of crime, immigration, and the state of the nation. According to reports from NBC News, Fox News, and USA Today, the President utilized the holiday communication to call out crime in specific regions and reiterate his policy priorities.",
+    "Beyond his political messaging, the President participated in traditional holiday activities, including taking calls from children and service members on Christmas Eve, as noted by PBS. Additionally, reports indicate the President has been focused on legislative goals, including potential measures regarding international trade and technology access."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "NBC News - Trump posts Christmas message focused on crime, immigration and the midterm elections",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
+    },
+    {
+      "title": "Fox News - Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+      "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+    },
+    {
+      "title": "PBS - WATCH: Trump takes calls from kids and service members on Christmas Eve - PBS",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWRGS2dPSEl3YVZCNHhINVlxZzlnUUFfSk1VV1ZUckhpQ2xQUXZNUGl2LXAzNnBYWDNERlhETWZ1bWtXTy1rdHhHejZENWMtUUhieV9FSm5lTzI1VDJlYWV5XzRwR0pEeTUzLUdELTlrb2MzajNybWtWTkZTM3FKVDlnbGZTYnRGOWNJNW5oR1BBdlkwSTAtSFZlbTNJT1JJVHZGa3FFQkV4WHY3?oc=5"
+    },
+    {
+      "title": "USA Today - President Trump focuses on crime, midterm losses in Christmas message - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEgxTzhKclkxSHAzd2dacXRkbV8zRUQzOG9oaE9zYU1OdVE0Y2J0X0NrYmQzV1JCdGZZS2NGYkVLemkwSlM4ZzZiemRwOHVCaEJQUXJ5aWFpTkRtOTBJZ0RTbEczZUxrQ040UENfU2FSMFZHaHlEZXdoUDkySjQ5V3dpSUgzUTJkRUUwcGl4cWFLSkY5RmJWYnVvMWEydWpN?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "president trump",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHZdF29Md1HhURhCtCLjMupBAYRXsTPlnVjKEATVIq8BQxAtRfzSwEv7snPI",
+    "source": "NBC News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
+        "source": "NBC News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHZdF29Md1HhURhCtCLjMupBAYRXsTPlnVjKEATVIq8BQxAtRfzSwEv7snPI"
+      },
+      {
+        "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-dIdQ5X2PmOpZlf1KwoCySZ-hjmvTf5NsWGNGKYpNLUlxyf_d9RIYDxV41vc"
+      },
+      {
+        "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpx1CFR6-wbi6RBrzIsckIWnY6fQD4CToaLrEVZhwYOsx_em1IA4Nt0ubydD0"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "7ad15f89bf004fe9",
+  "created_at": "2026-12-26T07:29:54.349505+05:30",
+  "image": {
+    "path": "images/7ad15f89bf004fe9.jpg",
+    "image_version": 18,
+    "alt": "President Trump Issues Christmas Message Focusing on Crime and Immigration",
+    "source": "NBC News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

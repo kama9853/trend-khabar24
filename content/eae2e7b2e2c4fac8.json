@@ -1,0 +1,89 @@
+{
+  "title": "Boxing Day Test: Australien gegen Neuseeland im MCG",
+  "description": "Der dritte Test zwischen Australien und Neuseeland im Melbourne Cricket Ground gilt als wegweisendes Spiel für beide Cricket-Nationalmannschaften.",
+  "category": "Sport",
+  "image_query": "Australia vs New Zealand cricket match MCG Boxing Day Test",
+  "keywords": [
+    "Australien gegen Neuseeland Cricket",
+    "Boxing Day Test MCG",
+    "Black Caps Australien Test",
+    "Cricket Testspiel Melbourne"
+  ],
+  "paragraphs": [
+    "Das dritte Testspiel zwischen Australien und Neuseeland im Melbourne Cricket Ground (MCG) wird von Experten als eine entscheidende Begegnung für beide Teams eingestuft. Laut Berichten von Cricinfo und The Guardian markiert die Partie einen wichtigen Meilenstein in der aktuellen Test-Serie.",
+    "Die als 'Black Caps' bekannte neuseeländische Auswahl tritt im Rahmen des traditionellen Boxing Day Tests gegen Australien an. Stuff hebt hervor, dass das Spiel im MCG für beide Mannschaften von großer Bedeutung ist, um ihre aktuelle Form und Position im internationalen Cricket zu festigen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - MCG could be a defining Test for New Zealand, and Australia",
+      "url": "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204"
+    },
+    {
+      "title": "The Guardian - Australia v New Zealand: third men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates"
+    },
+    {
+      "title": "Stuff - Black Caps v Australia: All you need to know about the Boxing Day test at the MCG",
+      "url": "https://www.stuff.co.nz/sport/361064951/black-caps-v-australia-all-you-need-know-about-boxing-day-test-mcg"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aus vs nz",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "MCG could be a defining Test for New Zealand, and Australia",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA"
+      },
+      {
+        "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5XMmpnbzy0rDqLkF7HrcKpT0jrE5Y533JV1zdfmvVYemkM9qUqhXLUxeRA8I"
+      },
+      {
+        "title": "Black Caps v Australia: All you need to know about the Boxing Day test at the MCG",
+        "source": "Stuff",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYeb-I0kHXoqcohEHpxewXVgvVIiQ4UxFdWonZfcU2b2DLNgueBzb1b6ivyK4"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "eae2e7b2e2c4fac8",
+  "created_at": "2026-12-26T07:35:06.760579+05:30",
+  "image": {
+    "path": "images/eae2e7b2e2c4fac8.jpg",
+    "image_version": 18,
+    "alt": "Boxing Day Test: Australien gegen Neuseeland im MCG",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
