@@ -1,0 +1,97 @@
+{
+  "title": "Coinbase Confirms Corporate Funds Stolen Following Deposit-Processing Bug",
+  "description": "Coinbase has confirmed a security exploit involving a deposit-processing bug that led to the theft of corporate funds, while assuring users that customer assets remain secure.",
+  "category": "Technology",
+  "image_query": "Coinbase office building, cryptocurrency security, digital finance technology",
+  "keywords": [
+    "Coinbase hacked",
+    "Coinbase security exploit",
+    "cryptocurrency exchange hack",
+    "Coinbase corporate funds theft",
+    "crypto deposit bug"
+  ],
+  "paragraphs": [
+    "Cryptocurrency exchange Coinbase has confirmed that a deposit-processing bug was exploited, resulting in the theft of corporate funds. While various reports, including those from CoinDesk and BigGo Finance, have cited figures suggesting losses could reach approximately $80 million, the company has characterized the amount of stolen corporate cash as small.",
+    "The incident, which occurred on Christmas Day, has prompted concerns across the crypto market. However, Coinbase has publicly stated that customer funds remain safe and were not impacted by the exploit. The company is currently addressing the technical vulnerability that allowed the unauthorized withdrawals."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "CoinDesk - Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+    },
+    {
+      "title": "Investing.com Canada - Coinbase says bug led to theft of small amount of corporate cash",
+      "url": "https://ca.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5029175"
+    },
+    {
+      "title": "The Information - Coinbase Confirms Hack of Corporate Funds - The Information",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUVkbmo0aDVYeUhBRFRFbVVaMmhmdWJQa0xYQlVQQnNxR3VIN0pRSXF3czFyWVpkSlkxR2E1T1RKNXRvY2x0ZHBxd3ZUekFkWmN4cnAwN0xZT0lmV2E4NzF1T2VacGlpUW44Q3NMNGRRWFo1cVlVM1B3TUtmYkY4VEEwN296Zw?oc=5"
+    },
+    {
+      "title": "Around Prague - Was Coinbase Hacked? Exchange Confirms Theft, Says Customer Funds Are Safe - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObExrbU5rcmtjNXk1V1R5d0xSYXpjTHJPa21mcW9qeWNGT09zTHkyMFZOd2YwRlg4cDZ0Y3l3UDdrVHF6QThXNkVqX3BpS0lMNkptLWtJQV9RckhzRGl2SF81SWdoTmlKTHJqUXRuYW1iTEZNSnZsRE9yX3VHWmFEaFMwNFktZXg0akxONXBfd3ZzdC1KRjNiRk04UFR0NkFKWHVrSjMtcERJYjQ?oc=5"
+    },
+    {
+      "title": "Crypto News - Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3SnVHVmVldFVNNWpFcVRHV012Ym9MUE1Da1dqcTRwRllRejY0UFpOUndWOU1lSGhCbEJwUHdBaU9GMlhpdW8yLWlzVlJZc3pwUERfRUZ2MkxLOU9ld18wQWtrZ1JzanAwTVRCUg?oc=5"
+    },
+    {
+      "title": "The Hacker News - Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds - The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14UzlPcmRLZjl3NWdjUzc5UGF1Uk4zS1JzQkJJeVl6VTdtUFpkZkVqM3FjN1Q4S3BCNDNKMGktUVJ1ZEV2UWJraVdzamtndFpJRkE4RDNlVktXdkVCTk5hWmg2NFJFNlcyVWprUG1XS3FkX0JqcnZoZlBVTQ?oc=5"
+    },
+    {
+      "title": "TheStreet - Coinbase confirms exploit - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTa01iM3laeUFYemRvcDlSb0t3dF9YNS03UFNyN3FKekNPVzVKVEwtRExPUkxqSEFmckc3TVRZcE9fSHlkLVFERC16NjlfdHJYbWY1VjB0dEotMUdhNFJmRnR3dTlkcGVxTUFoWmtXNzZ0RndITjQ5T1g5TVNHZzg?oc=5"
+    },
+    {
+      "title": "Nacionale - Was Coinbase hacked on Christmas? A bug let someone take company cash; Coinbase says customer funds are safe - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcE1mYkVMWGFhWU9GOGVUbDlHUjNHbl83alNNSkFSMnAwNDBWa2ZnU3NBUnZJT2FKWVRzSWFMOGIzNFJ2TW9kTFVVeWlrZ1RpMU9scmVVUnV6X2MyT3BWZjJMcFdwbU9LX1hjbF9jdFduak1zWHhJNHVvSUtOYV9XUUJBN3E2dTdPT0dRY3Y1aUNVdHJtYWVYZmIxQVJHMGdNQ2hF?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "coinbase hacked",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtESG5qr79avGdAEbBN9OGq8M2YzrwjRcry5Cqr6UqpYk6xjto8eFJX134p90",
+    "source": "CoinDesk",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+        "source": "CoinDesk",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtESG5qr79avGdAEbBN9OGq8M2YzrwjRcry5Cqr6UqpYk6xjto8eFJX134p90"
+      },
+      {
+        "title": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
+      },
+      {
+        "title": "Coinbase says bug led to theft of small amount of corporate cash",
+        "source": "Investing.com Canada",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzyd-nR3cobblh33Mvew6jyXrzoPHZ4sQXGu3uWK4ECXsP3VauaNUQvrSJI0U"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "2a861523a8e56ecb",
+  "created_at": "2026-12-26T08:52:28.262278+05:30"
+}

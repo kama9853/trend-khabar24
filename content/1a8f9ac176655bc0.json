@@ -1,0 +1,71 @@
+{
+  "title": "مباراة أستراليا ونيوزيلندا للكريكيت: تغطية وتطورات المواجهات التاريخية",
+  "description": "استعراض لتغطية مباريات الكريكيت بين منتخبي أستراليا ونيوزيلندا، بما في ذلك تحديثات الاختبار الثالث وتصريحات اللاعبين حول الانتصارات التاريخية.",
+  "category": "رياضة",
+  "image_query": "Australia vs New Zealand cricket match test series",
+  "keywords": [
+    "مباراة أستراليا ونيوزيلندا للكريكيت",
+    "نتائج اختبار الكريكيت أستراليا ونيوزيلندا",
+    "تغطية مباراة الكريكيت بين أستراليا ونيوزيلندا",
+    "أخبار منتخب نيوزيلندا للكريكيت"
+  ],
+  "paragraphs": [
+    "شهدت مواجهات الكريكيت بين منتخبي أستراليا ونيوزيلندا تغطية إعلامية واسعة، حيث تابعت صحيفة 'ذا غارديان' تفاصيل اليوم الأول من الاختبار الثالث للرجال في ملعب ملبورن للكريكيت.",
+    "من جانب آخر، سلطت تقارير إعلامية الضوء على الانتصارات التاريخية للمنتخب النيوزيلندي، حيث استعرضت إذاعة 'RNZ' تعليقات إيان سميث حول أهمية الفوز للفريق، بينما شارك اللاعب رافيندرا ذكرياته حول إحدى المباريات التي وصفها بالانتصار الذي لا يُنسى وفقاً لما نقلته صحيفة 'كانبرا تايمز'."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Australia v New Zealand: third men’s cricket Test, day one – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates"
+    },
+    {
+      "title": "RNZ - Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
+      "url": "https://www.rnz.co.nz/news/sport/3320210/commentator-ian-smith-on-black-caps-victory-it-meant-so-much"
+    },
+    {
+      "title": "The Canberra Times - 'Never forget': Ravindra reflects on famous NZ Test win",
+      "url": "https://www.canberratimes.com.au/story/9413997/never-forget-ravindra-reflects-on-famous-nz-test-win/"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "australia national cricket team vs new zealand national cricket team match scorecard",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1eCFLOuwC-Xy7BACJ_2F01cB6OnqVu5QFiZobDGTpCgFuL9TWkluyKn2JKlg",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1eCFLOuwC-Xy7BACJ_2F01cB6OnqVu5QFiZobDGTpCgFuL9TWkluyKn2JKlg"
+      },
+      {
+        "title": "Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
+        "source": "RNZ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR517zMlBeZkcYj76upjHBu-GG-vAZQA3ifvleXnjn9hrV4ZChGd6l795UsfQM"
+      },
+      {
+        "title": "'Never forget': Ravindra reflects on famous NZ Test win",
+        "source": "The Canberra Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEJLhH8B72fF_L7QZv3jGgfXN5k-GiIuCyUdzPRIMotwTf2N6wBg4Lj2DG1cA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "1a8f9ac176655bc0",
+  "created_at": "2026-12-26T08:53:59.106974+05:30"
+}

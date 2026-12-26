@@ -1,0 +1,94 @@
+{
+  "title": "President Donald Trump Issues Christmas Message Focusing on Crime and Immigration",
+  "description": "In a recent holiday message, President Donald Trump addressed issues including crime, immigration, and midterm election results.",
+  "category": "Politics",
+  "image_query": "Donald Trump Christmas message",
+  "keywords": [
+    "Donald Trump Christmas message",
+    "President Trump crime immigration",
+    "Trump holiday statement",
+    "US politics news"
+  ],
+  "paragraphs": [
+    "President Donald Trump released a Christmas message that centered on themes of crime, immigration, and the outcomes of the midterm elections. According to reports from The Hill and NBC News, the president utilized the holiday communication to reiterate his focus on these policy areas.",
+    "Fox News and The Palm Beach Post further noted that the message included remarks on the state of the country, with the president calling out crime in specific regions. The communication served as a reflection on his political platform during the holiday season."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "The Hill - Trump shares Christmas message on crime, midterm losses",
+      "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
+    },
+    {
+      "title": "NBC News - Trump posts Christmas message focused on crime, immigration and the midterm elections",
+      "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410"
+    },
+    {
+      "title": "Fox News - Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+      "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post"
+    },
+    {
+      "title": "The Palm Beach Post - Trump Merry Christmas greeting targets 'sickos,' violence, immigration - The Palm Beach Post",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNclBGR09zUEtzNXkzMk8tcWtlaFk0M3YxQWJYTVoyUDEwZ3JRSXZuSFpBOTV5dWphd2hEaVRsbHpsWm5nalNSckVBa3ByZnlMQ3pCTXhHbmdKV0NycW9tTEdkNXg4LUd3QkFQeDhaSUVoLXpEMFBCVGtVbE1DQzJFTkQ1cVhQUWZSWEd4QVlvX0k1WVNlblh6X2ctd0p0Yk9BZ1VJY2tNVXdCSWZselVYN2JzQTJMTV8xLWUzNzB0QWFnWlNWWWo2azhuTkNSWVZzTlgwb0Nxa0tDWHFVZ0dYMl9ScGZhUFNCLWlHTDItbGFzeGM?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "president donald trump",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 18:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROEU3ueb5NS4RjWi5wT9zh3OOWF14ja2uikC6zkOHBGajwIaEiMe05RVohsDc",
+    "source": "The Hill",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trump shares Christmas message on crime, midterm losses",
+        "source": "The Hill",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROEU3ueb5NS4RjWi5wT9zh3OOWF14ja2uikC6zkOHBGajwIaEiMe05RVohsDc"
+      },
+      {
+        "title": "Trump posts Christmas message focused on crime, immigration and the midterm elections",
+        "source": "NBC News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFHZdF29Md1HhURhCtCLjMupBAYRXsTPlnVjKEATVIq8BQxAtRfzSwEv7snPI"
+      },
+      {
+        "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-dIdQ5X2PmOpZlf1KwoCySZ-hjmvTf5NsWGNGKYpNLUlxyf_d9RIYDxV41vc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "c8ecf3664862265e",
+  "created_at": "2026-12-26T08:51:39.161597+05:30",
+  "image": {
+    "path": "images/c8ecf3664862265e.jpg",
+    "image_version": 18,
+    "alt": "President Donald Trump Issues Christmas Message Focusing on Crime and Immigration",
+    "source": "The Hill",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

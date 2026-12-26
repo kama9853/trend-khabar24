@@ -1,0 +1,71 @@
+{
+  "title": "सांप से जुड़ी हालिया घटनाएं: आंध्र प्रदेश और छत्तीसगढ़ से सामने आए मामले",
+  "description": "भारत के विभिन्न हिस्सों में सांपों से जुड़ी घटनाओं की जानकारी, जिसमें आंध्र प्रदेश में किंग कोबरा का दिखना और छत्तीसगढ़ में खाने में सांप मिलने की रिपोर्ट शामिल है।",
+  "category": "General News",
+  "image_query": "snake, king cobra, wildlife, rural India",
+  "keywords": [
+    "सांप की खबर",
+    "आंध्र प्रदेश किंग कोबरा",
+    "छत्तीसगढ़ खाने में सांप",
+    "सांप का आतंक"
+  ],
+  "paragraphs": [
+    "हाल ही में देश के विभिन्न हिस्सों से सांपों से जुड़ी कई घटनाएं सामने आई हैं। टीवी9 तेलुगु की रिपोर्ट के अनुसार, आंध्र प्रदेश के पार्वतीपुरम मान्यम जिले में 13 फीट लंबा किंग कोबरा देखा गया, जिससे स्थानीय निवासियों में दहशत फैल गई।",
+    "वहीं, आईड्रीमपोस्ट की एक रिपोर्ट के अनुसार, छत्तीसगढ़ के कोरबा जिले में घर पर बने खाने में सांप मिलने का मामला सामने आया है। इसके अलावा, मनसाक्षी की रिपोर्ट में एक युवक की सांप के काटने से मृत्यु होने की दुखद घटना का उल्लेख किया गया है।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ManaSakshi - పాము కాటుతో యువకుడు మృతి..!",
+      "url": "https://manasakshi.in/young-man-dies-from-snake-bite/"
+    },
+    {
+      "title": "iDreamPost - రుచిగా ఉందని లొట్టలేసుకుంటూ తిన్నారు.. ఆఖరి ముద్దలో పామును చూసి",
+      "url": "https://idreampost.com/national/snake-found-in-homemade-curry-in-korba-district-chhattisgarh-426481.html"
+    },
+    {
+      "title": "TV9 Telugu - Andhra Pradesh: బాబోయ్‌.. ఇంత పెద్ద పామా.. చూస్తే గుండెలు గుభేల్.. ఎలా పట్టాడో చూడండి..",
+      "url": "https://tv9telugu.com/andhra-pradesh/13-foot-king-cobra-creates-panic-in-parvathipuram-manyam-village-watch-video-1987337.html"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "పాము",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfEHUQL5nszZ-qgYZOUYPqafc0aZvf0OEmfB3_8j6EfITFbX6cLECumDYCXWk",
+    "source": "ManaSakshi",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "పాము కాటుతో యువకుడు మృతి..!",
+        "source": "ManaSakshi",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfEHUQL5nszZ-qgYZOUYPqafc0aZvf0OEmfB3_8j6EfITFbX6cLECumDYCXWk"
+      },
+      {
+        "title": "రుచిగా ఉందని లొట్టలేసుకుంటూ తిన్నారు.. ఆఖరి ముద్దలో పామును చూసి",
+        "source": "iDreamPost",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3E3zU6VWFs6dSn7k1z12kO1E0COutd9i2BAmdZ9-q_IrreMJYwH_rFp7f68"
+      },
+      {
+        "title": "Andhra Pradesh: బాబోయ్‌.. ఇంత పెద్ద పామా.. చూస్తే గుండెలు గుభేల్.. ఎలా పట్టాడో చూడండి..",
+        "source": "TV9 Telugu",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq4nQEmTjPKpkiYv30a2f4SZCjV9hy7M5QcKbIKca1ngK5QS5vSSv_5h-X6gc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "ad050fdcb512cd85",
+  "created_at": "2026-12-26T09:02:41.341787+05:30"
+}
