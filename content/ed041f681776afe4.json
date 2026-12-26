@@ -1,0 +1,91 @@
+{
+  "title": "Fatal House Fire Under Investigation in Stoney Creek",
+  "description": "Hamilton emergency crews and the Ontario Fire Marshal are investigating a fatal house fire that occurred on Christmas Day in Stoney Creek.",
+  "category": "News",
+  "image_query": "Hamilton fire truck, Stoney Creek residential area, emergency services",
+  "keywords": [
+    "Stoney Creek fire",
+    "Hamilton fatal fire",
+    "Ontario Fire Marshal investigation",
+    "Christmas Day house fire"
+  ],
+  "paragraphs": [
+    "Emergency crews in Hamilton responded to a residential fire in Stoney Creek on Christmas Day, which resulted in the death of a man. The identity of the victim has not been released.",
+    "The Ontario Fire Marshal has been called in to investigate the circumstances surrounding the fatal blaze. Hamilton police are also involved in the ongoing investigation into the incident."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CityNews Toronto - Man found dead after Hamilton emergency crews respond to Christmas day home fire",
+      "url": "https://toronto.citynews.ca/2026/12/25/hamilton-stoney-creek-greenstem-house-fire/"
+    },
+    {
+      "title": "CBC - Man dead in Stoney Creek house fire: Hamilton police",
+      "url": "https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975"
+    },
+    {
+      "title": "insauga.com - Man found dead after Christmas Day house fire in Hamilton",
+      "url": "https://www.insauga.com/man-found-dead-after-christmas-day-house-fire-in-hamilton/"
+    },
+    {
+      "title": "CP24 - Body found following house fire in Stoney Creek - CP24",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZUNDLTlKOFVSTWdmRnJUZGNzZVAyRS1XQ1F5VXlHcjJ4eVBuaVVpYzNTQ2s5cndyQUR4b3ptUEFCZWsyV2UwejFkRjc5M01HYm11dUNFX2Y1bE9maGFtaVdPLVhLQ21ZRFpiZ216LXl3c1dBTkQ2QU5RQWUzdmh3WGxRdk01R2lJbTR5dWhiYw?oc=5"
+    },
+    {
+      "title": "FlamboroughToday.com - Ontario Fire Marshal investigating fatal Stoney Creek fire - FlamboroughToday.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGtvbkYxUkVSUVRSUXprVjRUMU9rdDBMbzVQdXBCa2JDT1ZqSlYwNUpTZ1kxSEtzZnpNTHpRVzB5ajJiWjhLNzROLWU2Q2pralJBUlRPN3ozUFJlUXcxTm1PRmNsdTIyMGdRN0l5aG44NDNvckc2YVBBekYzTkYtbG5WWThyXzVsVVg3Rm1uYW9NcHBhM0Q4UXpVMEF4SE9yYml4MzRCUWFzNG9KUVNPbk1B?oc=5"
+    },
+    {
+      "title": "CKTB News - Hamilton police investigating fatal house fire in Stoney Creek - CKTB News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTU1YdUEwOF81NXBmeVpQLWtITHlBQmFEb1AwTnVfbjhLSzdNZ3lrdEd4NXZLaDI2dGRSV2FSdXFoeWFvVmthWXZjWWdidGNHRFB3VEdlb09kWlYxb1Y3YjY5Q3g4ZlU0Y1R1eGQ1M0psbm5xeENIMFJwTzlRd29ndmluWEZfQzRVdTZHZg?oc=5"
+    },
+    {
+      "title": "The Bay Observer - Hamilton Police investigating fatal fire in Stoney Creek - The Bay Observer",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUFFpZTNGaUxFa3ZpNWVXM3BzbVExd29VQzl1UFRBakM0ZXVCTTVvUU02YzJyMUZxTDJEeHFqOS1FNmt0S1R4cWhEdXpDYnEtam1QOUUzNnZjMEI4RzBIcTMwR1NRNmFJRnBVNW5nZDN1SmhFRGUydmlwaHBJUi1BY1J2NDZ4TGc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stoney creek",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTlZDqDDiA9rFrl7ExDD0XGVjktSYLv3MPqN8lPn-IvBGJEbjdkOtdzv_fdNk",
+    "source": "CityNews Toronto",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Man found dead after Hamilton emergency crews respond to Christmas day home fire",
+        "source": "CityNews Toronto",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTlZDqDDiA9rFrl7ExDD0XGVjktSYLv3MPqN8lPn-IvBGJEbjdkOtdzv_fdNk"
+      },
+      {
+        "title": "Man dead in Stoney Creek house fire: Hamilton police",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScNuKcVrizZ3JXMlu0l9fs5VxtqLxB7q1cEfzaEMpv27ZQYkWHduSfpeElADE"
+      },
+      {
+        "title": "Man found dead after Christmas Day house fire in Hamilton",
+        "source": "insauga.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmQssgUt3JLSOHQa36AnB_bKq2SzdNDS_h2-h98sJkFJPbf84JZ6dc6c8IKAQ"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "ed041f681776afe4",
+  "created_at": "2026-12-27T02:14:58.336345+05:30"
+}

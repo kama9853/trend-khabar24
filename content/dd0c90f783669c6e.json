@@ -1,0 +1,71 @@
+{
+  "title": "Iran Issues Threats Against US Artificial Intelligence Infrastructure",
+  "description": "The Iranian Revolutionary Guard Corps has issued warnings targeting US AI datacenters, sparking international security concerns amid rising geopolitical tensions.",
+  "category": "International News",
+  "image_query": "server room, data center, cybersecurity, technology infrastructure",
+  "keywords": [
+    "Iran AI threat",
+    "US AI infrastructure",
+    "IRGC AI warning",
+    "artificial intelligence security"
+  ],
+  "paragraphs": [
+    "The Iranian Revolutionary Guard Corps (IRGC) has issued a warning regarding potential retaliatory strikes against enemy artificial intelligence datacenters, according to reports from Tasnim. This follows threats from Iran to target US AI infrastructure in response to further attacks, as reported by The Hill.",
+    "The rhetoric has prompted heightened security concerns regarding the vulnerability of critical technology infrastructure. Fox News reports that these threats are occurring against a backdrop of increasing international tensions."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Hill - Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+      "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/"
+    },
+    {
+      "title": "Fox News - Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+      "url": "https://www.foxnews.com/video/6410200913112"
+    },
+    {
+      "title": "Tasnim - IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+      "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780685/irgc-warns-of-retaliatory-strikes-on-enemy-ai-datacenters"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "artificial intelligence",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnOoTyn6iEMvsmI48X2WbIZokkPJYh4QM7ZeX0l9aN6hn6GG167MkcBWPz14",
+    "source": "The Hill",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+        "source": "The Hill",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnOoTyn6iEMvsmI48X2WbIZokkPJYh4QM7ZeX0l9aN6hn6GG167MkcBWPz14"
+      },
+      {
+        "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtRvmlaZkJD_ZeNy_T-MCB3P3sdxyJM1hcA04XORpobyzMPNzN4WbMG6jRckE"
+      },
+      {
+        "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+        "source": "Tasnim",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKhia7FxoCIu6Qt8bi8mcReYl4XvzfliqS7mjS_i-zcbKyDj6F11Frzq3v5NI"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "dd0c90f783669c6e",
+  "created_at": "2026-12-27T02:13:58.529206+05:30"
+}

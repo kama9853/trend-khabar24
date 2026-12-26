@@ -1,0 +1,114 @@
+{
+  "title": "Apollo 8 : une intelligence artificielle identifie le flash d'un essai nucléaire chinois de 1968",
+  "description": "Près de 60 ans après la mission Apollo 8, une intelligence artificielle a permis d'identifier sur des clichés spatiaux le flash lumineux d'un essai nucléaire chinois réalisé en 1968.",
+  "category": "Sciences",
+  "image_query": "Apollo 8 mission space photography earth",
+  "keywords": [
+    "Apollo 8",
+    "essai nucléaire chinois",
+    "intelligence artificielle",
+    "histoire spatiale"
+  ],
+  "paragraphs": [
+    "Une avancée technologique récente a permis de lever le voile sur un mystère vieux de plusieurs décennies. Selon plusieurs sources, dont TF1 Info et Les Numériques, l'équipage de la mission Apollo 8 aurait photographié par hasard, en décembre 1968, le flash lumineux provoqué par un essai nucléaire chinois.",
+    "L'analyse de ces archives photographiques a été rendue possible grâce à l'utilisation d'une intelligence artificielle, capable de repérer des détails invisibles à l'œil nu sur les clichés historiques. Cette découverte, relayée par divers médias spécialisés, confirme la présence de cette trace lumineuse sur les images capturées lors du retour des astronautes vers la Terre."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "TF1 Info - L'équipage d'Apollo 8 avait photographié le flash lumineux d'un essai nucléaire chinois depuis l'espace",
+      "url": "https://www.tf1info.fr/sciences-et-innovation/l-equipage-d-apollo-8-avait-photographie-le-flash-lumineux-d-un-essai-nucleaire-chinois-depuis-l-espace-2484969.html"
+    },
+    {
+      "title": "Les Numériques - Un essai nucléaire chinois aurait été photographié par hasard par les astronautes d'Apollo 8 en décembre 1968",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/incroyable-apollo-8-aurait-photographie-le-flash-d-un-essai-nucleaire-chinois-par-hasard-en-revenant-sur-terre-le27-decembre-1968-n269954.html"
+    },
+    {
+      "title": "Génération NT - 58 ans après, une IA repère le flash d'une bombe nucléaire chinoise sur des photos d'Apollo 8",
+      "url": "https://www.generation-nt.com/actualites/58-ans-apres-ia-flash-bombe-nucleaire-chinoise-apollo-8-2086648"
+    },
+    {
+      "title": "Brief IA - Claude aurait repéré un essai nucléaire sur un cliché d’Apollo 8 - Brief IA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUN3ZmNiQWxHMkIxWDB2UV8xV1M1X1Q5Q3d6cDlZbDlIeG9Na1RvTkw4WFpUY1lETE5EUzZRZnZGU1AwZTVkcjJpTzRCWThCMDEwYS1BWG1MRGhsVHNLeWlvdjJ2MGlMeF9mNjh2OHc1ZFMweU1rZ29uaW92S2RORHptVlN2NHF4eE9HOEJCRXd6VUZqb0ZFRmJSQQ?oc=5"
+    },
+    {
+      "title": "재경일보 - Un essai nucléaire chinois de 1968 identifié sur des clichés d'Apollo 8 grâce à l'IA - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CR0c5R1ZuekVmQnZ0Vk1fWUxLbHh1V0xiTmRqUnVxLTl2SzV3WU1xdEZUUFU4VWgweDdhanpPS3VfTHZoWmhKbkZYZjd1SlM2VlA0Ym1WQVRiRl82M184Nw?oc=5"
+    },
+    {
+      "title": "Linformatique.org - Apollo 8, une IA repère le flash d’une bombe H de 1968 - Linformatique.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSk8tY0pYTzhTVG50MXVTUVo0VDVRTkNCSWx4QW1EbmpFVmxHNGVodHpmb25WaDVNNl9ieUJFZThBTjc2M3dma2JteVg4YU5GS2p2WUc5VzN0YTlIRHNTbEdvRUJWU0t3bFJJNFVyaTBaSE5NYWluTlRJVnlrR1hkLXY3dFhsa1Q5bFdjMmR0LVdJVUN0?oc=5"
+    },
+    {
+      "title": "Pasquale Pillitteri - Claude repère sur une photo d'Apollo 8 l'éclair possible d'une bombe H chinoise - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONFBna3UycTJSdW8wa0ZCQWRCdDFDUTZlMF9sQ0FQalVpekpiX0t6N3pzaDY0MGNMQkhoWnVJa19lSjZGdTQ1RHY1YURHQ2NmOWdUeFMyTnQ3Ql9yaWtRWUtGcnNjNFRQbWJFdUY5a2JIZFZUVXJLcUxkM0twTXRxMFZhS1VjdFc0bF9PdlBMOHFFRWxIaXBnb2FoTXVjSUE?oc=5"
+    },
+    {
+      "title": "Zamin.uz - Claude révèle un mystère spatial vieux de 60 ans - Zamin.uz",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUV5d0lsYWdFWDdQdTk4cnN2Sm92eHBvc3k5YXdKVDMwY3BJLS1pbXU0ZUdaRnVBaTViOHhEOE1Jb0QwdXFFWHRRS0owTkROaGRzSU4tWkZpLUtvV0VhT0U5clM4RDRvN2Vad0IzYnhJaWRORENfWllHSnE4bWhQc1Vvb25IX3lzZUtiN1RTWQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "essai nucléaire",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWfL4F5MEkoL7KBbm8TsK1hN8jGM4oyN08DmuKrB6xnc0EbbPCqWcgOGj7Qsw",
+    "source": "TF1 Info",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "L'équipage d'Apollo 8 avait photographié le flash lumineux d'un essai nucléaire chinois depuis l'espace",
+        "source": "TF1 Info",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWfL4F5MEkoL7KBbm8TsK1hN8jGM4oyN08DmuKrB6xnc0EbbPCqWcgOGj7Qsw"
+      },
+      {
+        "title": "Un essai nucléaire chinois aurait été photographié par hasard par les astronautes d'Apollo 8 en décembre 1968",
+        "source": "Les Numériques",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0t-VeI8luS8WabDXJA6U5Iu0SNgBtkIbeHSlCQtBsW9j0cXkAb5vdFABRYRs"
+      },
+      {
+        "title": "58 ans après, une IA repère le flash d'une bombe nucléaire chinoise sur des photos d'Apollo 8",
+        "source": "Génération NT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJF4xOi6ISrc-sQCpBc3SWdPeeHzZOJ8_NK7g1EA3lpDkvmdR_0WtLfRBY0Qk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "f0cdbda621f09936",
+  "created_at": "2026-12-27T02:12:57.928217+05:30",
+  "image": {
+    "path": "images/f0cdbda621f09936.jpg",
+    "image_version": 18,
+    "alt": "Apollo 8 : une intelligence artificielle identifie le flash d'un essai nucléaire chinois de 1968",
+    "source": "TF1 Info",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

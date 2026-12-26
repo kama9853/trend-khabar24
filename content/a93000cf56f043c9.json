@@ -1,0 +1,85 @@
+{
+  "title": "Sydney residents begin clean-up following Christmas Day flash flooding",
+  "description": "Sydney residents are cleaning up after heavy rain, king tides, and wild weather caused flash flooding across multiple suburbs and disrupted travel on Christmas Day.",
+  "category": "Weather",
+  "image_query": "Sydney flood aftermath, flooded Sydney street, emergency services Sydney, heavy rain Sydney",
+  "keywords": [
+    "sydney weather flooding",
+    "Sydney Christmas floods",
+    "NSW flash floods",
+    "Sydney storm aftermath",
+    "Sydney road flooding"
+  ],
+  "paragraphs": [
+    "Residents across Sydney and New South Wales have begun the process of cleaning up following severe weather that caused flash flooding across multiple suburbs on Christmas Day. The flooding, which was exacerbated by heavy rainfall and king tides, impacted major roads and left some properties inundated.",
+    "According to reports from the ABC and 7NEWS, the wild weather conditions also brought strong winds and dangerous surf to the coastline. The severe weather caused significant travel disruptions, including issues for those traveling to the airport, as authorities urged the public to remain cautious near affected areas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    7
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+      "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548"
+    },
+    {
+      "title": "7NEWS - King tides and heavy rains cause major flooding in multiple suburbs across Sydney - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWThOVWtQbThVS3NiU3hpQ284SEJmNVRQeFRqaTVwWWNYVmJhRFl3ZGpKNG5CaXRzYzd0Q2JVTFBsLVZwQ1FhT29SRzN1ZDRyMnlnMEVWNUtZZjdOVnhTSF91RlRWMFpPSkI1WTJCYkxqbTg1MWphbGdwUmkyeHFjc3EtYUtoQzFXVHUxWW9icmJ2azN4RGdZWkFKaHRKRHZ4OUVoOVpxTW9YZkN4Smw2ZUJkOGJRUHJoLVp6aGpXeF94S2vSAcgBQVVfeXFMTWxHREpkTnF3d3FHYm4tNHNOaEFUMkNqcm1XLVQ4dTNfdmFnSm9taEI2X3FQc01XUS1fX08weHdMTnNHZFpybnlESWY3ekJYMUJlWEpxd0g0emR0Tkl5OXRtQlBqS2pGM3E2clB4aUlROXktSWtYUFRJU0hsRWtibm53QVMzb3g5d3JqOTFnWkhIY2NBT3BrRkdXdG9IRmxSSHU5aFJfSTZDNVViUWpMSVJ3TC1obHVaUlNIWl9nOVdrWkZNZHBHRHc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sydney weather flooding",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdJKq9GvT3TDVoqPHm4keoTcvGKHKbLv3qK4zLrI4obzazg2PDQZUwVpr6ihc",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdJKq9GvT3TDVoqPHm4keoTcvGKHKbLv3qK4zLrI4obzazg2PDQZUwVpr6ihc"
+      },
+      {
+        "title": "‘Knee deep’: Sydney suburb flooded",
+        "source": "News.com.au",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0w8xY6TPUWvysQRU1sizHlowdHNfEyDkbduMtYx9FPAHPA60KQmMTXgVehNg"
+      },
+      {
+        "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ4WY1UJupXpsUfkuB21kPqmruoSLncSKU9FN9gkP8qWnXbIN9-huMMWVbdqM"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "a93000cf56f043c9",
+  "created_at": "2026-12-27T02:07:57.468133+05:30",
+  "image": {
+    "path": "images/a93000cf56f043c9.jpg",
+    "image_version": 18,
+    "alt": "Sydney residents begin clean-up following Christmas Day flash flooding",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
