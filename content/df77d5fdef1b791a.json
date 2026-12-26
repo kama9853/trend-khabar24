@@ -1,0 +1,120 @@
+{
+  "title": "Severe Winter Storms Cause Widespread Flight Cancellations and Travel Disruptions",
+  "description": "Heavy snowfall and strong winds have led to significant flight cancellations and travel delays across the United States and parts of Asia during the holiday season.",
+  "category": "Travel News",
+  "image_query": "airport flight cancellation board winter storm",
+  "keywords": [
+    "flights canceled",
+    "winter storm travel delays",
+    "Christmas travel disruptions",
+    "airport flight cancellations",
+    "severe weather travel"
+  ],
+  "paragraphs": [
+    "Severe winter weather conditions have caused widespread travel disruptions, resulting in hundreds of flight cancellations and delays across the United States on Christmas Day. According to reports from CBC, NBC News, and Fox News, the storms also left thousands of residents without power as travel conditions deteriorated.",
+    "Similar weather-related challenges were reported in Asia, where heavy snow and strong winds impacted air travel. The Korea Times and The Korea Herald reported that over 100 flights to and from Jeju were canceled due to strong winds, while Bloomberg and The Jakarta Post noted that major Japanese airlines also canceled over 100 flights as a result of a cold snap and heavy snowfall."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "The Korea Times - More than 100 flights to, from Jeju canceled amid strong winds",
+      "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/more-than-100-flights-to-from-jeju-canceled-amid-strong-winds"
+    },
+    {
+      "title": "The Korea Herald - Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots",
+      "url": "https://www.koreaherald.com/article/10980591"
+    },
+    {
+      "title": "CBC - Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards - CBC",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb21mSjhUN1FuRjh5allReWh3ZldiTWZ0WlNhUVhhcmtVZGlYVVdRQUVQN2kwbXhhSnA5cHhzZHhhZlhpZHVydHYtbjdHV3l1VEpRdmxmVDFtWlU0ZWdlMWZhekJqc3JPRjFHcjhna240NkZLZ2RHOFJ6NmFuSFRKSlB3VkE2OFIzREZqVg?oc=5"
+    },
+    {
+      "title": "NBC News - Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5"
+    },
+    {
+      "title": "PBS - Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power - PBS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTZ5SWlkdTRkRlcxZDRNd1VYS1loMVdPaXVjUHE5OUIxcWpTRXVOUzBzX055aURmdjc5eThpbjdxVGR4UDc3VHhyYlNoODB3MWxGc19OZUdsbURyQ3RWcjBIN2Y4THRkRFVoT0oxSkgxZGZmc05pT2dwbGdmTUtzTTFDZkQ5dXNNQ0tRQngxcURjaVVDSjIyeWxLbUwyVGV4a1VBTjBpNVRESGhaNzJvZ2J1MlF6Wmg4VmZlNjFNdUd1TnFxY1E?oc=5"
+    },
+    {
+      "title": "BBC - US storms leave thousands without power and travel disrupted on Christmas Day - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5"
+    },
+    {
+      "title": "Bloomberg.com - Japanese Airlines Cancel Over 100 Flights as Cold Snap Sets In - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFJFd0dtUnBJdjR6UjFrYlFCTUdUREk3QXQ4MGlHSHNEZzh1Y2pxWW9TMG5GVnREdkFOV21KX1VRZlVQUjRLR2RRRnhWb0tfYXVUYVZwZzJxcTBuZ3oySVlTU3NPM0dmN0FpNEEzS2tINzdGQk5nX1MycUhHWnNucmhzVFMxV25LM3BYRmlZRU10Sk5ldXZIM3FyMHpKX3MzYjhFRXhnU3VmZTdTaGhnaTQzaw?oc=5"
+    },
+    {
+      "title": "The Jakarta Post - JAL, ANA cancel 68 flights due to heavy snowfall in Japan - The Jakarta Post",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelZrVGZUNzE3a0g5SU5sbGZsaG1YUzlhVmh6SXRkZTVBVDBKaHRIMnhlazlCMlRPOVd6WmxSZG05QzAxdktQaHk5aDRkMkZlbmdsM21kSUp5SG9LUGJXMGQ4STFGRUxnRlpfeXc0UjV0THdkRDBuU3JqeWw1eldfanRuZzRHV2pHM0tYREFMNjlmZ1h4S1JoQ1RuUFV6eFlMdG44cFRzbw?oc=5"
+    },
+    {
+      "title": "Fox News - Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQejUwOUJncHVDeklWZExHMGdnMHNiSUtuUWVfT2JjNW5SQTJScFhVVWgwUk1YcHBvS3NlOVBrem1qUmVWRlZxbmRMTzd4Ry1Kd2dpc2hybkVtVUZSdEExNl85SmZkeW9UQW1QNVpibmM2OUZKWE85dV9jMjFIS003Zlo2dXVwYWNBYWZCZUktZE5Yc1B5RVVBOXV5Sm14SnVOb09EMHFjbmPSAa4BQVVfeXFMTkEzbWxhTEkwMmZ3eFp1TlE2RjJxa0xWWFhtWVdOUlZoYUwtSV9RX3dPNnVibzlvdVVjZUVmRm5va0hTRUdMVTQydFYwczlzUFpsOEt4UlEtck5PRjZ5QmJoREN2TVlwanh4ZE1jbHBmREdKVkd6ajhuclZyQmxpakhCN3R5YXk4WWF3TUdLSW1nOE1zNkZWaWdneVRjYWFxOG10RDRoYXhnbFhSdlJB?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "flights canceled",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 25 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN91s5MlY2VW2sNo2IzY3G2AQP067IKbYv8Du1v76mf4vOA-JdFMTCzVTNlcE",
+    "source": "The Korea Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "More than 100 flights to, from Jeju canceled amid strong winds",
+        "source": "The Korea Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN91s5MlY2VW2sNo2IzY3G2AQP067IKbYv8Du1v76mf4vOA-JdFMTCzVTNlcE"
+      },
+      {
+        "title": "Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots",
+        "source": "The Korea Herald",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnUbJ51DUPDEIZUomB8nTnwVtXOtkS1-ZKzyd5XRB0Xv6WjyWYePsB4IDUMLs"
+      },
+      {
+        "title": "Jeju Airport issues strong wind and wind shear alerts; expect potential flight delays and cancellations",
+        "source": "재경일보",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCPosPnm5g5qRdFEEReD6evg5SFO3dGEfR6DxMewhBSBr9NBFgy5luA4nQ9xE"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "df77d5fdef1b791a",
+  "created_at": "2026-12-26T13:40:04.035143+05:30",
+  "image": {
+    "path": "images/df77d5fdef1b791a.jpg",
+    "image_version": 18,
+    "alt": "Severe Winter Storms Cause Widespread Flight Cancellations and Travel Disruptions",
+    "source": "The Korea Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 274,
+    "original_height": 184,
+    "output_width": 274,
+    "output_height": 184
+  }
+}

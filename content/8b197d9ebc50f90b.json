@@ -1,66 +1,90 @@
 {
-  "title": "Golden State Warriors e LA Clippers: Análise do confronto na NBA",
-  "description": "Confira as expectativas e o contexto para o confronto entre Golden State Warriors e LA Clippers pela temporada regular da NBA em 23 de dezembro de 2026.",
+  "title": "Golden State Warriors enfrentam Denver Nuggets em jogo da NBA",
+  "description": "Acompanhe os detalhes do confronto entre Golden State Warriors e Denver Nuggets, incluindo destaques da partida e atuações de jogadores como Steph Curry.",
   "category": "Esportes",
-  "image_query": "Golden State Warriors vs LA Clippers NBA game",
+  "image_query": "Golden State Warriors vs Denver Nuggets NBA game",
   "keywords": [
     "Golden State Warriors",
-    "LA Clippers",
+    "Denver Nuggets",
     "NBA 2026",
-    "palpite Clippers x Warriors"
+    "Steph Curry",
+    "Gary Payton II"
   ],
   "paragraphs": [
-    "O confronto entre LA Clippers e Golden State Warriors, válido pela temporada regular da NBA, está agendado para esta quarta-feira, 23 de dezembro de 2026. A partida gera expectativas entre analistas esportivos sobre o desempenho das equipes em quadra.",
-    "Enquanto o SportyTrader destaca o duelo entre as franquias californianas, dados oficiais da NBA registram a movimentação de outras equipes na mesma data, como o confronto entre San Antonio Spurs e Brooklyn Nets. A verificação de resultados específicos para o jogo dos Warriors depende do encerramento da partida."
+    "O Golden State Warriors entrou em quadra para enfrentar o Denver Nuggets em uma partida válida pela temporada da NBA, realizada em 25 de dezembro de 2026.",
+    "Durante o confronto, o armador Steph Curry foi destaque ao realizar uma assistência para uma cesta de Gary Payton II, conforme registrado em lances da partida."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
-    2
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "NBA.com - San Antonio Spurs vs Brooklyn Nets Dec 23, 2026 Box Scores",
-      "url": "https://www.nba.com/game/sas-vs-bkn-0022600427/box-score"
+      "title": "ESPN - Steph Curry dimes Gary Payton II for a Golden State bucket",
+      "url": "https://www.espn.com/video/clip/_/id/50823407/steph-curry-dimes-gary-payton-ii-golden-state-bucket"
     },
     {
-      "title": "SportyTrader - Palpite LA Clippers x Golden State Warriors - NBA, 23/12/2026 - SportyTrader",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2RENTM2NG8xTTJaZ1UzSDlUWFMyODFZLXk2UTVaYnM1TGJvZmRNZU5lQzI5ODJJUnA4bjBOMTFxNGJ0Q2dlMl9QMWRlS2FTUzRQZ3dnMTJUWGpLUU9hNUdad09OVDZydXZtUnkyYzRWUHkwTU9SRWczNlREYTY4YU1ELW5yYUFOYm1zQ3lR?oc=5"
+      "title": "USA Today - Denver Nuggets at Golden State Warriors - NBA Game Summary - Dec 25, 2026",
+      "url": "https://www.usatoday.com/sports/nba/event/2026/3015435/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1"
+    },
+    {
+      "title": "SportyTrader - Palpite Golden State Warriors x Denver Nuggets - NBA, 25/12/2026 - SportyTrader",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTFBa3hTTFduaVdrRlBabkcwWENSUkFRTlY2UExJTmtfMzB5bHRPbEw4Zm43WDNPSkctOUF0cExHX2RjTW5PdjcxU1NDc21TSUNxYWF2N3R0RjNuaFNYQ0dNNFJUQ29BalhEXzFqazd0OVA5eUVTYmdDTHBHbGQwdzJWRHN5V2Rpa21wcHhjTTRFdw?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "pt",
   "country": "Brazil",
   "geo": "BR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "gsw",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Wed, 23 Dec 2026 21:10:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 20:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz6K0kEP9qPwyYdeqdzrpv_-SHTXvXkNbTDsCliecoY-2c-vQ5uJ7dAkNzsW4",
-    "source": "NBA.com",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlD2Z45-UfFVI-vQ_0yPAcBIG-uLSeBmzCZFFDFeEJ2Hd7v188YHj3GgGwnf4",
+    "source": "ESPN",
     "publish_allowed": false,
     "related": [
       {
-        "title": "San Antonio Spurs vs Brooklyn Nets Dec 23, 2026 Box Scores",
-        "source": "NBA.com",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz6K0kEP9qPwyYdeqdzrpv_-SHTXvXkNbTDsCliecoY-2c-vQ5uJ7dAkNzsW4"
+        "title": "Steph Curry dimes Gary Payton II for a Golden State bucket",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlD2Z45-UfFVI-vQ_0yPAcBIG-uLSeBmzCZFFDFeEJ2Hd7v188YHj3GgGwnf4"
       },
       {
-        "title": "Washington Wizards vs Brooklyn Nets Dec 20, 2026 Box Scores",
-        "source": "NBA.com",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5L87Eh-oiER9PcIStYpmlfhpKrR-n3KRyEBn-zuxj_7X2kEx06ZzK4B0p_jA"
+        "title": "Denver Nuggets at Golden State Warriors - NBA Game Summary - Dec 25, 2026",
+        "source": "USA Today",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStpeYGYs1su7dLt92G9EWXeow0yhhMg3BMEA-hiH5F5rXluF4b5IasnDibL8c"
       },
       {
-        "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Box Scores",
-        "source": "NBA.com",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgrXAo5ds2KpF6clDm-Yn8NULlW-bC28yfo0PlB9T5Wo9BmBpebWx8VhwzOxM"
+        "title": "Steph Curry dimes Gary Payton II for a Golden State bucket",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlD2Z45-UfFVI-vQ_0yPAcBIG-uLSeBmzCZFFDFeEJ2Hd7v188YHj3GgGwnf4"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "slug": "8b197d9ebc50f90b",
-  "created_at": "2026-12-24T11:20:23.457838+05:30"
+  "created_at": "2026-12-26T13:43:37.604126+05:30",
+  "image": {
+    "path": "images/8b197d9ebc50f90b.jpg",
+    "image_version": 18,
+    "alt": "Golden State Warriors enfrentam Denver Nuggets em jogo da NBA",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

@@ -1,0 +1,71 @@
+{
+  "title": "هبوط اضطراري لطائرة تابعة للخطوط الجوية البنغلاديشية في دكا",
+  "description": "اضطرت طائرة تابعة للخطوط الجوية البنغلاديشية للعودة والهبوط اضطرارياً في مطار دكا بعد تحليقها لعدة ساعات بسبب خلل فني.",
+  "category": "أخبار الطيران",
+  "image_query": "Biman Bangladesh Airlines airplane, Dhaka airport runway",
+  "keywords": [
+    "الخطوط الجوية البنغلاديشية",
+    "هبوط اضطراري طائرة",
+    "مطار دكا الدولي",
+    "أخبار الطيران البنغلاديشي"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية بأن رحلة تابعة للخطوط الجوية البنغلاديشية كانت متجهة إلى الشارقة اضطرت للعودة والهبوط في مطار دكا بعد تحليقها في الأجواء لعدة ساعات.",
+    "وأشارت المصادر إلى أن الطائرة واجهت خللاً فنياً في المحرك، مما دفع طاقم الطائرة لاتخاذ قرار الهبوط الاضطراري لضمان سلامة الركاب، حيث تضاربت الأنباء حول مدة التحليق بين ساعة ونصف وثلاث ساعات قبل الهبوط بسلام."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "bd-pratidin.com - তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় অবতরণ করল শারজাহগামী ফ্লাইট",
+      "url": "https://www.bd-pratidin.com/national/2026/12/25/1343571"
+    },
+    {
+      "title": "দৈনিক ইনকিলাব - তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় বিমানের ফ্লাইটের জরুরি অবতরণ",
+      "url": "https://dailyinqilab.com/motropolis/news/979161"
+    },
+    {
+      "title": "NewsNow24 - ইঞ্জিনে ত্রুটি, দেড় ঘণ্টা ধরে ঢাকার আকাশে চক্কর দিচ্ছে বিমানের ফ্লাইট",
+      "url": "https://newsnow24.com/national/j2fVyLPdE3"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "বিমান বাংলাদেশ এয়ারলাইন্স",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 21:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnW6rWrRpn4Gcx6zxBYESalvYwhfqa-E5XodV2kipX1T5uD9_RkTLxhodvl4Y",
+    "source": "bd-pratidin.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় অবতরণ করল শারজাহগামী ফ্লাইট",
+        "source": "bd-pratidin.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnW6rWrRpn4Gcx6zxBYESalvYwhfqa-E5XodV2kipX1T5uD9_RkTLxhodvl4Y"
+      },
+      {
+        "title": "তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় বিমানের ফ্লাইটের জরুরি অবতরণ",
+        "source": "দৈনিক ইনকিলাব",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmjNnXGUIFtP3tmZHsU8rFrkEjgTdLQ-wKHa6EgDcj4739Je_2m_YVEHREFgw"
+      },
+      {
+        "title": "ইঞ্জিনে ত্রুটি, দেড় ঘণ্টা ধরে ঢাকার আকাশে চক্কর দিচ্ছে বিমানের ফ্লাইট",
+        "source": "NewsNow24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-w5LLjW0YQzrQ08NKmEzu3EClDZyyAzzNMJFejMrfs3tUJbwu021cknSipps"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "6b44e3266a25884c",
+  "created_at": "2026-12-26T13:56:49.462092+05:30"
+}

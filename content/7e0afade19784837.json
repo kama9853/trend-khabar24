@@ -1,0 +1,71 @@
+{
+  "title": "IndiGo Airline Faces Allegations of Sexual Harassment at Mumbai Airport",
+  "description": "A passenger has alleged sexual harassment while boarding an IndiGo flight at Mumbai Airport, prompting reports from multiple news outlets.",
+  "category": "News",
+  "image_query": "IndiGo airplane at airport terminal",
+  "keywords": [
+    "IndiGo",
+    "Mumbai Airport",
+    "IndiGo sexual harassment allegation",
+    "airline safety"
+  ],
+  "paragraphs": [
+    "A passenger has publicly alleged that she was subjected to sexual harassment while attempting to board an IndiGo flight at Mumbai Airport. The incident has drawn attention to passenger safety and the airline's response protocols.",
+    "Multiple news organizations, including Mid-Day, NewsBytes, and News18, have reported on the woman's claims regarding the incident. The airline has acknowledged the situation and provided a response, though details regarding the specific nature of the airline's internal investigation remain limited."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Mid-Day - Mumbai airport: Woman alleges sexual harassment while boarding IndiGo flight",
+      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/delhi-woman-alleges-sexual-harassment-while-boarding-indigo-flight-at-mumbai-airport-questions-response-23665585"
+    },
+    {
+      "title": "NewsBytes - Delhi woman alleges sexual harassment on IndiGo flight in Mumbai",
+      "url": "https://www.newsbytesapp.com/news/india/delhi-woman-alleges-sexual-harassment-on-indigo-flight-in-mumbai/tldr"
+    },
+    {
+      "title": "News18 - Woman Alleges Sexual Harassment Before Boarding IndiGo Flight At Mumbai Airport; Airline Responds",
+      "url": "https://www.news18.com/viral/woman-says-she-was-sexually-harassed-before-boarding-indigo-flight-at-mumbai-airport-i-have-never-felt-so-helpless-ws-l-10476449.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "indigo",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 25 Dec 2026 21:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThN9zCf4qOH29aEAJFWdCs2cX0u8WU35WOUx2s5CKg91p1j1Uamzr7okzBk4Q",
+    "source": "Mid-Day",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mumbai airport: Woman alleges sexual harassment while boarding IndiGo flight",
+        "source": "Mid-Day",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThN9zCf4qOH29aEAJFWdCs2cX0u8WU35WOUx2s5CKg91p1j1Uamzr7okzBk4Q"
+      },
+      {
+        "title": "Delhi woman alleges sexual harassment on IndiGo flight in Mumbai",
+        "source": "NewsBytes",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjOssZE-aHbpfEF5p_FeM_Om4hfQua-OJssO1DZNSrjCs4jPnFYodPXeQf4-8"
+      },
+      {
+        "title": "Woman Alleges Sexual Harassment Before Boarding IndiGo Flight At Mumbai Airport; Airline Responds",
+        "source": "News18",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTULLh7k8X4rja53_EHwPTFcDIwoazZxsqp41VDPg-_72ff86kgDZb7UUzEDos"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "7e0afade19784837",
+  "created_at": "2026-12-26T13:36:50.639830+05:30"
+}

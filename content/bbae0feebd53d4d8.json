@@ -1,33 +1,73 @@
 {
-  "title": "दिल्ली दंगा मामला: उमर खालिद को मां के इलाज के लिए मिली 4 दिन की अंतरिम जमानत",
-  "description": "दिल्ली दंगा साजिश मामले में आरोपी उमर खालिद को उनकी मां की एंजियोग्राफी और सर्जरी के लिए अदालत ने 4 दिन की अंतरिम जमानत दी है।",
-  "category": "News",
-  "image_query": "Umar Khalid Tihar Jail Delhi riots",
+  "title": "उमर खालिद ने तिहाड़ जेल में किया सरेंडर, अंतरिम जमानत की अवधि हुई समाप्त",
+  "description": "2020 दिल्ली दंगों के मामले में आरोपी उमर खालिद ने अपनी चार दिन की अंतरिम जमानत अवधि पूरी होने के बाद तिहाड़ जेल में आत्मसमर्पण कर दिया है।",
+  "category": "राष्ट्रीय समाचार",
+  "image_query": "Umar Khalid Tihar Jail surrender",
   "keywords": [
     "उमर खालिद",
+    "तिहाड़ जेल",
     "दिल्ली दंगा मामला",
-    "उमर खालिद अंतरिम जमानत",
-    "Umar Khalid interim bail",
-    "Delhi riots case"
+    "उमर खालिद सरेंडर",
+    "अंतरिम जमानत"
   ],
   "paragraphs": [
-    "दिल्ली दंगा साजिश मामले में आरोपी उमर खालिद को अदालत ने 4 दिन की अंतरिम जमानत दी है। लाइव लॉ और द हिंदू की रिपोर्ट के अनुसार, यह राहत उन्हें उनकी मां की एंजियोग्राफी और सर्जरी के दौरान देखभाल के लिए प्रदान की गई है।",
-    "विभिन्न मीडिया रिपोर्ट्स के अनुसार, उमर खालिद को तिहाड़ जेल से रिहा किया गया है। अदालत द्वारा दी गई इस अंतरिम जमानत के दौरान उन्हें कुछ शर्तों का पालन करना होगा।"
+    "2020 के दिल्ली दंगों से जुड़े मामले में आरोपी उमर खालिद ने अपनी चार दिन की अंतरिम जमानत अवधि समाप्त होने के बाद तिहाड़ जेल में आत्मसमर्पण कर दिया है। उन्हें अपनी मां की सर्जरी के लिए यह अंतरिम राहत प्रदान की गई थी।",
+    "विभिन्न मीडिया रिपोर्ट्स के अनुसार, जेल पहुंचने के दौरान वहां मौजूद एक व्यक्ति ने उनके खिलाफ नारेबाजी की। इस घटना के वीडियो भी सामने आए हैं। उमर खालिद को तिहाड़ की जेल संख्या चार में वापस भेज दिया गया है।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    3
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
   ],
   "sources": [
     {
-      "title": "Live Law - Delhi Riots Larger Conspiracy Case: Court Grants 4-Day Interim Bail To Umar Khalid To Visit Ailing Mother",
-      "url": "https://www.livelaw.in/news-updates/delhi-court-grants-4-day-interim-bail-to-umar-khalid-riots-larger-conspiracy-case-563377"
+      "title": "Inshorts - Umar Khalid surrenders at Tihar after interim bail ends | Tap to know more | Inshorts",
+      "url": "https://inshorts.com/en/news/umar-khalid-surrenders-at-tihar-after-interim-bail-ends-1798267410934"
     },
     {
-      "title": "The Hindu - Watch: Umar Khalid gets four-day interim bail as mother set to undergo angiography",
-      "url": "https://www.thehindu.com/videos/watch-umar-khalid-gets-four-day-interim-bail-as-mother-set-to-undergo-angiography/article71836133.ece"
+      "title": "The Economic Times - Umar Khalid surrenders at Tihar Jail after four-day interim bail",
+      "url": "https://m.economictimes.com/news/politics-and-nation/umar-khalid-surrenders-at-tihar-jail-after-four-day-interim-bail/articleshow/137054611.cms"
+    },
+    {
+      "title": "Hindustan Times - 2020 Delhi riots accused Umar Khalid surrenders before Tihar Jail after interim bail | Latest News Delhi",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/2020-delhi-riots-case-jnu-accused-umar-khalid-surrenders-before-tihar-jail-after-expiry-of-interim-bail-101798265481952.html"
+    },
+    {
+      "title": "Amar Ujala - दिल्ली: तड़के तिहाड़ पहुंचे उमर खालिद, जेल संख्या चार में किया सरेंडर, इस वजह से मिली थी चार दिन की राहत - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZktPcGVkZXVkTVRGcVcxN2tzSFE3V0JFVjQzdGhkTlRnYzctRGVnSXZBN1VrcHp2Z0NEWnpYb0RmNGYxb0JmTkY4V2dIM2lGOUVFWWs2QWY4US0wMGxjRlhFRENsWlVhNnZ4S2J1bVZtZ0Vsc1N2WkxuaTBISlR3ZENKUW9sSVdCaFJaXzUwVlRaTjR3bjFqeUxhUVdDQlhqVkxKVnpTRHMxSGp1XzlhTE9RTTlTYXFSaVo0NXVDRmxZd9IBxwFBVV95cUxNbjZkcEZkeGlmcmptNllYbVhpanVub1lwTUx2R2NoYk5nVC1aSWFFeG53Z2RGQ1A0aE10eUVhSkZhXzJ0U3BiZWVLd2M1bXplSVFrNlNyZG5zMXR5SzdqWWRMeUp2ejJCMF9VclRVY2IyYUlZdEVSWk1pWEtDTlI3STUwUXhWUGRNMFljNTRiRWxEMmZQeVZDMEJBbmZNQVFkOHptSmM3VmNHVWlaYmFqOWpHTnprZTk0RmZpM1JBMndSV0xPUzNv?oc=5"
+    },
+    {
+      "title": "ThePrint Hindi - दिल्ली दंगों से जुड़े मामले में उमर खालिद ने तिहाड़ जेल में किया सरेंडर, अंतरिम जमानत की अवधि खत्म - ThePrint Hindi",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdlBydXdmWWhiWFpWcTRiS21tWkVZb1FxcWRfeFpGVG5wOWVJMlRnNGFGVDJBWG9TNmYzaUlNZEdtZTRzNHdPVy02bTdEZ3BHb3kwZHZERWE2MDFNUG5jMWFmVVZYRl8taURtc2hZYzdyRFYxQVhzRlBBbEhuNUhiaDk0aERWNGZKYVJjUEt5dTR4V1RITTY4NFU5cnZWVWZnamVIdk5Ld0JwTHVkQlhaYmdHTlN4RFB1VlFoaTN4eGE4WEpkekwxTFk0TXluYi11V3dIcjFoQ056aE1xRnlBNG54RjdfOVhzYnczN0ttYmtlVzJyaW1B0gH8AUFVX3lxTE5pa3VJN3BlLUYwMXRFMXVxandTZnpncFhmSjZZMjd1aGNBelNXeVhfSjZqajRXU05RUEhnWTkzb1BuU0k4ZHhFRVRoYlhyRThkdWx2dUoxV2RWa21Jekl5M1l4N0V4bGZoc0JWTzFBaVpEVWNXQmdBaTJ2UXFNc0d0Z1NISkVKdUJHcmpSOXozeVBMV3FsM0xtUUVwa2pkVTJaY01JUjJjZFEyMERIYWhCTU41Y1NEMFlSUTBRMDA1cy1nU3U0RmxqU3M5eVJzUjFYdVgyQzBCY0dlQmZYcTF4QnBPSXhXU3B4bFRxQ0haM2d6Zm1uQ2N6ZGFyUQ?oc=5"
+    },
+    {
+      "title": "ABP News - उमर खालिद ने दिल्ली दंगों के मामले में तिहाड़ में किया सरेंडर, खत्म हुई अंतरिम जमानत - ABP News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdWtSblF6UHNhRzMtMkk4QW1FNHRpQ0tjLVRhOEJIVWRkT0FLbVNBVXE2YmhGZ3JSd2p0OWMzeU0xX0N0cEZvRGRvVmM4YmhwQkxPNkRfOUJnNGlzbDFORm9XelBHVllfcHh4ZXZXaG00SXJSbnBONUotaXQtRHozQXFMaEVDWmFSdDhVbnVVQmFtSDhSZ1BSLWpjeFFYZ2hJVWg1aFFoeDhnYVNuWVHSAbMBQVVfeXFMTnhzX2dqNTBjNUhpMERmRU1IYTl3UFZkeXFfR3hjQ2ZvSWxoOTdlRm1CR2hQMHVsQmFnT1NPN2c1TVhXYktWX21yQnVxQUtOUHY2LV95bDFGSnBqdHl4ay1BU0x2MEVJcXlfRFRlOUoxSExwOW9neHZEWHRmNjR0dVRMZC1BbHJjZWVRSlFFaU9JMTgwanBIV0ZqRnVGeXN2aGp3WnYtdjcyOFlZMXV4WkFxVUE?oc=5"
+    },
+    {
+      "title": "Prabhat Khabar - सरेंडर करने तिहाड़ जेल पहुंचे थे उमर खालिद, बाहर शख्स लगाने लगा 'देशद्रोही' के नारे - Prabhat Khabar",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSWYxeDFiR2tGNFNOYjRieW9id19UME9Tem5kRVlVU2NsR3FfR3B4NGZXQUgwcjF1ZkpqRUpQZUZzYUZCYlFJdGl1QmREbFBPV2RyM1NuZFduOUpnTU15VF90TU41S2lXUldqQk1BTU5kOXFqU1EzS1VBbV9PSTNrYktKQjk4NnVRVld0QmRGOHVYRUFVVHhrcjJDYnZMbEFIanliTGREbmhiUVhRUTd5bEtZT2pENElXbDJFVNIBwgFBVV95cUxOVElMWnZWS1dIdGY1OUVBTHRaRkdmZm44XzdESmFuUTFPQlVuNHotZFVaOG41QmNma3Rha2ctdXdLVFBGV0wwNHRIWWpYYS15U01OWGZlTXltSHBFcnFucS1QNGJUWHdQcnJRV00tM1d4OXhkajhMV3JWUV9mYTFSaFRESzFrYm5Lcl9MNzBpZ1dfNW9NcUpBbEtBOUI4TmVnZW1qdDlMWjA1YUxvd09mNnNwM2ppeXk0dUdLZ3h0MENoUQ?oc=5"
+    },
+    {
+      "title": "NDTV India - तिहाड़ जेल में सरेंडर करने पहुंचा उमर खालिद तो शख्स ने लगाए 'देशद्रोही' के नारे, फिर ऐसा दिखा रिएक्शन; VIDEO - NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG5fWG1MLV9jeXRZclFreDFrQU0xeHZoVVpmekRNbGE3SGJKYzBWZ1g1a2RQRjNYV2ttN0dCOE1MSFp1WW0yeDhoQUpvMnBQUHlUSnRtSkZaRmZ2RGYyeTdjRktCUFJzNFVTSkxuYU84VUVWa1ZicC1YYjVSRTFMclJkbXNTUDFOQ0hqaVdJSGtYOWpmNnA4R0F3QlZYX3lwNEh2RFFHbWo0SmRsU1hVTmV0UVk1dmtiVHRQSmszT1NVX215REFUdGxqRmtSS1E?oc=5"
+    },
+    {
+      "title": "Lokmat News Hindi - दिल्ली दंगा मामला: अंतरिम जमानत अवधि समाप्त होने के बाद उमर खालिद ने तिहाड़ जेल में किया आत्मसमर्पण - Lokmat News Hindi",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFJPbjJRa1NrQWEyejVwYXVtTk5SdEpxSGlhdi1YV3FLLWM1NmxTekZNVVFJblpUUFdqeE9vc1g5UFJwTXNoY2hWcmpQT0IyY3JTRkhZVHc0S0NhX3BUVXpTWHRPRlF1RkJ6Y1M5cFBoeXpGamNIZGM3UHplT3pNVEl4bS1HaGsyT3Zaay1XWjNrdEFVNm5QNTVhdDhrRlNFVXFjcjJ3OFBLQ0Q2TmJUNXhhOE1ONFNYTHBMcnUxQlXSAcYBQVVfeXFMTWhGOHhGeDNTY3JqS1ZieXZTdHNYR25seVA0czgtTHR3N2lvMXJGbWx3dDJrQklDTW11VmV1T3dwVHpaUHR1WDVHVTNVdGJfRGJXamdYY3FIOWZBY1hNQk5GamgxeHBlcTliY3pFekVPdmFLRWNYYk5IbmFhbWVqaFprOVNoMFJXaTlFZHRNd1B6Ny1lUXh0RzY3V0RZQWY2WGdaSUJGRnM0a1FvOUFnNGxTem9BVmE0Vkk3bnJpc2xTb1RwRE5n?oc=5"
+    },
+    {
+      "title": "Uttaranchal Today - 2020 दिल्ली दंगा मामला: उमर खालिद ने तिहाड़ जेल में किया सरेंडर, मां की सर्जरी के लिए मिली थी 4 दिन की अंतरिम जमानत - Uttaranchal Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjlIZTZGeHNjODk4OTdFcmZ2TW5zU09RNmtCOXU0TzFJZktzcEZwc3EyZ3Y4UTVmSzBRQzJZRU1pVGVLVVBzTFRuc1NqSlpteE1maGRaRlVVUFpiNUpqckd4WWtqVHZheVFzN2EzdlI5U2xWRlBOV3Jid1F1U1BkRmEycUlGenBsTWhTMUlQcU9ZclU2YzBqbVhIeUxfeGgzY1NDMnFtcU1YZENxellJYzJ6QdIBswFBVV95cUxNMjlIZTZGeHNjODk4OTdFcmZ2TW5zU09RNmtCOXU0TzFJZktzcEZwc3EyZ3Y4UTVmSzBRQzJZRU1pVGVLVVBzTFRuc1NqSlpteE1maGRaRlVVUFpiNUpqckd4WWtqVHZheVFzN2EzdlI5U2xWRlBOV3Jid1F1U1BkRmEycUlGenBsTWhTMUlQcU9ZclU2YzBqbVhIeUxfeGgzY1NDMnFtcU1YZENxellJYzJ6QQ?oc=5"
     }
   ],
   "published": false,
@@ -38,30 +78,30 @@
   "topic": "umar khalid",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Tue, 22 Dec 2026 03:30:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 23:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfh0onRZmfqJPiAfqP5Ut1zcrHv9ZpdEe44ykCbwBsCvckz0ajQNvJQOb5N2I",
-    "source": "Live Law",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGVODri8jKOuX5xtOh2_L5UywOrW57fRlHRF7E2-PkN70-UvrAenqaBvNrxHI",
+    "source": "Inshorts",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Delhi Riots Larger Conspiracy Case: Court Grants 4-Day Interim Bail To Umar Khalid To Visit Ailing Mother",
-        "source": "Live Law",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfh0onRZmfqJPiAfqP5Ut1zcrHv9ZpdEe44ykCbwBsCvckz0ajQNvJQOb5N2I"
+        "title": "Umar Khalid surrenders at Tihar after interim bail ends | Tap to know more | Inshorts",
+        "source": "Inshorts",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGVODri8jKOuX5xtOh2_L5UywOrW57fRlHRF7E2-PkN70-UvrAenqaBvNrxHI"
       },
       {
-        "title": "What Umar Khalid’s T-shirt said when he walked out of Tihar on interim bail?",
-        "source": "ThePrint",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXab1vLO0tx0mVw3ImvtaX8-BcCrcV0ZiyazwvxlXlnEwxkmYDgbFvR-7deXc"
+        "title": "Umar Khalid surrenders at Tihar Jail after four-day interim bail",
+        "source": "The Economic Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkoe6QQXAqZmviW--Gq-xQcN5uMW4_oCFV1rQzotSUvzrWViVSiThJaps12p8"
       },
       {
-        "title": "Watch: Umar Khalid gets four-day interim bail as mother set to undergo angiography",
-        "source": "The Hindu",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBanD9Y4HZSv1jzGMye47KPT2cLUZAJ8iKFT0Kg9mYXjoSPhJETJ1H06HXbm4"
+        "title": "2020 Delhi riots accused Umar Khalid surrenders before Tihar Jail after interim bail | Latest News Delhi",
+        "source": "Hindustan Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkUr8wUXFjfyoHV0JIUFrg0ZQXS6_Pg-JAd-6EeRk2ReMaMK7CJtpROUEpJBw"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2026-12-26",
   "slug": "bbae0feebd53d4d8",
-  "created_at": "2026-12-22T17:52:10.553790+05:30"
+  "created_at": "2026-12-26T13:58:20.637243+05:30"
 }

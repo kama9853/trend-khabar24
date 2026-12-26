@@ -1,0 +1,66 @@
+{
+  "title": "Operaciones aéreas en el Reino Unido: entre la realidad y la sátira",
+  "description": "Analizamos las informaciones sobre operaciones aéreas en el Reino Unido tras la confusión generada por una publicación satírica del UK Defence Journal.",
+  "category": "Defensa",
+  "image_query": "Royal Air Force aircraft, UK airspace, military aviation",
+  "keywords": [
+    "operaciones aéreas Reino Unido",
+    "UK Defence Journal RAF",
+    "aviación militar británica",
+    "noticias defensa Reino Unido"
+  ],
+  "paragraphs": [
+    "Recientes informaciones sobre una supuesta operación aérea masiva en los cielos británicos han generado confusión. Según reportes de Nacionale, el UK Defence Journal publicó una noticia sobre una operación de la Real Fuerza Aérea (RAF) que resultó ser una broma o sátira, destinada a criticar el plan de inversión en defensa Ajax.",
+    "La falta de veracidad en el reporte inicial del UK Defence Journal ha sido señalada por otros medios, aclarando que no se trató de una operación militar real. Por otro lado, el sector aeronáutico británico enfrenta desafíos reales, como la reciente entrada en administración del fabricante Airlander 10 tras no lograr recaudar 166 millones de dólares, según informó Aviacionline."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "UK Defence Journal - Massive aerial operation in British skies overnight",
+      "url": "https://ukdefencejournal.org.uk/massive-aerial-operation-in-british-skies-overnight/"
+    },
+    {
+      "title": "Nacionale - Why did the UK Defence Journal publish a fake RAF Christmas operation? The real rows behind the jokes",
+      "url": "https://www.nacionale.com/en/articles/what-was-uk-defence-journal-christmas-spoof-mocking-ajax-defence-investment-plan"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aerial operations over united kingdom",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA-cKLsUqe-kUNerU7MUKp_L_SbcnEhEH2lyCSKAYOKSAe2rcW54HmSAGvCQo",
+    "source": "UK Defence Journal",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Massive aerial operation in British skies overnight",
+        "source": "UK Defence Journal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA-cKLsUqe-kUNerU7MUKp_L_SbcnEhEH2lyCSKAYOKSAe2rcW54HmSAGvCQo"
+      },
+      {
+        "title": "Why did the UK Defence Journal publish a fake RAF Christmas operation? The real rows behind the jokes",
+        "source": "Nacionale",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96dbHcrwmyg7z8Farv5A5zunDcWpeFDiKxPCz13UXQZj0qJswItbDxsw1hV8"
+      },
+      {
+        "title": "Secret mission launches tonight as RAF tracks cargo aircraft",
+        "source": "UK Defence Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZi8zpSBkER1t3z4ZNNbPwHjfG3KJgw5u1Hp_1ZXeGmyMYXxMY4dXWXj-fC_s"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "9df38af9fd7ca3ab",
+  "created_at": "2026-12-26T13:49:37.863567+05:30"
+}

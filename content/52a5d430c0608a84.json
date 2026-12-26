@@ -1,0 +1,84 @@
+{
+  "title": "圏央道、雪の影響で相模原IC〜あきる野IC間が通行止めに",
+  "description": "降雪の影響により、圏央道の相模原ICからあきる野ICまでの区間で通行止めが実施されています。解除の見通しは立っていません。",
+  "category": "交通情報",
+  "image_query": "highway snow road closure Japan",
+  "keywords": [
+    "圏央道 通行止め",
+    "圏央道 雪",
+    "相模原IC あきる野IC",
+    "高速道路 通行止め"
+  ],
+  "paragraphs": [
+    "降雪の影響により、圏央道の相模原ICからあきる野ICまでの区間で通行止めが実施されています。複数の報道機関によると、26日午後4時から予防的な措置として通行止めが開始されました。",
+    "現時点において、通行止めの解除見通しは立っていません。高速道路各社は、降雪が予想される地域では冬用タイヤの装着やタイヤチェーンの携行を呼びかけています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    7
+  ],
+  "sources": [
+    {
+      "title": "カナロコ - 圏央道相模原ＩＣ─あきる野ＩＣ間が通行止め 雪の影響、解除見通し立たず - カナロコ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52cktIMTdFUU1ybFExTW1GZzc2VlBMamRrcmVmUjA4M01rMTBPRkZ3X251QUVFWXRQWXFnS3JYdWFCeEZyeGo3cFNSbFBsR2xwbHZNcWx5R3RrVnFqZ3RNRnIzc1ZuSlE?oc=5"
+    },
+    {
+      "title": "47NEWS - 圏央道相模原ＩＣ─あきる野ＩＣ間が通行止め 雪の影響、解除見通し立たず - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zeVpSbmdmYkJneXk2SUF5UWI2d01ZOWVJT19BZ0lfWnl2WVBQemJBb3ptTk0yb2tPNEtsOHdORHIyb0hXb3JFY1hBWQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "圏央道 通行止め",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 25 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiEX1FUOt1Kd6Hzuh7OhnJDjkYovXlCBpss7ueaU15y-FHj8tntj9C45Ev8AE",
+    "source": "ドライバーズサイト",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "降雪のため高速道路では冬用タイヤの装着とタイヤチェーンの携行をお願いします【12月25日（金）～28日（月）】",
+        "source": "ドライバーズサイト",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiEX1FUOt1Kd6Hzuh7OhnJDjkYovXlCBpss7ueaU15y-FHj8tntj9C45Ev8AE"
+      },
+      {
+        "title": "【圏央道】 雪のため 予防的通行止めの見込み 相模原IC〜あきる野IC 26日午後4時から（UTYテレビ山梨）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc81Q6aFbQprvZj63iO5mSkwkj6fBz7ZDJFHrb-rNVvUg47bQh4IrU6WtxoEI"
+      },
+      {
+        "title": "年末年始の交通影響予測 高速道路・鉄道・航空に広く影響 26日と元日は特に警戒 （12月25日更新）",
+        "source": "ウェザーニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE0v8S-y0kUFQf7Qwypg8aA0fBu2RWWAHZ5lAWeY4jBZSLQXQG-zHlXDnHz9c"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "52a5d430c0608a84",
+  "created_at": "2026-12-26T13:39:19.652268+05:30",
+  "image": {
+    "path": "images/52a5d430c0608a84.jpg",
+    "image_version": 18,
+    "alt": "圏央道、雪の影響で相模原IC〜あきる野IC間が通行止めに",
+    "source": "ドライバーズサイト",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 184,
+    "original_height": 274,
+    "output_width": 184,
+    "output_height": 274
+  }
+}

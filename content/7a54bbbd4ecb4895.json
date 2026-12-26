@@ -1,19 +1,19 @@
 {
-  "title": "Bundesrat prüft mögliches Verbot der AfD",
-  "description": "Der deutsche Bundesrat hat die Bildung einer Arbeitsgruppe beschlossen, um die rechtlichen Voraussetzungen für ein mögliches Verbot der Partei Alternative für Deutschland (AfD) zu prüfen.",
+  "title": "Bundestag verabschiedet Gesetzesänderungen zur Arbeitsverpflichtung im Verteidigungsfall",
+  "description": "Der Deutsche Bundestag hat neue Regelungen zur Arbeitsverpflichtung für Bürger im Falle einer Sicherheits- oder Verteidigungsbedrohung beschlossen.",
   "category": "Politik",
-  "image_query": "Bundesrat Germany, AfD logo, German politics",
+  "image_query": "Bundestag building Berlin, German parliament session",
   "keywords": [
-    "Bundesrat AfD Verbot",
-    "AfD Verbotsverfahren",
-    "Alternative für Deutschland",
-    "Politik Deutschland"
+    "Bundestag Arbeitsverpflichtung",
+    "Verteidigungsfall Deutschland",
+    "Gesetzesänderung Sicherheit",
+    "Arbeitsrecht Verteidigung"
   ],
   "paragraphs": [
-    "Der Bundesrat hat den Weg für eine formale Prüfung eines Verbotsverfahrens gegen die Partei Alternative für Deutschland (AfD) geebnet. Wie unter anderem die BBC, DW und ERR berichten, haben die Bundesländer grünes Licht für die Einrichtung einer Arbeitsgruppe gegeben.",
-    "Diese Kommission soll untersuchen, ob die rechtlichen Voraussetzungen für ein Parteiverbot gegeben sind. Die Entscheidung folgt auf eine zunehmende Debatte über die politische Ausrichtung der Partei in Deutschland."
+    "Der Deutsche Bundestag hat Gesetzesänderungen verabschiedet, die es ermöglichen, Bürger im Falle einer Bedrohung der nationalen Sicherheit oder Verteidigung zur Arbeit heranzuziehen. Diese Anpassungen des Arbeitsrechts sollen die Handlungsfähigkeit des Landes in Krisensituationen sicherstellen.",
+    "Während die Deutsche Welle über die rechtlichen Anpassungen berichtet, verbreiten andere Medienberichte, wie etwa die staatliche Nachrichtenagentur BelTA, die Behauptung, die Bundesregierung versuche, Vorbereitungen auf einen bewaffneten Konflikt vor der Bevölkerung geheim zu halten."
   ],
-  "verified": true,
+  "verified": false,
   "requires_review": true,
   "source_ids": [
     1,
@@ -22,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "BBC - Федеральные земли Германии проголосовали за создание комиссии для изучения возможности запрета партии АдГ",
-      "url": "https://www.bbc.com/russian/articles/c5zjrjym09g2o"
+      "title": "DW.com - Бундестаг принял поправки о привлечении граждан к работе в условиях угрозы безопасности и обороны страны",
+      "url": "https://www.dw.com/ru/v-germanii-izmenili-trudovoe-zakonodatelstvo-na-slucaj-vojny/a-80296729"
     },
     {
-      "title": "ERR - Бундесрат в ФРГ дал зеленый свет рассмотрению вопроса о запрете \"Альтернативы для Германии\"",
-      "url": "https://rus.err.ee/1610228963/bundesrat-v-frg-dal-zelenyj-svet-rassmotreniju-voprosa-o-zaprete-alternativy-dlja-germanii"
+      "title": "Новости Беларуси | БелТА - СМИ: власти Германии пытаются скрыть от жителей страны подготовку к вооруженному конфликту",
+      "url": "https://belta.by/world/view/smi-vlasti-germanii-pytajutsja-skryt-ot-zhitelej-strany-podgotovku-k-vooruzhennomu-konfliktu-817315-2026/"
     },
     {
-      "title": "DW.com - АдГ пришла к власти в Саксонии-Анхальт, а бундесрат ФРГ поддержал создание группы по ее запрету",
-      "url": "https://www.dw.com/ru/v-germanii-sozdadut-rabocuu-gruppu-dla-izucenia-zapreta-adg/a-80261886"
+      "title": "URA.RU - Welt am Sonntag: власти ФРГ ведут скрытую подготовку к военному конфликту",
+      "url": "https://ura.news/news/1053156381"
     }
   ],
   "published": false,
@@ -40,32 +40,32 @@
   "geo": "DE",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "германия",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Sat, 19 Dec 2026 20:40:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 23:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjJNgz66cs69f0sAxXuLlRi1PhQZuUkwPis49wSkj7XfzIX_-MoMuLTdE-m8w",
-    "source": "BBC",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSokJKeDeGjVDpDQMdTz6TmSP_U58gNrQR5PSNSBqtJ62GXVluTwA_0epJHr6s",
+    "source": "DW.com",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Федеральные земли Германии проголосовали за создание комиссии для изучения возможности запрета партии АдГ",
-        "source": "BBC",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjJNgz66cs69f0sAxXuLlRi1PhQZuUkwPis49wSkj7XfzIX_-MoMuLTdE-m8w"
-      },
-      {
-        "title": "Бундесрат в ФРГ дал зеленый свет рассмотрению вопроса о запрете \"Альтернативы для Германии\"",
-        "source": "ERR",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi5dghk5iLMTFE_4MWAVhPqQvZx5TNjGjUlCgNadMLxJluPpNQfbMVorkk6w4"
-      },
-      {
-        "title": "АдГ пришла к власти в Саксонии-Анхальт, а бундесрат ФРГ поддержал создание группы по ее запрету",
+        "title": "Бундестаг принял поправки о привлечении граждан к работе в условиях угрозы безопасности и обороны страны",
         "source": "DW.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFX6XO1fCqEC3mPCW_Hny4RknaLCg-tFUetyC2IU-rexkF-3hkoNGR1oJ6xDg"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSokJKeDeGjVDpDQMdTz6TmSP_U58gNrQR5PSNSBqtJ62GXVluTwA_0epJHr6s"
+      },
+      {
+        "title": "СМИ: власти Германии пытаются скрыть от жителей страны подготовку к вооруженному конфликту",
+        "source": "Новости Беларуси | БелТА",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1qfUuTJ4ufaSu82YlPdC9gQx3uMr8PUtpEaLdgKEHakE-cvDG07-DkHE7h5k"
+      },
+      {
+        "title": "Welt am Sonntag: власти ФРГ ведут скрытую подготовку к военному конфликту",
+        "source": "URA.RU",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnct3nUyp1ihaARUpR50BfqxtoPARHbMB6ZSTebFX0IOy3EXAV56esE1EyGjo"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "slug": "7a54bbbd4ecb4895",
-  "created_at": "2026-12-20T11:06:50.102110+05:30"
+  "created_at": "2026-12-26T13:43:19.243974+05:30"
 }

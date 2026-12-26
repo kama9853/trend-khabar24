@@ -1,0 +1,89 @@
+{
+  "title": "Mercato ASSE : L'avenir de Zuriko Davitashvili au cœur des discussions",
+  "description": "Alors que le mercato approche, le joueur de l'AS Saint-Étienne Zuriko Davitashvili suscite l'intérêt de plusieurs clubs, dont le Stade Rennais.",
+  "category": "Sport",
+  "image_query": "Zuriko Davitashvili AS Saint-Etienne football player",
+  "keywords": [
+    "Mercato ASSE",
+    "Zuriko Davitashvili",
+    "Transfert Saint-Etienne",
+    "Stade Rennais mercato"
+  ],
+  "paragraphs": [
+    "Le milieu offensif de l'AS Saint-Étienne, Zuriko Davitashvili, fait l'objet de nombreuses spéculations à l'approche de la période des transferts. Selon Foot01, le Stade Rennais figurerait parmi les clubs intéressés par le profil du joueur stéphanois.",
+    "Parallèlement, des discussions auraient eu lieu entre le joueur et l'entraîneur Olivier Riera, comme le rapporte EVECT.fr. Concernant sa valeur marchande, DailyMercato indique que le prix du joueur est désormais estimé à plus de 10 millions d'euros, une évolution par rapport aux 20 millions d'euros évoqués l'été dernier."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Foot01 - Rennes dans la boucle pour recruter Zuriko Davitashvili",
+      "url": "https://www.foot01.com/st-etienne/rennes-dans-la-boucle-pour-recruter-zuriko-davitashvili"
+    },
+    {
+      "title": "DailyMercato - Mercato ASSE : Davitashvili, de 20 M€ l'été dernier à plus de 10 M€",
+      "url": "https://www.dailymercato.com/news/mercato-asse-davitashvili-prix-10-millions-riera"
+    },
+    {
+      "title": "EVECT.fr - Mercato - Riera a échangé avec Davitashvili",
+      "url": "https://www.envertetcontretous.fr/articles/mercato-riera-a-echange-avec-davitashvili--76636-1.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "saint etienne",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 25 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS361Jhx7xs37dsUumChRkrSydxqSFRfv4c8VpUUkipKa0JtFngx_hi3NWjLM4",
+    "source": "Foot01",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rennes dans la boucle pour recruter Zuriko Davitashvili",
+        "source": "Foot01",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS361Jhx7xs37dsUumChRkrSydxqSFRfv4c8VpUUkipKa0JtFngx_hi3NWjLM4"
+      },
+      {
+        "title": "Mercato ASSE : Davitashvili, de 20 M€ l'été dernier à plus de 10 M€",
+        "source": "DailyMercato",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl8IhLefKRSYw4P97LmEw59Lx1Gt_jGx0TnlHJSAy7RNmJ-gFsD737dE0eyV8"
+      },
+      {
+        "title": "Mercato - Riera a échangé avec Davitashvili",
+        "source": "EVECT.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9SX22C9DXsdq8oZ8YVHJMTdQlppML3GQOi4LE2fQNybzftXIUzXvOx72sX4k"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "62e1f3b4953307fd",
+  "created_at": "2026-12-26T13:56:32.178463+05:30",
+  "image": {
+    "path": "images/62e1f3b4953307fd.jpg",
+    "image_version": 18,
+    "alt": "Mercato ASSE : L'avenir de Zuriko Davitashvili au cœur des discussions",
+    "source": "Foot01",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

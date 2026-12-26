@@ -1,32 +1,32 @@
 {
-  "title": "केरल में अनोखे घरों की चर्चा: एक में 40 फीट ऊंची सीलिंग, तो दूसरे में 'एन्टे वीडु' परियोजना का लाभ",
-  "description": "केरल के दो अलग-अलग घरों की खबरें चर्चा में हैं, जिनमें एक अपनी 40 फीट ऊंची सीलिंग के लिए प्रसिद्ध है, जबकि दूसरी खबर 'एन्टे वीडु' परियोजना के तहत एक परिवार को घर मिलने से जुड़ी है।",
-  "category": "Lifestyle",
-  "image_query": "modern Kerala house architecture, interior design, housing project handover",
+  "title": "केरल में किराए का घर ढूंढने के बहाने महिला से यौन उत्पीड़न, आरोपी गिरफ्तार",
+  "description": "केरल में एक व्यक्ति को किराए का घर देखने के बहाने महिला के साथ यौन उत्पीड़न करने के आरोप में गिरफ्तार किया गया है। घटना के समय महिला घर पर अकेली थी।",
+  "category": "Crime",
+  "image_query": "Kerala police station, crime investigation, Indian house exterior",
   "keywords": [
-    "केरल में आधुनिक घर",
-    "एन्टे वीडु परियोजना",
-    "आर्किटेक्चर डिजाइन",
-    "केरल हाउसिंग प्रोजेक्ट"
+    "केरल अपराध समाचार",
+    "किराए का घर ढूंढने के बहाने यौन उत्पीड़न",
+    "महिला सुरक्षा केरल",
+    "आरोपी गिरफ्तार"
   ],
   "paragraphs": [
-    "मनोरमा ऑनलाइन की रिपोर्ट के अनुसार, केरल में एक ऐसा घर चर्चा का विषय बना हुआ है जिसकी सीलिंग की ऊंचाई 40 फीट है। इस ट्रॉपिकल मॉडर्न हाउस का डिजाइन अपनी विशाल ऊंचाई के कारण लोगों का ध्यान आकर्षित कर रहा है।",
-    "वहीं दूसरी ओर, मातृभूमि की रिपोर्ट के मुताबिक, 'एन्टे वीडु' (Ente Veedu) आवास परियोजना के तहत गफूर और उनके परिवार को एक नया घर सौंपा गया है। इस परियोजना के माध्यम से परिवार को उनका अपना सपनों का घर प्राप्त हुआ है।"
+    "एशियानेट न्यूज और पथानामथिट्टा मीडिया की रिपोर्ट के अनुसार, केरल में एक व्यक्ति को एक महिला के साथ यौन उत्पीड़न करने के आरोप में गिरफ्तार किया गया है। पुलिस के मुताबिक, आरोपी ने किराए का घर ढूंढने के बहाने महिला के घर में प्रवेश किया था।",
+    "घटना के समय महिला घर पर अकेली थी क्योंकि उसकी पत्नी प्रसव के बाद की देखभाल के लिए अपने मायके गई हुई थी। पुलिस मामले की जांच कर रही है।"
   ],
-  "verified": false,
-  "requires_review": false,
+  "verified": true,
+  "requires_review": true,
   "source_ids": [
-    1,
-    2
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "Manorama Online - ഉള്ളിൽ 40 അടി ഉയരമുള്ള വമ്പൻ സീലിങ്; ഇങ്ങനെയൊരു വീട് നിങ്ങൾ കണ്ടിട്ടുണ്ടാകില്ല; വിഡിയോ",
-      "url": "https://www.manoramaonline.com/homestyle/dream-home/2026/12/22/tropical-modern-house-mannanam-swapnaveedu.html"
+      "title": "Asianet News Malayalam - ഭാര്യ പ്രസവശുശ്രൂഷയ്ക്കായി സ്വന്തം വീട്ടിൽ, വാടക വീട് അന്വേഷിക്കാനെന്ന പേരിലെത്തി ലൈംഗികാതിക്രമം, യുവാവ് പിടിയിൽ",
+      "url": "https://www.asianetnews.com/crime-news/wife-in-maternal-home-for-postnatal-care-man-arrested-for-sexual-assault-pretext-of-looking-for-rental-house-articleshow-hbsu5pi"
     },
     {
-      "title": "Mathrubhumi - എന്റെ വീട് സ്വപ്നക്കൂടായി; ഗഫൂറും കുടുംബവും ‘ഹാപ്പി’ | എന്റെ വീട് പദ്ധതി: ഗഫൂറിനും കുടുംബത്തിനും സ്വപ്നഭവനം കൈമാറി",
-      "url": "https://www.mathrubhumi.com/malappuram/news/ente-veedu-housing-project-hands-over-home-to-gafoor-cherukavu-localy3forfoi"
+      "title": "Pathanamthitta Media - പ്രസവശുശ്രൂഷയ്ക്കായി ഭാര്യ സ്വന്തം വീട്ടിലായിരുന്ന സമയത്ത് ലൈംഗികാതിക്രമം ; വാടക വീട് അന്വേഷിക്കാനെത്തിയ യുവാവ് അറസ്റ്റിൽ",
+      "url": "https://pathanamthittamedia.com/wife-at-maternal-home-for-postnatal-care-youth-arrested-for-sexual-assault-after-posing-as-house-hunter/"
     }
   ],
   "published": false,
@@ -37,7 +37,7 @@
   "topic": "വീട്",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Thu, 24 Dec 2026 21:00:00 -0800",
+  "trend_date": "Fri, 25 Dec 2026 23:40:00 -0800",
   "trend_image_reference": {
     "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQigNpsZRHdBZsa_rMc_lKhQ-LRA2VlAcnwxAMJKFnymP2HIYrk5ZHs7nJyrEw",
     "source": "Manorama Online",
@@ -49,18 +49,18 @@
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQigNpsZRHdBZsa_rMc_lKhQ-LRA2VlAcnwxAMJKFnymP2HIYrk5ZHs7nJyrEw"
       },
       {
-        "title": "എന്റെ വീട് സ്വപ്നക്കൂടായി; ഗഫൂറും കുടുംബവും ‘ഹാപ്പി’ | എന്റെ വീട് പദ്ധതി: ഗഫൂറിനും കുടുംബത്തിനും സ്വപ്നഭവനം കൈമാറി",
-        "source": "Mathrubhumi",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC8umfc5sbQERXCSwk3eL7iwV_beNXDxSCX2cFwlNuw4IDtMm2UippELtCdrM"
+        "title": "ഭാര്യ പ്രസവശുശ്രൂഷയ്ക്കായി സ്വന്തം വീട്ടിൽ, വാടക വീട് അന്വേഷിക്കാനെന്ന പേരിലെത്തി ലൈംഗികാതിക്രമം, യുവാവ് പിടിയിൽ",
+        "source": "Asianet News Malayalam",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAFySAbzBBjIAGVo7erTRW3HynRISueIEStJ0lZeqzZ-fR3HO_SlSFl_mR3W8"
       },
       {
-        "title": "അഞ്ചു കുടുംബങ്ങൾ ഇനി ‘എന്റെ വീടിന്റെ’ തണലിൽ | എന്റെ വീട് പദ്ധതി: ആലപ്പുഴയിൽ അഞ്ചു കുടുംബങ്ങൾക്ക് താക്കോൽ കൈമാറി",
-        "source": "Mathrubhumi",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNMEPz52QQGV9Aa6tpBorQpTZOxIcLgx5YxyA0wh9j8U6dHNTYAZf2p2y-Gyg"
+        "title": "പ്രസവശുശ്രൂഷയ്ക്കായി ഭാര്യ സ്വന്തം വീട്ടിലായിരുന്ന സമയത്ത് ലൈംഗികാതിക്രമം ; വാടക വീട് അന്വേഷിക്കാനെത്തിയ യുവാവ് അറസ്റ്റിൽ",
+        "source": "Pathanamthitta Media",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAEWYUV89TwKdk8qjqi9zXw302CKVMTG73Zmz4fj3yDkSdgeE4W1VWU9STQI0"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "2a48bd40881cac99",
-  "created_at": "2026-12-25T11:19:37.967898+05:30"
+  "created_at": "2026-12-26T13:51:25.955567+05:30"
 }

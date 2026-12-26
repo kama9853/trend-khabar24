@@ -1,0 +1,89 @@
+{
+  "title": "مواجهة مرتقبة بين جنوب أفريقيا وإنجلترا في الاختبار الثاني للكريكيت",
+  "description": "تستعد جنوب أفريقيا لمواجهة إنجلترا في الاختبار الثاني للكريكيت، حيث يسعى المنتخب الإنجليزي لكسر هيمنة أصحاب الأرض في ملعب سوبر سبورت بارك.",
+  "category": "رياضة",
+  "image_query": "South Africa vs England cricket match, SuperSport Park Centurion",
+  "keywords": [
+    "جنوب أفريقيا ضد إنجلترا",
+    "اختبار الكريكيت الثاني",
+    "مباراة جنوب أفريقيا وإنجلترا",
+    "ملعب سوبر سبورت بارك"
+  ],
+  "paragraphs": [
+    "تتجه الأنظار نحو الاختبار الثاني للكريكيت بين منتخبي جنوب أفريقيا وإنجلترا، حيث يطمح المنتخب الإنجليزي إلى تحقيق نتيجة إيجابية خارج أرضه، بينما تسعى جنوب أفريقيا لاستغلال ميزة اللعب على أرضها في ملعب سوبر سبورت بارك بمدينة سنتشوريون.",
+    "ووفقاً لتقارير صحفية، دعا اللاعب جو روت فريقه إلى تبني أسلوب لعب مرن لمواجهة التحديات، في حين يركز المنتخب الجنوب أفريقي على تعزيز سجله القوي في ملعب سنتشوريون المعروف بكونه حصناً للفريق، وذلك وفقاً لما أوردته مصادر مثل 'كريسينفو' و'ذا غارديان'."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+      "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview"
+    },
+    {
+      "title": "The Guardian - Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback"
+    },
+    {
+      "title": "NewsBytes - Decoding South Africa's Test record at SuperSport Park, Centurion",
+      "url": "https://www.newsbytesapp.com/news/sports/sa-s-test-record-at-supersport-park-centurion/story"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sa vs eng",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 25 Dec 2026 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js"
+      },
+      {
+        "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmCuuONxDVpMuixbg7a4nJ3FIF2v3u6LtMOGSMAYCZffwdqRnHVyTtXgQ5ZKE"
+      },
+      {
+        "title": "Decoding South Africa's Test record at SuperSport Park, Centurion",
+        "source": "NewsBytes",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm0CGL9hDv2MnIsPTyCVe9mGzQoV9SrLTfL3B7A-JxOj6_w_aaYYCmtKSH5hc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "59fc0a3a93770e03",
+  "created_at": "2026-12-26T13:39:11.212360+05:30",
+  "image": {
+    "path": "images/59fc0a3a93770e03.jpg",
+    "image_version": 18,
+    "alt": "مواجهة مرتقبة بين جنوب أفريقيا وإنجلترا في الاختبار الثاني للكريكيت",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
