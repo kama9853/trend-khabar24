@@ -1,0 +1,81 @@
+{
+  "title": "Drame à Ploemeur : deux personnes décédées sur une plage du Morbihan",
+  "description": "Un tragique accident a coûté la vie à deux personnes sur une plage du Morbihan la veille de Noël, lors d'un incident lié aux grandes marées.",
+  "category": "Faits divers",
+  "image_query": "Atlantic ocean waves, Brittany coastline, rescue operation, beach safety",
+  "keywords": [
+    "noyade Morbihan",
+    "drame Ploemeur",
+    "grandes marées Bretagne",
+    "accident plage Noël"
+  ],
+  "paragraphs": [
+    "Un drame s'est produit la veille de Noël sur une plage de Ploemeur, dans le Morbihan. Selon plusieurs sources, dont Franceinfo, Ouest-France et Actu17, deux personnes ont perdu la vie après avoir été emportées par les vagues dans un contexte de grandes marées.",
+    "Les circonstances rapportées indiquent qu'une femme a été initialement emportée par une vague. Un jeune homme, tentant de lui porter secours, a également été happé par l'eau, les deux victimes succombant finalement à la noyade, comme le précise Nice-Matin et ici.fr."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - Grandes marées : deux promeneurs meurent emportés par les vagues la veille de Noël à Ploemeur",
+      "url": "https://www.franceinfo.fr/faits-divers/noyades/grandes-marees-deux-promeneurs-meurent-emportes-par-les-vagues-la-veille-de-noel-a-ploemeur_8344634.html"
+    },
+    {
+      "title": "Nice-Matin - Un jeune homme se jette à l’eau pour sauver une femme emportée par une vague en Bretagne, tous deux meurent la veille de Noël",
+      "url": "https://www.nicematin.com/faits-divers/un-jeune-homme-se-jette-a-l-eau-pour-sauver-une-femme-emportee-par-une-vague-en-bretagne-tous-deux-meurent-la-veille-de-noel-10781580"
+    },
+    {
+      "title": "Ouest-France - VIDÉO. Deux personnes se noient la veille de Noël sur cette plage du Morbihan réputée dangereuse",
+      "url": "https://www.ouest-france.fr/bretagne/ploemeur-56270/video-deux-personnes-se-noient-la-veille-de-noel-sur-cette-plage-du-morbihan-reputee-dangereuse-43dda6e4-32cf-4ffe-a54d-d72c2872d799"
+    },
+    {
+      "title": "Actu17 - Deux morts sur une plage du Morbihan : une femme emportée par une vague, un jeune homme se noie en lui portant secours - Actu17",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWkNfNUloR2hWNDk3akFUUXh5RGdoWnBfQ0x4YzRWeTUzUXZYelk4WEN2RFN1eWpxS1ZpR1dKNk1TcHpuZ0dmSlR6emVhMnM4MkNyX1VhYjk0M3I3TmxkX3pqOXFHMDJmcGRfRWFiNnRwQWZldVpac0lmUWp0MGYydFdhVUd0eUI4Rnh5ZlM2U2hFU2Fac2xkeW03Vk94UVU4TTlleURYV3l0YWI2VVRPYWt2WnI5ZTJsNF84N0Q3RUd4ak1mTG00endzOG5Xd2QydFdxcm9tNUowTi1DR0RxYVU2ZUdBUQ?oc=5"
+    },
+    {
+      "title": "ici.fr - Vague \"scélérate\", tentative de sauvetage, plage artificielle : ce que l'on sait de la double noyade dans le Morbihan - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNVVtZ213TUpaVF8zdGlZVjlsNzFMQVRKSnNyYTBtSnNYMHJYaTVtV2hKVWRpQWJBSnNJZWlpaVJGM1NjTndrUHR1c1R0OERYM1JGLVkyRUl2OXJTM244eF81WlVLWTh2SkVJZGwxRDZuSzNOTHMtbFhGTXgxNTVvS2xDbF9OeWFLajFxN3pOMEYxY2xOdTU1cnhmTFlIdkRSclNmeGlWRXAxZU9HWG5TdkFMNmMteFdzUHIxdk1iYlkyZzBwbmlENkx0cGpubTFtQkxzRmR4amhVcGlVVGphRTFDWW9oSG5VQ0I4NzlxYnE4a0tydHZNdkoza0k?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "plage",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sat, 26 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx918xYTxoHi0l1bWx4r-kQJj3e5qL5JiNMaVY9Sw5L6CL4ByNJHPXx9qRcAw",
+    "source": "franceinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Grandes marées : deux promeneurs meurent emportés par les vagues la veille de Noël à Ploemeur",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx918xYTxoHi0l1bWx4r-kQJj3e5qL5JiNMaVY9Sw5L6CL4ByNJHPXx9qRcAw"
+      },
+      {
+        "title": "Un jeune homme se jette à l’eau pour sauver une femme emportée par une vague en Bretagne, tous deux meurent la veille de Noël",
+        "source": "Nice-Matin",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR034zXg3aGMWe0MkPTxP7X14PiDax_4ztAmzyIdNni_0JpyA8p0BdDdmLUN5M"
+      },
+      {
+        "title": "VIDÉO. Deux personnes se noient la veille de Noël sur cette plage du Morbihan réputée dangereuse",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRn8Eisn9Syo1bDj0fOnOy7E24F1dL1WTh2xjOQnsseSh-XMazkf2nv-6wqhR4"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "678c0be37c923e0e",
+  "created_at": "2026-12-26T22:14:17.263377+05:30"
+}

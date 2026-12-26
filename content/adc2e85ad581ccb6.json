@@ -1,0 +1,90 @@
+{
+  "title": "अहमदाबाद में मौसम का मिजाज: तापमान में गिरावट और ठंड का असर",
+  "description": "अहमदाबाद और गुजरात के अन्य हिस्सों में तापमान में गिरावट दर्ज की गई है। जानिए मौसम विभाग के पूर्वानुमान और ठंड की स्थिति के बारे में ताजा अपडेट।",
+  "category": "मौसम",
+  "image_query": "Ahmedabad city winter weather, cold wave in Gujarat, temperature drop",
+  "keywords": [
+    "अहमदाबाद मौसम",
+    "गुजरात में ठंड",
+    "अहमदाबाद तापमान",
+    "गुजरात कोल्ड वेव",
+    "मौसम का हाल"
+  ],
+  "paragraphs": [
+    "अहमदाबाद और गुजरात के विभिन्न हिस्सों में तापमान में गिरावट देखी जा रही है। 'देश गुजरात' की रिपोर्ट के अनुसार, राज्य में रातें ठंडी हो गई हैं और तापमान 7 डिग्री सेल्सियस तक गिर गया है।",
+    "वहीं, 'अहमदाबाद मिरर' के अनुसार, छह सक्रिय मौसम प्रणालियों के प्रभाव से तापमान में 2 से 3 डिग्री सेल्सियस की और कमी आने की संभावना है। 'गुजरात समाचार' ने भी संकेत दिया है कि अहमदाबाद में तापमान 11 डिग्री सेल्सियस के आसपास रहने का अनुमान है, जबकि भुज और राजकोट जैसे शहरों में पारा 10 डिग्री से नीचे जा सकता है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Ahmedabad Mirror - 6 weather systems to bring mercury down by 2 to 3 °C",
+      "url": "https://www.ahmedabadmirror.com/6-weather-systems-to-bring-mercury-down-by-2-to-3-c/81928748.html"
+    },
+    {
+      "title": "DeshGujarat - Gujarat Sees Chilly Nights as Temperatures Drop to 7°C",
+      "url": "https://deshgujarat.com/2026/12/26/gujarat-sees-chilly-nights-as-temperatures-drop-to-7c/"
+    },
+    {
+      "title": "Gujarat Samachar - Cold Wave Watch: Bhuj and Rajkot Could Slip Below 10°C, Ahm…",
+      "url": "https://english.gujaratsamachar.com/news/gujarat/cold-wave-watch-bhuj-and-rajkot-could-slip-below-10c-ahmedabad-near-11c-30228164085"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ahmedabad weather",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 08:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQavSbUdKwvZvUlCe7HUJe6jO88mmwfgyTZlDv-3O8vvkaSrjuI7dC2E3rYm0Y",
+    "source": "Ahmedabad Mirror",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "6 weather systems to bring mercury down by 2 to 3 °C",
+        "source": "Ahmedabad Mirror",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQavSbUdKwvZvUlCe7HUJe6jO88mmwfgyTZlDv-3O8vvkaSrjuI7dC2E3rYm0Y"
+      },
+      {
+        "title": "Gujarat Sees Chilly Nights as Temperatures Drop to 7°C",
+        "source": "DeshGujarat",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgmeQ2f7bV-SssLy2Ip0BARNbhEVIdIu8dWJpqpUXvyqFvYkz5Am0xiB-MzQ0"
+      },
+      {
+        "title": "Cold Wave Watch: Bhuj and Rajkot Could Slip Below 10°C, Ahm…",
+        "source": "Gujarat Samachar",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-veqj4R3gzqQEz5gFYpyQy9TsZKhu8Iv5SoUTffzAbEVYzgydSpyHe-_E9M0"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "adc2e85ad581ccb6",
+  "created_at": "2026-12-26T22:30:04.065142+05:30",
+  "image": {
+    "path": "images/adc2e85ad581ccb6.jpg",
+    "image_version": 18,
+    "alt": "अहमदाबाद में मौसम का मिजाज: तापमान में गिरावट और ठंड का असर",
+    "source": "Ahmedabad Mirror",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 306,
+    "original_height": 164,
+    "output_width": 306,
+    "output_height": 164
+  }
+}

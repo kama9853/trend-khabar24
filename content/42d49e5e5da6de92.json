@@ -1,0 +1,88 @@
+{
+  "title": "Incendie dans un immeuble à Grenoble : trois studios et la toiture détruits",
+  "description": "Un violent incendie a ravagé le dernier étage d'un immeuble situé dans le centre-ville de Grenoble, détruisant trois studios et la toiture.",
+  "category": "Faits divers",
+  "image_query": "firefighters extinguishing building fire, Grenoble city, emergency services",
+  "keywords": [
+    "incendie immeuble Grenoble",
+    "feu Grenoble rue Paul-Bert",
+    "actualité Grenoble incendie"
+  ],
+  "paragraphs": [
+    "Un violent incendie s'est déclaré dans un immeuble situé dans le centre de Grenoble, ravageant le dernier étage de la structure. Selon les informations rapportées par Le Dauphiné Libéré et Grenoble Mag, le sinistre a entraîné la destruction de trois studios ainsi que de la toiture du bâtiment.",
+    "L'intervention des secours s'est concentrée sur cet immeuble situé à proximité de la place Victor-Hugo, rue Paul-Bert. Si les dégâts matériels sont importants, aucun bilan humain n'a été précisé dans les rapports immédiats des sources locales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "ici.fr - Grenoble : incendie dans un immeuble, le quatrième étage ravagé par les flammes - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeDRsN0xDS2cxODJUaHE4UC02c0ZPbWwzZGdXbVlVQkViS0I1TzNST3NraHBzUWZqNTl5eV9rYm5iNzhPbzc5TkN2N1owNE1lOHRGWWpVbnlaY0ExRkdoVkdnQ2FqSVVDNlZBblZ1N0o3V2hmT0dMOTV4ZkREWlFET3NDdll4M2hFSGs4Q2VMY1NacVhRcEJDaHluQmRHLVdhT25IR2hZYWpRcm1ZSE5lVkVObGdJaVNQa19qM1FjTWZLNVdtYmhZcmVWTXRhMUx6bkFUaUpHVkYyUQ?oc=5"
+    },
+    {
+      "title": "Grenoble Mag - Grenoble : un incendie ravage le dernier étage d'un immeuble de la rue Paul-Bert, près de la place Victor-Hugo - Grenoble Mag",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWxFUzNYbVlacVEyMEV1VnlLVVlhOVFNYXNGYjFfYUR3T2VDa05zQ0Nsclk5R0VtQXZCTlpLcWdhRzJWdUp4dE92LUNXQmxhdTY0aTNONkdEdHR4dzg5cGFRdThQQTlsWWpHMVY5U2ZtLWlXeUNQUmlBUU4wanhKQ0hndzBxSHhOcmktQVJzLVAwUWxRdlNpdHdUNXNKamYtTFhxN0ZENE42LUpiWUxZWFJfV0lmZ3ZCbkhaMA?oc=5"
+    },
+    {
+      "title": "Le Dauphiné Libéré - Isère. Un violent incendie détruit trois studios et la toiture d’un immeuble dans le centre de Grenoble - Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRl9ZaElCcm52UmhrcElqcG5tNklqQjU3cFVUOWpwcXV1eWNMd3FTcGRxWEIyTXJoeXBFNHg4a21xdFNSeUpkTGhnOG5sQzFrTkZYY1lpUEtpMHg5ZXdRc0FhelZvQkpRSG5fcFVNQm94N1pWTTFwU001eE1xSjZackFpMUZDUk5MVlpyUUJqSDVqSjI5dzFpQV9VcS05ZkhPSV80dWdGYkhUT0hrbThHY2NjM015Y2k2UjVZSUl6UkpKSm5oZ1hwZFA4WVpvNkx1b1ZjWlA3aDBwXzl5TEpKSzlleEI?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "immeuble",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 08:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo_Zx1tcK4_hzJFSl3E08Yvn2ojNmBroSwqrMs1FLAA6wekFvC8qDLOC6x0ZE",
+    "source": "Actu.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un incendie se déclare dans un immeuble de Toulouse, les pompiers évacuent 50 personnes et évitent le pire",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo_Zx1tcK4_hzJFSl3E08Yvn2ojNmBroSwqrMs1FLAA6wekFvC8qDLOC6x0ZE"
+      },
+      {
+        "title": "D’épaisses fumées s’échappent de l’immeuble, deux enfants sont introuvables : vive inquiétude lors d’un incendie à Toulouse",
+        "source": "ladepeche.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJMoxh7fY---1bjcXZ4qxQ6eqVcCYBjddEomblmI4XkKPj0T5yk8oBSX12AI"
+      },
+      {
+        "title": "Un incendie se déclare dans un immeuble de Toulouse, les pompiers évacuent 50 personnes et évitent le pire",
+        "source": "Head Topics",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWFZkAqw2VW4y3DtIjln-lBIrmYqegPW86bzhKeU7OZUCgsE7a-bSAgKYlBVo"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "42d49e5e5da6de92",
+  "created_at": "2026-12-26T22:25:15.681634+05:30",
+  "image": {
+    "path": "images/42d49e5e5da6de92.jpg",
+    "image_version": 18,
+    "alt": "Incendie dans un immeuble à Grenoble : trois studios et la toiture détruits",
+    "source": "Actu.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

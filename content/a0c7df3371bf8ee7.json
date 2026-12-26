@@ -1,0 +1,71 @@
+{
+  "title": "Fatal Shooting Reported at Mississippi Waffle House on Christmas Day",
+  "description": "Authorities are investigating a deadly shooting at a Waffle House in Mississippi that occurred on Christmas Day, resulting in one death and one injury.",
+  "category": "Crime",
+  "image_query": "Waffle House restaurant building, police tape, crime scene investigation",
+  "keywords": [
+    "Mississippi Waffle House shooting",
+    "Christmas Day shooting",
+    "Waffle House incident",
+    "fatal shooting Mississippi"
+  ],
+  "paragraphs": [
+    "A shooting at a Waffle House in Mississippi on Christmas Day left one person dead and another injured, according to reports from local news outlets. The incident, which occurred during the holiday, is currently under investigation.",
+    "Multiple sources, including the Daily Memphian, WREG.com, and Action News 5, confirmed the fatality and the additional injury resulting from the altercation. Authorities are continuing to look into the circumstances surrounding the event."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Daily Memphian - 1 dead in Christmas morning Waffle House shootout",
+      "url": "https://dailymemphian.com/article/69777/one-dead-in-christmas-waffle-house-shootout-olive-branch"
+    },
+    {
+      "title": "WREG.com - 1 dead, 1 injured in Waffle House shooting on Christmas Day",
+      "url": "https://wreg.com/news/mid-south/argument-leads-to-deadly-shooting-at-ms-waffle-house/"
+    },
+    {
+      "title": "Action News 5 - One dead, one injured after Christmas Day shooting at a Mississippi Waffle House",
+      "url": "https://www.actionnews5.com/2026/12/25/one-dead-one-injured-after-waffle-house-christmas-day-shooting/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "shooting",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 08:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2xNZwypFYzSqHLTU4-bR48mjnu59zGouymjPZaeN1C3aiBm1o4L8eEtEfBeg",
+    "source": "Daily Memphian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "1 dead in Christmas morning Waffle House shootout",
+        "source": "Daily Memphian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2xNZwypFYzSqHLTU4-bR48mjnu59zGouymjPZaeN1C3aiBm1o4L8eEtEfBeg"
+      },
+      {
+        "title": "1 dead, 1 injured in Waffle House shooting on Christmas Day",
+        "source": "WREG.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYm8gNJko8NDtIum4PEksJbG6ONU5MMQDotAGLaI608farEy_RBj_QzxMFTIY"
+      },
+      {
+        "title": "One dead, one injured after Christmas Day shooting at a Mississippi Waffle House",
+        "source": "Action News 5",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpuzkV7eOyWPmzmjC55en7NKCPeCUk9QDa7jOJJijSah9vwQmHHZfHpmnUq9s"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "a0c7df3371bf8ee7",
+  "created_at": "2026-12-26T22:28:37.391446+05:30"
+}
