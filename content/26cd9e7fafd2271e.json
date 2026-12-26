@@ -1,0 +1,89 @@
+{
+  "title": "Thomas „Icke“ Häßler eröffnet eigene Kneipe „Ickes Rumpelkiste“",
+  "description": "Der ehemalige Fußball-Weltmeister Thomas Häßler hat seine Stammkneipe übernommen und unter dem Namen „Ickes Rumpelkiste“ neu eröffnet.",
+  "category": "Sport",
+  "image_query": "Thomas Häßler football player, Ickes Rumpelkiste pub",
+  "keywords": [
+    "Thomas Häßler",
+    "Icke Häßler Kneipe",
+    "Ickes Rumpelkiste",
+    "Thomas Häßler Gastronomie"
+  ],
+  "paragraphs": [
+    "Der ehemalige Fußball-Weltmeister Thomas „Icke“ Häßler hat ein neues berufliches Kapitel aufgeschlagen. Wie unter anderem „Die Welt“, „upday“ und „der Freitag“ berichten, hat der frühere Nationalspieler seine Stammkneipe übernommen.",
+    "Das Lokal trägt nun den Namen „Ickes Rumpelkiste“. Bei der Eröffnung sorgte laut Medienberichten ein Überraschungsgast für emotionale Momente bei dem ehemaligen Profisportler."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "WELT - Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister",
+      "url": "https://www.welt.de/sport/fussball/article6b21ab01f68742fe093f0f54/icke-haessler-ist-jetzt-kneipenwirt-ein-ueberraschungsgast-ruehrt-den-weltmeister.html"
+    },
+    {
+      "title": "upday News - Icke Häßler rettet Stammkneipe und eröffnet «Ickes Rumpelkiste»",
+      "url": "https://www.upday.com/de/sport/icke-hassler-rettet-stammkneipe-und-eroffnet-ickes-rumpelkiste/fg18qy5"
+    },
+    {
+      "title": "der Freitag - Was uns hoffen lässt: „Icke“ Häßler hat die Kneipe Rumpelkiste übernommen",
+      "url": "https://www.freitag.de/autoren/der-freitag/was-uns-hoffen-laesst-icke-haessler-hat-die-kneipe-rumpelkisete-uebernommen"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "thomas häßler",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQENfe7GVVlVi1W3jn7J002DzjyCinK_ZstTf-Ymdr7q9xCsf-EgnfuA6MnjdM",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Tränen bei „Icke“ Häßler – Ein Überraschungsgast rührte den Weltmeister",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQENfe7GVVlVi1W3jn7J002DzjyCinK_ZstTf-Ymdr7q9xCsf-EgnfuA6MnjdM"
+      },
+      {
+        "title": "Icke Häßler rettet Stammkneipe und eröffnet «Ickes Rumpelkiste»",
+        "source": "upday News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWVlkrOFKe__PDc6w4TQ6-DSyHF52FAPYw7F4q9ujzB4WXQVKnIA--y-VxEBs"
+      },
+      {
+        "title": "Was uns hoffen lässt: „Icke“ Häßler hat die Kneipe Rumpelkiste übernommen",
+        "source": "der Freitag",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjnmEvG1PlgWhVKw6Cg4VE2IcRLz_OXKVvTW_A6Rn7x12fnTbTUiFyw8Y6XLs"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "26cd9e7fafd2271e",
+  "created_at": "2026-12-26T20:54:02.589120+05:30",
+  "image": {
+    "path": "images/26cd9e7fafd2271e.jpg",
+    "image_version": 18,
+    "alt": "Thomas „Icke“ Häßler eröffnet eigene Kneipe „Ickes Rumpelkiste“",
+    "source": "WELT",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 325,
+    "original_height": 155,
+    "output_width": 325,
+    "output_height": 155
+  }
+}

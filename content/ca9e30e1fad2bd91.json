@@ -1,0 +1,71 @@
+{
+  "title": "Toronto Community Housing Building Evacuated After E-Bike Fire",
+  "description": "Residents of a Toronto Community Housing building were evacuated on Christmas Eve following a fire involving an e-bike in the Moss Park area.",
+  "category": "Local News",
+  "image_query": "Toronto fire truck, Moss Park building, e-bike fire",
+  "keywords": [
+    "Toronto e-bike fire",
+    "Moss Park fire",
+    "Toronto Community Housing fire",
+    "Christmas Eve fire Toronto"
+  ],
+  "paragraphs": [
+    "A Toronto Community Housing building in the Moss Park neighbourhood was evacuated on Christmas Eve after an e-bike caught fire. According to reports from CTV News, CityNews Toronto, and the Toronto Star, the incident prompted an emergency response at the highrise.",
+    "While the fire caused a significant disruption for residents during the holiday, officials confirmed that there were no injuries reported as a result of the blaze."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CTV News - E-bike catches fire on Christmas Eve, TCH building evacuated",
+      "url": "https://www.ctvnews.ca/toronto/article/toronto-community-housing-building-evacuated-christmas-eve-after-e-bike-catches-fire/"
+    },
+    {
+      "title": "CityNews Toronto - No injuries after suspected e-bike fire in Moss Park highrise",
+      "url": "https://toronto.citynews.ca/2026/12/25/no-injuries-after-2-alarm-fire-in-moss-park-highrise/"
+    },
+    {
+      "title": "Toronto Star - Christmas Eve e-bike fire forces evacuation of Moss Park community housing building",
+      "url": "https://www.thestar.com/news/gta/christmas-eve-e-bike-fire-forces-evacuation-of-moss-park-community-housing-building/article_e3696c86-54be-45e4-90c9-ee04f3d74698.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fire",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0GRQPAPKtCxG_GU4-unHq89vIGmvbzQJ8Ux8-8K5KLM6b5jpWqwRdvOCNA1A",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "E-bike catches fire on Christmas Eve, TCH building evacuated",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0GRQPAPKtCxG_GU4-unHq89vIGmvbzQJ8Ux8-8K5KLM6b5jpWqwRdvOCNA1A"
+      },
+      {
+        "title": "No injuries after suspected e-bike fire in Moss Park highrise",
+        "source": "CityNews Toronto",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTL_F5VUqenZjVLOSlFkZ0bDp2V_defAAZdrQzqWCRiQdCojkkwVTqudmTBRv8"
+      },
+      {
+        "title": "Christmas Eve e-bike fire forces evacuation of Moss Park community housing building",
+        "source": "Toronto Star",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcSJ30HDbhZB67jDJsuW3-C9nmMH98qdKC-WAtmGSRHHezaXcSmu2zVZy6CLA"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "ca9e30e1fad2bd91",
+  "created_at": "2026-12-26T20:41:30.504328+05:30"
+}

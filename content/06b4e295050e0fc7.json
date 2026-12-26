@@ -1,0 +1,94 @@
+{
+  "title": "Telstra Mobile Data Outage Impacts NSW and ACT Customers on Boxing Day",
+  "description": "Telstra has restored mobile data services for 4G and 5G customers in New South Wales and the ACT following a widespread outage on Boxing Day.",
+  "category": "Technology",
+  "image_query": "Telstra mobile phone network tower",
+  "keywords": [
+    "Telstra outage NSW",
+    "Telstra data issue ACT",
+    "Telstra 4G 5G outage",
+    "Boxing Day Telstra outage"
+  ],
+  "paragraphs": [
+    "Telstra customers across New South Wales and the Australian Capital Territory experienced significant mobile data disruptions on Boxing Day. The outage, which impacted both 4G and 5G services, also affected users of mobile virtual network operators that rely on the Telstra network, including Aldi and Woolworths Mobile.",
+    "Following the disruption, Telstra confirmed it was investigating the fault and subsequently reported that services were being restored to affected customers. While the company has apologized for the inconvenience, reports indicate that the specific cause of the outage remained under investigation as services began to stabilize."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Telstra services being restored after mobile user issue",
+      "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
+    },
+    {
+      "title": "News.com.au - ‘Issues’: Telstra customers hit by outages",
+      "url": "https://www.news.com.au/breaking-news/telstra-investigates-mobile-data-outage-impacting-4g-and-5g-customers/news-story/0080ae08e16d06de8744e9122d7d8027"
+    },
+    {
+      "title": "Nine.com.au - Telstra customers report issues in NSW and ACT",
+      "url": "https://www.nine.com.au/australia-news/telstra-outage-boxing-day-evening-nsw-and-act-20261226-p61oui.html"
+    },
+    {
+      "title": "EFTM - Telstra data outage in NSW – Affecting Aldi, Woolworths and other carriers - EFTM",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVm5ZNmxIUlNWd3BFMWZ3cmJGWEdwYVhXLWNMb1RINmNoMzNiaHVuX3E0NUNuQkQxRUdWTm9oUU10bHIwRS1zT2ZZVDlJYXBLbzl6ZWJCeXV4a09ZMXFFZDFkcFZ0OWM2aFBldEtQa1dsTk1kbDROYWo4V1Q4cExEaDMxckoyQUVLSEpQdXlsY0R1VHhESjl3WjMwd1RUWmF1eUEzVkdn0gGrAUFVX3lxTE45QnhDQ1dub1RlaTUxTzVOd2ZRaUxBR3lLSThDTmt0Yzhvai1PSERta25oOEl4N0pPYnEzR1FlOGNlXzNIUldHUXFDVWJIaVBYQkRySzBRT2VtZHNTT0dSYXFtSHpnT2hvU2RfNDZuXzY5U1JYVVZBaGtpdTBMYk9fVXZOdkgxYzVPNU1fQWZTZlBqZ2J0R244bkJnT3NQakVvUXA2RDhGRGRBdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "telstra nsw act data issue",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Sat, 26 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXEcqDj4PyaWGh6kdYJPcf6uKOVQburfkskBdoSQ2XyVC5cnubK0vhS6ZNWCc",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Telstra services being restored after mobile user issue",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXEcqDj4PyaWGh6kdYJPcf6uKOVQburfkskBdoSQ2XyVC5cnubK0vhS6ZNWCc"
+      },
+      {
+        "title": "‘Issues’: Telstra customers hit by outages",
+        "source": "News.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs1PG6FWtM-uPuonCpmPQ3dvwx3r0RJLTBjdRGZF6FGIUHxelLow6Tq4MWYtE"
+      },
+      {
+        "title": "Telstra customers report issues in NSW and ACT",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRrz7vDyJSUUuSKUrzhN5bPArmgFaYlL8F0vetArjnDRt3n_CwPVO8mfKxKMc"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "06b4e295050e0fc7",
+  "created_at": "2026-12-26T20:27:37.033384+05:30",
+  "image": {
+    "path": "images/06b4e295050e0fc7.jpg",
+    "image_version": 18,
+    "alt": "Telstra Mobile Data Outage Impacts NSW and ACT Customers on Boxing Day",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

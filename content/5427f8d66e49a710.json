@@ -1,0 +1,90 @@
+{
+  "title": "Wirtschaftslage in Deutschland: Sorge vor Job-Beben und Fachkräftemangel",
+  "description": "Aktuelle Berichte deuten auf eine angespannte wirtschaftliche Lage in Deutschland hin, geprägt von Sorgen um den Arbeitsmarkt und einem anhaltenden Fachkräftemangel.",
+  "category": "Wirtschaft",
+  "image_query": "German economy, job market, office building, business news",
+  "keywords": [
+    "Wirtschaftslage Deutschland",
+    "Arbeitsmarkt Deutschland",
+    "Fachkräftemangel Osten",
+    "Job-Beben Deutschland",
+    "Firmenpleiten Sachsen-Anhalt"
+  ],
+  "paragraphs": [
+    "Die wirtschaftliche Stimmung in Deutschland ist zum Jahreswechsel von Unsicherheit geprägt. Wie FOCUS online berichtet, blicken viele Beobachter mit Sorge auf die aktuelle Entwicklung am Arbeitsmarkt, die teilweise als „Job-Beben“ bezeichnet wird.",
+    "Parallel dazu bleibt die demografische Herausforderung bestehen. Laut Informationen des Deutschlandfunks betont die Arbeitsagentur, dass der Osten Deutschlands weiterhin auf Zuwanderung angewiesen ist, um den Bedarf an Fachkräften zu decken. In Regionen wie Sachsen-Anhalt, die zudem mit Firmenpleiten konfrontiert sind, suchen Beschäftigte nach neuen beruflichen Perspektiven, wie der MDR berichtet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "FOCUS online - Job-Beben in Deutschland: „Gehen mit Sorge ins neue Jahr“",
+      "url": "https://www.focus.de/politik/deutschland/job-beben-in-deutschland-gehen-mit-sorge-ins-neue-jahr_f6e93da9-ecb3-40bb-9ee4-1a2107ae6fbc.html"
+    },
+    {
+      "title": "MDR.de - Firmenpleiten in Sachsen-Anhalt: Wo Beschäftigte neue Arbeit finden können",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/jobchancen-arbeitsplaetze,audio-arbeitsplaetze-chancen-100.html"
+    },
+    {
+      "title": "Deutschlandfunk - Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen",
+      "url": "https://www.deutschlandfunk.de/arbeitsagentur-osten-weiter-auf-zuwanderung-angewiesen-104.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "focus",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 06:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-S3ZQUVZBwRTc83O4IeBhc2FbJlH0JRiD8nl_Zq1MQtNbRwCjbXcZINAhNNc",
+    "source": "FOCUS online",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Job-Beben in Deutschland: „Gehen mit Sorge ins neue Jahr“",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-S3ZQUVZBwRTc83O4IeBhc2FbJlH0JRiD8nl_Zq1MQtNbRwCjbXcZINAhNNc"
+      },
+      {
+        "title": "Firmenpleiten in Sachsen-Anhalt: Wo Beschäftigte neue Arbeit finden können",
+        "source": "MDR.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThWLpAIzblBJ4NnU6R6-qEvjizR7zNSxvAOX8OrTeLrS5conI5jhTtySjka2M"
+      },
+      {
+        "title": "Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen",
+        "source": "Deutschlandfunk",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSCkeg8S7BVu0z6V3ZDrW8OD7dxo4qPdzir_sBafodrgB8I_xGGYuFU06wrhg"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "5427f8d66e49a710",
+  "created_at": "2026-12-26T20:27:46.734837+05:30",
+  "image": {
+    "path": "images/5427f8d66e49a710.jpg",
+    "image_version": 18,
+    "alt": "Wirtschaftslage in Deutschland: Sorge vor Job-Beben und Fachkräftemangel",
+    "source": "FOCUS online",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

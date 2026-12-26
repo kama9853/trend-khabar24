@@ -1,0 +1,89 @@
+{
+  "title": "Jetstar Passengers Diverted to Brisbane After Missing Sydney Airport Curfew",
+  "description": "Jetstar passengers faced a flight diversion to Brisbane after their Airbus A320 missed the Sydney Airport curfew by seconds, prompting frustration among travelers.",
+  "category": "Travel News",
+  "image_query": "Jetstar airplane at airport terminal",
+  "keywords": [
+    "Jetstar flight diversion",
+    "Sydney Airport curfew",
+    "Jetstar passengers",
+    "flight delays Australia"
+  ],
+  "paragraphs": [
+    "Passengers aboard a Jetstar flight were diverted to Brisbane after their Airbus A320 missed the Sydney Airport curfew by a matter of seconds. According to reports from The Daily Telegraph and Simple Flying, the aircraft was forced to pull up and divert, leaving travelers frustrated by the unexpected change in plans.",
+    "While the diversion caused significant disruption, reports indicate that affected passengers were provided with hotel accommodation and rebooked on new flights, though no cash compensation was offered for the incident."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "The Daily Telegraph - Livid passengers slam Jetstar’s flight fiasco after curfew miss",
+      "url": "https://www.dailytelegraph.com.au/news/nsw/jetstar-passengers-flown-750km-back-to-brisbane-despite-sydneys-new-24hour-airport/news-story/cf4483bfd562f1db2a48e52cbcf805e2"
+    },
+    {
+      "title": "Simple Flying - Jetstar Airbus A320 Misses Sydney Curfew By Seconds Prompting Pull-Up & Diversion To Brisbane",
+      "url": "https://simpleflying.com/jetstar-airbus-a320-misses-sydney-curfew-seconds-pull-up-diversion-brisbane/"
+    },
+    {
+      "title": "Nacionale - Do Jetstar JQ419 passengers get compensation for the Brisbane diversion? No cash, but hotels and new flights - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXgwV1VoQ0FJdnlfdTIxQ0JQWm14YzRBeXp0U1hkTHpBRDVFbmhreGVTNTFabURuNmV1R1libE84cjdfcTZFbXllZzlDVGVYVHM2YXJMU3BOSi1udW01a2RzZ0ZnUGNNM3JyYzZfczBhempjZExvb1NhbWVRTkRmNmVsNnlSRFM4RmZuTWRQNnVYRXNpaEpGZWMwRkNJSHU1X09CNFBKdk83NGdhZWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "passengers",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLin0opv-xNjY3ahGwaMd0sMN0P9gXg7LeiKPYhEuqwzI5IVQYigmlwFOH1yM",
+    "source": "Greek City Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chania Cruise Tourism Posts Second-Best Year in 15 Years With 341,646 Passengers",
+        "source": "Greek City Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLin0opv-xNjY3ahGwaMd0sMN0P9gXg7LeiKPYhEuqwzI5IVQYigmlwFOH1yM"
+      },
+      {
+        "title": "Livid passengers slam Jetstar’s flight fiasco after curfew miss",
+        "source": "The Daily Telegraph",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGRMH-_FgiShO1eGN3nHXPx7i2IyREf1wqNAZDgGaU1bqfPUS-FyH2rEfC2Pk"
+      },
+      {
+        "title": "Jetstar Airbus A320 Misses Sydney Curfew By Seconds Prompting Pull-Up & Diversion To Brisbane",
+        "source": "Simple Flying",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDeMIgCquunUfyEpxDkUS--upKobxKkdsScD2eF_GD63i4atuBJZSPX4bHY8c"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "495b93e84365a11c",
+  "created_at": "2026-12-26T20:49:56.889787+05:30",
+  "image": {
+    "path": "images/495b93e84365a11c.jpg",
+    "image_version": 18,
+    "alt": "Jetstar Passengers Diverted to Brisbane After Missing Sydney Airport Curfew",
+    "source": "Greek City Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 308,
+    "original_height": 164,
+    "output_width": 308,
+    "output_height": 164
+  }
+}

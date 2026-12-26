@@ -1,0 +1,108 @@
+{
+  "title": "Aktuelle Sicherheitslage in Berlin: Polizei warnt vor Raubserien und überwacht Gefährder",
+  "description": "Die Berliner Polizei steht vor verschiedenen Herausforderungen: Neben einer Warnung vor Raubüberfällen auf Senioren wird über die Überwachung islamistischer Gefährder und einen Vorfall mit Sprengkörpern berichtet.",
+  "category": "Nachrichten",
+  "image_query": "Berlin police car, Berlin city skyline, police investigation",
+  "keywords": [
+    "Polizei Berlin",
+    "Sicherheit Berlin",
+    "Raubserie Senioren Berlin",
+    "Gefährder Berlin",
+    "Polizeieinsatz Berlin"
+  ],
+  "paragraphs": [
+    "Die Berliner Polizei warnt aktuell vor einer Serie von Raubüberfällen, die gezielt auf Senioren in der Weihnachtszeit abzielen. Laut Berichten von BZ Berlin und t-online nutzen die Täter dabei spezifische Maschen, um sich Zugang zu verschaffen oder ihre Opfer zu überrumpeln. In einem Fall in Marzahn wurde zudem von einem Überfall berichtet, bei dem sich ein Täter als Mitarbeiter ausgab.",
+    "Parallel dazu berichten mehrere Medien, darunter DIE ZEIT, ZDFheute und der Spiegel, über die Freilassung eines islamistischen Gefährders, der nun unter polizeilicher Überwachung mittels Fußfessel steht. Zudem kam es zu einem Vorfall, bei dem Sprengkörper in ein leeres Büro geworfen wurden, wie unter anderem die FAZ und die Tagesschau meldeten.",
+    "In Treptow-Köpenick ereignete sich zudem ein Verkehrsunfall unter Beteiligung eines Einsatzwagens der Polizei Berlin, wie News.de berichtet."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BZ Berlin - Polizei warnt!: Raubserie auf Senioren vor Weihnachten",
+      "url": "https://www.bz-berlin.de/polizei/polizei-warnt-raubserie-auf-senioren-vor-weihnachten-6b2bdd05e9cfd9da2668f385"
+    },
+    {
+      "title": "t-online – Berlin - Fälle häufen sich in der Weihnachtszeit: Polizei Berlin warnt vor dieser Masche",
+      "url": "https://berlin.t-online.de/region/berlin/id_101591760/polizei-berlin-warnt-ueberfaelle-auf-senioren-haeufen-sich-masche-der-taeter.html"
+    },
+    {
+      "title": "Berliner Morgenpost - Falscher Mitarbeiter, echte Gewalt: Überfall auf Seniorin in Marzahn",
+      "url": "https://www.morgenpost.de/berlin/article413986097/falscher-mitarbeiter-echte-gewalt-ueberfall-auf-seniorin-in-marzahn.html"
+    },
+    {
+      "title": "tagesschau.de - Berlin: Berlin: Mutmaßlicher Sprengstoffanschlag auf auf leeres Büro - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ29fRUNsR01EMHp2b2k3MXptOHdGYkdQQndPak55Q2xkc3RZTVA4cWpDVnhUSU10YXozbEd0dVc3bjl3ZngyTTRkRm5wUUx3OWxPY1pveGZvN1J2MldDWjQ5SDFoR2ZuVnRvRGpDVWxiY05vckNCOWVYdHVkZ2cxZEZMT0k0cGxCbmZqWlRadkVfUWRJYmRuSmF4WkZ0MXVhUEsxOVJlR0xfOFoyU01wZDhTRTlYajIxYllSdFI1dkU?oc=5"
+    },
+    {
+      "title": "DIE ZEIT - Terrorgefahr: Islamistischer Gefährder in Berlin wieder frei - DIE ZEIT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjhpc2VNalhTamlwRGUzMzZzQTd3NEZFQjBqNnNqaWNkSlhLQ2pqTndweUV1ZmlsN2xiYUZmbG0weDlWZ3VHYjZwakM0M1dnc09RYVZ4V1dyRWx6UGxjc3ZmX1JVWlJjQXpIOHRnQVU0dEZFd3VOODhwaXFKbGxlajBDYTZyR3RERUZoYVRVSl92Z3NYeTgxYm9B?oc=5"
+    },
+    {
+      "title": "ZDFheute - Berlin: Islamistischer Gefährder wieder auf freiem Fuß - ZDFheute",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnhZejlDMkozWmZsQjJYMGNlM1YtdGlRdzFBb3hGZUNIbzVPWWlWY2ZmcVpEYjFNN1J6NWdlNm1UVEhla2txalE2ZXNDTTNqRnROVEphWlVYMGFUTVpYOFdrTUhOTE5RTm50ZlNYTnZIQnUzUDc1ME1DVGNXMDJQSXpsZzRLNGduaTNKX2F3SDYtRjFDb3lPMzJkdDRfR2s?oc=5"
+    },
+    {
+      "title": "Spiegel - Berlin: Islamistischer Gefährder nach sieben Tagen entlassen - Spiegel",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbE9PWHlEMHFhSU9WY3IxTWxQekpTaDM5NHdnOHpsYXI5WlRCVEN1YW1VSi1TMm9MSXBkdjVFQ2tsVU1jZjBUNkdQNWFpN243QWJZVHpIdEVMbzFsZHZOa0JjbGN1YWpQQTdPZFZYNi1HSFUzdWdRMnA4Qmc3ejRQQlBlcXJTbXh0aDM5akMwRy1Zc2hhRmZzd25COXJwMFBUX09HVzM5OVQ5bXNXNXRTc0lZc1U4bTdadGt4YW9xVWFIMGlxRlk5WUUwSQ?oc=5"
+    },
+    {
+      "title": "Berliner Zeitung - Islamistischer Gefährder in Berlin frei: Polizei überwacht 23-Jährigen per Fußfessel - Berliner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY0Nwb21yWUhsT1hUUndLNzYtN1dCVGEzeEh2a0NaeGxKMkRaaGxhQkNTdTZvVlpNd1JRTEh0VEx3WkNhLTBjWUJXQzNYM1V2SFo3WHVudW5KYVlRaFliNTlpdzJvWTNTeXlOWEhXNHNVbEttc05rY2VHd2pvR3NwVFRqQXZLTG5HOXpaZURqNkhXa0ZyTFpiZVcwYTFLaUdEeHZZdEZsNFVuQWFtMUZPaXNKUEZYdHVIMnptMHVObWFVd1VYNENYWWp5blJBbjliOUE?oc=5"
+    },
+    {
+      "title": "News.de - Polizeieinsatz Berlin Treptow-Köpenick, 26.12.2026: Verkehrsunfall mit Einsatzwagen der Polizei Berlin - News.de",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNU9DLVFQVkZhalc0SGNYdjZNZUxkU1dOYkdIdUhWNU13aFItQW1OVHdRcEZKZWg2dzNmaUNReXpESmUxaXJNTUViR016X2RBLUhOWjI2Uld6SHFNYVNQLTJueWVqR2dPRm9yQXJlT3RWZUEzVk5zejBnbERkLTNjTHAteEdIZzk1UDltM0dkVHpBNUJhdldQckVEZUszdGo2US1XVkpZOGZPNFQ1emhHMDFn?oc=5"
+    },
+    {
+      "title": "FAZ - Granaten in Büro in Berlin geworfen - FAZ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGVuSzYtQlZHaUtsS0VITE1oV0NpYi1DdlN1b1Z4SHFQUTFVdW05b2tDVzZlVF9RS1RIYzIwYkhwdGkyczV5NVdqelFiRWd3OGpCOGZ0cWwzelkzT2RZOFVuZlljZDMwVnIyelByMi1hdjA4RW9IdWVzQ1plNk04R2N3aFhvQkJYUDVpc2lJQmFkSWRCNDU3LU43MlFaN0FCV1VlSFZwU1daeDIzNEN1ZA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "polizei berlin",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrm_mNyOWRFXOIkdD7E67AMwjioltUgNbXSWEaSR7ii-2EAiiYt6K26P10C7Y",
+    "source": "BZ Berlin",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Polizei warnt!: Raubserie auf Senioren vor Weihnachten",
+        "source": "BZ Berlin",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrm_mNyOWRFXOIkdD7E67AMwjioltUgNbXSWEaSR7ii-2EAiiYt6K26P10C7Y"
+      },
+      {
+        "title": "Fälle häufen sich in der Weihnachtszeit: Polizei Berlin warnt vor dieser Masche",
+        "source": "t-online – Berlin",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSETjUCOFwi70CFycF3Uh7V6SrSW2jntKlLSe2bu9VI55Pp6qqZecO4s_ygRLo"
+      },
+      {
+        "title": "Falscher Mitarbeiter, echte Gewalt: Überfall auf Seniorin in Marzahn",
+        "source": "Berliner Morgenpost",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJbcINtTCbiZy-zDn4K_LlguUIOt8m-05dPNmyAvc3sWCXtpQwdPih_fOW9Ek"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "c62993205e14dea1",
+  "created_at": "2026-12-26T20:48:14.664311+05:30"
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Grocery stores open today: Holiday hours in Canada",
+  "description": "Information regarding grocery store operations and holiday closures in Canada during the Christmas and Boxing Day period.",
+  "category": "News",
+  "image_query": "grocery store closed sign holiday",
+  "keywords": [
+    "grocery stores open today",
+    "Christmas Day store hours Canada",
+    "Boxing Day store hours",
+    "holiday store closures Canada"
+  ],
+  "paragraphs": [
+    "During the 2026 holiday season, major grocery retailers and businesses across Canada implemented varying operating schedules for Christmas Day and Boxing Day. News outlets including CityNews and CTV News reported that most major grocery stores remained closed on Christmas Day, with limited exceptions for specific essential services.",
+    "For Boxing Day, reports from outlets such as insauga.com and Barrie 360 indicated that while many retail locations and grocery stores resumed operations, hours varied by municipality and individual store policy. Residents were advised to check local listings, as holiday hours are subject to change based on regional regulations and corporate decisions."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4,
+    7,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CityNews Toronto - Christmas and Boxing Day in Toronto: what’s open and closed",
+      "url": "https://toronto.citynews.ca/2026/12/22/open-closed-toronto-christmas-boxing-day-toronto/"
+    },
+    {
+      "title": "insauga.com - Boxing Day Toronto and Ontario cities: What’s open and closed Dec. 26 and 28",
+      "url": "https://www.insauga.com/boxing-day-toronto-and-ontario-cities-whats-open-and-closed-dec-26-and-28/"
+    },
+    {
+      "title": "Barrie 360 - Boxing Day (Dec 26) What's Open Barrie and area - Barrie 360",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQ2lLWGRJOEQ2Xy0tQUZ6SHVnV3lEdVN2Q0FLMUN2LTFFZjVPR3hJOUY5TlpZU2E1TExyV0wyZFY2OTZoaEx2RXJkLWQ3RWZxYVE?oc=5"
+    },
+    {
+      "title": "CBC - What's open and closed in Toronto on Christmas Day - CBC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDhnQnpzSm1xdHhDZTRnYXltVC1xOWJ1dl9EY3NKeWhsU1h4cGhwMi1ISy1MNEdYUUJPN1VsNDBuQ3dXYmlORGoxTm8xVVFTYU9wNThUbFdxRGFBS243d3lYS0p5QzUyRllsQmI3SWllUkFqY283ZUVxTnVzRGhab0stTFRXZFRuN0w4?oc=5"
+    },
+    {
+      "title": "CTV News - Here’s what’s open on Christmas Day, and a brief list of holiday break activities - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmhrMWRpXzhwR3pHVlZzNUlmSFo4U2tkWE9icHBmajA1S0FYUXF0c1lJRTV4TlptYTlpTTF2aFU3LUQ1ZWhUV2NfUzB5V0lIaWlsNExmRUN0T3dwaE9kcFMxS1Z4REFBc2FycDI2eEZsMXZLeUp0RHVkTTVyOW00SmtqNFNtU0dNUW9XV2lDTGp1TDI3RUV1bV9GWGsyV3BMU2l6Q3BXV0lrZ2xBVlFDTUI1VGNIWGVrTTFz?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grocery stores open today",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 06:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFqbMTlCgnzZ6n9ikA34UTHDFmgJnwf_DCrqyeJ8T_tOFkGv6XwOmDbAe5Jk0",
+    "source": "CityNews Toronto",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Christmas and Boxing Day in Toronto: what’s open and closed",
+        "source": "CityNews Toronto",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFqbMTlCgnzZ6n9ikA34UTHDFmgJnwf_DCrqyeJ8T_tOFkGv6XwOmDbAe5Jk0"
+      },
+      {
+        "title": "Boxing Day Toronto and Ontario cities: What’s open and closed Dec. 26 and 28",
+        "source": "insauga.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQojqKLxvmP_7nl0cdmq9y8CG_XF3DcVwP60aLQiRtrVKQPKSqqfgGBxwOgZW4"
+      },
+      {
+        "title": "15 restaurants open on Christmas Day in Toronto",
+        "source": "blogTO",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxfTJg3yAyGVSzxjVWuK-5Mcv3pdQ0w3EZpJwEG9vNPip8wrsaD4v8IvBWDm0"
+      }
+    ]
+  },
+  "date": "2026-12-26",
+  "slug": "6307802b0c4dfe00",
+  "created_at": "2026-12-26T20:26:23.400706+05:30",
+  "image": {
+    "path": "images/6307802b0c4dfe00.jpg",
+    "image_version": 18,
+    "alt": "Grocery stores open today: Holiday hours in Canada",
+    "source": "CityNews Toronto",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
