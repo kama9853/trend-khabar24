@@ -1,30 +1,35 @@
 {
-  "title": "আইবিএম (IBM)-এর শেয়ার কিনলেন জশ ব্রাউন",
-  "description": "ট্রেডিংভিউ-এর প্রতিবেদন অনুযায়ী, জশ ব্রাউন আইবিএম (IBM)-এর শেয়ার কিনেছেন। এই বিনিয়োগের বিষয়টি সাপ্তাহিক বাজার পর্যালোচনায় উঠে এসেছে।",
-  "category": "অর্থনীতি",
-  "image_query": "Josh Brown investor, IBM stock market, financial news",
+  "title": "সাইবার নিরাপত্তা ও এআই প্রযুক্তি নিয়ে জশ ব্রাউনের পর্যবেক্ষণ",
+  "description": "সাইবার নিরাপত্তা খাতের প্রতিযোগিতা এবং অ্যাপলের কৃত্রিম বুদ্ধিমত্তা বা এআই সক্ষমতা নিয়ে বিনিয়োগ বিশেষজ্ঞ জশ ব্রাউনের সাম্প্রতিক মন্তব্য ও বিশ্লেষণ।",
+  "category": "প্রযুক্তি ও ব্যবসা",
+  "image_query": "Josh Brown financial analyst, cybersecurity stocks, Apple AI technology",
   "keywords": [
     "জশ ব্রাউন",
-    "আইবিএম শেয়ার",
-    "শেয়ার বাজার সংবাদ",
-    "বিনিয়োগ"
+    "সাইবার নিরাপত্তা স্টক",
+    "অ্যাপল এআই",
+    "প্রযুক্তি বাজার বিশ্লেষণ"
   ],
   "paragraphs": [
-    "ট্রেডিংভিউ-এর সাম্প্রতিক এক প্রতিবেদন অনুযায়ী, জশ ব্রাউন আইবিএম (IBM)-এর শেয়ার ক্রয় করেছেন। কোম্পানিটির মিশ্র শেলফ রেজিস্ট্রেশন ফাইল করার খবরের পাশাপাশি তার এই বিনিয়োগের বিষয়টি সাপ্তাহিক বাজার পর্যালোচনায় উল্লেখ করা হয়েছে।",
-    "তবে এই বিনিয়োগের বিস্তারিত বা আর্থিক কোনো তথ্য সম্পর্কে অন্য কোনো স্বাধীন উৎস থেকে নিশ্চিত হওয়া যায়নি।"
+    "বিনিয়োগ বিশেষজ্ঞ জশ ব্রাউন সাইবার নিরাপত্তা খাতের কোম্পানিগুলোর মধ্যে তীব্র প্রতিযোগিতার বিষয়ে সতর্ক করেছেন। তার মতে, এই কোম্পানিগুলো একে অপরের সাথে প্রতিযোগিতায় লিপ্ত হয়ে খাতটিকে এক কঠিন পরিস্থিতির দিকে ঠেলে দিচ্ছে।",
+    "অন্যদিকে, কৃত্রিম বুদ্ধিমত্তা বা এআই প্রযুক্তির ক্ষেত্রে অ্যাপলের সম্ভাবনা নিয়ে ইতিবাচক মত দিয়েছেন জশ ব্রাউন। তিনি বিশ্বাস করেন যে অ্যাপল গ্রাহক পর্যায়ে এআই প্রযুক্তি সঠিকভাবে প্রয়োগ করতে সক্ষম হবে, যদিও এই বিষয়ে প্রযুক্তি বিশ্লেষকদের মধ্যে ভিন্নমত রয়েছে।"
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
+    1,
     2
   ],
   "sources": [
     {
-      "title": "TradingView - Weekly Recap: IBM files mixed shelf registration and Josh Brown buys shares",
-      "url": "https://www.tradingview.com/news/tradingview:c0641fb186be7:0-weekly-recap-ibm-files-mixed-shelf-registration-and-josh-brown-buys-shares/"
+      "title": "AOL.com - “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+      "url": "https://www.aol.com/articles/compete-other-stone-age-josh-135224000.html"
+    },
+    {
+      "title": "TIKR.com - Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
+      "url": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
@@ -32,30 +37,48 @@
   "topic": "josh brown",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Thu, 24 Dec 2026 02:00:00 -0800",
+  "trend_date": "Sun, 27 Dec 2026 02:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ40XN9ozxeK71oiZC3xp0ttNkj02-NTxy8IICz2oi2stqCP-7sUJ4lzjSTv4",
-    "source": "CNBC",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsxy6GgNx5MhbfmMrcHnEpRBnmpGoxdRcVEq1H-_SDmTWU2Eu-vF8Wef1jVIs",
+    "source": "AOL.com",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Lightning Round: SoFi is trading like every other bank right now, says Jim Cramer",
-        "source": "CNBC",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ40XN9ozxeK71oiZC3xp0ttNkj02-NTxy8IICz2oi2stqCP-7sUJ4lzjSTv4"
+        "title": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks",
+        "source": "AOL.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsxy6GgNx5MhbfmMrcHnEpRBnmpGoxdRcVEq1H-_SDmTWU2Eu-vF8Wef1jVIs"
       },
       {
-        "title": "Weekly Recap: IBM files mixed shelf registration and Josh Brown buys shares",
-        "source": "TradingView",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        "title": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
+        "source": "TIKR.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWHtVbwiLUEqayelFqrS6-Iq9jx3Ui8xl3y1ZWCQTh9gIDx6gruMHAuPf0-u4"
       },
       {
-        "title": "Jim Cramer Backs IBM and Brady, but Says 'You Can't Buy' SoFi",
-        "source": "Benzinga",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAnAEpVG1wkL4qx7Dsf0VG_G7TwnjfvsH1hz2c1mLmhJrUNGu4sVVs4ub4fDY"
+        "title": "Opinion | Eastwood’s Life and Legacy Beyond the Movie Myths",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZMqxmXl1HZxWKpq38SUCVudf1g8jMdPiOpEQoIozbZ899SrShC70D43ixkoQ"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "slug": "a88e2bda475ef1c0",
-  "created_at": "2026-12-24T16:46:37.485031+05:30"
+  "created_at": "2026-12-27T18:45:44.323606+05:30",
+  "image": {
+    "path": "images/a88e2bda475ef1c0.jpg",
+    "image_version": 18,
+    "alt": "সাইবার নিরাপত্তা ও এআই প্রযুক্তি নিয়ে জশ ব্রাউনের পর্যবেক্ষণ",
+    "source": "AOL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
 }

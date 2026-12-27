@@ -1,0 +1,66 @@
+{
+  "title": "入院をめぐる多様な実態：医療現場の課題から個人の闘病まで",
+  "description": "入院をめぐる様々な状況を報じるニュース。離島医療の課題や家族の介護負担、個人の闘病体験など、多角的な視点から入院にまつわる現状をまとめました。",
+  "category": "社会",
+  "image_query": "hospital ward, medical care, patient in hospital",
+  "keywords": [
+    "入院",
+    "医療現場",
+    "闘病",
+    "介護負担",
+    "離島医療"
+  ],
+  "paragraphs": [
+    "入院をめぐる状況は多岐にわたっています。毎日新聞は、離島医療の現場において入院の受け入れが困難な地方の危機的状況を報じています。また、家族の入院に際しては、意識のない親の入院費を立て替える家族の経済的・精神的な苦労や、入院中の親のケアに直面する家族の戸惑いといった課題も浮き彫りになっています。",
+    "一方で、個人の闘病や生活に関する報道も続いています。定期検査で即日入院を告げられた女性の闘病体験や、緊急入院を経験した著名人の事例、さらには入院中の子どもたちとの交流といった活動まで、入院は多くの人にとって身近な出来事として報じられています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    5,
+    6,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "毎日新聞 - いっそ「入院を受け入れなければ…」 離島医療に見る地方の危機 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTRUJqSklLLWZyN1ppWEkxTXlWbTV3cXZyVjlIU3RCMUV2ZjFDbGtZeWVGZHA3M0k4am5uaFN0M1FoVUFmak1ITGlwd2VvdWh5N05YX29KWXZjbi14aThISzRiOXRUWm5X?oc=5"
+    },
+    {
+      "title": "Yahoo!ファイナンス - 「年金も引き出せなかった」意識のない父の入院費26万円を立て替えた59歳男性の苦労(あるじゃん（All About マネー）) - Yahoo!ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHFzVjhoUHhNOVFfRDVLTHE0bW9ydUd0ZlRKT1VId1c0M1VNSmhkbkpHWVNEcnR1NzhkcmRsSDRTeUl6ZmFlQnpHak5RT28wOFB1ZkNya2xnYzJ0MENORjBvVDUwclFkU2IxMUN0cHhMS1ZISDZxVDdub0JUcFVFaHp6WmFlblE?oc=5"
+    },
+    {
+      "title": "ライブドアニュース - 定期検査で即日入院を告げられた61歳女性 7カ月半の闘病 (2026年12月27日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCeXBrenBHQWFnQ1RTbm1qeGw5bUZGSkJFQnFZRHlZNk1sYjVQMXlFVmxlaHBrUk5rdDF6YzNObmh3c1c1Ui1DTFdpVS1wOVliQ1psdnU3WGFtOWpKYUE?oc=5"
+    },
+    {
+      "title": "西日本新聞me - 甲斐選手が地元・大分で入院中の子どもたちと交流 「僕が元気と力をもらった」 - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUUdiLVdoam1hRlBuZmZZLUJmNzR1d1piRDVwS0wyenQ4QnVORDBpam04NENVRjFWVmZhQjFBVkFxNHo5VHFOdnB6Ylc0SVVUMjlLbUh3?oc=5"
+    },
+    {
+      "title": "ウォーカープラス - 入院中の父の導尿バッグを見てビックリ。1日分の尿量、少なすぎない!?／父が全裸で倒れてた。 - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yNURsNUxtVnZGVXhsVFkxU3hYTnVoVDJjVTVEX05XdUNhckF5bWFOT1ZKNHFBN1d3MTVXWkNKaTNJQ1JYdkFMNmRMNkRIYnlrZ3J6RlFB0gFbQVVfeXFMUGxGZVg1ZUhIUEs0ZXZDdFUxdVZmTm02X2tqVm5XbkVBS0dlUHo5aGQtWHJSd3FmLWdJeU04ZE9pRERyT2tUc01Qa1hxekxDcVMwQmNrZ1VMWUR1Zw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "入院",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-27",
+  "slug": "de0c7603dd0d635a",
+  "created_at": "2026-12-27T18:40:32.090170+05:30"
+}

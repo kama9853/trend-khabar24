@@ -1,0 +1,89 @@
+{
+  "title": "Versement des intérêts de l'épargne 2026 : le calendrier bancaire",
+  "description": "Découvrez les dates de versement des intérêts pour le Livret A, le LDDS et le LEP pour l'année 2026 selon les calendriers des établissements bancaires.",
+  "category": "Économie",
+  "image_query": "French bank savings account, Livret A, financial planning, banking calendar",
+  "keywords": [
+    "intérêts épargne 2026",
+    "versement intérêts Livret A",
+    "calendrier intérêts bancaires 2026",
+    "date intérêts LEP 2026"
+  ],
+  "paragraphs": [
+    "Les épargnants français peuvent désormais consulter le calendrier prévisionnel pour le versement des intérêts de leurs produits d'épargne réglementée, tels que le Livret A, le LDDS et le LEP, pour l'année 2026.",
+    "Selon les informations relayées par Le Parisien, Ouest-France et 20 Minutes, les banques ont établi leurs échéanciers respectifs pour créditer les comptes de leurs clients, permettant ainsi de connaître précisément la date de perception de ces gains annuels."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Le Parisien - Livret A, LDDS, LEP : découvrez la date à laquelle vous allez toucher les intérêts de votre épargne pour l’année 2026",
+      "url": "https://www.leparisien.fr/economie/votre-argent/livret-a-ldds-lep-decouvrez-la-date-a-laquelle-vous-allez-toucher-les-interets-de-votre-epargne-pour-lannee-2026-27-12-2026-JP5SD2RLCREA7PV3MJ6JQF2EUM.php"
+    },
+    {
+      "title": "Ouest-France - Livret A, livret d’épargne populaire... Voici les dates auxquelles les banques vont verser les intérêts à leurs clients pour l’année 2026",
+      "url": "https://www.ouest-france.fr/economie/epargne/livret-a/livret-a-livret-depargne-populaire-voici-les-dates-auxquelles-les-banques-vont-verser-les-interets-a-leurs-clients-pour-lannee-2026-687551f4-01e1-11f2-8655-5e6c9321deed"
+    },
+    {
+      "title": "20 Minutes - Le calendrier, par banque, des intérêts annuels en 2026",
+      "url": "https://www.20minutes.fr/economie/4272203-20261227-calendrier-banque-interets-annuels-epargne-2026"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "épargne",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sun, 27 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmj6MVbk0uUSN-lWE4Lfzx4GF4duY1mi3tYLoh65waKvWWXwiucHvXbvucfPk",
+    "source": "Le Parisien",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Livret A, LDDS, LEP : découvrez la date à laquelle vous allez toucher les intérêts de votre épargne pour l’année 2026",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmj6MVbk0uUSN-lWE4Lfzx4GF4duY1mi3tYLoh65waKvWWXwiucHvXbvucfPk"
+      },
+      {
+        "title": "Livret A, livret d’épargne populaire... Voici les dates auxquelles les banques vont verser les intérêts à leurs clients pour l’année 2026",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpxhz7Jak1u3wVRZDxCoDOKzJAhqHuB42-NGn8SGOtvZ0qZa0LOhZJ9K5By5k"
+      },
+      {
+        "title": "Le calendrier, par banque, des intérêts annuels en 2026",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrrJ1pWNQscKvmsvfKA6aAjhyv0f0My7N4ZZasGS3aF8yG8NU9ELL8BDaz01Q"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "cdb69bbe75f4f6a4",
+  "created_at": "2026-12-27T18:32:06.665246+05:30",
+  "image": {
+    "path": "images/cdb69bbe75f4f6a4.jpg",
+    "image_version": 18,
+    "alt": "Versement des intérêts de l'épargne 2026 : le calendrier bancaire",
+    "source": "Le Parisien",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 284,
+    "original_height": 177,
+    "output_width": 284,
+    "output_height": 177
+  }
+}

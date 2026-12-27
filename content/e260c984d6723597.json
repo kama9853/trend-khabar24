@@ -1,0 +1,89 @@
+{
+  "title": "Shifting Trends in Canadian Boxing Day Shopping",
+  "description": "As Boxing Day shopping habits evolve in Canada, consumers are finding fewer traditional deals while retailers adapt to changing market dynamics.",
+  "category": "Business",
+  "image_query": "Boxing Day shopping Canada, retail store sales, shoppers in Toronto",
+  "keywords": [
+    "Boxing Day shopping Canada",
+    "Boxing Day sales trends",
+    "retail shopping Canada",
+    "Boxing Day consumer behavior"
+  ],
+  "paragraphs": [
+    "Boxing Day shopping in Canada is showing signs of changing momentum, with reports indicating that some consumers are leaving stores without making purchases. According to The Globe and Mail, the traditional retail event appears to be losing some of its historical appeal.",
+    "While shoppers in the Greater Toronto Area continue to hunt for deals, small businesses are actively working to attract customers amidst a retail landscape where sales are becoming more than just simple price reductions, as noted by CityNews Toronto and the Vancouver Sun."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Globe and Mail - Canada’s Boxing Day may be losing momentum as some consumers walk out empty-handed",
+      "url": "https://www.theglobeandmail.com/canada/article-canada-boxing-day-momentum-consumers/"
+    },
+    {
+      "title": "CityNews Toronto - Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers",
+      "url": "https://toronto.citynews.ca/2026/12/26/boxing-day-shoppers-hunt-for-deals-in-the-gta-as-small-businesses-look-to-draw-customers/"
+    },
+    {
+      "title": "Vancouver Sun - Boxing Day sales are now more than just price reductions",
+      "url": "https://vancouversun.com/news/small-savings-big-wins-on-boxing-day/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "globe and mail",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr1IRyRnUOKbfYcVI5zSQrKZnLo0crv7TS4wwll-76xk2uJxFyrT324SIKVEk",
+    "source": "The Globe and Mail",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Canada’s Boxing Day may be losing momentum as some consumers walk out empty-handed",
+        "source": "The Globe and Mail",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr1IRyRnUOKbfYcVI5zSQrKZnLo0crv7TS4wwll-76xk2uJxFyrT324SIKVEk"
+      },
+      {
+        "title": "Boxing Day shoppers hunt for deals in the GTA as small businesses look to draw customers",
+        "source": "CityNews Toronto",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsdhJ-Hm6Wp79H7u6wxeRXwptEDOAdFAwoTIDrZ5idMfNsVK4uhKw-7_0Va74"
+      },
+      {
+        "title": "Boxing Day sales are now more than just price reductions",
+        "source": "Vancouver Sun",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-CfAvzr_kp4_7c0pC6RklHH3zd3CwoX9frvfLigiqqWRwSnbTg5H-H-1Y21I"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e260c984d6723597",
+  "created_at": "2026-12-27T18:41:18.626966+05:30",
+  "image": {
+    "path": "images/e260c984d6723597.jpg",
+    "image_version": 18,
+    "alt": "Shifting Trends in Canadian Boxing Day Shopping",
+    "source": "The Globe and Mail",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Police Service of Northern Ireland appeal for information on missing man",
+  "description": "The Police Service of Northern Ireland (PSNI) has requested that the public check outbuildings for a man missing since Boxing Day.",
+  "category": "News",
+  "image_query": "PSNI police car, Northern Ireland police, missing person search",
+  "keywords": [
+    "PSNI",
+    "Police Service of Northern Ireland",
+    "Andrew McWilliams missing",
+    "Ballymena missing person"
+  ],
+  "paragraphs": [
+    "The Police Service of Northern Ireland (PSNI) has issued an appeal for public assistance in locating a man who has been missing since Boxing Day. Authorities have specifically requested that residents in the Ballymena area check their sheds, garages, and other outbuildings as part of the ongoing search efforts.",
+    "According to reports from the Belfast Telegraph, NorthernIrelandWorld, and Belfast Live, the PSNI has expressed concern for the welfare of the individual, identified as Andrew McWilliams. The investigation remains active as police continue to coordinate efforts to locate him."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Belfast Telegraph - PSNI urge people to check buildings for man missing since Boxing Day",
+      "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/psni-urge-people-to-check-buildings-for-man-missing-since-boxing-day/a/166767989.html"
+    },
+    {
+      "title": "NorthernIrelandWorld - Andrew / Jacob McWilliams: Ballymena public urged to check sheds and garages for missing person",
+      "url": "https://www.northernirelandworld.com/news/people/andrew-jacob-mcwilliams-ballymena-public-urged-to-check-sheds-and-garages-for-missing-person-9528069"
+    },
+    {
+      "title": "Belfast Live - PSNI concerned for welfare of Andrew McWilliams, last seen on Boxing Day",
+      "url": "https://www.belfastlive.co.uk/news/northern-ireland/psni-concerned-welfare-andrew-mcwilliams-35108415"
+    },
+    {
+      "title": "cwibc.co.id - PSNI Seeks Help Finding Andrew McWilliams in Ballymena - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyS1dtbGVoWVhpRFBMaDZRYlcyaUgteW1vMV9Sa2prOVJ3a214aDlYbXF1SExiVExtd2NuM2NKNFpIR1V2cUxQQzF1Q3VJeGt5NkFmMkY2ZzZYV0dmd0RzMmhKQjY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "police service of northern ireland",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlkitBHRtU4Gb7rgt8TXACO5YzzJdNWhOGWDGkmTKXr-MXHr3xnw3RfEq6-XA",
+    "source": "Belfast Telegraph",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PSNI urge people to check buildings for man missing since Boxing Day",
+        "source": "Belfast Telegraph",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlkitBHRtU4Gb7rgt8TXACO5YzzJdNWhOGWDGkmTKXr-MXHr3xnw3RfEq6-XA"
+      },
+      {
+        "title": "Andrew / Jacob McWilliams: Ballymena public urged to check sheds and garages for missing person",
+        "source": "NorthernIrelandWorld",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoZJY7MuugndNlNRRNl7Suy0Nm3Fian3ol1yF7drFsXS1iABzwhwQ7-_wPcN0"
+      },
+      {
+        "title": "PSNI concerned for welfare of Andrew McWilliams, last seen on Boxing Day",
+        "source": "Belfast Live",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPL55Bm2yDgHg5eIrQ6HZ0GJSEL2F0qVCSgd-khCPAk-m9ls3qNPHduWqz9H4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e0df54c41975a85f",
+  "created_at": "2026-12-27T18:50:04.900043+05:30",
+  "image": {
+    "path": "images/e0df54c41975a85f.jpg",
+    "image_version": 18,
+    "alt": "Police Service of Northern Ireland appeal for information on missing man",
+    "source": "Belfast Telegraph",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

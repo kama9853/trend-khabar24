@@ -1,0 +1,84 @@
+{
+  "title": "Met Office identifies areas facing snow on Tuesday",
+  "description": "The Met Office has issued forecasts highlighting specific regions in the UK expected to experience snowfall this Tuesday.",
+  "category": "Weather",
+  "image_query": "UK winter weather snow forecast map",
+  "keywords": [
+    "areas facing snow Tuesday",
+    "Met Office snow forecast",
+    "UK weather snow warning",
+    "snow in Scotland and England"
+  ],
+  "paragraphs": [
+    "The Met Office has identified four specific areas across the UK that are expected to face snowfall on Tuesday. While weather conditions remain dynamic, the forecast indicates that wintry precipitation is set to impact parts of the country.",
+    "According to reports from the Daily Express and The Independent, the upcoming weather pattern includes snow affecting regions within Scotland and England. The Met Office continues to monitor the situation as yellow weather warnings remain in place for various parts of the UK."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Daily Express - Met Office names 4 areas facing snow on Tuesday - full list",
+      "url": "https://www.express.co.uk/news/weather/2277192/met-office-names-4-areas-snow"
+    },
+    {
+      "title": "The Independent - UK weather mapped: Snow to hit Scotland and England as yellow rain warning in force",
+      "url": "https://www.independent.co.uk/news/uk/home-news/met-office-saturday-snow-locations-uk-weather-map-b3108597.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "areas facing snow tuesday",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJoWYNMgQEjE-NolUAH7Gai4Vn1md_EzU_vktndlg54lOgGVjegTcSHPpzgL4",
+    "source": "Daily Express",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Met Office names 4 areas facing snow on Tuesday - full list",
+        "source": "Daily Express",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJoWYNMgQEjE-NolUAH7Gai4Vn1md_EzU_vktndlg54lOgGVjegTcSHPpzgL4"
+      },
+      {
+        "title": "UK weather mapped: Snow to hit Scotland and England as yellow rain warning in force",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVKbfYMrzMxw1ff4OLfuNet09Gc23S-pMmGqrwvyKIxXI95xroy_cMR9QicQ0"
+      },
+      {
+        "title": "Temperatures could break century-old record on Christmas Day",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFEZZeXWt5a8BAIG_wx8EkR_PPD6Ttclly-Ikds2zM6b8N4LfVXd__y8hRz8c"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e62d4f03c5289e62",
+  "created_at": "2026-12-27T18:31:30.963098+05:30",
+  "image": {
+    "path": "images/e62d4f03c5289e62.jpg",
+    "image_version": 18,
+    "alt": "Met Office identifies areas facing snow on Tuesday",
+    "source": "Daily Express",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}

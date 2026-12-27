@@ -1,0 +1,84 @@
+{
+  "title": "Importation de GNL russe : les acteurs du marché face à l'interdiction européenne",
+  "description": "Alors que l'Union européenne s'apprête à interdire l'importation de GNL russe au 1er janvier, les acteurs du secteur se veulent rassurants face à l'afflux de navires.",
+  "category": "Économie",
+  "image_query": "liquefied natural gas tanker port",
+  "keywords": [
+    "importation GNL russe",
+    "interdiction GNL UE",
+    "marché du gaz Europe",
+    "approvisionnement énergétique"
+  ],
+  "paragraphs": [
+    "À l'approche du 1er janvier, date fixée pour l'interdiction d'importer du gaz naturel liquéfié (GNL) en provenance de Russie au sein de l'Union européenne, une accélération du trafic a été observée. Selon Investing.com France, des pétroliers russes se dirigent vers les ports européens avant l'entrée en vigueur de cette mesure.",
+    "Malgré ce contexte, les acteurs du marché affichent une certaine sérénité quant à la sécurité des approvisionnements, comme le rapporte Le Marin. Cette transition s'inscrit dans un paysage énergétique européen en pleine mutation, marqué également par des accords commerciaux à long terme avec d'autres fournisseurs, notamment les États-Unis."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Le marin - Malgré l’interdiction d’importer du GNL russe dans l’Union européenne à partir du 1er janvier, les acteurs du marché se veulent rassurants",
+      "url": "https://lemarin.ouest-france.fr/shipping/malgre-linterdiction-dimporter-du-gnl-russe-dans-lunion-europeenne-a-partir-du-1er-janvier-les-acteurs-du-marche-se-veulent-rassurants-2c6058e0-ffab-11f1-941a-fad2d65d6924"
+    },
+    {
+      "title": "Investing.com France - Des pétroliers russes de GNL se précipitent vers les ports de l’UE avant l’interdiction du 1er janvier",
+      "url": "https://fr.investing.com/news/commodities-news/des-petroliers-russes-de-gnl-se-precipitent-vers-les-ports-de-lue-avant-linterdiction-du-1er-janvier-3746264"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "importation",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9LCsJR-CA3gD91JJECI8hYkto5hQPcdhDiF-YkLfqUARKFcI7XvN7VWPWOyQ",
+    "source": "Le marin",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Malgré l’interdiction d’importer du GNL russe dans l’Union européenne à partir du 1er janvier, les acteurs du marché se veulent rassurants",
+        "source": "Le marin",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9LCsJR-CA3gD91JJECI8hYkto5hQPcdhDiF-YkLfqUARKFcI7XvN7VWPWOyQ"
+      },
+      {
+        "title": "Des pétroliers russes de GNL se précipitent vers les ports de l’UE avant l’interdiction du 1er janvier",
+        "source": "Investing.com France",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmD9k6xzb8-DNH86of2zOTIemD6WaF2550Dh0NvLBPPVk4sDbLNUlHbVDnEpM"
+      },
+      {
+        "title": "Les États-Unis prévoient de vendre pour 45 milliards de dollars de GNL à l'Europe au cours des 13 prochaines a",
+        "source": "Boursorama",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsN_K1Jx1mfELnZd2y80YciZk4yu8qijy7CcWugq6hZCZ5XxvziAmQHwmte7Y"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "5645f40377a48e7b",
+  "created_at": "2026-12-27T18:45:06.636198+05:30",
+  "image": {
+    "path": "images/5645f40377a48e7b.jpg",
+    "image_version": 18,
+    "alt": "Importation de GNL russe : les acteurs du marché face à l'interdiction européenne",
+    "source": "Le marin",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

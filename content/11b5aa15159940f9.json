@@ -1,0 +1,89 @@
+{
+  "title": "Zwischenfälle in Berlin-Wilmersdorf: Baum stürzt auf Autos und Stromausfall",
+  "description": "In Berlin-Wilmersdorf kam es zu einem umgestürzten Baum, der mehrere Fahrzeuge beschädigte, sowie zu einem kurzzeitigen Stromausfall in mehreren Straßen.",
+  "category": "Lokales",
+  "image_query": "fallen tree on cars Berlin street",
+  "keywords": [
+    "Berlin Wilmersdorf",
+    "Baum umgestürzt Berlin",
+    "Stromausfall Wilmersdorf",
+    "Berlin Nachrichten"
+  ],
+  "paragraphs": [
+    "In Berlin-Wilmersdorf sorgte ein umgestürzter, etwa 12 Meter hoher Baum für erhebliche Sachschäden. Wie der Tagesspiegel berichtet, wurden durch den Vorfall mehrere parkende Autos demoliert. Ein betroffener Cafébetreiber beschrieb die Situation vor Ort als „Katastrophe“.",
+    "Zusätzlich zu diesem Vorfall kam es in Wilmersdorf zu einer Störung der Stromversorgung. Laut rbb24 und tagesschau.de meldete Stromnetz Berlin einen Versorgungsausfall, von dem mehrere Straßen im Stadtteil kurzzeitig betroffen waren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Tagesspiegel - Mehrere Autos demoliert 12-Meter-Baum in Berlin entwurzelt – Cafébetreiber spricht von „Katastrophe“",
+      "url": "https://www.tagesspiegel.de/berlin/boses-erwachen-fur-anwohner-baum-in-berlin-wilmersdorf-entwurzelt--mehrere-autos-beschadigt-16454370.html"
+    },
+    {
+      "title": "rbb24.de - Mehrere Straßen in Wilmersdorf kurzzeitig ohne Strom",
+      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-wilmersdorf-charlottenburg-berlin.html"
+    },
+    {
+      "title": "tagesschau.de - Berlin: Stromnetz Berlin meldet Versorgungsausfall: Mehere Straßen in Wilmersdorf ohne Strom - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnNKS0pqaEVPZ24wcjVnS1dUQTNpUzM4VzktYklCVEU1d1BHZm1aVFJpdVljVFQ1cTVxZE5zZVQtN3VGM1ZXYnJzTDBCQVFnWWd4M3lCcWhJMEZVd1FDZDFqTTQwZ0dYU2VfWkRYVG44NUNWbmMxMEl3Um8tZVpNUTR5OUF3LXRud0w4cDFkU3I5X044T3VzeUpRdmJhbXVDUllqd2ZMbkc1QlQtS2dYMUdpZmdrcWtkQURtOWlYcnA0di1meEloTV9GTGdrcUxURHZPSkdjcVFaWlFwbHJ3?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wilmersdorf",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEtbTxIc1k4QbsMSyCdyKQFyXJoCBi_dNZPfD2bWbcNtJcr_1Itb8Vo0s5L7o",
+    "source": "Tagesspiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mehrere Autos demoliert 12-Meter-Baum in Berlin entwurzelt – Cafébetreiber spricht von „Katastrophe“",
+        "source": "Tagesspiegel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEtbTxIc1k4QbsMSyCdyKQFyXJoCBi_dNZPfD2bWbcNtJcr_1Itb8Vo0s5L7o"
+      },
+      {
+        "title": "Baum stürzt in Charlottenburg auf Autos: „Nur eine Frage der Zeit“",
+        "source": "BZ Berlin",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqvT3JCrp_2m0tr324r44Uc7OAW5N7qNq-hXOHf7JiFXuxYD4s-Ohpe-8d30A"
+      },
+      {
+        "title": "Mehrere Straßen in Wilmersdorf kurzzeitig ohne Strom",
+        "source": "rbb24.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkkxnZLN7buVjPJWViqtPewuavf-Pw6-6UYd0J4I_NzupHVCzx8pKWYdJvch4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "11b5aa15159940f9",
+  "created_at": "2026-12-27T18:36:44.298223+05:30",
+  "image": {
+    "path": "images/11b5aa15159940f9.jpg",
+    "image_version": 18,
+    "alt": "Zwischenfälle in Berlin-Wilmersdorf: Baum stürzt auf Autos und Stromausfall",
+    "source": "Tagesspiegel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 343,
+    "original_height": 147,
+    "output_width": 343,
+    "output_height": 147
+  }
+}

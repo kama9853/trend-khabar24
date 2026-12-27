@@ -1,0 +1,89 @@
+{
+  "title": "Twilight-Filmreihe: TV-Ausstrahlung und Verfügbarkeit bei Streaming-Diensten",
+  "description": "Aktuelle Informationen zur TV-Ausstrahlung der Twilight-Saga und deren Verfügbarkeit bei Streaming-Anbietern wie Netflix.",
+  "category": "Unterhaltung",
+  "image_query": "Twilight movie saga cast",
+  "keywords": [
+    "Twilight Filme TV",
+    "Twilight Saga Netflix",
+    "Twilight Bis(s) zum Morgengrauen",
+    "Twilight Filmreihe Ausstrahlung"
+  ],
+  "paragraphs": [
+    "Fans der Twilight-Saga können sich auf eine TV-Ausstrahlung freuen: Laut Berichten von TV Movie ist der erste Teil, „Twilight – Bis(s) zum Morgengrauen“, für den 27. Dezember 2026 um 13:25 Uhr auf RTL II angekündigt. Zudem berichtete Watson über einen Marathon der ikonischen Fantasy-Reihe im Fernsehen, bei dem fünf Filme gezeigt werden.",
+    "Gleichzeitig gibt es Änderungen bei den Streaming-Angeboten. Wie IMDb berichtet, werden alle fünf Filme der Twilight-Reihe zum 1. Januar 2027 aus dem Programm von Netflix entfernt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Watson.de - 10 (!) Stunden Marathon läuft heute im TV: Mit 5 Filmen einer ikonischen Fantasy-Reihe",
+      "url": "https://www.watson.de/unterhaltung/filme-und-serien/887990439-10-stunden-marathon-laeuft-heute-im-tv-mit-5-filmen-einer-ikonischen-fantasy-reihe"
+    },
+    {
+      "title": "TV Movie - Twilight - Bis(s) zum Morgengrauen am 27. Dezember 2026 um 13:25 Uhr auf RTL II",
+      "url": "https://www.tvmovie.de/tv/twilight-biss-zum-morgengrauen-epg-242642525"
+    },
+    {
+      "title": "IMDb - Shrek, Jaws and all 5 Twilight movies leave Netflix on Jan. 1 - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0NkppWDdIaVFxOXAwTmNCb1hHUEMwLUdTVjJCTXFfV0JBa2k4b0ZydjRFazF4aE41UEZ4ZThwREVvQ0F1cWdoWlVrN0t2bGxSSG0tOV8yUmRHUnFPaGFEa05uYzY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "twilight",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQScmFDTfLFVUecRBqpE-8-1y34ydbYLk1T1680vTiz0PXrnmpyWB9wPUss9Hw",
+    "source": "Watson.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "10 (!) Stunden Marathon läuft heute im TV: Mit 5 Filmen einer ikonischen Fantasy-Reihe",
+        "source": "Watson.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQScmFDTfLFVUecRBqpE-8-1y34ydbYLk1T1680vTiz0PXrnmpyWB9wPUss9Hw"
+      },
+      {
+        "title": "Twilight - Bis(s) zum Morgengrauen am 27. Dezember 2026 um 13:25 Uhr auf RTL II",
+        "source": "TV Movie",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-RaP4tCQinM3GuIaDbAmyIWTpwfwVjBeNrpTg-WuyCq0X8CO9HuLTXJnbsa0"
+      },
+      {
+        "title": "Biss zur Mittagsstunde am 27. Dezember 2026 um 15:45 Uhr auf RTL II",
+        "source": "TV Movie",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBx_7cXPipDu0UGBvOgmdPmZ6Lb0-P6aawQ6BPuhQMfyq9F8A2kpc4BAOLVXE"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "23647f2a4ebcf872",
+  "created_at": "2026-12-27T18:43:27.673741+05:30",
+  "image": {
+    "path": "images/23647f2a4ebcf872.jpg",
+    "image_version": 18,
+    "alt": "Twilight-Filmreihe: TV-Ausstrahlung und Verfügbarkeit bei Streaming-Diensten",
+    "source": "Watson.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

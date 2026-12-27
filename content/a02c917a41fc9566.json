@@ -1,66 +1,89 @@
 {
-  "title": "Disney : Actualités sur les parcs et les infrastructures",
-  "description": "Découvrez les dernières informations concernant Disney, incluant les dates d'exclusion à Walt Disney World et l'ouverture d'un centre de formation pour Disney Cruise Line.",
-  "category": "Loisirs",
-  "image_query": "Walt Disney World park entrance, Disney Cruise Line ship, Disney theme park",
+  "title": "Le film « Hexed » de Disney en difficulté au box-office",
+  "description": "Le nouveau film d'aventure fantastique de Disney, « Hexed », fait face à des résultats décevants au box-office et est retiré de centaines de salles de cinéma.",
+  "category": "Cinéma",
+  "image_query": "Disney movie theater marquee",
   "keywords": [
-    "Disney World dates d'exclusion",
-    "Disney Cruise Line centre de formation",
-    "actualités Disney",
-    "Walt Disney World janvier"
+    "Disney Hexed",
+    "box-office Disney",
+    "Hexed film",
+    "actualités Disney"
   ],
   "paragraphs": [
-    "Le site Disney Food Blog rapporte que 14 dates d'exclusion ont été confirmées pour le parc Walt Disney World au mois de janvier. Ces restrictions concernent l'accès aux parcs pour certains détenteurs de billets ou de pass.",
-    "Par ailleurs, Disney Cruise Line a inauguré un nouveau centre de formation en Italie. Selon WDW News Today, cette installation est équipée d'une réplique de la passerelle du navire Disney Wish ainsi que de simulateurs de salle de contrôle pour le personnel."
+    "Le nouveau film d'aventure fantastique de Disney, intitulé « Hexed », rencontre des difficultés majeures au box-office. Selon plusieurs sources spécialisées, le long-métrage a été retiré de centaines de salles de cinéma à travers le pays après avoir chuté du classement des cinq meilleures ventes.",
+    "Les rapports de ScreenRant, MovieWeb et WDW News Today indiquent que le film, dont le budget est estimé à 200 millions de dollars, a vu sa présence en salle réduite de manière significative, avec des estimations allant de 800 à plus de 1 000 cinémas ayant cessé sa diffusion face à des performances commerciales jugées décevantes."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
+    2,
     3
   ],
   "sources": [
     {
-      "title": "Disney Food Blog - 14 Blockout Dates CONFIRMED for Disney World in January",
-      "url": "https://www.disneyfoodblog.com/2026/12/17/14-blockout-dates-confirmed-for-disney-world-in-january/"
+      "title": "ScreenRant - Disney's $200 Million Flop Removed From 800 Theaters After Dropping Off Top 5 Chart",
+      "url": "https://screenrant.com/disney-hexed-box-office-theater-removal-week-5/"
     },
     {
-      "title": "WDW News Today - Disney Cruise Line Opens Italy Training Facility With Disney Wish Bridge Replica & Control Room Simulators",
-      "url": "https://wdwnt.com/2026/12/disney-cruise-line-opens-italy-training-facility-with-disney-wish-bridge-replica-control-room-simulators/"
+      "title": "MovieWeb - Disney's New Fantasy Adventure Movie Bombs at Box Office as It Exits 900 Theaters",
+      "url": "https://movieweb.com/disney-hexed-900-theater-drop/"
+    },
+    {
+      "title": "WDW News Today - Disney’s ‘Hexed’ Dropped From Over a Thousand Theaters as Box Office Struggles Continue",
+      "url": "https://wdwnt.com/2026/12/disneys-hexed-dropped-from-hundreds-of-theaters-as-box-office-struggles-continue/"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "fr",
   "country": "France",
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "disney",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Thu, 17 Dec 2026 07:30:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 04:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTczjaSxcBGG1VudxZT1X9gBCv86-4aI6BfB4UCly56dhZ3_wQGPGOwF-ZGSoM",
-    "source": "Disney Food Blog",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd05mjPDsPYdybzeIFH3dChWm8AJzmnA5KtfqgD6-FFyWR6xmbUCj4bg_v8i4",
+    "source": "ScreenRant",
     "publish_allowed": false,
     "related": [
       {
-        "title": "14 Blockout Dates CONFIRMED for Disney World in January",
-        "source": "Disney Food Blog",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTczjaSxcBGG1VudxZT1X9gBCv86-4aI6BfB4UCly56dhZ3_wQGPGOwF-ZGSoM"
+        "title": "Disney's $200 Million Flop Removed From 800 Theaters After Dropping Off Top 5 Chart",
+        "source": "ScreenRant",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd05mjPDsPYdybzeIFH3dChWm8AJzmnA5KtfqgD6-FFyWR6xmbUCj4bg_v8i4"
       },
       {
-        "title": "Where to Hear the Sherman Brothers’ Music at Walt Disney World",
-        "source": "www.wdwinfo.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj05mQhdXBflnclUt0lkuuIzqsps67Y-sJeajoH3-suwpWFf155Z-E-xtl-ZA"
+        "title": "Disney's New Fantasy Adventure Movie Bombs at Box Office as It Exits 900 Theaters",
+        "source": "MovieWeb",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzSlvLIEUUhaZWyVAQi4y4bGewam5E2WjZX3rF9L7U3L5tZzyv9h-zlfPFkLM"
       },
       {
-        "title": "Disney Cruise Line Opens Italy Training Facility With Disney Wish Bridge Replica & Control Room Simulators",
+        "title": "Disney’s ‘Hexed’ Dropped From Over a Thousand Theaters as Box Office Struggles Continue",
         "source": "WDW News Today",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUttP0tVmWdVi0l2Pni4_V53gNv58VTUR0riazWHcrTLHrcHzSMXEhPokx1C4"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxd2I7gqOJLOsQK2AqiWtQ8ZHq1KiDX4hgLsxjgkS89hgaOu-c-1VlL-cnb60"
       }
     ]
   },
-  "date": "2026-12-17",
+  "date": "2026-12-27",
   "slug": "a02c917a41fc9566",
-  "created_at": "2026-12-17T21:32:18.616848+05:30"
+  "created_at": "2026-12-27T18:39:55.498505+05:30",
+  "image": {
+    "path": "images/a02c917a41fc9566.jpg",
+    "image_version": 18,
+    "alt": "Le film « Hexed » de Disney en difficulté au box-office",
+    "source": "ScreenRant",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

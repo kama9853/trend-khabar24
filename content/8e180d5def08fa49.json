@@ -1,0 +1,84 @@
+{
+  "title": "Quebec explores synthetic ice rinks amid climate warming concerns",
+  "description": "As climate change impacts traditional winter activities, Quebec is considering the adoption of plastic synthetic ice rinks to maintain skating opportunities.",
+  "category": "Environment",
+  "image_query": "synthetic ice rink Quebec, outdoor skating rink, climate change impact on winter sports",
+  "keywords": [
+    "Quebec climate change",
+    "synthetic ice rinks Quebec",
+    "impact of warming on skating",
+    "Quebec winter activities"
+  ],
+  "paragraphs": [
+    "Media outlets in Quebec are reporting on the potential shift toward synthetic plastic ice rinks as a response to the ongoing challenges posed by climate warming. The discussion centers on whether these alternative surfaces can effectively preserve the province's tradition of outdoor skating.",
+    "Both La Presse and 98.5 Montréal have highlighted the conversation surrounding these plastic alternatives, reflecting growing concerns about how rising temperatures are affecting traditional winter recreation in the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "La Presse - Réchauffement climatique | Les patinoires en plastique vont-elles sauver le Québec ?",
+      "url": "https://www.lapresse.ca/actualites/environnement/2026-12-26/rechauffement-climatique/les-patinoires-en-plastique-vont-elles-sauver-le-quebec.php"
+    },
+    {
+      "title": "98.5 Montréal - Revue de presse | Réchauffement climatique: des patinoires en plastique au Québec?",
+      "url": "https://www.985fm.ca/audio/824142/rechauffement-climatique-des-patinoires-en-plastique-au-quebec"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "climat",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm2ZDSNYilHGQ42FPQVwfUyJlWJbB6ug9D6GRuLmfO6zOaT_3kr9eKVfU4TVs",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Réchauffement climatique | Les patinoires en plastique vont-elles sauver le Québec ?",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm2ZDSNYilHGQ42FPQVwfUyJlWJbB6ug9D6GRuLmfO6zOaT_3kr9eKVfU4TVs"
+      },
+      {
+        "title": "Revue de presse | Réchauffement climatique: des patinoires en plastique au Québec?",
+        "source": "98.5 Montréal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIX3bCXbGLe3mVsmZXyCs7lhv59V2xk6OCWO2-z_2rjP1K4_esttlFiAHRF_s"
+      },
+      {
+        "title": "Jusqu'à 50 degrés sous serre et climat tropical recréé : comment la chaleur estivale a permis une récolte exceptionnelle de curcuma géant",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3RSi4XIKr-0_h90kTgY7CH5-oBaBS1gowYogWPOcARf4SpKJ0sblU5vl-H3g"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "8e180d5def08fa49",
+  "created_at": "2026-12-27T18:36:27.019229+05:30",
+  "image": {
+    "path": "images/8e180d5def08fa49.jpg",
+    "image_version": 18,
+    "alt": "Quebec explores synthetic ice rinks amid climate warming concerns",
+    "source": "La Presse",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

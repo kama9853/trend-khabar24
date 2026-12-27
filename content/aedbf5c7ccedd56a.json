@@ -1,0 +1,110 @@
+{
+  "title": "Developments in Superintelligence: Industry Predictions and Model Releases",
+  "description": "An overview of recent discourse surrounding artificial superintelligence, including industry expert warnings, new model benchmarks, and ongoing corporate developments.",
+  "category": "Technology",
+  "image_query": "artificial intelligence server room, futuristic technology concept, digital brain representation",
+  "keywords": [
+    "superintelligence",
+    "artificial intelligence",
+    "AI development",
+    "Safe Superintelligence",
+    "AI benchmarks"
+  ],
+  "paragraphs": [
+    "The field of artificial superintelligence remains a subject of intense debate and rapid development. Elon Musk has previously suggested that AI could surpass human intelligence, though some outlets, such as TechRadar, have characterized his timelines as faulty predictions. Meanwhile, Ethereum co-founder Vitalik Buterin has cautioned against the concentration of power in the sector, urging a slowdown among top AI labs to prevent a potential superintelligence monopoly, as reported by TradingView.",
+    "Technical progress continues with the emergence of new models. Recent reports from MarkTechPost, Emergent, and AI Weekly highlight the release of 'Superintelligence-1,' a 72.9 million parameter reasoning model that recorded an 18.95% score on the GSM8K benchmark. In the corporate sphere, Calcalistech reports that Ilya Sutskever’s company, Safe Superintelligence, is currently engaged in settlement discussions regarding its branding and logo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Tech - Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+      "url": "https://tech.yahoo.com/ai/articles/quote-day-elon-musk-might-230000183.html"
+    },
+    {
+      "title": "Seeking Alpha - Elon Musk says digital superintelligence could outsmart humans at everything by 2027 (AIQ)",
+      "url": "https://seekingalpha.com/news/4686704-elon-musk-says-digital-super-intelligence-could-outsmart-humans-at-everything-by-2027"
+    },
+    {
+      "title": "www.calcalistech.com - Ilya Sutskever's Safe Superintelligence is in settlement talks over its SSI logo - www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54eWVWLV9BNjlXUnpSYU1wM3NUQjR5YXE2Q0ZyZmxtU2JDcnhjWEdabHN3VE5xcm5pWXk2dDY4M2lON1FHVmNuTHVXRUlEbUZPVnFCaGtXUlN4ME1hNGpNdWdqYm5PckE?oc=5"
+    },
+    {
+      "title": "TradingView - Ethereum's Buterin Urges Slowdown of Top AI Labs, Warns of Superintelligence Monopoly - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaTBzc18zckhGWVJFUzRTb1lmcDVhZF93RkFZWUx1V2hkaVh4MjBxemFUbUtORXpHVEl1N1doSU1vVGpCUU1RMFNuaDNtVHRaYnE5SGJ6Vl9Yc1p6UVAwaExnZGZOUzh2aFd5dld5dWRTVEREMmF4MGZWcTc5YmFyVVBtMDdMYTdiaVNZb0F2bUQ3MkdJNjkwUVZhdHNZSS1TSmw4WmVIdEdLT1BORHZKeDR5SnY0cDVwRk1ObjF0RjZ6YjlwZVpvbThKa0lGUTAzay1DNWdyOFJPUQ?oc=5"
+    },
+    {
+      "title": "AI Weekly - CyberTofue's 72.9M Superintelligence-1 Posts 18.95% on GSM8K - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT3FoV2VZd2pYV2EzeXo1R1JPeDlfeUNTY1A3OENVMWRHbl95R0hPTEhIRFBZSndodTR6WldUdzNBNXFwajBFYUpzYkNUZWZ6YWVDSDJGamJUN3BmT0h6R0RfLXpIQmRFTGRYQ0JJZ0hmSE8xLVAwRVRCQ21RU3VqWEk2SmtBSFU4b28w?oc=5"
+    },
+    {
+      "title": "Emergent - Superintelligence-1, a 72.9M Open Model, Claims 18.95% on GSM8K - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZk1xZV95OGExRUM4dDhGVzVNWWN0N2RwMHZxdVBKN1RwM2J3R3dyOE1zS0trN0IyeHNBVTdZZmNrUkxGczRUeWFqQUlwcGZHc05XRklwdzRrZWFYWVY1b0RKeENrdU03d0RzcVhoRW01TWRaVFp1WUw0Ym5KcnpnUEVpQmQ?oc=5"
+    },
+    {
+      "title": "TechRadar - Quote of the day by Elon Musk: 'We might have AI that is smarter than any human by the end of this year' — a faulty prediction about so-called superintelligence - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTDRsSjhPLTR0TEhZeHFPeGV4dEpzc0R6dWM2TWFrdVlkcjgtSE1Vc3ZzbzJsZUdlLUtnMFVtVXAyc3hUck9WTmVtdm10LVlrRFhhVDdpUDN0aTY3dHBUR3NNOVZwZi02WXFXS2ctenJRZ3pKRGJrcDBQalpvdEp0NkV1MWhUb1NRTE0yajB6MXRuSERDWktkY3NiY2NXck9pZUJjR2k3N29wei0wMGY1eEQ5SE9pUm9mRmFhUUZKaTFIS1U4ZEg3SzRGU1pwWUwwRjhHd0ptNjlzN0l3RWExVWdUWTc0V0FoZHZuUFQ5NjkxbUxiZlRRWHB1Z0VIQlNoanNMTWZjX1hSaWxrS0hLbHZSMA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "superintelligence",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf2xqIlQOws8ERqrcBezw9kwnlutdodGLFTn5xlTwzRK7BMqFc_AT1-rZRKw0",
+    "source": "Yahoo Tech",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+        "source": "Yahoo Tech",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf2xqIlQOws8ERqrcBezw9kwnlutdodGLFTn5xlTwzRK7BMqFc_AT1-rZRKw0"
+      },
+      {
+        "title": "Elon Musk says digital superintelligence could outsmart humans at everything by 2027 (AIQ)",
+        "source": "Seeking Alpha",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCpLDgfiYwnHeU-zNHl45PgZUhXB0ud8Y393VeFK1N066avZEm2AXQoRkM9nY"
+      },
+      {
+        "title": "Elon Musk on why Grok needs more time to catch up with ChatGPT and Claude; says: I created OpenAI as a si",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUeDiQny64ENZwJq3OqvMRZEZ5r-FTiokjrI8kQxPqsVfv_WW9bOV07UqLWIo"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "aedbf5c7ccedd56a",
+  "created_at": "2026-12-27T18:46:01.881469+05:30",
+  "image": {
+    "path": "images/aedbf5c7ccedd56a.jpg",
+    "image_version": 18,
+    "alt": "Developments in Superintelligence: Industry Predictions and Model Releases",
+    "source": "Yahoo Tech",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

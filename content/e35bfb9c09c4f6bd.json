@@ -1,0 +1,125 @@
+{
+  "title": "Aktuelle Nachrichten aus Chemnitz: Sport, Infrastruktur und Kriminalität",
+  "description": "Ein Überblick über die aktuellen Ereignisse in Chemnitz, darunter der Derbysieg der Niners, lokale Infrastrukturprobleme und polizeiliche Ermittlungen.",
+  "category": "Lokales",
+  "image_query": "Chemnitz city skyline, basketball game, police tape",
+  "keywords": [
+    "Chemnitz Nachrichten",
+    "Niners Chemnitz Derby",
+    "Wasserrohrbruch Chemnitz",
+    "Polizei Chemnitz Handtaschenraub",
+    "Onleihe Chemnitz"
+  ],
+  "paragraphs": [
+    "In Chemnitz gab es zuletzt mehrere lokale Ereignisse. Sportlich konnten die Niners Chemnitz das Derby gegen den Syntainics MBC für sich entscheiden, wie verschiedene Medien berichteten. Im Bereich der Infrastruktur kam es zu einem Wasserrohrbruch in der Bernsdorfer Straße, der zu Straßensperrungen führte.",
+    "Zudem sucht die Polizei nach einem Raubüberfall auf eine Handtasche nach Zeugen. In einem weiteren Vorfall flüchtete ein Rollerfahrer nach einer Sachbeschädigung und stürzte dabei. Darüber hinaus endet zum Jahreswechsel das Onleihe-Angebot in der Stadt, weshalb Nutzer dazu aufgerufen sind, ihre Merkzettel rechtzeitig zu sichern."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Freie Presse - Wasserrohrbruch in Bernsdorfer Straße in Chemnitz",
+      "url": "https://www.freiepresse.de/chemnitz/wasserrohrbruch-in-bernsdorfer-strasse-in-chemnitz-artikel14533919"
+    },
+    {
+      "title": "TAG24 - Wieder Wasserrohrbruch in Chemnitz: Straße gesperrt!",
+      "url": "https://www.tag24.de/chemnitz/lokales/wieder-wasserrohrbruch-in-chemnitz-strasse-gesperrt-3560205"
+    },
+    {
+      "title": "MDR.de - Basketball: Niners Chemnitz entscheiden Derby beim Syntainics MBC für sich - MDR.de",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0xHUWpQeFAweEpBSkpEUUxvMmRhdHcxNmh4NVhIUUVoT3dFSExoVG50dXZNQkdMZU41YkhUdHJ0ZExJLXU2Wk1BNGtKSXlYRDhqc1l6MmROZDZheGE2WC1meURMUi14VWY3TUhhVlBLN1hweEhYcnFQaWlsZ2RsZFEzTmlDSmI1X0pPODhqSDJka3FFdkF2N1FzMENGYlRzU1diWkxiUEdaSjhDQUNYU2xtblExQ2FhYjB3U0oxeGU3cUZha2pQRGxBQ1l3TG8?oc=5"
+    },
+    {
+      "title": "Die Sachsen News - Derby-Fluch hält an: Chemnitz zu physisch für den MBC - Die Sachsen News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkdGZWtONzdhZ09GTllRUURlYmROd00zR1VWbnpLZjlMcGFMaEFMZ0s2YlZnTm5HUld0NTV5THN6M0xHR3pWUGVqeE82X2pUQUhXU2UyTEhVaV9GWFpFUW1hSnRkLXRkb1B5ci1Va1BQdjNoVGQzYUt2NGJaNU1IU2dNNmtjYXlTOEdvNEhIOXFYa1ZHMmJ3NnBn?oc=5"
+    },
+    {
+      "title": "Sport.de - Liveticker SYNTAINICS MBC - NINERS Chemnitz 74:87 | 13. Spieltag, BBL 2026/2027 - Sport.de",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGs2SmNaZkkxWGYtUkdHNHhoNDRnNjh3azkydWU1aVo2aFlFWnRmZXdWYTRsNG8xdnd4bzFQcEdGd0Q2OFVxcGlPc2N3LXFVeHdUdWZkWVMyTkxOeHhOSHYydmdsSjl0aFRhX3NZLUNwbXNEWXMzN2pCRjAyWE5TSzlzVkVWTFlPWEJ5UVg0Z0lzZkVWU1pIbkNVNnhjc0xQcGJF?oc=5"
+    },
+    {
+      "title": "News.de - Polizei-News Chemnitz, 27.12.2026: Handtasche geraubt - Zeugenaufruf - News.de",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVQtdy1zUDBCV20yaHQyX051MGRpUVM0bTZmeU1JeDBqTE9KM0QyNWJreVlUNTB6c3JsTHlIZ1hQNXlzSllmVjVwVDZwdy1IdEdid2FYUzdJV0dwYnhhbnU0MzlnQ25KaWNDOVV1a2NUdVh2TGhVbllVN19RZHB2d3ZNOFdYVVdrMVdmNHByN1BleFMzaFhVaUhlQzZydGZDenhxMmVDOA?oc=5"
+    },
+    {
+      "title": "STERN.de - Basketball-Bundesliga: Chemnitz bleibt Angstgegner des MBC - STERN.de",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPckdoNlVvbEZJZ1NHSFR2Y2ZYTEhuVzUzUTZRTlY5bHV0TmlSeE1IMnJ0VU5kYmV0MlNseXJUcmNWSU0xMHQ2WUQ1UDliV1RSVTJ1UjA0ZGk5aGVJZXJTSVVNNm03dzdIaDhOYy1XX2NHenYzb3NuX1piVFhEMl8xMDRjLXVwam80MUtHNFhlUHlqclhfdVdXcmRaX1k2Y19nbElRUzZ6UFE1bUh1ZHZlNFZNdUFmcHFtYlFSZE52SFA?oc=5"
+    },
+    {
+      "title": "Basketball-World | News - Chemnitz gelingt Derby-Sieg beim MBC - Basketball-World | News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUThkU09helN3T1JBY0tROUZRRDdzczdZUWhVZU9qNnA5d1VOQXBTQXVHMkY2NnNzUFdLdkF3amxPckpvSEd1VER0NVRtdU0tamhLMFlOOFhBaXZ5OHRZd3phR2swWjROWGFhZFhsNmpFM0s3VnpJdW95eTl0WGpvbDZ6aEZBUW8xLW1v?oc=5"
+    },
+    {
+      "title": "Netz Trends - Onleihe in Chemnitz endet an Silvester: Merkzettel vorher sichern - Netz Trends",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fT0Itak80bmJpOG9OSVR6dnpBMlJibllrTGh0dDFIOE1pakc1LWlSSE9lTU5DVThHUkpJSnBpdGVFSVRiMFA5VnlKTkhjUkhDejBSdlNOanJVbjQ4bmZfdndieUQ2aHE5U2Jn?oc=5"
+    },
+    {
+      "title": "Radio Chemnitz - Handtasche geraubt - Zeugen gesucht - Radio Chemnitz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0MxQ0o3bUM2UFE3MGFjMUl5RVJJcUdfTEp5NE5ZY3JhSlBYakFfLV8tbm1PYkVpY0JCYi0wd2RYYzYwSFVrUHUxVUdmVnZDYW9XSGtmTmNySHZ6TU1MQ3liTVpQOGI1bElEZEtxSm96S1V1OGEwWDNDamNzT2FRV0FFaDQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chemnitz",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 27 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgPicbvHuOvAjALAE8g2oWWDwuKFTp4IvynCIkT6ntwXveIzsaRUzLKlz6lc8",
+    "source": "Freie Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wasserrohrbruch in Bernsdorfer Straße in Chemnitz",
+        "source": "Freie Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgPicbvHuOvAjALAE8g2oWWDwuKFTp4IvynCIkT6ntwXveIzsaRUzLKlz6lc8"
+      },
+      {
+        "title": "Wieder Wasserrohrbruch in Chemnitz: Straße gesperrt!",
+        "source": "TAG24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSssMq7R4DxmzVMuJE65M0k78_iqKz1e0xDyq3ka2VO84aN6mPyuZQz4YGKD2I"
+      },
+      {
+        "title": "Wasserrohrbruch: Hochhaus im Chemnitzer Zentrum von Wasserversorgung getrennt",
+        "source": "Freie Presse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd9OCMls1e_EVMHqrImrptQQtiTh_saDHcvGdhWsSaIqlXLuLggXCLebazhEE"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e35bfb9c09c4f6bd",
+  "created_at": "2026-12-27T18:34:33.982241+05:30",
+  "image": {
+    "path": "images/e35bfb9c09c4f6bd.jpg",
+    "image_version": 18,
+    "alt": "Aktuelle Nachrichten aus Chemnitz: Sport, Infrastruktur und Kriminalität",
+    "source": "Freie Presse",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
