@@ -1,0 +1,90 @@
+{
+  "title": "Großbrand in Osnabrück: Erneutes Feuer im ehemaligen Studentenwohnheim",
+  "description": "In Osnabrück kam es erneut zu einem Brand in einem leerstehenden Studentenwohnheim im Stadtteil Dodesheide. Es ist der zweite Vorfall innerhalb weniger Tage.",
+  "category": "Lokales",
+  "image_query": "Osnabrück fire department, Dodesheide, emergency services, fire incident",
+  "keywords": [
+    "Osnabrück",
+    "Großbrand Osnabrück",
+    "Dodesheide",
+    "Studentenwohnheim Osnabrück",
+    "Feuerwehr Osnabrück"
+  ],
+  "paragraphs": [
+    "Im Osnabrücker Stadtteil Dodesheide ist es erneut zu einem Brand in einem leerstehenden Studentenwohnheim gekommen. Wie unter anderem die Neue Osnabrücker Zeitung (noz.de) berichtet, musste die Feuerwehr bereits zum zweiten Mal innerhalb von drei Tagen zu dem Gebäude ausrücken.",
+    "Nach Angaben der Einsatzkräfte wurde ein technischer Defekt als Brandursache ausgeschlossen. Die Lage wurde von den Behörden als Großbrand der Stufe 1 eingestuft, wobei laut Hasepost mittlerweile Entwarnung gegeben werden konnte."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    9
+  ],
+  "sources": [
+    {
+      "title": "noz.de - Wieder Feuer im alten Studentenwohnheim in Dodesheide – Feuerwehr schließt Defekt aus",
+      "url": "https://www.noz.de/lokales/feuerwehrmeldungen-osnabrueck/video/wieder-feuer-im-leerstehenden-studentenwohnheim-in-dodesheide-51942715"
+    },
+    {
+      "title": "Hasepost - Entwarnung: Großbrand (Stufe 1) – Stadt Osnabrück",
+      "url": "https://hasepost.de/grossbrand-stufe-1-stadt-osnabrueck-791556/"
+    },
+    {
+      "title": "Nacionale - Was brennt in Osnabrück? Das ehemalige Studentenwohnheim in der Dodesheide, zum zweiten Mal in drei Tagen - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZnZtQy1HNGFvbnBIZlJ0UlR1ZDJLcUY3ZUR2ZW0xNmZkS2drMEd3RGhkTFFrRXBVWm5WdlRNQkhKUHJuZ3RHYU4zcHVobEZsSUg5SDVmblYzVnVKeVpHbzY2THV0RS11T25Cc1UweEh3Tm9hTTVETjJTcjlTbzFsZlpKSUJScWk0ekZIQlpCQmNER2lFMWdsMDdQbnBXTjRxYk1XLUZEZkM1QTI1NUpFNlpUaFlVT3cxdEhqak9mZVdvVEN5b0dR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "osnabrück",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOoT8WVCCdykImA9sTAZAa6UxLh_EFPpLqjXplks5pL9M4y_98xVYfh8_Xmo",
+    "source": "noz.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wieder Feuer im alten Studentenwohnheim in Dodesheide – Feuerwehr schließt Defekt aus",
+        "source": "noz.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOoT8WVCCdykImA9sTAZAa6UxLh_EFPpLqjXplks5pL9M4y_98xVYfh8_Xmo"
+      },
+      {
+        "title": "Entwarnung: Großbrand (Stufe 1) – Stadt Osnabrück",
+        "source": "Hasepost",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRe5_QPmNLAlkxGEcpG2io6LlSlA5MNdiAo-uosj3geOpqtQnYzKd60F5-A98"
+      },
+      {
+        "title": "Großbrand Stadt Osnabrück heute: Großbrand (Stufe 1)",
+        "source": "News.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1QiKGGh_l00T_AXlE6hgeW_64Ztli1zcR-EarU9w24x-_787qoyBEF5_SvNc"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "30de04c752a61b1d",
+  "created_at": "2026-12-27T14:32:14.237615+05:30",
+  "image": {
+    "path": "images/30de04c752a61b1d.jpg",
+    "image_version": 18,
+    "alt": "Großbrand in Osnabrück: Erneutes Feuer im ehemaligen Studentenwohnheim",
+    "source": "noz.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

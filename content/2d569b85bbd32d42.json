@@ -1,0 +1,67 @@
+{
+  "title": "सरकारी पेंशन योजनाओं और राज्यों की वित्तीय स्थिति पर एक नजर",
+  "description": "भारत में किसानों के लिए पेंशन योजना और राज्यों की वित्तीय स्थिति पर सरकारी आंकड़ों और रिपोर्टों का विश्लेषण।",
+  "category": "Business",
+  "image_query": "Indian farmer, pension scheme, government budget, financial report",
+  "keywords": [
+    "किसान पेंशन योजना",
+    "सरकारी पेंशन लाभ",
+    "राज्यों का कर्ज और पेंशन",
+    "पेंशन भुगतान संकट",
+    "भारत सरकार पेंशन योजना"
+  ],
+  "paragraphs": [
+    "GSTV की रिपोर्ट के अनुसार, सरकार किसानों के लिए एक पेंशन सुविधा प्रदान कर रही है, जिसके तहत 36,000 रुपये तक की पेंशन की गारंटी का दावा किया गया है। इस योजना का लाभ उठाने की प्रक्रिया के बारे में जानकारी साझा की गई है।",
+    "दूसरी ओर, गुजरात समाचार की रिपोर्ट में बताया गया है कि कई राज्य वित्तीय संकट का सामना कर रहे हैं। रिपोर्ट के मुताबिक, 11 राज्यों के लिए अपने कर्मचारियों के वेतन और पेंशन का भुगतान करना चुनौतीपूर्ण हो गया है, और राज्यों का एक बड़ा हिस्सा केवल कर्ज के ब्याज चुकाने में खर्च हो रहा है।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "GSTV Gujarati news - Video: \"₹36,000 પેન્શનની ગેરન્ટી...\" સરકાર ખેડૂતોને આ સુવિધા આપી રહી છે; જાણો કે કેવી રીતે મળશે આ લાભ..?",
+      "url": "https://www.gstv.in/news/business/guarantee-of-rs36000-pension-government-is-providing-this-facility-to-farmers-know-how-to-get-this-benefit"
+    },
+    {
+      "title": "Gujarat Samachar - 'ફ્રીબીઝ'ના ચક્કરમાં રાજ્યો દેવાદાર: 11 રાજ્યો પાસે પગાર-પેન્શન ચુકવણીના પણ ફાંફાં, 6.2 લાખ કરોડ માત્ર વ્યાજમાં સ્વાહા!",
+      "url": "https://www.gujaratsamachar.com/news/national/states-become-debtors-in-the-grip-of-freebies-11-states-have-salary-and-pension-gaps-62-lakh-crores-wasted-in-interest-alone-76888070635"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "પેન્શન",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAqSzrhZTDoXCxVR8dUIWhGwU2nauzZE56fMVeQ_wRHjeQ-zWBVrbHjMT1Sq8",
+    "source": "GSTV Gujarati news",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Video: \"₹36,000 પેન્શનની ગેરન્ટી...\" સરકાર ખેડૂતોને આ સુવિધા આપી રહી છે; જાણો કે કેવી રીતે મળશે આ લાભ..?",
+        "source": "GSTV Gujarati news",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAqSzrhZTDoXCxVR8dUIWhGwU2nauzZE56fMVeQ_wRHjeQ-zWBVrbHjMT1Sq8"
+      },
+      {
+        "title": "'ફ્રીબીઝ'ના ચક્કરમાં રાજ્યો દેવાદાર: 11 રાજ્યો પાસે પગાર-પેન્શન ચુકવણીના પણ ફાંફાં, 6.2 લાખ કરોડ માત્ર વ્યાજમાં સ્વાહા!",
+        "source": "Gujarat Samachar",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM9T8AHBEHRPYSXohZYvISriyCW5io_w-r_dLhioNgRX-EO0fPItdrnRa74v4"
+      },
+      {
+        "title": "Video: રેવડી કલ્ચરથી ભાજપ શાસીત રાજ્યો સહિત 11 રાજ્યોની તિજોરી ખાલી: CTI રિપોર્ટમાં ખુલાસો",
+        "source": "GSTV Gujarati news",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcStWo8xYxI_Nu_ZS_Li03S545ILWqQvQBqKB5LJMqmb5_nEbELxrdVKhVNqo"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "2d569b85bbd32d42",
+  "created_at": "2026-12-27T14:30:22.398882+05:30"
+}

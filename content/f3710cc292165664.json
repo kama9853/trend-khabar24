@@ -1,66 +1,115 @@
 {
-  "title": "Enlèvement d'une conductrice près de Toulouse : une enquête ouverte",
-  "description": "Une femme a été enlevée de force après une collision entre sa voiture et une camionnette près de Toulouse, dans un contexte de conflit conjugal.",
-  "category": "Faits divers",
-  "image_query": "police tape, crime scene, Toulouse street, investigation",
+  "title": "Top 14 : Le Stade Toulousain affronte Toulon pour le Boxing Day",
+  "description": "Le Stade Toulousain reçoit le RC Toulon ce dimanche dans le cadre du Boxing Day du Top 14. Découvrez les enjeux et les informations sur cette rencontre.",
+  "category": "Sport",
+  "image_query": "Stade Toulousain rugby match",
   "keywords": [
-    "enlèvement Toulouse",
-    "Bruguières fait divers",
-    "camionnette Toulouse",
-    "conflit conjugal Toulouse"
+    "Stade Toulousain",
+    "RC Toulon",
+    "Top 14",
+    "Boxing Day rugby",
+    "Stade Toulousain Toulon"
   ],
   "paragraphs": [
-    "Une enquête a été ouverte suite à un enlèvement survenu près de Toulouse. Selon La Dépêche, une camionnette a percuté une voiture, permettant aux occupants du véhicule de forcer la conductrice à monter avec eux.",
-    "D'après les informations rapportées par Head Topics, cet événement survenu à Bruguières s'inscrirait dans le cadre d'un conflit conjugal."
+    "Le Stade Toulousain accueille le RC Toulon ce dimanche à l'occasion du « Boxing Day » de la 13e journée de Top 14. Cette rencontre, très attendue par les supporters, est diffusée sur Canal+.",
+    "Les deux clubs ont communiqué sur l'état de leurs effectifs respectifs avant ce choc. Du côté de Toulouse, des ajustements dans la composition d'équipe ont été annoncés, notamment avec Kalvin Gourgues au centre et Mathis Ferté repositionné à la mêlée, selon Rugbyrama."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
-    2
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11
   ],
   "sources": [
     {
-      "title": "ladepeche.fr - Enlèvement près de Toulouse : une camionnette percute une voiture avant que sa conductrice ne soit emmenée de force",
-      "url": "https://www.ladepeche.fr/2026/12/25/enlevement-pres-de-toulouse-une-camionnette-percute-une-voiture-avant-que-sa-conductrice-ne-soit-emmenee-de-force-13719054.php"
+      "title": "Rugbyrama - Top 14 - Les compositions de Toulouse - Toulon : Kalvin Gourgues au centre, Mathis Ferté repositionné à la mêlée",
+      "url": "https://www.rugbyrama.fr/2026/12/26/top-14-les-compositions-de-toulouse-toulon-kalvin-gourgues-au-centre-mathis-ferte-repositionne-a-la-melee-13720548.php"
     },
     {
-      "title": "Head Topics - Conflit conjugal à Bruguières: une conductrice d'Audi contrainte à l'enlèvement",
-      "url": "https://fr.headtopics.com/news/conflit-conjugal-a-bruguieres-une-conductrice-d-audi-91028302"
+      "title": "L'Équipe - A quelle heure et sur quelle chaîne voir Stade Toulousain - Toulon en Top 14 ?",
+      "url": "https://www.lequipe.fr/Rugby/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-stade-toulousain-toulon-en-top-14/1752867"
+    },
+    {
+      "title": "Stade Toulousain - Le point infirmerie avant ST - RCT",
+      "url": "https://www.stadetoulousain.fr/actualite/equipe-pro/126201-le-point-infirmerie-avant-st-rct"
+    },
+    {
+      "title": "Top 14 - Stade Toulousain - RC Toulon - J13 - 2026-2027 | Top 14 - Site Officiel - Top 14",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aa1Y0SGFzODY0SjE2MmhFWUVUUTFCRG9ncWZPSXV0TzBxbjA0NW82azJGX1RWUzFrVjVSOVd5TEFjWk9oeE0wMnpDUERXRzkzUGFacGtLVVpDbmN3ZUtUcHVHbmxaMlZoX0Zwd1RzUWtxaVlreFY5RFIzTlhzUQ?oc=5"
+    },
+    {
+      "title": "Ouest-France - Toulouse - Toulon. À quelle heure et sur quelle chaîne suivre le choc du Boxing Day du Top 14 ? - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMTVvR2tMY2VsWU5GdmRSUkVYSE1VWW96TFl3VFRRczdKMnlnY3JsaUJJb1UyRVZrMXozYzFfMHN3d0Q2ZmlVbElxT2h4OXJGaUx5UGVtdldtYzJXMDBOTEJ6WDA2VmxUQ0EyUENrOHJPanlpbEp2T21hazd4Ylgwd2hHY1I2ZmsyaUQtNWFoSUxObjQ3WmFiV29wWTNrRThjODFVTVlNbi1uV09wYmVtZEpUTFVrR1d6RFRFU3E4Yy1Ba00ta0w2YlRsZVM5TXNFOEdSVk1WendsM3UxcG1haEtpS2FKOU1VOWtnVlRHdkJHZUZaTDhSZDhYcElETVlfak5VZA?oc=5"
+    },
+    {
+      "title": "Europe 1 - Pau-Clermont, Toulouse-Toulon, Racing-Stade français... Un «Boxing Day» alléchant attend les fans de Top 14 ce dimanche - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSURwSXJJd0hWbDdaR2loNUd4TE1BQlRsVEpxM3JWT2xPaXhXcVRHb0pMdWVkNG9vZ2t6Q29TRTQ4Q0lxT08zNzhKRVpMekxHQWp3WVp1WW5rZHR2VHZtcUlKTEFua2MxclNISF9BQV9XSi1aQUZmVVlsRjBFQmIwamxXRExOSnFZYUFfQjJhRHM0VlVGNEEzZnNtOF9LcTN5Q0NqMDZ6Sm1VejBuY0tMQmp3Tm1CYTJINkJrVzJkSlRQSndJcjFMV2psXzRjNDFlYnFVLURUbmpuZ3dYR3VBdmotSQ?oc=5"
+    },
+    {
+      "title": "CANAL+ - Toulouse / Toulon - CANAL+",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSmdPT3h1aEg3LWJ5dV9pSXpSOXdEZlZXZGRUdjh4YWJQTlRMZjdrdEFlY1ZnVFdad1BFNzFzMzZRRVF0dHh0TkZycGNVOFFPUU1YRFVpTklwZ015SU1QZEVZSGR5V1pXQWV1RWRiNENlMnUzMzl1VThYcGRDby1idFd1Zm96UU9YV2ZVMA?oc=5"
+    },
+    {
+      "title": "RCT - Infirmerie : le point sur les blessés avant Toulouse – Toulon ! - RCT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3JlbDlENTEwTHFvWlVib0NmYmpVbUl4TE9RcmNLM1hCc1MxNkFNSk5Lc2NTMVN1X2Zka2oyUVE1cUp4VUdhYmVicWdERUYxWDQySTZEbkRhWW4zOEEtdlBBWjNrZVVLNk83aWc3emEzQ1M3SnlRYWJ3ODZUdDNJQnV2TnpiWWJq?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "fr",
   "country": "France",
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "toulouse",
-  "trend_search_volume": "5000+",
-  "trend_search_min": 5000,
-  "trend_date": "Fri, 25 Dec 2026 01:10:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 00:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9bElKRcLyRQkkXMdxVWxEgDmnXzzeXpC4h6b0XBx7ZLxMjETRuzxakFszpBE",
-    "source": "ladepeche.fr",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4FOPsnP7omU7VrPqUTDm6cP14lXx9-mDK-RFNuyx40DNC3Fz4o7wThpa_xj0",
+    "source": "Rugbyrama",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Enlèvement près de Toulouse : une camionnette percute une voiture avant que sa conductrice ne soit emmenée de force",
-        "source": "ladepeche.fr",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9bElKRcLyRQkkXMdxVWxEgDmnXzzeXpC4h6b0XBx7ZLxMjETRuzxakFszpBE"
+        "title": "Top 14 - Les compositions de Toulouse - Toulon : Kalvin Gourgues au centre, Mathis Ferté repositionné à la mêlée",
+        "source": "Rugbyrama",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4FOPsnP7omU7VrPqUTDm6cP14lXx9-mDK-RFNuyx40DNC3Fz4o7wThpa_xj0"
       },
       {
-        "title": "Conflit conjugal à Bruguières: une conductrice d'Audi contrainte à l'enlèvement",
-        "source": "Head Topics",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbI25HxQt_go-9S7VIkVjfZE3-PRirv7X3TT6CXhKK8U2azT3PeYHqm9o0_Tg"
+        "title": "A quelle heure et sur quelle chaîne voir Stade Toulousain - Toulon en Top 14 ?",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6tpWAYtk9J98x5GQpGvYGmlmvJRsBIkwBiiKkS2Ld2eujTnATpy2AZ5xUnk8"
       },
       {
-        "title": "Issue d'un projet urbain ambitieux, cette halle couverte de Toulouse est la seule à avoir conservé son état d'origine",
-        "source": "Actu.fr",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBs1BzeXLxWgrU6WkbkFXffxdWenwS2xMtLsQ65B5PKnOKu8jWXBDnF5VN7Wg"
+        "title": "Le point infirmerie avant ST - RCT",
+        "source": "Stade Toulousain",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGRGRNLsufjy52FdHkTeo5IMhWeSfDbzRovBtrflRh-1TwPBy51qY1wD09x60"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "slug": "f3710cc292165664",
-  "created_at": "2026-12-25T15:08:33.453984+05:30"
+  "created_at": "2026-12-27T14:19:11.557866+05:30",
+  "image": {
+    "path": "images/f3710cc292165664.jpg",
+    "image_version": 18,
+    "alt": "Top 14 : Le Stade Toulousain affronte Toulon pour le Boxing Day",
+    "source": "Rugbyrama",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 348,
+    "original_height": 145,
+    "output_width": 348,
+    "output_height": 145
+  }
 }

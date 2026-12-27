@@ -1,0 +1,84 @@
+{
+  "title": "Victorian Public Pools Face Closure Amid Rising Operational Costs",
+  "description": "Local councils in Victoria are considering closing or scaling back public swimming facilities as rising operational costs lead to significant financial pressure.",
+  "category": "News",
+  "image_query": "public swimming pool Australia, community swimming pool, local council pool",
+  "keywords": [
+    "Victorian public pools",
+    "swimming pool closures",
+    "council pool funding",
+    "pool operational costs"
+  ],
+  "paragraphs": [
+    "Public swimming facilities in Victoria are facing an uncertain future as local councils grapple with the rising costs of maintaining community pools. According to reports from The Guardian and the Bendigo Advertiser, some councils are considering closing or significantly scaling back operations to manage financial pressures.",
+    "In some instances, the financial burden has become so severe that local communities are being presented with ultimatums to take over the management of their local pools or face permanent closure. The situation highlights the growing difficulty for regional councils in balancing the budget for essential community infrastructure."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Bendigo Advertiser - $88-a-swim crisis: town given ultimatum to run its own pool or lose it forever",
+      "url": "https://www.bendigoadvertiser.com.au/story/9413469/central-vic-council-cuts-swim-season-mitiamo-pool-faces-closure/"
+    },
+    {
+      "title": "The Guardian - Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "swimming",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 26 Dec 2026 23:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThw6q6ecqUxtfbXF2P029gif0-b_AJgkiwlgmdGmwgmosZpEVjI9IrStvMsSQ",
+    "source": "Bendigo Advertiser",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "$88-a-swim crisis: town given ultimatum to run its own pool or lose it forever",
+        "source": "Bendigo Advertiser",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThw6q6ecqUxtfbXF2P029gif0-b_AJgkiwlgmdGmwgmosZpEVjI9IrStvMsSQ"
+      },
+      {
+        "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhXsva0lo68PNE7Xo2rARVmM52xnP7IsEA3lKLeLEBi8jYY9AQQhFaeDNgKI4"
+      },
+      {
+        "title": "Will more visits save our pools?",
+        "source": "Loddon Herald",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0Wn5YZCqNwq2Yjbyy1_HFYgBbqJ-3rQMlz8PaBKIgiffZF_sjmACOuJRtf7g"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "35c61fe32fec7477",
+  "created_at": "2026-12-27T14:18:53.895539+05:30",
+  "image": {
+    "path": "images/35c61fe32fec7477.jpg",
+    "image_version": 18,
+    "alt": "Victorian Public Pools Face Closure Amid Rising Operational Costs",
+    "source": "Bendigo Advertiser",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

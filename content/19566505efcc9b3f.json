@@ -1,0 +1,71 @@
+{
+  "title": "Kältewelle in Deutschland: Wetterlage zum Jahreswechsel bleibt umstritten",
+  "description": "Während einige Medien vor einer Kältewelle zum Jahreswechsel warnen, berichten andere Quellen von milden und windigen Bedingungen. Eine einheitliche Prognose fehlt.",
+  "category": "Wetter",
+  "image_query": "winter weather, thermometer, snow, weather forecast, Germany winter",
+  "keywords": [
+    "Kältewelle Deutschland",
+    "Wetter Jahreswechsel",
+    "Temperatursturz Silvester",
+    "Wettervorhersage Deutschland"
+  ],
+  "paragraphs": [
+    "Die Prognosen für das Wetter zum Jahreswechsel in Deutschland gehen derzeit weit auseinander. Während die BILD und die Berliner Zeitung vor einer herannahenden Kältewelle warnen, bei der die Temperaturen bis Silvester sinken sollen und Polarluft für mögliche Schneefälle sorgt, zeichnet die WELT ein anderes Bild. Unter Berufung auf dpa-Informationen berichtet die WELT, dass die letzte Wetterwoche des Jahres eher mild, nass und windig ausfallen soll.",
+    "Aufgrund der widersprüchlichen Berichterstattung der verschiedenen Medienhäuser lässt sich derzeit keine einheitliche Vorhersage für den Jahreswechsel treffen. Andere Meldungen über extreme Kälte in Baden-Württemberg oder internationale Wetterereignisse in Australien und Vietnam stehen in keinem direkten Zusammenhang mit der aktuellen Wetterlage in Deutschland."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BILD - Kältewelle im Anmarsch: Bis Silvester rutschen die Temperaturen nach unten",
+      "url": "https://www.bild.de/news/wetter/kaeltewelle-im-anmarsch-bis-silvester-rutschen-die-temperaturen-nach-unten-6b2e1c355a25007e0a36acab"
+    },
+    {
+      "title": "Berliner Zeitung - Polarluft rollt an: Erst 13 Grad, dann Schnee – in dieser Nacht kippt das Wetter",
+      "url": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109"
+    },
+    {
+      "title": "WELT - Letzte Wetterwoche des Jahres wird mild, nass und windig",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b30bfce52c25220d85beadf/letzte-wetterwoche-des-jahres-wird-mild-nass-und-windig.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kältewelle",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Sun, 27 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ491dPFy0r_6ycSA_hov5Afox85Za2binf483ZX8nHyV9KqUl7d8cHo-qmVUY",
+    "source": "BILD",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Kältewelle im Anmarsch: Bis Silvester rutschen die Temperaturen nach unten",
+        "source": "BILD",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ491dPFy0r_6ycSA_hov5Afox85Za2binf483ZX8nHyV9KqUl7d8cHo-qmVUY"
+      },
+      {
+        "title": "Polarluft rollt an: Erst 13 Grad, dann Schnee – in dieser Nacht kippt das Wetter",
+        "source": "Berliner Zeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTcGDInxxKbo2vSdwb_oc12BjJyKRTpIOpuPsAK0j6DZL2PwXWqGGGqSHYn9Y"
+      },
+      {
+        "title": "Letzte Wetterwoche des Jahres wird mild, nass und windig",
+        "source": "WELT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5utMBugAr32uUHuZWn31sm6MdF4gP2e-Oh-Ckcq7XNZBLKWATJIdi9DtyQiU"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "19566505efcc9b3f",
+  "created_at": "2026-12-27T14:17:44.344949+05:30"
+}

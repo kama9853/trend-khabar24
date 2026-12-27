@@ -1,0 +1,71 @@
+{
+  "title": "Tim Klüssendorf kündigt außenpolitischen Kurswechsel der SPD an",
+  "description": "SPD-Generalsekretär Tim Klüssendorf fordert eine Neuausrichtung der sozialdemokratischen Außen- und Sicherheitspolitik mit Fokus auf Diplomatie.",
+  "category": "Politik",
+  "image_query": "Tim Klüssendorf SPD politician portrait",
+  "keywords": [
+    "Tim Klüssendorf",
+    "SPD Außenpolitik",
+    "SPD Kurswechsel",
+    "Sicherheitspolitik SPD"
+  ],
+  "paragraphs": [
+    "Der SPD-Generalsekretär Tim Klüssendorf hat eine Neuausrichtung der außen- und sicherheitspolitischen Linie seiner Partei in Aussicht gestellt. Wie unter anderem der Spiegel und der Tagesspiegel berichten, fordert Klüssendorf einen Kurswechsel, der verstärkt auf diplomatische Ansätze und Friedensperspektiven setzen soll.",
+    "Die Forderung nach einer neuen außenpolitischen Strategie wird laut Zeit-Informationen im Kontext der aktuellen Debatten innerhalb der SPD diskutiert. Klüssendorf betont dabei die Notwendigkeit, die bisherige Ausrichtung der Partei in diesem Bereich kritisch zu hinterfragen und anzupassen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "DIE ZEIT - SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag"
+    },
+    {
+      "title": "Spiegel - Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+      "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435"
+    },
+    {
+      "title": "Der Tagesspiegel - „Mehr Friedensperspektiven und Diplomatie“ Klüssendorf stellt Kurswechsel der SPD bei Außenpolitik in Aussicht",
+      "url": "https://www.tagesspiegel.de/politik/mehr-friedensperspektiven-und-diplomatie-klussendorf-stellt-kurswechsel-der-spd-bei-aussenpolitik-in-aussicht-16453881.html"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tim klüssendorf",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE3RPI7Pdo-cz2W1AFJBh1ZSoFUJ90z6LzDRenzxFMx5d1RalQ4f_JaEWBtcw",
+    "source": "DIE ZEIT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE3RPI7Pdo-cz2W1AFJBh1ZSoFUJ90z6LzDRenzxFMx5d1RalQ4f_JaEWBtcw"
+      },
+      {
+        "title": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcQiS01qwLpO8Uk0U8ZoWuSfVwVqqC1KgbK183rBn17neynkolXU_raF-8aNc"
+      },
+      {
+        "title": "„Mehr Friedensperspektiven und Diplomatie“ Klüssendorf stellt Kurswechsel der SPD bei Außenpolitik in Aussicht",
+        "source": "Der Tagesspiegel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlDyrCbPYmQgJ5Z7wCfWC08gR2phg_ZgRh99oFUN71nlekGrh4NRdy1cpvCaM"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "d5f0d5a8ae853084",
+  "created_at": "2026-12-27T14:26:05.609665+05:30"
+}

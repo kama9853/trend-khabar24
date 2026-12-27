@@ -1,0 +1,77 @@
+{
+  "title": "学術出版社シュプリンガー・ネイチャーがサイバー攻撃を受けシステム障害が発生",
+  "description": "大手学術出版社シュプリンガー・ネイチャーがサイバー攻撃を受け、ウェブサイトの閲覧や論文投稿に支障が出ていることが報じられました。",
+  "category": "テクノロジー",
+  "image_query": "Springer Nature logo, cybersecurity, server room",
+  "keywords": [
+    "シュプリンガー・ネイチャー",
+    "サイバー攻撃",
+    "システム障害",
+    "学術出版",
+    "ネイチャー"
+  ],
+  "paragraphs": [
+    "学術誌『ネイチャー』などを発行する大手出版社シュプリンガー・ネイチャーが、サイバー攻撃を受けたことによりシステム障害が発生していることが明らかになりました。ForbesやCASRAIなどの報道によると、この影響でウェブサイトの閲覧や論文投稿などの機能が利用できない状態となっています。",
+    "複数の情報源が、同社がサイバーセキュリティ上のインシデントに見舞われ、科学研究へのアクセスに支障が出ていると伝えています。現時点で復旧状況や被害の詳細は調査中とみられます。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Forbes - Large Research Publisher Offline Due To Cybersecurity Incident",
+      "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/"
+    },
+    {
+      "title": "CASRAI - Springer Nature Hit by Cybersecurity Incident",
+      "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+    },
+    {
+      "title": "DysruptionHub - Springer Nature cybersecurity incident disrupts access to scientific research",
+      "url": "https://dysruptionhub.com/springer-nature-cybersecurity-incident/"
+    },
+    {
+      "title": "Forbes JAPAN - 学術誌『ネイチャー』などの閲覧や論文投稿に支障、科学研究分野の大手出版社がサイバー攻撃でシステム停止 - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUTjAyS2xhNDIwc09OR0N4QkZ3RjJWZjBJeXpOeVBLY3RacTBFSXFnbEpxWmVscWswZGJ2MzdGbVFDX1dVelVHUFVXb2U1eHYtRnM2aDJpSDlrUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "springer nature",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR28ly47mvZaYf0YDJS5X3rlWS9TSy0JoOqIwDHfyPtDELncOsg10XbI9ZDpks",
+    "source": "Forbes",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Large Research Publisher Offline Due To Cybersecurity Incident",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR28ly47mvZaYf0YDJS5X3rlWS9TSy0JoOqIwDHfyPtDELncOsg10XbI9ZDpks"
+      },
+      {
+        "title": "Springer Nature Hit by Cybersecurity Incident",
+        "source": "CASRAI",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSlzlqRL65v6fZwj0IDQkxWh5JqYfpLWTd34RsNyk1HaRShxvkRRMIuAWXtyw"
+      },
+      {
+        "title": "Springer Nature cybersecurity incident disrupts access to scientific research",
+        "source": "DysruptionHub",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJuSQtnfjXoFvdTn_zWWa_W9SGDt0Vc6-j--eZST8UIEm0LjKQwl_BTCYrqr4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "22425746c836ac8f",
+  "created_at": "2026-12-27T14:31:30.507339+05:30"
+}

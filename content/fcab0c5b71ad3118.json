@@ -1,0 +1,75 @@
+{
+  "title": "معلومات حول مايكل راي",
+  "description": "تحقق من المعلومات المتاحة حول مايكل راي في سياق التقارير الرياضية الأخيرة.",
+  "category": "رياضة",
+  "image_query": "cricket match stadium",
+  "keywords": [
+    "مايكل راي",
+    "أخبار الكريكيت",
+    "نتائج مباريات الكريكيت"
+  ],
+  "paragraphs": [
+    "لا تتوفر معلومات كافية في المصادر المتاحة حول شخصية تدعى مايكل راي في سياق الأحداث الرياضية المذكورة.",
+    "تضمنت التقارير الواردة تفاصيل عن مباريات الكريكيت بين منتخبي جنوب أفريقيا والهند للسيدات، بالإضافة إلى نتائج مباريات فريق بريزبان هيت، دون الإشارة إلى مايكل راي."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - Playing XI - SA-W vs IND-W 1st T20I | India Women tour of South Africa Squad",
+      "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-playing-xi"
+    },
+    {
+      "title": "Cricket World - Callum Vidler takes four as Brisbane Heat bowl out Melbourne Stars for 149",
+      "url": "https://www.cricketworld.com/callum-vidler-takes-four-as-brisbane-heat-bowl-out-melbourne-stars-for-149/114921.htm"
+    },
+    {
+      "title": "CODE Sports - Heat defeat Stars in five-wicket win",
+      "url": "https://www.codesports.com.au/cricket/heat-defeat-stars-in-fivewicket-win/video/984db51e6f7571f5a6ea9b77e61cdd71"
+    },
+    {
+      "title": "懂球帝 - Jamieson يبلغ 100 وتذكرة في اختباره الـ25 ويحقق 2/37 مع توقف أستراليا عند 81/3 - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KenBEZW9UR29WZXR5TGZGaXlsV2lRcTJlblN4ZlYwcjdrWEZCV3hlVm9mbE1NSldVTFVNMy1zNF8yVXdyRE9LRHVjdzZzZ00?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "michael rae",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 22:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG1UdR3Ws84ZgKFSUQ2VxAvBHMradNdMeFcleUmQVFh0dg0YcCp3ib-55m7-Y",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Playing XI - SA-W vs IND-W 1st T20I | India Women tour of South Africa Squad",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG1UdR3Ws84ZgKFSUQ2VxAvBHMradNdMeFcleUmQVFh0dg0YcCp3ib-55m7-Y"
+      },
+      {
+        "title": "Callum Vidler takes four as Brisbane Heat bowl out Melbourne Stars for 149",
+        "source": "Cricket World",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMz8q9VsJXTejA-rDp7IjLCtRKMz2r9XSzsR7aEiInVYhi_xmRlwjJuEe1uHY"
+      },
+      {
+        "title": "Heat defeat Stars in five-wicket win",
+        "source": "CODE Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7YlA_Tz3rP05GnJXE_QZxHrAPSzxVbmLy4n9ISXd-_8LIUDv-wUXQeuD0_Mw"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "fcab0c5b71ad3118",
+  "created_at": "2026-12-27T14:22:24.728359+05:30"
+}

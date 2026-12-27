@@ -1,0 +1,89 @@
+{
+  "title": "UK Police Chiefs Seek New Powers to Seize Drug-Driver Licences",
+  "description": "Police leaders in England and Wales are calling for authority to immediately revoke the licences of motorists found driving under the influence of drugs at the roadside.",
+  "category": "UK News",
+  "image_query": "UK police officer, roadside breathalyser test, police car, traffic stop",
+  "keywords": [
+    "UK police drug driving",
+    "roadside licence seizure",
+    "drug driving laws UK",
+    "police powers England and Wales"
+  ],
+  "paragraphs": [
+    "Police chiefs across England and Wales have formally requested new powers that would allow officers to seize the driving licences of individuals suspected of drug-driving directly at the roadside, according to reporting by The Guardian.",
+    "This proposal follows a recent police campaign that identified an increase in drug-driving incidents. Additionally, local enforcement efforts have been active, with police in Somerset reporting 241 arrests related to drink and drug-driving offences during a recent Christmas crackdown."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside"
+    },
+    {
+      "title": "BBC - Drug driving hike spotted during police campaign",
+      "url": "https://www.bbc.co.uk/news/articles/cre3318lk43go"
+    },
+    {
+      "title": "Burnham-On-Sea.com - Police arrest 241 drivers in Christmas drink and drug-driving crackdown across Somerset",
+      "url": "https://www.burnham-on-sea.com/news/police-arrest-241-drivers-in-christmas-drink-and-drug-driving-crackdown-across-somerset/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "the guardian uk",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO9KAlZGz3HxwFV11ijYz3f5hqCd65VlMkgjY_4C0oLMT5ujfqsOiVQ95f_8c",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO9KAlZGz3HxwFV11ijYz3f5hqCd65VlMkgjY_4C0oLMT5ujfqsOiVQ95f_8c"
+      },
+      {
+        "title": "Drug driving hike spotted during police campaign",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKwMTabMDdqxzPIpdA4O5_ExDqxZbpgbWf7EFgO9slA5mGcb0U1N4MHR8r_rA"
+      },
+      {
+        "title": "Police arrest 241 drivers in Christmas drink and drug-driving crackdown across Somerset",
+        "source": "Burnham-On-Sea.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5GW0yWqNul8OmI0lwmQGERKHEwSDjJWMMzp520A2T2f1tteKaU2QJeMiqxJs"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "d6f598a047e3eaba",
+  "created_at": "2026-12-27T14:28:52.014590+05:30",
+  "image": {
+    "path": "images/d6f598a047e3eaba.jpg",
+    "image_version": 18,
+    "alt": "UK Police Chiefs Seek New Powers to Seize Drug-Driver Licences",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}

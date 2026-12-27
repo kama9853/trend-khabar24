@@ -1,0 +1,71 @@
+{
+  "title": "Electrolux Australia suspends online payments following data breach",
+  "description": "Electrolux has suspended online payments across five websites after a malicious code attack potentially compromised the credit card details of 18,000 customers.",
+  "category": "Technology",
+  "image_query": "Electrolux logo, cyber security, credit card data protection",
+  "keywords": [
+    "Electrolux data breach",
+    "Electrolux Australia online payments",
+    "credit card security breach",
+    "Electrolux cyber attack"
+  ],
+  "paragraphs": [
+    "Electrolux Australia has suspended online payment functions across five of its websites following the discovery of a malicious code attack. According to reports from the ABC and Nine.com.au, the company has confirmed that the credit card details of approximately 18,000 customers may have been accessed during the incident.",
+    "The Guardian reports that the company took action to disable online payment systems after detecting the potential breach. While the investigation into the extent of the data compromise continues, customers are being advised to monitor their financial statements for unauthorized activity."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Electrolux says 18,000 customers' credit card details may be stolen",
+      "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966"
+    },
+    {
+      "title": "The Guardian - Electrolux Australia suspends online payments after potential breach detected on five websites",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks"
+    },
+    {
+      "title": "Nine.com.au - Thousands of shoppers’ credit card details may have been stolen in Electrolux attack - Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNckQwTHB4dEhrZktDX2lsUTZwQ0xXQ3pfb2Y0dktra0g4V3BNQ01jWFVyWlN5MUJ4eDBuU2g5VmhjWG1PVHNranhfMldQTUM2N2ozSGI4NFpvWW9EX3pBbm8xVkRQSF9qbmVYZi01NjJfdlBPNGs3YS1nMGtXQ2R0RnpOYzVPcWZYUEM1Z2Zxa3lXOXRHM0F4T3F1RERLSWgyWVpuWXdFb2VRUEVRVGpWZlI4SkM2cVg1LXpjY1k1M3FQcEpGNE9xRjg5QUIxTjh4Q05XNEZNR1c1djA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "beefeater aeg unilux data leak",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSztdJbMoAh52rkPJiXtCM-eazKFRWiJTmKy7YJ8pzElkVwi0z_YW51qsiQopU",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Electrolux says 18,000 customers' credit card details may be stolen",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSztdJbMoAh52rkPJiXtCM-eazKFRWiJTmKy7YJ8pzElkVwi0z_YW51qsiQopU"
+      },
+      {
+        "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaCTrzCnCtV1zEKj2GxfMT5xnHPm7nQAmbcvGGZAxk0JPo3voWiahYJqKVpHY"
+      },
+      {
+        "title": "Hidden scam hit 5 Aussie sites for months",
+        "source": "News.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZD24dFpsjnOyVOG_3-z5tQlAxbLwBj3s0XfsAITA4qVzAPOh5BnrEO3xAfLI"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "048a3aaa6994eb84",
+  "created_at": "2026-12-27T14:21:58.738861+05:30"
+}

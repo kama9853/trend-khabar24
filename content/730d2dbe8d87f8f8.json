@@ -1,0 +1,84 @@
+{
+  "title": "Stargazers Spot Moon, Jupiter and Mars in Celestial Lineup",
+  "description": "Observers around the world are reporting a visible celestial alignment featuring the moon, Jupiter, and Mars in the night sky.",
+  "category": "Science",
+  "image_query": "moon Jupiter Mars alignment night sky",
+  "keywords": [
+    "moon Jupiter Mars alignment",
+    "stargazing tonight",
+    "celestial lineup",
+    "planets visible tonight"
+  ],
+  "paragraphs": [
+    "Skywatchers across various regions are reporting a notable celestial event featuring the moon, Jupiter, and Mars appearing in a line. According to reports from Space and DiscoverMooseJaw, the three bodies have formed a visible lineup in the night sky.",
+    "While some sources have highlighted this planetary arrangement, other reports have provided varying context regarding the moon's phase and local visibility. The alignment has been noted by multiple international outlets, though observers are encouraged to look to the sky to view the grouping."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Space - Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
+    },
+    {
+      "title": "DiscoverMooseJaw - Moon, Jupiter and Mars create year-end sky lineup",
+      "url": "https://www.discovermoosejaw.com/articles/moon-jupiter-and-mars-create-year-end-sky-lineup"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "the moon tonight",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 26 Dec 2026 21:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyD0lNOnqlvEAep7XO0YLZkdV12Z0pR5AY1dMJON1JD2FYXlQGQMcEYYgGptA",
+    "source": "Space",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+        "source": "Space",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyD0lNOnqlvEAep7XO0YLZkdV12Z0pR5AY1dMJON1JD2FYXlQGQMcEYYgGptA"
+      },
+      {
+        "title": "Moon, Jupiter and Mars create year-end sky lineup",
+        "source": "DiscoverMooseJaw",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvSV1HtYlmKlTEHKbFWQvZkeptBNjAywx-a5V6860rcQYZ1lYDHLba_jvnij8"
+      },
+      {
+        "title": "Don’t Miss The Naked Eye ‘Planet Parade’ On Christmas Morning",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDNkRdiG3LbkCbFW7_MTX_pulB5QJFVC3E9sBMSsf4IqBChkjmFU3JyHW6hvg"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "730d2dbe8d87f8f8",
+  "created_at": "2026-12-27T14:18:45.191200+05:30",
+  "image": {
+    "path": "images/730d2dbe8d87f8f8.jpg",
+    "image_version": 18,
+    "alt": "Stargazers Spot Moon, Jupiter and Mars in Celestial Lineup",
+    "source": "Space",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

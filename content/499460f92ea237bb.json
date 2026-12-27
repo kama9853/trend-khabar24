@@ -1,0 +1,89 @@
+{
+  "title": "Das NEINhorn: Kinostart der beliebten Kinderbuchverfilmung",
+  "description": "Das beliebte Kinderbuch „Das NEINhorn“ von Marc-Uwe Kling kommt in die Kinos. Erfahren Sie mehr über die filmische Umsetzung des Prinzips der Verweigerung.",
+  "category": "Kultur",
+  "image_query": "Das NEINhorn movie poster, Marc-Uwe Kling, animated film character",
+  "keywords": [
+    "Das NEINhorn Film",
+    "Marc-Uwe Kling NEINhorn Kino",
+    "Das NEINhorn Kinostart",
+    "Kinderfilm Das NEINhorn"
+  ],
+  "paragraphs": [
+    "Das erfolgreiche Kinderbuch „Das NEINhorn“ von Autor Marc-Uwe Kling wird als Kinofilm adaptiert. Die Produktion thematisiert das von der Hauptfigur verkörperte Prinzip der Verweigerung, das bereits in der literarischen Vorlage im Zentrum steht.",
+    "Während die Stuttgarter Zeitung den Film auch im Kontext politischer Äußerungen des Autors zur AfD beleuchtet, setzt sich Der Standard mit der erzählerischen Umsetzung des Verweigerungsprinzips auseinander. Filmstarts bewertet die filmische Adaption in einer ersten Kritik positiv."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Stuttgarter Zeitung - „Das NEINhorn“ kommt ins Kino: Marc-Uwe Kling: „Nein!“ zur AfD",
+      "url": "https://www.stuttgarter-zeitung.de/kultur/das-neinhorn-kommt-ins-kino-marc-uwe-kling-nein-zur-afd-79854799.html"
+    },
+    {
+      "title": "Der Standard - Das \"Neinhorn\" im Kino: Das Prinzip Verweigerung",
+      "url": "https://www.derstandard.de/story/3000000355437/das-neinhorn-im-kino-das-prinzip-verweigerung"
+    },
+    {
+      "title": "Filmstarts - Kritik zu Das NEINhorn - Der Film!: Einfach nur \"Ja!\"",
+      "url": "https://www.filmstarts.de/kritiken/322905/kritik.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "das neinhorn",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 00:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMhSCkN_grv4u8KfLL5etCp2PYYg2CzMHlveiannGIK0Dvpg0I5tBGoYdrcaQ",
+    "source": "Stuttgarter Zeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "„Das NEINhorn“ kommt ins Kino: Marc-Uwe Kling: „Nein!“ zur AfD",
+        "source": "Stuttgarter Zeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMhSCkN_grv4u8KfLL5etCp2PYYg2CzMHlveiannGIK0Dvpg0I5tBGoYdrcaQ"
+      },
+      {
+        "title": "Das \"Neinhorn\" im Kino: Das Prinzip Verweigerung",
+        "source": "Der Standard",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9JXv9JMHdxHb3w72UB_WZnaZnjGwo9QTFfmHGv3f-_9ucHAtrpSM59i3SbIM"
+      },
+      {
+        "title": "Kritik zu Das NEINhorn - Der Film!: Einfach nur \"Ja!\"",
+        "source": "Filmstarts",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbxIiAYGofdD20xt5D_0k5RZCbA4VUl29PDKH7S0g7motgQ2X2ksUBzpd5-S0"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "499460f92ea237bb",
+  "created_at": "2026-12-27T14:30:53.902037+05:30",
+  "image": {
+    "path": "images/499460f92ea237bb.jpg",
+    "image_version": 18,
+    "alt": "Das NEINhorn: Kinostart der beliebten Kinderbuchverfilmung",
+    "source": "Stuttgarter Zeitung",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
