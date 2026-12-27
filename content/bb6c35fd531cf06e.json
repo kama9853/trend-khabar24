@@ -1,71 +1,94 @@
 {
-  "title": "Tropical Cyclone Warning Issued for Far North Queensland",
-  "description": "Authorities have issued warnings for Far North Queensland as a tropical low-pressure system intensifies, with forecasts predicting it will cross the coast as a Category 2 cyclone.",
+  "title": "Tropical low expected to intensify into cyclone off Far North Queensland coast",
+  "description": "A tropical low-pressure system is forecast to strengthen into a Category 1 cyclone before crossing the Far North Queensland coast, bringing heavy rain and windy conditions.",
   "category": "Weather",
-  "image_query": "tropical cyclone weather map Queensland coast",
+  "image_query": "tropical cyclone formation, Far North Queensland weather, storm clouds over ocean",
   "keywords": [
-    "tropical cyclone Queensland",
+    "tropical low Queensland",
     "Cyclone Owen",
     "Far North Queensland weather",
-    "low-pressure system cyclone"
+    "cyclone warning Australia"
   ],
   "paragraphs": [
-    "A tropical low-pressure system is currently impacting Far North Queensland, bringing dangerous, wet, and windy conditions to the region. According to reports from News24 and newsport daily, the system is intensifying and is expected to develop into a cyclone, referred to as Cyclone Owen.",
-    "The Cairns Post reports that the system is predicted to continue strengthening before crossing the coast as a Category 2 cyclone. Residents in the affected areas are being advised to monitor official weather warnings as the system progresses."
+    "A tropical low-pressure system currently off the coast of Far North Queensland is expected to intensify into a Category 1 cyclone by Monday, according to reports from The Courier Mail and The Cairns Post. The system has been developing over the weekend, with authorities issuing warnings as the weather event tracks toward the coast.",
+    "The developing system, referred to in some reports as Cyclone Owen, is expected to bring heavy rainfall and dangerous wind conditions to the region. While some sources have suggested the potential for it to reach Category 2 strength before landfall, the current consensus among local reports points to a likely Category 1 intensity as it approaches the Far North Queensland coast."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     4,
-    5,
-    6
+    8,
+    9,
+    11
   ],
   "sources": [
     {
-      "title": "News24 - Tropical Cyclone brings wet, windy and dangerous weather to FNQ - News24",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVkFCSG96LVVwTFJBdjQwQmN5ZFNQdzVSZHFzbF96Vm9PS0JyRzhjbGVqQTZmcjlrbmY4MkN0d2VGcTl6WDlIaXcxbkJIODlsYVlfR1psdGsyYWx6Q0laWTdFdl9ZVFVjUXQyUWYtQ01rbVRxT2o4b0RiclJ0SVdRSk9MLWxRaDlhWHhiOGo5X3NLdldjWkhLQ01kZ05XUDR0eGt3XzJWMEFzdzBMWHBWUVBERjVZT0tfaFAtRnU1REVkLUhIckJzMmplTThTZUJMd3RZWHpmMGV6S1Z3V1JxbzY1dXI1RGd4QlhJSkVfRURsdUQzVG9QXzV6VW9mbUtEa2NSaVh2Tk9scjM1WGlCQVdYc3pqel9vREZF0gGgAkFVX3lxTE40WDJkVGdIWlhoVEYtOGdfdEZIbHNxdnNTZDVReHdyWFI1d2VqNmYxcGNzMU1NcW9LQUJudHNFdXlzQmNmYXFNVjZxQnhTQzlZa0dTZnBDeEpMVHkzMld0QVVkaVlvY1RZandMY0tURjJhQ2tfYm53YnI2RGVyd1dvVGN0QmYyTnYzYWF4dVNBaWhTaWgwQnQ3Sk1Nd3dPZTNVcWplSXdrNjlXY2pFdHFUVVJ5M01Gd2hRblNFdmlpUExoRGp6QS1PRHM2M1BCY0JjNTNab2FOUXo4ODh2RW1rNV9HMzZ4ZlhWTEpsUkdsV291aTBHRlZjZmJYLXFhVGVJYlhXZG9CY0xWdEdtNlU4bE1TUUNOSWVwRXZwVlVMNg?oc=5"
+      "title": "The Cairns Post - Low could reach cat 1 cyclone strength before crossing coast - The Cairns Post",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZWtfTzlkX0tnQUgtWElHc1V2Q294OHdHTWVqckNUS01MQTdVaDhrZlpxYlRmaGhVb3RQTXB4cVNicVA4R0lOeUdPSXQ3cUc4bUxUdC14ZDRBSy1QSkktYUp6RnViUHBuT1N6dWVMblo5YV9ITEZ2MkRKSnBVYWdueUlCcWoyek1TMVRmZ3RFZGMxelRteEZCVWQwb1FOMVcwY3pqbEkxc0M5VlJfczhxMW9QQjBLTWZrZGxPaFNKT0ppYjBFa293azVuaXlRMjF0M2t1d1NMLTBDNHU3ZDRxM1B5OHk?oc=5"
     },
     {
-      "title": "The Cairns Post - Tropical low predicted to intensify, cross coast as Cat 2 cyclone - The Cairns Post",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZWtfTzlkX0tnQUgtWElHc1V2Q294OHdHTWVqckNUS01MQTdVaDhrZlpxYlRmaGhVb3RQTXB4cVNicVA4R0lOeUdPSXQ3cUc4bUxUdC14ZDRBSy1QSkktYUp6RnViUHBuT1N6dWVMblo5YV9ITEZ2MkRKSnBVYWdueUlCcWoyek1TMVRmZ3RFZGMxelRteEZCVWQwb1FOMVcwY3pqbEkxc0M5VlJfczhxMW9QQjBLTWZrZGxPaFNKT0ppYjBFa293azVuaXlRMjF0M2t1d1NMLTBDNHU3ZDRxM1B5OHk?oc=5"
+      "title": "The Courier Mail - ‘Slowly developed’: Heavy rain expected, low could now become cat 1 cyclone on Monday - The Courier Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOek9pS25Zbktkb0VBQWNtWFJnUXIwY2k3YnpEZlBDcE4wNU1oUkR4Sy03MTJzR3IzcHJzcWpuV0NkYXdOa0kzNjNqaEpqWlc2UmZ4V0cwWG1OSFhRVlN4Mmc4Zmh0d1lMN29CTEh0UHlGa2huY0FTNkhpWmEwZjNFQWZhZHhJUW5GRHRjak1kUzVYVmxYRlVDOUh0LUhWaUlZYUVCSm91clVzMDZwVTdtUkZZOEtLWFRhdkQ0QkNrS2R2eFpEaGJ3TS1ORW1nby1LLTV2MFZneFNzWkk?oc=5"
     },
     {
       "title": "newsport daily - Warnings issued as system builds up to become Cyclone Owen - newsport daily",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1lkUlJDTkpfemNSam94dlpfWGxhdXJ6dXpHRnIxM1J5WXhEMjRtbE95akExQlRKNWpNRkQ0d1JIVXVoUHlWSFFBdTJqa3huZTVpaUQ5aGVqMDFzbkEybFJrOWpCSjMxenVQQ3pNMDdfR0p0MlNHNkI1NXJadmJXTl8xczlRdW04bXA4b3VKcFNIMUhSMFlqZUM3MlJxemZ3bHc?oc=5"
+    },
+    {
+      "title": "NT News - Tropical low could cross Far North coast as Cat 2 cyclone - NT News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX1c2bHFxMnFGQi1Xa1dabG5NcXdwblFmSWo5TUdRT21ESVNLWlBSNnF4bS1qeDd6RUd2RUd2TXFHbWxXQ3l0T3dCMXNmMGF5R2FhWDh5RHVHdWc3UV96MVJ1VVFObGJHbW1UY05sRlJVV2p2NGEwUTFZNnhaYnNlUEdlM2s0U0doamRsWlo2a1h1UHc3V25KMFBHTWFUQ1huLVNSaFUtMkFEcHNvYnBwS01VRm9fOVNTYjFMMXVQMTVIYjNXR2dxNDVnd09hcDJMUHNIUA?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Australia",
   "geo": "AU",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "low-pressure area",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sat, 26 Dec 2026 17:40:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 13:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF98NTRuFD8lPl5eBZcVO_q8N2k-QAUV4MKcYvLHZvOp2dEUXoIQMmI3xL_mA",
-    "source": "Newswire",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG3MyU_eJjNK70PsK3v4yatcXG77aDawTbWgQjb2SgQTIHLxkPP6anLO6i7Cw",
+    "source": "AccuWeather",
     "publish_allowed": false,
     "related": [
       {
-        "title": "100 mm rain forecast in several areas of Sri Lanka tonight",
-        "source": "Newswire",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF98NTRuFD8lPl5eBZcVO_q8N2k-QAUV4MKcYvLHZvOp2dEUXoIQMmI3xL_mA"
+        "title": "Could Kyle form in the tropical Atlantic before 2026 ends?",
+        "source": "AccuWeather",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG3MyU_eJjNK70PsK3v4yatcXG77aDawTbWgQjb2SgQTIHLxkPP6anLO6i7Cw"
       },
       {
-        "title": "Amber alert issued for severe lightning and heavy showers",
-        "source": "The Morning",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW8Gri7T3GbDB9tk2ENTK0oQzItZlnLLuyECJqSEq5QfEfLxzQ0f63RvY5Xu0"
+        "title": "Low chance for subtropical development in the Atlantic",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpZVIuCRzBDp0tPWeD2zTyoANmijd5lL1MPDoFL4KgPgA7kMHpymBlR9clUXI"
       },
       {
-        "title": "Caution urged for festive-season travel to Central Highlands",
-        "source": "Island.lk",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7KZ7Xh1tBO-BGmfIMCxwo2v_M0rAQV8GPVYeeX_hwPQ8tFqB2PU-kO5B_dYM"
+        "title": "The National Hurricane Center marked a rare December Area of Interest in the Atlantic",
+        "source": "Gulf Coast News and Weather",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRHIqMvS_XxNsRtH-INUfkikYVeQ6i4ccsKFSWT8s2BVCyrtmTJR7dj3UUKjo"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "bb6c35fd531cf06e",
-  "created_at": "2026-12-27T07:49:47.001185+05:30"
+  "created_at": "2026-12-28T04:14:19.651448+05:30",
+  "image": {
+    "path": "images/bb6c35fd531cf06e.jpg",
+    "image_version": 18,
+    "alt": "Tropical low expected to intensify into cyclone off Far North Queensland coast",
+    "source": "AccuWeather",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 296,
+    "original_height": 170,
+    "output_width": 296,
+    "output_height": 170
+  }
 }

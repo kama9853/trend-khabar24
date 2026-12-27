@@ -1,0 +1,71 @@
+{
+  "title": "Cyberattaque du W3C : les coulisses du Web visées par un piratage",
+  "description": "Le World Wide Web Consortium (W3C) a été victime d'une cyberattaque. Des mots de passe et des données de membres ont été compromis, entraînant des mesures de sécurité.",
+  "category": "Cybersécurité",
+  "image_query": "W3C logo, cyber security, data breach, web development",
+  "keywords": [
+    "cyberattaque W3C",
+    "piratage World Wide Web Consortium",
+    "sécurité informatique W3C",
+    "faille de sécurité W3C"
+  ],
+  "paragraphs": [
+    "Le World Wide Web Consortium (W3C), l'organisation internationale chargée de définir les standards du Web, a récemment subi une cyberattaque. Selon 01net, cet incident a conduit à la réinitialisation des mots de passe des utilisateurs, le pirate ayant réussi à s'infiltrer dans les systèmes internes.",
+    "D'après les informations relayées par DPO Partage et Cyberattaque.org, des mots de passe hachés ainsi que des fiches de membres ont été copiés lors de cette intrusion. L'exploitation d'une faille critique, notamment au sein du validateur HTML, est pointée du doigt comme étant à l'origine de cette compromission des données."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "01net.com - Un pirate s’est infiltré dans les coulisses du Web : tous les mots de passe ont été réinitialisés",
+      "url": "https://www.01net.com/actualites/un-pirate-sest-infiltre-dans-les-coulisses-du-web-tous-les-mots-de-passe-ont-ete-reinitialises.html"
+    },
+    {
+      "title": "dpo partage - Cyberattaque du W3C : mots de passe hachés et fiches membres copiés, que vérifier",
+      "url": "https://www.dpo-partage.fr/w3c-cyberattaque-mots-de-passe-haches-fiches-membres/"
+    },
+    {
+      "title": "Cyberattaque.org - Une cyberattaque frappe le W3C : l’organisation qui façonne le Web",
+      "url": "https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "01net",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 13:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRURaX7cUH5OzYIGMirLWnWRkDXGeOjv-i007d-BZm2SkckcMB2PNeuvfI6UIg",
+    "source": "01net.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un pirate s’est infiltré dans les coulisses du Web : tous les mots de passe ont été réinitialisés",
+        "source": "01net.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRURaX7cUH5OzYIGMirLWnWRkDXGeOjv-i007d-BZm2SkckcMB2PNeuvfI6UIg"
+      },
+      {
+        "title": "Cyberattaque du W3C : mots de passe hachés et fiches membres copiés, que vérifier",
+        "source": "dpo partage",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJLIuTLUJnvOMHG5QuWFuu0DnY2CxsKpvKbZhHYGTBN8OfCku_TMyFy6sb1Z8"
+      },
+      {
+        "title": "Une cyberattaque frappe le W3C : l’organisation qui façonne le Web",
+        "source": "Cyberattaque.org",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSU3N_24Lv1awvN_N77-ArhmJ684UYKXuGbhmD0SbJ3RnL73nCsOE7u5LT6o64"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "c082722dac62d8f6",
+  "created_at": "2026-12-28T04:24:27.724261+05:30"
+}

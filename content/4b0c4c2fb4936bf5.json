@@ -1,0 +1,89 @@
+{
+  "title": "Gefragt - Gejagt: Quiz-Marathon mit Alexander Bommes",
+  "description": "Erfahren Sie mehr über die XXL-Ausgabe von Gefragt - Gejagt mit Alexander Bommes und prominenten Gästen im TV-Programm.",
+  "category": "Unterhaltung",
+  "image_query": "Alexander Bommes Gefragt Gejagt TV studio",
+  "keywords": [
+    "gefragt gejagt heute",
+    "Alexander Bommes Quiz-Marathon",
+    "Gefragt Gejagt XXL",
+    "TV Programm heute"
+  ],
+  "paragraphs": [
+    "Die Quizshow „Gefragt - Gejagt“ präsentiert sich in einer XXL-Ausgabe als Quiz-Marathon. Wie der NDR und die ARD Mediathek berichten, führt Moderator Alexander Bommes durch die Sendung.",
+    "Laut Informationen von Spielfilm.de nehmen an diesem speziellen Format insgesamt 16 prominente Gäste teil, um sich den Herausforderungen der Jäger zu stellen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - Quiz-Marathon mit Alexander Bommes",
+      "url": "https://www.ndr.de/fernsehen/sendungen/gefragt-gejagt/quiz-marathon-mit-alexander-bommes,sendung-5183096.html"
+    },
+    {
+      "title": "ARD Mediathek - Vorschau: Gefragt - Gejagt XXL • Quiz-Marathon mit Alexander Bommes",
+      "url": "https://www.ardmediathek.de/tv-programm/6afac5199f534777813077c7"
+    },
+    {
+      "title": "Spielfilm.de - \"Gefragt - Gejagt\" mit Quiz-Marathon und 16 Prominenten im NDR Fernsehen - Spielfilm.de",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0tMZkZIR2JTalcwTE9BYUhoc3hXSm9oN1JhRnlVR0o4enF4U2RXUWlXUTgzcXlrNGMtc29NMldDQ1JaMy1ZM2RhSkNidEpiNmMxNFM2QmJ1c0hfbHY1SUtYYW1VVTNoNGJZOTI0MUU1TTlCOVJUc3RvTHNiT2VySnZRUFB6Z3NyY2ZRSUZqRXg3MFR5czJnX3NSX2dzS2JibXBESlpKZjA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gefragt gejagt heute",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2k1z9gsJyfbW3sYfxFXVeMxkOW9EWP4gwVl9eCoMh9OB3BqnRD1YttAVdzMc",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Quiz-Marathon mit Alexander Bommes",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2k1z9gsJyfbW3sYfxFXVeMxkOW9EWP4gwVl9eCoMh9OB3BqnRD1YttAVdzMc"
+      },
+      {
+        "title": "Vorschau: Gefragt - Gejagt XXL • Quiz-Marathon mit Alexander Bommes",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu9s3qlf-SNXSGb-_yLn1gnHhUTGCyveBtpGApAw0ObuYHtgmrAlYkCzQfVuw"
+      },
+      {
+        "title": "Gefragt – Gejagt XXL im TV - Sendung",
+        "source": "TV Spielfilm",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcYfz-0_aFPt7RZKlAosYUiYRXkAP2vOo1aqnBEomQB0dKNc6XXQHEvWgkEI4"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "4b0c4c2fb4936bf5",
+  "created_at": "2026-12-28T04:25:52.784725+05:30",
+  "image": {
+    "path": "images/4b0c4c2fb4936bf5.jpg",
+    "image_version": 18,
+    "alt": "Gefragt - Gejagt: Quiz-Marathon mit Alexander Bommes",
+    "source": "NDR.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

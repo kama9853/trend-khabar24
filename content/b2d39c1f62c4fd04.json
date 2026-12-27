@@ -1,0 +1,89 @@
+{
+  "title": "Ophélie Meunier : vie de famille et actualité télévisée",
+  "description": "Découvrez le quotidien de l'animatrice Ophélie Meunier et les informations concernant la diffusion de l'émission Zone Interdite sur M6.",
+  "category": "Médias",
+  "image_query": "Ophelie Meunier, M6 Zone Interdite, French television presenter",
+  "keywords": [
+    "Ophélie Meunier",
+    "Zone Interdite M6",
+    "Ophélie Meunier famille",
+    "programme TV M6"
+  ],
+  "paragraphs": [
+    "L'animatrice Ophélie Meunier, connue pour présenter le magazine Zone Interdite sur M6, a récemment évoqué son organisation familiale. Avec son mari Mathieu Vergne, elle a partagé les détails de leur vie dans le XVIIe arrondissement de Paris, où ils élèvent une famille recomposée de quatre enfants âgés de 5 à 18 ans.",
+    "Parallèlement à sa vie privée, l'actualité de l'animatrice est marquée par la programmation de son émission. Selon les informations relayées par CesoirTV et Stéphane Larue News, M6 prévoit la rediffusion d'un numéro de Zone Interdite consacré aux héritages, initialement diffusé en 2024."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Purepeople - A Paris, Ophélie Meunier et son mari Mathieu Vergne ont vécu dans un appartement du XVIIe arrondissement avec leur tribu recomposée de 4 enfants âgés de 5 à 18 ans : \"Chacun y met du sien\"",
+      "url": "https://www.purepeople.com/article/a-paris-ophelie-meunier-et-son-mari-mathieu-vergne-ont-vecu-dans-un-appartement-du-xviie-arrondissement-avec-leur-tribu-recomposee-de-4-enfants-ages-de-5-a-18-ans-chacun-y-met-du-sien_a557310/1"
+    },
+    {
+      "title": "CesoirTV - Zone interdite le dimanche 27 décembre à 21h10 sur M6",
+      "url": "https://www.cesoirtv.com/programme/1105970604/zone-interdite.php"
+    },
+    {
+      "title": "Stéphane Larue News - Zone interdite sur les héritages : M6 rediffuse ce dimanche un numéro de 2024",
+      "url": "https://stephanelarue.com/zone-interdite-sur-les-heritages-m6-rediffuse-ce-dimanche-un-numero-de-2024/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ophelie meunier",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_BERo22yFQ7XSelyet2oD-dWVPiLo5YMPDDc-RQSS_QbJTXMQIrDUTAEmY54",
+    "source": "Purepeople",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A Paris, Ophélie Meunier et son mari Mathieu Vergne ont vécu dans un appartement du XVIIe arrondissement avec leur tribu recomposée de 4 enfants âgés de 5 à 18 ans : \"Chacun y met du sien\"",
+        "source": "Purepeople",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_BERo22yFQ7XSelyet2oD-dWVPiLo5YMPDDc-RQSS_QbJTXMQIrDUTAEmY54"
+      },
+      {
+        "title": "Zone interdite le dimanche 27 décembre à 21h10 sur M6",
+        "source": "CesoirTV",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeiDWFs9ukITtOg2iYDWhIKBzvL6VrTWgH-wQtdoehoTrQGaSHukdyEIdpaMA"
+      },
+      {
+        "title": "Zone interdite sur les héritages : M6 rediffuse ce dimanche un numéro de 2024",
+        "source": "Stéphane Larue News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfO7fgB-4K23g09wjYFfzomwKeuv8zxT6S8UIpq0UzCOroPeOuXp9_gprajuw"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "b2d39c1f62c4fd04",
+  "created_at": "2026-12-28T04:17:04.817481+05:30",
+  "image": {
+    "path": "images/b2d39c1f62c4fd04.jpg",
+    "image_version": 18,
+    "alt": "Ophélie Meunier : vie de famille et actualité télévisée",
+    "source": "Purepeople",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

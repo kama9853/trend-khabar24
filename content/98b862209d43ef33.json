@@ -1,0 +1,89 @@
+{
+  "title": "プレミアリーグ：アーセナルがクリスタル・パレス戦で勝利を逃す",
+  "description": "プレミアリーグの試合でアーセナルがクリスタル・パレスと対戦し、勝利を逃した結果が報じられました。試合の状況や順位への影響についてお伝えします。",
+  "category": "スポーツ",
+  "image_query": "Arsenal vs Crystal Palace Premier League match action",
+  "keywords": [
+    "アーセナル",
+    "クリスタル・パレス",
+    "プレミアリーグ順位",
+    "サッカーニュース"
+  ],
+  "paragraphs": [
+    "プレミアリーグにおいて、アーセナルがクリスタル・パレスとの対戦で勝利を収めることができなかったと、Kompas.comおよびLiputan6.comが報じました。この結果は、アーセナルのファンにとって厳しいクリスマス期間のニュースとなりました。",
+    "また、Tu Futboleroによると、クリスタル・パレスはマテタ選手の負傷に伴い、エンケティア選手が前線を率いる体制でアーセナル戦に臨んだとされています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Tu Futbolero - Mateta cedera, Nketiah pimpin lini depan Palace lawan Arsenal",
+      "url": "https://www.tufutbolero.com/id/berita/mateta-cedera-nketiah-pimpin-lini-depan-palace-lawan-arsenal-612332"
+    },
+    {
+      "title": "Liputan6.com - Kado Natal Pahit Arsenal untuk Fans",
+      "url": "https://www.liputan6.com/bola/read/8360853/kado-natal-pahit-arsenal-untuk-fans"
+    },
+    {
+      "title": "Kompas.com - Hasil dan Klasemen Liga Inggris: Arsenal Gagal Menang, Man United ke Zona Hijau",
+      "url": "https://bola.kompas.com/read/2026/12/28/04524598/hasil-dan-klasemen-liga-inggris-arsenal-gagal-menang-man-united-ke-zona-hijau"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "klasemen crystal palace vs arsenal",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD3jMbEkrB1vfTSZh_jETYVqsD5T9qJrhxK2ogaPHdj3JGhCytot3VEl0HGXA",
+    "source": "Tu Futbolero",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mateta cedera, Nketiah pimpin lini depan Palace lawan Arsenal",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD3jMbEkrB1vfTSZh_jETYVqsD5T9qJrhxK2ogaPHdj3JGhCytot3VEl0HGXA"
+      },
+      {
+        "title": "Kado Natal Pahit Arsenal untuk Fans",
+        "source": "Liputan6.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxzCoOqVDrraGEIcMiTQ7vkM4jh1_VeN1Z9a_JZRUJFgRGJ5-Tuf5U1Alt8yY"
+      },
+      {
+        "title": "Hasil dan Klasemen Liga Inggris: Arsenal Gagal Menang, Man United ke Zona Hijau",
+        "source": "Kompas.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2SGSlMYGeFxlbnkO6wu_USCiJGm6uTCWIZgKa2UxrkXIGexST02CKd5L4OcU"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "98b862209d43ef33",
+  "created_at": "2026-12-28T04:17:30.657040+05:30",
+  "image": {
+    "path": "images/98b862209d43ef33.jpg",
+    "image_version": 18,
+    "alt": "プレミアリーグ：アーセナルがクリスタル・パレス戦で勝利を逃す",
+    "source": "Tu Futbolero",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

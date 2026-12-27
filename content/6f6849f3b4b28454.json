@@ -1,0 +1,95 @@
+{
+  "title": "AI悪用によるサイバー攻撃が急増、2026年は被害が前年比2倍超に",
+  "description": "AI技術を悪用したサイバー攻撃が世界的に深刻化しており、2026年の企業被害は前年比で2倍を超えました。金融機関や教育機関、AI新興企業など幅広い分野で被害が報告されています。",
+  "category": "テクノロジー",
+  "image_query": "cybersecurity, hacker, digital security, artificial intelligence threat",
+  "keywords": [
+    "サイバー攻撃",
+    "AI悪用",
+    "情報漏洩",
+    "セキュリティ対策",
+    "ランサムウェア"
+  ],
+  "paragraphs": [
+    "2026年に入り、AI技術を悪用したサイバー攻撃が本格化し、企業の被害件数が前年比で2倍を超えたことが報じられています。金融機関や製造業のみならず、AI新興企業である仏ミストラル社や、教育機関の浜学園など、業種を問わず標的となるケースが相次いでいます。",
+    "中国の決済企業50社以上がAIを悪用した攻撃を受けたほか、国内でも大東建託やソフトバンクが年末年始のサービス停止に備えるなど、警戒感が強まっています。専門家やメディアからは、AIの台頭により攻撃が高速化する中、企業には従来の対策を超えた防衛策の総点検が求められていると指摘されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    5,
+    6,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "TBS NEWS DIG - 仏AI新興ミストラルにサイバー攻撃、11月に一部システム影響－AFP - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EcTJaSDhJVUNwZkNQM3JLYXNuQkhqWkhfUTRDWDRFaGJ3V3d4T0RyUDV5b1lHZHotOW5uRDF2THFhOVpkSXpKMk1LX19kNmwycjhsM0YzXzhlMkZkVVRDSFplRnV3SVk?oc=5"
+    },
+    {
+      "title": "日本経済新聞 - 年末年始にサービス停止、サイバー攻撃に備え 大東建託やソフトバンク - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wOWhiUDh2SUEtb3hBd0FGWXk2ZnJ0NTA1WDdxc0VNTVBpbVNLak5FUU9PT1FMVDQyb0I1ZDlkTDNNMXNneGZXZzZfY1FnUDV1bTN4UFNHYTRhZkRaQzRGTmhzQ1hLYlF3QXZJTw?oc=5"
+    },
+    {
+      "title": "Bloomberg.com - 仏AI新興ミストラルにサイバー攻撃、11月に一部システム影響－AFP - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTE9jcnVjajlFSW5UVV9zUVRkSEpGRllrWG52Z3lIc1VxNmc3bUlQZGotWG9QRVUwVEVwazhuS1NmNUlRQmR0eXMxXzNyTXNER190bXNkUWQ0VHZqQUdpRzVPRDhjbUtzZlRfd2RrR3BPNFpOSG44N2FVX2VsNURLdDJqeVVHWEtLUS1Bb093?oc=5"
+    },
+    {
+      "title": "山陽新聞 - サイバー攻撃被害、前年比２倍超 ２６年企業、ＡＩ悪用が本格化 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XS2E3WGhNMElJS1N2NG5KQWU5VlBud29KU3dpSkVWN3Q1OW5heF95MmxxSTZxOWxid0FnRnJnZHVTamZUeEd4dlZNX1dIdlJ4azRibVFzb1NDcVFobU9RLThKbw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "サイバー攻撃",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLATDzWS29ilfppOWSKtrgb_KDlDqlVDGZXc9XRWJmWFnBoYj6ANAyLUdPaJQ",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "米銀行、AIの台頭で直面する「時間との戦い」 サイバー攻撃の高速化から預金守る（CNN.co.jp）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLATDzWS29ilfppOWSKtrgb_KDlDqlVDGZXc9XRWJmWFnBoYj6ANAyLUdPaJQ"
+      },
+      {
+        "title": "長らくサイバー攻撃の標的にされてきた銀行業界は、それに対抗するためのリソースを備えている",
+        "source": "CNN.co.jp",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzv_0u-diWIRuqgxJP4VkSQqiFe5vdxs2A3amj6ZK2UCRN-woKtmwPKnyXGV4"
+      },
+      {
+        "title": "ランサムウェア対策だけで安心？ 金融庁の最新レポートに学ぶ製造業の守り方",
+        "source": "MONOist",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-7eIJo8X4oUHarU_aim_2ORxZ5u1k1jzLsTQ5BaLTaxHOm7WV0R8eitKTRfA"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "6f6849f3b4b28454",
+  "created_at": "2026-12-28T04:22:57.027907+05:30",
+  "image": {
+    "path": "images/6f6849f3b4b28454.jpg",
+    "image_version": 18,
+    "alt": "AI悪用によるサイバー攻撃が急増、2026年は被害が前年比2倍超に",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

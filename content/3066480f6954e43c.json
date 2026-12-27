@@ -1,0 +1,94 @@
+{
+  "title": "クリスタル・パレス対アーセナル戦：プレミアリーグ試合結果と詳細",
+  "description": "プレミアリーグのクリスタル・パレス対アーセナル戦の試合結果を解説。ハヴァーツの先制点や試合の展開、マックス・ダウマンの先発出場など、主要なニュースをまとめました。",
+  "category": "スポーツ",
+  "image_query": "Crystal Palace vs Arsenal Premier League match action",
+  "keywords": [
+    "クリスタル・パレス対アーセナル",
+    "プレミアリーグ 結果",
+    "アーセナル 試合速報",
+    "マックス・ダウマン"
+  ],
+  "paragraphs": [
+    "プレミアリーグのクリスタル・パレス対アーセナル戦が行われ、試合は引き分けに終わりました。ガーディアン紙によると、アーセナルのカイ・ハヴァーツが物議を醸す先制点を挙げましたが、その後クリスタル・パレスがディサシの得点により同点に追いつき、勝ち点1を分け合う結果となりました。",
+    "アーセナルのチーム編成では、16歳のマックス・ダウマンがプレミアリーグで2度目の先発出場を果たしました。BBCやアーセナル公式サイトによると、この試合はマンチェスター・ユナイテッドやチェルシーの勝利に続く注目の一戦として報じられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "BBC - Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+      "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+    },
+    {
+      "title": "The Guardian - Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+      "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report"
+    },
+    {
+      "title": "Arsenal.com - Team news: Dowman one of four changes for Palace trip",
+      "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp"
+    },
+    {
+      "title": "懂球帝 - プレミアリーグ: 16歳マックス・ダウマンがプレミア2度目の先発、再び敵地クリスタル・パレス戦 - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mMFpucUJ4NGRwVW1yUTlNS0gwV0swYV9NMFBTTmxDQUdTemVBWG9PcjdLUGVRaTVqRFVTYk1uYndvNDNLZW85OXpDOF9fcHhsQW1zYm9maw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "crystal palace f.c. vs arsenal f.c. standings",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXM24r8ZJIOMqc0GXkQYO2yAU0wLHnxidO-kdHP9iCK6ruhIExj2ieYyZH9Fs",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXM24r8ZJIOMqc0GXkQYO2yAU0wLHnxidO-kdHP9iCK6ruhIExj2ieYyZH9Fs"
+      },
+      {
+        "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jAgGntAR7H8kXTBeqVMPsjI6KnrrXbN9X2QKfkP2XUw_xmn_llHkuoAhPWw"
+      },
+      {
+        "title": "Team news: Dowman one of four changes for Palace trip",
+        "source": "Arsenal.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw7TNCtzGAAC5R2uFaIWXj4xfaDp2630Q3QEdrokCBu-d8pSCYv32H8qQJlM4"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "3066480f6954e43c",
+  "created_at": "2026-12-28T04:19:24.104593+05:30",
+  "image": {
+    "path": "images/3066480f6954e43c.jpg",
+    "image_version": 18,
+    "alt": "クリスタル・パレス対アーセナル戦：プレミアリーグ試合結果と詳細",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

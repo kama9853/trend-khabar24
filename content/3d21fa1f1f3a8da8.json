@@ -1,0 +1,85 @@
+{
+  "title": "Günstige Wetterstationen bei Aldi und Penny im Angebot",
+  "description": "Discounter wie Aldi und Penny bieten aktuell Wetterstationen zu reduzierten Preisen an. Erfahren Sie mehr über die Angebote im Einzelhandel.",
+  "category": "Wirtschaft",
+  "image_query": "weather station device, digital thermometer, retail store shelf",
+  "keywords": [
+    "Wetterstation Aldi",
+    "Wetterstation Penny",
+    "Wetterstation Angebot",
+    "Wetterstation mit Außensensor",
+    "günstige Wetterstation"
+  ],
+  "paragraphs": [
+    "Der Einzelhandel lockt derzeit mit günstigen Angeboten für Wetterstationen. Wie Teltarif berichtet, bietet Aldi ab Montag eine Wetterstation inklusive Außensensor für 14,99 Euro an.",
+    "Parallel dazu informiert Giga über ein weiteres Schnäppchen: Bei Penny ist eine vielseitige Wetterstation für 9,99 Euro erhältlich."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Teltarif - Ab Montag bei Aldi: Wetterstation mit Außensensor für 14,99 Euro",
+      "url": "https://www.teltarif.de/aldi-wetterstation-vergleich-lidl-ebay/news/108844.html"
+    },
+    {
+      "title": "Giga - Nur 9,99 Euro: Penny bietet vielseitige Wetterstation zum Sparpreis an",
+      "url": "https://www.giga.de/tech/nur-9-99-euro-penny-bietet-vielseitige-wetterstation-zum-sparpreis-an--01MA473V0EJTQS138N5Z3ET675"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wetterstation",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 13:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnzwm7RiKJ2C5Ia6YL5kbyiTqm9sl4K_kw3BaLfy7bzJW2OOYkcEDIvVZsmg",
+    "source": "Teltarif",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ab Montag bei Aldi: Wetterstation mit Außensensor für 14,99 Euro",
+        "source": "Teltarif",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAnzwm7RiKJ2C5Ia6YL5kbyiTqm9sl4K_kw3BaLfy7bzJW2OOYkcEDIvVZsmg"
+      },
+      {
+        "title": "Nur 9,99 Euro: Penny bietet vielseitige Wetterstation zum Sparpreis an",
+        "source": "Giga",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnt-x2l2HuGl4YYb5W25B1yVD-4OCwZjT9BGjixrsVOC_VjRu55wkl4ehjeos"
+      },
+      {
+        "title": "Ab 28.12. bei Aldi: Wetterstation mit Außensensor unter 8 Euro",
+        "source": "Teltarif",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc5JbeMyBk8Wtb7GeotQPx7CE9GXXkYrsSWyXWO8PgOgLRvQJdrH_kw4sunGI"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "3d21fa1f1f3a8da8",
+  "created_at": "2026-12-28T04:16:55.809919+05:30",
+  "image": {
+    "path": "images/3d21fa1f1f3a8da8.jpg",
+    "image_version": 18,
+    "alt": "Günstige Wetterstationen bei Aldi und Penny im Angebot",
+    "source": "Teltarif",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 223,
+    "original_height": 226,
+    "output_width": 223,
+    "output_height": 226
+  }
+}
