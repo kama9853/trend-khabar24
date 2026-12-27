@@ -1,0 +1,71 @@
+{
+  "title": "Österreichs Kanzler mahnt Vorbereitung auf möglichen Konflikt mit Russland an",
+  "description": "Der österreichische Bundeskanzler hat dazu aufgerufen, sich auf eine mögliche militärische Auseinandersetzung zwischen der EU und Russland vorzubereiten.",
+  "category": "Politik",
+  "image_query": "Austrian Chancellor, European Union, security policy, Russia conflict",
+  "keywords": [
+    "Österreich Kanzler Russland",
+    "Sicherheitspolitik Österreich",
+    "EU Russland Konflikt",
+    "Vorbereitung auf Krieg"
+  ],
+  "paragraphs": [
+    "Der österreichische Bundeskanzler hat laut Berichten von RTVI, Radio Svoboda und der Europäischen Prawda dazu aufgerufen, das Land auf eine mögliche militärische Auseinandersetzung zwischen der Europäischen Union und Russland vorzubereiten.",
+    "Die Quellen betonen die Notwendigkeit einer erhöhten Wachsamkeit und strategischen Vorbereitung angesichts der aktuellen geopolitischen Spannungen. Der Name Christian Stocker wird in den vorliegenden Quellen nicht im Zusammenhang mit diesen Aussagen genannt."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "RTVI - Канцлер Австрии призвал готовиться к войне с Россией",
+      "url": "https://www.rtvi.com/news/kanczler-avstrii-prizval-gotovitsya-k-vojne-s-rossiej/"
+    },
+    {
+      "title": "Радио Свобода - Канцлер Австрии призвал готовиться к возможной войне с Россией",
+      "url": "https://www.svoboda.org/a/kantsler-avstrii-prizval-gotovitjsya-k-vozmozhnoy-voyne-s-rossiey/33928733.html"
+    },
+    {
+      "title": "Європейська правда - Канцлер Австрии хочет, чтобы страна была готова к войне ЕС с Россией",
+      "url": "https://www.eurointegration.com.ua/rus/news/2026/12/27/7252870/"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "кристиан штокер",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 10:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_jFgkO2tWOU0TQqdhHS6l09CSLQMmqAMCg1OLvEXwF-C0g5GTuKp2KpA5SA",
+    "source": "RTVI",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Канцлер Австрии призвал готовиться к войне с Россией",
+        "source": "RTVI",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_jFgkO2tWOU0TQqdhHS6l09CSLQMmqAMCg1OLvEXwF-C0g5GTuKp2KpA5SA"
+      },
+      {
+        "title": "Канцлер Австрии призвал готовиться к возможной войне с Россией",
+        "source": "Радио Свобода",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcbwtv2WecPSOkX8YtdEvLqYM37Hcfwxc5CnkwZm-5AUhP0aGbxZwP00_QlLA"
+      },
+      {
+        "title": "Канцлер Австрии хочет, чтобы страна была готова к войне ЕС с Россией",
+        "source": "Європейська правда",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEjV1op4j_LZlAJkL8CNdOPl0NYBgNFiF4jxAW8942Q7gG0vfwqEyOQ7MODIA"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e1140d156631cd66",
+  "created_at": "2026-12-28T00:17:40.837531+05:30"
+}

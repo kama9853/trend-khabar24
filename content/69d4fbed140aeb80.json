@@ -1,71 +1,84 @@
 {
-  "title": "Australian News Summary: Christmas Day Weather and Emergency Updates",
-  "description": "A summary of today's news in Australia, covering severe weather impacts in New South Wales, a beach incident, and ongoing search operations in Tasmania.",
-  "category": "News",
-  "image_query": "Australian weather emergency, NSW flood, rescue operation, beach safety",
+  "title": "Record Number of NDIS Fraudsters Jailed in Federal Crackdown",
+  "description": "Australian authorities have secured a record number of jail terms for NDIS fraud, with millions in assets seized from criminal syndicates.",
+  "category": "National News",
+  "image_query": "Australian courthouse, NDIS logo, Australian police",
   "keywords": [
-    "NSW Christmas Day weather",
-    "Tasmania boat search",
-    "Australia news today",
-    "beach wave incident Australia"
+    "NDIS fraud crackdown",
+    "NDIS fraud jail terms",
+    "Australian disability scheme fraud",
+    "NDIS criminal syndicates"
   ],
   "paragraphs": [
-    "Australia experienced a challenging Christmas Day as severe weather impacted parts of New South Wales, resulting in power outages and flood rescues, according to reports from ABC News. Additionally, Yahoo News Australia reported an incident where beachgoers were struck by a massive wave.",
-    "In Tasmania, emergency services are conducting a search for two people reported missing following a boat incident, as noted by News24. These events mark a series of emergency responses across the country this holiday period."
+    "A government-led crackdown on the National Disability Insurance Scheme (NDIS) has resulted in a record number of fraudsters being sentenced to prison in 2026. According to reports from the ABC and The Australian, the federal initiative has targeted criminal syndicates exploiting the system.",
+    "Authorities have successfully seized $5.4 million in cash, gold, and other valuables as part of the enforcement efforts. The Australian government continues to pursue those involved in fraudulent activities against the scheme, with officials highlighting the significant volume of convictions achieved this year."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    4,
-    11,
-    12
+    1,
+    3
   ],
   "sources": [
     {
-      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Power outages, flood rescues in wild Chistmas Day weather for NSW - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ29tR1lyblo1SlZxLUhfcFQyZjRpSm1mX0laYmdwRTdISVZiU0NXLWlIazRucC14OEl2OGtSZkp2emI3ZEFDWmg1MzFxVTZhRWl3dVFHbzJra0hrVmZQeUU4dldRYmtRU2ROaTFOZi0wUkZjM0c1RjhNMkJSWFFWS1NDWnp1Zk5aRkRsYUlXMV84dUdqdWNvVjZxR0FvdkhqN3prTFBFTUFJdFk?oc=5"
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Government crackdown leads to record number of NDIS fraudsters jailed",
+      "url": "https://www.abc.net.au/news/2026-12-27/record-number-ndis-frausters-jailed-in-2026/107538994"
     },
     {
-      "title": "News24 - Today’s News Headlines: Two people missing in Tasmania boat search - News24",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUhjaU4wY1VWTE9iMllLRmlpYVdjVWtkSU1hOFhVeGFBLUJneVppZVN6cFE1bVdmbVEzWXZTcnNmajZCa3NIeXo3ZE90NzhORm02TFZGNkY3cmNERHZqOXVDV25raTdYWV9BYlFIczF1NzZNdHI5WVg2WXdzaDBPd05IRkhXd3YzWW5nUkZxUUV4dVRSRkJOdl9QMW8tYzItRXMwcERkdDNFY1J0V3hJSlkzTTJTZzYyTWdpZDlFdWVXNVpfQWt5OWdkeUhIZFHSAdQBQVVfeXFMUDc4NEZRZ0p3ZE43ZWRlMFZKLVZCQjFieEdMSmtDdVpGcmhWa1NiblhxbmlxVDl6XzFVSEZNZXd0bzk3cUxETEVxdnc3T2VxdkJwVENRTW5rcVJ1OVJmT3RNM3RTcVFwa3E5cWloNkZ3THN1M0ZaUVJqOE1hdEdJazgzQXdqWHR4X2p6cUlJS1BRYjBpbTk4Y0hjOVJTOHFETnhBcTR0QnlPZy05ekFkZlozcC1xQkQ1SEM3bDduV0V1NE5YbjZKRWNBdkZPVWpWRDQ0NUM?oc=5"
-    },
-    {
-      "title": "Yahoo News Australia - Beachgoers cleaned up by massive wave - Yahoo News Australia",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBESEZwaGxEcFNwYmZINnVRcmZwR2ZjeHRyVVB5NndqZkU4ODc4cUY1UUF0YlNwdndCOE1nWnJNZFJqUGxaUjZ3WlkzMDBEZkNTVlFoNE8teVRTQkNRczdBV1lraXp2eG9sTDNVX21zVGRsSV9lMm5KLVA0VQ?oc=5"
+      "title": "The Australian - ‘Record year’: Nine of 10 NDIS fraud convicts jailed as $5.4m in gold, cash and valuables seized",
+      "url": "https://www.theaustralian.com.au/nation/courts-impose-record-year-jail-terms-on-syndicates-in-federal-ndis-fraud-crackdown/news-story/5bdfcbcf9377b3eeb639949b9d0ce1d4"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Australia",
   "geo": "AU",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "news today",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Fri, 25 Dec 2026 09:30:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 10:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL4kE2a4D7TMo8WR5KRx6oCf0SIOPYfgYWL4Ig9BhWqq980TadZGPoEEPuDMM",
-    "source": "News.com.au",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrv2AIzro0e144YsZiCdyzWOZyMGE98EZSnnSWrpsI2kXhXpf6wbLADeuLvn8",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Hot mic catches actor break down in tears",
-        "source": "News.com.au",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL4kE2a4D7TMo8WR5KRx6oCf0SIOPYfgYWL4Ig9BhWqq980TadZGPoEEPuDMM"
+        "title": "Government crackdown leads to record number of NDIS fraudsters jailed",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrv2AIzro0e144YsZiCdyzWOZyMGE98EZSnnSWrpsI2kXhXpf6wbLADeuLvn8"
       },
       {
-        "title": "'It's littered with scares': Why The Lord of the Rings: The Fellowship of the Ring is really a horror masterpiece",
-        "source": "BBC",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDEpQgz3wXDczYk8qlF9c1KvdM6roL7FfW8q7YnGP7tURx9z_UdStT4iL7V6E"
+        "title": "Press conference with Minister McAllister, Sydney – 27 December 2026",
+        "source": "Australian Government Department of Health, Disability and Ageing",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuXDrCPZ-MZ3Td-Dh1PmsYob6Rn1mYxkSTaeRpK4_XLiVwjH5c2fdRBntAM_g"
       },
       {
-        "title": "25 Years Ago, One Blockbuster United Everyone In a Way That Feels Impossible Now",
-        "source": "Men's Journal",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-RZDsZQbijaZJMHKYq-I9rJaOlZQ8XTSuocKeVC9ANvrMeUbA4YU6UPOdmLk"
+        "title": "‘Record year’: Nine of 10 NDIS fraud convicts jailed as $5.4m in gold, cash and valuables seized",
+        "source": "The Australian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQg6AfVTdovKbXoQN65PPaUbuaQjiodP9e6CVadatwojeiTRII5yeXjiBfEgkM"
       }
     ]
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "69d4fbed140aeb80",
-  "created_at": "2026-12-26T01:03:44.660674+05:30"
+  "created_at": "2026-12-28T00:09:01.894372+05:30",
+  "image": {
+    "path": "images/69d4fbed140aeb80.jpg",
+    "image_version": 18,
+    "alt": "Record Number of NDIS Fraudsters Jailed in Federal Crackdown",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
 }
