@@ -1,0 +1,82 @@
+{
+  "title": "北海道岩内町の新聞販売店で火災、5人と連絡取れず",
+  "description": "北海道岩内町の住宅兼新聞販売店で火災が発生。5人と連絡が取れない状況となっており、消防による消火活動が続いています。",
+  "category": "社会",
+  "image_query": "fire incident, Hokkaido Iwanai, emergency response, fire truck",
+  "keywords": [
+    "岩内町",
+    "火事",
+    "新聞販売店",
+    "北海道",
+    "火災"
+  ],
+  "paragraphs": [
+    "北海道岩内町で住宅兼新聞販売店など計5棟が焼ける火災が発生しました。複数の報道機関によると、この火災で5人と連絡が取れない状況となっており、消防による消火活動が現在も続いています。",
+    "現場からは50代の男性1人が病院へ搬送されたほか、通報時には「逃げ遅れが6人いる」との情報も寄せられていました。警察や消防が詳細な状況の確認と救助活動を急いでいます。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    4,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98430"
+    },
+    {
+      "title": "読売新聞 - 北海道岩内町の新聞販売店から出火、男性１人を搬送…逃げ遅れた人が複数いる模様",
+      "url": "https://www.yomiuri.co.jp/national/incident/20261227-GYT1T00059/"
+    },
+    {
+      "title": "テレ朝NEWS - 【速報】北海道岩内町の新聞販売店で火事 現在も延焼中で5人が不明か - テレ朝NEWS",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZVFkVHJCVDlmbGhyUXR3RktfdExfdlVOQmhpV21kME1WNWhidmRZeTcxS2RFODJ4S2RVMnhJbFBHaFAyWjZET01yR0dsaUxrbXJvOFJxTDV0NTRWZmprMGFXTHl3RGh4R3ozd0dyY05NQQ?oc=5"
+    },
+    {
+      "title": "TBS NEWS DIG - 北海道岩内町の新聞販売店から出火か「逃げ遅れが6人います」と通報、50代男性が病院搬送され5人不明 少なくとも3棟全焼し今も消火活動続く - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJUzBEXzJJVkVpczFQTkxqeU5ZVFotdlF4NlRnNDFqVEl0TU45aWo4Uk50cUQwV1BxYzNzUDBHaVc4cVRmcmY4N281WF82SmFTNXoyT1RGUk52UQ?oc=5"
+    },
+    {
+      "title": "産経ニュース - 住宅火災、5人と連絡取れず 北海道岩内町 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fVzlxdTV3emlsdnVlOUJ0WXFpZDZRMFc2bjhsN1FGcEg0RjRwWmlUb3h2Zm5GdFA4N0Z5WHRRRnBqV3BrNUY2aVdfc0htLVNiQjJCRFpUQmtkQWRmYnNfdWtnTlhhUmVoeWhFRzdqVHR0VjNVbmc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "岩内町",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 26 Dec 2026 17:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRULqnWRgAMQlWcZMyo3c2sWOfP9JIElqjPZXdo24XzFJnJOCK6Gqw_BzO-QJY",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "新聞店で火事 逃げ遅れ6人と通報",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRULqnWRgAMQlWcZMyo3c2sWOfP9JIElqjPZXdo24XzFJnJOCK6Gqw_BzO-QJY"
+      },
+      {
+        "title": "北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4EfAFhXt_fbYCQmd_2K-YRdTCMG42MPUrOPj2rMr20sCqB3I2C0RjMEOQtV4"
+      },
+      {
+        "title": "北海道岩内町の新聞販売店から出火、男性１人を搬送…逃げ遅れた人が複数いる模様",
+        "source": "読売新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaFRYAEtVjKUWvRNu40bRDJVKeEciWW0cYPuRZwTKo5yu-6FXYQstj53oTfU4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "480eddc622f9b408",
+  "created_at": "2026-12-27T07:45:13.557738+05:30"
+}

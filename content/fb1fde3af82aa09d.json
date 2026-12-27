@@ -1,0 +1,101 @@
+{
+  "title": "आज का मौसम: उत्तर भारत में बारिश और ठंड का अलर्ट",
+  "description": "भारत के विभिन्न राज्यों में आज के मौसम का हाल, उत्तर प्रदेश और दिल्ली में बारिश और ठंड की संभावना के साथ IMD का अलर्ट।",
+  "category": "Weather",
+  "image_query": "Indian weather forecast, rain clouds, winter fog, India meteorological department",
+  "keywords": [
+    "आज का मौसम",
+    "UP weather today",
+    "Delhi weather today",
+    "IMD weather alert",
+    "मौसम का हाल"
+  ],
+  "paragraphs": [
+    "भारतीय मौसम विभाग (IMD) ने उत्तर भारत के कई राज्यों में मौसम में बदलाव की चेतावनी जारी की है। जगरा और प्रभात खबर की रिपोर्ट के अनुसार, उत्तर प्रदेश में अगले तीन दिनों तक बारिश और ओलावृष्टि की संभावना है, जिससे पूरे प्रदेश में ठंड बढ़ने का अनुमान है। वहीं, दिल्ली में भी हल्की बारिश की संभावना जताई गई है, जैसा कि बिजनेस स्टैंडर्ड ने रिपोर्ट किया है।",
+    "एनडीटीवी इंडिया के अनुसार, वेस्टर्न डिस्टर्बेंस के कारण दिल्ली और यूपी में मौसम का मिजाज बिगड़ने की आशंका है, साथ ही पहाड़ों पर एवलांच का अलर्ट भी जारी किया गया है। इसके अतिरिक्त, छत्तीसगढ़ और महाराष्ट्र जैसे अन्य राज्यों में भी तापमान में बदलाव और मौसम की स्थिति पर नजर रखी जा रही है।",
+    "दक्षिण बंगाल के लिए चक्रवात 'अकवन' के कारण भारी बारिश का पूर्वानुमान लगाया गया है, जिसकी जानकारी डीडी न्यूज द्वारा दी गई है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4,
+    5,
+    7,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Jagran - UP Weather Today: लखनऊ से पश्चिमी यूपी तक बदलेगा मौसम: तीन दिन बारिश-ओलावृष्टि, पूरे प्रदेश में बढ़ेगी ठंड - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX19DNmROMFNXX3NaU1czN19iemlfb3F6Y1laZ2VaY1pvYUVlSlMzb3ZVVW9HUE5nd19jRjNJZ3RxWE9EMm1pTm9vU2hrM0VQZjdGNm5HNzJzcHNWUHJ2bDlJY2FnNkVDLWdScnlnLWszSUZscGpYZEREUkxGYVNwekFqcjZzQzVCQWhUa0ZvTVVRdnNVV1ZNU0JfdU5RWDRlVmhMeFY1S0ZDeVJnMlp2djVVZUQ1WHdjYmsxR09PaVlFdw?oc=5"
+    },
+    {
+      "title": "Prabhat Khabar - UP Weather Today: यूपी में मौसम का डरावना मिजाज, घना कोहरा और बारिश बढ़ाएगी ठंड, इन जिलों में अलर्ट - Prabhat Khabar",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTXZmRWxQckxTb3NvMGZBS0ZHTURSTkpHWV9oX0FyTENjaHVBMzBwTEM5c2VPV2NpeXpydnpJVDM4ZDAwRFBiMEtOSjVSUUxyZVNTaTFyd1FDTFdWampFYno1UEhnLUJ3ZGRldXNTWGJaX19iNmZJcHFTdXJXeXQxWXZGWl9SY0JuWEUxbVJtcnVYOXpmeHNuZ3BkeVJZa3BHODJFSjdSYmpGZU5VVDFDc2Y1RkFqWE9LTExaZkVPNA?oc=5"
+    },
+    {
+      "title": "DD News - Cyclone ‘Akvan’: IMD forecasts heavy rain in south Bengal till Nov 21 - DD News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1B4VEpoOEoyOGZMbno4bXFnd01YUzIwUk0zNVg1dmQ4Z3h2TVd0c3hkQjM0YUtGR3A2cVRnS1R1Q0cyd2tPQjJxd0oyOHVkMTVzb0l5eTRpTjJ4dEVXY0ZCM1l5NEhuLXk0c3B1MWs1Z0ZTbEZDbHN0c2k2cHpkakg0UElMWUlKVWJna3hjTVZxeEtCMzhj?oc=5"
+    },
+    {
+      "title": "Business Standard - Delhi Weather Today: दिल्ली में आज हो सकती है हल्की बारिश, मौसम विभाग ने जताई संभावना - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVlZjUHAyM2tmQzRMcTdMS21DQkJmOEZDZDZKSVFxVTc5V1pSaEVmS2hleVdlRHdQR05SZEFwVExONDZjamMtT0R5dDAzMDdqYmtucXpibTZwVmVmMHQ0aElBWUd0cGNCcW5xckswR3JKcHBYWXZzQ2hUWTNfclZUWTZQRFdDc0tHazRma1Z2QWZ3OGtnaXpzVngtNE9Sd1UwZm8xTTZtSzdxR1hHUXdqeW80X09VcTY0TDVNcUc5X1I0Z0VUWkcteEhMcHBjOXdMRHBDbzB4VmY3X01WNjNPLXZJM0p3dkprS1pwb0NwVkZuM1pweGpmaTk0dXpTZ9IBgwJBVV95cUxQR05Bem1SdW5UdkNoLVRfZmRPMFZhVGVKVUxSelRVTGtXQ216amFDa0tZSzFNdk5xT1c2Q3dfT01weVpRaWhxMGlIX3kyOFVNRDg5dl9jRjhLNHlXTTl5Ry1JWlZlX1VzWUt5SHM3VlQ1aDR5RmxlU21WbnkwckxOdmF0TE8xeEt2enZaLW1Jb3Q1M19yS3ZsWHlHbjltd3p1dzJFdjFNdVZmdjRJNkFOR3lhSzNBZGdRa0lzWkJkOVFEQ18yTjBVNGgtSlFnMm9KaDNiOG9vZXhKN05lb1RWV28xOEkzc2N4UDRwY3dpT2pPV1lZc0Q1Yy1lV3MzSnRxWDRF?oc=5"
+    },
+    {
+      "title": "NDTV India - मौसम बिगाड़ेगा छुट्टियों का मजा, दिल्ली-यूपी में वेस्टर्न डिस्टर्बेंस से होगी बारिश, IMD का पहाड़ों पर एवलांच का अलर्ट - NDTV India",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDdjeWlYeXo5TEVHWmtQRG5FelhDOWthS2RwMHAxX3FoSVRIejRvTGU0YmdTTHdKUDdrZ1Fub0NOclA3RVppeF9ubENVYTdQN21IOTNTbVVHMTJFYk15Q2sySmxraFhUVmF0dzdCSi1Sb0lDMWNmbFFfTGdadEVhVElscXJKdEdSQlhYWjZrOFJZS0RuX3ZhTVlSRWoyaFdyOGN2YVlVcHU5WW9TakNuMWRGajJKNktsOW1uQnI1bkI4Tm5ELWNvMDZKRlN2UHBLYUJNX2sxMDh3Z1RVVDhmam00RmtDUQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "today weather",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWnHw4VW3WIaJdbNARXyND_oS_POnUakBfXNYuspFdBCdCP4fwQmIaMykKAks",
+    "source": "The Times of India",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dallas weather today: Sunny skies, 22°C high and winds reaching 48 kph",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWnHw4VW3WIaJdbNARXyND_oS_POnUakBfXNYuspFdBCdCP4fwQmIaMykKAks"
+      },
+      {
+        "title": "Dallas weather: Dec. 26 afternoon forecast",
+        "source": "FOX 4 News Dallas-Fort Worth",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBdzqyTOEHYXREuyK3jRnr-G83rPniqDb6GS58dK_5xhZCP2xAI2EHbse5OnE"
+      },
+      {
+        "title": "Dallas weather today: Partly sunny skies, 16°C high and just 1% chance of rain",
+        "source": "The Times of India",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzl8NT8mKzWrYWRgDCu36BdTTMwh1bJENCgq-EvM5HxxTQknQ0vuO9FyhcWZQ"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "fb1fde3af82aa09d",
+  "created_at": "2026-12-27T07:41:33.331297+05:30",
+  "image": {
+    "path": "images/fb1fde3af82aa09d.jpg",
+    "image_version": 18,
+    "alt": "आज का मौसम: उत्तर भारत में बारिश और ठंड का अलर्ट",
+    "source": "The Times of India",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

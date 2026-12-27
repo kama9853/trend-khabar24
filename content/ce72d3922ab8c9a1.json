@@ -1,0 +1,67 @@
+{
+  "title": "WinRust : attention aux risques liés aux promesses de performance sur Windows 11",
+  "description": "Le projet WinRust prétend optimiser Windows 11, mais des experts mettent en garde contre des installateurs frauduleux et des risques de sécurité.",
+  "category": "Technologie",
+  "image_query": "Windows 11 interface, computer security warning, software optimization",
+  "keywords": [
+    "WinRust Windows 11",
+    "optimisation Windows 11",
+    "danger WinRust",
+    "performance Windows 11",
+    "logiciel malveillant Windows"
+  ],
+  "paragraphs": [
+    "Le projet baptisé WinRust suscite l'attention en promettant des gains de performance significatifs pour Windows 11, notamment une réduction drastique de la consommation de mémoire vive et une accélération des fonctions de recherche. Selon TechRadar, bien que ces résultats techniques soient mis en avant, l'utilisation de tels outils comporte des risques importants.",
+    "GinjFo alerte les utilisateurs sur la circulation de faux installateurs se faisant passer pour WinRust. Il est fortement conseillé de faire preuve de prudence, car ces fichiers peuvent dissimuler des logiciels malveillants. Parallèlement, des discussions persistent sur l'approche de Microsoft concernant l'optimisation de l'interface WinUI et la gestion des ressources système, un sujet qui fait régulièrement l'objet de critiques et d'analyses au sein de la communauté technologique."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "GinjFo - Windows 11 : WinRust promet de booster les performances, mais attention au faux installateur - GinjFo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNUtTQlk4RGZWYXpGV1RnVkc5RjVQNWhXMEtrWUx3QmFvUkFlczZJR0swMVlpbm5ZVWJvR19rU2xmQzRqT3ZhSnc1TVFBSWtRbi0tWGtxWGhTUTBrWlAzZjdIZVY3YVNqanF1RS1JRC1wTWhyU1cyeVFsZmpySXdwT3o5SEdPU1lITl8zc1RDOUtLTmVLcGtlYTJYSE00SVFlWnl1b2tUR1NQa0hTN0NnZUI5Y3JZWldhS3lRaVNDNWZvUkMzcW9Nd1BVcllHRWdz?oc=5"
+    },
+    {
+      "title": "TechRadar - WinRust accélère la recherche de Windows 11 par 185 et divise la RAM utilisée par huit, mais il y a un revers - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdXRUZlpRZGlyanFic08zRk5BZS1TaVY1dFR3WlNlM1NyYXBxdHJ2bGUyYXJnWVd1WGEzVlZZM2hIMmc5WTNvWV95WFR5d1lDWE5Vd3IxMmMxazZiZkFfaGlQbmJHT0NYTjNPS042dmx1dDl3aksxZG5JUmlJRUxiNnNudUpTSC1SUlpqLTA0VjUzdV9BNmhhNkg0blpLVHQ0c0k2ajV3VzJmM2d5OE9kZHprZnd6azNXVTlkYXZwOTFhWGROSVFpc0lyWWllM2Q5Sm5MUmJyYnVrYVlENkk0U3hBVGxpcjVPNDRQZnUzdzJwZTQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "winrust",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZHctzSjOra_WJ5MtVgjN7V24nNoTwqkBS2OJmlFujJxVa-vXyM36hSeLCs2I",
+    "source": "Les Numériques",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un développeur réécrit l'interface de Windows 11 et réduit de 87 % sa consommation de mémoire vive selon ses tests",
+        "source": "Les Numériques",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZHctzSjOra_WJ5MtVgjN7V24nNoTwqkBS2OJmlFujJxVa-vXyM36hSeLCs2I"
+      },
+      {
+        "title": "Le pilote NVMe natif accélère les lectures aléatoires SSD de 34 % lors des tests Microsoft.",
+        "source": "GameGPU",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR14xx4iuXwDN17eGGau3kGUJLWFnBAy-VSdSLFrlqQXTk486hp1sJPPsEx_9g"
+      },
+      {
+        "title": "WinUI : Microsoft corrige les bugs et la consommation mémoire",
+        "source": "Programmez!",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7PO_O6e50darHJpEWVvS4PKPhTJVDE7jPJxay2QTg4d6cogNJXmEzcp6N8A"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "ce72d3922ab8c9a1",
+  "created_at": "2026-12-27T07:53:07.304369+05:30"
+}

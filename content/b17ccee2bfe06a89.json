@@ -1,0 +1,99 @@
+{
+  "title": "Serie de terremotos en Granada: actividad sísmica reciente en La Zubia",
+  "description": "Varios seísmos han sido registrados en la provincia de Granada, con epicentros localizados principalmente en el municipio de La Zubia durante los últimos días.",
+  "category": "Sociedad",
+  "image_query": "seismograph, Granada city, earthquake damage, geological survey",
+  "keywords": [
+    "terremoto Granada",
+    "seísmo La Zubia",
+    "actividad sísmica Granada",
+    "terremotos en Andalucía"
+  ],
+  "paragraphs": [
+    "La provincia de Granada ha registrado una serie de movimientos sísmicos en los últimos días. Diversos medios, incluyendo Telecinco, Granada Hoy y Diario de Sevilla, han reportado un terremoto de magnitud 2,1 con epicentro en el municipio de La Zubia, el cual fue sentido por habitantes de diversas localidades de la Vega de Granada.",
+    "Adicionalmente, otras fuentes como GranadaDigital han informado sobre un seísmo de magnitud 3 que tuvo lugar durante la madrugada, afectando al área metropolitana de la capital granadina. La actividad sísmica en la zona ha sido objeto de seguimiento por parte de múltiples medios locales y regionales tras los sucesos registrados durante el fin de semana."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Telecinco - Se registra un terremoto de magnitud 2,1 en La Zubia, Granada: 244 localidades andaluzas han sentido el seísmo",
+      "url": "https://www.telecinco.es/noticias/andalucia/20261226/registra-terremoto-zubia-granada_18_021054312.html"
+    },
+    {
+      "title": "Granada Hoy - Registrado un nuevo terremoto de magnitud 2,1 con epicentro en La Zubia",
+      "url": "https://www.granadahoy.com/provincia/registrado-nuevo-terremoto-magnitud-2-1-epicentro-la-zubia_0_2008821259.html"
+    },
+    {
+      "title": "GranadaDigital - Un terremoto de magnitud 3 despierta de madrugada a Granada y el Área Metropolitana - GranadaDigital",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfUi1rSi1UMmh5cDFCdF9kY1RhWXZzSm9Sd192dlVtODVrOHBUU2dGNUpPSVFlV2EyREQyeDQ4M1ZHUl9DTnEzQ3k3U3MtVjBiYnFOM0w5Q01rUWdWRlBUR0Z3OTVTRDFtdHZJU1JqVUVOQUU3WFlV?oc=5"
+    },
+    {
+      "title": "Diario de Sevilla - Terremoto de magnitud 2,1 en La Zubia, sentido en varios municipios de la Vega de Granada - Diario de Sevilla",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZWFLMVZmTmQ2aEV3VUxucXFQNkJOVF8ySU1tRGZEa1VteDBvNjlBSEx6OGdqMEdHeFM3RkZOc3BxZWVHdmJkMlFlUTk1Rkd6b0psWmZKTDVub2l6cFpNZlVtT3BBMkhPeDJqQVhHNXpWSkZrdEtCVGR3M3FfRHBmQVBxaERTS3ZyQUVhSkp2aHk2cXRjZW9rcEJUS3NPU1g0?oc=5"
+    },
+    {
+      "title": "101TV - Granada registra otro terremoto de 2,1 de magnitud con epicentro en La Zubia - 101TV",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnk1NkdFRFZZZy1uSDBYMzJiWnFvVjZDOEdQWFVmdFNFdmE5QXlYYllMVUQtRE9pbTlDeC0wU2xoY1J1NlhXRkZOSWtrdmVTNVI5VnJVOGFjWDN6MlBaY2NJajRHUkFRTGotWW9lZmFqX1NZam1zSlRMbGpRVlRKT2JUcV9zeTFWSFF6dVZpN3VWNE4tYWo1Tg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "terremoto granada",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sat, 26 Dec 2026 17:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShS502_m5-Fdn24vE4WUKtT0IgefLvbXouD61wYIVYGEAlRzGQHU4i4Ji-qLQ",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Registrado este viernes un terremoto de magnitud 2.6 en el Golfo de Cádiz",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShS502_m5-Fdn24vE4WUKtT0IgefLvbXouD61wYIVYGEAlRzGQHU4i4Ji-qLQ"
+      },
+      {
+        "title": "Se registra un terremoto de magnitud 2,1 en La Zubia, Granada: 244 localidades andaluzas han sentido el seísmo",
+        "source": "Telecinco",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP5yLIQQMRdRcC10XYziVb1n_d4YyzpMaXGNxUhOfA9eB6JZUnJ7Ua11Pru-E"
+      },
+      {
+        "title": "Registrado un nuevo terremoto de magnitud 2,1 con epicentro en La Zubia",
+        "source": "Granada Hoy",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIcd4gjLtbcqCAZkgeuRypKeUnJIGGM_MueoNfErc22WBhV_uQuZYHsDyGazk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "b17ccee2bfe06a89",
+  "created_at": "2026-12-27T07:44:56.052352+05:30",
+  "image": {
+    "path": "images/b17ccee2bfe06a89.jpg",
+    "image_version": 18,
+    "alt": "Serie de terremotos en Granada: actividad sísmica reciente en La Zubia",
+    "source": "El Mundo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

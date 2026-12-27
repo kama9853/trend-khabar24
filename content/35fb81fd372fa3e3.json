@@ -1,0 +1,89 @@
+{
+  "title": "Arnaque à la carte bancaire : la police municipale met en garde contre une fraude aux dons",
+  "description": "La police municipale alerte les citoyens sur une escroquerie par carte bancaire où des sommes importantes sont débitées sous couvert de dons.",
+  "category": "Faits divers",
+  "image_query": "police municipale, credit card fraud, warning sign",
+  "keywords": [
+    "police municipale",
+    "arnaque carte bancaire",
+    "fraude parking",
+    "sécurité publique"
+  ],
+  "paragraphs": [
+    "La police municipale a émis une mise en garde concernant une escroquerie bien organisée sur des parkings. Selon les informations rapportées par Actu.fr et La Dépêche, des individus se faisant passer pour des bénévoles sollicitent des dons par carte bancaire, mais débitent des sommes bien supérieures à celles annoncées, allant jusqu'à 1 000 euros au lieu des 10 euros initialement prévus.",
+    "Face à cette pratique frauduleuse, les autorités appellent à la vigilance lors de transactions sur la voie publique. Les victimes de ce type d'arnaque sont encouragées à déposer plainte pour tenter de récupérer les fonds subtilisés, comme le souligne également le cabinet Hassan KOHEN."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Actu.fr - « 1 000 euros débités au lieu de 10 » : la police municipale alerte sur une arnaque bien huilée, près de Toulouse",
+      "url": "https://actu.fr/occitanie/montrabe_31389/1-000-euros-debites-au-lieu-de-10-la-police-municipale-alerte-sur-une-arnaque-bien-huilee-pres-de-toulouse_65220508.html"
+    },
+    {
+      "title": "ladepeche.fr - La gentillesse de ce client de supermarché lui a coûté cher : 1000 euros lui ont été subtilisés sur le parking, la police municipale de cette ville de Haute-Garonne sonne l'alerte",
+      "url": "https://www.ladepeche.fr/2026/12/26/la-gentillesse-de-ce-client-de-supermarche-lui-a-coute-cher-1000-euros-lui-ont-ete-subtilises-sur-le-parking-la-police-municipale-de-cette-ville-pres-13720552.php"
+    },
+    {
+      "title": "Hassan KOHEN - 1 000 euros débités au lieu de 10 après un don par carte sur un parking : porter plainte contre le faux bénévole et récupérer l'argent",
+      "url": "https://kohenavocats.com/don-carte-bancaire-parking-1000-euros-debites-au-lieu-de-10-faux-benevole-porter-plainte-recuperer-argent/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "police municipale",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNQePcY73FUn7Fp7kkxJsjgAV7VKu-ssF_9-x0_YtrSBIwXNRyOj_QjwRXEiQ",
+    "source": "Actu.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« 1 000 euros débités au lieu de 10 » : la police municipale alerte sur une arnaque bien huilée, près de Toulouse",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNQePcY73FUn7Fp7kkxJsjgAV7VKu-ssF_9-x0_YtrSBIwXNRyOj_QjwRXEiQ"
+      },
+      {
+        "title": "La gentillesse de ce client de supermarché lui a coûté cher : 1000 euros lui ont été subtilisés sur le parking, la police municipale de cette ville de Haute-Garonne sonne l'alerte",
+        "source": "ladepeche.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqBirKAHUWPzg7RhZEpCKdaTWFqcBOyEZU0midsphZba_53uYD7AWjPfOPEp0"
+      },
+      {
+        "title": "1 000 euros débités au lieu de 10 après un don par carte sur un parking : porter plainte contre le faux bénévole et récupérer l'argent",
+        "source": "Hassan KOHEN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1IqpczaeVipZg8wceZ5o7Z9ngYcVzQUCLYzIerCfrR2LSvCz9_t-GwTZz8cM"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "35fb81fd372fa3e3",
+  "created_at": "2026-12-27T07:49:55.876824+05:30",
+  "image": {
+    "path": "images/35fb81fd372fa3e3.jpg",
+    "image_version": 18,
+    "alt": "Arnaque à la carte bancaire : la police municipale met en garde contre une fraude aux dons",
+    "source": "Actu.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

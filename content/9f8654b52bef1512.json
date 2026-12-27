@@ -1,0 +1,89 @@
+{
+  "title": "Dallas Mavericks y Phoenix Suns: Previa del enfrentamiento en la NBA",
+  "description": "Los Dallas Mavericks buscan su cuarta victoria consecutiva en un duelo clave contra los Phoenix Suns, quienes llegan a Dallas con cuentas pendientes.",
+  "category": "Deportes",
+  "image_query": "Dallas Mavericks vs Phoenix Suns NBA game action",
+  "keywords": [
+    "Dallas Mavericks vs Phoenix Suns",
+    "partido Mavericks Suns",
+    "NBA resultados",
+    "baloncesto NBA"
+  ],
+  "paragraphs": [
+    "Los Dallas Mavericks se preparan para recibir a los Phoenix Suns en un encuentro donde el equipo local buscará extender su racha a cuatro victorias consecutivas, según reportes de FOX Sports.",
+    "Por su parte, el portal Bright Side Of The Sun destaca que los Suns llegan a Dallas con la intención de resolver asuntos pendientes, mientras que VAVEL.com realiza el seguimiento en directo del marcador y las estadísticas del enfrentamiento."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Bright Side Of The Sun - Game Preview: The Suns have some unfinished business in Dallas",
+      "url": "https://www.brightsideofthesun.com/suns-game-previews/116641/dallas-mavericks-game-preview-cooper-flagg-daniel-gafford-interior-defense-rebounding"
+    },
+    {
+      "title": "VAVEL.com - Suns vs Mavericks LIVE, Score Updates, Stats and NBA Play-by-Play (46-43)",
+      "url": "https://www.vavel.com/en-us/nba/2026/12/26/1285183-suns-vs-mavericks-live-score-updates-stats-and-nba-play-by-play.html"
+    },
+    {
+      "title": "FOX Sports - Dallas faces Phoenix, looks for 4th straight win",
+      "url": "https://www.foxsports.com/articles/nba/dallas-faces-phoenix-looks-for-4th-straight-win"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mavericks - suns",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQPucDDcC0vXSQV1wMnq8ApLcsDXUGqrrRlZPqsT_hkgyMotuJx71Na2u9dJo",
+    "source": "Bright Side Of The Sun",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Game Preview: The Suns have some unfinished business in Dallas",
+        "source": "Bright Side Of The Sun",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQPucDDcC0vXSQV1wMnq8ApLcsDXUGqrrRlZPqsT_hkgyMotuJx71Na2u9dJo"
+      },
+      {
+        "title": "Suns vs Mavericks LIVE, Score Updates, Stats and NBA Play-by-Play (46-43)",
+        "source": "VAVEL.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5l6ZU9DqVaGirkwFjoHH_U-sVhCZYcjizqm4-umgw3KobJ6By-lzqwyhhEHI"
+      },
+      {
+        "title": "Dallas faces Phoenix, looks for 4th straight win",
+        "source": "FOX Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "9f8654b52bef1512",
+  "created_at": "2026-12-27T07:46:08.545115+05:30",
+  "image": {
+    "path": "images/9f8654b52bef1512.jpg",
+    "image_version": 18,
+    "alt": "Dallas Mavericks y Phoenix Suns: Previa del enfrentamiento en la NBA",
+    "source": "Bright Side Of The Sun",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

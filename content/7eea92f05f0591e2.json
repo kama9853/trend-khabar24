@@ -1,0 +1,89 @@
+{
+  "title": "NBAブルズのケイレブ・ウィルソンがピストンズ戦で復帰へ",
+  "description": "右手の骨折で20試合を欠場していたシカゴ・ブルズのルーキー、ケイレブ・ウィルソンが、ピストンズ戦で復帰する見通しとなりました。",
+  "category": "スポーツ",
+  "image_query": "Caleb Wilson Chicago Bulls basketball player",
+  "keywords": [
+    "ケイレブ・ウィルソン",
+    "シカゴ・ブルズ",
+    "NBA 復帰",
+    "ブルズ 対 ピストンズ"
+  ],
+  "paragraphs": [
+    "シカゴ・ブルズのルーキー、ケイレブ・ウィルソンが、右手の骨折による長期離脱を経て戦列に復帰する見込みです。NBA.comやYahoo Sportsなどの報道によると、ウィルソンは20試合を欠場していましたが、土曜日に行われるデトロイト・ピストンズ戦に向けて出場が可能な状態（プロバブル）に引き上げられました。",
+    "FOX Sportsも同様に、ウィルソンが土曜日の試合でブルズのラインナップに復帰することを報じています。怪我からの回復を経て、チームへの合流が期待されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBA.com - Caleb Wilson set to return after missing 20 games due to right hand fracture",
+      "url": "https://www.nba.com/news/caleb-wilson-returns-to-action"
+    },
+    {
+      "title": "Yahoo Sports - Bulls upgrade rookie Caleb Wilson to probable for Saturday's game vs. Pistons after extended absence with hand injury",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/bulls-upgrade-rookie-caleb-wilson-to-probable-for-saturdays-game-vs-pistons-after-extended-absence-with-hand-injury-195528609.html"
+    },
+    {
+      "title": "FOX Sports - Caleb Wilson to return to Bulls linuep on Saturday",
+      "url": "https://www.foxsports.com/articles/nba/caleb-wilson-to-return-to-bulls-linuep-on-saturday"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ブルズ 対 ピストンズ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Xr92OomAuqD9bm8kIApvRuWpXiClF3H8Y5gz1DV1ZTHjtRLfSWSdWufc9iI",
+    "source": "NBA.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Caleb Wilson set to return after missing 20 games due to right hand fracture",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Xr92OomAuqD9bm8kIApvRuWpXiClF3H8Y5gz1DV1ZTHjtRLfSWSdWufc9iI"
+      },
+      {
+        "title": "Bulls upgrade rookie Caleb Wilson to probable for Saturday's game vs. Pistons after extended absence with hand injury",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWphfe0VrCdPwuS5n0YsmtzYwrnY5AQbqOD6nH5cxnBWY13HvYtToOBDMnamo"
+      },
+      {
+        "title": "Caleb Wilson to return to Bulls linuep on Saturday",
+        "source": "FOX Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "7eea92f05f0591e2",
+  "created_at": "2026-12-27T07:49:03.829651+05:30",
+  "image": {
+    "path": "images/7eea92f05f0591e2.jpg",
+    "image_version": 18,
+    "alt": "NBAブルズのケイレブ・ウィルソンがピストンズ戦で復帰へ",
+    "source": "NBA.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
