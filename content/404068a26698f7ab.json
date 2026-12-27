@@ -1,0 +1,84 @@
+{
+  "title": "New York Islanders vs. Boston Bruins NHL Game Recap",
+  "description": "A summary of the NHL matchup between the New York Islanders and the Boston Bruins, following a 5-2 result.",
+  "category": "Sports",
+  "image_query": "NHL hockey game action New York Islanders vs Boston Bruins",
+  "keywords": [
+    "Islanders vs Bruins",
+    "NHL game recap",
+    "Boston Bruins score",
+    "New York Islanders hockey"
+  ],
+  "paragraphs": [
+    "The Boston Bruins faced the New York Islanders in an NHL matchup that saw the Bruins fall behind early in the game. According to Stanley Cup of Chowder, the Bruins were unable to recover from the deficit, resulting in a 5-2 loss.",
+    "Ahead of the contest, various outlets provided coverage on projected lineups and viewing information for the game. While multiple sources reported on the event, the final outcome was characterized by the Bruins' inability to climb back after trailing early."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NHL.com - Islanders at Bruins projected lineups",
+      "url": "https://www.nhl.com/news/new-york-islanders-boston-bruins-game-preview-december-26-2026"
+    },
+    {
+      "title": "Stanley Cup of Chowder - Recap: Bruins fall behind early, can’t climb back in 5-2 loss",
+      "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60089/recap-bruins-fall-behind-early-cant-climb-back-in-5-2-loss"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "islanders vs bruins",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+    "source": "NHL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Islanders at Bruins projected lineups",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+      },
+      {
+        "title": "Bruins vs. Islanders Score, Live Updates, Highlights From NHL Game",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwW2P3X_HfmSS2bFAuQwHZ35Tp4mZNYoa4qx_SvZiF6Ogo6pk_EQRgLszl_W4"
+      },
+      {
+        "title": "Recap: Bruins fall behind early, can’t climb back in 5-2 loss",
+        "source": "Stanley Cup of Chowder",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUqA3fAYkBeHYTNmDpqVEDzYz5VK3_t-Elcdgq7Y0hj-uaJFuNDrzxSYbG0ss"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "404068a26698f7ab",
+  "created_at": "2026-12-27T05:44:42.463701+05:30",
+  "image": {
+    "path": "images/404068a26698f7ab.jpg",
+    "image_version": 18,
+    "alt": "New York Islanders vs. Boston Bruins NHL Game Recap",
+    "source": "NHL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

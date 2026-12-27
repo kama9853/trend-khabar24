@@ -1,38 +1,53 @@
 {
-  "title": "TVA Sports and Hockey Coverage Updates",
-  "description": "An overview of recent sports media discussions and hockey coverage involving Phillip Danault and upcoming NHL matchups.",
+  "title": "NHL Updates: Recent Performance and Roster Developments",
+  "description": "A summary of recent NHL developments, including player performances, team outlooks, and roster shifts across the league.",
   "category": "Sports",
-  "image_query": "TVA Sports logo, Montreal Canadiens hockey game, Phillip Danault",
+  "image_query": "NHL hockey game action, professional ice hockey rink",
   "keywords": [
-    "TVA Sports",
-    "Phillip Danault",
-    "Canadiens vs Wild",
-    "RDS hockey",
-    "NHL coverage Canada"
+    "NHL news",
+    "Maple Leafs updates",
+    "Canadiens roster news",
+    "NHL player performance",
+    "hockey league updates"
   ],
   "paragraphs": [
-    "Recent sports media reports have highlighted discussions surrounding Phillip Danault, with coverage appearing across various outlets including RDS and NHL.com. These reports focus on his reflections regarding his career path and the impact of professional transactions on family life.",
-    "While the provided sources reference hockey analysis and media industry updates, there is no specific information confirming new developments or programming changes regarding the network TVA Sports."
+    "Recent reports from across the NHL highlight various team and player developments. TVA Sports has reported on the challenging performance period for goaltender Sergei Bobrovsky, while RDS notes that the Toronto Maple Leafs are looking toward the holiday break as a beneficial period for the team.",
+    "In other league news, La Presse reported on Kirby Dach scoring his first goal with the Red Wings. Meanwhile, coverage from CBS Sports and Squawka has focused on the Maple Leafs' goaltending decisions and team news ahead of their matchup against the Montreal Canadiens. Additionally, Dose.ca has provided analysis on the evolving roles of Arber Xhekaj and Kaiden Guhle within the Canadiens' roster."
   ],
   "verified": false,
   "requires_review": false,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6
   ],
   "sources": [
     {
-      "title": "Le Journal de Montréal - Un an plus tard, Phillip Danault est aux anges",
-      "url": "https://www.journaldemontreal.com/2026/12/19/un-an-plus-tard-phillip-danault-est-aux-anges"
+      "title": "TVA Sports - La descente aux enfers de Bobrovsky",
+      "url": "https://www.tvasports.ca/article/la-descente-aux-enfers-de-bobrovsky-1851112653"
     },
     {
-      "title": "RDS - L'impact d'une transaction sur la vie familiale",
-      "url": "https://www.rds.ca/hockey/canadiens/videos/2026/12/18/limpact-dune-transaction-sur-la-vie-familiale/"
+      "title": "RDS - Une pause de Noël qui fera du bien aux Leafs",
+      "url": "https://www.rds.ca/hockey/lnh/article/un-noel-amer-mais-attendu-a-toronto/"
     },
     {
-      "title": "NHL.com - Avant-match @ MIN : Danault",
-      "url": "https://www.nhl.com/fr/canadiens/video/avant-match-min-danault-6409935983112"
+      "title": "La Presse - Mardi dans la LNH | Kirby Dach marque son premier but avec les Red Wings",
+      "url": "https://www.lapresse.ca/sports/hockey/2026-12-22/mardi-dans-la-lnh/kirby-dach-marque-son-premier-but-avec-les-red-wings.php"
+    },
+    {
+      "title": "CBS Sports - Maple Leafs' Anthony Stolarz: Starting in Montreal - CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON042dU5UYkM1aGd1aVVyWjlTVm9vTkdJNjkwZ1ZBX0ExR2dqR0ROc3U0MEdMM0cyemduUFk1clhpMkdSQ0R6WWQ1Ty1uVFhjZkR5NF9EbW43elVNMVN6WGN3WVpDVTBrd0dGcThkSmVBNWcyRTBjM1ppdmxVWTctdkM3NHdmYy0yaTJXcHZ3LWRHVjJJR1MxT2JKRQ?oc=5"
+    },
+    {
+      "title": "Squawka - Canadiens vs Maple Leafs: Prediction, Odds, Team News and the Goalie Call - Squawka",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkg0dExMbzBsbDZfMzNQVE1jVkpRS2JNWi1nMWxRRlJ0eTZvT0FPaXh6U0dGV2UxVllEOEwxVU9GOHN2NTQzVEFfcGNFdjdidzlWM2ZON19Kbi1BRDlVMTdOLUx3TldBUTJqeE1PaU9xc0NFQU1wSHhwMEJQcE9qTGg1QzBoOHV3TS1DbEQxS1hKTE5aM1BVQXpR?oc=5"
+    },
+    {
+      "title": "Dose.ca - Arber Xhekaj Shines in a Bigger Role: Kaiden Guhle Is No Longer Untouchable - Dose.ca",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQengyR1FlODZNaGZlOEhFTmRTa1BjM2taeFZOaUhLVk9IYkJ4TGlvVXF0clBibUExUTBPaV9TdnVaemNFVWxYRXNrTTJGc1Z1TXJtdWxvRDhPQ2tOdExmNDZjcDFuWnBraGRYT2cydWN2Y28tcjhyRWViQW8walVnVFlPOEdNYVhwWU9QamN6QlZ5VFdaLVFDUzc3S2hMYXBNY29QaA?oc=5"
     }
   ],
   "published": false,
@@ -43,30 +58,30 @@
   "topic": "tva sport",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Sat, 19 Dec 2026 16:10:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 16:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAmkXB_aqzGOO2oug2Mp-hk0K6yjbB5etvBmHqs9xsRKXg2wHR5RhuiSeAFoM",
-    "source": "Le Journal de Montréal",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUirwygryE6AEiv2afSWU8nNPypXhOj5iehITlshOmdWbRjPSW88twpiqZOCo",
+    "source": "TVA Sports",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Un an plus tard, Phillip Danault est aux anges",
-        "source": "Le Journal de Montréal",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAmkXB_aqzGOO2oug2Mp-hk0K6yjbB5etvBmHqs9xsRKXg2wHR5RhuiSeAFoM"
+        "title": "La descente aux enfers de Bobrovsky",
+        "source": "TVA Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUirwygryE6AEiv2afSWU8nNPypXhOj5iehITlshOmdWbRjPSW88twpiqZOCo"
       },
       {
-        "title": "L'impact d'une transaction sur la vie familiale",
+        "title": "Une pause de Noël qui fera du bien aux Leafs",
         "source": "RDS",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgyv2I0PHhWQdmXL9549VJQ4K9i1hXu8qg-TQgMTuvxC0LCQNLXO_s7EspS9c"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsWGXpfdVPSvXq1AImMyufMJGf13p_ITA0Kpf0YIVleEnUzdi6jG0h0gxlIb8"
       },
       {
-        "title": "Avant-match @ MIN : Danault",
-        "source": "NHL.com",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGownGkONNDkTtHtNcwPKr2NcD6RF0E6qAhnSdJZ4XWSrSaiyEBIzC3KDI7w4"
+        "title": "Mardi dans la LNH | Kirby Dach marque son premier but avec les Red Wings",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnjztNflPoEna-TldGjppIFa8vfjc1bglJ5F95EdxswPH3cS0ljd2Gqm1M2aU"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "slug": "560126f131a7e33d",
-  "created_at": "2026-12-20T05:56:56.125121+05:30"
+  "created_at": "2026-12-27T05:52:53.877962+05:30"
 }

@@ -1,0 +1,72 @@
+{
+  "title": "Polonia intercepta un avión militar ruso en el Báltico y denuncia una incursión de un dron",
+  "description": "Las fuerzas aéreas polacas han interceptado un avión militar ruso sobre el mar Báltico, mientras las autoridades denuncian una violación de su espacio aéreo por parte de un dron de Moscú.",
+  "category": "Internacional",
+  "image_query": "Polish Air Force fighter jet, Baltic Sea military aircraft, Russian military plane",
+  "keywords": [
+    "Polonia avión ruso",
+    "interceptación avión militar Báltico",
+    "dron ruso espacio aéreo polaco",
+    "tensión OTAN Rusia",
+    "cazas polacos"
+  ],
+  "paragraphs": [
+    "Las fuerzas aéreas de Polonia han llevado a cabo la interceptación de un avión militar ruso que sobrevolaba aguas internacionales en el mar Báltico. Diversos medios, incluyendo El País y El Mundo, han confirmado la operación de los cazas polacos ante la presencia de la aeronave de Moscú en la zona.",
+    "Paralelamente, el Gobierno polaco ha denunciado que un dron ruso habría violado su espacio aéreo. Esta situación ha generado una mayor vigilancia en la región, con reportes de medios como RTVE y El País señalando que la denuncia sobre el dron se produjo horas después de la interceptación del avión militar, lo que ha elevado la alerta en el flanco oriental de la OTAN."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "EL PAÍS - Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+      "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
+    },
+    {
+      "title": "El Mundo - Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html"
+    },
+    {
+      "title": "RTVE.es - Polonia denuncia que un dron ruso ha violado su espacio aéreo - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX3BsRDJUYUxTclZIa0RFVU9qNkNqMU1fSmZSMmJVaGJCZXFkY0YyTUNCWnVaSVVGY1JFX3FEanpPcnJYQ2o1Ni1UXzdESzdBTEg1bkJmMzZFSzZvMzlMVWdvODVlVjdMNVJZRFV0cEwyQW1MSzNXMGN3V2R3R2NfOER2akdlZ21SMDg3QlpVenJhcVdYZEhKR0xKZkJSemY0NUlHazFlU3F1bFNRUVhpSmFZM1FNNElmVk16T2JXekw1UmFZT05ERFozdHFkTUFrZ1dKanF1TU9PS1V1ZVNTSFY5Z3FnRXhfQXc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "polonia avion ruso",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Sat, 26 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuBfcN8jQGt-MZTp8eo0mR5Xb87rWAZHXH2MiyvOkHXEQjUT1U8Ch3ynmJu8c",
+    "source": "EL PAÍS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuBfcN8jQGt-MZTp8eo0mR5Xb87rWAZHXH2MiyvOkHXEQjUT1U8Ch3ynmJu8c"
+      },
+      {
+        "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsdBRIYGo7RBtkUSpj7wCmbQnARQTPAGxsv-cmKEtkrrgmeNKccF-z9Z0qo_w"
+      },
+      {
+        "title": "Polonia intercepta un avión ruso sin identificación sobre el Báltico",
+        "source": "Euronews",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWW0jCw-M1bsr4lwdFb9QnftmG2uv9eWPVMPRf3AcPpXMX1kIBY9a3EOipusw"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "a4320a59b630ffab",
+  "created_at": "2026-12-27T05:43:40.827969+05:30"
+}

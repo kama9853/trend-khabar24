@@ -1,0 +1,81 @@
+{
+  "title": "Aktuelle Nachrichten zum Thema Dr.",
+  "description": "Ein Überblick über verschiedene aktuelle Meldungen, die den Begriff Dr. in unterschiedlichen Kontexten betreffen, von lokalen Ereignissen bis hin zu internationalen Berichten.",
+  "category": "Nachrichten",
+  "image_query": "medical doctor, hospital, news report, global events",
+  "keywords": [
+    "Dr. Nachrichten",
+    "Aktuelle Meldungen",
+    "Dr. Titel",
+    "Nachrichtenüberblick"
+  ],
+  "paragraphs": [
+    "Der Begriff 'Dr.' findet sich in den aktuellen Schlagzeilen in einer Vielzahl unterschiedlicher Kontexte wieder. Während einige Berichte sich auf medizinische Fachkräfte beziehen, wie etwa den Vorfall in einem Krankenhaus in Reston, bei dem ein Arzt Ziel eines Angriffs wurde, nutzen andere Quellen den Titel für Personen in verschiedenen gesellschaftlichen oder beruflichen Rollen.",
+    "So berichten Medien über den Rücktritt des 90-jährigen Gemeinderats Dr. Klaus Koch in Saaldorf-Surheim sowie über Betrugsfälle, bei denen Ärzte Opfer von Online-Kriminellen wurden. Zudem wird der Titel in Unterhaltungsmedien, etwa bei Film- und Fernsehrollen, oder in regionalen Berichten über Veranstaltungen in der Dr.-Darge-Halle verwendet. Aufgrund der thematischen Vielfalt und der fehlenden inhaltlichen Übereinstimmung der verschiedenen Meldungen ist eine einheitliche thematische Zusammenfassung nicht möglich."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    6,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NBC4 Washington - Former patient waited 5 hours for doctor before shooting him in Reston Hospital parking lot",
+      "url": "https://www.nbcwashington.com/news/local/northern-virginia/physician-shot-at-reston-hospital-center-parking-lot/4199772/"
+    },
+    {
+      "title": "Saarbrücker Zeitung - „Best of 2026“: Ein Anruf, 99.999 Euro weg – Saarbrücker Ärzte-Paar wird Opfer von Online-Betrügern - Saarbrücker Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2ljaTMtZjhQd21NLUJoT3ltbWxBMllkWndjYTJDMW1iSVJCY3ZrUnNiQ1RMQWQyLW9aWGktM2IxRTJrc1JXeDlPaVlPOWhBOGozcEFRNU9hWXVNNEtONndRUm1YZk9lQU1JVWxtTzJ2bnhzLVpJamx2b0JNb1I5OHlIYXFhVFZueU4xSTdyRUcxeXdEdnBhU0padXlKNlRoRFB4LVVqUzhGVUo0aFc5d0JFNDJvbXBuY252OUdFNVBITTJLM0E?oc=5"
+    },
+    {
+      "title": "Rhein-Zeitung - Dorfgemeinschaft Berschweiler: Fröhlich-besinnliche Beiträge in der Dr.-Darge-Halle - Rhein-Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQURHcGFMWXJNbjE2V3VoSnVwTzlrLVkxa0F1NWVtODQwTnB3NUNWRUVNYzhZc2VnckJwOWJGQXhlclZHQjVWTmVJdnVDNVBrTHJsOFR4TlpRUE9mUDBIMjFKVmpaU3hncEhySkRuNnI4RjJLT2lsLXRMeWRYQ0toZFJHY2VUSURqbGlmTjZPQjR6a0ZvcUF6eFpua2lMZjJqOXBXUEp3TXZfSDdXcnlKcjZUckpDWllZdEsyTmtn?oc=5"
+    },
+    {
+      "title": "Pnp.de - „Wehmut schwingt mit“: Dr. Klaus Koch (90) tritt als Gemeinderat in Saaldorf-Surheim zurück - Pnp.de",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWZ4amlkcnRmQTlSSE9JR0hTQzhOOTJobmZndDhISnFyeHNLdlBRV2UyMnZ3b2haMHI1UVJzQmF0WTNuNlZWb2puVDZzOUp3XzgxRUJiaE94M1hJTm5JUGUyWU5IclZLODZVZlNaMXB3VnI4MGF5Z1JwZlgwR2ZKOWNPSDdpOW02SVdrMnl0c0lhdUhzRjZ3ZDdlaExUZkh3WjFPcHpJcjNfOGFjdWtxbWM5UUR0QjdlZVAxcUIzWWV3WVFmdGI1bnhWc1dvQzdQV2tTNUI4ZWdVUzhVRTk4V1BCTk50TkR4?oc=5"
+    },
+    {
+      "title": "IMDb - \"Das Traumschiff\" Nil (Fernsehepisode 2026) - Collien Monica Fernandesals Dr. Jessica Delgado - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlppSU9LaFBZSmU4MEJ3ZTQ5ZVNVOF9vbEZwbjBHTTV6Wlg3ZjBYenVlUGFFOC05aEhkMVdmZTk1b2Frc0RibGNhY3VPQVNWYnZUdmdvV1RoQU9iMTdJb08tTlE4eVZNM2h1VkpFbzU2dFJycTQ1d19TanVCNC1kOW5zSVhSUlE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dr",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-lVdykssjJqJ1QYxlvGEUIsA3j7EB9HI_zM8MaVq3386fBPKZOoyK7WgGbx8",
+    "source": "NBC4 Washington",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Former patient waited 5 hours for doctor before shooting him in Reston Hospital parking lot",
+        "source": "NBC4 Washington",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-lVdykssjJqJ1QYxlvGEUIsA3j7EB9HI_zM8MaVq3386fBPKZOoyK7WgGbx8"
+      },
+      {
+        "title": "Suspect Arrested After Non-Fatal Shooting in Reston",
+        "source": "Fairfax County Police Department News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQh8E8_rmopRmC0OIOWc3Bc24KfjcUP8tQBBfflnjkazriiSUborq0gFi-Evs"
+      },
+      {
+        "title": "'He was ready to die'| Good Samaritan fights off Reston Hospital shooter",
+        "source": "WUSA9",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQabihSrlkS_xbEWQgHgHDZQlayv2Jwcz_8uG1m1xW7lQtaEmn6vthhtakyKTA"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "107ae1006ecf3f38",
+  "created_at": "2026-12-27T05:52:02.020955+05:30"
+}

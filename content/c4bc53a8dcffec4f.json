@@ -1,0 +1,85 @@
+{
+  "title": "Clima para amanhã: Previsão do tempo em Manaus e Juazeiro do Norte",
+  "description": "Confira a previsão do clima para amanhã em Manaus e Juazeiro do Norte, com indicações de pancadas de chuva para as regiões.",
+  "category": "Clima",
+  "image_query": "weather forecast, rain clouds, Manaus city, Juazeiro do Norte",
+  "keywords": [
+    "clima para amanhã",
+    "previsão do tempo Manaus",
+    "previsão do tempo Juazeiro do Norte",
+    "chuva Manaus",
+    "clima 27 de dezembro"
+  ],
+  "paragraphs": [
+    "A previsão do clima para amanhã em Manaus, segundo o Portal do Holanda, indica a ocorrência de pancadas de chuva durante a manhã e o início da tarde de domingo.",
+    "Para Juazeiro do Norte, o GCMais aponta a previsão de chuva para o dia 27 de dezembro, conforme dados meteorológicos locais."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Portal do Holanda - Clima para amanhã em Manaus: domingo tem pancadas de chuva pela manhã e início da tarde",
+      "url": "https://novo2026.portaldoholanda.com.br/manaus/clima-para-amanha-em-manaus-domingo-tem-pancadas-de-chuva-pela-manha-e-inicio-da-tarde"
+    },
+    {
+      "title": "GCMais - Clima para amanhã em Juazeiro do Norte (27/12): veja previsão de chuva - GCMais",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRTdSQnZSME5VY25TR2VLY1BLZWRIWVlKSzJuRVcxU0t0elprU3RxLTF2Q1N2YUtHc3BrSlczZmh1SFRXZzBrajlzYVZXbGdmNVJ0MktxN1pJTWxzZWxiX2ZyQjl5RzNnQjRDMnlaNnJjbV9TdWFweFRBSXczZ21JZXotMkxMb2RMby1HYkIzNGJuOFRrRlR3YW9wdWZEUy1ZZVJ0VXQzOFFhUGF1LWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "clima para amanhã",
+  "trend_search_volume": "500000+",
+  "trend_search_min": 500000,
+  "trend_date": "Sat, 26 Dec 2026 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQTwIl07FHm69amb3QQVM_lcOkyat1Th9mfXLM66j9Mo-dvUnrIAp77Gqpqhc",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Previsão do tempo hoje para Manaus (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQTwIl07FHm69amb3QQVM_lcOkyat1Th9mfXLM66j9Mo-dvUnrIAp77Gqpqhc"
+      },
+      {
+        "title": "Clima para amanhã em Manaus: domingo tem pancadas de chuva pela manhã e início da tarde",
+        "source": "Portal do Holanda",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBuVxEY40d8VbE0COlDm4gAk2-JbAV6ynWQ6ZOnL_3M5dZqD1pE3-UERXMybw"
+      },
+      {
+        "title": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta sexta-feira",
+        "source": "Terra",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMNNh-51twvhe1NNsm8Cn0Ra0-nMdIuVm3RV2YqZjVtAQXXljB1LeMtz1Jd8g"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "c4bc53a8dcffec4f",
+  "created_at": "2026-12-27T05:42:17.131154+05:30",
+  "image": {
+    "path": "images/c4bc53a8dcffec4f.jpg",
+    "image_version": 18,
+    "alt": "Clima para amanhã: Previsão do tempo em Manaus e Juazeiro do Norte",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
+  }
+}

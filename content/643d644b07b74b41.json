@@ -1,0 +1,84 @@
+{
+  "title": "Un acertante gana 53,9 millones de euros en el sorteo de Euromillones del viernes",
+  "description": "El sorteo de Euromillones del viernes 25 de diciembre de 2026 ha dejado un premio millonario de 53.926.034 euros para un único acertante.",
+  "category": "Sociedad",
+  "image_query": "Euromillones lottery ticket, lottery draw, winning numbers",
+  "keywords": [
+    "Euromillones viernes",
+    "resultado Euromillones 25 diciembre",
+    "bote Euromillones",
+    "sorteo Euromillones"
+  ],
+  "paragraphs": [
+    "El sorteo del Euromillones celebrado el pasado viernes 25 de diciembre de 2026 ha repartido un premio de 53.926.034 euros a un único acertante, según han confirmado diversos medios. Además del bote principal, el sorteo dejó un premio adicional de un millón de euros en una capital de provincia española.",
+    "La noticia, recogida por fuentes como Las Provincias y Mundo Deportivo, confirma que el premio millonario recayó en un solo boleto ganador. Los resultados del sorteo fueron seguidos por múltiples cabeceras nacionales durante la jornada de Navidad."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Las Provincias - El Euromillones del viernes, día de Navidad, entrega 53.926.034,00 euros a un jugador y deja un millón de euros en una capital de provincia",
+      "url": "https://www.lasprovincias.es/sorteos/euromillones/euromillones-viernes-dia-navidad-entrega-5392603400-euros-20261225220435-nt.html"
+    },
+    {
+      "title": "Mundo Deportivo - El sorteo del Euromillones ha entregado el bote millonario para un único acertante: 53,9 millones de euros",
+      "url": "https://www.mundodeportivo.com/actualidad/20261226/1004266884/sorteo-euromillones-entregado-bote-millonario-unico-acertante-53-9-millones-euros-dct.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "euromillones viernes",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Sat, 26 Dec 2026 14:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrAvsTaJeeNB3gmoLc6yWVJ2qtEo7xCHTiGQO3oD9m5qYV1riXp_mL5CKSWIk",
+    "source": "Las Provincias",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El Euromillones del viernes, día de Navidad, entrega 53.926.034,00 euros a un jugador y deja un millón de euros en una capital de provincia",
+        "source": "Las Provincias",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrAvsTaJeeNB3gmoLc6yWVJ2qtEo7xCHTiGQO3oD9m5qYV1riXp_mL5CKSWIk"
+      },
+      {
+        "title": "Euromillones: sorteo del viernes 25 de diciembre",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRnRvknd_YkwdexCAzzj0pAoUuB7A9VE0eVKMmNh46VWNWQcgmix7YJ10aKN4"
+      },
+      {
+        "title": "El sorteo del Euromillones ha entregado el bote millonario para un único acertante: 53,9 millones de euros",
+        "source": "Mundo Deportivo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3dpj_4Bek9J5sgD0a9PE6cCODEhdDLuZ0DF99lF6r4FgUJgGV2FE1TUtFj7Y"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "643d644b07b74b41",
+  "created_at": "2026-12-27T05:42:08.795479+05:30",
+  "image": {
+    "path": "images/643d644b07b74b41.jpg",
+    "image_version": 18,
+    "alt": "Un acertante gana 53,9 millones de euros en el sorteo de Euromillones del viernes",
+    "source": "Las Provincias",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
+  }
+}

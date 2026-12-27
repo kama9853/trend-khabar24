@@ -1,0 +1,84 @@
+{
+  "title": "Defesa Civil de Santa Catarina emite alerta para temporais e ventos fortes",
+  "description": "A Defesa Civil de Santa Catarina monitora a chegada de uma frente fria que traz risco de temporais, ventos intensos e chuva pontualmente forte ao estado.",
+  "category": "Clima",
+  "image_query": "Santa Catarina weather storm clouds rain",
+  "keywords": [
+    "Defesa Civil de Santa Catarina",
+    "previsão do tempo SC",
+    "temporais em Santa Catarina",
+    "alerta meteorológico SC"
+  ],
+  "paragraphs": [
+    "A Defesa Civil do estado de Santa Catarina emitiu alertas para a ocorrência de temporais com fortes rajadas de vento e chuvas pontualmente intensas durante o fim de semana. A mudança nas condições climáticas ocorre após um período de forte onda de calor que atingiu a região.",
+    "Segundo informações da Defesa Civil e veículos de imprensa locais, a previsão indica que a instabilidade deve persistir até domingo, com atenção especial para o litoral devido aos ventos, e para o Planalto e Vale do Itajaí em relação ao volume de chuva. A população é orientada a acompanhar as atualizações oficiais do órgão."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Defesa Civil - SC - Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27)",
+      "url": "https://defesacivil.sc.gov.br/atualizacao-temporais-com-fortes-rajadas-de-vento-no-sabado-26-e-chuva-pontualmente-intensa-no-domingo-27/"
+    },
+    {
+      "title": "CLICSC - SC tem alerta de temporais até domingo; vento preocupa no Litoral até sábado e chuva forte deve chegar ao Planalto e ao Vale - CLICSC",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJDbVpDcnlxZDNUMTNPMDdBNUZpMkx3R1I0QjFySERIa0VQRE9JdFdhQ0NtRE1sOHBmNWZ4S2R0ak8yLVF2cEpUYjFjb2gtcnNwR0pwS0o3Z1lteWtMNUlJdVFubHoySDBGc1RHQkIxdVk4cFFXSU9EWEU5b3kzN3VFai1rd2tudURMdEd3RUxZZTNZQnIwVnhFbw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "defesa civil do estado de santa catarina",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sat, 26 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt4_BvdltHrHFQsb5cXPZKZNtwEd7pRaavNXrzB8hYkvgodb-Y9Bixa41sI2E",
+    "source": "Defesa Civil - SC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Atualização: Temporais com fortes rajadas de vento no sábado (26) e chuva pontualmente intensa no domingo (27)",
+        "source": "Defesa Civil - SC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt4_BvdltHrHFQsb5cXPZKZNtwEd7pRaavNXrzB8hYkvgodb-Y9Bixa41sI2E"
+      },
+      {
+        "title": "Após onda de calor de mais de 40ºC, tempestade com ventos de até 100 km/h e granizo atinge SC e mais quatro estados",
+        "source": "NSC Total",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmGYpGNtppf78RmkmbvfVQghUHG6gHAS9ZysOfLT8JJsiW_loQzrAiWN0i_2g"
+      },
+      {
+        "title": "Fortes rajadas de vento deixam mais de 27 mil unidades sem energia no Sul de SC",
+        "source": "Portal Engeplus",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8pUS7T1weLL11XTum4Lbcw7CUNHNvWpdXlMhY-In1kyeU-HV1Pi0g8YlxPns"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "a05ca2e20fcaddda",
+  "created_at": "2026-12-27T05:43:49.544068+05:30",
+  "image": {
+    "path": "images/a05ca2e20fcaddda.jpg",
+    "image_version": 18,
+    "alt": "Defesa Civil de Santa Catarina emite alerta para temporais e ventos fortes",
+    "source": "Defesa Civil - SC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

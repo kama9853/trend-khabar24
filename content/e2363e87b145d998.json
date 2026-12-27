@@ -1,0 +1,84 @@
+{
+  "title": "Türkiye Condemns Houthi Attack on Saudi Arabia",
+  "description": "The Turkish government has issued a formal condemnation following a Houthi attack targeting the Saudi Arabian capital.",
+  "category": "International News",
+  "image_query": "Turkish flag, Saudi Arabia, diplomacy, international relations",
+  "keywords": [
+    "Türkiye Houthi attack",
+    "Türkiye Saudi Arabia relations",
+    "Turkish Foreign Ministry statement",
+    "Houthi attack Riyadh"
+  ],
+  "paragraphs": [
+    "The Turkish government has officially condemned a recent attack by Houthi forces targeting the capital of Saudi Arabia. The Ministry of Foreign Affairs expressed strong disapproval of the incident, which reportedly involved missile activity.",
+    "Reports from Anadolu Ajansı and Habertürk confirm that Türkiye has issued a formal statement denouncing the aggression. The condemnation follows international concerns regarding the security situation in the region."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Habertürk - Dışişleri'nden Husiler'e kınama",
+      "url": "https://www.haberturk.com/dunya/son-dakika-disisleri-nden-husiler-e-kinama-3938102"
+    },
+    {
+      "title": "Anadolu Ajansı - Türkiye 'strongly condemns' Houthi attack targeting Saudi capital - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOEN2MXlHRXM0clVJYVc3cmptUERCOTJMTmo0UEVBZ3luT3FWUGRWU0luSHJLS1lKTGNaRS05U2RrNGFVWTRYYzZ1UWpvRlM4SkotSlFadlV6UEZTSzZfaG5FWkE5elBFRGF5aG42U19RZ1pXNzV0cTBlMERYc0ZsQjRacTI2ZzNfZENwczhxeGlyY1B3V2k1M3gtRnVGbkZFdkE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "türkiye",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 26 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTruBitFlCIBeZLUFMlpcVlohn9xtmTwnEF4kUvGE3MvhJfdpoNQb3PsDWfH28",
+    "source": "Haber 7",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Türkiye'den son dakika Suudi Arabistan duyurusu! \"Kabul edilemez\"",
+        "source": "Haber 7",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTruBitFlCIBeZLUFMlpcVlohn9xtmTwnEF4kUvGE3MvhJfdpoNQb3PsDWfH28"
+      },
+      {
+        "title": "Dışişleri'nden Husiler'e kınama",
+        "source": "Habertürk",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoM3mu49ckcNo6PzbjAViiZG8_TGoKQslV5pJLzKgnkjwE75AmU5gLZHLSmKo"
+      },
+      {
+        "title": "Riyad'da füze parçaları insanların üzerine düştü: İki kişi hayatını kaybetti (video)",
+        "source": "Zamin.uz",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMLhKogBaWU9eMn9i_dYA-FGkouPtz8PSSmMd4DTwHW-uFIXWIC0wskmRNIY"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e2363e87b145d998",
+  "created_at": "2026-12-27T05:52:45.204785+05:30",
+  "image": {
+    "path": "images/e2363e87b145d998.jpg",
+    "image_version": 18,
+    "alt": "Türkiye Condemns Houthi Attack on Saudi Arabia",
+    "source": "Haber 7",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
