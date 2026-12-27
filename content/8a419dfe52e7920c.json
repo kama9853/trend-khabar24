@@ -1,81 +1,104 @@
 {
-  "title": "Television Industry Trends and 2026 Rankings",
-  "description": "An overview of current television industry trends, including year-end rankings for 2026 and discussions on viewership habits.",
+  "title": "Reflecting on the Best TV Shows of 2026",
+  "description": "As the year concludes, critics and publications evaluate the standout television programming that defined the 2026 landscape.",
   "category": "Entertainment",
-  "image_query": "television screen, streaming service interface, television production set",
+  "image_query": "television screen, streaming service interface, entertainment media",
   "keywords": [
     "best TV shows 2026",
-    "television industry trends",
-    "TV show rankings",
-    "streaming viewership"
+    "top television 2026",
+    "2026 streaming highlights",
+    "television critics 2026"
   ],
   "paragraphs": [
-    "As 2026 concludes, various publications have released their year-end assessments of the television landscape. Outlets including The New Yorker, Collider, and HELLO! have published rankings for the best television series of the year, highlighting a diverse range of programming.",
-    "Beyond year-end lists, industry discourse continues to focus on shifting viewership patterns. While some reports analyze the success of specific streaming series, such as those noted by IMDb, other commentary from The Free Press suggests a broader trend of declining engagement with new television content."
+    "As 2026 draws to a close, various media outlets have released their assessments of the year's television landscape. Publications including TVLine, CBC, The Guardian, Cinema Sentries, Show Snob, and The Times have all published rankings and reviews highlighting the standout series that defined the year in television.",
+    "The discourse surrounding the year's programming has been broad, ranging from critical lists of the best shows to specific discussions on individual series like 'Hunting Wives'. While critics continue to evaluate the past year, anticipation is already building for upcoming releases in 2027, according to reports from Time Magazine."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
+    1,
+    2,
+    3,
+    5,
     6,
-    7,
-    8,
-    9,
-    12
+    10
   ],
   "sources": [
     {
-      "title": "The New Yorker - The Best Ten TV Shows of 2026 - The New Yorker",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNklmMW5SUWlIbGczLU8tYXZkN2VQMFgxd1FJUFpsRXdhai1vak52WE9xVWl4Um5xTTVPbE1WaGtSWWZIMDJWNFZ1NzZjWWVpazJUWDBWZ2RFTkxxVzg5LUd2bHN1Sm5TWmRacmNPYktWQVIwLWhONElsMS10LXdLeDVWTUs?oc=5"
+      "title": "TVLine - 10 Best Fox TV Shows Of 2026, Ranked",
+      "url": "https://www.tvline.com/2356759/best-fox-tv-shows-2026/"
     },
     {
-      "title": "Collider - The 10 Greatest TV Dramas of 2026, Ranked - Collider",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LcGVTWXZEZUxkSTNiS3VrcUtyVl96dWRjUExzUU5PZjdJR1psZWtrX1p3Q2xVZnpHMThOQ0p3X1pyRXdSU2Q5bGN6dENjTEdwVEFnWGs5aXhXSzJ6RWNwRjdXYw?oc=5"
+      "title": "CBC - Top 9 TV shows of 2026",
+      "url": "https://www.cbc.ca/news/entertainment/top-tv-shows-2026-9.7451563"
     },
     {
-      "title": "IMDb - Michael B. Jordan’s Greatest TV Series of All Time Officially Beats The Sopranos as #1 Streaming Show - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81cjVwc2dscHRaVFN5NTdFVExnOTlmZ0I0emlzLW1KZkxENl81RlItcWU2ZkpKRFZpNnEyZl9VWC05NmJ1enRIT2ZjTXpzTnd4dHk0eXhqQ0FxZWpPeDEzUUZMZE5XMmM?oc=5"
+      "title": "The Guardian - ‘Full marks from me!’ It’s your top TV of 2026",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026"
     },
     {
-      "title": "The Free Press - Ross Douthat: Why No One’s Watching New TV - The Free Press",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50T0pBbi1ESWdxcUpFZ3FqMnd6YjdGMFVSZjQ5T0dxVlM3b3FXOGlERXN0RGRjT29wMWlFSm1WSTFacHVUVjRISTZESHktZGxQY1dKbWxsWTk5b0FGSVFCUjdNVHpBUQ?oc=5"
+      "title": "Cinema Sentries - From the Couch Hole: Best of Streaming/Television 2026 - To Break Patterns, You Have to Break Patterns - Cinema Sentries",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjdrTWhLLWpUU0RQOTBYcy10Z20zMmp5YmhqTkF1ZVRRT0ppZVdxaC1VXzlLN0FCeFRaRjZ3dVFNZFRKMWVnM1psM2VIOFBldXNYUHdZTlcta1hraXBlZlFuTGM0NmFKX21ybkY4NUxPRmZKRkN1OEE5VmN3QjQwWEcyLTgtYlJtMXlxNkpGcmhYQTgxeXdjZklEZEtYZ3dCVTYzWkNLRkl0Q2FKUTNJNlExSW9Tc3Q5UzhEQ1pKa1hKbHdh?oc=5"
     },
     {
-      "title": "HELLO! - The 50 best TV shows of 2026 - how many have you missed? - HELLO!",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMnNsTDh0RTR6YTNDcGxpdTdTZHZ3Rjh6NWtaZzlnY0VkeVN6T29HZ3laYnd1WTNkYklpbXRUVGtJTzlBUmIzYXRrdXIzSk5yU2poNUdJUEFZU2tFUFh1SHBXNkhSY2ZkX2hWY0d1bXVsTVVnLV83NXJXbjN4X3lIU2d1LVEtcDlvUDFOakZpaw?oc=5"
+      "title": "Show Snob - 5 TV shows that made 2026 a great year for television - Show Snob",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rbmxoQnNmT2dNWGxDZVpIanFnR0EtdDhldElaVEZuaU1za2hZdk9FZWZHTEZySWxPVXEwNHJVOGYxbWZMdThnS09rSWV0Q3lFQV9sVVlQNG4yXzhnQmQyRkE2MDExbV8tdmY5WEFzVURiVzhBRFNj?oc=5"
+    },
+    {
+      "title": "The Times - The 100 best TV shows of 2026 — chosen by our critics - The Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0p6YjM4OXA4djlfMEJsQnZOSFppY250cGxCRGNBRWZpcHBmVEFibUQxVWp1cElaYU9EUVFiQTh4MXppQk5tdWVZa3FGNlIwaWhyUXFhMXRYeTVOSlBtWlBHZW1NQlpNRi03djU5emRTRkF0S3dXRUlDbmxlYWtreGhrdG1fRTFnUF9nTklOMGJmUXNPdEk5ejFTR1Q4UQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Canada",
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "television show",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sat, 12 Dec 2026 10:50:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 06:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2UePi4Fmv5NCs-bJdUr36kynHipm97KWqUToG5MHlrt_eVL_VJFbUeu_MiY",
-    "source": "Visual Capitalist",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-nThKnPwmfGyung7qEuwZ-e1oCmhOkxQiW3ZTUWYnePzrq3n3orzqzhnA4yA",
+    "source": "TVLine",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Ranked: The 52 Best TV Shows of All Time",
-        "source": "Visual Capitalist",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy2UePi4Fmv5NCs-bJdUr36kynHipm97KWqUToG5MHlrt_eVL_VJFbUeu_MiY"
-      },
-      {
-        "title": "Ranked: The 52 Best TV Shows of All Time",
-        "source": "Yahoo",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwL7jIgyKWV0QYfoeMSAPUfTKahwBOQ4cLnAxf3qNmFeurWdPIfxfpXcXJl-o"
-      },
-      {
-        "title": "Why Star Trek Creator Gene Roddenberry Avoided Violence In The Sci-Fi Series",
+        "title": "10 Best Fox TV Shows Of 2026, Ranked",
         "source": "TVLine",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAt8Qv-Yk8AWWYT3DUpEl5U0P1KLEvMzLNQRAau3AdaJpIxwnZwQT_j8ugN4Q"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-nThKnPwmfGyung7qEuwZ-e1oCmhOkxQiW3ZTUWYnePzrq3n3orzqzhnA4yA"
+      },
+      {
+        "title": "Top 9 TV shows of 2026",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe1vYJpMGC2Jazvfzbmh5fDyYpKGa5CDLdX8ZhFP1Bs3bg2cF7y_Ge9MvAjkE"
+      },
+      {
+        "title": "‘Full marks from me!’ It’s your top TV of 2026",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ETkLS8Nk3bW9NZINp2GRII1XijCTIPaaCiDFi42VPm1_Ccp9hV6cwnPZFbg"
       }
     ]
   },
-  "date": "2026-12-13",
+  "date": "2026-12-27",
   "slug": "8a419dfe52e7920c",
-  "created_at": "2026-12-13T01:19:50.639830+05:30"
+  "created_at": "2026-12-27T21:25:13.197371+05:30",
+  "image": {
+    "path": "images/8a419dfe52e7920c.jpg",
+    "image_version": 18,
+    "alt": "Reflecting on the Best TV Shows of 2026",
+    "source": "TVLine",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

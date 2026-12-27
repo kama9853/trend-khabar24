@@ -1,0 +1,71 @@
+{
+  "title": "Significant Snowfall Expected Across Quebec Early This Week",
+  "description": "Meteorologists are forecasting heavy snowfall for parts of Quebec, with some regions potentially seeing up to 40 cm of accumulation by Tuesday.",
+  "category": "Weather",
+  "image_query": "Quebec winter snowstorm, heavy snowfall, snowy road conditions",
+  "keywords": [
+    "Quebec weather",
+    "snowfall forecast Quebec",
+    "winter storm warning",
+    "heavy snow accumulation"
+  ],
+  "paragraphs": [
+    "Multiple weather outlets are reporting that significant snowfall is expected to impact several regions across Quebec starting early this week. Forecasts indicate that conditions could lead to substantial accumulations, with MétéoMédia suggesting that up to 40 cm of snow is possible by Tuesday.",
+    "Le Devoir and Noovo Info have also highlighted the potential for heavy precipitation, advising residents to prepare for challenging weather conditions as the system moves through the province."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MétéoMédia - Bordée de neige : jusqu’à 40 cm possibles d’ici mardi",
+      "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/bordee-de-neige-jusqua-40-cm-possibles-dici-mardi"
+    },
+    {
+      "title": "Le Devoir - Des quantités de neige «significatives» pourraient tomber sur le Québec",
+      "url": "https://www.ledevoir.com/actualites/environnement/1034921/quantites-neige-significatives-pourraient-tomber-quebec"
+    },
+    {
+      "title": "Noovo Info - De fortes chutes de neige prévues en début de semaine dans plusieurs régions",
+      "url": "https://www.noovo.info/nouvelles/environnement/article/de-fortes-chutes-de-neige-prevues-en-debut-de-semaine-dans-plusieurs-regions/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "neige",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 06:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI3U1GsNS3KB_DSjojocsSX7KLYBcrJ2haELy2WIDP3NAA7qthqwiqTfRodxI",
+    "source": "MétéoMédia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bordée de neige : jusqu’à 40 cm possibles d’ici mardi",
+        "source": "MétéoMédia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI3U1GsNS3KB_DSjojocsSX7KLYBcrJ2haELy2WIDP3NAA7qthqwiqTfRodxI"
+      },
+      {
+        "title": "Des quantités de neige «significatives» pourraient tomber sur le Québec",
+        "source": "Le Devoir",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKsEwqXYPYCq_DTR2gyYPqG6V-2pxSWfHmPg9Lj_zFaPzqV-z4SGh47zMY1uw"
+      },
+      {
+        "title": "De fortes chutes de neige prévues en début de semaine dans plusieurs régions",
+        "source": "Noovo Info",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkI07sCDPdvoTnTj_sYtbcoerqhs6iBN1Usb3RSTSQSs98fGcmbpEOelCm-fc"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "49439ad9352519ef",
+  "created_at": "2026-12-27T21:14:20.273614+05:30"
+}

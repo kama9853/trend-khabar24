@@ -1,0 +1,94 @@
+{
+  "title": "Incendio de un vehículo en la GC-1 a la altura de Carrizal",
+  "description": "Los servicios de emergencia han intervenido tras el incendio de un vehículo en la autovía GC-1, a la altura de Carrizal, en Gran Canaria.",
+  "category": "Sucesos",
+  "image_query": "emergency services fire vehicle highway GC-1 Gran Canaria",
+  "keywords": [
+    "GC-1",
+    "incendio vehículo GC-1",
+    "Carrizal GC-1",
+    "tráfico Gran Canaria"
+  ],
+  "paragraphs": [
+    "Un vehículo se ha incendiado este domingo en la autovía GC-1, a la altura de la zona de Carrizal, según han informado diversos medios locales. El incidente ha movilizado a los servicios de bomberos y a la Guardia Civil para sofocar las llamas y asegurar la zona.",
+    "El suceso ha tenido lugar en dirección a Las Palmas de Gran Canaria, concretamente en el punto kilométrico 18. Las autoridades han trabajado en el lugar para extinguir el fuego y restablecer la normalidad en la vía."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Canarias7 - Bomberos sofocan las llamas de un vehículo incendiado en la GC-1, a la altura de Carrizal",
+      "url": "https://www.canarias7.es/sucesos/bomberos-sofocan-llamas-vehiculo-incendiado-gc1-altura-20261227101257-nt.html"
+    },
+    {
+      "title": "La Provincia - Un vehículo se incendia en la GC-1 en dirección a Las Palmas de Gran Canaria",
+      "url": "https://www.laprovincia.es/sucesos/sucesos-en-canarias/2026/12/27/vehiculo-incendia-gc-1-direccion-137852171.html"
+    },
+    {
+      "title": "Atlántico Hoy - Un vehículo se incendia en la GC-1 a la altura de Carrizal y moviliza a bomberos y Guardia Civil",
+      "url": "https://www.atlanticohoy.com/gran-canaria/un-vehiculo-se-incendia-en-la-gc-1-a-la-altura-de-carrizal-y-moviliza-a-bomberos-y-guardia-civil_1572043_102.html"
+    },
+    {
+      "title": "Canarias en Pleno - Un vehículo se incendia en el kilómetro 18 de la GC-1 - Canarias en Pleno",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FRk1LOXZib0RaRzgtNlhxTnJ4dGZKZ21JeGMzMDZVdGpSQmtoZ1dITDFhU3dLQzczUHFvcnhkTFlvVS1DY3IxTmNfNW9ETFJVUXN3MHUwTGtJZmpGMF9NZ3RiS25lQQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gc-1",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6PyET7mLoLuwFbJ4OIim6NDDCDA0ZSXGd6xBdZycAbOZmvTEXF-GZa73_UvE",
+    "source": "Canarias7",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bomberos sofocan las llamas de un vehículo incendiado en la GC-1, a la altura de Carrizal",
+        "source": "Canarias7",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6PyET7mLoLuwFbJ4OIim6NDDCDA0ZSXGd6xBdZycAbOZmvTEXF-GZa73_UvE"
+      },
+      {
+        "title": "Un vehículo se incendia en la GC-1 en dirección a Las Palmas de Gran Canaria",
+        "source": "La Provincia",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQGG4lJ8yAVrkt-qSpzLjc5w848w-JlkKxH_oPCp62bewpdsc-PQXADi75CRE"
+      },
+      {
+        "title": "Un vehículo se incendia en la GC-1 a la altura de Carrizal y moviliza a bomberos y Guardia Civil",
+        "source": "Atlántico Hoy",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgNymzHCdjp8Y5DtHr-GlLQuRr7ZAteNyDdXzBiIYjYG8qDbeU0UqHc7ucyEk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "7d7e32afe7884899",
+  "created_at": "2026-12-27T21:34:14.253768+05:30",
+  "image": {
+    "path": "images/7d7e32afe7884899.jpg",
+    "image_version": 18,
+    "alt": "Incendio de un vehículo en la GC-1 a la altura de Carrizal",
+    "source": "Canarias7",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Économie de la Russie : les industriels alertent sur une crise majeure",
+  "description": "Alors que les recettes pétrolières et gazières russes sont en baisse, les géants industriels du pays signalent une crise économique sévère.",
+  "category": "Économie",
+  "image_query": "Russian industrial factory, economic graph, oil and gas industry Russia",
+  "keywords": [
+    "économie de la Russie",
+    "crise industrielle russe",
+    "recettes pétrolières Russie",
+    "économie de guerre russe"
+  ],
+  "paragraphs": [
+    "Les géants industriels russes ont exprimé de vives inquiétudes, alertant sur ce qu'ils considèrent comme la pire crise économique traversée par le pays depuis la chute de l'URSS, selon des informations rapportées par Actualités Ukrinform.",
+    "Parallèlement, le secteur énergétique fait face à des difficultés accrues. D'après Libnanews, les recettes russes issues du pétrole et du gaz sont en recul, une situation qui intervient alors que le pays se prépare à l'entrée en vigueur d'un nouvel embargo européen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Actualités Ukrinform - Les géants industriels russes alertent sur leur pire crise économique depuis la chute de l’URSS",
+      "url": "https://www.ukrinform.fr/rubric-economy/4199275-les-geants-industriels-russes-alertent-sur-leur-pire-crise-economique-depuis-la-chute-de-lurss.html"
+    },
+    {
+      "title": "Libnanews - Russie : les recettes pétrolières et gazières reculent à l’approche du nouvel embargo européen - Libnanews",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUtiT1pTZTdHYzNYTndHNjRBTVlhQjFxQS1aZHZiR0ZWc2NXaVhlb0lMbEpjdWt5MDFRaWhWOG9taFpGNnFsQnRtb3JhSU5CWG10ckVGTEdtYnhuaGxqYUdGQzg5bTIwV21kWDJxOHZkRlo5WTJ3NXRTYTFlb3VGUG9OZ3Rkc2MxdTc2WVhob0tPal96cG8wWEt1cUU5NTBwR1QzVGRqNklNdUVJM3RPQVA3WTQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "économie de la russie",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 27 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC18Up0BMxYl-z11-7YVXqqx7RXmF9PvYwfvnpqdiEDtHb4ExsGMzR5QdELh0",
+    "source": "Actualités Ukrinform",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Les géants industriels russes alertent sur leur pire crise économique depuis la chute de l’URSS",
+        "source": "Actualités Ukrinform",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC18Up0BMxYl-z11-7YVXqqx7RXmF9PvYwfvnpqdiEDtHb4ExsGMzR5QdELh0"
+      },
+      {
+        "title": "Vladimir Poutine: la Russie a surmonté ses principaux défis de 2026",
+        "source": "VOV5.VN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4JvhffL-WVU07B3ufYuMVDySF_Mo0ImOW40UwwAhYwb7BSMoj97KVyJzf0nw"
+      },
+      {
+        "title": "Principaux atouts des technologies stratégiques russes en 2026",
+        "source": "Vietnam.vn",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2ejgJGpt4NGwcHNxZjB1fu33HEevGatsjPN2nwSbhCmk6bppTmmUFPo8lsY"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "99c476bc2751863c",
+  "created_at": "2026-12-27T21:20:10.530407+05:30",
+  "image": {
+    "path": "images/99c476bc2751863c.jpg",
+    "image_version": 18,
+    "alt": "Économie de la Russie : les industriels alertent sur une crise majeure",
+    "source": "Actualités Ukrinform",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 297,
+    "original_height": 170,
+    "output_width": 297,
+    "output_height": 170
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "এমিলিয়ানো মার্তিনেজ সংক্রান্ত তথ্যের সত্যতা যাচাই",
+  "description": "এমিলিয়ানো মার্তিনেজ সম্পর্কিত সাম্প্রতিক খবরের সত্যতা যাচাই এবং বর্তমান পরিস্থিতির বিশ্লেষণ।",
+  "category": "Sports",
+  "image_query": "Emiliano Martinez football player",
+  "keywords": [
+    "এমিলিয়ানো মার্তিনেজ",
+    "ফুটবল সংবাদ",
+    "খেলোয়াড় তথ্য"
+  ],
+  "paragraphs": [
+    "প্রদত্ত সংবাদ সূত্রগুলোতে চেলসি, কভেন্ট্রি এবং জাবি আলোনসোর মতো ফুটবল সংশ্লিষ্ট বিভিন্ন বিষয়ের উল্লেখ থাকলেও, সেখানে আর্জেন্টাইন গোলরক্ষক এমিলিয়ানো মার্তিনেজ সম্পর্কে কোনো তথ্য বা সংবাদ প্রদান করা হয়নি।",
+    "প্রাপ্ত তথ্যের ভিত্তিতে এমিলিয়ানো মার্তিনেজ সম্পর্কিত কোনো সাম্প্রতিক ঘটনার সত্যতা নিশ্চিত করা সম্ভব হয়নি।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Bolavip - Alineaciones de Coventry y Chelsea por la Premier League: formaciones probables",
+      "url": "https://bolavip.com/premier-league/alineaciones-de-coventry-y-chelsea-por-la-premier-league-formaciones-probables"
+    },
+    {
+      "title": "Mundo Deportivo - Duelo de urgencias para Xabi Alonso",
+      "url": "https://www.mundodeportivo.com/futbol/20261227/1004267081/duelo-urgencias-xabi-alonso.html"
+    },
+    {
+      "title": "OneFootball - 🚨 Palmer y Joao Pedro vuelven al ONCE del Chelsea ante el Coventry",
+      "url": "https://onefootball.com/es/noticias/palmer-y-joao-pedro-vuelven-al-once-del-chelsea-ante-el-coventry-44030600"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "emiliano martínez",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 06:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShRERZDOYs2isERi29OTNN4UjKeA0HBHhGGfW5Is21NwiftsuMFF_KSqAmxK8",
+    "source": "Bolavip",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Alineaciones de Coventry y Chelsea por la Premier League: formaciones probables",
+        "source": "Bolavip",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShRERZDOYs2isERi29OTNN4UjKeA0HBHhGGfW5Is21NwiftsuMFF_KSqAmxK8"
+      },
+      {
+        "title": "Duelo de urgencias para Xabi Alonso",
+        "source": "Mundo Deportivo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRcDtP3x959UoMM0HXYkKe-8bzoyQq-NxdFg2euZE2-48inyYY9KZk6tmyErw"
+      },
+      {
+        "title": "🚨 Palmer y Joao Pedro vuelven al ONCE del Chelsea ante el Coventry",
+        "source": "OneFootball",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRykBCfJHCeRG_3QUw_2vMxHfUCJ54W8TlPr-sEXG5xAmQQciW3RtVMYmuiiqg"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "b2b08e343ae31e7f",
+  "created_at": "2026-12-27T21:35:59.215950+05:30"
+}

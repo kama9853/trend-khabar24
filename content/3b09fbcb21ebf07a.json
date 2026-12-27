@@ -1,0 +1,71 @@
+{
+  "title": "Fatal Collision on Autoroute Laurentienne in Quebec City",
+  "description": "A serious head-on collision on Autoroute Laurentienne in Quebec City has resulted in two deaths and multiple injuries, according to local reports.",
+  "category": "Public Safety",
+  "image_query": "Autoroute Laurentienne Quebec accident emergency vehicles",
+  "keywords": [
+    "Autoroute Laurentienne accident",
+    "Quebec City collision",
+    "Autoroute Laurentienne fatal crash",
+    "accident autoroute Laurentienne"
+  ],
+  "paragraphs": [
+    "A fatal head-on collision occurred on the Autoroute Laurentienne in Quebec City, resulting in two deaths. According to reports from Radio-Canada and Le Soleil, the incident involved a serious impact on the highway.",
+    "Zone911 reported that the accident also left four individuals injured. Authorities are investigating the circumstances surrounding the crash, which caused significant disruption in the area."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Radio-Canada - Une collision sur l’autoroute Laurentienne fait deux morts",
+      "url": "https://ici.radio-canada.ca/article/info/2309657/accident-autoroute-laurentienne-quebec"
+    },
+    {
+      "title": "Le Soleil - Face-à-face mortel sur l’autoroute Laurentienne",
+      "url": "https://www.lesoleil.com/actualites/justice-et-faits-divers/2026/12/27/face-a-face-mortel-sur-lautoroute-laurentienne-ZNALW6ZNYFHV5MA2VYI2YYV2DY/"
+    },
+    {
+      "title": "Zone911 - MISE À JOUR - Deux morts et quatre blessés dans un violent accident sur l'autoroute Laurentienne",
+      "url": "https://zone911.com/accidents/derniere-heure-accident-majeur-sur-lautoroute-laurentienne-a-quebec"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "autoroute laurentienne",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwq0Qt4kdPbBpVNZoUcjxfO_TvULGfRIlxsYhOtLa-ZnvsNoURPyXGtYI12JM",
+    "source": "Radio-Canada",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Une collision sur l’autoroute Laurentienne fait deux morts",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwq0Qt4kdPbBpVNZoUcjxfO_TvULGfRIlxsYhOtLa-ZnvsNoURPyXGtYI12JM"
+      },
+      {
+        "title": "Face-à-face mortel sur l’autoroute Laurentienne",
+        "source": "Le Soleil",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ExaGS4_KdhJml5Vx5mU0VSYNb3TP50leojQ7pa-uyZ_VprLFl19_CCcMKMc"
+      },
+      {
+        "title": "MISE À JOUR - Deux morts et quatre blessés dans un violent accident sur l'autoroute Laurentienne",
+        "source": "Zone911",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw10GnXBX9fwFFnzsP9f_4eohoyMPBM4p1d8nYyyADcgt8WV27YgwkB11Buh8"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "3b09fbcb21ebf07a",
+  "created_at": "2026-12-27T21:19:52.037027+05:30"
+}

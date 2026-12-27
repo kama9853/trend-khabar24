@@ -1,0 +1,77 @@
+{
+  "title": "United Airlines: Flugbegleiter unterstützt nach Ausfall des Kopiloten",
+  "description": "Während eines Fluges von Boston nach Denver musste ein Flugbegleiter im Cockpit aushelfen, nachdem der Kopilot der United-Maschine flugunfähig wurde.",
+  "category": "Luftfahrt",
+  "image_query": "United Airlines airplane cockpit flight deck",
+  "keywords": [
+    "United Airlines Vorfall",
+    "Kopilot flugunfähig",
+    "Flugbegleiter Cockpit",
+    "United Airlines Denver",
+    "Luftfahrt Zwischenfall"
+  ],
+  "paragraphs": [
+    "Auf einem Flug der Fluggesellschaft United Airlines von Boston nach Denver kam es zu einem medizinischen Zwischenfall im Cockpit. Wie unter anderem Fox Business und aeroTELEGRAPH berichten, wurde der Kopilot während des Fluges flugunfähig.",
+    "Um die Sicherheit des Fluges zu gewährleisten, unterstützte ein Mitglied der Kabinenbesatzung die Cockpit-Crew bei der Landung in Denver. Die genauen Hintergründe zum Gesundheitszustand des Kopiloten wurden nicht näher erläutert."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Fox Business - United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing",
+      "url": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing"
+    },
+    {
+      "title": "LiveNOW from FOX - Flight attendant steps in after United co-pilot 'incapacitated' mid-flight: report",
+      "url": "https://www.livenowfox.com/news/flight-attendant-steps-after-united-co-pilot-incapacitated-mid-flight-report"
+    },
+    {
+      "title": "WCVB - United co-pilot becomes 'incapacitated' in flight from Boston to Denver: ATC audio",
+      "url": "https://www.wcvb.com/article/co-pilot-becomes-incapacitated-in-flight-from-boston-to-denver/74791319"
+    },
+    {
+      "title": "aeroTELEGRAPH - Kopilot fällt aus - Mitglied der Kabinenbesatzung muss im Cockpit aushelfen - aeroTELEGRAPH",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFhqM19LXzVjUkpXSlhTRVctSGVfT3dpQVVCNjBpWkhLU0RTdURsZTNTSzh5TFlETExiN2I5amMyaWJGN1drbzZBWU55cVNyT2QyLXFmM3hINWxKWHJ5SloyUWtSMkx2Z09vd0hQX2xfcjVrMTdlMmt6Qm1qYU5iVzlVcEJGOHB6NjlKT2hEMjdNdl9feHd4dDhEZzNkQkpsZmFVYjdkV3VJbDlYRGlfLUcwQVpGbW16TmotUFBUU2Y?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cockpit",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWxbhkgNyFQVA8mPwQiDrcktNbQR-seJ92NVvU2wIw-8rp1BHkFO1sNUr5lAI",
+    "source": "Fox Business",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing",
+        "source": "Fox Business",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWxbhkgNyFQVA8mPwQiDrcktNbQR-seJ92NVvU2wIw-8rp1BHkFO1sNUr5lAI"
+      },
+      {
+        "title": "Flight attendant steps in after United co-pilot 'incapacitated' mid-flight: report",
+        "source": "LiveNOW from FOX",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK8_mqWEOwFSjlkBSexMGrBchYMrrOANbhkLoF-jahcxHBNrQZ_4EINnWbX90"
+      },
+      {
+        "title": "United co-pilot becomes 'incapacitated' in flight from Boston to Denver: ATC audio",
+        "source": "WCVB",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL6m0Rw_tTEBSSdCdBywVAcpHn4wNtB0jU5tp6kldCNwVvwvbtLClGJQIWqfU"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "f9983a20e8edd246",
+  "created_at": "2026-12-27T21:33:54.256036+05:30"
+}

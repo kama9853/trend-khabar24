@@ -1,42 +1,42 @@
 {
-  "title": "Previsão do tempo no Rio de Janeiro: instabilidade marca o fim de semana",
-  "description": "Confira a previsão do tempo para o Rio de Janeiro, com alertas de tempestade e a expectativa para a condição climática no fim de semana.",
+  "title": "Rio de Janeiro enfrenta alerta máximo de calor e onda de perigo",
+  "description": "O Rio de Janeiro registra o quinto dia consecutivo sob alerta máximo de calor, com previsão de temperaturas elevadas e risco de onda de calor severa.",
   "category": "Clima",
-  "image_query": "Rio de Janeiro rain storm weather, cloudy sky Rio de Janeiro",
+  "image_query": "Rio de Janeiro heatwave, sunny beach Rio de Janeiro, thermometer high temperature",
   "keywords": [
     "previsão do tempo rj",
-    "chuva no Rio de Janeiro",
-    "alerta de tempestade RJ",
-    "clima Rio de Janeiro fim de semana"
+    "alerta de calor Rio de Janeiro",
+    "onda de calor RJ",
+    "temperatura Rio de Janeiro"
   ],
   "paragraphs": [
-    "O estado e a capital do Rio de Janeiro enfrentam um período de instabilidade climática. Segundo a Agência Brasil e o portal tmc.com.br, o Rio de Janeiro permaneceu sob alerta de tempestade, com o Instituto Nacional de Meteorologia (INMET) emitindo um alerta amarelo para a região.",
-    "Após episódios recentes de fortes temporais que causaram alagamentos em diversas áreas, a população aguarda a definição sobre a melhora das condições. Veículos de imprensa como O GLOBO buscam esclarecer se o sol voltará a aparecer no Rio de Janeiro durante o próximo fim de semana, enquanto cidades como Mangaratiba e Petrópolis seguem monitorando a ocorrência de nuvens e pancadas de chuva."
+    "O Rio de Janeiro enfrenta, neste domingo (27), o quinto dia consecutivo sob alerta máximo de calor. De acordo com informações da Agência Brasil, a cidade tem registrado temperaturas elevadas, mantendo o nível de atenção elevado para a população.",
+    "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de grande perigo devido a uma onda de calor que atinge o estado, com foco especial no Sul do Rio e na Costa Verde. Segundo o portal Brasil 61, a previsão para o Rio de Janeiro indica que os termômetros podem chegar a 38°C neste domingo."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3,
+    6,
     7
   ],
   "sources": [
     {
-      "title": "O GLOBO - O sol vai voltar a aparecer no Rio? Veja a previsão do tempo para o fim de semana",
-      "url": "https://oglobo.globo.com/rio/noticia/2026/12/18/o-sol-vai-voltar-a-aparecer-no-rio-veja-a-previsao-do-tempo-para-o-fim-de-semana.ghtml"
+      "title": "G1 - Alerta de grande perigo do Inmet prevê onda de calor no Sul do Rio e Costa Verde",
+      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/27/alerta-de-grande-perigo-do-inmet-preve-onda-de-calor-no-sul-do-rio-e-costa-verde.ghtml"
     },
     {
-      "title": "Agência Brasil - Rio de Janeiro permanece com risco de tempestade nesta quinta-feira",
-      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/rio-de-janeiro-permanece-com-risco-de-tempestade-nesta-quinta-feira"
+      "title": "Agência Brasil - Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor"
     },
     {
-      "title": "R7 - Forte temporal deixa ruas alagadas na capital e estado do Rio de Janeiro",
-      "url": "https://record.r7.com/cidade-alerta-rj/video/forte-temporal-deixa-ruas-alagadas-na-capital-e-estado-do-rio-de-janeiro-15122026/"
+      "title": "Revista Fórum - Inmet emite alerta de grande perigo de onda de calor para São Paulo e Rio de Janeiro neste domingo (27) - Revista Fórum",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWU42ai13MFZfSWxoVk8wbVZhcDBHMGlKTUh4cHhEX3hCUVF6YVJJZDJoanp2bkVJbEZFZzZWejFGd2dJQ0pCbEJneERCcl81Z0djUFVPM04zS1lMakZhdEFJek41MFM5VWM1VXZCWDZiMGYtdVdac1NyS3VBYlNJdDJn?oc=5"
     },
     {
-      "title": "tmc.com.br - Previsão do tempo no Rio de Janeiro hoje: alerta amarelo de tempestade do INMET - tmc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14LXhmdUdOSWZPSkl0eE5abzY5ZExRMmlZZkxhOTBtMjJtb3ZScHRKUjBsWWdaVVlwOGJWZTFTM3BDRTk2dTVfSGhrQnBEWnY4b3BuUzJRQ1ZZcWQxME16aS0yUXI2TTZXODRlajVTaDIxMGRLZGpqelZn?oc=5"
+      "title": "Brasil 61 - Previsão do tempo no Sudeste neste domingo (27): calor cai para 31°C em São Paulo com trovoadas e Rio chega a 38°C - Brasil 61",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0dVQWlUeGt2N1VPemF4S1NfOXdTVzYyZDlIZlN1WTB6N1B0eGNSX25UQVBiNUo5YTBXeWpwcnZQcTVwNDJUOTNVajhMLWJkZkV6QWc1Z21TNWJiaVd5ekdfRnR6cThHVkNQaXNRS3NYaXJvcDJfaVNHbG9aZFM0WDhlYjk2WE5jWHlhVHlWUFU1QU1BeWoxay1XREhXMHR6REc1dE1wS2lmWnU4Z1RqNDl1aDlkTDdBU3ZOZjJpZExQbFdsLTEtR2J1ekJnOWtKa3M4Mmw4MFNTYlAyVGfSAeMBQVVfeXFMUGNYT0c5ZjRXRm1yRVZ0M3ZOQ3k1WEozdS1QckdhN3ZqV0phM0xpd2JjU3VqWjdXTXFjZDNHN0NzaF9ZV0VyTURxWnFaSXFsZmw0dng4Q2NkSGV2TGV2aFZLUXBGVm1aQ2ttY1BzZnBSSW1ybC1Mb0s4YkNVeTRRS0ctM1NzSFlSNUhoTjNiT1VBeUc0cjRzYUxrbGFLQjM5SHlTeTFmaXpWN3A0RWF6ckh0LWV5NktpN2Z2OWU2TDJ3cjJfZ0hVZ3Y1X2puQ2tGQUtKOHA0M01EMGRiNUs5eUhpX3M?oc=5"
     }
   ],
   "published": false,
@@ -45,32 +45,32 @@
   "geo": "BR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "previsão do tempo rj",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Fri, 18 Dec 2026 00:20:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 07:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRPILrubJtRfUM6SDwVM6kUKZPA8lyETwFr__pkst5gh8gCaDGVj3D815YAw0",
-    "source": "O GLOBO",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNo1EuDfl4wPMSQ0fX9haDgNbHFIeZTV91wwfw28teK4jkMv2rW1-GH88FtI",
+    "source": "G1",
     "publish_allowed": false,
     "related": [
       {
-        "title": "O sol vai voltar a aparecer no Rio? Veja a previsão do tempo para o fim de semana",
-        "source": "O GLOBO",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRPILrubJtRfUM6SDwVM6kUKZPA8lyETwFr__pkst5gh8gCaDGVj3D815YAw0"
+        "title": "Alerta de grande perigo do Inmet prevê onda de calor no Sul do Rio e Costa Verde",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNo1EuDfl4wPMSQ0fX9haDgNbHFIeZTV91wwfw28teK4jkMv2rW1-GH88FtI"
       },
       {
-        "title": "Rio de Janeiro permanece com risco de tempestade nesta quinta-feira",
+        "title": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
         "source": "Agência Brasil",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWL5mrAT2Y66GvFYESGCx8Wkx6FO5m47SkIYR3lrrK4fVPdLoXFKq39NM3AOU"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBEbKWwCcoHOTjq4cjkVLxkfoGd0bf3eFtfE0EKNJ8fROeScuwk9-C1x6JkA4"
       },
       {
-        "title": "Forte temporal deixa ruas alagadas na capital e estado do Rio de Janeiro",
-        "source": "R7",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2u5VZ8P5vAQBtaeIYb1qaHAORG0BoaNgVzi-UikEA_rIn_uEOerg_G726vb0"
+        "title": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+        "source": "InfoMoney",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLzOsJ4PyrSrVLOsl70SvQ4W6YhXc0wGcGWtoMvh3mIHNuI1iwtbILE9xVy24"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2026-12-27",
   "slug": "1733265e75d69924",
-  "created_at": "2026-12-18T14:25:35.673676+05:30"
+  "created_at": "2026-12-27T21:17:02.451411+05:30"
 }

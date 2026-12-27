@@ -1,0 +1,71 @@
+{
+  "title": "Changes to Workplace Accident Compensation and Insurance Rates in France",
+  "description": "New regulations regarding workplace accident compensation, including limits on daily allowances and upcoming reforms to employer contribution rates.",
+  "category": "Business and Economy",
+  "image_query": "workplace safety, office building, insurance documents, industrial accident prevention",
+  "keywords": [
+    "workplace accident compensation",
+    "accident du travail reforms",
+    "employee injury benefits",
+    "workplace insurance contributions"
+  ],
+  "paragraphs": [
+    "Recent reports indicate significant shifts in how workplace accidents are managed and compensated in France. According to Capital.fr, new regulations effective after January 1st will cap daily indemnity payments for workplace accidents at a four-year limit.",
+    "Furthermore, Petites Affiches reports that maximum daily allowances for workplace accidents have seen a substantial reduction of 73%. Meanwhile, Presse Agence highlights an upcoming 2027 reform to the AT/MP (workplace accident and occupational disease) system, which aims to transition toward a unified contribution rate for companies, regardless of their specific risk profile."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Capital.fr - Accident du travail après le 1er janvier : vos indemnités journalières s'arrêteront au bout de quatre ans",
+      "url": "https://www.capital.fr/votre-carriere/accident-du-travail-apres-le-1er-janvier-vos-indemnites-journalieres-s-arreteront-au-bout-de-quatre-ans-1532910"
+    },
+    {
+      "title": "Presse Agence - Réforme AT/MP 2027 : vers un taux de cotisation unique par entreprise",
+      "url": "https://presseagence.fr/paris-maxime-thomas-un-entrepot-tres-accidentogene-et-un-siege-social-paieront-demain-le-meme-taux/"
+    },
+    {
+      "title": "Petites Affiches - Accidents du travail : les indemnités journalières maximales s’effondrent de 73 %",
+      "url": "https://www.petitesaffiches.fr/paroles-d-expert,097/accidents-du-travail-les,48398.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "accident du travail",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 06:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR1NmprMazrQXdcH23k6ZnmderzEtVdt_Ddn37aptYA8Oy4awfRP4qLxt0a8g",
+    "source": "Capital.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Accident du travail après le 1er janvier : vos indemnités journalières s'arrêteront au bout de quatre ans",
+        "source": "Capital.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR1NmprMazrQXdcH23k6ZnmderzEtVdt_Ddn37aptYA8Oy4awfRP4qLxt0a8g"
+      },
+      {
+        "title": "Réforme AT/MP 2027 : vers un taux de cotisation unique par entreprise",
+        "source": "Presse Agence",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTExZ1BIR_a5ohY3Wkt_WLzz1tVrVXnD1YTZZJlfx8fHuAU9plkhNCLyHpss0"
+      },
+      {
+        "title": "Accidents du travail : les indemnités journalières maximales s’effondrent de 73 %",
+        "source": "Petites Affiches",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa-Cj5y0C3D_i7uSQbc56I1m4gbNEujCWVtAHny3jBRn5SPIgPz3d7WVlC1rc"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "316e5946cce0455b",
+  "created_at": "2026-12-27T21:23:25.462365+05:30"
+}
