@@ -1,0 +1,84 @@
+{
+  "title": "Waipu.tv passt Senderangebot an: Fitness-Kanal weicht Geschichtssender",
+  "description": "Der Streaming-Anbieter waipu.tv strukturiert sein Programm um. Während ein Fitness-Sender eingestellt wird, ergänzt ein neuer Kanal für Geschichtsinteressierte das Angebot.",
+  "category": "Technologie",
+  "image_query": "waipu.tv logo, streaming service interface, television screen",
+  "keywords": [
+    "waipu.tv",
+    "waipu.tv Senderliste",
+    "waipu.tv Änderungen",
+    "Streaming-Anbieter Nachrichten"
+  ],
+  "paragraphs": [
+    "Der Streaming-Dienst waipu.tv nimmt Anpassungen an seinem Senderportfolio vor. Wie unter anderem 'digital fernsehen' und 'teltarif' berichten, wird das bestehende Angebot umstrukturiert, wobei ein Fitness-Sender aus dem Programm genommen wird.",
+    "Als Ersatz für den wegfallenden Kanal führt der Anbieter einen neuen Sender ein, der sich auf historische Inhalte konzentriert. Über die genauen Hintergründe der Programmanpassungen informieren die genannten Fachportale."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Teltarif - waipu.tv baut Senderangebot um: Dieses Programm fliegt raus",
+      "url": "https://www.teltarif.de/waiputv-fernsehen-sender-streaming/news/108875.html"
+    },
+    {
+      "title": "digital fernsehen - Waipu.TV schaltet Fitness-Sender ab und startet neuen Geschichtskanal",
+      "url": "https://www.digitalfernsehen.de/news/empfang/streaming-empfang/waipu-tv-schaltet-fitness-sender-ab-und-startet-neuen-geschichtskanal-1193669/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "waipu tv",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 11:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOw8w5YjdLxNdGzvoI-dtE_zIyppW7gRrUlj1tL4PT22NVdiBqBWumuZaX60Q",
+    "source": "Netzwelt",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "waipu.tv-Stick: Seit diesen 3 Änderungen nervt mich beim Fernsehen nichts mehr",
+        "source": "Netzwelt",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOw8w5YjdLxNdGzvoI-dtE_zIyppW7gRrUlj1tL4PT22NVdiBqBWumuZaX60Q"
+      },
+      {
+        "title": "waipu.tv baut Senderangebot um: Dieses Programm fliegt raus",
+        "source": "Teltarif",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwLUSDzCGuncWzUYXSKmb4o9sOf6XPbmP9OI3XGMd3Jb7s2f8b_FzY2qDeYv0"
+      },
+      {
+        "title": "Waipu.TV schaltet Fitness-Sender ab und startet neuen Geschichtskanal",
+        "source": "digital fernsehen",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsJISC9Zg4OZVY4jEvltSZHVDgZiFPI3avBrEMPDVKvz7LrXP-K1nXtbgo2bU"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "fd00155b03ab2b26",
+  "created_at": "2026-12-28T01:40:37.539035+05:30",
+  "image": {
+    "path": "images/fd00155b03ab2b26.jpg",
+    "image_version": 18,
+    "alt": "Waipu.tv passt Senderangebot an: Fitness-Kanal weicht Geschichtssender",
+    "source": "Netzwelt",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

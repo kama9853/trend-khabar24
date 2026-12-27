@@ -1,0 +1,84 @@
+{
+  "title": "Martin Schindler Faces Krzysztof Ratajski at World Darts Championship",
+  "description": "Martin Schindler and Krzysztof Ratajski compete in the 2027 World Darts Championship at Alexandra Palace, with live coverage available.",
+  "category": "Sports",
+  "image_query": "Krzysztof Ratajski Martin Schindler World Darts Championship",
+  "keywords": [
+    "Krzysztof Ratajski",
+    "Martin Schindler",
+    "World Darts Championship 2027",
+    "Alexandra Palace darts"
+  ],
+  "paragraphs": [
+    "Martin Schindler and Krzysztof Ratajski are competing in the 2027 World Darts Championship held at Alexandra Palace. The match is part of the ongoing tournament schedule, which also features other high-profile players including Luke Littler and Beau Greaves.",
+    "Live updates and results for the encounter between Schindler and Ratajski are being provided by various sports news outlets as the tournament progresses through its latest stages."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - World Darts Championship 2027 LIVE: Martin Schindler vs Krzysztof Ratajski - scores, results & updates",
+      "url": "https://www.bbc.co.uk/sport/darts/live/cjlydn929627t"
+    },
+    {
+      "title": "The Sun - World Darts Championship LIVE RESULTS: Littler & Greaves look to reach last-16",
+      "url": "https://www.thesun.co.uk/sport/41497382/world-darts-championship-live-results-luke-littler-greaves-updates/"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ratajski",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5bt1g0zliVCbvlE6EgAJTingsjpcK7n7cpHW2tp_M0fBmzSE-Ea012dA1Lp8",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "World Darts Championship 2027 LIVE: Martin Schindler vs Krzysztof Ratajski - scores, results & updates",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5bt1g0zliVCbvlE6EgAJTingsjpcK7n7cpHW2tp_M0fBmzSE-Ea012dA1Lp8"
+      },
+      {
+        "title": "World Darts Championship 2027 LIVE: Callan Rydz vs Rob Cross - scores, results & updates",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxTNPrVD_-fFsEQ246F_D7sye8Cfbpft3G8TFIOMRLVhBO_p9h_IFvNxrw2cI"
+      },
+      {
+        "title": "World Darts Championship LIVE RESULTS: Littler & Greaves look to reach last-16",
+        "source": "The Sun",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHORq8UdAHa4A2ZDD2b_uNXuPUFIrbKev9jabXkk1w8iirwQ-pTVa_I53FFk"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "e0036629cb9814aa",
+  "created_at": "2026-12-28T01:33:43.689215+05:30",
+  "image": {
+    "path": "images/e0036629cb9814aa.jpg",
+    "image_version": 18,
+    "alt": "Martin Schindler Faces Krzysztof Ratajski at World Darts Championship",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

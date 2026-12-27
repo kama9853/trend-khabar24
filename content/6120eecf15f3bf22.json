@@ -1,0 +1,84 @@
+{
+  "title": "Audiences du 20h : Sonia Chironi sur France 2",
+  "description": "Analyse des performances d'audience du journal télévisé de 20h présenté par Sonia Chironi sur France 2, selon les données récentes.",
+  "category": "Médias",
+  "image_query": "Sonia Chironi France 2 news studio",
+  "keywords": [
+    "Sonia Chironi",
+    "audiences 20h France 2",
+    "journal télévisé France 2",
+    "Sonia Chironi audiences"
+  ],
+  "paragraphs": [
+    "Les performances d'audience du journal télévisé de 20 heures sur France 2, présenté par Sonia Chironi, font l'objet de suivis médiatiques. Selon Jean-Marc Morandini, la journaliste a récemment retrouvé des couleurs dans les chiffres d'audience, bien que le programme soit resté sous la barre des 4 millions de téléspectateurs.",
+    "Par ailleurs, le site cg-tv.com rapporte que le journal télévisé présenté par Sonia Chironi a frôlé les 25 % de parts d'audience lors d'une récente édition."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Jean-Marc Morandini - Audiences 20h : Gros succès pour Audrey Crespo-Mara qui passe les 5 millions un samedi soir alors que Sonia Chironi sur France 2 retrouve des couleurs mais reste sous les 4 millions",
+      "url": "https://www.jeanmarcmorandini.com/article-660969-audiences-20h-gros-succes-pour-audrey-crespo-mara-qui-passe-les-5-millions-un-samedi-soir-alors-que-sonia-chironi-sur-france-2-retrouve-des-couleurs-mais-reste-sous-les-4-millions.html"
+    },
+    {
+      "title": "www.cg-tv.com - Audiences JT : Sonia Chironi frôle les 25% à 20 Heures, Romane Binckly en forme sur M6",
+      "url": "https://www.cg-tv.com/articles/audiences-jt-sonia-chironi-frole-les-25-a-20-heures-romane-binckly-en-forme-sur-m6"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sonia chironi",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 11:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREEQb4SYmtUs8jzUSnuvRgM9T0Hq4OC_ciWfEnsfvL0wgzDKpwPnxb1QqvW_Y",
+    "source": "Yahoo Actualités",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Audiences access : Le \"20 Heures\" de TF1 au plus haut un vendredi depuis août avec Audrey Crespo-Mara, \"Un si grand soleil\" au plus bas",
+        "source": "Yahoo Actualités",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREEQb4SYmtUs8jzUSnuvRgM9T0Hq4OC_ciWfEnsfvL0wgzDKpwPnxb1QqvW_Y"
+      },
+      {
+        "title": "Audiences 20h : Gros succès pour Audrey Crespo-Mara qui passe les 5 millions un samedi soir alors que Sonia Chironi sur France 2 retrouve des couleurs mais reste sous les 4 millions",
+        "source": "Jean-Marc Morandini",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRue_8yeafcU58_AySO5GTbAxeuG-tE6m_2HddeS0T5mkCZ6q8u6M7GoQcHyk"
+      },
+      {
+        "title": "Audiences JT : Sonia Chironi frôle les 25% à 20 Heures, Romane Binckly en forme sur M6",
+        "source": "www.cg-tv.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpmzX3cO-InCu-RDcj8gFCftzJXDeJrGc900ToY3DJhbOBpbUwjaoDXo4ylpI"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "6120eecf15f3bf22",
+  "created_at": "2026-12-28T01:45:47.808690+05:30",
+  "image": {
+    "path": "images/6120eecf15f3bf22.jpg",
+    "image_version": 18,
+    "alt": "Audiences du 20h : Sonia Chironi sur France 2",
+    "source": "Yahoo Actualités",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 293,
+    "original_height": 172,
+    "output_width": 293,
+    "output_height": 172
+  }
+}

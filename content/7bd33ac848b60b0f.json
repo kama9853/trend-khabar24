@@ -1,27 +1,37 @@
 {
-  "title": "সার্জিনহো গ্রোইসম্যানের অনুষ্ঠানে সাম্প্রতিক ঘটনা নিয়ে মুখ খুললেন জোয়াও ভিক্টর",
-  "description": "সার্জিনহো গ্রোইসম্যানের টেলিভিশন শো 'আলতাস হোরাস'-এ ঘটে যাওয়া একটি ঘটনা নিয়ে প্রতিক্রিয়া জানিয়েছেন জোয়াও ভিক্টর।",
+  "title": "সেরজিনহো এবং 'কেম আমা কুইদা' নাটকের শিল্পীদের নিয়ে আলোচনা",
+  "description": "ব্রাজিলীয় টেলিভিশন অনুষ্ঠান এবং 'কেম আমা কুইদা' নাটকের অভিনয়শিল্পীদের মধ্যকার সম্পর্ক ও সাম্প্রতিক ঘটনা নিয়ে একটি সংক্ষিপ্ত প্রতিবেদন।",
   "category": "বিনোদন",
-  "image_query": "Serginho Groisman Altas Horas television studio",
+  "image_query": "Serginho Groisman Altas Horas studio",
   "keywords": [
-    "সার্জিনহো গ্রোইসম্যান",
-    "জোয়াও ভিক্টর",
-    "আলতাস হোরাস",
-    "ব্রাজিলিয়ান টেলিভিশন"
+    "সেরজিনহো",
+    "কেম আমা কুইদা",
+    "ব্রাজিলীয় টেলিভিশন",
+    "আলতাস হোরাস"
   ],
   "paragraphs": [
-    "ব্রাজিলিয়ান টেলিভিশন উপস্থাপক সার্জিনহো গ্রোইসম্যানের জনপ্রিয় অনুষ্ঠান 'আলতাস হোরাস'-এ ঘটে যাওয়া একটি ঘটনা নিয়ে আলোচনার সৃষ্টি হয়েছে। এই ঘটনাটির প্রেক্ষিতে জোয়াও ভিক্টর প্রকাশ্যে নিজের প্রতিক্রিয়া ব্যক্ত করেছেন।",
-    "কোরেইও ব্রাজিলিয়েন্সের প্রতিবেদন অনুযায়ী, অনুষ্ঠানের সাম্প্রতিক একটি পর্বের পর জোয়াও ভিক্টর তার অবস্থান পরিষ্কার করেছেন। তবে এই ঘটনার বিস্তারিত বিবরণ বা প্রেক্ষাপট সম্পর্কে একাধিক স্বাধীন উৎস থেকে নিশ্চিত তথ্য পাওয়া যায়নি।"
+    "ব্রাজিলীয় টেলিভিশন অনুষ্ঠান 'আলতাস হোরাস'-এর উপস্থাপক সেরজিনহো গ্রোইসম্যানের শো এবং 'কেম আমা কুইদা' নাটকের অভিনয়শিল্পীদের নিয়ে বিভিন্ন সংবাদমাধ্যমে আলোচনা উঠে এসেছে।",
+    "ইউওএল (UOL) এবং জর্নাল কোরেইও-এর প্রতিবেদন অনুযায়ী, 'কেম আমা কুইদা' নাটকের অভিনয়শিল্পী ইসাবেল তেইক্সেইরা, লেতিসিয়া কলিন এবং জোয়াও ভিক্টর গনকালভেস তাদের কাজের অভিজ্ঞতা ও পারস্পরিক সম্পর্কের বিষয়ে মন্তব্য করেছেন। তবে এই তথ্যের সাথে সেরজিনহোর সরাসরি সম্পৃক্ততা সম্পর্কে পর্যাপ্ত প্রমাণ নেই।"
   ],
   "verified": false,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    2
+    1,
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "Correio Braziliense - Após ocorrido no programa de Serginho Groisman, João Victor não se cala: ‘quero ver…’",
-      "url": "https://tvprime.correiobraziliense.com.br/noticia/420084/televisao/apos-ocorrido-no-programa-de-serginho-groisman-joao-victor-nao-se-cala-quero-ver-26122026"
+      "title": "UOL - Isabel Teixeira e Leticia Colin refletem sobre parceria de sucesso em 'Quem Ama Cuida'",
+      "url": "https://f5.folha.uol.com.br/televisao/2026/12/isabel-teixeira-e-leticia-colin-refletem-sobre-parceria-de-sucesso-em-quem-ama-cuida.shtml"
+    },
+    {
+      "title": "Jornal Correio - João Victor Gonçalves, o Mau Mau de ‘Quem Ama Cuida’ vai às lágrimas com recado de Letícia Colin e Isabel Teixeira: ‘A gente tem uma troca muito grande’",
+      "url": "https://www.correio24horas.com.br/em-alta/joao-victor-goncalves-o-mau-mau-de-quem-ama-cuida-vai-as-lagrimas-com-recado-de-leticia-colin-e-isabel-teixeira-a-gente-tem-uma-troca-muito-grande-1226"
+    },
+    {
+      "title": "Fashion Bubbles - Altas Horas hoje: quem são os convidados do último do ano",
+      "url": "https://www.fashionbubbles.com/noticias/famosos/altas-horas-hoje-convidados-26-12-2026-102565.html"
     }
   ],
   "published": false,
@@ -44,9 +54,9 @@
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE0kJoGQdk0z5auYpZ06pmbNKa1zF_mSWD97ogSP0OqOT2omWFZnSGDzi7u8U"
       },
       {
-        "title": "Após ocorrido no programa de Serginho Groisman, João Victor não se cala: ‘quero ver…’",
-        "source": "Correio Braziliense",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTymynJDUJAK-uwg1GE22j65sQpeNVRFMQwvsmkd1M_milL8iKB02EJdMtTMvA"
+        "title": "João Victor Gonçalves, o Mau Mau de ‘Quem Ama Cuida’ vai às lágrimas com recado de Letícia Colin e Isabel Teixeira: ‘A gente tem uma troca muito grande’",
+        "source": "Jornal Correio",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqp-5PzUj1Nol9Etly_LD_xYNTMtWIW11txj63NX9PAw3cjt7krxKrKW0yQPk"
       },
       {
         "title": "Altas Horas hoje: quem são os convidados do último do ano",
@@ -55,7 +65,7 @@
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "7bd33ac848b60b0f",
-  "created_at": "2026-12-28T00:06:59.930062+05:30"
+  "created_at": "2026-12-28T01:37:26.702411+05:30"
 }

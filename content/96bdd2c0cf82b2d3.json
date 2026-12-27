@@ -1,42 +1,37 @@
 {
-  "title": "マンチェスター・ユナイテッド対ノッティンガム・フォレスト戦の結果と状況",
-  "description": "マンチェスター・ユナイテッドとノッティンガム・フォレストの対戦結果や、クラブを取り巻く状況についてお伝えします。",
+  "title": "マンチェスター・ユナイテッド対ノッティンガム・フォレスト戦の試合結果に関する報道",
+  "description": "マンチェスター・ユナイテッドとノッティンガム・フォレストの対戦結果について、複数のメディアから異なるスコアや詳細が報じられています。",
   "category": "スポーツ",
-  "image_query": "Manchester United vs Nottingham Forest match action",
+  "image_query": "Manchester United vs Nottingham Forest football match",
   "keywords": [
     "マンチェスター・ユナイテッド",
     "ノッティンガム・フォレスト",
     "プレミアリーグ",
-    "ラッシュフォード"
+    "試合結果"
   ],
   "paragraphs": [
-    "マンチェスター・ユナイテッドとノッティンガム・フォレストの対戦が行われ、一部報道によるとマンチェスター・ユナイテッドが2-0で勝利し、ラッシュフォードが得点を挙げたとされています。",
-    "一方で、クラブの所有者に対するサポーターによる抗議活動が続いているとの報道もあり、チームを取り巻く状況には注目が集まっています。"
+    "マンチェスター・ユナイテッドとノッティンガム・フォレストの対戦に関して、複数のメディアから異なる試合結果が報告されています。Tin tức 24hはラッシュフォードの活躍を報じ、懂球帝はブルーノ・フェルナンデスの貢献によりマンチェスター・ユナイテッドが2-0で勝利したと伝えています。",
+    "一方で、bongda.com.vnはティーレマンスの得点により1-0でマンチェスター・ユナイテッドが勝利したと報じており、各メディア間でスコアや詳細に不一致が見られます。これらの情報は独立した検証が必要な状況です。"
   ],
   "verified": false,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3,
-    4
+    3
   ],
   "sources": [
     {
-      "title": "Znews - Cơ hội bằng vàng để MU thoát nhóm xuống hạng",
-      "url": "https://znews.vn/co-hoi-bang-vang-de-mu-thoat-nhom-xuong-hang-post1706165.html"
+      "title": "Tin tức 24h - Video bóng đá MU - Nottingham Forest: Rashford tỏa sáng (Ngoại hạng Anh)",
+      "url": "https://www.24h.com.vn/bong-da/video-bong-da-mu-nottingham-forest-quy-do-lan-luot-ngoai-hang-anh-c48a1822698.html"
     },
     {
-      "title": "懂球帝 - Ngoại hạng Anh: El Chiringuito: CĐV Man Utd tiếp tục biểu tình phản đối chủ sở hữu CLB",
-      "url": "https://m.dongqiudi.com/vi/article/100107626"
+      "title": "懂球帝 - Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
+      "url": "https://m.dongqiudi.com/vi/news/533398"
     },
     {
-      "title": "yeuthethao.net.vn - Man Utd 2-0 Nottingham: Rashford giải hạn",
-      "url": "https://yeuthethao.net.vn/man-utd-2-0-nottingham-rashford-giai-han-d907835.html"
-    },
-    {
-      "title": "Vietnam.vn - TRỰC TIẾPTrực tiếp Manchester United vs Nottingham Forest: Trận đấu đang diễn ra - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHZXMk1hSVlmc3duRl9yZThCWGJrYzRMbFF0UTVCVDhORkRrNWZnQ0F6NTFDdFAzd3JFNGFfWFNrcWJaSEEwY1diaEd6VHZHbXRiOTlzajJRMllIalRwT3Z3MDhHWHdmcU9ZUW5Vc2UyQUF5OF9EdEY1RERHSjJiUGd0d0d3dDJwenNvVnh4ZjlYMjR5aFV5c2NQUlpITGJEVGNPalBBZl8?oc=5"
+      "title": "bongda.com.vn - Man Utd 1-0 Nottingham: Tielemans nổ súng",
+      "url": "https://bongda.com.vn/man-utd-1-0-nottingham-tielemans-no-sung-d860382.html"
     }
   ],
   "published": false,
@@ -49,28 +44,28 @@
   "trend_search_min": 200,
   "trend_date": "Sun, 27 Dec 2026 08:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzVMqfdsxG6NXwUp9_MQ18ojAAB-3w6I5iR7hfYrTLLXMRpGnlll9fAKkVzhU",
-    "source": "Znews",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSe8ZHasl2ORVMayz51B2zfq5WM-lOAfKo6aghaehy5t2qfTTQW7PRM9tC-fI8",
+    "source": "Tin tức 24h",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Cơ hội bằng vàng để MU thoát nhóm xuống hạng",
-        "source": "Znews",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzVMqfdsxG6NXwUp9_MQ18ojAAB-3w6I5iR7hfYrTLLXMRpGnlll9fAKkVzhU"
+        "title": "Video bóng đá MU - Nottingham Forest: Rashford tỏa sáng (Ngoại hạng Anh)",
+        "source": "Tin tức 24h",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSe8ZHasl2ORVMayz51B2zfq5WM-lOAfKo6aghaehy5t2qfTTQW7PRM9tC-fI8"
       },
       {
-        "title": "Ngoại hạng Anh: El Chiringuito: CĐV Man Utd tiếp tục biểu tình phản đối chủ sở hữu CLB",
+        "title": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
         "source": "懂球帝",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTreFRWYFGrWvMLtoyzHwgM4oi3ULUhIboyyIl9EVwUKKcxJocXvMCxn0kZbdI"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT96g5Yon-MwIqyKStwMg8JHpYNn50eCOj63nU68eYMCZL1JiHFuDGhUVOioWg"
       },
       {
-        "title": "Man Utd 2-0 Nottingham: Rashford giải hạn",
-        "source": "yeuthethao.net.vn",
+        "title": "Man Utd 1-0 Nottingham: Tielemans nổ súng",
+        "source": "bongda.com.vn",
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuC58jSQqYDiRx3HPVmtwg8TBkuO3bGkBZbtx-vAkctfisoT115lhyaptQ1w"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "96bdd2c0cf82b2d3",
-  "created_at": "2026-12-28T00:12:32.861602+05:30"
+  "created_at": "2026-12-28T01:41:03.731404+05:30"
 }

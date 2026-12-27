@@ -1,0 +1,94 @@
+{
+  "title": "El Clásico de baloncesto: Barça - Real Madrid en la Liga Endesa",
+  "description": "El FC Barcelona y el Real Madrid se enfrentan en un nuevo Clásico de la Liga Endesa de baloncesto este 27 de diciembre de 2026.",
+  "category": "Deportes",
+  "image_query": "FC Barcelona vs Real Madrid basketball match",
+  "keywords": [
+    "Barça Real Madrid baloncesto",
+    "Clásico Liga Endesa",
+    "partido baloncesto hoy",
+    "horario Barça Real Madrid"
+  ],
+  "paragraphs": [
+    "Este domingo 27 de diciembre de 2026, el FC Barcelona y el Real Madrid se miden en un nuevo enfrentamiento de la Liga Endesa. El encuentro, conocido popularmente como el Clásico del baloncesto español, ha generado una gran expectación mediática ante la disputa por la victoria en la competición doméstica.",
+    "Diversos medios han cubierto la previa y el desarrollo del choque, destacando la importancia del partido para ambos clubes. Mientras el Real Madrid llegaba a la cita buscando mantener su racha de victorias en la liga, el FC Barcelona afrontaba el duelo con el objetivo de sumar un triunfo significativo en estas fechas navideñas, según reportan fuentes como SPORT y la web oficial del club blanco."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "MARCA - Barcelona - Real Madrid en directo | Última hora de Liga Endesa en vivo hoy",
+      "url": "https://www.marca.com/baloncesto/liga-endesa/barcelona-real-madrid/2026/12/27/02_0201_20261227_6216_6210-directo.html"
+    },
+    {
+      "title": "Diario AS - Barcelona - Real Madrid, en directo: el Clásico de la ACB hoy, en vivo",
+      "url": "https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/"
+    },
+    {
+      "title": "SPORT - El Barça suspira por el mejor regalo navideño con un triunfo ante el Madrid",
+      "url": "https://www.sport.es/es/noticias/barca/baloncesto/barca-suspira-mejor-regalo-navideno-137840487"
+    },
+    {
+      "title": "Real Madrid CF | Web Oficial - Barça-Real Madrid: el líder busca su 14ª victoria seguida en Liga - Real Madrid CF | Web Oficial",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWjVEZHoxYllBT1M5aE1uS0J0d2w0anJQdlY2SkY4QzlLUU04MlNGOUtYQzBlZ1FtZ2MtSVRvVkRsMWwxN0ZyVmdYSGk2dTZTNWdHVGEtdGtINmNoSTQ4NkNVMjBkVlNrOWVTWXZNYnk0RW9HWFJrSGNZWFd1bFpVNnRsdmtXamVUVnBmXzR5WElkLUdDT0xfSUdTRF95eXNaOFc4TnJMX1F3Y1JsZ1ZwREM1OG5lWXRJa1ZicGR5b3paQ3kyTXBlT093bUs1UjNDM1VtN1JUUkZ6Y2NRVzdCczJJSzk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "barça - real madrid",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sun, 27 Dec 2026 11:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5nstY2fvRfqtlsuQK4oaCtayxaH9vFpmp1VQg-fmfQ0q56EM_vDkyBpJwsp8",
+    "source": "MARCA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Barcelona - Real Madrid en directo | Última hora de Liga Endesa en vivo hoy",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5nstY2fvRfqtlsuQK4oaCtayxaH9vFpmp1VQg-fmfQ0q56EM_vDkyBpJwsp8"
+      },
+      {
+        "title": "Barcelona - Real Madrid, en directo: el Clásico de la ACB hoy, en vivo",
+        "source": "Diario AS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1CWVi6yvVBv8jq5OyjiYh52igbG_br8luSP7E4pzP8FKJXYC8Ub8BJua5nLg"
+      },
+      {
+        "title": "El Barça suspira por el mejor regalo navideño con un triunfo ante el Madrid",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG14R7ec8EX38PoZOjVkicB4hisvH0HWuWeWy2jNc-iKVFRgT7c4PixBsqY78"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "a4ff65924474a562",
+  "created_at": "2026-12-28T01:35:47.608847+05:30",
+  "image": {
+    "path": "images/a4ff65924474a562.jpg",
+    "image_version": 18,
+    "alt": "El Clásico de baloncesto: Barça - Real Madrid en la Liga Endesa",
+    "source": "MARCA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 298,
+    "original_height": 169,
+    "output_width": 298,
+    "output_height": 169
+  }
+}

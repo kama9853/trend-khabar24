@@ -1,0 +1,89 @@
+{
+  "title": "Dordogne : la pierre aux sacrifices de Paussac-et-Saint-Vivien détruite",
+  "description": "La pierre aux sacrifices, un monument préhistorique situé à Paussac-et-Saint-Vivien en Dordogne, a été détruite le jour de Noël, suscitant une vive émotion.",
+  "category": "Actualités",
+  "image_query": "prehistoric stone monument Dordogne destruction",
+  "keywords": [
+    "pierre aux sacrifices Dordogne",
+    "Paussac-et-Saint-Vivien destruction",
+    "patrimoine préhistorique Dordogne",
+    "dégradation monument historique"
+  ],
+  "paragraphs": [
+    "La commune de Paussac-et-Saint-Vivien, en Dordogne, est sous le choc après la destruction de la « pierre aux sacrifices », un monument préhistorique classé. Selon Sud Ouest et Dordogne Libre, les faits se sont déroulés le jour de Noël, laissant place à une vive émotion au sein du village.",
+    "La mairie a annoncé son intention de porter plainte suite à ces dégradations, comme le rapporte ici.fr. Des traces suggérant l'utilisation d'un burin ont été relevées sur le site, marquant la perte de cet élément patrimonial local."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Sud Ouest - « J’y ai trouvé un burin » : vif émoi dans ce village de Dordogne, où la mystérieuse pierre aux sacrifices a été complètement détruite le jour de Noël",
+      "url": "https://www.sudouest.fr/dordogne/vif-emoi-dans-ce-village-de-dordogne-ou-la-mysterieuse-pierre-aux-sacrifices-a-ete-completement-detruite-le-jour-de-noel-32039499.php"
+    },
+    {
+      "title": "ici.fr - Une pierre préhistorique classée détruite dans une commune de Dordogne, la mairie va porter plainte",
+      "url": "https://www.ici.fr/nouvelle-aquitaine/dordogne-24/paussac-et-saint-vivien/une-pierre-prehistorique-classee-detruite-en-dordogne-la-mairie-va-porter-plainte-7029100"
+    },
+    {
+      "title": "Dordogne Libre - La pierre aux sacrifices de Paussac-et-Saint-Vivien détruite après des dégradations",
+      "url": "https://www.dordognelibre.fr/dordogne/paussac-et-saint-vivien/la-pierre-aux-sacrifices-de-paussac-et-saint-vivien-detruite-apres-des-degradations-32042629.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "la peyre dermale",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRpMCK6uJ8_Zjd9PhEVHulKjFif8puBxfrMOSM2DVHl_ttqCtOwcttQHh13iE",
+    "source": "Sud Ouest",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« J’y ai trouvé un burin » : vif émoi dans ce village de Dordogne, où la mystérieuse pierre aux sacrifices a été complètement détruite le jour de Noël",
+        "source": "Sud Ouest",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRpMCK6uJ8_Zjd9PhEVHulKjFif8puBxfrMOSM2DVHl_ttqCtOwcttQHh13iE"
+      },
+      {
+        "title": "Une pierre préhistorique classée détruite dans une commune de Dordogne, la mairie va porter plainte",
+        "source": "ici.fr",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJgpLTfIhtK9genj4sKKUjxWi9broPg6I3s-3Xv3dWPW_rIRqld6D_duMIBxQ"
+      },
+      {
+        "title": "La pierre aux sacrifices de Paussac-et-Saint-Vivien détruite après des dégradations",
+        "source": "Dordogne Libre",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb_M37XjafFIo0R_dzIjceTTgu2Il1eALHzu6Vu83apGUIjIRJpkYs7qB12Ek"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "d71ae984c75891b1",
+  "created_at": "2026-12-28T01:43:16.834492+05:30",
+  "image": {
+    "path": "images/d71ae984c75891b1.jpg",
+    "image_version": 18,
+    "alt": "Dordogne : la pierre aux sacrifices de Paussac-et-Saint-Vivien détruite",
+    "source": "Sud Ouest",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}
