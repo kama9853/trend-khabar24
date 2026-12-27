@@ -1,0 +1,76 @@
+{
+  "title": "Drame dans la Somme : un adolescent de 17 ans décède lors d'une partie de chasse",
+  "description": "Un jeune homme de 17 ans est mort accidentellement lors d'une partie de chasse en famille dans le département de la Somme, selon plusieurs sources.",
+  "category": "Faits divers",
+  "image_query": "French countryside hunting landscape, police investigation tape",
+  "keywords": [
+    "accident de chasse Somme",
+    "décès adolescent chasse",
+    "accident mortel chasse Somme",
+    "chasse en famille Somme"
+  ],
+  "paragraphs": [
+    "Un adolescent de 17 ans est décédé accidentellement lors d'une partie de chasse en famille dans le département de la Somme. Le drame, survenu le lendemain de Noël, a été rapporté par plusieurs médias locaux et nationaux.",
+    "Selon les informations du Parisien, l'accident se serait produit à Cannessières suite à la chute d'une arme chargée. Les circonstances précises de cet événement tragique font l'objet d'une attention particulière, confirmant le décès du jeune homme tel que rapporté par le Courrier picard, BFM et France 3 Régions."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Courrier picard - Un jeune de 17 ans est mort lors d’une partie de chasse dans l’Ouest de la Somme",
+      "url": "https://www.courrier-picard.fr/id769022/article/2026-12-26/un-jeune-de-17-ans-est-decede-lors-dune-partie-de-chasse-dans-louest-de-la-somme"
+    },
+    {
+      "title": "BFM - Un adolescent meurt accidentellement lors d'une partie de chasse en famille dans la Somme",
+      "url": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html"
+    },
+    {
+      "title": "France 3 Régions - Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html"
+    },
+    {
+      "title": "Le Parisien - À Cannessières, dans la Somme, un chasseur de 17 ans meurt après la chute d’une arme chargée - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNmxDUGFFbVBpNWRpUGlrX0NlbG50dXZ3RjdPUlJJODh4VXVTc3pqWHdPS1NaTHVhYmd6cmZqamstVGpGa1BQQ1U5bDJuTVlITUNYSHJSSldJQW1Nd0dKWjk1LXNkd3BVVldkRHVaRVpacVJUSHdCREkxaGNqYkVFWmhxMVNMQVZJeW9NOTBQdmRzYVdIUEt1QTdHTGJtLUpjLVgxN1U2QW1UeTRQbTNuR1E4WjBHeTctdGxsODE1NHQ5UTFzcFBnejd3UE1rdERZWDlNYXVBVHRVQjJnRV9EMTlmbEN6dGEtT2ZSQk04YUhGU3BLZFZOZHl3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "chasse",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 21:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWGzG7CFShMELdMYw-CU4PNuxLHDXewws8zopSHM4FvXkmtfYZ9wCGlVm0JQ8",
+    "source": "Courrier picard",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un jeune de 17 ans est mort lors d’une partie de chasse dans l’Ouest de la Somme",
+        "source": "Courrier picard",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWGzG7CFShMELdMYw-CU4PNuxLHDXewws8zopSHM4FvXkmtfYZ9wCGlVm0JQ8"
+      },
+      {
+        "title": "Un adolescent meurt accidentellement lors d'une partie de chasse en famille dans la Somme",
+        "source": "BFM",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUoYGnEgPYa-raLK0i6eon2XnRTD_MCKUhkXpieH7eJ08tYLT_5zyV6KtFLnE"
+      },
+      {
+        "title": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDC7iSHrboBfwsjEEhGejubSiVwLFWTwrQ9IvhdZa-Ab5B9sgZ5LjgStNWwSU"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "45205eeb6194a298",
+  "created_at": "2026-12-27T11:36:54.484527+05:30"
+}

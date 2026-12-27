@@ -1,0 +1,71 @@
+{
+  "title": "【競馬】グッドラックハンデキャップでイブキが豪快な差し切り勝利",
+  "description": "中山競馬場で行われたグッドラックハンデキャップの結果。最後方からレースを進めたイブキが、有馬記念と同じ舞台で豪快な差し切りを見せ勝利を収めました。",
+  "category": "スポーツ",
+  "image_query": "Japanese horse racing, Nakayama Racecourse, thoroughbred horse",
+  "keywords": [
+    "グッドラックハンデ",
+    "イブキ 競馬",
+    "中山競馬場 9R",
+    "競馬 結果"
+  ],
+  "paragraphs": [
+    "中山競馬場で行われたグッドラックハンデキャップにおいて、イブキが勝利を収めたことが報じられました。同馬は有馬記念と同じ舞台で、最後方から一気に追い込む豪快な差し切りを見せました。",
+    "なお、レース前には東スポ競馬やサンスポなどのメディアで、日曜中山9Rの予想や注目馬に関する情報が公開されていました。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 【グッドラックH】有馬記念と同じ舞台で最後方から一気！イブキが豪快差し切りV（競馬のおはなし）",
+      "url": "https://news.yahoo.co.jp/articles/0c69bf2b140dc978a17c27219ad8f564903eca80"
+    },
+    {
+      "title": "東スポ競馬 - 日曜中山9R 狙いはヴァイザーバルコ！末脚に磨きがかかった今なら【石橋のマル地馬診断】",
+      "url": "https://tospo-keiba.jp/forecast/79399"
+    },
+    {
+      "title": "サンスポ - 【桜至郎の桜花爛漫・至極の一頭】日曜中山9R《無料公開》",
+      "url": "https://www.sanspo.com/race/article/general/20261226-RFNY3UXZ75PNNKF7M4YS6RRISU/"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "グッドラックハンデ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 21:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAVQ6fWmkgGqu_xvCoI41p86flUDgZJ4VeP5-augBfXehftOaeWYpSXGc2WxA",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【グッドラックH】有馬記念と同じ舞台で最後方から一気！イブキが豪快差し切りV（競馬のおはなし）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAVQ6fWmkgGqu_xvCoI41p86flUDgZJ4VeP5-augBfXehftOaeWYpSXGc2WxA"
+      },
+      {
+        "title": "日曜中山9R 狙いはヴァイザーバルコ！末脚に磨きがかかった今なら【石橋のマル地馬診断】",
+        "source": "東スポ競馬",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIc68iZ6VFfTAMDJQqUIE3uxXC5g60BDb0V-LPHCUJPvSf0lPA5LgM04F_qMw"
+      },
+      {
+        "title": "【桜至郎の桜花爛漫・至極の一頭】日曜中山9R《無料公開》",
+        "source": "サンスポ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi2hVfK1KN-LJAu3f6qwnFhc5xBrVJa2XZNFQpifnrebo-_49G9iEaBRTpqcM"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "a0da0e50e6ab954d",
+  "created_at": "2026-12-27T11:39:00.710684+05:30"
+}

@@ -1,40 +1,35 @@
 {
-  "title": "Santos entra em estado de atenção devido ao calor intenso",
-  "description": "A cidade de Santos, no litoral de São Paulo, ativou o Plano Calor após a sensação térmica ultrapassar os 36°C, exigindo cuidados redobrados com a saúde.",
+  "title": "Previsão do tempo em Santos: sol, aumento de nuvens e pancadas de chuva",
+  "description": "Confira a previsão do tempo para Santos, no litoral de São Paulo, com expectativa de sol, calor e pancadas de chuva para o fim de semana.",
   "category": "Clima",
-  "image_query": "Santos beach, heat wave, sunny weather, Brazil coast",
+  "image_query": "Santos beach sunny weather clouds",
   "keywords": [
     "previsão do tempo santos",
-    "calor intenso Santos",
-    "Plano Calor Santos",
-    "sensação térmica Santos"
+    "clima santos hoje",
+    "tempo baixada santista",
+    "chuva em santos"
   ],
   "paragraphs": [
-    "A cidade de Santos, no litoral paulista, entrou em estado de atenção devido às altas temperaturas registradas na região. Segundo informações da Prefeitura de Santos e do Jornal da Orla, o município acionou o Plano Calor após a sensação térmica superar a marca de 36°C.",
-    "O jornal A Tribuna também reportou que o calor intenso tem colocado a cidade em alerta, recomendando atenção especial dos moradores e visitantes diante das condições climáticas extremas que afetam o litoral de São Paulo."
+    "A previsão do tempo para Santos, no litoral de São Paulo, indica um dia com presença de sol e aumento de nuvens durante a manhã. Segundo informações do G1, a expectativa é de pancadas de chuva isoladas que devem ocorrer no período da tarde e da noite.",
+    "O cenário climático na Baixada Santista para o fim de semana segue a tendência de calor, com possibilidade de precipitações, conforme reportado pelo Jornal da Orla."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    3,
-    4,
-    5
+    1,
+    2
   ],
   "sources": [
     {
-      "title": "A Tribuna - Calor intenso deixa Santos em estado de atenção no litoral de São Paulo",
-      "url": "https://www.atribuna.com.br/cidades/santos/calor-intenso-deixa-santos-em-estado-de-atenc-o-no-litoral-de-s-o-paulo-1.540803"
+      "title": "G1 - Previsão do tempo hoje para Santos (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+      "url": "https://g1.globo.com/sp/santos-regiao/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santos-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
     },
     {
-      "title": "Prefeitura de Santos | - Santos entra em nível de atenção no Plano Calor após sensação térmica superar 36°C - Prefeitura de Santos |",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmxzV2VkeGV2NzhvWXBZeFRJZk56amxqNVhzQjNHV0V6VnV5N0JPS2pITklWUUQ4UFdCcktBZ01zZWZSZno4Q2lZZzJweTlXLV9UMTViRFRHZUdCeUpLVllDQU81R0YyWW5SRXBlc2tWYmNhNnozZVpwZWY5QlF6NEstenQ0MDEzMFVPbUNMUE5LOEtKU215RUNBaTh2aVYxU3BCWUlCd0VZSHBMV2NFdlFkZ0VCa2RSNXJBYllNY3l3QQ?oc=5"
-    },
-    {
-      "title": "Jornal da Orla - Santos entra em alerta do Plano Calor após sensação térmica superar 36°C - Jornal da Orla",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Cc2VMcEoxcjJ1cWhhSExpVHVGd2V2czZVZElpY1hDMWZsYXNQY3R4azB3a2NoUVR5TkpMY0pMVUh0ZFpkS0xXRDZDMGpseDk1eVM3THNHZG5oTFVhN2E4WlVYVUQwN3hKdHF2aXJnZ3JaVHl3LU1CQ3pQSQ?oc=5"
+      "title": "Jornal da Orla - Fim de semana terá calor e possibilidade de chuva na Baixada Santista",
+      "url": "https://jornaldaorla.com.br/noticias/fim-de-semana-tera-calor-e-possibilidade-de-chuva-na-baixada-santista/"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "pt",
   "country": "Brazil",
   "geo": "BR",
@@ -42,30 +37,48 @@
   "topic": "previsão do tempo santos",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 19 Dec 2026 10:00:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 18:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiKUqAF3qAeciW6fCb3h-w8kDVcVXlHvEygOlmOfmen2dGPEL-1_NS2thsMXM",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOW3WHYC7SN_F3676rMreF9EWCQOvKmCyN56tcoead3DVvhPR8D_0Buv0HeZo",
     "source": "G1",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Previsão do tempo hoje para Santos (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+        "title": "Previsão do tempo hoje para Santos (SP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
         "source": "G1",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiKUqAF3qAeciW6fCb3h-w8kDVcVXlHvEygOlmOfmen2dGPEL-1_NS2thsMXM"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOW3WHYC7SN_F3676rMreF9EWCQOvKmCyN56tcoead3DVvhPR8D_0Buv0HeZo"
       },
       {
-        "title": "Previsão do tempo em Santos hoje: veja como fica o clima nesta sexta-feira",
+        "title": "Fim de semana terá calor e possibilidade de chuva na Baixada Santista",
+        "source": "Jornal da Orla",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTlf3zVeEqTPcatZejUJIbG9VxfyDCI8JsF7ty_FZwoESyfmzxWvvPoRyv7VE"
+      },
+      {
+        "title": "Previsão do tempo em Santos hoje: veja como fica o clima nesta terça-feira",
         "source": "Terra",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrkceb9uk86VsMn6JzPa1cffI2jSRdu2CzON_l1L8wJGBW06lCgBhZJ1AI8JA"
-      },
-      {
-        "title": "Calor intenso deixa Santos em estado de atenção no litoral de São Paulo",
-        "source": "A Tribuna",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxxkv7CuOMRjLVEz3OQlbAcGbXjlRlHPtxp8-QGDf5lcRgwM5G-2J6wleGRDA"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkx79x1QyK0fepYxL7iThV6vSd21YcNNOtBcaaGY8KBT-Y36pAl61xaNKo7C0"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "slug": "9167a5762ab675ce",
-  "created_at": "2026-12-20T00:27:32.566791+05:30"
+  "created_at": "2026-12-27T11:35:20.729270+05:30",
+  "image": {
+    "path": "images/9167a5762ab675ce.jpg",
+    "image_version": 18,
+    "alt": "Previsão do tempo em Santos: sol, aumento de nuvens e pancadas de chuva",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
+  }
 }

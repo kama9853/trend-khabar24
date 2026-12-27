@@ -1,0 +1,84 @@
+{
+  "title": "Cartaginés avança para a Grande Final contra o Saprissa",
+  "description": "O Cartaginés garantiu sua vaga na Grande Final do campeonato costa-riquenho após confronto decisivo contra a LD Alajuelense.",
+  "category": "Esportes",
+  "image_query": "CS Cartagines vs LD Alajuelense football match",
+  "keywords": [
+    "Cartaginés x Alajuelense",
+    "futebol costa-riquenho",
+    "resultado Cartaginés Alajuelense",
+    "final campeonato costa-riquenho"
+  ],
+  "paragraphs": [
+    "O CS Cartaginés assegurou sua classificação para a Grande Final do futebol da Costa Rica, onde enfrentará o Saprissa. A confirmação da vaga veio após o confronto decisivo contra a LD Alajuelense.",
+    "O técnico Amarini Villatoro comentou sobre o resultado da partida, destacando a contundência do placar alcançado pela equipe. Fontes internacionais reportaram o desfecho do duelo, que definiu o último classificado para a disputa do título nacional."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CR Hoy - Amarini Villatoro: “El marcador es contundente”",
+      "url": "https://crhoy.com/deportes/amarini-villatoro-el-marcador-es-contundente/"
+    },
+    {
+      "title": "Proceso Digital - Cartaginés se clasifica a la Gran Final ante Saprissa en Costa Rica",
+      "url": "https://proceso.hn/cartagines-se-clasifica-a-la-gran-final-ante-saprissa-en-costa-rica/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cartaginés x alajuelense",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 18:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIQR3PZ70NPNnS11i3aZ0yv_WOQy23hoAZaIT7XvTGa0aI0ChmByGWadWPTW4",
+    "source": "CR Hoy",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Amarini Villatoro: “El marcador es contundente”",
+        "source": "CR Hoy",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIQR3PZ70NPNnS11i3aZ0yv_WOQy23hoAZaIT7XvTGa0aI0ChmByGWadWPTW4"
+      },
+      {
+        "title": "CS Cartagines vs LD Alajuelense (1-0) en vivo: horario, alineaciones y marcador",
+        "source": "懂球帝",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCFVlAdkzZMwn1qZRvo_5ZBe16xyZOHN0Ioej70Zc-PTNqz0GcMX7nL8k3nWM"
+      },
+      {
+        "title": "Cartaginés se clasifica a la Gran Final ante Saprissa en Costa Rica",
+        "source": "Proceso Digital",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIAzGQIVuhJy0eNCCPpEQEa5YkPcN-7zHhRKipuX-WAXXhB3VOeZ1jZcTREnk"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "e57555832b8fac4c",
+  "created_at": "2026-12-27T11:37:39.501100+05:30",
+  "image": {
+    "path": "images/e57555832b8fac4c.jpg",
+    "image_version": 18,
+    "alt": "Cartaginés avança para a Grande Final contra o Saprissa",
+    "source": "CR Hoy",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

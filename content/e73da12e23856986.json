@@ -1,32 +1,37 @@
 {
-  "title": "تطورات المشهد السياسي حول عودة الشيخ حسينة",
-  "description": "تقارير إعلامية تتناول الجدل الدائر حول احتمالية عودة رئيسة وزراء بنغلاديش السابقة الشيخ حسينة إلى البلاد وسط ترقب لإعلانات جديدة.",
+  "title": "تضارب الأنباء حول عودة شيخة حسينة إلى بنغلاديش",
+  "description": "تتضارب التصريحات حول احتمالية عودة رئيسة وزراء بنغلاديش السابقة شيخة حسينة، وسط اتهامات سياسية وتوقيفات لعدد من قيادات حزبها في دكا.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka political scene",
+  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka",
   "keywords": [
-    "الشيخ حسينة",
+    "شيخة حسينة",
     "أخبار بنغلاديش",
-    "حزب رابطة عوامي",
-    "السياسة في بنغلاديش"
+    "عودة شيخة حسينة",
+    "سياسة بنغلاديش"
   ],
   "paragraphs": [
-    "تشير تقارير إعلامية إلى وجود حالة من الترقب والجدل بشأن احتمالية عودة رئيسة وزراء بنغلاديش السابقة، الشيخ حسينة، إلى البلاد. وتتداول وسائل إعلام أنباءً متضاربة حول هذا الملف، حيث تشير بعض المصادر إلى عدم وجود نية للعودة في الوقت الراهن مع انتظار إعلانات جديدة.",
-    "في المقابل، تتابع منصات إخبارية أخرى التطورات السياسية المتعلقة بحزب رابطة عوامي، وسط تقارير تتحدث عن ضغوط سياسية متزايدة في بنغلاديش. وتظل هذه الأنباء في إطار المتابعة الإعلامية للوضع السياسي الراهن دون تأكيدات رسمية حول الخطوات القادمة."
+    "أثارت تصريحات منسوبة لرئيسة وزراء بنغلاديش السابقة، شيخة حسينة، حول نيتها العودة إلى البلاد جدلاً واسعاً، حيث وصفت الحكومة الحالية في دكا هذه الأنباء بأنها مجرد دراما سياسية تهدف لاستغلال مشاعر أنصار حزب رابطة عوامي، وفقاً لما نقلته صحيفة 'أناندابازار باتريكا'.",
+    "في المقابل، أفادت تقارير إعلامية أخرى، منها صحيفة 'كالبيلا'، بوجود نفي لاحتمالية عودتها، بينما اعتبر الكاتب محيي الدين أحمد في تصريحات لـ 'ذا بيزنس ستاندرد' أن الحديث عن عودة حسينة هو سيناريو سياسي، في وقت شهدت فيه دكا حملة توقيفات طالت عدداً من قيادات حزبها."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2
+    2,
+    3
   ],
   "sources": [
+    {
+      "title": "Anandabazar Patrika - ‘ফিরছিই’, হাসিনার খোলাচিঠি! গুরুত্ব না দিয়ে ঢাকা বলল, ‘কর্মীআবেগ পুঁজি করে নাটক’! কলকাতা থেকে ফিরেই ধৃত তিন নেতা",
+      "url": "https://www.anandabazar.com/world/sheikh-hasina-reaffirms-about-her-return-to-bangladesh-while-bnp-government-says-entire-thing-is-political-drama-several-awami-league-leaders-arrested-in-dhaka-dgtl/cid/1735715"
+    },
     {
       "title": "কালবেলা - ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
       "url": "https://www.kalbela.com/politics/365274"
     },
     {
-      "title": "Anandabazar Patrika - হাসিনার প্রত্যাবর্তন ঘিরে টানাপড়েন। শুভেন্দুর কর্মসূচি। জাঁকিয়ে শীতের দেখা মিলবে কি। নজরে কী কী",
-      "url": "https://www.anandabazar.com/world/todays-news-headlines-26-december-2026-dgtl/cid/1735491"
+      "title": "The Business Standard - হাসিনার ফেরা একটা নাটক, যার প্রযোজক ভারত: মহিউদ্দিন আহমদ",
+      "url": "https://www.tbsnews.net/bangla/video/news-details-583416"
     }
   ],
   "published": false,
@@ -37,25 +42,30 @@
   "topic": "শেখ হাসিনা",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 26 Dec 2026 00:30:00 -0800",
+  "trend_date": "Sat, 26 Dec 2026 19:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ22HhPWY_le5bdNNjnnI6UlhFfEHh3jacHImfS2yqxz0pHv1-ufXjrPOK6Iw0",
-    "source": "কালবেলা",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdD_3WxuKESyiRbppAd0lJGzo3aQ0W1G7sXMaPAmFWMy_lSuMIbbma2Rpiy5g",
+    "source": "Anandabazar Patrika",
     "publish_allowed": false,
     "related": [
+      {
+        "title": "‘ফিরছিই’, হাসিনার খোলাচিঠি! গুরুত্ব না দিয়ে ঢাকা বলল, ‘কর্মীআবেগ পুঁজি করে নাটক’! কলকাতা থেকে ফিরেই ধৃত তিন নেতা",
+        "source": "Anandabazar Patrika",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdD_3WxuKESyiRbppAd0lJGzo3aQ0W1G7sXMaPAmFWMy_lSuMIbbma2Rpiy5g"
+      },
       {
         "title": "ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
         "source": "কালবেলা",
         "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ22HhPWY_le5bdNNjnnI6UlhFfEHh3jacHImfS2yqxz0pHv1-ufXjrPOK6Iw0"
       },
       {
-        "title": "হাসিনার প্রত্যাবর্তন ঘিরে টানাপড়েন। শুভেন্দুর কর্মসূচি। জাঁকিয়ে শীতের দেখা মিলবে কি। নজরে কী কী",
-        "source": "Anandabazar Patrika",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYXWI_bucxMtmnEdW_RLAG6tmmifp0MqFyDVCnn7rfNzqT3DF8Vwesgbr8uGQ"
+        "title": "হাসিনার ফেরা একটা নাটক, যার প্রযোজক ভারত: মহিউদ্দিন আহমদ",
+        "source": "The Business Standard",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3uRrQRGBwqMzgoVwgJoWv9p-el9D1Ix-oO-wQ9pHTnkEGjABm_qc8Oi9A8sU"
       }
     ]
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "e73da12e23856986",
-  "created_at": "2026-12-26T16:17:46.900853+05:30"
+  "created_at": "2026-12-27T11:32:33.002258+05:30"
 }

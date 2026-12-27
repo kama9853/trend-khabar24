@@ -1,0 +1,71 @@
+{
+  "title": "Search Operation Underway Following Toronto Island Ferry Incident",
+  "description": "Approximately 80 passengers were left stranded on the Toronto Islands following a ferry incident, prompting a search operation and police response.",
+  "category": "News",
+  "image_query": "Toronto Island ferry, Jack Layton Ferry Terminal, Toronto police boat",
+  "keywords": [
+    "Toronto Island ferry incident",
+    "Jack Layton Ferry Terminal",
+    "Toronto Islands stranded passengers",
+    "Toronto police ferry search"
+  ],
+  "paragraphs": [
+    "A search operation was initiated following an incident involving a Toronto Island ferry. According to reports from CBC, CTV News, and CP24, the situation resulted in approximately 80 passengers becoming stranded on the Toronto Islands while attempting to return to the mainland.",
+    "Police were involved in the response to the incident near the Jack Layton Ferry Terminal. While details regarding the nature of the ferry incident remain limited, authorities worked to assist the stranded individuals in reaching the mainland."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CBC - Search conducted after Toronto Islands ferry incident",
+      "url": "https://www.cbc.ca/news/canada/toronto/ferry-toronto-islands-passenger-9.7475226"
+    },
+    {
+      "title": "CTV News - Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+      "url": "https://www.ctvnews.ca/toronto/article/approximately-80-people-stranded-on-toronto-islands-following-incident-near-jack-layton-ferry-terminal/"
+    },
+    {
+      "title": "CP24 - Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
+      "url": "https://www.cp24.com/local/toronto/2026/12/27/around-80-people-stuck-on-toronto-islands-following-ferry-incident-heading-back-to-mainland-police/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "toronto island ferry",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 21:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHYCxF9cfzAyKJSdr_TvxqdNrBNsXdQCG9NQLvtlRVeDTwbTE8sPM_6573Nmk",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Search conducted after Toronto Islands ferry incident",
+        "source": "CBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHYCxF9cfzAyKJSdr_TvxqdNrBNsXdQCG9NQLvtlRVeDTwbTE8sPM_6573Nmk"
+      },
+      {
+        "title": "Approximately 80 people stranded on Toronto Islands following incident near Jack Layton Ferry Terminal",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2I-5S9mVvyf5P0k2ZaPCt3jwQQ8GU7bK-TrvY45DWFydWcdcI0GHdRAfXS8A"
+      },
+      {
+        "title": "Around 80 people stuck on Toronto Islands following ferry incident heading back to mainland: police",
+        "source": "CP24",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_y8eJqRaiOj27hv7fIhP6T28zxyp-HhpNrUjsMzNMmx_h7mgz4J7eNImQrpE"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "15847d61de236381",
+  "created_at": "2026-12-27T11:31:45.057137+05:30"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Montreal braces for potential snow storm as heavy snowfall expected",
+  "description": "Meteorologists are tracking a developing storm system that could bring significant snowfall to Montreal early this week, following a period of unseasonably mild weather.",
+  "category": "Weather",
+  "image_query": "Montreal winter snow storm, snowy street Montreal, winter weather forecast",
+  "keywords": [
+    "snow storm montreal",
+    "Montreal weather forecast",
+    "heavy snow Montreal",
+    "Montreal snowfall warning"
+  ],
+  "paragraphs": [
+    "Montreal residents are being advised to prepare for potential winter weather as reports indicate a storm system is expected to bring heavy snow to the region starting early this week. According to CTV News and other reports, the incoming system has prompted weather alerts for the area.",
+    "While The Weather Network notes that some uncertainty remains regarding the exact impact of the developing storm, multiple sources confirm that significant accumulation is possible. This follows a period where the city experienced a notably mild, grey Christmas season."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Heavy snow expected to start the week",
+      "url": "https://www.ctvnews.ca/montreal/article/heavy-snow-expected-to-start-the-week/"
+    },
+    {
+      "title": "The Weather Network - Developing storm threatens major snowfall, but uncertainty remains - The Weather Network",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS2xjRGM5ZXlQUm14dWZJV2JvNExiWE5iYWhNNE0za05ZbGtocXdFenl5VE54ZkVFTDZ3dzdZcEpFZXQzTlgzU3ZxQlV3a1BDeDU3V1I4UjlxamJ5ZG04d0JSTnhKcWkzV2VFX1NHLXFWUVIzc1VQVXVwYkVISVMtOXhqSXlpeEhyNTNFZlZxakgzVmJzNGZaM3BXcmtJSHhYLVhOaGVNQlRXOXp3Q0hUendvQkxGUW91Yk9tbF9zOXc4OHhiQkJXMjJOR2k?oc=5"
+    },
+    {
+      "title": "arabcanadanews.ca - Air warning in Quebec for snowfall starting Monday.. and Montreal among the affected areas - arabcanadanews.ca",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHF5c3YwRW0yeUxtV1JRVDRjV0hTZ3VIam00ci1XZWhraGNYcEhuUF9KdWREeGFDUnFFeVloVENhWE9RekI2a2xtc2I1MjhfVTAxemFtYnJwNElJRm0xQVRSdnFDVzJKVjFFWlgxd3RNQjJUZ2pTNDFfX0NfM2hVdVJ3endmdTdjUTNiNGFHMEpXYU01ZTN4a3RzeGZtQTE4WUpMRFlZV0lPaG00Y3VhTGFEYjdJRVQ2eFRRem9tSU01TUk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "snow storm montreal",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 26 Dec 2026 20:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWzGazDxqBjyUU_FwUuKAfgf3D59dZVnyUQqAqcCbOTGGwzPy74sqQod6Zhtc",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Heavy snow expected to start the week",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWzGazDxqBjyUU_FwUuKAfgf3D59dZVnyUQqAqcCbOTGGwzPy74sqQod6Zhtc"
+      },
+      {
+        "title": "Hydro-Québec restores power to most customers after Christmas outages across Quebec",
+        "source": "CityNews Montreal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPA7i0KsZkUWI4_QV0GntcMYUf3oWHVymAl3xPYP8FiWPMYqq2Evw6uBNXOnY"
+      },
+      {
+        "title": "Photos: Montreal’s green … white-ish … light-grey Christmas?",
+        "source": "Montreal Gazette",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhjeWBZiqQtJHS1RxAL5GjRK_DwNVbvLCS2sWW-m7OJpAQpAxAzQQU7mVPLe4"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "530a38f8d87c0c4a",
+  "created_at": "2026-12-27T11:25:42.929970+05:30",
+  "image": {
+    "path": "images/530a38f8d87c0c4a.jpg",
+    "image_version": 18,
+    "alt": "Montreal braces for potential snow storm as heavy snowfall expected",
+    "source": "CTV News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 273,
+    "original_height": 185,
+    "output_width": 273,
+    "output_height": 185
+  }
+}

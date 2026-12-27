@@ -1,0 +1,89 @@
+{
+  "title": "Kurioser Porsche-Diebstahl: Täter bringen Schlüssel zurück",
+  "description": "Nach einem Porsche-Diebstahl in Hessen sorgten die Täter für eine Überraschung, indem sie den Schlüssel zurückbrachten. Die Polizei ermittelt.",
+  "category": "Kriminalität",
+  "image_query": "Porsche car police investigation",
+  "keywords": [
+    "Porsche Diebstahl",
+    "Ginsheim-Gustavsburg Polizei",
+    "Auto Diebstahl Hessen",
+    "Porsche Schlüssel zurückgebracht"
+  ],
+  "paragraphs": [
+    "In einem ungewöhnlichen Kriminalfall in Hessen haben Unbekannte einen Porsche entwendet und anschließend den Schlüssel zurückgebracht. Wie unter anderem die Frankfurter Rundschau und News.de berichten, ereignete sich der Vorfall im Raum Ginsheim-Gustavsburg und Rüsselsheim.",
+    "Die Täter hinterließen bei der Rückgabe des Schlüssels zudem eine Nachricht. Die Polizei hat die Ermittlungen zu dem Vorfall aufgenommen, um die Hintergründe der Tat zu klären."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Frankfurter Rundschau - Ungewöhnlicher Kriminalfall: Täter stehlen Porsche – und hinterlassen Zettel mit Botschaft",
+      "url": "https://www.fr.de/hessen/porsche-diebstahl-gross-gerau-taeter-blaulicht-polizei-94654196.html"
+    },
+    {
+      "title": "Hit Radio FFH - Porsche in Rüsselsheim geklaut Diebe sorgen für kuriose Überraschung",
+      "url": "https://www.ffh.de/nachrichten/hessen/suedhessen/488008-porsche-diebe-in-ruesselsheim-sorgen-fuer-kuriose-ueberraschung.html"
+    },
+    {
+      "title": "News.de - Polizei-News Ginsheim-Gustavsburg, 25.12.26: Einbrecher stehlen Porsche und bringen Schlüssel zurück, Polizei sucht Täter - News.de",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTh6YnVjYy11OVZhLU9ZNnV6Ymc2ZHBsNldpM2N6M3Y3d2hZSlEweUhXalppbFpMUkJ5dXdVUU1qS19sallfbEFXODdaLTgwdGoyS0FOUUpkSWFSOUx0U2prdTJ5bHZwS09saUdDc1JIZDMtMjM0ckNjY2dKZTl4WkRBY3JqSlhyXzFnWDJkMHZueGh2cy16ZWtGbDY3TndkczdOVUlkSnhYUThpQXJia1REa2swWENo?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schlüssel",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 26 Dec 2026 20:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-KpshhC4lhOfMkE93pAUIB7qRt4Q1VKf-I4Yy-_pyFsS5OwAQhfLxKXlEzgI",
+    "source": "WA.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Schlüssel zweimal im Schloss drehen? Schlüsseldienst verrät, warum viele ihre Tür falsch abschließen",
+        "source": "WA.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-KpshhC4lhOfMkE93pAUIB7qRt4Q1VKf-I4Yy-_pyFsS5OwAQhfLxKXlEzgI"
+      },
+      {
+        "title": "Ungewöhnlicher Kriminalfall: Täter stehlen Porsche – und hinterlassen Zettel mit Botschaft",
+        "source": "Frankfurter Rundschau",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQALtYyPo4nPA4YYVGPJ5WN80oAd2GooQIHfAeRwzUXVcTGsQDGrCveFJP5fMI"
+      },
+      {
+        "title": "Porsche in Rüsselsheim geklaut Diebe sorgen für kuriose Überraschung",
+        "source": "Hit Radio FFH",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEcwsaBCa6DbZOnLZuH8VrJowk9wDb6pd5-_-ETS6djb6PxgeofkrXVkOI8CU"
+      }
+    ]
+  },
+  "date": "2026-12-27",
+  "slug": "bbd08ab14ac3f000",
+  "created_at": "2026-12-27T11:32:07.109043+05:30",
+  "image": {
+    "path": "images/bbd08ab14ac3f000.jpg",
+    "image_version": 18,
+    "alt": "Kurioser Porsche-Diebstahl: Täter bringen Schlüssel zurück",
+    "source": "WA.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 266,
+    "original_height": 190,
+    "output_width": 266,
+    "output_height": 190
+  }
+}
