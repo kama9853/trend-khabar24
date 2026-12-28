@@ -1,0 +1,71 @@
+{
+  "title": "Vol à la roulotte sur l'A36 : des occupants cambriolés pendant leur sommeil",
+  "description": "Des vacanciers ont été victimes d'un vol à la roulotte alors qu'ils dormaient dans leur camping-car stationné sur une aire de repos de l'autoroute A36.",
+  "category": "Faits divers",
+  "image_query": "A36 motorway, camper van, police investigation, highway rest area",
+  "keywords": [
+    "A36",
+    "vol à la roulotte",
+    "camping-car",
+    "aire de repos Champoux"
+  ],
+  "paragraphs": [
+    "Les occupants d'un camping-car ont été victimes d'un vol à la roulotte alors qu'ils dormaient à bord de leur véhicule. L'incident s'est produit sur une aire de repos située le long de l'autoroute A36, plus précisément sur l'aire de Champoux.",
+    "Plusieurs sources locales, dont L'Est Républicain, maCommune.info et Plein Air, confirment que les faits ont eu lieu pendant la nuit, alors que les victimes se trouvaient à l'intérieur du véhicule."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "maCommune.info - Un camping-car cambriolé pendant le sommeil de ses occupants sur l’aire de Champoux",
+      "url": "https://www.macommune.info/un-camping-car-cambriole-pendant-le-sommeil-de-ses-occupants-sur-laire-de-champoux/"
+    },
+    {
+      "title": "L'Est Républicain - Pendant qu’ils dorment dans leur camping-car sur une aire de repos de l'A36, ils sont victimes d’un vol à la roulotte",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/28/a36-pendant-qu-ils-dorment-dans-leur-camping-car-ils-sont-victimes-d-un-vol-a-la-roulotte"
+    },
+    {
+      "title": "Plein Air - A36 : un camping-car cambriolé pendant le sommeil de ses occupants",
+      "url": "https://www.pleinair.net/actualites/item/22820-a36-un-camping-car-cambriole-pendant-le-sommeil-de-ses-occupants"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "a36",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 28 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd-VgIhFE292WRiHTRHYHDtWx-u95Zx9F1UDim-vtJPa6xtU5rUIQblW9r0-k",
+    "source": "maCommune.info",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un camping-car cambriolé pendant le sommeil de ses occupants sur l’aire de Champoux",
+        "source": "maCommune.info",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd-VgIhFE292WRiHTRHYHDtWx-u95Zx9F1UDim-vtJPa6xtU5rUIQblW9r0-k"
+      },
+      {
+        "title": "Pendant qu’ils dorment dans leur camping-car sur une aire de repos de l'A36, ils sont victimes d’un vol à la roulotte",
+        "source": "L'Est Républicain",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwkuZ6sixHizb2nNrGM16mFQD02Ynd1V_2uSl-UJQIALyJBTUqFRmO9p3drHI"
+      },
+      {
+        "title": "A36 : un camping-car cambriolé pendant le sommeil de ses occupants",
+        "source": "Plein Air",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTflNpdoTUns7hjlh0HJEncdC-Z3XvPdfHv7fYEXMlJw0CDH1vyUyDTe7Y93kI"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "6284e88e1d21b975",
+  "created_at": "2026-12-28T18:35:48.413808+05:30"
+}

@@ -1,0 +1,89 @@
+{
+  "title": "مواجهة بريزبان هيت وأديلايد سترايكرز في دوري بيغ باش",
+  "description": "تغطية لمباراة الكريكيت بين فريقي بريزبان هيت وأديلايد سترايكرز ضمن منافسات دوري بيغ باش، مع تسليط الضوء على أحداث اللقاء المثير.",
+  "category": "رياضة",
+  "image_query": "Brisbane Heat vs Adelaide Strikers cricket match Gabba",
+  "keywords": [
+    "بريزبان هيت ضد أديلايد سترايكرز",
+    "دوري بيغ باش للكريكيت",
+    "نتائج مباريات الكريكيت",
+    "مباراة بريزبان هيت وأديلايد سترايكرز"
+  ],
+  "paragraphs": [
+    "شهدت مواجهة الكريكيت بين فريقي بريزبان هيت وأديلايد سترايكرز ضمن منافسات دوري بيغ باش (BBL) أحداثاً مثيرة، حيث وصفت تقارير إعلامية اللقاء بأنه انتهى بنتيجة متقاربة في اللحظات الأخيرة على ملعب غابا.",
+    "وأشارت تقارير صادرة عن 'فوكس سبورتس' إلى حدوث تراجع في الأداء خلال المباراة، بينما تابعت منصات رياضية مثل 'بي بي سي' و'كريكباز' تفاصيل اللقاء والنتائج المباشرة للمواجهة التي جمعت الفريقين."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
+      "url": "https://www.bbc.com/sport/cricket/live/c65y1l5xjk3vt"
+    },
+    {
+      "title": "Cricbuzz - Curran holds nerve in final-ball thriller at Gabba",
+      "url": "https://www.cricbuzz.com/cricket-news/141455/curran-holds-nerve-in-final-ball-thriller-at-gabba"
+    },
+    {
+      "title": "Fox Sports - 'That is a shocker': Nightmare 31-run meltdown stuns as unwanted history made - BBL LIVE",
+      "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl-2026-brisbane-heat-v-adelaide-strikers-how-to-watch-start-time-live-blog-team-news-video-highlights/1m35kpr7hlw7t1b61d2enukctk"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "brisbane heat vs adelaide strikers standings",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQFHeWDKD7M-Gy1Ljww3mXWU7UinfGfksb-Qp6gpI3LoCmKNFJdnRubsCa8dY",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQFHeWDKD7M-Gy1Ljww3mXWU7UinfGfksb-Qp6gpI3LoCmKNFJdnRubsCa8dY"
+      },
+      {
+        "title": "Curran holds nerve in final-ball thriller at Gabba",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SNqdnxfBdELQKmDItpTC1L_Ydj0PZuqBk9YYdsjwHqIxQkyvBWN_3tjv5fU"
+      },
+      {
+        "title": "'That is a shocker': Nightmare 31-run meltdown stuns as unwanted history made - BBL LIVE",
+        "source": "Fox Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgXlOHfDq5vAR1lIo_ytB5oMwNx-l5xMD_DiAMyAcigu3_TwPInw6dhF655C0"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "9bfc5cf8d201a01b",
+  "created_at": "2026-12-28T18:43:07.067509+05:30",
+  "image": {
+    "path": "images/9bfc5cf8d201a01b.jpg",
+    "image_version": 18,
+    "alt": "مواجهة بريزبان هيت وأديلايد سترايكرز في دوري بيغ باش",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

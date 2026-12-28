@@ -1,0 +1,85 @@
+{
+  "title": "Vonovia-Chef schlägt Kopplung von Mieten an das Einkommen vor",
+  "description": "Der Vorstandsvorsitzende von Vonovia bringt eine stärkere Koppelung der Mieten an das Einkommen der Mieter ins Gespräch.",
+  "category": "Wirtschaft",
+  "image_query": "Vonovia office building, real estate, apartment complex, city housing",
+  "keywords": [
+    "Vonovia Mieten",
+    "Einkommen Miete Kopplung",
+    "Wohnungsmarkt Deutschland",
+    "Vonovia Vorstand",
+    "Mietpreise Einkommen"
+  ],
+  "paragraphs": [
+    "Der Vorstandsvorsitzende des Immobilienkonzerns Vonovia hat den Vorschlag geäußert, die Mietpreise stärker an das Einkommen der Mieter zu koppeln. Über diesen Vorstoß berichteten unter anderem das Handelsblatt und Finanzen.net.",
+    "Der Vorschlag löste bereits Debatten aus, wobei sich die Diskussionen auch auf die allgemeine Wohnungskrise und die Rolle großer Immobilienunternehmen konzentrieren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Handelsblatt - Immobilien: Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+      "url": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln-01/100280436.html"
+    },
+    {
+      "title": "Finanzen.net - Vonovia-Chef will Mieten an Einkommen koppeln - Finanzen.net",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVhOWVpjUElZbVJMVThiYldWc0VZd0pXV0JNOUs0WDJudERwSzRpTVFqYW5ZNE9jenh2b0lrUV9qdGhjWm9xeWtkbjVtdnVPemF6RVVMcjFGbUpuNWhUZW1maUlnd3dhR2tMMGk0a2o4WjBiNUJ4N25lVFJnYmhQbkxMdTF2cUlZTE9OaFRnRXRfa3BfRzJnMGlHcHVJWGJvUDh4OElmTndCWDI4TFF5WTRUblkyM3VNN0E?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "einkommen",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLg_ecRIAYvZKalnmsdtvmdRIsbbWT3oZUVg9XqDWMLn-9aTBDk9nq7fUfB5Q",
+    "source": "Handelsblatt",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Immobilien: Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+        "source": "Handelsblatt",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLg_ecRIAYvZKalnmsdtvmdRIsbbWT3oZUVg9XqDWMLn-9aTBDk9nq7fUfB5Q"
+      },
+      {
+        "title": "„Mit Linken ist keine Marktwirtschaft zu machen“: Leser debattieren zu Berliner Wohnungskrise und Vonovia",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzT9lWjv6TN2aXSjWkgju7Pyo_QpdZ9S6_M7gQeSqsGKf-0EiVWSG2SGpP1so"
+      },
+      {
+        "title": "Luka Mucic: Vonovia-Chef Mucic lehnt Gespräch mit der Linken ab",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU4TwISxAtNSdgSxy1qRo3aL1Hd4007l_lr75bYpl5MXnLYDMmg2zFBzxjmQU"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "445e6fd55ba3efa6",
+  "created_at": "2026-12-28T18:50:27.218982+05:30",
+  "image": {
+    "path": "images/445e6fd55ba3efa6.jpg",
+    "image_version": 18,
+    "alt": "Vonovia-Chef schlägt Kopplung von Mieten an das Einkommen vor",
+    "source": "Handelsblatt",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

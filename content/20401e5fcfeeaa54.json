@@ -1,0 +1,66 @@
+{
+  "title": "Health authorities recall CBD vape products following reports of intoxication",
+  "description": "Public health officials in Spain have ordered the immobilization of specific CBD vape models after five individuals reported symptoms of intoxication.",
+  "category": "Health",
+  "image_query": "vape pen, electronic cigarette, health warning, medical safety",
+  "keywords": [
+    "CBD vape recall",
+    "intoxication reports",
+    "vape safety Spain",
+    "health alert CBD products"
+  ],
+  "paragraphs": [
+    "Public health authorities in Spain have initiated a recall of specific CBD vape models following five reported cases of suspected intoxication in Logroño. The General Directorate of Public Health has ordered the immobilization of these products to prevent further health risks.",
+    "According to reports from Euronews and Demócrata, the investigation into the safety of these electronic cigarettes is ongoing. Authorities have taken these precautionary measures to ensure consumer safety while the potential causes of the reported intoxications are evaluated."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Euronews.com - Espagne : un lot de vapoteuses au CBD retiré après cinq suspicions d’intoxication",
+      "url": "https://fr.euronews.com/2026/12/27/la-direction-generale-de-la-sante-publique-retire-des-vapes-a-logrono-apres-cinq-intoxicat"
+    },
+    {
+      "title": "Demócrata - La santé ordonne de immobiliser quatre modèles de vapoteurs après cinq intoxications possibles à Logroño",
+      "url": "https://www.democrata.es/fr/sante/la-sante-ordonne-de-immobiliser-quatre-modeles-de-cigarettes-electroniques-apres-cinq-intoxications-possibles-a-logrono/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "intoxication",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsOdW_TLnmabQYILPgEvi9OpKWw_89kqadscSjXpF7avuqKlFVVdiuMnnCbH8",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "République dominicaine | Un taux d’intoxications alimentaires « constamment élevé »",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsOdW_TLnmabQYILPgEvi9OpKWw_89kqadscSjXpF7avuqKlFVVdiuMnnCbH8"
+      },
+      {
+        "title": "Espagne : un lot de vapoteuses au CBD retiré après cinq suspicions d’intoxication",
+        "source": "Euronews.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNSEAcyHqJshUNki4KhdXc_KIa7z1k0WbeBONO0SBRjVvXAcqPZ87ewslacQA"
+      },
+      {
+        "title": "La santé ordonne de immobiliser quatre modèles de vapoteurs après cinq intoxications possibles à Logroño",
+        "source": "Demócrata",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxITh-We_rnnoiuczWTF_IftQ8phSbO7zDp5C-ejuRs9dK8jll9NJ1yIwEAQo"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "20401e5fcfeeaa54",
+  "created_at": "2026-12-28T18:37:31.242321+05:30"
+}

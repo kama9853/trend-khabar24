@@ -1,0 +1,84 @@
+{
+  "title": "إيدن ماركرم يقدم اعتذاراً بعد إصابة مشجع بمضربه",
+  "description": "قدم لاعب الكريكيت إيدن ماركرم اعتذاراً رسمياً بعد حادثة عرضية أدت إلى إصابة أحد المشجعين بمضربه خلال مباراة.",
+  "category": "رياضة",
+  "image_query": "Aiden Markram cricket player",
+  "keywords": [
+    "إيدن ماركرم",
+    "أخبار الكريكيت",
+    "إصابة مشجع بمضرب كريكيت",
+    "اعتذار إيدن ماركرم"
+  ],
+  "paragraphs": [
+    "قدم لاعب الكريكيت إيدن ماركرم اعتذاراً رسمياً عقب حادثة عرضية تسببت في إصابة أحد المشجعين بمضربه، وفقاً لما ذكرته تقارير إعلامية من 'كريسينفو' و'بي بي سي'.",
+    "تأتي هذه الواقعة في وقت يواجه فيه اللاعب تحديات في أدائه الرياضي، حيث أشارت مصادر أخرى إلى تراجع في حظوظه ومستواه الفني خلال المباريات الأخيرة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - Markram issues apology after accidentally hitting fan with bat",
+      "url": "https://www.cricinfo.com/story/eng-vs-sa-2nd-test-markram-issues-apology-after-accidentally-hitting-fan-with-bat-1568558"
+    },
+    {
+      "title": "BBC - South Africa apology after Markram's bat hits fan",
+      "url": "https://www.bbc.com/sport/cricket/articles/cq233ngvy10go"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aiden markram",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 02:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF1dnuaqyD6TUhJCnBEUEevngT-g2Jj0PLOwlNQCsAHbGsmIi14qQ_Zjp4vyg",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Markram issues apology after accidentally hitting fan with bat",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF1dnuaqyD6TUhJCnBEUEevngT-g2Jj0PLOwlNQCsAHbGsmIi14qQ_Zjp4vyg"
+      },
+      {
+        "title": "South Africa apology after Markram's bat hits fan",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuAqDKuQhOVy82BpJ22nOonlacTQfBIBb29GxMhLvNc952G7ThcjVEl0seyfc"
+      },
+      {
+        "title": "A strangle down the legside, a DRS review and a freak accident. Aiden Markram is all out of luck",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkCMgtkURWjtDLSbaO6Cp1v6UCK7Q99MWtXyemTmSAkxmV1lyZxVmr-RWbUZs"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "8096e3364793e5c4",
+  "created_at": "2026-12-28T18:54:45.813216+05:30",
+  "image": {
+    "path": "images/8096e3364793e5c4.jpg",
+    "image_version": 18,
+    "alt": "إيدن ماركرم يقدم اعتذاراً بعد إصابة مشجع بمضربه",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

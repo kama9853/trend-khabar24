@@ -1,0 +1,81 @@
+{
+  "title": "Mistral AI Reports Security Incident Affecting Vibe Platform Users",
+  "description": "Mistral AI has confirmed a security incident occurred in November, leading to a delayed notification for users of its Vibe platform regarding potential data exposure.",
+  "category": "Technology",
+  "image_query": "Mistral AI logo, cybersecurity, data breach, server room",
+  "keywords": [
+    "Mistral AI cyberattaque",
+    "Mistral Vibe security incident",
+    "Mistral AI data breach",
+    "cybersecurity news Canada"
+  ],
+  "paragraphs": [
+    "French artificial intelligence company Mistral AI has confirmed that its Vibe platform was the target of a security incident in November. According to reports from France 24 and TV5Monde, the company has since implemented measures to strengthen its platform's security infrastructure.",
+    "While the incident occurred in November, some users were reportedly notified of the intrusion approximately 50 days later. Sources including ActuIA and Pasquale Pillitteri indicate that the breach may have impacted API keys and tokens, prompting recommendations for users to update their credentials."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Fuites Infos - Mistral AI : cyberattaque sur Vibe, des utilisateurs prévenus 50 jours après",
+      "url": "https://fuitesinfos.fr/article/2026-12-24-mistral-ai"
+    },
+    {
+      "title": "France 24 - \"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+      "url": "https://www.france24.com/fr/info-en-continu/20261227-incident-de-s%C3%A9curit%C3%A9-en-novembre-chez-mistral-qui-a-depuis-renforc%C3%A9-sa-plateforme"
+    },
+    {
+      "title": "Pasquale Pillitteri - Attaque contre Mistral Vibe, les clés API et jetons à changer",
+      "url": "https://pasqualepillitteri.it/fr/news/48649/attaque-mistral-vibe-cles-api-jetons"
+    },
+    {
+      "title": "ActuIA - Mistral AI warns some Vibe users of an intrusion in early November - ActuIA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclhWcWtENkN6TU02VFpIM2FLLV9Fck4yaGRwMVVRYWMtNDNxN0JIZUVVSU9Gb1RaMkFEVm1FUmppZHhjTUlCaU55VS1seGQyYXpOV2hoaDFldnlYVm5reVFZam1JYUNzbGxhS1FPZ1FHeEpDRUxKUlVkS0g0bXdYVTRfei1DZVpiMDA5Sk5vZmMtaFhpd1BZOHlHRlNCZ2s?oc=5"
+    },
+    {
+      "title": "tv5monde - \"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme - tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFEwdEs2Um0wMkhiVmVzcXVSOXJCbTdIZkJQUnJmRDZGOFo0U3FVaUNuWUs3b1JQbC1oVkpzVzVxZ3lGZk5DODQ1Q3FzWnc2UXVpRl8yNHRGdWFWYjJEMFI2Q01rbVB4cmRQeHRHX0ZzRHowREpCOHlPZE13N2FhSk1WX0JzRDRQaS10ckFoTGNsejN1cExIYmJlR2VqSFlCMWNaMXdhRDhaRFpPMjRSV2UzUlMxRGhfamFuanFLeFpoenVhRVRpZQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 28 Dec 2026 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNQIq7YpOYHv_NzqOeytEVUk00CEKUUnXQC8xP3S1ZqpIEx_Tr6SMzQppHMO8",
+    "source": "Fuites Infos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mistral AI : cyberattaque sur Vibe, des utilisateurs prévenus 50 jours après",
+        "source": "Fuites Infos",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNQIq7YpOYHv_NzqOeytEVUk00CEKUUnXQC8xP3S1ZqpIEx_Tr6SMzQppHMO8"
+      },
+      {
+        "title": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+        "source": "France 24",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUUUPSd_MezLp5_bTCJou3fchHtqLPAeaI2bm_0E7xYbJPNeSXs_eAmsEvu3k"
+      },
+      {
+        "title": "Attaque contre Mistral Vibe, les clés API et jetons à changer",
+        "source": "Pasquale Pillitteri",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGFnNT_4t2FewvR_4iBeuq20Iq2MhC1tORDUMqP_7idOWpzXw3XU9woLRE2pg"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "2e58b1df27016b45",
+  "created_at": "2026-12-28T18:29:59.613282+05:30"
+}

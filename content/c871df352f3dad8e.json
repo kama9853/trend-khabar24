@@ -1,0 +1,89 @@
+{
+  "title": "ESPN Coverage of NFL Week 16 and Recent Broadcasting Errors",
+  "description": "A look at ESPN's coverage of the 2026 NFL Week 16 playoff race and recent reports regarding a broadcasting error involving Charlie Woods.",
+  "category": "Sports",
+  "image_query": "ESPN logo, NFL football game, sports broadcasting studio",
+  "keywords": [
+    "ESPN NFL Week 16",
+    "NFL playoff race 2026",
+    "ESPN Charlie Woods mistake",
+    "NFL Week 16 recap"
+  ],
+  "paragraphs": [
+    "ESPN provided extensive coverage of the 2026 NFL season's Week 16, highlighting a competitive playoff race as teams like the Kansas City Chiefs, Chicago Bears, and Buffalo Bills secured key results. The network's analysis of the league-wide action aligns with broader reporting from the NFL and The New York Times, which noted that the late-season games have exposed significant challenges for several AFC contenders.",
+    "In separate developments, Golfmagic reported that ESPN faced criticism following a broadcasting error involving Charlie Woods during Tiger Woods' return to the TGL. The network has not issued a formal statement regarding the incident."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Playoff Picture is getting Spicy: Chiefs Shut Down 49ers, Bears Survive & Bills Deliver. Week 16 Recap | Leaguewide | ESPN",
+      "url": "https://www.espn.com/radio/play/_/id/50899514"
+    },
+    {
+      "title": "The New York Times - NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues",
+      "url": "https://www.nytimes.com/athletic/7893477/2026/12/28/nfl-week-16-takeaways-winners-losers/"
+    },
+    {
+      "title": "Golfmagic - ESPN makes embarrassing Charlie Woods mistake during Tiger Woods' TGL return - Golfmagic",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnJfUWFlRWhtTTJiNW9idTlqeEl5cklFNnRkQktKaWJCRUlTckN4Yi15RE9JLUNXRy1vUWx6SzJOSENob1RkLUtuQjZyTGNOZUcxWWpPV2wwenRfLWJQOERrOGw0alVvNXV2UVRsY3MzX0EyUlc4ZVp1SklvdUd0Q0ZHcDE5aFFNdVFZZC1XZ1ZlbzhwbGJrVXFxVC1lRmp0QV9NVzJtcGJrN01mVXQ0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "espn",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfsIqaxFka0UHfADoaVhB9wsZz5shi1bY7jiac40F5Br_Cpq7ieHUmMgqLqr4",
+    "source": "NFL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "2026 NFL season, Week 16: What We Learned from Sunday's games",
+        "source": "NFL.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfsIqaxFka0UHfADoaVhB9wsZz5shi1bY7jiac40F5Br_Cpq7ieHUmMgqLqr4"
+      },
+      {
+        "title": "Playoff Picture is getting Spicy: Chiefs Shut Down 49ers, Bears Survive & Bills Deliver. Week 16 Recap | Leaguewide | ESPN",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1Yy8OIvcMjoX9g2gxceOGq3wcQQipdgpngfVtSXnM-unUYqjJCsR1cE0748"
+      },
+      {
+        "title": "NFL Wake-up Call: Week 16 exposes ugly AFC playoff race and contenders with issues",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYMGS2wK0FnEIyapm4t_414h3jxdqrKGU3oNS6hmugFB71ft09760rWbNmfOg"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "c871df352f3dad8e",
+  "created_at": "2026-12-28T18:50:18.032495+05:30",
+  "image": {
+    "path": "images/c871df352f3dad8e.jpg",
+    "image_version": 18,
+    "alt": "ESPN Coverage of NFL Week 16 and Recent Broadcasting Errors",
+    "source": "NFL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

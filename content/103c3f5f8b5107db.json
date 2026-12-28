@@ -1,0 +1,89 @@
+{
+  "title": "Deutsche Telekom Aktie: Kurs zeigt sich am Vormittag freundlich",
+  "description": "Die Aktie der Deutschen Telekom verzeichnet am Vormittag Kursgewinne. Analysten der HSBC sehen weiteres Potenzial für einen Ausbruch.",
+  "category": "Finanzen",
+  "image_query": "Deutsche Telekom stock market ticker, Frankfurt Stock Exchange, T-Aktie",
+  "keywords": [
+    "Deutsche Telekom Aktie",
+    "T-Aktie Kurs",
+    "Telekom Aktie Analyse",
+    "HSBC Telekom Aktie"
+  ],
+  "paragraphs": [
+    "Die Aktie der Deutschen Telekom zeigt sich am Vormittag des 28. Dezember 2026 mit einer positiven Tendenz. Wie Finanzen.net berichtet, befindet sich das Wertpapier in einer Aufwärtsbewegung.",
+    "Begleitet wird die aktuelle Marktlage von Einschätzungen der HSBC, die das Potenzial für einen Ausbruch der Aktie als in Reichweite liegend bewertet. Weitere Details zur Kapitalmarktinformation wurden zudem von der Deutschen Telekom AG veröffentlicht."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Finanzen.net - Deutsche Telekom Aktie News: Deutsche Telekom am Vormittag im Aufwind",
+      "url": "https://www.finanzen.net/nachricht/aktien/deutsche_telekom-aktie-kursbewegung-28-12-2026-11210125"
+    },
+    {
+      "title": "Finanztrends - Deutsche Telekom Aktie: HSBC sieht den Ausbruch in Reichweite",
+      "url": "https://www.finanztrends.de/news/deutsche-telekom-aktie-hsbc-sieht-ausbruch-in-reichweite/"
+    },
+    {
+      "title": "TradingView - Deutsche Telekom AG: Veröffentlichung einer Kapitalmarktinformation",
+      "url": "https://de.tradingview.com/news/eqs:ef651d763600c:0/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "t-aktie",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS_kWBMGrj21b7txCMoDAmWXmDzSkNovSXA9BZuTS10NlMAFfbCebzmiYwQEk",
+    "source": "Finanzen.net",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Deutsche Telekom Aktie News: Deutsche Telekom am Vormittag im Aufwind",
+        "source": "Finanzen.net",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS_kWBMGrj21b7txCMoDAmWXmDzSkNovSXA9BZuTS10NlMAFfbCebzmiYwQEk"
+      },
+      {
+        "title": "Deutsche Telekom Aktie: HSBC sieht den Ausbruch in Reichweite",
+        "source": "Finanztrends",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeiTfg9jKLrUa6EUwQ2Ra0UcfhxzAg3m79K168uhtMyXdLkoc7yCS2sFIVAms"
+      },
+      {
+        "title": "Deutsche Telekom AG: Veröffentlichung einer Kapitalmarktinformation",
+        "source": "TradingView",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "103c3f5f8b5107db",
+  "created_at": "2026-12-28T18:42:01.178872+05:30",
+  "image": {
+    "path": "images/103c3f5f8b5107db.jpg",
+    "image_version": 18,
+    "alt": "Deutsche Telekom Aktie: Kurs zeigt sich am Vormittag freundlich",
+    "source": "Finanzen.net",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 332,
+    "original_height": 152,
+    "output_width": 332,
+    "output_height": 152
+  }
+}
