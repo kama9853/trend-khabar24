@@ -1,0 +1,89 @@
+{
+  "title": "NBA：ウルブズのジョナサン・クミンガが古巣ウォリアーズ戦で負傷",
+  "description": "NBAのミネソタ・ティンバーウルブズに所属するジョナサン・クミンガ選手が、古巣ゴールデンステート・ウォリアーズとの試合中に肩を負傷し、途中退場しました。",
+  "category": "スポーツ",
+  "image_query": "Jonathan Kuminga Minnesota Timberwolves basketball game",
+  "keywords": [
+    "ジョナサン・クミンガ",
+    "ティンバーウルブズ",
+    "ウォリアーズ",
+    "NBA 負傷"
+  ],
+  "paragraphs": [
+    "NBAのミネソタ・ティンバーウルブズに所属するジョナサン・クミンガ選手が、古巣であるゴールデンステート・ウォリアーズとの試合中に肩を負傷し、途中退場したことがESPNおよびStar Tribuneの報道で明らかになりました。",
+    "同選手については、別の情報源であるFantasyProsにおいて足の負傷により金曜日の試合を欠場することが報じられており、負傷箇所に関する情報が混在しています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
+      "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
+    },
+    {
+      "title": "Star Tribune - Live: Jonathan Kuminga injured as Wolves try to rebound from Christmas Day loss",
+      "url": "https://www.startribune.com/minnesota-timberwolves-golden-state-warrio-score-today-nba-western-conference-lamelo-ball-stats/601946211"
+    },
+    {
+      "title": "FantasyPros - Jonathan Kuminga (foot) ruled out Friday",
+      "url": "https://www.fantasypros.com/nba/news/629090/jonathan-kuminga-foot-ruled-out-friday.php"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "warriors vs timberwolves",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 19:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdwtEG5aTSaNlp2iiY6-fZQvkvPTcGPDRWPzn5KTWYmT6CU1u7s0l0lCIoAzM",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdwtEG5aTSaNlp2iiY6-fZQvkvPTcGPDRWPzn5KTWYmT6CU1u7s0l0lCIoAzM"
+      },
+      {
+        "title": "Live: Jonathan Kuminga injured as Wolves try to rebound from Christmas Day loss",
+        "source": "Star Tribune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT1PTZiMQEf5vXwGWy00T8lkW_7gjMWXm16zaaoYTdTPbP1DpZaSIFXTJzZa8"
+      },
+      {
+        "title": "Jonathan Kuminga (foot) ruled out Friday",
+        "source": "FantasyPros",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQCvEMh01u9rwz1m9Gzjab8H9WbUHWVaWVXwcAjt1p66LM6DsLjfKBuu14lPM"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "74506cff864a4a19",
+  "created_at": "2026-12-28T09:54:40.756602+05:30",
+  "image": {
+    "path": "images/74506cff864a4a19.jpg",
+    "image_version": 18,
+    "alt": "NBA：ウルブズのジョナサン・クミンガが古巣ウォリアーズ戦で負傷",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "XAUUSD: सोने की कीमतों में उतार-चढ़ाव, फेडरल रिजर्व की नीतियों का असर",
+  "description": "अंतरराष्ट्रीय बाजार में सोने (XAUUSD) की कीमतों में फेडरल रिजर्व की ब्याज दरों को लेकर अनिश्चितता और डॉलर के उतार-चढ़ाव का असर देखा जा रहा है।",
+  "category": "Business",
+  "image_query": "gold bars trading charts financial market",
+  "keywords": [
+    "XAUUSD",
+    "सोने की कीमत",
+    "Gold price today",
+    "फेडरल रिजर्व",
+    "अंतरराष्ट्रीय बाजार में सोना"
+  ],
+  "paragraphs": [
+    "अंतरराष्ट्रीय बाजार में सोने (XAUUSD) की कीमतों में मिला-जुला रुख देखने को मिल रहा है। इकोनॉमिक टाइम्स की रिपोर्ट के अनुसार, फेडरल रिजर्व द्वारा ब्याज दरें बढ़ाने की संभावनाओं के चलते सोने की कीमतों में कुछ गिरावट दर्ज की गई है।",
+    "वहीं, किटको (Kitco) और एफएक्सस्ट्रीट (FXStreet) की रिपोर्ट के अनुसार, अमेरिकी डॉलर में नरमी और इक्विटी बाजार में तेजी के बीच सोने की कीमतों में सुधार भी देखा गया है। हालांकि, फेडरल रिजर्व का रुख अभी भी सोने की कीमतों के लिए एक चुनौती बना हुआ है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "bfsi.economictimes.indiatimes.com - Gold slips as Fed rate-hike bets dampen appeal",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/gold-slips-as-fed-rate-hike-bets-dampen-appeal/137095084"
+    },
+    {
+      "title": "Kitco - Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+    },
+    {
+      "title": "FXStreet - Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+      "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "xauusd",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKGV7K4MMqBW778NsJJ7YOu28XL-Px3ji51f6H8HsxJGuSAX4sQbkBA-qQDyE",
+    "source": "bfsi.economictimes.indiatimes.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Gold slips as Fed rate-hike bets dampen appeal",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKGV7K4MMqBW778NsJJ7YOu28XL-Px3ji51f6H8HsxJGuSAX4sQbkBA-qQDyE"
+      },
+      {
+        "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+        "source": "Kitco",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
+      },
+      {
+        "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
+        "source": "FXStreet",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjlB-8VVWLFILA68018-RC1K7O-cvmQwJ_u9My98Q2OLxKnrJM55BZZT0FEK0"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "447ff21c2ab2a4ed",
+  "created_at": "2026-12-28T09:44:20.707597+05:30",
+  "image": {
+    "path": "images/447ff21c2ab2a4ed.jpg",
+    "image_version": 18,
+    "alt": "XAUUSD: सोने की कीमतों में उतार-चढ़ाव, फेडरल रिजर्व की नीतियों का असर",
+    "source": "bfsi.economictimes.indiatimes.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

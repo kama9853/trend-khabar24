@@ -1,0 +1,85 @@
+{
+  "title": "Calgary Flames Defeat Vancouver Canucks in Recent NHL Matchup",
+  "description": "The Calgary Flames secured a victory against the Vancouver Canucks, ending a five-game losing streak in a competitive NHL game.",
+  "category": "Sports",
+  "image_query": "Calgary Flames vs Vancouver Canucks NHL game",
+  "keywords": [
+    "Calgary Flames",
+    "Vancouver Canucks",
+    "NHL game results",
+    "LNH",
+    "hockey news Canada"
+  ],
+  "paragraphs": [
+    "The Calgary Flames ended their five-game losing streak with a victory over the Vancouver Canucks. According to reports from Sportsnet and NHL.com, the game was a fiercely contested matchup that concluded with a go-ahead goal by Middleton.",
+    "While the Flames celebrated the win, other NHL-related developments include reports of player performance shifts and ongoing trade market discussions involving teams in the West."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Sportsnet.ca - Takeaways: Canucks fall to Flames in fiercely contested game",
+      "url": "https://www.sportsnet.ca/nhl/article/takeaways-canucks-fall-to-flames-in-fiercely-contested-game/"
+    },
+    {
+      "title": "NHL.com - Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
+      "url": "https://www.nhl.com/news/vancouver-canucks-calgary-flames-game-recap-december-26-2026"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lnh",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Sun, 27 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLH1JtFUsBdinJI3UT6r7mSBCT3UUlWGRgsErZI9FePN5InjTA44gWh0ZAaU0",
+    "source": "Sportsnet.ca",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Takeaways: Canucks fall to Flames in fiercely contested game",
+        "source": "Sportsnet.ca",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLH1JtFUsBdinJI3UT6r7mSBCT3UUlWGRgsErZI9FePN5InjTA44gWh0ZAaU0"
+      },
+      {
+        "title": "Simon Nemec stepping up for Calgary Flames",
+        "source": "Global News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbxv0wZ4oOmWbkzw2AZTXcJyQ5gSzA6Xm61zVE_Wt7NR0zeBasQmDoT78iY3w"
+      },
+      {
+        "title": "Middleton’s go-ahead goal helps Flames top Canucks to end five-game skid",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4b2yyCSFAvWf414WHJDEdKTgv6raULa2TsVOHgj7S8_Fg50Oqiqh2j0kRuco"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "7d171544f92b3ad5",
+  "created_at": "2026-12-28T09:32:52.583815+05:30",
+  "image": {
+    "path": "images/7d171544f92b3ad5.jpg",
+    "image_version": 18,
+    "alt": "Calgary Flames Defeat Vancouver Canucks in Recent NHL Matchup",
+    "source": "Sportsnet.ca",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

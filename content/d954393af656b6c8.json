@@ -1,0 +1,76 @@
+{
+  "title": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তন ঘিরে বাংলাদেশে অস্থিরতা ও সহিংসতা",
+  "description": "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনকে কেন্দ্র করে বাংলাদেশের বিভিন্ন স্থানে অস্থিরতা ও সহিংসতার খবর পাওয়া গেছে। যশোর ও গোপালগঞ্জসহ বিভিন্ন এলাকায় সংঘর্ষের ঘটনা ঘটেছে।",
+  "category": "জাতীয়",
+  "image_query": "Bangladesh political unrest, Sheikh Hasina return, protest in Bangladesh",
+  "keywords": [
+    "শেখ হাসিনা",
+    "বাংলাদেশ অস্থিরতা",
+    "যশোর সহিংসতা",
+    "রাজনৈতিক পরিস্থিতি"
+  ],
+  "paragraphs": [
+    "শেখ হাসিনার সম্ভাব্য প্রত্যাবর্তনকে কেন্দ্র করে বাংলাদেশের বিভিন্ন স্থানে অস্থিরতা ও সহিংসতার খবর পাওয়া গেছে। দ্য ডেইলি স্টারের প্রতিবেদন অনুযায়ী, যশোরে আওয়ামী লীগের হামলায় একজন ডিবি কর্মকর্তা নিহত এবং পাঁচজন আহত হয়েছেন।",
+    "আন্তর্জাতিক সংবাদমাধ্যম আল জাজিরা ও বিবিসির তথ্যমতে, হাসিনার প্রত্যাবর্তনের ঘোষণাকে কেন্দ্র করে দেশের সীমান্ত এলাকাগুলোতে অস্থিরতা বাড়ছে। এছাড়া গোপালগঞ্জেও আওয়ামী লীগের সহিংসতার খবর পাওয়া গেছে বলে বিডিটুডে উল্লেখ করেছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera - Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
+    },
+    {
+      "title": "BBC - Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.com/news/articles/cqrkk011ggjno"
+    },
+    {
+      "title": "The Daily Star - DB officer killed, five injured in Awami League attack in Jashore: Police",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/db-officer-killed-five-injured-awami-league-attack-jashore-police-4371096"
+    },
+    {
+      "title": "Bdtoday - গোপালগঞ্জে আ.লীগের সহিংসতা: মানুষের দুর্দশায় নজর কম মেইনস্ট্রিম মিডিয়ার - Bdtoday",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UM0VhUlBqQzZNQTlJTWphNDY3ZVNxQXJkMkpuaXJhZDNGTm01bHBpM2ZndThHYVRnRHVyME11NThLLTNLcWV3dzlMaw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "daily star",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 19:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ8ZeUVNiGA61A6dDxLbCzdl6MXLJ2z94nIkWsavgV4lttlJujBVP3bsk4Su0",
+    "source": "Al Jazeera",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ8ZeUVNiGA61A6dDxLbCzdl6MXLJ2z94nIkWsavgV4lttlJujBVP3bsk4Su0"
+      },
+      {
+        "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA7rR6Yq_sMQi3eqjqZ-urB6uslqCCbmgGWQUnjhOR_rec1muLZVZu01X-IJU"
+      },
+      {
+        "title": "DB officer killed, five injured in Awami League attack in Jashore: Police",
+        "source": "The Daily Star",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpT4vXWZjLAppkyuGbqCratLdBsQO6u_q0iFclvXMsQi9ZScpm8EDGytVPBu8"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "d954393af656b6c8",
+  "created_at": "2026-12-28T09:53:40.564792+05:30"
+}

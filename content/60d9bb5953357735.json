@@ -1,0 +1,89 @@
+{
+  "title": "مواجهة مرتقبة بين لوس أنجلوس ليكرز وممفيس غريزليس في دوري كرة السلة الأمريكي",
+  "description": "تغطية لمباراة لوس أنجلوس ليكرز وممفيس غريزليس ضمن منافسات دوري كرة السلة الأمريكي للمحترفين، مع متابعة لحالة اللاعب أوستن ريفز.",
+  "category": "رياضة",
+  "image_query": "Los Angeles Lakers vs Memphis Grizzlies NBA game",
+  "keywords": [
+    "ليكرز ضد غريزليس",
+    "مباراة لوس أنجلوس ليكرز وممفيس غريزليس",
+    "دوري كرة السلة الأمريكي",
+    "أخبار NBA"
+  ],
+  "paragraphs": [
+    "يستعد فريق لوس أنجلوس ليكرز لمواجهة نظيره ممفيس غريزليس في مباراة مرتقبة ضمن منافسات دوري كرة السلة الأمريكي للمحترفين (NBA). وتأتي هذه المواجهة في إطار مباريات المؤتمر، حيث يسعى الفريقان لتحقيق نتيجة إيجابية.",
+    "وفي سياق الاستعدادات للمباراة، أفادت تقارير من موقع 'فانتازي بروس' بأن مشاركة لاعب الليكرز أوستن ريفز لا تزال محل شك بسبب تعرضه لوعكة صحية، مما يضع الفريق أمام تحديات إضافية قبل انطلاق اللقاء."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Silver Screen and Roll - Lakers vs. Grizzlies Preview: Shaking off the bad juju",
+      "url": "https://www.silverscreenandroll.com/lakers-game-previews/130685/lakers-vs-grizzlies-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic"
+    },
+    {
+      "title": "FantasyPros - Austin Reaves (illness) questionable Sunday",
+      "url": "https://www.fantasypros.com/nba/news/629518/austin-reaves-illness-questionable-sunday.php"
+    },
+    {
+      "title": "ABC News - Breaking News, Latest News and Videos - Los Angeles and Memphis face off in conference matchup",
+      "url": "https://abcnews.com/Sports/wireStory/los-angeles-memphis-face-off-conference-matchup-139193092"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lakers vs grizzlies",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX2dIsm6tiT399m17wUwvPiX2SRS5pAUZMLFids5VxVSixiYkX1rjv6sTPBuA",
+    "source": "Silver Screen and Roll",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Lakers vs. Grizzlies Preview: Shaking off the bad juju",
+        "source": "Silver Screen and Roll",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX2dIsm6tiT399m17wUwvPiX2SRS5pAUZMLFids5VxVSixiYkX1rjv6sTPBuA"
+      },
+      {
+        "title": "Austin Reaves (illness) questionable Sunday",
+        "source": "FantasyPros",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSor4gXQg1FxSR-TqmxdGyXMH2kr4t9KUjY3ACaMoYxdhW6PdzLXX_rpN4s_6s"
+      },
+      {
+        "title": "Los Angeles and Memphis face off in conference matchup",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "60d9bb5953357735",
+  "created_at": "2026-12-28T09:39:37.659859+05:30",
+  "image": {
+    "path": "images/60d9bb5953357735.jpg",
+    "image_version": 18,
+    "alt": "مواجهة مرتقبة بين لوس أنجلوس ليكرز وممفيس غريزليس في دوري كرة السلة الأمريكي",
+    "source": "Silver Screen and Roll",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}
