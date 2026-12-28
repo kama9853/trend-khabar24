@@ -1,0 +1,84 @@
+{
+  "title": "FC Porto - CD Nacional : Suivi du match de Liga Portugal",
+  "description": "Retrouvez les informations sur la rencontre de Liga Portugal opposant le FC Porto au CD Nacional ce 28 décembre 2026.",
+  "category": "Sport",
+  "image_query": "FC Porto vs CD Nacional football match",
+  "keywords": [
+    "FC Porto CD Nacional",
+    "Liga Portugal",
+    "résultat FC Porto Nacional",
+    "match football Portugal"
+  ],
+  "paragraphs": [
+    "Le FC Porto affronte le CD Nacional ce lundi 28 décembre 2026 dans le cadre du championnat portugais, la Liga Portugal Betclic.",
+    "Plusieurs sources médiatiques, dont L'Équipe et Eurosport, ont proposé un suivi en direct de cette rencontre sportive."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "L'Équipe - DIRECT. FC Porto - Nacional Madère, Liga Portugal Betclic (ex Liga Nos) : match en direct",
+      "url": "https://www.lequipe.fr/Football/match-direct/championnat-du-portugal/2026-2027/fc-porto-nacional-madere-live/694223"
+    },
+    {
+      "title": "Eurosport - FC Porto - CD Nacional en direct - Liga Portugaise : Football Scores & Résultats - 28/12/2026",
+      "url": "https://www.eurosport.fr/football/liga-portugaise/2026-2027/fc-porto-cd-nacional_mtc21896132/live.shtml"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classement fc porto – cd nacional",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlA6yUmCd4-rj-sLY-_nP6h8JFseeB6fZRtAgexk0T4DNkJ5wKSklAssnkC0o",
+    "source": "L'Équipe",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "DIRECT. FC Porto - Nacional Madère, Liga Portugal Betclic (ex Liga Nos) : match en direct",
+        "source": "L'Équipe",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlA6yUmCd4-rj-sLY-_nP6h8JFseeB6fZRtAgexk0T4DNkJ5wKSklAssnkC0o"
+      },
+      {
+        "title": "FC Porto - CD Nacional en direct - Liga Portugaise : Football Scores & Résultats - 28/12/2026",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKEJoV_S_2Ed6AzkqN8eZbDPGsb2PwUc0aPUKHX8hbiK5DR6R4agI3ZhRVK_k"
+      },
+      {
+        "title": "Paris sportifs du 28 décembre 2026 : matchs phares et cotes",
+        "source": "Paris Sportifs LeFigaro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaGTo0GmAH7mTDQ0X9jdZVQKCkGFgWUlH0U74BDMVUl3kS0tTqfeVsKA0xdco"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "f68b8cfb5197340c",
+  "created_at": "2026-12-29T04:45:11.481087+05:30",
+  "image": {
+    "path": "images/f68b8cfb5197340c.jpg",
+    "image_version": 18,
+    "alt": "FC Porto - CD Nacional : Suivi du match de Liga Portugal",
+    "source": "L'Équipe",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

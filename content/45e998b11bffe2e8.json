@@ -1,0 +1,89 @@
+{
+  "title": "豊川稲荷にゴジラ立像が登場、映画『ゴジラ-1.0』とのコラボ企画",
+  "description": "愛知県の豊川稲荷にて、映画『ゴジラ-1.0』とのコラボレーション企画が実施され、ゴジラの立像がお披露目されました。",
+  "category": "エンタメ",
+  "image_query": "Godzilla statue Toyokawa Inari temple",
+  "keywords": [
+    "豊川稲荷 ゴジラ",
+    "ゴジラ-1.0 豊川稲荷",
+    "豊川稲荷 ゴジラ立像",
+    "豊川稲荷 イベント"
+  ],
+  "paragraphs": [
+    "愛知県豊川市の豊川稲荷にて、映画『ゴジラ-1.0』とのコラボレーション企画が実施されています。東愛知新聞およびクレアウェブによると、境内にはゴジラの立像が設置され、お披露目が行われました。",
+    "今回のコラボでは、ゴジラの立像のほか「ちびゴジラ」も登場しています。また、コラボカフェの情報によると、キングギドラの墨絵展示なども行われており、映画の世界観を楽しめる企画となっています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 豊川稲荷にゴジラの立像（東愛知新聞）",
+      "url": "https://news.yahoo.co.jp/articles/dbdc57e1ed3013f4051e1596d8f8a1bed6df523f"
+    },
+    {
+      "title": "クレアウェブ - 豊川稲荷、12月28日に年末恒例「奉納縁起」開催！ 映画『ゴジラ-0.0』コラボではゴジラ立像をお披露目、ちびゴジラも登場",
+      "url": "https://crea.bunshun.jp/ud/pressrelease/6b2f5b967079c85d8d00000b"
+    },
+    {
+      "title": "コラボカフェ - ゴジラ-0.0 × 豊川稲荷 キングギドラの墨絵 2月3日まで展示中!",
+      "url": "https://collabo-cafe.com/events/collabo/godzilla-minus-zero-toyokawa-inari-nishimoto-museum-2026-2027/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "豊川稲荷 ゴジラ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf49hM6h0XL1RFzyD8reEV2VKCIJobyDihJPCIIh6bs2nVXjGKboiudMaTFh0",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "豊川稲荷にゴジラの立像（東愛知新聞）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf49hM6h0XL1RFzyD8reEV2VKCIJobyDihJPCIIh6bs2nVXjGKboiudMaTFh0"
+      },
+      {
+        "title": "豊川稲荷、12月28日に年末恒例「奉納縁起」開催！ 映画『ゴジラ-0.0』コラボではゴジラ立像をお披露目、ちびゴジラも登場",
+        "source": "クレアウェブ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgfkPANjKr1B2hmK2cD86N0Spbe2GXi-jBDvWrttmHlIB13mGw8Ws918XT2o8"
+      },
+      {
+        "title": "ゴジラ-0.0 × 豊川稲荷 キングギドラの墨絵 2月3日まで展示中!",
+        "source": "コラボカフェ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3GEynhxiKjg6Z55Yk-yv15KSIxdR8vzEaCnU_UCVqxM412OQCcYPOigtU5Ho"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "45e998b11bffe2e8",
+  "created_at": "2026-12-29T04:45:37.466184+05:30",
+  "image": {
+    "path": "images/45e998b11bffe2e8.jpg",
+    "image_version": 18,
+    "alt": "豊川稲荷にゴジラ立像が登場、映画『ゴジラ-1.0』とのコラボ企画",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

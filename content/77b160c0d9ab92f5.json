@@ -1,0 +1,72 @@
+{
+  "title": "Jatinho brasileiro é o único avião civil a sobrevoar Cuba após ataques",
+  "description": "Um jato de táxi-aéreo da empresa brasileira JHSF foi identificado como a única aeronave civil a sobrevoar o espaço aéreo de Cuba após ataques dos EUA.",
+  "category": "Notícias",
+  "image_query": "private jet airplane flying",
+  "keywords": [
+    "avião civil",
+    "JHSF",
+    "táxi-aéreo",
+    "Cuba",
+    "sobrevoo"
+  ],
+  "paragraphs": [
+    "Um jatinho de táxi-aéreo pertencente à empresa brasileira JHSF chamou a atenção ao ser registrado como a única aeronave civil a sobrevoar Cuba após ataques realizados pelos Estados Unidos na região.",
+    "A informação foi reportada por diversos veículos, incluindo o Diário do Poder, MEON e AEROIN, destacando a singularidade da presença da aeronave brasileira no espaço aéreo cubano neste momento."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Diário do Poder - Jatinho da brasileira JHSF surpreende ao ser o único avião civil a sobrevoar Cuba após ataque dos EUA",
+      "url": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/jatinho-da-brasileira-jhsf-surpreende-ao-ser-o-unico-aviao-civil-a-sobrevoar-cuba-apos-ataque-dos-eua"
+    },
+    {
+      "title": "MEON - Jato de táxi-aéreo brasileiro é o único avião civil a sobrevoar Cuba após ataque dos EUA",
+      "url": "https://www.meon.com.br/noticias/mundo/jato-de-taxi-aereo-brasileiro-e-o-unico-aviao-civil-a-sobrevoar-cuba-apos-ataque-dos-eua"
+    },
+    {
+      "title": "AEROIN - Jatinho de táxi-aéreo da brasileira JHSF chama a atenção ao ser o único avião civil a sobrevoar Cuba neste momento",
+      "url": "https://aeroin.net/jatinho-de-taxi-aereo-da-brasileira-jhsf-chama-a-atencao-ao-ser-o-unico-aviao-civil-a-sobrevoar-cuba-neste-momento/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "avião civil",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fk7zkaoYNCOVx3ZPA7rJfRMEWVLp1lna6_WGh8j8ixtxkcFpSt_XTfqzqtk",
+    "source": "Diário do Poder",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jatinho da brasileira JHSF surpreende ao ser o único avião civil a sobrevoar Cuba após ataque dos EUA",
+        "source": "Diário do Poder",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3fk7zkaoYNCOVx3ZPA7rJfRMEWVLp1lna6_WGh8j8ixtxkcFpSt_XTfqzqtk"
+      },
+      {
+        "title": "Jato de táxi-aéreo brasileiro é o único avião civil a sobrevoar Cuba após ataque dos EUA",
+        "source": "MEON",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5fEo3Znp2Ha-AhMjGS5wnaLLz48JJ7RQ81KtZHTJt5vJ27oi5VEUN0TOzR3I"
+      },
+      {
+        "title": "Jatinho de táxi-aéreo da brasileira JHSF chama a atenção ao ser o único avião civil a sobrevoar Cuba neste momento",
+        "source": "AEROIN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLfLELiIDTtHKKmcsf7tHCQD66OO4YupMeUoYCAtdTl7SkyrZZ5F7GZr1X0tQ"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "77b160c0d9ab92f5",
+  "created_at": "2026-12-29T04:49:00.294384+05:30"
+}

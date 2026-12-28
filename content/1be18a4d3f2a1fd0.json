@@ -1,0 +1,89 @@
+{
+  "title": "Recent Scientific Advances in Parkinson’s Disease Research",
+  "description": "New research highlights potential breakthroughs in understanding protein clumps and brain signaling associated with Parkinson’s disease.",
+  "category": "Health",
+  "image_query": "scientific research laboratory microscope brain health",
+  "keywords": [
+    "Parkinson's disease research",
+    "Parkinson's protein clumps",
+    "brain signaling Parkinson's",
+    "Parkinson's disease study"
+  ],
+  "paragraphs": [
+    "Recent scientific studies have provided new insights into the mechanisms of Parkinson’s disease. According to Parkinson's News Today, animal research has identified a link between protein clumps and altered brain signaling, which may be significant for understanding the progression of the condition.",
+    "In separate developments, researchers at the Indian Institute of Science (IISc) have discovered specific enzymes capable of clearing these protein clumps. These findings, as reported by BeritaJejaring.co.id, are being viewed as a potential breakthrough that could pave the way for future advancements in Parkinson’s research."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Parkinson's News Today - Animal study ties protein clumps to brain signaling in Parkinson’s",
+      "url": "https://parkinsonsnewstoday.com/news/animal-study-ties-protein-clumps-brain-signaling-parkinsons/"
+    },
+    {
+      "title": "BeritaJejaring.co.id - IISc Researchers Discover Enzymes That Clear Parkinson’s Protein Clumps",
+      "url": "https://beritajejaring.co.id/en/iisc-enzymes-clear-parkinsons-protein-clumps"
+    },
+    {
+      "title": "FlipItMoney - IISc student’s breakthrough may pave way for advances in Parkinson’s research",
+      "url": "https://flipit.money/flips/iisc-students-breakthrough-may-pave-way-for-advances-in-parkinsons-research"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "parkinson",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPD0EaJXDBDcY-nXqmhUfBj69fIwyRKesq1HOggRUAIJeritJbHSLjWqe8_rQ",
+    "source": "Parkinson's News Today",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Animal study ties protein clumps to brain signaling in Parkinson’s",
+        "source": "Parkinson's News Today",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPD0EaJXDBDcY-nXqmhUfBj69fIwyRKesq1HOggRUAIJeritJbHSLjWqe8_rQ"
+      },
+      {
+        "title": "IISc Researchers Discover Enzymes That Clear Parkinson’s Protein Clumps",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Z8558hz3ylzh8UQIm1BwiFzXAc9EMP31TGyybNFTz__tFvSsrD__v8C-9b4"
+      },
+      {
+        "title": "IISc student’s breakthrough may pave way for advances in Parkinson’s research",
+        "source": "FlipItMoney",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5a75PRCihpK6JgFhfzumYEjJLJtQySVukikt6jhaJ_fM_4mfOcizz5Pi0s2g"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "1be18a4d3f2a1fd0",
+  "created_at": "2026-12-29T04:49:35.264275+05:30",
+  "image": {
+    "path": "images/1be18a4d3f2a1fd0.jpg",
+    "image_version": 18,
+    "alt": "Recent Scientific Advances in Parkinson’s Disease Research",
+    "source": "Parkinson's News Today",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

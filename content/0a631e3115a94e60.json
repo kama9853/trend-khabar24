@@ -1,0 +1,90 @@
+{
+  "title": "SCHD ETFの動向と市場評価：配当株投資の現状と今後の展望",
+  "description": "SCHD（Schwab US Dividend Equity ETF）の近年のパフォーマンスやS&P 500との比較、および配当投資に関する市場の分析をまとめました。",
+  "category": "経済",
+  "image_query": "stock market chart, dividend investment, ETF trading",
+  "keywords": [
+    "SCHD",
+    "高配当ETF",
+    "米国株投資",
+    "配当株",
+    "資産運用"
+  ],
+  "paragraphs": [
+    "Schwab US Dividend Equity ETF（SCHD）は近年、堅調なパフォーマンスを見せており、一部の分析ではS&P 500を上回る成果を上げていると報じられています。FinanceBuzzは、バリュー株の動向が退職後のポートフォリオ構築において有利に働く可能性があると指摘しています。",
+    "一方で、今後の市場環境については慎重な見方も存在します。Benzingaは、2027年にはSCHDにとって重要な試練が待ち受けていると報じています。また、The Motley Foolによると、毎月500ドルの配当収入を得るために必要な投資額は、1年前と比較して約4万ドル増加していると分析されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Benzinga - SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441937/schd-etf-had-its-best-performance-in-years-but-faces-a-real-test-in-2027"
+    },
+    {
+      "title": "FinanceBuzz - SCHD Outpaces the S&P 500 as Value Stocks Hit a Milestone That Could Favor Retirement Portfolios",
+      "url": "https://financebuzz.com/news/schd-value-stocks-retirement-portfolios"
+    },
+    {
+      "title": "The Motley Fool - Here's How Much You'd Need in Schwab's Dividend ETF to Collect $500 a Month. It's About $40,000 More Than a Year Ago.",
+      "url": "https://www.fool.com/investing/2026/12/28/here-s-how-much-you-d-need-in-schwab-s-dividend-etf-to-collect-usd500-a-month-it-s-about-usd40-000-more-than-a-year-ago/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schd",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUBkjEDly__cvohPggkY2Wui3yVqrDhA3N_yazb2jfYPs_q0crwDFBydGFHWQ",
+    "source": "Benzinga",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027",
+        "source": "Benzinga",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUBkjEDly__cvohPggkY2Wui3yVqrDhA3N_yazb2jfYPs_q0crwDFBydGFHWQ"
+      },
+      {
+        "title": "SCHD Outpaces the S&P 500 as Value Stocks Hit a Milestone That Could Favor Retirement Portfolios",
+        "source": "FinanceBuzz",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA_GBbMSQ8synmrqiuG3G1qSL9-OXf1z-bEiGpNVnbrzguPUo5JE5SXudiRLQ"
+      },
+      {
+        "title": "Here's How Much You'd Need in Schwab's Dividend ETF to Collect $500 a Month. It's About $40,000 More Than a Year Ago.",
+        "source": "The Motley Fool",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOjAclzOAoAoko-jm5KitunvYblG_kSQkHdJzyxg50YEqICQ6bGK47wU6big"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "0a631e3115a94e60",
+  "created_at": "2026-12-29T04:52:36.820604+05:30",
+  "image": {
+    "path": "images/0a631e3115a94e60.jpg",
+    "image_version": 18,
+    "alt": "SCHD ETFの動向と市場評価：配当株投資の現状と今後の展望",
+    "source": "Benzinga",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

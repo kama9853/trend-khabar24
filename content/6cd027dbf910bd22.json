@@ -1,0 +1,111 @@
+{
+  "title": "Cyberattaque et vol de données sur le service de consultation du cadastre",
+  "description": "Le ministère de l'Économie a confirmé une intrusion informatique ayant entraîné un vol de données sur le site de consultation du plan cadastral.",
+  "category": "Actualités",
+  "image_query": "French Ministry of Economy Bercy building, cyber security, data breach, digital protection",
+  "keywords": [
+    "vol de données cadastre",
+    "cyberattaque Bercy",
+    "cadastre.gouv.fr piratage",
+    "fuite de données ministère de l'Économie"
+  ],
+  "paragraphs": [
+    "Le ministère de l'Économie, des Finances et de la Souveraineté industrielle et numérique a annoncé avoir été victime d'une cyberattaque ciblant son service de consultation du plan cadastral. Cette intrusion a conduit à un vol de données, selon les informations relayées par plusieurs médias dont Le Monde et Le Figaro.",
+    "Les autorités ont alerté sur les risques potentiels liés à cet incident, évoquant notamment des risques de tentatives d'escroquerie. Les services de l'État, incluant la DGFiP, sont mobilisés pour gérer les conséquences de cette fuite qui touche les informations liées aux comptes et aux propriétaires de biens immobiliers."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Le Monde.fr - Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
+    },
+    {
+      "title": "Franceinfo - Le site des données cadastrales victime d'une cyberattaque",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html"
+    },
+    {
+      "title": "Le Figaro - Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
+    },
+    {
+      "title": "Libération - Le fisc à nouveau victime d’un vol de données - Libération",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVZxMXkxVFQ4LVNwLXI5U0RpMk9uSXFWNFVkemFSZWVTVUJVMW5NbW5mMzhydlBwdkQ1UjlOblhUOWpPUzJuSE9mVnIydzlFVldtbHp4dlZjci1wMC1BX3hWVWpSNzNkSmpqQUNIakFwUURfSEI4UjdkVTY0SksxM2kyV3pzcmcteGozaG9tMzg5QkgybGZCUDZocW9KMENxRldCNkR0ZUNvenl1V09weTBCVmRZcE9wSUcxWlhzbmNacjU2V2d0QU1R?oc=5"
+    },
+    {
+      "title": "Ouest-France - Le service de consultation du plan cadastral victime d’une cyberattaque et d’un vol de données, annonce le ministère de l’Économie - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNY2FHVjYybnZodEZXT1h1UDVCb01scUNnZ1ZxQ1prUDBoc0dVRzhsSmp1YVVnbFVKVEFkMnRDWHkzRWNHYWtIZzJYMWZGVGFFRjBNS1R1aWdpS1FCTko4d0lVcUZ3TWhINWM1dDgwaXdScHk4dzJDZm50cUY1OXhoSHBpOU9WZUcwRjdZR0tObTA0X3d4RjMzdHR4SkU4T0I0bTZpOU56YU5VSkFnSHlGcnJfNWFTZ1pBTUtNUk0zalY2R1lfdnpMZ1hubDJTeWJ1ZzUzWU9abGk1N0h2VWZIWjNvVGdxMmhVTjdNSUZock9YaHplNXA3ZGlucU05NXFjUFhNeG1WNTlSX29DQXplZDhvLWlZZklPWkN2Q2pLV1UweklHMWh3VUk5YXZtaEJqQ0FjVmlVMA?oc=5"
+    },
+    {
+      "title": "Cyberattaque.org - Le cadastre français de nouveau piraté : Bercy confirme un vol de données - Cyberattaque.org",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTgyQWJINUlUSm1lSG9zNlVFd0UyYkJqX3NINU0zUGtLSk94YkN6STdPZ3ZWd2UwUHZTY3R5UkhkdW9hTmRHVUNuMVBVWWNkMVZyX0cweXUtQmxhWmRTVHhBdy1hVzllZ0lFdzM1ZkVsZlNqYldQU1NIR2tTVTdORXRnWmhKeUFsQVFPSDFxZWFaWWRxMWE3dGNmeDVxRExwQ1BV?oc=5"
+    },
+    {
+      "title": "French Breaches - DGFiP : nouvelle cyberattaque et vol de données cadastrales - French Breaches",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVk8zNlR4aG9QYURCZzF3ektYTFh6YW1jZHJ6Tks1QUhmYmJEcHFLOTJmdDVCZDVqTERncVgzcXlmeTRRdS0wSlYyX0FRY2RDWUxYR2x0c2xXOGpVUW81MlphbHdVQzBQWnJCT1N6cFZPWVJZMzJnSmh3X2Q0RU9qWjZWR2d2bktLVkMtY2wzYnhBZTNTenJxSEZXa25HQzFSN3VVcA?oc=5"
+    },
+    {
+      "title": "20 Minutes - Bercy annonce un vol de données au service de consultation du cadastre - 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZVBibUJCSE82c05oTFBDVnlHU2NuR3ZRX3o5MlByNjZsZ3dFNlgwbXE5UXZuZGpxOHIwcXRpd0xCMGdjZHlUbW80SmdrdDY3WFd3RTdxZGpURWFoaXNUclJQYlhEdUIzdUM4R1loZDRVSzhzbnBtVUQwdDM2QnpmRl9RZjhxWEFSTmVEMDIwYTFrU2EyMS1RNkFTNXd5aWkzLUhkTEwyZ2lGbjA1LWlzektRcjNLMWQ1czRJTXFlMGRHWGVC?oc=5"
+    },
+    {
+      "title": "TF1 Info - \"Possibles tentatives d'escroquerie\" : le service de consultation du plan cadastral victime d'un vol de données - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHhzNy1JQV9hQVotWWpVcUdSS3dKZ25ISkVjUDJNVVM5VE8ydG9KOGQtOW9xeFhfWVFIRnVoaXFRYUtsa3BrdUgwTmVsVVB5TWVSTEtBMnowU0o5MHZTemduVUlLQXpIZThoNVZaYlFIUTlyUEMwZHRNVWh4VF91bUNKMXUzcEZaR1JyWEM0ZWNMbE9TSHF2U0ZQRlcxR1dtcG5oSVNpN0l2endBS0daRzRHUi1Kd0Q4OTFaNGR5WFZ6ZFVjZGZuZ25UU295cThQaHRsekk0MFZGZGs1dEZ6aXgtWV9qQQ?oc=5"
+    },
+    {
+      "title": "Next.ink - Nouvelle fuite de données à Bercy, cette fois au service de consultation du plan cadastral - Next.ink",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmdXME9kVTNld215UTkyRWNqdkpQTTVCUjNucnBPNF9vRG5waEl5S0tJUmVHNS12VFgtLVpZeTM1cTQxcEZFRzJVZDBUbXVZWWhDSndYcnFfUC03V2lMZEo2X0J1am5DTzJmbmRjampXNzBwaUJ1MHBsSGppQ3VMbWgwQjN0a2Eybzl0dE91S2c1M1FFVkpJNE16UnNzYjdqRmVib1gtLThtd2J4c3RCWDU4ZGRDenJJT2k2TzVB?oc=5"
+    },
+    {
+      "title": "Fuites Infos - Cadastre.gouv.fr : fuite de données touchant comptes et propriétaires de biens - Fuites Infos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hVW9hMXNuWWtqYkhLdG84TjFIUjZhTEV0Y2UtU21UVi0tZFVmRlRPbGxIRnV0WnVHRUNmUTdFbFNfSXRhX2ZnQkZzWDhWcGkwTG9Qa3NFeEh5ZHlXcjFJUE9xem04QWVWVlE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vol de données",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrB9uqA1Mgkb93eFfo271qyg1O28_AjTZmbQNZ1gjdOmSFv4zcAh0d_2UEVo",
+    "source": "Le Monde.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROrB9uqA1Mgkb93eFfo271qyg1O28_AjTZmbQNZ1gjdOmSFv4zcAh0d_2UEVo"
+      },
+      {
+        "title": "Le site des données cadastrales victime d'une cyberattaque",
+        "source": "Franceinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtCHK1L3D2Kt-bwOaToIzfRmP_o12U6z5zZao_2evUR5Cg9zsrpSRIfuKLHaE"
+      },
+      {
+        "title": "Bercy annonce un «vol de données» après une «intrusion» sur le site de consultation du cadastre",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1wPE2TfUT-oIUcHTetW9SL-XqBovFc7LY3qXKMn6L4n7eppQSx6NfV3UTBJs"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "6cd027dbf910bd22",
+  "created_at": "2026-12-29T04:56:28.023908+05:30"
+}

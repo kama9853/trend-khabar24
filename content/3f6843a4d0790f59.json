@@ -1,0 +1,90 @@
+{
+  "title": "La justicia archiva las denuncias de Manos Limpias contra la empresa de agua de la Diputación de Valencia",
+  "description": "El sistema judicial español ha ratificado el archivo de las causas iniciadas por Manos Limpias contra la empresa Egevasa, tras las críticas de la Fiscalía por falta de acreditación.",
+  "category": "Justicia",
+  "image_query": "Spanish courthouse gavel legal proceedings",
+  "keywords": [
+    "Manos Limpias",
+    "Egevasa",
+    "Diputación de Valencia",
+    "archivo judicial",
+    "justicia España"
+  ],
+  "paragraphs": [
+    "La justicia ha ratificado el archivo de la causa abierta contra la empresa de agua de la Diputación de Valencia, Egevasa, tras una serie de denuncias presentadas por la organización Manos Limpias. Según informan medios locales, el juez ha desestimado nuevamente las acusaciones de prevaricación, cohecho y fraude que pesaban sobre la entidad.",
+    "Por su parte, el Ministerio Fiscal ha reprochado a Manos Limpias su actuación, señalando que la organización ha cargado contra empresas del sector del agua sin presentar \"la más mínima acreditación\" que sustente sus denuncias. Este fallo judicial pone fin a la investigación sobre 24 contratos de la empresa pública."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Levante-EMV - El juez ratifica el archivo de la causa sobre 24 contratos de la empresa de agua de la Diputación de Valencia",
+      "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/28/juez-zanja-causa-24-contratos-137874254.html"
+    },
+    {
+      "title": "elDiario.es - El fiscal reprocha a Manos Limpias que cargue \"sin la más mínima acreditación\" contra empresas del sector del agua",
+      "url": "https://www.eldiario.es/comunitat-valenciana/fiscal-reprocha-manos-limpias-cargue-minima-acreditacion-empresas-sector-agua_1_13761870.html"
+    },
+    {
+      "title": "Las Provincias - El juez vuelve a tumbar la denuncia de Manos Limpias por prevaricación, cohecho y fraude en Egevasa",
+      "url": "https://www.lasprovincias.es/politica/juez-vuelve-tumbar-denuncia-manos-limpias-prevaricacion-20261228120243-nt.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "manos limpias",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx-iL2FGAqVr75P0oFVsSp2DTenQ-mBMxncQaAz__xUO54ha28kaGfLpA1rKU",
+    "source": "Levante-EMV",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El juez ratifica el archivo de la causa sobre 24 contratos de la empresa de agua de la Diputación de Valencia",
+        "source": "Levante-EMV",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx-iL2FGAqVr75P0oFVsSp2DTenQ-mBMxncQaAz__xUO54ha28kaGfLpA1rKU"
+      },
+      {
+        "title": "El fiscal reprocha a Manos Limpias que cargue \"sin la más mínima acreditación\" contra empresas del sector del agua",
+        "source": "elDiario.es",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeDIEr7mCEk3rVSLtT4Zmz9UuX8YUWMfaTSr6p-b5k2LOrPoDFJSp2mCx0d20"
+      },
+      {
+        "title": "El juez vuelve a tumbar la denuncia de Manos Limpias por prevaricación, cohecho y fraude en Egevasa",
+        "source": "Las Provincias",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKM9TRGAwzx9MlZiRRU-wI6MDYfkmm29TSKtSejgIKAjLIFJCyx3JYwzkL8Lw"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "3f6843a4d0790f59",
+  "created_at": "2026-12-29T04:55:19.042237+05:30",
+  "image": {
+    "path": "images/3f6843a4d0790f59.jpg",
+    "image_version": 18,
+    "alt": "La justicia archiva las denuncias de Manos Limpias contra la empresa de agua de la Diputación de Valencia",
+    "source": "Levante-EMV",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

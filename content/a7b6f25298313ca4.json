@@ -1,0 +1,66 @@
+{
+  "title": "Incident technique à bord de la frégate britannique HMS Glasgow",
+  "description": "Une enquête a été ouverte suite à un incident survenu sur la frégate HMS Glasgow, un navire de type 26 de la Royal Navy, après des signalements d'inondation.",
+  "category": "Défense",
+  "image_query": "HMS Glasgow Type 26 frigate Royal Navy",
+  "keywords": [
+    "HMS Glasgow",
+    "frégate Type 26",
+    "Royal Navy incident",
+    "actualité défense"
+  ],
+  "paragraphs": [
+    "Une enquête a été officiellement ouverte concernant un incident survenu à bord de la frégate britannique HMS Glasgow. Selon les informations rapportées par Zone Militaire et Forum Militaire, le navire de type 26 aurait subi une inondation, soulevant des inquiétudes sur l'état de ce bâtiment de guerre avant même sa mise en service opérationnelle.",
+    "Le contexte de cet incident, survenu fin décembre 2026, fait l'objet d'une attention particulière au sein des milieux spécialisés. Les autorités britanniques cherchent désormais à déterminer les causes exactes de cette avarie qui affecte l'un des programmes majeurs de la Royal Navy."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Zone Militaire - Une enquête a été ouverte après un nouvel incident survenu à bord de la frégate britannique HMS Glasgow",
+      "url": "https://www.opex360.com/2026/12/28/une-enquete-a-ete-ouverte-apres-un-nouvel-incident-survenu-a-bord-de-la-fregate-britannique-hms-glasgow/"
+    },
+    {
+      "title": "Forum Militaire - Le Royaume-Uni a reçu le « pire cadeau » de Noël 2026 avec cette inondation qui lui a coûté sa frégate Type 26 HMS Glasgow",
+      "url": "https://www.forum-militaire.fr/le-royaume-uni-a-recu-le-pire-cadeau-de-noel-2026-avec-cette-inondation-qui-lui-a-coute-sa-fregate-type-26-hms-glasgow/"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "frégate",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOfw2coxzTjptM70qQf3uC9a8wdYk4muWCKmgAAPjl8JVqbknnFKQdIVFRUk",
+    "source": "Zone Militaire",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Une enquête a été ouverte après un nouvel incident survenu à bord de la frégate britannique HMS Glasgow",
+        "source": "Zone Militaire",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOfw2coxzTjptM70qQf3uC9a8wdYk4muWCKmgAAPjl8JVqbknnFKQdIVFRUk"
+      },
+      {
+        "title": "Le Royaume-Uni a reçu le « pire cadeau » de Noël 2026 avec cette inondation qui lui a coûté sa frégate Type 26 HMS Glasgow",
+        "source": "Forum Militaire",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHgxScYNkgp2q1Z7Cm0LN3AarisefbtZjO3XP06jtqz82I3svboQDJ1Mpmu0Q"
+      },
+      {
+        "title": "Avant même sa mise en service, le destroyer de tête britannique Type 26 a failli couler.",
+        "source": "Vietnam.vn",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2g_dbb9__twT6rwSGrWnmDvBOpUdLq90EAtEHsZfEpYz17z7tiNXQPgKJFfs"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "a7b6f25298313ca4",
+  "created_at": "2026-12-29T04:53:37.797929+05:30"
+}
