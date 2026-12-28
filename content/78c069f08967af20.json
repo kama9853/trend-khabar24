@@ -1,0 +1,89 @@
+{
+  "title": "Extreme heat wave impacts Piauí with temperatures rising above average",
+  "description": "An extreme heat wave is affecting 165 municipalities in Piauí, with temperatures significantly above the seasonal average and forecasts exceeding 36°C in Teresina.",
+  "category": "Weather",
+  "image_query": "Piauí landscape, heat wave, thermometer, sun, Teresina city",
+  "keywords": [
+    "clima para amanhã",
+    "heat wave Piauí",
+    "weather forecast Teresina",
+    "extreme heat Brazil"
+  ],
+  "paragraphs": [
+    "An extreme heat wave is currently impacting 165 municipalities across the state of Piauí, with temperatures reported to be 5°C above the seasonal average, according to G1. The intense heat is expected to persist, with forecasts for Teresina indicating that temperatures will likely exceed 36°C.",
+    "In addition to the high temperatures, the National Institute of Meteorology (INMET) has issued warnings regarding low humidity levels in the region, specifically noting that Parnaíba is expected to reach temperatures of up to 35°C, as reported by Conecta Piauí."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Onda de calor extremo atinge 165 municípios do PI e temperaturas ficam 5°C acima da média",
+      "url": "https://g1.globo.com/pi/piaui/videos-bom-dia-piaui/video/onda-de-calor-extremo-atinge-165-municipios-do-pi-e-temperaturas-ficam-5c-acima-da-media-15366929.ghtml"
+    },
+    {
+      "title": "Portal do Holanda - Clima para amanhã em Teresina: calor intenso deve superar os 36°C",
+      "url": "https://novo2026.portaldoholanda.com.br/teresina/clima-para-amanha-em-teresina-calor-intenso-deve-superar-os-36c"
+    },
+    {
+      "title": "Conecta Piauí - INMET alerta para baixa umidade e calor de até 35°C em Parnaíba",
+      "url": "https://conectapiaui.com.br/noticia/parnaiba-regiao/inmet-alerta-para-baixa-umidade-e-calor-de-ate-35degc-em-parnaiba-24588.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "clima para amanhã",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 12:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAEVU0GzZzCj0xU-mNzn34Wa2BC1agCDlr5EAix9nWJ-VUjnmvZ1FvyDr9GeQ",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Onda de calor extremo atinge 165 municípios do PI e temperaturas ficam 5°C acima da média",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAEVU0GzZzCj0xU-mNzn34Wa2BC1agCDlr5EAix9nWJ-VUjnmvZ1FvyDr9GeQ"
+      },
+      {
+        "title": "Clima para amanhã em Teresina: calor intenso deve superar os 36°C",
+        "source": "Portal do Holanda",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBuVxEY40d8VbE0COlDm4gAk2-JbAV6ynWQ6ZOnL_3M5dZqD1pE3-UERXMybw"
+      },
+      {
+        "title": "INMET alerta para baixa umidade e calor de até 35°C em Parnaíba",
+        "source": "Conecta Piauí",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYrbVev217i6aDiQ5JMm-l8DcTF26mvCq4rUcDqEjBNwsoM00XhICElXpmBfM"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "78c069f08967af20",
+  "created_at": "2026-12-29T02:49:52.557583+05:30",
+  "image": {
+    "path": "images/78c069f08967af20.jpg",
+    "image_version": 18,
+    "alt": "Extreme heat wave impacts Piauí with temperatures rising above average",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

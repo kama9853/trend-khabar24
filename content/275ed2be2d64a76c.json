@@ -1,37 +1,58 @@
 {
-  "title": "الشيخة حسينة تعتزم العودة إلى بنغلاديش وسط تحديات أمنية",
-  "description": "تخطط رئيسة وزراء بنغلاديش السابقة الشيخة حسينة للعودة إلى بلادها في 28 ديسمبر، وسط تقارير عن إجراءات أمنية وتحديات قانونية تواجهها.",
+  "title": "بنغلاديش تمنع رئيسة الوزراء السابقة الشيخة حسينة من العودة إلى البلاد",
+  "description": "أفادت تقارير إعلامية بمنع السلطات في بنغلاديش محاولة رئيسة الوزراء السابقة الشيخة حسينة من العودة إلى البلاد، وذلك بعد عامين من خروجها في المنفى.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka city",
+  "image_query": "Sheikh Hasina, Bangladesh border, Dhaka politics",
   "keywords": [
     "الشيخة حسينة",
+    "بنغلاديش",
     "عودة الشيخة حسينة",
     "أخبار بنغلاديش",
-    "الوضع السياسي في بنغلاديش"
+    "رئيسة وزراء بنغلاديش السابقة"
   ],
   "paragraphs": [
-    "أعلنت تقارير إخبارية، بما في ذلك رويترز وعرب نيوز، أن رئيسة وزراء بنغلاديش السابقة الشيخة حسينة تعتزم العودة إلى بلادها في 28 ديسمبر الجاري، وذلك على الرغم من المخاطر والتحديات القانونية التي تواجهها.",
-    "وفي سياق متصل، أفادت تقارير إعلامية بأن السلطات في بنغلاديش اتخذت إجراءات احترازية شملت وقف حركة قطارات الشحن القادمة من الهند، وذلك تزامناً مع الأنباء المتداولة حول عودة الشيخة حسينة إلى البلاد."
+    "منعت السلطات في بنغلاديش محاولة رئيسة الوزراء السابقة الشيخة حسينة من العودة إلى البلاد، وذلك في أول محاولة لها لدخول أراضيها منذ خروجها في المنفى قبل عامين، وفقاً لما ذكرته تقارير إعلامية دولية ومحلية.",
+    "وأشارت المصادر إلى أن الشيخة حسينة واجهت رفضاً لدخول البلاد عند وصولها إلى الحدود، في حين صرح مدعون عامون في بنغلاديش بأنها قد تواجه الاعتقال في حال عودتها، وذلك في ظل التطورات السياسية التي تلت إقصاءها من السلطة في عام 2024."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7
   ],
   "sources": [
     {
-      "title": "Reuters - Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-      "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-return-december-28-party-says-2026-12-25/"
+      "title": "BBC - Ousted Bangladeshi PM Sheikh Hasina says she has been denied entry after two years in exile",
+      "url": "https://www.bbc.com/news/live/ckjwwdlvpxzyt"
     },
     {
-      "title": "Arab News - Ousted Bangladeshi PM Hasina plans to return on Dec. 28 despite risks",
-      "url": "https://www.arabnews.com/world/ousted-bangladeshi-pm-hasina-plans-to-return-on-dec-28-despite-risks-3017736"
+      "title": "Arab News - Bangladesh stops ex-PM Hasina’s first bid to return home after ouster",
+      "url": "https://www.arabnews.com/world/bangladesh-stops-ex-pm-hasinas-first-bid-to-return-home-after-ouster-3018041"
     },
     {
-      "title": "NDTV - Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming",
-      "url": "https://www.ndtv.com/world-news/bangladesh-halts-cargo-trains-from-india-ahead-of-sheikh-hasina-homecoming-12509979"
+      "title": "Al Jazeera - Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
+    },
+    {
+      "title": "الجزيرة نت - الشيخة حسينة: مُنعت من العودة إلى بنغلاديش - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMExwU0l6dmhhSVI4Q2o2cXVTdjh2dWFMWjc3X25KUWUwNEFHdFRQTFdvUVBnaG5vdWpKdVBUR0pfWm1oOG5lUHlRZ1ZMQ0JaZGtZQ2s2VFpiY0hRTFROYmx6WE9nS3VEZ2Q3Vk1hOVVWNjZ5TndJaHNGSnpHODE5ZzNCRHFodVFLSVdWNUlHUXZTa2ZwOTN1YVdNR0YzTGJROEp0SFFTMVVydmNjaGotZ3dXVklEcTJXdjlVUXdDYnZiNXNWRThqNFZrSTI2aGlGX3Z1d3EzYUFCQmFIYl9hamNKU2pVNWJ2YnRTWWRWVkxnZEFfRnlmendfaDFHNlE2UVQ2c3dLVDhILWJTdHhwb0Z2c0RKRVVUTE13c3R1VGFWVTJRUWhFbzE3ZjNmWFlmU2ZXMUFRZUZWUkVwTnUwRThYZDdkTlBzN2Jj?oc=5"
+    },
+    {
+      "title": "AFP.com - Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says - AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tSGtrWUEzU18yb1lPTmtCeWpfa0ZwTDRQZjJfQ2RlRDBWbUppNXVTMHlVOEYzU0ZpWEdRZGlBb2U1d2hLWnExMTFKNA?oc=5"
+    },
+    {
+      "title": "www.ajnet.me - وصول الشيخة حسينة إلى الحدود الهندية استعدادا لدخول بنغلاديش - www.ajnet.me",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNSmdHLVowQW5Va0tYSUxEU0JUT2FQdUpWX2hwZE9ta2JoN2cyelFlZXNWMkgwY0JXTHZOR0RxQ2lMa2RYYklpbzdSQjZaUGt2dE5iRTJQTGhlcVJIYVBJcjNrS1VZZy04aFNZeU94UFZHOWkyTTg0cXdUSGJaSkVjYk95dlY4M3M2VGdfYlVqUlBIWnJ2Y2NESmZ0Qm9EOW5vUlZCVEZRTkNzeUVudzBVd1N3YkNzazBDVDdnczdCSGxZdDhicWpFQ2JZRFFseXFUR1YwQUN1Z2JnOEhoMVhIcm5JTHJySXpoZ0JTZGlGQ0hBVWtSdGQxWmJVX2pUeHBwSHp5SFpQdm1CdDNlWG5pekFZTTlQdDQ0dC1mTEhjc0thdTBXSExiSTJMRVlDWmhocVY2blNIYWdsQ0pCelFoZGhsU24?oc=5"
+    },
+    {
+      "title": "Euronews.com - سلطات بنغلادش تمنع رئيسة الوزراء المخلوعة الشيخة حسينة من العودة إلى البلاد - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUtnSF9meGxySExvaFlFTVJyZDdTWjJiMmxrNldkSGZ0NzJOZlA4NzlnR1FMQ1lkeC1rT2pIRUNFUDdkSFhMSWxSeXRIME9ZZGRwVlU0X2VYTGFhbkZNQ2dYNlNUaTdrNExoMHFGdDNrVlhzSVZPQUxTcUNrY29oc3lRR0tHQUFGcjM2SjFZQ2VybHlkVFZtTDVXOWJNbHBzMUNZcklNaDMyYmdvRXRRSGROVDRKcEhhQ290dTJHWTVJa1hONzZQcA?oc=5"
     }
   ],
   "published": false,
@@ -40,32 +61,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "bangladesh prime minister sheikh hasina",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Fri, 25 Dec 2026 07:40:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 11:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2b24Y5CvMC5jowhhgN5dlUhKGH5-doLxf3wFTIN7EAZSVyVKrg01NcAZxXZc",
-    "source": "Reuters",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm6J3Y1uZLd-4PX5QHU1R080QsGGBh4xgV469DqaSxoJWn35STNIEYG-GYMf4",
+    "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
-        "source": "Reuters",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2b24Y5CvMC5jowhhgN5dlUhKGH5-doLxf3wFTIN7EAZSVyVKrg01NcAZxXZc"
+        "title": "Ousted Bangladeshi PM Sheikh Hasina says she has been denied entry after two years in exile",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm6J3Y1uZLd-4PX5QHU1R080QsGGBh4xgV469DqaSxoJWn35STNIEYG-GYMf4"
       },
       {
-        "title": "Ousted Bangladeshi PM Hasina plans to return on Dec. 28 despite risks",
+        "title": "Bangladesh stops ex-PM Hasina’s first bid to return home after ouster",
         "source": "Arab News",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQPFlpIydiDIIYVjrM0aAA8CUAWWJOJxkDM21gZuLsi8pnbIK0PsI0nUViGUg"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0UvpqsCtinlTtjjaR2vv7QJroWJ_2YG1ML5h2vAMuuD-eOz3O27hvgGGL2nY"
       },
       {
-        "title": "Bangladesh Halts Cargo Trains From India Ahead Of Sheikh Hasina Homecoming",
-        "source": "NDTV",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nTSUbZ5g1dlUbotBRsWh9FDi0dOGXfAE-snXkjxlHBOYlDdSUB2_16ybClk"
+        "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw2R3F0OtFVBi56TtJvbNo1i-bHPAjbzM_nZ6UyKZlaZAAxRLzb-a2ykTvwwk"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "slug": "275ed2be2d64a76c",
-  "created_at": "2026-12-25T22:27:30.242570+05:30"
+  "created_at": "2026-12-29T02:44:46.087849+05:30"
 }

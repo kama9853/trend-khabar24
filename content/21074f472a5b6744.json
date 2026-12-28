@@ -1,0 +1,89 @@
+{
+  "title": "Sebastião Melo planeja mudanças no secretariado de Porto Alegre",
+  "description": "O prefeito de Porto Alegre, Sebastião Melo, avalia rearranjos em sua equipe de governo após pedidos de aliados e a saída de Schirmer da prefeitura.",
+  "category": "Política",
+  "image_query": "Sebastião Melo mayor of Porto Alegre",
+  "keywords": [
+    "Sebastião Melo",
+    "Prefeitura de Porto Alegre",
+    "secretariado de Melo",
+    "política Porto Alegre"
+  ],
+  "paragraphs": [
+    "O prefeito de Porto Alegre, Sebastião Melo, prepara uma reestruturação em seu secretariado para acomodar aliados políticos. Segundo informações do GZH, a movimentação ocorre após o Partido Progressista (PP) solicitar a substituição de uma secretária, o que deve exigir um rearranjo na composição da gestão municipal.",
+    "Paralelamente, a administração busca definir o substituto para a vaga deixada por Schirmer. De acordo com o Correio do Povo e a Rádio Guaíba, já existem dois nomes cotados para assumir a função na prefeitura, embora a decisão final sobre a pasta ainda esteja em análise pelo Executivo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "GZH - Melo deve fazer rearranjo para acomodar aliados após pedido do PP para trocar secretária",
+      "url": "https://gauchazh.clicrbs.com.br/colunistas/rosane-de-oliveira/noticia/2026/12/melo-deve-fazer-rearranjo-para-acomodar-aliados-apos-pedido-do-pp-para-trocar-secretaria-cmy3cxihh01gz017maznp5d48.html"
+    },
+    {
+      "title": "Rádio Guaíba - Melo tem dois cotados para vaga de Schirmer na prefeitura de Porto Alegre",
+      "url": "https://guaiba.com.br/melo-tem-dois-cotados-para-vaga-de-schirmer-na-prefeitura-de-porto-alegre/"
+    },
+    {
+      "title": "Correio do Povo - Melo tem dois cotados para vaga de Schirmer na prefeitura de Porto Alegre",
+      "url": "https://www.correiodopovo.com.br/colunistas/taline-oppitz/melo-tem-dois-cotados-para-vaga-de-schirmer-na-prefeitura-de-porto-alegre-1.1775379"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sebastião melo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc7gzw1hIIX73xddowiL9_FadXvaR8oLrSZ4FO0tsdQM5WvMNe2wlArU75Hdw",
+    "source": "GZH",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Melo deve fazer rearranjo para acomodar aliados após pedido do PP para trocar secretária",
+        "source": "GZH",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc7gzw1hIIX73xddowiL9_FadXvaR8oLrSZ4FO0tsdQM5WvMNe2wlArU75Hdw"
+      },
+      {
+        "title": "Melo tem dois cotados para vaga de Schirmer na prefeitura de Porto Alegre",
+        "source": "Rádio Guaíba",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSotD1CXfAs7XuBnTs5TryPr8zu5GZO7QGEd0HhNucOmQxRYuKAjPQf6G9CNx4"
+      },
+      {
+        "title": "Melo tem dois cotados para vaga de Schirmer na prefeitura de Porto Alegre",
+        "source": "Correio do Povo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIvW82deQFhUhCLdh0aKfBkPYva1CDHtuIZ55ftiP1KRFCdmCnPC6oCBrjLVA"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "21074f472a5b6744",
+  "created_at": "2026-12-29T02:53:07.272297+05:30",
+  "image": {
+    "path": "images/21074f472a5b6744.jpg",
+    "image_version": 18,
+    "alt": "Sebastião Melo planeja mudanças no secretariado de Porto Alegre",
+    "source": "GZH",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

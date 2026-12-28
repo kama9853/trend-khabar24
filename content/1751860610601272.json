@@ -1,0 +1,76 @@
+{
+  "title": "Three Injured After Jeep Runs Over Tent at Ramco Campsite",
+  "description": "A family has been hospitalised after a Jeep drove over their tent while they were sleeping at a campsite in Ramco, South Australia.",
+  "category": "News",
+  "image_query": "Ramco South Australia campsite, Jeep vehicle, emergency services tent",
+  "keywords": [
+    "Ramco camping accident",
+    "South Australia camping incident",
+    "Riverland camping accident",
+    "Jeep runs over tent"
+  ],
+  "paragraphs": [
+    "A family was hospitalised following a serious incident at a campsite in Ramco, in South Australia’s Riverland region, when a Jeep drove over their tent while they were sleeping inside. Multiple news outlets reported that the incident occurred during a camping trip, resulting in injuries to three people.",
+    "Emergency services were called to the scene to assist the family, who were trapped after the vehicle struck their tent. The incident has prompted reports of chaos at the campsite as witnesses described the moment the vehicle hit the sleeping family."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Nine.com.au - Family run over while sleeping in their tent during camping trip",
+      "url": "https://www.nine.com.au/australia-news/sa/family-run-over-while-sleeping-in-their-tent-during-camping-trip-20261228-p61p06.html"
+    },
+    {
+      "title": "News.com.au - Holiday horror as family run over by Jeep",
+      "url": "https://www.news.com.au/travel/travel-updates/incidents/three-injured-after-jeep-drives-over-sleeping-family-on-camping-trip-in-south-australias-riverland-region/news-story/b10978a5a5c057f450ef39d8bd030f48"
+    },
+    {
+      "title": "7NEWS - Three campers injured as Jeep runs over tent at Ramco in South Australia’s Riverland - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3ZuT2NTWExmWVlNYmxNVFNKaWY4c2pJbE9yQUs1NkNPRUhOcDBXME9kSXVLdnJRYmlNQ0ZiTk5rWFJyeGgxOGZyenRJQTlROXdjeXlDZjd5S0oyYkNGRHVnM3hTWU1Ua2dKUTlmdFdqaEEtQzgxVUREejlYYV91Vkc5aWd4dVB5M05SQ2d0U0swNmNEVkdGeTA5ZnZ3VHNLVlpBcVc2Z3dvMHZpTkpqbzFCN2lUajBXUGZCYTF3R3ZIUFpX0gHKAUFVX3lxTE9Lby02NmRISHZhaVlBSW1mUWQ5aHY5aXpNdGJCWnE4a05hUWxkaTVZdVd0enpSNHRHckVlVUtPcnhJME1EaVRwcTU0Q1NwSm5rMjVFR0VOOWdQVks5UHRMRDFjTlByUy1XdllqYWVlZHJ2UGx5YzZOUDgzVndjSTEteTFHRWNyTWhVbC1wSGxOOGc0a19kQV9nMHFYRS02aE4zSDB4bGlkcmpjMk5IRnowMW9PYk5BaXFNOUdzZDhORl9FalFUY3F2Q0E?oc=5"
+    },
+    {
+      "title": "Daily Mail - Jeep runs over sleeping family in tent at South Australian campsite - Daily Mail",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUEt4VjNlTnV4czRsVkdwVG15cGlzblJLNF9udmtHUTV2U2ZES3BOb3Ayblc0YWVXckI2MnhmclMySnBtOVg2TllweVB1eWNzVXR0U3R6N3dCYTg5aUI3YjFCTGFmMVdQYkJzVlFodHJxd0R2VmREb1VQSE9EOGw0QmFXRVFvS1VqcnBVWHNIRmJGell1YU1MWW4wY0gtWjNtalhKWUpTcjYzT2FOMnpXbFZ1NDJ6Zw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ramco camping accident",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 12:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkj5L4ZT9YGsB5TijjOr-KfG6WCbFhrEnes3cY5U_nwKOkLbwIYVAQoKJMuyY",
+    "source": "Nine.com.au",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Family run over while sleeping in their tent during camping trip",
+        "source": "Nine.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkj5L4ZT9YGsB5TijjOr-KfG6WCbFhrEnes3cY5U_nwKOkLbwIYVAQoKJMuyY"
+      },
+      {
+        "title": "Holiday horror as family run over by Jeep",
+        "source": "News.com.au",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiVNnYX0581ZNpGhGn9Uj-8etlEgGLrdSrtkQTjQA3KlwXRFvhpBbszmHGNFU"
+      },
+      {
+        "title": "Family hospitalised after being run over by vehicle while inside camping tent",
+        "source": "9Now",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyzIDKufPymEtz3IR88Wc0nQFqB4vjUHWORM5hNZlJF5hWZz3he8E3celCztc"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "1751860610601272",
+  "created_at": "2026-12-29T02:45:53.262474+05:30"
+}

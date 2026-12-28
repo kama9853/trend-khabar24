@@ -1,17 +1,17 @@
 {
-  "title": "Accidente de helicóptero en los Pirineos: tres fallecidos en Baqueira Beret",
-  "description": "Tres personas han fallecido tras un accidente de helicóptero mientras realizaban labores de control de aludes cerca de la estación de esquí de Baqueira Beret.",
-  "category": "Sucesos",
-  "image_query": "helicopter crash Pyrenees mountains, Baqueira Beret rescue helicopter",
+  "title": "Cuatro fallecidos tras un accidente de helicóptero en Nepal",
+  "description": "Un accidente de helicóptero en Nepal que transportaba suministros para una planta hidroeléctrica ha dejado cuatro víctimas mortales, reavivando el debate sobre la seguridad aérea.",
+  "category": "Internacional",
+  "image_query": "Nepal helicopter crash wreckage, rescue operation Himalayas",
   "keywords": [
-    "accidente helicóptero Pirineos",
-    "fallecidos Baqueira Beret",
-    "accidente helicóptero Baqueira",
-    "Montse Bacardit Sara Orgué"
+    "accidente helicóptero Nepal",
+    "seguridad aérea Nepal",
+    "noticias Nepal",
+    "accidente aéreo Himalaya"
   ],
   "paragraphs": [
-    "Un accidente de helicóptero en los Pirineos ha causado la muerte de tres personas mientras se llevaban a cabo tareas de control de aludes en las inmediaciones de la estación de esquí de Baqueira Beret, según informan The Local Spain y SnowBrains.",
-    "El mundo del esquí ha expresado su pesar por el fallecimiento de Montse Bacardit y Sara Orgué, a quienes el diario ARA describe como referentes en el sector tras el trágico suceso."
+    "Un helicóptero que transportaba suministros destinados a una planta hidroeléctrica se ha estrellado en Nepal, provocando la muerte de cuatro personas, según informa Demócrata. Los cuerpos de las víctimas ya han sido trasladados a Katmandú, de acuerdo con los datos de Reuters Connect.",
+    "Este suceso se suma a una serie de incidentes aéreos recientes en la región, lo que ha generado una creciente preocupación sobre la seguridad de la aviación en el Himalaya, según reporta The Tourism Times."
   ],
   "verified": true,
   "requires_review": true,
@@ -22,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "Diari ARA - The snow world mourns Montse Bacardit and Sara Orgué: “They were our role models”",
-      "url": "https://en.ara.cat/society/the-snow-world-mourns-montse-bacardit-and-sara-orgue-they-were-our-role-models_1_5952660.html"
+      "title": "Demócrata - Expansion | Four dead in Nepal after a helicopter carrying supplies for a hydroelectric plant crashes",
+      "url": "https://www.democrata.es/en/international/expansion-four-dead-in-nepal-after-a-helicopter-carrying-supplies-for-a-hydroelectric-plant-crashes/"
     },
     {
-      "title": "The Local Spain - Helicopter crash kills three in Spanish Pyrenees",
-      "url": "https://www.thelocal.es/20261223/helicopter-crash-kills-three-in-spanish-pyrenees"
+      "title": "The Tourism Times - Back-to-back helicopter crashes renew aviation safety concerns in Nepal's Himalayas",
+      "url": "https://thetourismtimes.com/news/aviation/back-to-back-helicopter-crashes-renew-aviation-safety-concerns-in-nepals-himalayas"
     },
     {
-      "title": "SnowBrains - Helicopter Crash Kills 3 on Avalanche Control Work Near Baqueira Beret, Spain",
-      "url": "https://snowbrains.com/pyrenees-helicopter-crash-baqueira-beret/"
+      "title": "Reuters Connect - Licensable picture: Bodies Of Four Helicopter Crash Victims Arrive In Kathmandu",
+      "url": "https://www.reutersconnect.com/item/bodies-of-four-helicopter-crash-victims-arrive-in-kathmandu/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMDYxQ0ZaUQ"
     }
   ],
   "published": false,
@@ -40,32 +40,32 @@
   "geo": "ES",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "helicòpter",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Wed, 23 Dec 2026 10:00:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 11:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSq7R4lrdi6NvouOxx9fg7fO2mXF7avaEXIBLSqNfeeC7WD_Fj-YlaaM3PGu0",
-    "source": "Diari ARA",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMHQnmWTH8uIwsSZaTDDKvClziCMblj6n3wgycND2CERxfbHCKBzk51p1e_UM",
+    "source": "Demócrata",
     "publish_allowed": false,
     "related": [
       {
-        "title": "The snow world mourns Montse Bacardit and Sara Orgué: “They were our role models”",
-        "source": "Diari ARA",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSq7R4lrdi6NvouOxx9fg7fO2mXF7avaEXIBLSqNfeeC7WD_Fj-YlaaM3PGu0"
+        "title": "Expansion | Four dead in Nepal after a helicopter carrying supplies for a hydroelectric plant crashes",
+        "source": "Demócrata",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMHQnmWTH8uIwsSZaTDDKvClziCMblj6n3wgycND2CERxfbHCKBzk51p1e_UM"
       },
       {
-        "title": "Helicopter crash kills three in Spanish Pyrenees",
-        "source": "The Local Spain",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1l1F69jqs9TDXykTbGSUwBH2AmDCjX_OGS4epiSPtJV20y4yf7rROokzyHDM"
+        "title": "Back-to-back helicopter crashes renew aviation safety concerns in Nepal's Himalayas",
+        "source": "The Tourism Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2jMgFbMAWeAJPOX8FWlE3LrcHKkwqdytA8kbmn3Ba0rMRPYuSkG3kkwkYAyM"
       },
       {
-        "title": "Helicopter Crash Kills 3 on Avalanche Control Work Near Baqueira Beret, Spain",
-        "source": "SnowBrains",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuy2vzWgnDZyh-hk7wi_htuZjAdby_vmK78BRrsg1P-bxSHF4q7Rv0guNWnYg"
+        "title": "Licensable picture: Bodies Of Four Helicopter Crash Victims Arrive In Kathmandu",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnjR1E1Ikqr5zsmiH2oUSeGVnHxIId1APLQ1muc9UAvaITdI7ZD_K6KIh-ZCc"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "slug": "3499e1c4e3c39649",
-  "created_at": "2026-12-24T00:20:23.597110+05:30"
+  "created_at": "2026-12-29T02:50:27.459615+05:30"
 }

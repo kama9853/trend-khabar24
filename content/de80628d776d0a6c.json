@@ -1,0 +1,89 @@
+{
+  "title": "Apotheken-Notdienst an Heiligabend: Versorgung und familiäre Einblicke",
+  "description": "Erfahren Sie, wie der Apotheken-Notdienst an Heiligabend organisiert wird und welche Rolle die familiäre Unterstützung dabei spielt.",
+  "category": "Gesundheit",
+  "image_query": "pharmacy emergency service Christmas, pharmacist working on Christmas Eve",
+  "keywords": [
+    "Apotheken Notdienst Heiligabend",
+    "Apotheke Adhoc Notdienst",
+    "Weihnachten Apotheken Öffnungszeiten",
+    "Notdienst Apotheke finden"
+  ],
+  "paragraphs": [
+    "Der Apotheken-Notdienst an Heiligabend stellt für viele Apotheker eine besondere Herausforderung dar, bei der oft die Familie in den Arbeitsalltag integriert wird. Berichte von Apotheke Adhoc und dem WDR verdeutlichen, dass die Arbeit in der Offizin an diesem Feiertag häufig mit familiärer Unterstützung bewältigt wird.",
+    "Parallel dazu informieren Portale wie aponet.de über die allgemeine Organisation und die Suche nach Notdienst-Apotheken während der Weihnachtsfeiertage. Patienten können sich über die entsprechenden Dienste informieren, um auch an den Feiertagen eine notwendige pharmazeutische Versorgung sicherzustellen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Apotheke Adhoc - Heiligabend: Notdienst mit Familie und TV-Reporterin",
+      "url": "https://www.apotheke-adhoc.de/nachrichten/detail/apothekenpraxis/heiligabend-notdienst-mit-familie-und-tv-reporterin/"
+    },
+    {
+      "title": "aponet.de - Apotheken an Weihnachten 2026: Öffnungszeiten & Notdienst",
+      "url": "https://www.aponet.de/artikel/weihnachten-im-jahr-2026-apotheken-notdienst-finden-11790"
+    },
+    {
+      "title": "WDR - Notdienst an Heiligabend: Mit der Familie in der Apotheke",
+      "url": "https://www1.wdr.de/nrw/aachen-eifel/kreis-heinsberg/heinsberg-apotheke-weihnachten-familie-100.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "apotheke adhoc",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 12:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqGRYFsfMHP5-oYWBL1ookVpEsKTGbumjDomDrTIkyP_NPAvJ4gVNA_oHrzZw",
+    "source": "Apotheke Adhoc",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Heiligabend: Notdienst mit Familie und TV-Reporterin",
+        "source": "Apotheke Adhoc",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqGRYFsfMHP5-oYWBL1ookVpEsKTGbumjDomDrTIkyP_NPAvJ4gVNA_oHrzZw"
+      },
+      {
+        "title": "Apotheken an Weihnachten 2026: Öffnungszeiten & Notdienst",
+        "source": "aponet.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3wjvvVFpZR8VylzzyUFTk8htX1F6W7n9FpeGRyjVLWRoVHO5sBugAo9xYLrI"
+      },
+      {
+        "title": "Notdienst an Heiligabend: Mit der Familie in der Apotheke",
+        "source": "WDR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIp0ROonlNIJCLvcY_fcB50UY2AYBMscnQbrOdd0VuGrND2nTO4VwVtfwZOUk"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "de80628d776d0a6c",
+  "created_at": "2026-12-29T02:44:05.815484+05:30",
+  "image": {
+    "path": "images/de80628d776d0a6c.jpg",
+    "image_version": 18,
+    "alt": "Apotheken-Notdienst an Heiligabend: Versorgung und familiäre Einblicke",
+    "source": "Apotheke Adhoc",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 265,
+    "original_height": 190,
+    "output_width": 265,
+    "output_height": 190
+  }
+}
