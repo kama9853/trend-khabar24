@@ -1,0 +1,57 @@
+{
+  "title": "各地で武道大会が開催、若潮杯や全沖縄選手権で熱戦",
+  "description": "2026年12月下旬、各地で武道大会が開催されました。第43回若潮杯争奪武道大会では埼玉栄と渋谷教育学園渋谷が優勝し、第18回全沖縄空手道古武道選手権大会では大城選手が個人型で優勝を飾りました。",
+  "category": "スポーツ",
+  "image_query": "martial arts tournament, kendo, karate, judo",
+  "keywords": [
+    "若潮杯",
+    "武道大会",
+    "全沖縄空手道古武道選手権大会",
+    "剣道",
+    "空手"
+  ],
+  "paragraphs": [
+    "2026年12月26日から27日にかけて、各地で武道大会が開催されました。第43回若潮杯争奪武道大会では、男子の部で埼玉栄、女子の部で渋谷教育学園渋谷がそれぞれ優勝を果たしました（eJudo、Let's KENDO）。",
+    "また、沖縄県では第18回全沖縄空手道古武道選手権大会が開催され、一般男子段の部個人型で大城選手が優勝しました（沖縄タイムス社）。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "沖縄タイムス社 - ［スポーツひろば］大城、一般男子段制す個人型 ■空手道古武道・第18回全沖縄選手権大会 - 沖縄タイムス社",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWjN6Qkw0UTl1UmIxQnFaaDl6aWt0SFVGQ1lYdlNsUnhGX0UzRm02OHctQk9pQVFsQzdTT0h5dGg1LV9od0RsV3RQREZjWGlhc0ZaY0x5REZaRlFLRXc?oc=5"
+    },
+    {
+      "title": "eJudo - [速報]男子は埼玉栄、女子は渋谷教育学園渋谷が優勝飾る／第43回若潮杯争奪武道大会 - eJudo",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ISU9jbk9TZFdvbHBBbndZNHB1ckMtYWl6U3JmUmt6T3ltTEx3Y1hjN0xnMEx5M1RXbGpUYVVZZkdSMlVUQ1EwYg?oc=5"
+    },
+    {
+      "title": "Let's KENDO - 【結果】12/26 第43回若潮杯争奪武道大会・剣道大会2026 - Let's KENDO",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtUnR1SjJGc1ZUeUEyTk5yNWlDSHlwcXhiRmNTWDE4akRFTnBfU2RQUWhxcXNtM3NjMjEwVHIwZWxRaFI4eTRYOHFCaUJUSDQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "武道",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-28",
+  "slug": "1c232a97822b0054",
+  "created_at": "2026-12-28T05:34:12.187033+05:30",
+  "image": {}
+}

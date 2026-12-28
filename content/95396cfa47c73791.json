@@ -1,0 +1,81 @@
+{
+  "title": "Cyberattaque chez Mistral AI : ce que l'on sait sur l'incident de sécurité",
+  "description": "La pépite française de l'intelligence artificielle Mistral AI a confirmé avoir été victime d'une cyberattaque en novembre, entraînant des intrusions dans ses espaces de travail.",
+  "category": "Technologie",
+  "image_query": "Mistral AI logo, cybersecurity, data breach, digital security",
+  "keywords": [
+    "cyberattaque Mistral AI",
+    "incident de sécurité Mistral AI",
+    "Mistral AI piratage",
+    "sécurité informatique IA"
+  ],
+  "paragraphs": [
+    "La société française Mistral AI, spécialisée dans l'intelligence artificielle, a officiellement confirmé avoir été la cible d'une cyberattaque. L'incident, survenu au mois de novembre, a permis des intrusions dans certains espaces de travail de l'entreprise, notamment au sein de sa plateforme Vibe.",
+    "Si l'entreprise a depuis renforcé la sécurité de ses systèmes, l'étendue précise des données potentiellement dérobées reste incertaine. Mistral AI a alerté ses utilisateurs concernant cette intrusion, alors que les investigations se poursuivent pour déterminer la nature exacte des informations compromises lors de cet incident de sécurité."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html"
+    },
+    {
+      "title": "Le Figaro - IA : «Incident de sécurité» en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+      "url": "https://www.lefigaro.fr/secteur/high-tech/ia-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-20261227"
+    },
+    {
+      "title": "Libération - Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque - Libération",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkFobDRuc3JYUjRIUW9OdThPZmtXeU9RQldTa2dQWnhiekZKbHFHRUx6MlNEMVcyOHhBWExrN01vM2dvYlJhcUxxVGdFQmJSUzdhTnY4eEJ4UVdSYTdlc2hSOU1sU3BzTmhkbUFuYVBSNVBibVRxd3pVNV95bS1tUm5mUzdlb3J5eHM5Q3NJaUo0VnJVb2Q0NEh6bTRPU0xmS3hnVlF4dnZhZEtON1VKM0Y2QndaUjlXblM5aUkwcXFFOVBVU2VyNUpmYXFpTlR1ajdjdkh5bnBEekN2cV9iYWVmRzVpTU01UjI5LXhjNDVJa0hFT21heHpuTXNzd1pEUENhdUZ3ZnJVdw?oc=5"
+    },
+    {
+      "title": "Ouest-France - Mistral, leader français de l’IA, a annoncé avoir fait face à un « incident de sécurité », des données ont potentiellement été dérobées - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQNEoyN09VRVZEMW5KM21YUjVIT0F1V3lnOEhJbHgyb191NFV2cTRZUEpaM0hGQXJZSGpfRnBQQTllSlB0d2RpUVlUNXVHRzlvbFZsWVdxa1lhM0pjWFI1MWw2X29vZ01XWEhmMGp2Ny0tV2VpdE85WEQ5MVROcE1ad2l0OGpJTUt5TmRrWncwOFRhQ0tyT193R0l1U29mU0phT2dBdGhuN3pmdnVJUE9vTnIycGhZdTBQQUk3MDNGZU9iMC1sV1pPRGxETHJYTEVvZWxHUTM4RzlidG1WUHVJRDk5Z2tCQVp0T1JJaU1sUTM4QUJLcllSU0VjSFlSNUx1N3hLODJfYk84Tm54TUFwSzFoenU4cGU4SDJUWVgxUjBWMmQzTWlGUGl2V0hqZ2NJbkp2YWFVeWw4NHhwWjdkMFhoVUdzSWxpdFMyVw?oc=5"
+    },
+    {
+      "title": "ActuIA - Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre - ActuIA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMEZxZk1neFd2cVpzWFpUeEpJSGI3Z0VnWVBpSDgxbzNpSm9NYThqNEl4S3U5QVBoaVlZelc4dFlpWW9OQ0x3dEo3NnlqYkpZbF80SE9pNlIxUVp1VUVsUmQ5NTJEWENzNjVtOUZ6eWdFcWR6U3lZYzVWYVlKbnJuaWtXU3I3YWpyN1l0c2Nsc3A4Vkh4enJ2Q0RYMm94Y1FaSU1ta2FOdHZKcXB4RV91bUZlc1dPMDI0?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque mistral ai",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U6wdRPP0nBNEPQa9grKHhKGPLL2uiDMny77eEhI--_q90spW2Kl5lhbefvA",
+    "source": "franceinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U6wdRPP0nBNEPQa9grKHhKGPLL2uiDMny77eEhI--_q90spW2Kl5lhbefvA"
+      },
+      {
+        "title": "IA : «Incident de sécurité» en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSop-8zYIiUI075bfk8Mh9a1gpQS7d-tY5XInjVnrjRtm3ZcaHBGYfyEU5Im_g"
+      },
+      {
+        "title": "Comment le fleuron européen de l’IA Mistral a été victime d’un « incident de sécurité »",
+        "source": "Le Soir",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfWRu8hBuEgSOXXUAIXzGcybf4WNcgsviihtb0XZQOdk7h9kd2q4XUJCU7gQQ"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "95396cfa47c73791",
+  "created_at": "2026-12-28T05:26:00.332151+05:30"
+}

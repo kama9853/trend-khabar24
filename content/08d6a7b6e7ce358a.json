@@ -1,0 +1,80 @@
+{
+  "title": "Información sobre Brooks Barnhizer",
+  "description": "Análisis de la disponibilidad de información sobre Brooks Barnhizer en los medios deportivos actuales.",
+  "category": "Deportes",
+  "image_query": "basketball player silhouette",
+  "keywords": [
+    "Brooks Barnhizer",
+    "noticias deportivas",
+    "actualidad deportiva"
+  ],
+  "paragraphs": [
+    "Tras revisar las fuentes de información disponibles, no se han encontrado datos, menciones o noticias que vinculen a Brooks Barnhizer con los eventos deportivos reportados recientemente.",
+    "Las fuentes consultadas se centran exclusivamente en partidos de la NBA entre Utah Jazz y Sacramento Kings, el enfrentamiento entre Houston Rockets y Oklahoma City Thunder, y el partido de la NFL entre los Seattle Seahawks y los Rams, sin hacer referencia alguna al sujeto de consulta."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Reuters Connect - NBA: Utah Jazz at Sacramento Kings",
+      "url": "https://www.reutersconnect.com/item/nba-utah-jazz-at-sacramento-kings/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2Njg2OTk"
+    },
+    {
+      "title": "Seattle Seahawks - How To Watch, Listen And Follow Seahawks vs. Rams In Week 16 On Friday, December 25",
+      "url": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-vs-rams-in-week-16-on-friday-december-25"
+    },
+    {
+      "title": "Yahoo Sports - NFL Christmas Day preview: Rams facing last call on their playoff hopes in showdown vs. Seahawks",
+      "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-day-preview-rams-facing-last-call-on-their-playoff-hopes-in-showdown-vs-seahawks-221459481.html"
+    },
+    {
+      "title": "Diario AS - Houston Rockets vs Oklahoma City Thunder: Puntos, rebotes y asistencias por jugador | NBA 2026/2027 - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmU4aVRHNWZvTHpmX0xMbUxYT3BRbWNWR2ZGZWk3R01GaWV1cGxGUTdMUVkyM2NPZ1IzOWlnN3RkazhzazZFTjhTMmpHSnktbzdva3lFQmJqV3lWQnRJWjZqMUtIUEhDQzJYd2dOcU01N19CSnhUSXFtLWZNQXhyWEtnN0hHMUdiYlVhb0VFMHlvbHFRT18tYmxMaWxUUQ?oc=5"
+    },
+    {
+      "title": "ESPN Venezuela - Thunder vs. Rockets (27 de Dic., 2026) Resultados en Vivo - ESPN Venezuela",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xNUhXa1UzMldNM0doX1Zsc1AydFFjNnBPZWRoWl8wMGJYTVl1WWdpTUIwS05VR2ZOTHRUTHBBU2NRdmZsYm9VMHhtbkQ5SGNuVVhBRDliR2xWOGx0S2ZwSWxWM0tXWlo4amFtdEZQd3pBZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "brooks barnhizer",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sun, 27 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsxdJyPOVjFAeS-QurgBZFLz-_h4vyeUvifuhNih7IcVASNAXva_UFk_C4xuk",
+    "source": "Reuters Connect",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "NBA: Utah Jazz at Sacramento Kings",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsxdJyPOVjFAeS-QurgBZFLz-_h4vyeUvifuhNih7IcVASNAXva_UFk_C4xuk"
+      },
+      {
+        "title": "How To Watch, Listen And Follow Seahawks vs. Rams In Week 16 On Friday, December 25",
+        "source": "Seattle Seahawks",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiDv9PeOKkZtTVqaaXGZdt5xDnTOTcpyYrgI7a1SK-2vng3i18Jrdz1CI9tZ8"
+      },
+      {
+        "title": "NFL Christmas Day preview: Rams facing last call on their playoff hopes in showdown vs. Seahawks",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYOWQOXY660SY-dq5PCzwmcVzoOdgFAfWlVZobfqavVUaH64xVk2Qx04T3VQg"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "08d6a7b6e7ce358a",
+  "created_at": "2026-12-28T05:21:07.038097+05:30"
+}

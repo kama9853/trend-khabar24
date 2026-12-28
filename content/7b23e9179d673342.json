@@ -1,0 +1,66 @@
+{
+  "title": "ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক জয় নিয়ে ফুটবল বিশ্বে আলোচনা",
+  "description": "ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক জয় এবং প্রিমিয়ার লিগের চলমান পরিস্থিতি নিয়ে বিস্তারিত তথ্য।",
+  "category": "Sports",
+  "image_query": "Manchester United football team, Premier League match",
+  "keywords": [
+    "ম্যানচেস্টার ইউনাইটেড",
+    "ম্যান ইউ",
+    "প্রিমিয়ার লিগ",
+    "ফুটবল সংবাদ"
+  ],
+  "paragraphs": [
+    "বিবিসি স্পোর্টসের প্রতিবেদন অনুযায়ী, ম্যানচেস্টার ইউনাইটেড প্রিমিয়ার লিগের সাম্প্রতিক ম্যাচে জয়লাভ করেছে। চেলসির জয়ের পাশাপাশি ম্যানচেস্টার ইউনাইটেডের এই জয় ফুটবল ভক্তদের মধ্যে আলোচনার জন্ম দিয়েছে।",
+    "তবে ডেভ স্পোর্টসের তথ্যে ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক পারফরম্যান্সের বিস্তারিত কোনো উল্লেখ নেই, সেখানে ক্রিস্টাল প্যালেস ও বোর্নমাউথের মধ্যকার ম্যাচ নিয়ে তথ্য দেওয়া হয়েছে। একাধিক স্বাধীন উৎস থেকে ম্যানচেস্টার ইউনাইটেডের জয়ের বিষয়টি নিশ্চিত হওয়া যায়নি।"
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+      "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+    },
+    {
+      "title": "Dave.Sport - Crystal Palace vs Bournemouth Premier League Match Centre",
+      "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "man utd",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sun, 27 Dec 2026 09:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
+      },
+      {
+        "title": "Crystal Palace: Fan heaps praise on Anan Khalaili",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMc90fMlEFznkERTTADd9SbaoClD-jGpjDOcRzZqvfcmz8qQQDyC8OtoeHwko"
+      },
+      {
+        "title": "Crystal Palace vs Bournemouth Premier League Match Centre",
+        "source": "Dave.Sport",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGGR631uo33hhy1gRBNytX5S5OPPlhsRpG7nMfAE3u8xog_4juPFAQIn2XMB4"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "7b23e9179d673342",
+  "created_at": "2026-12-28T05:31:24.265456+05:30"
+}

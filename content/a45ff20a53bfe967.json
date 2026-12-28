@@ -1,0 +1,94 @@
+{
+  "title": "Traditionsreiches Pariser Kaufhaus BHV schließt nach 170 Jahren",
+  "description": "Das historische Pariser Kaufhaus BHV stellt nach 170 Jahren den Betrieb ein. Berichte bestätigen die Schließung des traditionsreichen Unternehmens.",
+  "category": "Wirtschaft",
+  "image_query": "BHV department store Paris exterior",
+  "keywords": [
+    "BHV Paris Schließung",
+    "Kaufhaus BHV Paris",
+    "Traditionskaufhaus Paris",
+    "BHV Insolvenz"
+  ],
+  "paragraphs": [
+    "Das traditionsreiche Pariser Kaufhaus BHV (Bazar de l'Hôtel de Ville) schließt nach 170 Jahren endgültig seine Türen. Wie unter anderem die BBC und France 24 berichten, endet damit eine lange Ära für das bekannte Einzelhandelsunternehmen in der französischen Hauptstadt.",
+    "Medienberichten zufolge, darunter auch von BILD und WWD, ist die Schließung des historischen Standorts auf eine Insolvenz zurückzuführen. Das Kaufhaus galt über Jahrzehnte als feste Institution im Pariser Stadtbild."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "BBC - Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.com/news/articles/c60rrq5gnxpro"
+    },
+    {
+      "title": "France 24 - Bazar no more: Historic Paris department store BHV shuts for good",
+      "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
+    },
+    {
+      "title": "WWD - The 170-Year-Old BHV Department Store Is Closing",
+      "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/"
+    },
+    {
+      "title": "BILD - Kaufhaus schließt wegen Insolvenz: 170 Jahre Tradition in Paris verschwinden - BILD",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHFIdFQxNzlzLTM5R280UFNTZ3gwMEJGN2xTZnlScHVpNFRXQU1hUlFhVHJCNlNFcmdpOHl5cXFiMzRxMkFKX2FIMjM1a2JvZDl3bWVja2ZlQnJFcHhGLXo1MnM0NkotbmZ5MVZjbktGbFFzOVZPYTN0WHRGbk15UG1MWFl1Y1l5TUZqZHAwd2JRTHg5cHlsSHNmZkwtYjAybzZwTzdVZEFGUVRwTjFzY0VYLW0wenkxUUQ2RHhXLTBhRFdS?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "paris",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sun, 27 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2tPnrXdoGuLKZSxayb1CVqNPSSNZhhGXYzHOY9AyKWM_pS8dZdvBbt_mz4qg",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Historic Paris BHV department store closes after 170 years",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2tPnrXdoGuLKZSxayb1CVqNPSSNZhhGXYzHOY9AyKWM_pS8dZdvBbt_mz4qg"
+      },
+      {
+        "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+        "source": "France 24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqtJHqitt2jH2C7ZAvYbyyRaFEZlKCceLQ8ijiUnValir4cfSpZunkrUIC8kA"
+      },
+      {
+        "title": "The 170-Year-Old BHV Department Store Is Closing",
+        "source": "WWD",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRH9QOO1zX6gbzPwkTkKBjI6iaKNXWxLzcO8zX4zH1PRTPHbE2MeV3Jv1-mI0"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "a45ff20a53bfe967",
+  "created_at": "2026-12-28T05:33:37.984982+05:30",
+  "image": {
+    "path": "images/a45ff20a53bfe967.jpg",
+    "image_version": 18,
+    "alt": "Traditionsreiches Pariser Kaufhaus BHV schließt nach 170 Jahren",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
