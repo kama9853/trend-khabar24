@@ -1,0 +1,71 @@
+{
+  "title": "Berichte über US-Angriff auf Kuba: Internationale Reaktionen",
+  "description": "Nach Berichten über einen angeblichen US-Angriff auf militärische Ziele in Havanna, Kuba, mehren sich internationale Reaktionen und diplomatische Verurteilungen.",
+  "category": "Politik",
+  "image_query": "Havana harbor, US flag, diplomatic crisis, international relations",
+  "keywords": [
+    "US-Angriff Kuba",
+    "Donald Trump Kuba",
+    "Havanna Militärbasis",
+    "internationale Reaktionen Kuba"
+  ],
+  "paragraphs": [
+    "Verschiedene Medienquellen berichten über einen angeblichen US-Angriff auf militärische Einrichtungen und eine Werft im Hafen von Havanna. Laut HotNews.ro soll Donald Trump die Zerstörung dieser Ziele behauptet haben.",
+    "Die Berichte haben internationale Kritik hervorgerufen. Wie Ziare.com und Mediafax berichten, verurteilten sowohl ein kubanischer Regierungsvertreter als auch der kubanische Botschafter in Madrid die Aktion als illegalen Akt und als Anwendung des Rechts des Stärkeren."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "HotNews.ro - Statele Unite au atacat Cuba. Trump: „Am distrus baza militară și șantierul naval din portul Havana”. Prima reacție a unui oficial cubanez",
+      "url": "https://hotnews.ro/trump-statele-unite-au-desfasurat-un-atac-de-precizie-contra-cubei-am-distrus-baza-militara-si-santierul-naval-din-portul-havana-2443530"
+    },
+    {
+      "title": "Ziare.com - Prima țară care critică atacul SUA asupra Cubei: „Asistăm la aplicarea legii junglei”",
+      "url": "https://ziare.com/cuba/atacata-sua-reactie-iran-2056007"
+    },
+    {
+      "title": "Mediafax - „Act criminal și ilegal!” Ambasadorul cubanez la Madrid condamnă atacul lui Trump în Havana",
+      "url": "https://www.mediafax.ro/es/act-criminal-si-ilegal-ambasadorul-cubanez-la-madrid-condamna-atacul-lui-trump-in-havana-11975"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "digi 24",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrifPcPl-ogA213q9VP6vlrmf-rOk2S_4K5-y8OWUgAZQ5whqxiuVEOp91V7k",
+    "source": "HotNews.ro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Statele Unite au atacat Cuba. Trump: „Am distrus baza militară și șantierul naval din portul Havana”. Prima reacție a unui oficial cubanez",
+        "source": "HotNews.ro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrifPcPl-ogA213q9VP6vlrmf-rOk2S_4K5-y8OWUgAZQ5whqxiuVEOp91V7k"
+      },
+      {
+        "title": "Prima țară care critică atacul SUA asupra Cubei: „Asistăm la aplicarea legii junglei”",
+        "source": "Ziare.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI6ZYJjT06zikUN3-KwhZauiqpBUqzK1OsBO56vXT3Oc8_hpUsetZa6NFqQSQ"
+      },
+      {
+        "title": "„Act criminal și ilegal!” Ambasadorul cubanez la Madrid condamnă atacul lui Trump în Havana",
+        "source": "Mediafax",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc5YPAL-yjTGbUSlq_2JQKDp6thkpglEKKVjE0yzV8BMefaROuQFBD_zZNlvQ"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "e9578eb89c9844a9",
+  "created_at": "2026-12-28T16:00:48.458763+05:30"
+}

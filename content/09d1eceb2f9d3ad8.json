@@ -1,0 +1,89 @@
+{
+  "title": "Fundador do EPA Supermercados, Zé Nogueira, falece em Belo Horizonte",
+  "description": "O falecimento de Zé Nogueira, fundador da rede EPA Supermercados, é confirmado por veículos de imprensa mineiros durante a semana do Natal.",
+  "category": "Obituário",
+  "image_query": "EPA Supermercados store, Belo Horizonte city, supermarket facade",
+  "keywords": [
+    "fundador EPA Supermercados",
+    "Zé Nogueira falecimento",
+    "EPA Supermercados Belo Horizonte",
+    "notícias EPA Supermercados"
+  ],
+  "paragraphs": [
+    "O fundador da rede EPA Supermercados, identificado como Zé Nogueira, faleceu em Belo Horizonte. A notícia foi reportada por diversos veículos de comunicação, que destacaram o impacto de sua trajetória no setor varejista mineiro.",
+    "O velório do empresário ocorreu em Belo Horizonte neste sábado. A morte de Zé Nogueira foi um dos fatos que marcaram o período natalino na capital mineira, conforme noticiado pelos jornais Hoje em Dia e O Tempo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Hoje em Dia - Fundador do EPA Supermercados é velado neste sábado em BH",
+      "url": "https://www.hojeemdia.com.br/geral/fundador-do-epa-supermercados-e-velado-neste-sabado-em-bh-1.1145855"
+    },
+    {
+      "title": "O Tempo - Morte de fundador do EPA, fim de greve e calor histórico em BH marcam semana do Natal em MG",
+      "url": "https://www.otempo.com.br/cidades/2026/12/25/morte-de-fundador-do-epa-fim-de-greve-e-calor-historico-em-bh-marcam-semana-do-natal-em-mg"
+    },
+    {
+      "title": "NCNews - Morre fundador da rede EPA Supermercados; saiba quem era Zé Nogueira - NCNews",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3R6LVlHejBPaUtzaFVYeHpKTG8zbGkyUW5aQmRXRHhmS1QxOU9CLU1kdTZQZE1xcUFHWW10emVXMzJXYzRwYlhMZ1dkaDZldDVpeDF3VmFVeHVMdGtGT1pZd2Y1SjhWSnRGalVBNy11bkZsYm9JUTZpanBxZ0dlenhhS3BkbUZUMUl1SWpDb21RU2lZMHlHY0VCRjZwLWNZaEdJ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "epa supermercados",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmiHNHzBrBZBSGJcjOPmCVAsCUQRf3zLaii-oddcyjUFBYxvlolO2JM0saqSw",
+    "source": "Hoje em Dia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fundador do EPA Supermercados é velado neste sábado em BH",
+        "source": "Hoje em Dia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmiHNHzBrBZBSGJcjOPmCVAsCUQRf3zLaii-oddcyjUFBYxvlolO2JM0saqSw"
+      },
+      {
+        "title": "Morte de fundador do EPA, fim de greve e calor histórico em BH marcam semana do Natal em MG",
+        "source": "O Tempo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf4B-VgkPfh4n_9A93MHyluBjUWtbEkmGMb2zpLEDeLJ3f67LE80zxiojyN6s"
+      },
+      {
+        "title": "EPA Supermercados fecha acordo e eleva projeção de lojas em Belo Horizonte",
+        "source": "Acia Araçatuba",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiBOmgDSKbXLFj9lAM_Fw4REqrmRMzhufGLj_bC_2V6ZkToUgzFEOIoAw7WQY"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "09d1eceb2f9d3ad8",
+  "created_at": "2026-12-28T16:07:22.479508+05:30",
+  "image": {
+    "path": "images/09d1eceb2f9d3ad8.jpg",
+    "image_version": 18,
+    "alt": "Fundador do EPA Supermercados, Zé Nogueira, falece em Belo Horizonte",
+    "source": "Hoje em Dia",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 318,
+    "original_height": 159,
+    "output_width": 318,
+    "output_height": 159
+  }
+}

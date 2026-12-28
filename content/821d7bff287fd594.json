@@ -1,0 +1,94 @@
+{
+  "title": "Vermisste Frau im Landkreis Kulmbach nach Suchaktion gefunden",
+  "description": "Nach einer groß angelegten Suchaktion mit Drohnen und Hunden konnte eine vermisste Frau im Landkreis Kulmbach in einem Waldgebiet aufgefunden werden.",
+  "category": "Nachrichten",
+  "image_query": "police search operation forest drone dog",
+  "keywords": [
+    "Kulmbach vermisste Frau",
+    "Suchaktion Kulmbach",
+    "Polizei Kulmbach Suche",
+    "Vermisste Frau Marktleugast"
+  ],
+  "paragraphs": [
+    "Im Landkreis Kulmbach wurde eine groß angelegte Suchaktion nach einer vermissten Frau erfolgreich beendet. Wie unter anderem die Frankenpost und inFranken.de berichteten, war die Suche durch ein Statusvideo ausgelöst worden.",
+    "Unter Einsatz von Drohnen und Suchhunden konnte die Frau schließlich in einem Waldgebiet aufgefunden werden. Laut Berichten von nordbayern.de und tvo.de war die Person nach stundenlanger Suche wohlbehalten entdeckt worden."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Frankenpost - Landkreis Kulmbach: Große Suche mit Drohne und Hunden nach Vermisster",
+      "url": "https://www.frankenpost.de/inhalt.landkreis-kulmbach-grosse-suche-mit-drohne-und-hunden-nach-vermisster.64a68692-b9be-481f-97a6-9017d07a677c.html"
+    },
+    {
+      "title": "inFranken.de - Frau vermisst: Statusvideo löst in Oberfranken eine große Suche aus",
+      "url": "https://www.infranken.de/lk/kulmbach/blaulicht/frau-vermisst-statusvideo-loest-im-kreis-kulmbach-eine-grosse-suche-aus-art-6421372"
+    },
+    {
+      "title": "Nordbayern - Suchaktion in Franken: Vermisste Frau in Waldgebiet aufgefunden - Drohnen und Hunde im Einsatz",
+      "url": "https://www.nordbayern.de/polizeiberichte/drohnen-und-hunde-im-einsatz-vermisste-frau-nach-stundenlanger-suche-in-waldgebiet-aufgefunden-polizei-1.15407942"
+    },
+    {
+      "title": "tvo.de - Marktleugast: Vermisste Frau nach groß angelegter Suchaktion gefunden - tvo.de",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDZYRDduczRvMFhyV05TTGVWRkNEYUl3NkVsX2M1YlVkcEdaLWF1Q0Y4TmtUR1Y5dzBDX0RsZGI0NndwenFTZjVLQmU5Y2VoNzl5R19EM3dFMF9nY3VSbEpxY3pBUkFWRkdseE85dXhZbGgtRXlIMFNqbWZLbm5GUElXbTl3TktXY0JQbE9BWEdNNW53dDBacTIwbmE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kulmbach",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 01:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTTTijJiG80kjObHBlSRplB-HMzq4xpubtJyAJ-fa2ITVIQfF_B2uUrnHA_UU",
+    "source": "Frankenpost",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Landkreis Kulmbach: Große Suche mit Drohne und Hunden nach Vermisster",
+        "source": "Frankenpost",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTTTijJiG80kjObHBlSRplB-HMzq4xpubtJyAJ-fa2ITVIQfF_B2uUrnHA_UU"
+      },
+      {
+        "title": "Frau vermisst: Statusvideo löst in Oberfranken eine große Suche aus",
+        "source": "inFranken.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqvAXDpj0KAI5Gt4j_HjNIDgY9Z0zDS00JO4JlladvVJQIFmxcxUxxN4tKz9g"
+      },
+      {
+        "title": "Suchaktion in Franken: Vermisste Frau in Waldgebiet aufgefunden - Drohnen und Hunde im Einsatz",
+        "source": "Nordbayern",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZyOFy84bQ0ryc_UCrQx5VNBiHY3ZPOWTAi6ONQBn0Aymw1kIg9s3rJw5J80"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "821d7bff287fd594",
+  "created_at": "2026-12-28T15:52:39.415242+05:30",
+  "image": {
+    "path": "images/821d7bff287fd594.jpg",
+    "image_version": 18,
+    "alt": "Vermisste Frau im Landkreis Kulmbach nach Suchaktion gefunden",
+    "source": "Frankenpost",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

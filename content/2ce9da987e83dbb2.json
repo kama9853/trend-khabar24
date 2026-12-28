@@ -1,37 +1,47 @@
 {
-  "title": "শেখ হাসিনার দেশে ফেরার নতুন তারিখ নিয়ে জল্পনা",
-  "description": "সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার নতুন তারিখ ঘোষণা নিয়ে বিভিন্ন গণমাধ্যমে প্রকাশিত তথ্যের ভিত্তিতে এই প্রতিবেদন।",
+  "title": "বাংলাদেশে শেখ হাসিনার প্রবেশে বাধা ও বর্তমান পরিস্থিতি",
+  "description": "সাবেক প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে প্রবেশের চেষ্টা ও বর্তমান রাজনৈতিক পরিস্থিতি নিয়ে বিভিন্ন গণমাধ্যমের প্রতিবেদন।",
   "category": "রাজনীতি",
-  "image_query": "Sheikh Hasina Bangladesh politics",
+  "image_query": "Sheikh Hasina, Bangladesh border, political protest",
   "keywords": [
     "শেখ হাসিনা",
-    "বাংলাদেশ",
-    "শেখ হাসিনার প্রত্যাবর্তন",
-    "শেখ হাসিনার ট্রাভেল ডকুমেন্ট"
+    "বাংলাদেশ রাজনীতি",
+    "পেট্রাপোল সীমান্ত",
+    "বাংলাদেশ পরিস্থিতি"
   ],
   "paragraphs": [
-    "সাবেক প্রধানমন্ত্রী শেখ হাসিনা দেশে ফেরার বিষয়ে নতুন করে তারিখ ঘোষণা করেছেন বলে আনন্দবাজার পত্রিকা এবং দৈনিক ইনকিলাবের প্রতিবেদনে উল্লেখ করা হয়েছে। প্রতিবেদনে দাবি করা হয়েছে, তিনি শুক্রবার থেকে রবিবারের মধ্যে যেকোনো দিন বাংলাদেশে ফিরতে পারেন।",
-    "এদিকে, সমকাল পত্রিকার প্রতিবেদন অনুযায়ী, ভারত সরকার জানিয়েছে যে শেখ হাসিনাকে দেশে ফেরার জন্য প্রয়োজনীয় ট্রাভেল ডকুমেন্ট বাংলাদেশ থেকেই সংগ্রহ করতে হবে।"
+    "বিভিন্ন গণমাধ্যমের প্রতিবেদন অনুযায়ী, সাবেক প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশে প্রবেশের চেষ্টা করেছিলেন বলে জানা গেছে। এবিপি আনন্দ এবং দ্য ডেইলি স্টার বাংলার তথ্যমতে, পেট্রাপোল সীমান্তে তাকে বাংলাদেশে প্রবেশ করতে দেওয়া হয়নি। এই ঘটনায় তিনি আক্ষেপ প্রকাশ করেছেন বলে বিভিন্ন সংবাদমাধ্যমে উল্লেখ করা হয়েছে।",
+    "এদিকে, বর্তমান রাজনৈতিক পরিস্থিতির প্রেক্ষাপটে ভারত সরকার বাংলাদেশে অবস্থানরত তাদের নাগরিকদের জন্য সতর্কতা জারি করেছে। অন্যদিকে, বাংলাদেশ ব্যাংকের নামে ছড়িয়ে পড়া একটি জাল সার্কুলার নিয়েও কর্তৃপক্ষ সতর্ক থাকার আহ্বান জানিয়েছে।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
     2,
-    3
+    3,
+    6,
+    8,
+    9
   ],
   "sources": [
     {
-      "title": "Anandabazar Patrika - ‘শুক্র থেকে রবিবারের মধ্যে যে কোনও দিন বাংলাদেশে ফিরছি’! প্রত্যাবর্তনের জল্পনা উস্কে নতুন করে দিনক্ষণ ঘোষণা হাসিনার",
-      "url": "https://www.anandabazar.com/world/sheikh-hasina-announces-fresh-dates-about-her-return-to-bangladesh-dgtl/cid/1734674"
+      "title": "ABP Ananda - Sheikh Hasina: জিরো পয়েন্ট থেকে ফিরে চোখে জল শেখ হাসিনার, আবার চেষ্টা করব, গলায় আক্ষেপের",
+      "url": "https://bengali.abplive.com/news/my-father-liberated-the-country-bangladesh-now-the-illegal-authority-did-not-allow-me-to-go-says-sheikh-hasina-1203306"
     },
     {
-      "title": "SAMAKAL - শেখ হাসিনার ট্রাভেল ডকুমেন্ট বাংলাদেশ থেকে নিতে হবে: ভারত",
-      "url": "https://samakal.com/international/article/389676/%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2-%E0%A6%A1%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%C2%A0%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%AC%E0%A7%87:-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4"
+      "title": "দ্য ডেইলি স্টার বাংলা - ভারতের পেট্রাপোলে গণমাধ্যমের সামনে শেখ হাসিনা | পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা",
+      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994031"
     },
     {
-      "title": "দৈনিক ইনকিলাব - দেশে ফেরা নিয়ে এবার নতুন তারিখ ঘোষণা করলেন হাসিনা",
-      "url": "https://dailyinqilab.com/national/news/977565"
+      "title": "TV9 Bangla - Sheikh Hasina: ‘যে দেশ আমার বাবা স্বাধীন করেছে…’, বাংলাদেশে ঢুকতে না পেরে কান্নায়... - TV9 Bangla",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVlRZHZyMFdYUWRaOG1yU2FPdjdidC1TOENzem1ZeWh4NnAtc3NSUnlXUVFoR1RzZ3l5REpOSkhJRlhtOHMwdlNPV3l1bXJyb29tVkt1Y1A1TEpuaWRKdUVmUWs2bm1BQjNYR2ZOM1FMcC1PQ0dSUW9LUHRDM0tyOGFpdXNKQ1Y2SUhwajlWdm1Fa244ZWZ6STE1Z3h1ZnVlYVl4akVPRdIBrAFBVV95cUxPVWYwZG1OYTY2ODBndHp4ZXhQLXl0bkVaRXZwRnZUQ2ViX1pUeWRLejBPQWlROVhGY1BPWEJNMEtLY1JBeTliVTdRUzZoeXRPMFVmSVQyZzJNMjluLWxaN3o2V0lReVQ4aW55WXp0MFptVWRqbmFWRV9TVnBBV09sLVpBQVpPdmZ1T2dVQjQ2RWQybXVMVTM4aGxHOFBOU3JaUGpkWVF2M0xFeV9u?oc=5"
+    },
+    {
+      "title": "Bangla Tribune - বাংলাদেশে ভারতীয় নাগরিকদের জন্য সতর্কতা জারি দিল্লির - Bangla Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPd2x5YXlWbkV0ZE1QMGJZMk54Njd6cy1wQzdnR2ZDaFhyb1ZKM1pqaXA5dVFMTklaaWN6djFQZVB5dURjeVZ5SnVMMmd5MHdYbWxmRHg5NjJDTEpwQnJHQzZSMDR6eGNxbjNWcVVoV2RmSjFoRW02QVc3VU1ucUpHNDNNTmNzRmkyemdFUXNXX1U5cTV2dXdneE1Pc0JhaVZsd1NvbDktUS1NRGVyX0JQdVN6dEVMc09ZSzhmeUg0SmxFazM3aS12TmsxcVBSQkNlbmFtTkRiYnFaSGJPdXBIQVp0cEw2STRiaEl5aWlpenNhdVlYRXdVNHJwZHFLbkY2VGJBVXZja2NrYi1Ma2RNMG1hTl9NQ2x6VVZEemFuSlZ5cGdZTko0RndZaXRjejY3aGtsVU9lRU9zd2N6bE1hX1lBU0FRQnBTdHcwMnFGeDRsVGV3dGRjX1NPTk9wWlNLdFphNzROQlhmYTFqZ09hcERnTk9MQkpvOTNINVVQNUp4UHFMY0xoTlloU3dqam8tZDljZnZGVDltNEp4N3djRTZreWJKV0VsZkN1Qlg3X2R2MHg3T192NkI4dGRuR0xJQ0pJRDIxNGRxRlpHdzFkMG54M1lfVjNTNjdUVV91UlpjcGRVRk9kbXNUMEVLbmxSYU9wS01PeldtNkFwX1lsSjlVdldzMzMtWXNpN0wwNVFnOVFaWFJVZG44RnFMR19UZGtvd1J5LUJpeVJzaXNXMUkzTXpzMzFEdWx30gHABEFVX3lxTE9rTElBTGg4QjF1WXhOWnNsNThZX2ZQVmhRSkdzaVJHTHFBUkg2LU00UDN0NFBfQjhGU1B6c05qYTA5ZXlqLWM1VmtPZXZfX3Jmbmd5TjItQzRkV21HcmpGa09IYkdoa0Vldm9MTFJyc09XQkp6UTFfSVlsVnBnbVJCcmxqSGkyNVZsekNPMTltZUNBeUE5VHFTZF9ZdVhNVnlLbTlkZ0g4c2Z4UzJwY2dLZUNsMjA3NU1nWEJ6eXZDR1kzQ2loVkJWU0xhQVo5V2dna2ZxXzhFS2dvMm9kWnJHUHU5VjZSZGhpWEZHaFZiSDdKUjl2dmJBMUVqMjZLQ0RmcU1PMldVbXllZWFpazB3c0VyZU1rTG9jYXZXWkZfZ0UzTjdwcG1SWndfOWs1RS1rVzFuVmRJRFhheEotaWFYYWRtMGt3S1VfSERTXzRiTmRTeUx3N1dUR3B3LXo5ZXZxY2hPUDhkZ2ZzV3g3cGF3YlNCSUxkQmUzQmpCN1RoN1RFOUdnVFUyVEwyYTd6UkszWGNmY1JhbHhVLV9KdTMzQlFVRnpHbjZMdnB4bW9pX0hNUmRuRm9RRURPTzExdTFpUlVTYkZjMFNWaGNBNERBdzFmbnQ3cmNHQUZkVVVDTUt0ZnByc3F3bHprcE5lQXBIb1BrYk9IOGJuWmpjdUJ3bEVkbng4N250Z3drX0h0NWtmUmxJYU5xbld2N0hMektPN3NIV255T3dtOVRBRjdsMVQzSllVdWhMTU5fbmNOeQ?oc=5"
+    },
+    {
+      "title": "বাণিজ্য প্রতিদিন - বাংলাদেশে ভারতীয়দের জন্য সর্বোচ্চ সতর্কতা জারি - বাণিজ্য প্রতিদিন",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORjk5M2lObHZQUnNiWWEtR04zRWI3VUkybHQzVkpsR003MDBiZ1lvNkV2TEUzYWp0RzJIalREdG9LMTlOcWdiekFmdmpKNmdfdUdYTmQ4eWNZUG5PQV9heTJXcWRHX0RORGR5UjExQUk1SlpfcmpEMHNnTWhzMVZPMVBMZzJmVVpWNlVpMi1kbUUxTWNRZGVrWHhJOC1nZjhub0VDc1FYSDl4V0hMdVdKRUpOZnhxeU5PSGNWbmYxbkVNZ1Bmb2d0XzFCM2pzQVdPRGZrdU5OUGxWXzgyemNkd2xWVWNybVNVM0tEOElBaExSODl2ZGVLREFXT1Npbm80MmhQU09IZDFmc0hEZTF4cW5rMHRUXzRNVTdKakpUc1l3R0ZyUXd6S21lSUtSTWpHd3VkZ2JUV2VpVGgtdmt6amVYX1ZWdFZBQ3c1akVlMW0tUVJrRHBzSVhn?oc=5"
     }
   ],
   "published": false,
@@ -42,30 +52,30 @@
   "topic": "বাংলাদেশ",
   "trend_search_volume": "20000+",
   "trend_search_min": 20000,
-  "trend_date": "Tue, 22 Dec 2026 18:10:00 -0800",
+  "trend_date": "Mon, 28 Dec 2026 00:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxj8ulsoi9mUmuxNMFrXjCCUwcXR9YcTb126TAO4J9z-a9hC8izMIRnF0Qho",
-    "source": "Anandabazar Patrika",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoHX1ElDhw3T7B-2bUoTyxi49SCjS-ETyVUf-4cdxUd71xUYK705EaSe01nzU",
+    "source": "The Business Standard",
     "publish_allowed": false,
     "related": [
       {
-        "title": "‘শুক্র থেকে রবিবারের মধ্যে যে কোনও দিন বাংলাদেশে ফিরছি’! প্রত্যাবর্তনের জল্পনা উস্কে নতুন করে দিনক্ষণ ঘোষণা হাসিনার",
-        "source": "Anandabazar Patrika",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaxj8ulsoi9mUmuxNMFrXjCCUwcXR9YcTb126TAO4J9z-a9hC8izMIRnF0Qho"
+        "title": "হাসিনা ফিরে যাচ্ছেন: আনন্দবাজার",
+        "source": "The Business Standard",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoHX1ElDhw3T7B-2bUoTyxi49SCjS-ETyVUf-4cdxUd71xUYK705EaSe01nzU"
       },
       {
-        "title": "শেখ হাসিনার ট্রাভেল ডকুমেন্ট বাংলাদেশ থেকে নিতে হবে: ভারত",
-        "source": "SAMAKAL",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaW42DePghcaNSGTbTl691iO-4e4H5XJZoz5_J-t45dZrAop5iaAYaR8ETsDk"
+        "title": "Sheikh Hasina: জিরো পয়েন্ট থেকে ফিরে চোখে জল শেখ হাসিনার, আবার চেষ্টা করব, গলায় আক্ষেপের",
+        "source": "ABP Ananda",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWR9gHQHg0dyqzn5zCI49isTVDvT--JN5WsD7Sf7B24sITUcebR6Gn7wktVPg"
       },
       {
-        "title": "দেশে ফেরা নিয়ে এবার নতুন তারিখ ঘোষণা করলেন হাসিনা",
-        "source": "দৈনিক ইনকিলাব",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBHTuWG3gYtXmJxnRiaeBIJUe1Ah8ctyCTAri0-bwAhdg5YFeSqS-lITUnuUE"
+        "title": "ভারতের পেট্রাপোলে গণমাধ্যমের সামনে শেখ হাসিনা | পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা",
+        "source": "দ্য ডেইলি স্টার বাংলা",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG0D_lYaH1FMGMS6sXuR_8JMS9W3D0gqvE5hof-bRWbMKTW8MdXbCyHOYRkeo"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2026-12-28",
   "slug": "2ce9da987e83dbb2",
-  "created_at": "2026-12-23T10:20:00.775905+05:30"
+  "created_at": "2026-12-28T15:49:30.460753+05:30"
 }

@@ -1,24 +1,24 @@
 {
-  "title": "Understanding COVID Symptoms and the Rise of the Perijove Variant",
-  "description": "As the PJ.2.1 'Perijove' COVID variant becomes dominant in the United States, health officials emphasize the importance of recognizing symptoms and staying protected.",
+  "title": "Understanding COVID Symptoms and the Emergence of the PJ.2.1 Variant",
+  "description": "As the PJ.2.1 'Perijove' COVID variant becomes dominant in the United States, health experts are highlighting the importance of recognizing current symptoms and ongoing research into treatments.",
   "category": "Health",
-  "image_query": "COVID-19 virus microscopic view, public health safety, medical testing",
+  "image_query": "COVID-19 virus medical laboratory testing",
   "keywords": [
     "COVID symptoms",
-    "Perijove variant US",
-    "PJ.2.1 COVID variant",
-    "COVID-19 protection",
-    "respiratory virus symptoms"
+    "PJ.2.1 variant",
+    "Perijove COVID",
+    "COVID-19 updates",
+    "coronavirus symptoms"
   ],
   "paragraphs": [
-    "The PJ.2.1 COVID-19 variant, referred to as 'Perijove,' has emerged as a dominant strain in the United States. As the virus continues to circulate alongside other respiratory illnesses, health experts are advising the public to remain vigilant regarding symptoms and preventative measures.",
-    "While reports indicate the variant is spreading across the country, public health guidance remains focused on standard protective practices to mitigate the impact of the virus. Individuals are encouraged to monitor their health and consult local health authorities for specific guidance on managing symptoms during the winter season."
+    "The PJ.2.1 variant, often referred to as 'Perijove,' has emerged as a dominant strain of COVID-19 in the United States. Health authorities and news outlets are currently monitoring the situation as the variant spreads, with reports indicating it is a primary focus for public health officials heading into the winter season.",
+    "While research into the specific clinical profile of the PJ.2.1 variant continues, medical organizations emphasize that staying informed about general COVID-19 symptoms remains essential for public safety. Ongoing studies are also exploring various treatments for both acute infections and the lingering effects of long COVID, including experimental trials for brain fog and fatigue."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    3
+    2
   ],
   "sources": [
     {
@@ -26,8 +26,8 @@
       "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620"
     },
     {
-      "title": "Texas Public Radio | TPR - How to protect yourself against Perijove amid other respiratory viruses",
-      "url": "https://www.tpr.org/public-health/2026-12-21/how-to-protect-yourself-against-perijove-amid-other-respiratory-viruses"
+      "title": "Medical Park - COVID-19: New Variants Including PJ.2.1, Testing, and Treatment",
+      "url": "https://www.medicalpark.com.tr/en/health-guide/covid-19"
     }
   ],
   "published": false,
@@ -38,7 +38,7 @@
   "topic": "covid symptoms",
   "trend_search_volume": "500+",
   "trend_search_min": 500,
-  "trend_date": "Sun, 27 Dec 2026 04:00:00 -0800",
+  "trend_date": "Mon, 28 Dec 2026 02:00:00 -0800",
   "trend_image_reference": {
     "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
     "source": "TODAY.com",
@@ -50,18 +50,18 @@
         "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms"
       },
       {
+        "title": "COVID-19: New Variants Including PJ.2.1, Testing, and Treatment",
+        "source": "Medical Park",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQA0cjuszEsFrpolfrTa2wddyls1QGhE3YK_FAFK9tyBp_gy7EX_visWMaY4g"
+      },
+      {
         "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
         "source": "Newsweek",
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdU2T7k8u_ELsiRjg6IWKZREG-40-AZnwJRFMEwhaebn6q222su_ldfI0h_Do"
-      },
-      {
-        "title": "How to protect yourself against Perijove amid other respiratory viruses",
-        "source": "Texas Public Radio | TPR",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn5oE6K1hfUjbK2UoQpDVdVeqW1NV9ZFVJnNVgxqMGQP9YcFhUw6Os0xH-vU"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "9189c0e5e68a0276",
-  "created_at": "2026-12-27T18:36:09.652947+05:30"
+  "created_at": "2026-12-28T15:48:18.971640+05:30"
 }

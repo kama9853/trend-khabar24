@@ -1,0 +1,82 @@
+{
+  "title": "Sony atualiza política de privacidade do PlayStation para uso de dados em IA",
+  "description": "A Sony atualizou os termos do PlayStation, permitindo o uso de dados de usuários, como chats e gameplay, para o treinamento de inteligência artificial.",
+  "category": "Tecnologia",
+  "image_query": "PlayStation console controller logo",
+  "keywords": [
+    "PlayStation",
+    "Sony",
+    "inteligência artificial",
+    "privacidade PlayStation",
+    "dados de usuários Sony"
+  ],
+  "paragraphs": [
+    "A Sony atualizou recentemente os termos de serviço do PlayStation, estabelecendo que a empresa pode utilizar dados dos jogadores, incluindo registros de voz, chats e informações de gameplay, para o treinamento de sistemas de inteligência artificial, conforme reportado por veículos como TudoCelular e GameHall.",
+    "A medida gerou discussões sobre a privacidade dos usuários, com fontes como o EpicGeek destacando a ausência de uma opção direta para recusar o uso dessas informações. Paralelamente, o portal Adrenaline observa que, embora a Sony reconheça o potencial da tecnologia, a empresa mantém uma postura cautelosa quanto à dependência total de ferramentas de IA."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Future Behind - PlayStation: Sony pode treinar IA com dados pessoais",
+      "url": "https://www.futurebehind.com/noticias/playstation-privacidade-inteligencia-artificial-sony/"
+    },
+    {
+      "title": "Adrenaline - Sony reconhece potencial da IA, mas não vai confiar totalmente nela",
+      "url": "https://www.adrenaline.com.br/games/playstation/sony-reconhece-potencial-da-ia-mas-nao-vai-confiar-totalmente-nela/"
+    },
+    {
+      "title": "GameHall - PlayStation pode usar dados de jogadores para treinar IA, diz política",
+      "url": "https://gamehall.com.br/playstation-dados-treinar-ia-politica-privacidade/"
+    },
+    {
+      "title": "TudoCelular.com - Sony atualiza termos do PlayStation e pode usar chats, voz e gameplay para treinar IA - TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmg5bXpubEo4a18ycjRoR25mMjVZSjRFN0F1Y1M1WUJkRHlwendHT0RsczJESG9NQ0o0MDgyM2VkSDRCQmtMQTlMYlBlMk9ndzNFV2tXSVJnc0pQd25hdWpmSXBHS056aDBsUS1DZnVJTWxXTVd5RlJCdl9UNFdFVWE3UE81VGI4bEhiRk5CTGJKZkVaRVR4d3Z4bU1WZw?oc=5"
+    },
+    {
+      "title": "EpicGeek - PlayStation pode usar seus dados para treinar IA, e não há botão para recusar; veja o que ajustar - EpicGeek",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY1ppTUQ0bnFibWNLNDhXYURmb3I5bHN3QVBFamYyNWhSYWN2V0Fhb2VhRnk1d0ktRnlQUmNObTZuOUxxTEU1bmNDd0ZGUTBoSXRZUmo2TGM5a1FQOEhXMGxoQXB5dUFMZXRmVHZCREJsa1l4aVVqUDJfVzZYNUVMNGJuRDEydW9yMVdEUVRMTXo?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "playstation",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzy0TkBWzhw9OxeBCISru5Jt4aMeEp4Y_Cqw4ZwoKej3EsGZP9XNtE_aIMyHY",
+    "source": "Future Behind",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PlayStation: Sony pode treinar IA com dados pessoais",
+        "source": "Future Behind",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzy0TkBWzhw9OxeBCISru5Jt4aMeEp4Y_Cqw4ZwoKej3EsGZP9XNtE_aIMyHY"
+      },
+      {
+        "title": "Sony reconhece potencial da IA, mas não vai confiar totalmente nela",
+        "source": "Adrenaline",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGHRh_9IHPGprKWkjyQBoCYMT42hGI1mD_84vmITnYrbYyZ51ISXr9htr9DiM"
+      },
+      {
+        "title": "PlayStation pode usar dados de jogadores para treinar IA, diz política",
+        "source": "GameHall",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ4LIqsRmYfDLaC1abqfah4SUk6nmeL1mmENhGKqDIQHC6otITRUEj76KiwU4"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "2c8ddbf86dea7798",
+  "created_at": "2026-12-28T16:14:20.098061+05:30"
+}

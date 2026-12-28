@@ -1,0 +1,70 @@
+{
+  "title": "Idosa de 72 anos é encontrada morta após desaparecimento em Santos",
+  "description": "Uma idosa de 72 anos, que estava desaparecida desde a véspera de Natal em Santos, foi encontrada morta, confirmam veículos locais.",
+  "category": "Notícias",
+  "image_query": "Santos city coastline, police investigation, search and rescue",
+  "keywords": [
+    "idosa desaparecida Santos",
+    "morte idosa Santos",
+    "desaparecimento véspera de Natal Santos"
+  ],
+  "paragraphs": [
+    "Uma mulher de 72 anos, identificada como Dona Jô, foi encontrada morta após ter desaparecido na véspera de Natal em Santos, no litoral de São Paulo. O caso gerou comoção na região após o anúncio de seu falecimento.",
+    "Segundo informações reportadas pelo G1 e pelo Jornal da Orla, a idosa havia desaparecido ao sair de casa para entregar um presente a uma vizinha. A Tribuna também acompanhou o caso desde o registro do desaparecimento, confirmando a busca realizada pelos familiares e autoridades locais."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Idosa de 72 anos é encontrada morta após desaparecer na véspera de Natal em Santos",
+      "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/28/idosa-de-72-anos-e-encontrada-morta-apos-desaparecer-na-vespera-de-natal-em-santos.ghtml"
+    },
+    {
+      "title": "A Tribuna - Idosa desaparece na véspera de Natal em Santos após sair para levar presente à vizinha",
+      "url": "https://www.atribuna.com.br/cidades/santos/idosa-desaparece-na-vespera-de-natal-em-santos-apos-sair-para-levar-presente-a-vizinha-1.541532"
+    },
+    {
+      "title": "Jornal da Orla - Morre Dona Jô, mulher de 72 anos que estava desaparecida em Santos",
+      "url": "https://jornaldaorla.com.br/noticias/morre-dona-jo-mulher-desaparecida-santos/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "globo.com",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 01:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7Zzhf5keB8tU44JcTwI44tYtfjjRrceAuJnbvZ55ZcEEqTl4wHzIJ6v7Db08",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Idosa de 72 anos é encontrada morta após desaparecer na véspera de Natal em Santos",
+        "source": "G1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7Zzhf5keB8tU44JcTwI44tYtfjjRrceAuJnbvZ55ZcEEqTl4wHzIJ6v7Db08"
+      },
+      {
+        "title": "Idosa desaparece na véspera de Natal em Santos após sair para levar presente à vizinha",
+        "source": "A Tribuna",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VPxdZFTKWAlfMJD03sKqAcLJpQvm0qH3itY7uyNspOXq90EoGOar750UcQE"
+      },
+      {
+        "title": "Morre Dona Jô, mulher de 72 anos que estava desaparecida em Santos",
+        "source": "Jornal da Orla",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAe2OHG-x9lf1e6v2ePjHy_IN4x1V3-H9Rztkgo2_ykBj_RQ5an37Fl7PNpFI"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "a0cbeb4062d98043",
+  "created_at": "2026-12-28T15:58:02.450057+05:30"
+}

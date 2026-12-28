@@ -1,0 +1,88 @@
+{
+  "title": "Quadrilha é investigada por roubo de R$ 3 milhões em medicamentos oncológicos no interior de SP",
+  "description": "Polícia investiga roubo de medicamentos contra o câncer avaliados em R$ 3 milhões no interior de São Paulo; suspeitos foram detidos.",
+  "category": "Segurança Pública",
+  "image_query": "police investigation medicine theft Brazil",
+  "keywords": [
+    "roubo medicamentos oncológicos SP",
+    "quadrilha medicamentos Ribeirão Preto",
+    "investigação roubo remédios câncer"
+  ],
+  "paragraphs": [
+    "Uma quadrilha é alvo de investigação policial após o roubo de medicamentos oncológicos avaliados em mais de R$ 3 milhões no interior de São Paulo. O caso, que gerou prejuízos significativos, mobilizou as autoridades locais na busca pelos responsáveis pelo desvio dos fármacos destinados ao tratamento de câncer.",
+    "Segundo informações divulgadas pelo G1 e pela CBN Ribeirão, dois suspeitos de envolvimento nos roubos já foram presos pela polícia. As investigações continuam para identificar outros integrantes do grupo criminoso e recuperar os itens subtraídos."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - O que se sabe sobre quadrilha que roubou R$ 3 milhões em medicamentos oncológicos no interior de SP",
+      "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/o-que-se-sabe-sobre-quadrilha-que-roubou-r-3-milhoes-em-medicamentos-oncologicos-no-interior-de-sp.ghtml"
+    },
+    {
+      "title": "CBN Ribeirão - Polícia prende dois suspeitos de roubos de medicamentos que causaram prejuízo de mais de R$ 3 milhões em Ribeirão Preto",
+      "url": "https://cbnribeirao.com.br/policia-prende-dois-suspeitos-de-roubos-de-medicamentos-que-causaram-prejuizo-de-mais-de-r-3-milhoes-em-ribeirao-preto/"
+    },
+    {
+      "title": "Diário de São Paulo - Quadrilha rouba mais de R$ 3 milhões em medicamentos contra o câncer no interior de SP",
+      "url": "https://spdiario.com.br/noticias/noticias-de-sp/quadrilha-rouba-mais-de-r-3-milhoes-em-medicamentos-contra-o-cancer-no-interior-de-sp.html"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "g1 noticias",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 01:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-8rN_ICfvn6rMDOqFtG--o-QSCKRUyNxjfQRNXymaJRYLwabVMzUF5yl2Kv0",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "O que se sabe sobre quadrilha que roubou R$ 3 milhões em medicamentos oncológicos no interior de SP",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-8rN_ICfvn6rMDOqFtG--o-QSCKRUyNxjfQRNXymaJRYLwabVMzUF5yl2Kv0"
+      },
+      {
+        "title": "Polícia prende dois suspeitos de roubos de medicamentos que causaram prejuízo de mais de R$ 3 milhões em Ribeirão Preto",
+        "source": "CBN Ribeirão",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE0-EC0bQy8TNq2pCWwMh5XNPVlFILfgEeBp7qXYB995nC_7XX2OUyjQw-ICU"
+      },
+      {
+        "title": "Quadrilha rouba mais de R$ 3 milhões em medicamentos contra o câncer no interior de SP",
+        "source": "Diário de São Paulo",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiNCOsE22wIeWChzEYnbL-w2A_6D_Q2Zi4C4u0IFstVqvUUw850WtVFMnGXQM"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "93a3d6b2373d0512",
+  "created_at": "2026-12-28T16:09:23.144392+05:30",
+  "image": {
+    "path": "images/93a3d6b2373d0512.jpg",
+    "image_version": 18,
+    "alt": "Quadrilha é investigada por roubo de R$ 3 milhões em medicamentos oncológicos no interior de SP",
+    "source": "G1",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 284,
+    "original_height": 178,
+    "output_width": 284,
+    "output_height": 178
+  }
+}

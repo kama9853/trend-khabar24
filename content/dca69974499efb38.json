@@ -1,0 +1,61 @@
+{
+  "title": "Truck Driver Flees Scene Following Road Accident in Quebec",
+  "description": "Authorities are investigating a hit-and-run incident involving a heavy truck that veered off the road, according to local reports.",
+  "category": "Public Safety",
+  "image_query": "heavy truck accident road scene",
+  "keywords": [
+    "poids lourd accident",
+    "truck accident Quebec",
+    "hit and run truck driver",
+    "Vingt55 accident report"
+  ],
+  "paragraphs": [
+    "A heavy truck driver reportedly fled the scene after their vehicle veered off the road, according to a report from Vingt55. The incident has prompted local authorities to investigate the circumstances surrounding the departure of the driver following the collision.",
+    "Details regarding the location and the condition of the vehicle remain limited. No further information has been provided by other independent sources regarding the status of the investigation or the identity of the driver involved."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1
+  ],
+  "sources": [
+    {
+      "title": "Vingt55 - Accident : le conducteur d’un poids lourd prend la fuite après une sortie de route",
+      "url": "https://vingt55.ca/accident-le-conducteur-dun-poids-lourd-prend-la-fuite-apres-une-sortie-de-route/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "poids lourd",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 02:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuv7RZYbDRbg9pKgLeX4XPGUxd8IigD2xz4f_mG67vefrmfQH-PgRRM9bgbNs",
+    "source": "Vingt55",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Accident : le conducteur d’un poids lourd prend la fuite après une sortie de route",
+        "source": "Vingt55",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuv7RZYbDRbg9pKgLeX4XPGUxd8IigD2xz4f_mG67vefrmfQH-PgRRM9bgbNs"
+      },
+      {
+        "title": "Tabarot, constructeurs, fédérations... Les interviews du JPL en 2026",
+        "source": "Le Journal du Poids Lourd",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT__KLoT0G13Au5Ur9jNxXrIcmjhw8UGObCBB-7r013MLXb3YoD1D3-qWb9Mbs"
+      },
+      {
+        "title": "Rachats en série : votre année 2026 dans la distribution poids lourd",
+        "source": "Le Journal du Poids Lourd",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiwqeJNkqaW90AEYL06ou9JO5juns8QJ4Y7njPy94Vc1oZ2Sm6RtT25DNeGGI"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "dca69974499efb38",
+  "created_at": "2026-12-28T16:00:31.582739+05:30"
+}

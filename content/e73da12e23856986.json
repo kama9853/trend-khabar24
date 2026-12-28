@@ -1,19 +1,19 @@
 {
-  "title": "تضارب الأنباء حول عودة شيخة حسينة إلى بنغلاديش",
-  "description": "تتضارب التصريحات حول احتمالية عودة رئيسة وزراء بنغلاديش السابقة شيخة حسينة، وسط اتهامات سياسية وتوقيفات لعدد من قيادات حزبها في دكا.",
+  "title": "تصريحات حول عودة رئيسة وزراء بنغلاديش السابقة شيخة حسينة",
+  "description": "تطورات متعلقة بموقف نجل شيخة حسينة من عودتها إلى بنغلاديش وسط تقارير إعلامية متضاربة حول تحركات طائرتها.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka",
+  "image_query": "Sheikh Hasina, Bangladesh politics, airport",
   "keywords": [
     "شيخة حسينة",
     "أخبار بنغلاديش",
     "عودة شيخة حسينة",
-    "سياسة بنغلاديش"
+    "تطورات بنغلاديش"
   ],
   "paragraphs": [
-    "أثارت تصريحات منسوبة لرئيسة وزراء بنغلاديش السابقة، شيخة حسينة، حول نيتها العودة إلى البلاد جدلاً واسعاً، حيث وصفت الحكومة الحالية في دكا هذه الأنباء بأنها مجرد دراما سياسية تهدف لاستغلال مشاعر أنصار حزب رابطة عوامي، وفقاً لما نقلته صحيفة 'أناندابازار باتريكا'.",
-    "في المقابل، أفادت تقارير إعلامية أخرى، منها صحيفة 'كالبيلا'، بوجود نفي لاحتمالية عودتها، بينما اعتبر الكاتب محيي الدين أحمد في تصريحات لـ 'ذا بيزنس ستاندرد' أن الحديث عن عودة حسينة هو سيناريو سياسي، في وقت شهدت فيه دكا حملة توقيفات طالت عدداً من قيادات حزبها."
+    "أفادت تقارير إعلامية نقلاً عن نجل رئيسة وزراء بنغلاديش السابقة، شيخة حسينة، أنه لم يكن يرغب في عودة والدته إلى البلاد بسبب المخاطر الأمنية الكبيرة التي قد تواجهها في ظل الأوضاع الراهنة.",
+    "في سياق متصل، تداولت وسائل إعلام أنباءً حول تحركات طائرة كانت تقل شيخة حسينة وتوقفها في مطار كولكاتا، بينما تباينت التكهنات حول وجهتها التالية، وسط تعليقات من شخصيات عامة حول تداعيات الاضطرابات في بنغلاديش."
   ],
-  "verified": true,
+  "verified": false,
   "requires_review": true,
   "source_ids": [
     1,
@@ -22,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "Anandabazar Patrika - ‘ফিরছিই’, হাসিনার খোলাচিঠি! গুরুত্ব না দিয়ে ঢাকা বলল, ‘কর্মীআবেগ পুঁজি করে নাটক’! কলকাতা থেকে ফিরেই ধৃত তিন নেতা",
-      "url": "https://www.anandabazar.com/world/sheikh-hasina-reaffirms-about-her-return-to-bangladesh-while-bnp-government-says-entire-thing-is-political-drama-several-awami-league-leaders-arrested-in-dhaka-dgtl/cid/1735715"
+      "title": "Anandabazar Patrika - ‘মা দেশে ফিরুন চাইনি’, হাসিনা জ়িরো পয়েন্ট থেকে ফেরার পরে বললেন পুত্র জয়! দাবি, খুব ঝুঁকি ছিল",
+      "url": "https://www.anandabazar.com/world/sheikh-hasinas-son-says-he-did-not-want-mother-to-go-back-to-bangladesh-because-the-risks-are-too-high-dgtl/cid/1736037"
     },
     {
-      "title": "কালবেলা - ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
-      "url": "https://www.kalbela.com/politics/365274"
+      "title": "ABP Ananda - Sheikh Hasina Returns: কলকাতা এয়ারপোর্টে হাসিনার বিমান, এবার কোন দিকে রওনা দিয়েছেন ? জানাল",
+      "url": "https://bengali.abplive.com/district/sheikh-hasina-plane-is-at-kolkata-airport-where-is-it-headed-next-the-awami-league-provides-an-new-update-1203291"
     },
     {
-      "title": "The Business Standard - হাসিনার ফেরা একটা নাটক, যার প্রযোজক ভারত: মহিউদ্দিন আহমদ",
-      "url": "https://www.tbsnews.net/bangla/video/news-details-583416"
+      "title": "Aajkaal - ‘সবকিছুর ঊর্ধ্বে মানুষের জীবন’, বাংলাদেশে হিংসায় মৃত্যুমিছিলে মর্মাহত তসলিমা, হাসিনার ফেরা নিয়েও আশাবাদী",
+      "url": "https://www.aajkaal.in/international/taslima-nasrin-is-heartbroken-over-the-demise-of-several-people-due-to-the-unrest-situation-in-bangladesh-regarding-the-return-of-sheikh-hasina-525610"
     }
   ],
   "published": false,
@@ -42,30 +42,30 @@
   "topic": "শেখ হাসিনা",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 26 Dec 2026 19:30:00 -0800",
+  "trend_date": "Mon, 28 Dec 2026 01:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdD_3WxuKESyiRbppAd0lJGzo3aQ0W1G7sXMaPAmFWMy_lSuMIbbma2Rpiy5g",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGE81lW1-VePfLCm3s_W7JkNbMtcIWC4qWVVeVWxBRiMUYSk3_CGS8tmTdFAw",
     "source": "Anandabazar Patrika",
     "publish_allowed": false,
     "related": [
       {
-        "title": "‘ফিরছিই’, হাসিনার খোলাচিঠি! গুরুত্ব না দিয়ে ঢাকা বলল, ‘কর্মীআবেগ পুঁজি করে নাটক’! কলকাতা থেকে ফিরেই ধৃত তিন নেতা",
+        "title": "‘মা দেশে ফিরুন চাইনি’, হাসিনা জ়িরো পয়েন্ট থেকে ফেরার পরে বললেন পুত্র জয়! দাবি, খুব ঝুঁকি ছিল",
         "source": "Anandabazar Patrika",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdD_3WxuKESyiRbppAd0lJGzo3aQ0W1G7sXMaPAmFWMy_lSuMIbbma2Rpiy5g"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGE81lW1-VePfLCm3s_W7JkNbMtcIWC4qWVVeVWxBRiMUYSk3_CGS8tmTdFAw"
       },
       {
-        "title": "ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
-        "source": "কালবেলা",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ22HhPWY_le5bdNNjnnI6UlhFfEHh3jacHImfS2yqxz0pHv1-ufXjrPOK6Iw0"
+        "title": "Sheikh Hasina Returns: কলকাতা এয়ারপোর্টে হাসিনার বিমান, এবার কোন দিকে রওনা দিয়েছেন ? জানাল",
+        "source": "ABP Ananda",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRBesNHuRa0Tj1BJG68jrt76NMNkNxliQFJ5ETvC_N9MGwPFbI0scYnyvuc1k"
       },
       {
-        "title": "হাসিনার ফেরা একটা নাটক, যার প্রযোজক ভারত: মহিউদ্দিন আহমদ",
-        "source": "The Business Standard",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3uRrQRGBwqMzgoVwgJoWv9p-el9D1Ix-oO-wQ9pHTnkEGjABm_qc8Oi9A8sU"
+        "title": "‘সবকিছুর ঊর্ধ্বে মানুষের জীবন’, বাংলাদেশে হিংসায় মৃত্যুমিছিলে মর্মাহত তসলিমা, হাসিনার ফেরা নিয়েও আশাবাদী",
+        "source": "Aajkaal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW4LlRvXxzNYjM3wZ6c683t7UJm-RTYocswtGaqWzkB7R40SU8Gd37oRc8FF4"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "e73da12e23856986",
-  "created_at": "2026-12-27T11:32:33.002258+05:30"
+  "created_at": "2026-12-28T15:56:06.973219+05:30"
 }
