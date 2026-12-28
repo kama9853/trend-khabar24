@@ -1,0 +1,84 @@
+{
+  "title": "NBA : Les Utah Jazz s'imposent face aux Sacramento Kings",
+  "description": "Lors de la rencontre NBA du 27 décembre 2026, les Utah Jazz ont battu les Sacramento Kings sur le score de 122 à 117.",
+  "category": "Sport",
+  "image_query": "NBA basketball game action",
+  "keywords": [
+    "NBA résultats",
+    "Utah Jazz Sacramento Kings",
+    "score NBA 27 décembre 2026",
+    "résumé match NBA"
+  ],
+  "paragraphs": [
+    "Le match de NBA opposant les Sacramento Kings aux Utah Jazz, disputé le 27 décembre 2026, s'est soldé par une victoire des Jazz. Selon les informations rapportées par ESPN, Utah a remporté la rencontre avec un score final de 122 à 117.",
+    "Cette confrontation s'inscrivait dans le calendrier régulier de la ligue nord-américaine de basket-ball, alors que les deux équipes se préparaient pour cette échéance sportive."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Jazz 122-117 Kings (Dec 27, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910200"
+    },
+    {
+      "title": "Eurosport - Sacramento Kings - Utah Jazz en direct - NBA : Basketball Scores & Résultats - 27/12/2026 - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON3B0a0FpS0RpRENSWTNJNTJ0UWVvNkhUUHV4bXNhcFZwM3I5SUtyendHUHdSV2hQMXQwVHRoXzJ4bkdUVHd1eHpocFo1WGtnNkhUVFc2OWFyUXoxMVR0MGFGWDJyb3RITklGaV9ZZzc4RlpTeWkyTHd2RHZpMDNrV3NkWXN5NVI2T2RKZEIyQU9DRU8tdzNVM1EzMWtrQ0J0?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kings – jazz",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1uAbLTN-62GytnlTvL-fZGOzOQwwgAWaZe7TDlQ49deO9lZXccL82_wudhZo",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jazz 122-117 Kings (Dec 27, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1uAbLTN-62GytnlTvL-fZGOzOQwwgAWaZe7TDlQ49deO9lZXccL82_wudhZo"
+      },
+      {
+        "title": "[WATCHLIVE]ＴＯＤＡＹ!] Jazz vs Kings ＬｉｖｅＦｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ NBA Basketball",
+        "source": "The Enterprise Journal",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtpqpQkY-gxL7Pgo0NSWG2yPh9sgMrgzqxhnJ8KSAENaEuG2xvFsunio9aNXs"
+      },
+      {
+        "title": "Sacramento Kings prepare to host Utah Jazz on SpongeBob night",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGdEMjE5ao74UsTR5UeYjVdFC8CAxQjjhsH-OKZ780ZYLilabEYiyGh47bRYY"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "49f4e7d54a8c41b7",
+  "created_at": "2026-12-28T08:10:51.407870+05:30",
+  "image": {
+    "path": "images/49f4e7d54a8c41b7.jpg",
+    "image_version": 18,
+    "alt": "NBA : Les Utah Jazz s'imposent face aux Sacramento Kings",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

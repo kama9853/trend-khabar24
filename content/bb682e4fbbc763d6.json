@@ -1,0 +1,94 @@
+{
+  "title": "NBA：クリッパーズ対シクサーズ戦の展望と注目選手",
+  "description": "NBAのロサンゼルス・クリッパーズ対フィラデルフィア・76ers戦に向けた最新情報。出場選手や試合の展望をまとめました。",
+  "category": "スポーツ",
+  "image_query": "NBA basketball game, Clippers vs 76ers, basketball court",
+  "keywords": [
+    "クリッパーズ 対 シクサーズ",
+    "NBA 試合情報",
+    "フィラデルフィア・76ers",
+    "ロサンゼルス・クリッパーズ"
+  ],
+  "paragraphs": [
+    "NBAのロサンゼルス・クリッパーズとフィラデルフィア・76ersの対戦が注目されています。ESPNやNBC Sports Philadelphiaによると、76ersは腰の負傷によりレブロン・ジェームズ選手の欠場を発表しており、チームはロサンゼルスでの連戦を成功で締めくくることを目指しています。",
+    "また、懂球帝の報道によれば、この試合では38歳のロペス選手が注目されており、平均13.2得点、3ポイント成功率43.9%を記録する同選手のパフォーマンスに期待が寄せられています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ESPN - 76ers rule out LeBron James (lower back) vs. Clippers",
+      "url": "https://www.espn.com/nba/story/_/id/50895374/76ers-rule-lebron-james-lower-back-vs-clippers"
+    },
+    {
+      "title": "NBC Sports Philadelphia - Three keys for Sixers to finish off a successful stay in Los Angeles",
+      "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-clippers-preview-lebron-james-tyrese-maxey-la-sweep/776996/"
+    },
+    {
+      "title": "Liberty Ballers - Sixers with golden opportunity to stay in win column facing Clippers",
+      "url": "https://www.libertyballers.com/76ers-game-previews/104438/sixers-with-golden-opportunity-to-stay-in-win-column-facing-clippers"
+    },
+    {
+      "title": "懂球帝 - 76ers、日曜にClippers戦でLopezを初視察 38歳は平均13.2点、3P成功率43.9% - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56YjgyNHY3bWNmMTRTZ3hXTWZ6TGNKNVNkVmRqa2I3WkxiekFUWGtOd2lBZjVXSTl0Ty1LVEtpQ1RqaG1hUHhSZUJFbUx6TmM?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "クリッパーズ 対 シクサーズ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sun, 27 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLrK2NmKZ8S0KOZqVkIL_uAJuizv4xauzuKuQ1qkONq2cYKWEc1MyFYtktJdY",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "76ers rule out LeBron James (lower back) vs. Clippers",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLrK2NmKZ8S0KOZqVkIL_uAJuizv4xauzuKuQ1qkONq2cYKWEc1MyFYtktJdY"
+      },
+      {
+        "title": "Three keys for Sixers to finish off a successful stay in Los Angeles",
+        "source": "NBC Sports Philadelphia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjgn8Av_DpDP9pZ_pMksLij42jQc583uUQEaMaTHx1VD7X0QxEZx5TwXPxjXA"
+      },
+      {
+        "title": "Sixers with golden opportunity to stay in win column facing Clippers",
+        "source": "Liberty Ballers",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFLh7bbsbFzjLMwHCvHlMAH1Hz2LTEOHGsvIQ9V_gagd8DSks9ANcLKjpK_Vw"
+      }
+    ]
+  },
+  "date": "2026-12-28",
+  "slug": "bb682e4fbbc763d6",
+  "created_at": "2026-12-28T08:09:50.691686+05:30",
+  "image": {
+    "path": "images/bb682e4fbbc763d6.jpg",
+    "image_version": 18,
+    "alt": "NBA：クリッパーズ対シクサーズ戦の展望と注目選手",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
