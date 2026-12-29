@@ -1,0 +1,71 @@
+{
+  "title": "Google confirms data breach involving Gemini AI model code",
+  "description": "Google has reported a security breach in which hackers accessed and stole code associated with two of its Gemini artificial intelligence models.",
+  "category": "Technology",
+  "image_query": "Google Gemini logo, cybersecurity data breach, artificial intelligence server room",
+  "keywords": [
+    "Google Gemini code theft",
+    "Google data breach",
+    "Gemini AI security",
+    "Google cyber attack"
+  ],
+  "paragraphs": [
+    "Google has confirmed that a security breach resulted in the theft of code linked to two of its Gemini artificial intelligence models. According to reports from The Sydney Morning Herald and the Australian Financial Review, the company identified that a hacker successfully accessed and exfiltrated the proprietary code.",
+    "The Guardian reports that the incident occurred over the Christmas period. While the breach involved sensitive intellectual property related to the company's AI technology, Google has acknowledged the unauthorized access to its systems."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "SMH.com.au - Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html"
+    },
+    {
+      "title": "AFR - Google system breached by hacker who stole Gemini AI code",
+      "url": "https://www.afr.com/technology/google-system-breached-by-hacker-who-stole-gemini-ai-code-20261230-p61pab"
+    },
+    {
+      "title": "The Guardian - Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google gemini code theft",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 12:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoC7DuvOOMwzLlkgYXQ_yGoJf0L0wfdjIovGRC-VyBI8jOdCOjdRfxezSTnw",
+    "source": "SMH.com.au",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "SMH.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoC7DuvOOMwzLlkgYXQ_yGoJf0L0wfdjIovGRC-VyBI8jOdCOjdRfxezSTnw"
+      },
+      {
+        "title": "Google system breached by hacker who stole Gemini AI code",
+        "source": "AFR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYKnWpZa0IEgWTds47B5huyDv6MO9ETw2VX0VXWJlWhXHB22qbJ463wwxa0h4"
+      },
+      {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT2-UpTXZ1muT9HFSI3_Ki3d8Oq0e4oSU0u2PTsy9WgVyjNiJYycyHS1b6jc8"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "4565cd3bc0b2c5c3",
+  "created_at": "2026-12-30T02:30:42.844019+05:30"
+}

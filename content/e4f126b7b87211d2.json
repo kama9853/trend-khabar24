@@ -1,0 +1,84 @@
+{
+  "title": "नीदरलैंड में मेटा स्मार्ट ग्लास की बिक्री पर लगा प्रतिबंध",
+  "description": "निजता संबंधी चिंताओं के कारण नीदरलैंड की अदालत ने मेटा के स्मार्ट चश्मों की बिक्री पर रोक लगा दी है।",
+  "category": "Technology",
+  "image_query": "Meta smart glasses technology",
+  "keywords": [
+    "मेटा स्मार्ट ग्लास",
+    "Meta smart glasses ban",
+    "नीदरलैंड मेटा प्रतिबंध",
+    "स्मार्ट ग्लास प्राइवेसी"
+  ],
+  "paragraphs": [
+    "नीदरलैंड की एक अदालत ने मेटा (Meta) के स्मार्ट चश्मों की बिक्री पर प्रतिबंध लगा दिया है। यह निर्णय निजता (privacy) से जुड़ी चिंताओं के चलते लिया गया है।",
+    "विभिन्न मीडिया रिपोर्ट्स के अनुसार, एम्स्टर्डम के न्यायाधीशों ने इन स्मार्ट उपकरणों की बिक्री को रोकने का आदेश दिया है। इस मामले को लेकर मेटा की ओर से अभी कोई विस्तृत प्रतिक्रिया सामने नहीं आई है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Hindu - Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+      "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece"
+    },
+    {
+      "title": "Indian Television Dot Com - Amsterdam judges slam the shutters on Meta’s smart glasses",
+      "url": "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "meta glasses",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 11:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4w_SI1VXKiZE2LNHhdfuZFN4VmgvXnvW8z8SPz6v-I2qxsNuzs2jprpIYdi8",
+    "source": "The Hindu",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+        "source": "The Hindu",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4w_SI1VXKiZE2LNHhdfuZFN4VmgvXnvW8z8SPz6v-I2qxsNuzs2jprpIYdi8"
+      },
+      {
+        "title": "Amsterdam judges slam the shutters on Meta’s smart glasses",
+        "source": "Indian Television Dot Com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKnlUvMszodbX7WhfmB3BVeD9DtOPm1lB3QE2Cah_2pzRr6ptboTm2PvQMpuI"
+      },
+      {
+        "title": "Did Smart Glasses Ban Just Shift Meta (META) Investment Narrative?",
+        "source": "Simply Wall St",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFkyJH29wmYK40Y0SRVpuP35_BaAo2JEH641KcC3O_fzqnFUVOEwzSiAhGYwQ"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "e4f126b7b87211d2",
+  "created_at": "2026-12-30T02:33:27.126095+05:30",
+  "image": {
+    "path": "images/e4f126b7b87211d2.jpg",
+    "image_version": 18,
+    "alt": "नीदरलैंड में मेटा स्मार्ट ग्लास की बिक्री पर लगा प्रतिबंध",
+    "source": "The Hindu",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

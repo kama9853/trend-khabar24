@@ -1,0 +1,89 @@
+{
+  "title": "Jogador Artur se despede do São Paulo",
+  "description": "O atleta Artur oficializou sua saída do São Paulo, expressando gratidão pelo período em que defendeu o clube.",
+  "category": "Esportes",
+  "image_query": "Artur football player Sao Paulo FC",
+  "keywords": [
+    "Artur São Paulo",
+    "saída de jogador São Paulo",
+    "futebol São Paulo",
+    "notícias São Paulo FC"
+  ],
+  "paragraphs": [
+    "O jogador Artur anunciou oficialmente sua despedida do São Paulo. Em mensagens publicadas, o atleta agradeceu pela oportunidade de ter defendido a equipe, descrevendo a experiência como uma honra e motivo de orgulho.",
+    "A saída do jogador foi confirmada por diversos veículos de imprensa, incluindo UOL, ge e ESPN Brasil, que destacaram o tom de gratidão nas declarações de despedida do atleta."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "UOL - Artur se despede do São Paulo: 'Uma honra vestir e defender essa camisa'",
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/artur-se-despede-do-sao-paulo-uma-honra-vestir-e-defender-essa-camisa.ghtm"
+    },
+    {
+      "title": "ge - Artur se despede do São Paulo: \"Muito orgulho de ter feito parte dessa caminhada\"",
+      "url": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/de-saida-artur-se-despede-do-sao-paulo-muito-orgulho-de-ter-feito-parte-dessa-caminhada.ghtml"
+    },
+    {
+      "title": "ESPN Brasil - Artur Victor se despede do São Paulo e publica mensagem emocionante: 'Maior orgulho do mundo'",
+      "url": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "são paulo",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTohokcQG8m8zHAsxGO5H7Gmeu2HzEKsX3rxr_2-y6fMHhyCR1adzLCVRdXKGs",
+    "source": "UOL",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Artur se despede do São Paulo: 'Uma honra vestir e defender essa camisa'",
+        "source": "UOL",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTohokcQG8m8zHAsxGO5H7Gmeu2HzEKsX3rxr_2-y6fMHhyCR1adzLCVRdXKGs"
+      },
+      {
+        "title": "Artur se despede do São Paulo: \"Muito orgulho de ter feito parte dessa caminhada\"",
+        "source": "ge",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJaigxitNzS7nbSOgBhgPFG2pdoCHaqTq631yRB3Wdljkb0-VKf_iRWV1xOGY"
+      },
+      {
+        "title": "Artur Victor se despede do São Paulo e publica mensagem emocionante: 'Maior orgulho do mundo'",
+        "source": "ESPN Brasil",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP4GW2RnnRkx7tCKkp_BLRiUSrXWHwv1F1erPMK9Jy_VZY9__g5bCTouKt6Is"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "df73fcf89f55a62d",
+  "created_at": "2026-12-30T02:22:38.880183+05:30",
+  "image": {
+    "path": "images/df73fcf89f55a62d.jpg",
+    "image_version": 18,
+    "alt": "Jogador Artur se despede do São Paulo",
+    "source": "UOL",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

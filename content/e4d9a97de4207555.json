@@ -1,0 +1,115 @@
+{
+  "title": "Google confirma el robo de código de sus modelos de IA Gemini tras un ciberataque",
+  "description": "Google ha reportado una brecha de seguridad en la que un atacante logró sustraer código fuente de dos de sus modelos de inteligencia artificial Gemini.",
+  "category": "Tecnología",
+  "image_query": "Google Gemini AI logo, data breach security, cyber attack concept",
+  "keywords": [
+    "Google Gemini IA",
+    "robo código Google",
+    "ciberataque Google",
+    "brecha seguridad Google",
+    "modelos IA Gemini"
+  ],
+  "paragraphs": [
+    "Google ha confirmado que un atacante externo logró acceder y sustraer código fuente perteneciente a dos de sus modelos de inteligencia artificial, Gemini. Según reportes de medios como CNBC y NBC News, la compañía ha reconocido la existencia de esta brecha de seguridad en sus sistemas.",
+    "Por su parte, el Financial Times señala que el FBI se encuentra investigando el robo de esta tecnología de vanguardia. La intrusión, que habría ocurrido durante el periodo navideño, ha afectado a un entorno de pruebas de la compañía, según informan diversas fuentes periodísticas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CNBC - Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "title": "NBC News - Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960"
+    },
+    {
+      "title": "Financial Times - FBI investigates theft of Google’s state of the art AI model",
+      "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1"
+    },
+    {
+      "title": "EL PAÍS - Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbThKdUFwY1Z2MHMxejBfVWFDR3VmV2Z5Y1NZUmRmZGFJaWxHWmtZdU4wbS1FTndvdy1zNFRvcjZLclpKNkxjOEVjT21JcGhRU3FRLWU2QlZyRUk0RUtITzlJejJ3TWZLLTZWSzVFZzJrUTdjUzlSaGR3VGw5U0JoM3c4LVdiWEZKTXJLY2UtMlAwZnFhVkZxS3VwdVc4ZW9MMDR4VmF3NTFvSEZHWWRyOVRxRVMtc0dsaklodi0wZThBT0drZ0RvWmVmYVgyQU1VeFdhbU0xdzNMSjNa0gHwAUFVX3lxTFAxZGZXNS1Xdm81RFhHN0owTWFrTGQyN3dWNER1czE2bjU5b2RENzdLaFZza01TaHBhbkVESzNlak9mdzZWZnMzMUp2UTJOcXU1ODEyN01POGJOR09udVMwYlpuY0xHX0tzZS1ESlA1REVySGZQVldZdkMxNk9mSjBtVDd3bmluV2NzdFkyYXN4S1BYZzJOMl9QVE1HYjFfTURaVnhNbVU3OXlFczktZi1XcnFXcFROX3lEd0ROOVRJMUtkQldMUmtKWFJfbDNFLXI5bnU3NnNRYUpUSlRFSENRUlFsTHV4ekU3czlVRUVVXw?oc=5"
+    },
+    {
+      "title": "Bloomberg Línea - Hacker vulnera un sistema de Google y accede a copias del código de dos modelos de IA Gemini - Bloomberg Línea",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzVweTJKYTlkcWFHMnNPR2dCcVoyS2NSS2ZKM0FHM1dUZ2o0eDRESEQ2NEhpRjVLRUd1MVNYSUlLb1VWdVVEbV9VYXc5ZWVaLUZhSHN1Q2kyOXpJVEZreFhLVUNobUJnT1VxZ1VYa29DTE5rQW54Zk1Vb3lsUTFqWnlDRGhtRDZDMVRMZzhzMnJMZlRPVWhucHdwanBzbDBBekJrY1l0elNBM01XNFJJZ0V5dFZFdXByNHpSb29DN0VxSktPM2pDcTlLNHZpZ9IB4gFBVV95cUxQMFNsSFBWUUUyajh0N3hRU2VHcWx3NHlUWkhKVHJVMDBiVG9kSnozSjJKbTVTVXloTUxQVzlkdlViLXpGVElYclNvNTRzaTlmdllhTTRXeFp0MTc2cUtqNWkyWEwtUlVxN1NTYkxqSW9TSG9QcURqSlJUZkV5RFNFcENXX3l4VWtYNmJiOHRmU2UxaTFScEpWWDN5cm1mbEV0aXV3MkZoai1EVUxFV0VOaXBHd0YxRTgtbWY2M2hSdW9xWEZlQjNkYWthck43UU9RekpPd2pwQUJibmEtWGNIQ3R3?oc=5"
+    },
+    {
+      "title": "Vozpopuli - Un hacker vulnera en Navidad un entorno de pruebas de Google y accede al código de sus modelos de IA Gemini - Vozpopuli",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOG4xZXBnckE0SE9XVE1TdTl2b1ZuODRac3V2ank4ZVV0NGRCTFBzOW41S2JZMXNXbm9NaC1YUmJXS2p2ZkVycnQ2aWRveDZmcmpqb25HQjVaRkFEQzBMVWxHbk03T3JLS1hXTTdkemJVNThzWk1nakZpS2ZGWjJsMWJuSlJ2RGxBZVN0dzg1RjBqRVE3VDNvd01YLXR6R29Ncm4wQlpDNE9HQVpseDNVN0ZRenNLVUdRVWhadGJrdkxDcWdnRDE4YmlGQXZyN25CYm1lVdIB2gFBVV95cUxNUlZIejVQU2FZYTNFQW5McXlqQ3BHTWVieHVQZll2NzZIby0zTkFTc1NmUnh5Qjk2N2JsV2NpLWtLQUtHR1FENmZvNmZ3VURubmJXRUxSV2xNR2lPclk3alhCTktuSDR1SHdiZkRpdmozYmZ4blRYVzdPSlJDZXByWmhFU09PSjdRNF9hQm1xRlRYanpKeXhqWFpvRlFtRlZEY2lsZDdNY0RXcGJ5QTU3RXYtYWxyNzZLeFdqYXhRbkgyZk45MGZhdm1LUUNOcjUxMWkxUWM4bUlmZw?oc=5"
+    },
+    {
+      "title": "Incrypted - Un hacker vulneró Google y robó el código de dos modelos de IA Gemini - Incrypted",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSG53NzB5QWlkWlN0VktDTjNZWmVWcmFjRGY1Z3dUMlFoOEpyR0lOYzZ0WlJvckRjU0o2UFpLM29NeVN4Znhlc01udFgzUnc4OFJtUk9MZVlWN0YzUTdNMHRGamRDTXBzdThneEdXeWZrczFJRVJ1UWxvT2p0ckFCLXhTbktLcW9jb3VMbEdoWml6UF9SbDRJNXp6TQ?oc=5"
+    },
+    {
+      "title": "Primera Plana Digital - Hacker roba código de dos modelos de inteligencia artificial de Google - Primera Plana Digital",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2FuQmQ4bVdJdTJ2TmVXYVhNbTJBOExuU3Y1ci1EN3d0OWJjcWpDWU5LTHFvY19MQXEyckRkLWxFOElKb1RGYW9YeTJROG9XUzYweC1MMGItOUV5SUFyNTZXSlprbnRaeHFfYlNtMk9ENnVGNXB4N01TZTMxaDFCZWxfb19MZFBudUVNWUp1UWNMVnhvREtwdnZuSjN0T1JRc2c?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hacker",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U"
+      },
+      {
+        "title": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "NBC News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXBbGGAt2CVGXZNij1v0bQoP01QqMcuvcRsBgTYEJlW634lNIOu4lnWqXC-1Y"
+      },
+      {
+        "title": "FBI investigates theft of Google’s state of the art AI model",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4qG8opoN0Sn59MjXbee037gObefsP8wIrKe5kGOuTm8l0rcDRwCAT5sACeyw"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "e4d9a97de4207555",
+  "created_at": "2026-12-30T02:25:31.164009+05:30",
+  "image": {
+    "path": "images/e4d9a97de4207555.jpg",
+    "image_version": 18,
+    "alt": "Google confirma el robo de código de sus modelos de IA Gemini tras un ciberataque",
+    "source": "CNBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

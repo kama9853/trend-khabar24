@@ -1,0 +1,89 @@
+{
+  "title": "Partizan vs Žalgiris: claves y previa de la jornada 20 de la Euroliga",
+  "description": "Análisis previo del enfrentamiento entre Partizan y Žalgiris en la jornada 20 de la Euroliga, con el foco en las expectativas del equipo lituano.",
+  "category": "Deportes",
+  "image_query": "Partizan Belgrade vs Zalgiris Kaunas basketball match",
+  "keywords": [
+    "Partizan Žalgiris Euroliga",
+    "jornada 20 Euroliga",
+    "partido Partizan Žalgiris",
+    "baloncesto Euroliga"
+  ],
+  "paragraphs": [
+    "En el marco de la jornada 20 de la Euroliga, el Žalgiris se prepara para su enfrentamiento fuera de casa contra el Partizan de Belgrado. El equipo lituano llega a este encuentro con el objetivo de lograr una victoria significativa en su trayectoria europea.",
+    "Por su parte, el técnico del Partizan ha señalado la necesidad de un mayor rendimiento por parte de sus jugadores, como Reeves, para afrontar este duelo. Mientras tanto, el entorno del equipo serbio destaca la importancia de la unidad y el apoyo mutuo ante el regreso de jugadores clave a Belgrado."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Delfi - Songaila siekia pergale debiutuoti Eurolygoje su „Žalgiriu“",
+      "url": "https://www.delfi.lt/krepsinis/naujienos/songailos-krikstas-eurolygoje-partizan-zalgiris-120354447"
+    },
+    {
+      "title": "Žalgiris - Informacija prieš žalgiriečių rungtynes su Belgrado klubu išvykoje",
+      "url": "https://zalgiris.lt/naujienos/informacija-pries-zalgirieciu-rungtynes-su-belgrado-klubu-isvykoje"
+    },
+    {
+      "title": "KarloBag.eu - Peñarroya pide más a Reeves en el Partizan - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUWszTnRRWVZXdjk0Q1pQTUJZQ2U1UGlKZHhzNzBIeUZCSkR2V1owM2VObFZBVFk0bVVHRzJDMzFhdlE4bzNlM1RMb3d0LUtURTVFV0FuakRJdGN3ajFVU2ZIX2RLMjJCMGZnWEQ0NmxkQk83RDBjOWczcERPUFp3eGprTmw4Vy1pLU9COW8tTmFvOEcxNzNqWjRoSWZ6NENiRV8zcF9FVFZKQUVsaTdpRmdMSEJkSEhXcUE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "partizan - žalgiris",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtqF5at3_XMwhVVRVHiDVWu0Eix-h4qkzOe41IB2JgaPNZRz_vxOt2NR7aXQ4",
+    "source": "Delfi",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Songaila siekia pergale debiutuoti Eurolygoje su „Žalgiriu“",
+        "source": "Delfi",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtqF5at3_XMwhVVRVHiDVWu0Eix-h4qkzOe41IB2JgaPNZRz_vxOt2NR7aXQ4"
+      },
+      {
+        "title": "Informacija prieš žalgiriečių rungtynes su Belgrado klubu išvykoje",
+        "source": "Žalgiris",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN5w24jjG6hzX-pND2npxCAkylbHdqNbPEnRkPdW5_iiJvzhob5YXW9wX_sdk"
+      },
+      {
+        "title": "Williamsas-Gossas – apie Browno sugrįžimą į Belgradą: „Turime būti šalia jo kaip broliai“",
+        "source": "BasketNews.lt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUjQYSLjNbLN_gPTPa9l6CHqV51vGcrfFzsjE3A-9dDT5l6levzlxC-Os-jTY"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "36fa0ae8fae03ced",
+  "created_at": "2026-12-30T02:28:16.595624+05:30",
+  "image": {
+    "path": "images/36fa0ae8fae03ced.jpg",
+    "image_version": 18,
+    "alt": "Partizan vs Žalgiris: claves y previa de la jornada 20 de la Euroliga",
+    "source": "Delfi",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 292,
+    "original_height": 173,
+    "output_width": 292,
+    "output_height": 173
+  }
+}

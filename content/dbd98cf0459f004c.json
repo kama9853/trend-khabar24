@@ -1,0 +1,82 @@
+{
+  "title": "Multiple Drivers Face Charges Across Canada Following Traffic Incidents",
+  "description": "Police services across Canada have reported a series of charges related to impaired, dangerous, and stunt driving incidents occurring in various provinces.",
+  "category": "News",
+  "image_query": "Canadian police cruiser, traffic enforcement, road safety, police lights",
+  "keywords": [
+    "impaired driving charges Canada",
+    "stunt driving charges",
+    "dangerous driving incidents",
+    "traffic safety enforcement",
+    "police traffic reports"
+  ],
+  "paragraphs": [
+    "Law enforcement agencies across Canada have laid a variety of charges against motorists this week following multiple traffic-related incidents. In Ontario, police reported charges involving stunt driving, including a case on Highway 401 and an incident in a Bracebridge parking lot involving two teenagers. Additionally, authorities in Mississauga reported that two drivers were charged with street racing.",
+    "Impaired and dangerous driving incidents were also reported in several regions. Police in Saskatchewan noted that a man was charged with impaired driving following a crash near Leask that resulted in serious injuries to three people. Meanwhile, in other jurisdictions, drivers faced charges for erratic movements, distracted driving, and dangerous operation of vehicles, including an ATV incident reported by the RCMP."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    5,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Michigan driver charged with stunt driving on Highway 401",
+      "url": "https://www.ctvnews.ca/london/article/michigan-driver-charged-with-stunt-driving-on-highway-401/"
+    },
+    {
+      "title": "650 CKOM - Man charged with impaired driving after crash near Leask - 650 CKOM",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS3ljNlY4bDFrZ2JXcTJIN1gwLUhvczJ3cGpCQnZjVl9Ra2hHdERBZlJpLUNSN19yRUJsMUdsR3JuME1mUGxfdThzcnphZi1vSVNrZEVxajhZUFh2N3JYM3hzV3YtX1RPUk9OX1BJX1c1bG1JSG5oZklyZnVfRmxLWFloNEVweVJzb195QS1XZ1VVX2c?oc=5"
+    },
+    {
+      "title": "Peel Regional Police - Two Drivers Charged with Street Racing in Mississauga - Peel Regional Police",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdF9Uc1d2REFPdVNpOXM2cjZPc1V2STFVSUVUazhEX2RZNVhoNTdGRmJQT1ZtdFN6NGVyaVRoOE5jN2lKVDNCTlAxT2dGNGMwb2tXN0VnU0VMVFNhYTNYazBRMk5Tb2JFRExzcjJwZ0kwRGpnM2JzQkQ3V2ZrM2VpWmljN0U3NkxwWHh3QVFHLU5MT2tST0hmME1IZGJQd1l3dkZMcU1TZ1dWWDJV?oc=5"
+    },
+    {
+      "title": "Barrie 360 - Two teens charged with stunt driving after Bracebridge parking lot burnouts - Barrie 360",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXkzSUh2VEs2R0dBSTMyTTQySkZUZXYtOHBLb01BNUVFSDFFQldTV2Q4X1BBQk5lcVFfOU1ZTXliZ3BEUzBiQnp4RzAtUkVvcF8wSUxkci1EVjh6QVdwOFhTX3R2ZnVOTGhLbm4wV01yX3BtUEdwYXpJZDA3TjFHNTNlZi1tN1VQUTZJ?oc=5"
+    },
+    {
+      "title": "620 CKRM - Driver faces impaired driving charges after crash seriously injures three near Leask - 620 CKRM",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMldMYm5oUXY0WUpvTG1OZC1DRzJ3aWVvOTlCMHh2NExqTmttMWxVcTV4U25USVdkM0VXVTVqbUtZQ2tucWNfMnR3a2JBeElTaWhaWk9qaTRWMm9vV1kwNGVZUWFCTVFRTkRNVWthY2NUUEIwcDlDTFFZZm9PSS1PVGNlZGs5QWhFRi1CcE56Q3AtdXZZNElPTTRhVDJDemJUaTlVRnY1a25kWkZfblNlaEZWYmtBTXA4TXh6Uw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "driving",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFpYwVlGhtr92sW-8yBSROeteLwsMEDOJh3AckjbZISy7UhyYgAZYts1spi_s",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Michigan driver charged with stunt driving on Highway 401",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFpYwVlGhtr92sW-8yBSROeteLwsMEDOJh3AckjbZISy7UhyYgAZYts1spi_s"
+      },
+      {
+        "title": "‘Erratic movements’ while driving led to impaired charge",
+        "source": "Guelph News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1YBIXrHr9qWcDLaWld5sNN6jc2CHDensS4ZLyPJQPch9jT8xF70FVTieUA0c"
+      },
+      {
+        "title": "Erratic driving leads to impaired driving charge in Guelph",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqKDxj7uVg0ILF3RTLsyYhpGJYTQwi9pEk6EqeoBszbhoIZgOGv0ti9jcz2b0"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "dbd98cf0459f004c",
+  "created_at": "2026-12-30T02:27:45.400429+05:30"
+}

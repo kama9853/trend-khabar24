@@ -1,0 +1,81 @@
+{
+  "title": "Tottenham Hotspur Premier League Standings and Recent Match Results",
+  "description": "An overview of Tottenham Hotspur's recent Premier League performance, including their victory against Bournemouth and ongoing match coverage.",
+  "category": "Sports",
+  "image_query": "Tottenham Hotspur football match action",
+  "keywords": [
+    "Tottenham standings",
+    "Tottenham Hotspur results",
+    "Premier League table",
+    "Spurs match report"
+  ],
+  "paragraphs": [
+    "Tottenham Hotspur recently secured a 1-0 victory over Bournemouth in the Premier League, with James Maddison scoring the decisive goal. This result extended Bournemouth's winless streak, as reported by BBC Sport, Sky Sports, and The Guardian.",
+    "While recent reports cover Tottenham's Premier League fixtures, including a match against Brighton, some search results for 'Spurs' refer to the San Antonio Spurs basketball team in the NBA. Consequently, information regarding the specific Premier League standings for Tottenham Hotspur is not definitively established by the provided sources."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BBC - Maddison seals Spurs win to extend Bournemouth's barren streak",
+      "url": "https://www.bbc.co.uk/sport/football/live/cm3vvkx4l22xt"
+    },
+    {
+      "title": "Sky Sports - Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+      "url": "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash"
+    },
+    {
+      "title": "The Guardian - Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report"
+    },
+    {
+      "title": "www.mcgoo.com.au - NBA Standings Today Dec 29: Spurs 28-6, Celtics 24-8 Lead Conferences - www.mcgoo.com.au",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGJqcEtGZXJPbnVENGVHaEM1aXluN25UZ2VWdEt3bUFqd1dOeTAwanU0eUZrVzNCaDlHemRBbGdNTDdfMWNmekw0cFFKX2hOelhlSmVSUlE4S0s5LWl3REpuZTlJS2tfLU05enJVREZrMXJlQ1p3djh2WmtLOGtEcDl6OVl2VW5uQlpvck1LVDJfMEZJR0ZUZA?oc=5"
+    },
+    {
+      "title": "NBA.com - Power Rankings, Week 11: Celtics, Spurs and Lakers hold top spots before 2027 - NBA.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BTllDVmQzdFdaazVsUUdJMzNyQWlLY1Z3X2FDMDRrSTU0amJ3dWZCRjhNMXJ0dlBXRXRVN0ZuVmI1XzE0MWNHRG8zejZOVW5ubEFJS0xrOFlaaWZLRTVaY0JMQWtsZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tottenham standings",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 12:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5Xkv4ozCtUs9KJchl2ygfJgCIqmJrF4XZGVHwQQScNwrdTpkJywpu1MtwrYQ",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5Xkv4ozCtUs9KJchl2ygfJgCIqmJrF4XZGVHwQQScNwrdTpkJywpu1MtwrYQ"
+      },
+      {
+        "title": "Spurs 1-0 Bournemouth: James Maddison hits winner as Tottenham see off Cherries in Premier League clash",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7dXAoQUYYK8i7N9QX_xuxFKT984t23eF_4cNfOReawFZ1v96bqhkYgJWhdlU"
+      },
+      {
+        "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6qbBA89HB1COhy73u4Bfd8nGOG-8LEheacMBk0Yjnben3mV7-vg7yLDG03So"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "22e2f345d05c0b38",
+  "created_at": "2026-12-30T02:24:48.214683+05:30"
+}
