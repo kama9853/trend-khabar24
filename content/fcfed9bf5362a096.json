@@ -1,0 +1,76 @@
+{
+  "title": "Rappel de saucisson sec : risque de contamination à la Listeria",
+  "description": "Plusieurs enseignes procèdent au rappel de saucissons secs en raison d'une contamination à la bactérie Listeria. Les consommateurs sont appelés à la vigilance.",
+  "category": "Santé et Consommation",
+  "image_query": "saucisson sec, food safety recall, listeria warning",
+  "keywords": [
+    "rappel saucisson",
+    "saucisson Listeria",
+    "rappel produit alimentaire",
+    "P'tit Baptiste rappel"
+  ],
+  "paragraphs": [
+    "Plusieurs lots de saucisson sec font l'objet d'un rappel national en raison d'une contamination à la bactérie Listeria monocytogenes. Selon Ouest-France et 20 Minutes, les enseignes Carrefour et Vival sont notamment concernées par cette procédure de retrait.",
+    "Parmi les produits visés, le saucisson sec « P'tit Baptiste » à la fourme d'Ambert AOP est spécifiquement mentionné par plusieurs sources, dont Cuisine AZ et Économie Matin. Il est vivement conseillé aux consommateurs de ne pas consommer ces produits et de les rapporter au point de vente pour obtenir un remboursement."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - Listeria : du saucisson sec contaminé rappelé dans toute la France, il ne faut surtout pas le consommer",
+      "url": "https://www.ouest-france.fr/societe/listeria-du-saucisson-sec-contamine-rappele-dans-toute-la-france-il-ne-faut-surtout-pas-le-consommer-e66684f0-036e-11f2-afe2-cc6bee96f170"
+    },
+    {
+      "title": "20 Minutes - Il ne faut pas manger ce saucisson sec contaminé à la listeria",
+      "url": "https://www.20minutes.fr/consommation/4272558-20261229-listeria-carrefour-vival-rappellent-saucisson-sec-vendu-toute-france"
+    },
+    {
+      "title": "Économie Matin - Rappel de saucisson P’tit Baptiste : les dates à vérifier sur l’emballage - Économie Matin",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmRTOUxqaUI5bml6S1N5am9aN1N0SE9pZWI3T3NxV0VlMnd0X1JUeHVCX1pJWXZjeTUwaTdKMUMyRVVzYUYzMVlmdno3TzY1LWJUbTVYMVNTNjFrbktuM1MwZTZwamRQYkpraWFoZF9UMmp6MjFvUzlncWkwQkhvZU44TlZ6R1d1TXc?oc=5"
+    },
+    {
+      "title": "Cuisine AZ - Rappel produit : saucisson sec P'tit Baptiste à la fourme d'Ambert AOP pour risque de listériose - Cuisine AZ",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMTRKRVV0R182X3p1TTFJMHpTbm1MY0lPUXpwZ0tucER1RVg1RzRsSG9DTy1HSkhzeGFGMXpwSTFFZ0NhbHljY0Rubm1sLUx2b2F3NjFIcWRzMEhjaEhzY3JzU1V3RmNGNm1WTTctcTNEVUpBV2FwMnhPdDRaZ1pVR2NDUldjaUV4a1dRQlYxaEVIU21XMW8xQkh1eE5BeHpVZ2Jkb0oycHdrTWdCWks3Z0l6NVM4WUk5Rk1RbUZseTZETk1vVGVNUzU1ajFIYnVYMzFmVWZ2RQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "saucisson",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnWOXfcrCJfF8SzgG-BP6whnc3rcmi3L9nFUwzfWPBRtqhtCszZznOYQgxkyY",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Listeria : du saucisson sec contaminé rappelé dans toute la France, il ne faut surtout pas le consommer",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnWOXfcrCJfF8SzgG-BP6whnc3rcmi3L9nFUwzfWPBRtqhtCszZznOYQgxkyY"
+      },
+      {
+        "title": "Il ne faut pas manger ce saucisson sec contaminé à la listeria",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb4Hgwx11vei5TktzXEaFF-lFGAMjqcNJh7qxleGvi9KK00p4preysD2B34lA"
+      },
+      {
+        "title": "Rappel produit : faisan au cognac Tallec contaminé à la Listeria",
+        "source": "Passeport Santé",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkTJtysc4TGogbIOYMx-NoX1162jziUZfv2IGWPMNPx1XD1TlWPMBoRyF11y0"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "fcfed9bf5362a096",
+  "created_at": "2026-12-29T18:46:08.083950+05:30"
+}

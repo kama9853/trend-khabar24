@@ -1,0 +1,89 @@
+{
+  "title": "Te Waihou Blue Spring walkway closes following visitor misconduct",
+  "description": "The popular Te Waihou Blue Spring walkway is set to close due to unsafe driving, poor visitor behaviour, and significant parking issues.",
+  "category": "Travel and Environment",
+  "image_query": "Te Waihou Blue Spring walkway New Zealand",
+  "keywords": [
+    "Te Waihou Blue Spring closure",
+    "Blue Spring walkway news",
+    "Te Waihou walkway parking fines",
+    "New Zealand tourist hotspot closure"
+  ],
+  "paragraphs": [
+    "The Te Waihou Blue Spring walkway is facing closure following reports of unsafe driving and poor visitor behaviour. According to the NZ Herald and Stuff, authorities issued 40 parking fines in a single day at the popular site.",
+    "The Waikato Times reports that the closure comes despite recent financial investments aimed at keeping the tourist hotspot open. The decision follows mounting concerns regarding the impact of viral popularity on the local area."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NZ Herald - Popular walkway closed after bad behaviour, 40 parking fines in one day",
+      "url": "https://www.nzherald.co.nz/waikato-news/news/blue-spring-te-waihou-walkway-closed-over-unsafe-driving-and-visitor-behaviour/UBPSLHWUHJATZDGN7SO5QM2DHE/"
+    },
+    {
+      "title": "Stuff - Popular walkway to close after bad behaviour and 40 parking fines fines issued in a day",
+      "url": "https://www.stuff.co.nz/nz-news/361075388/popular-walkway-close-after-bad-behaviour-and-40-parking-fines-fines-issued-day"
+    },
+    {
+      "title": "Waikato Times - Tourist hotspot Blue Spring to close after big spend to keep it open",
+      "url": "https://www.waikatotimes.co.nz/nz-news/361133865/ratepayers-foot-mounting-bill-blue-springs-viral-success"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "te waihou blue spring",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Cppiz7q9verXaF34yRqd7bNNxtIeAxVZNm-BYW9_xfwDyfebpzCfzI_CeMs",
+    "source": "NZ Herald",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Popular walkway closed after bad behaviour, 40 parking fines in one day",
+        "source": "NZ Herald",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Cppiz7q9verXaF34yRqd7bNNxtIeAxVZNm-BYW9_xfwDyfebpzCfzI_CeMs"
+      },
+      {
+        "title": "Popular walkway to close after bad behaviour and 40 parking fines fines issued in a day",
+        "source": "Stuff",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwS4WmDYOqpT8ccViFH6BQHucb-6oduK6lIEUTT5LOv_1M4f11HZhrm1uoWYI"
+      },
+      {
+        "title": "Tourist hotspot Blue Spring to close after big spend to keep it open",
+        "source": "Waikato Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2q-_KK3R7LVKSEvMZFAZ3413TRMtvNg4suhe7qKCbdjXVXB2_lODc1UzklDc"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "910d0e61e69fdda2",
+  "created_at": "2026-12-29T18:41:49.793312+05:30",
+  "image": {
+    "path": "images/910d0e61e69fdda2.jpg",
+    "image_version": 18,
+    "alt": "Te Waihou Blue Spring walkway closes following visitor misconduct",
+    "source": "NZ Herald",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

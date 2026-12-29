@@ -1,0 +1,84 @@
+{
+  "title": "Equifax Credit Score Settlement Deadline Passes",
+  "description": "The deadline for consumers to file claims for the $100 million Equifax credit score settlement has passed, with estimated individual payouts ranging from $95 to $280.",
+  "category": "Finance",
+  "image_query": "Equifax logo, credit report document, legal settlement paperwork",
+  "keywords": [
+    "Equifax credit score settlement",
+    "Equifax settlement payout",
+    "Equifax claim deadline",
+    "credit score error settlement"
+  ],
+  "paragraphs": [
+    "The deadline for consumers to submit claims for the $100 million Equifax credit score settlement has officially passed. The settlement was established to address issues related to credit score errors, with eligible participants estimated to receive payouts between $95 and $280.",
+    "According to reports from multiple outlets, including Quartz and the Associated Press, the filing period concluded following the final opportunity for consumers to seek compensation. The settlement aimed to provide restitution to those impacted by the company's credit reporting inaccuracies."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    6
+  ],
+  "sources": [
+    {
+      "title": "AP News - Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+      "url": "https://apnews.com/article/equifax-credit-score-settlement-claim-8c9ae52223a6cb254bf40a6d9e91370a"
+    },
+    {
+      "title": "Quartz - Equifax credit score settlement claims close, with payouts estimated at $95 to $280 - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ELXptejB0WkJQOHZIektjbWY1NzFfaXQ0OEdaVUlmclJId2lNbmRxcUptQUhsd19rMzR1VUVadlNuVmdIRjFGTXQ3LUNGSGtiNlhua3NLdDR5c1IzQzVNRERKdlNUem1BM2dscFA2YUFhM3BFc3R2X3FGU09PWmM?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "equifax credit score settlement",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyJJq6_10aPNEVm38_zdP7wVylNYEzEXXBXuxL6epSempMBXKOUR5ZZvGjo8Q",
+    "source": "AP News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+        "source": "AP News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyJJq6_10aPNEVm38_zdP7wVylNYEzEXXBXuxL6epSempMBXKOUR5ZZvGjo8Q"
+      },
+      {
+        "title": "Equifax's $100m settlement deadline: Texans have until Monday to file",
+        "source": "NBC 5 Dallas-Fort Worth",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYj8EdlQ0wMJgN7Xu8AqVNV_HOYqn-ol5yRdcry7-VFXnitnpEPlcHE-5maro"
+      },
+      {
+        "title": "Last chance to claim share of $100 million Equifax settlement: Who qualifies",
+        "source": "LiveNOW from FOX",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQswaJwzUTpcdJS0Cq96txxCfEjR50Xm_KU7nSmvVbeoHVMzX1wosam1cDmd_k"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "5f7fdda13de0136c",
+  "created_at": "2026-12-29T18:45:41.326191+05:30",
+  "image": {
+    "path": "images/5f7fdda13de0136c.jpg",
+    "image_version": 18,
+    "alt": "Equifax Credit Score Settlement Deadline Passes",
+    "source": "AP News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

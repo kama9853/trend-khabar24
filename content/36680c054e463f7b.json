@@ -1,0 +1,94 @@
+{
+  "title": "Incident sur le HMS Glasgow : une enquête ouverte après une inondation",
+  "description": "La frégate britannique HMS Glasgow a subi une inondation alors qu'elle était encore en phase de finition dans un chantier naval écossais.",
+  "category": "Actualités internationales",
+  "image_query": "HMS Glasgow Royal Navy warship",
+  "keywords": [
+    "HMS Glasgow",
+    "Royal Navy",
+    "frégate Type 26",
+    "incident naval"
+  ],
+  "paragraphs": [
+    "Le HMS Glasgow, future frégate de la Royal Navy, a été victime d'une inondation alors qu'il se trouvait dans un chantier naval en Écosse pour ses travaux de finition. Selon plusieurs sources, dont la BBC et The Times, l'incident a nécessité l'intervention des pompiers pour pomper l'eau accumulée à bord du navire de 6 600 tonnes.",
+    "Une enquête a été officiellement ouverte pour déterminer les causes de cette voie d'eau. Le bâtiment, qui n'a pas encore entamé ses essais en mer, se trouvait toujours sous la responsabilité du chantier naval au moment des faits. Les autorités compétentes cherchent désormais à établir les circonstances exactes de cet incident survenu avant la mise en service du navire."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "BBC - Investigation launched after Royal Navy warship HMS Glasgow took on water",
+      "url": "https://www.bbc.com/news/articles/cvrllk3l9598o"
+    },
+    {
+      "title": "The Times - Royal Navy frigate floods during fit-out at Scottish shipyard",
+      "url": "https://www.thetimes.com/uk/defence/article/frigate-floods-shipyard-d76ktrnxf"
+    },
+    {
+      "title": "Armees.com - Une enquête ouverte après l’inondation du HMS Glasgow en Écosse - Armees.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05UjNraWpoa3V4VHp6Xy1VazZ0REZHRWpUTVBacVZzQ1BfOElWZy1BLVB3ek5SMkp0bE1Vc1dJMUdyeDl0UUo3QXE2VEVGbkYxYjV4ZFlGZUZ1RnhLNjZxUlNudUtFRGpzalE?oc=5"
+    },
+    {
+      "title": "Periskopi - Voie d’eau sur le HMS Glasgow : la Royal Navy enquête sur l’incident au chantier naval - Periskopi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1RRU2JWRzRzVDg4dXpFcUFiY0VxM3hLWkZGTFBXLXp3b3JHblJReGdSVkdpeTVUd1pJM2JiQzFtTjZLVWY1Q3JZUmdRdnh0WU5yQ0xnZWdWMVZBdko5Nm90MDlMVXFTRkpfdmdyMlljNkJic2twOFJuaWU3UHlLT0xRdW50d3JiaEF6QmlQWlZmMkZ4WXNIWA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hms glasgow",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjd1Opyw8aFRtOFOcX7iULP6nerMu6buCj0ghOPlGziXYIcsiyvxsz2opF4_E",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjd1Opyw8aFRtOFOcX7iULP6nerMu6buCj0ghOPlGziXYIcsiyvxsz2opF4_E"
+      },
+      {
+        "title": "A 6,600-ton British frigate that has yet to sail under her own power took on water overnight at the shipyard finishing her, and firefighters needed more than five hours of pumping to bring the level inside down six feet, with her first sea trials months away",
+        "source": "Autonocion.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQodKTBY_PdrO6gUyf4dMKZSszLOny0Jd0yVXt6ad5BFf-C5B55MarZHM11Nqs"
+      },
+      {
+        "title": "Royal Navy frigate floods during fit-out at Scottish shipyard",
+        "source": "The Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJDLT8Atg7iY8H-v1i6MhphJEgdnGtnXUbmBF1jYd439RJC3r-zuDGpss-a4w"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "36680c054e463f7b",
+  "created_at": "2026-12-29T18:48:31.993892+05:30",
+  "image": {
+    "path": "images/36680c054e463f7b.jpg",
+    "image_version": 18,
+    "alt": "Incident sur le HMS Glasgow : une enquête ouverte après une inondation",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

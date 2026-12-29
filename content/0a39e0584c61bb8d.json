@@ -1,0 +1,89 @@
+{
+  "title": "Accidente múltiple en la N-VI a su paso por Oleiros",
+  "description": "Una colisión múltiple en la que se vieron implicados cinco vehículos en la carretera N-VI a su paso por Oleiros ha provocado retenciones y heridos.",
+  "category": "Sucesos",
+  "image_query": "traffic accident N-VI road Spain",
+  "keywords": [
+    "accidente Oleiros",
+    "colisión múltiple N-VI",
+    "tráfico Oleiros",
+    "accidente cinco vehículos Oleiros"
+  ],
+  "paragraphs": [
+    "Un accidente múltiple que involucró a cinco vehículos ha causado interrupciones en la circulación de la carretera N-VI a su paso por el municipio coruñés de Oleiros. Según informan diversos medios, el siniestro ha dejado varias personas heridas.",
+    "Durante el dispositivo de emergencia desplegado tras el choque, se ha reportado que un conductor se dio a la fuga, según fuentes como La Voz de Galicia. Las autoridades continúan gestionando la situación en la zona afectada."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "La Voz de Galicia - Un conductor se da a la fuga durante un dispositivo por un accidente en Oleiros con cinco vehículos implicados",
+      "url": "https://www.lavozdegalicia.es/noticia/coruna/coruna/2026/12/29/conductor-da-fuga-durante-dispositivo-accidente-cinco-vehiculos-implicados-oleiros/00031798532878641125113.htm"
+    },
+    {
+      "title": "La Opinión A Coruña - Un accidente con cinco vehículos en Oleiros interrumpió la circulación en la N-VI en sentido A Coruña",
+      "url": "https://www.laopinioncoruna.es/gran-coruna/2026/12/29/accidente-tres-vehiculos-oleiros-interrumpe-137896690.html"
+    },
+    {
+      "title": "El Español - Una colisión múltiple entre varios vehículos en la N-VI deja varios heridos a su paso por Oleiros (A Coruña)",
+      "url": "https://www.elespanol.com/quincemil/a-coruna/20261229/colision-multiple-varios-vehiculos-n-vi-deja-heridos-paso-oleiros-coruna/1003744509711_0.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "oleiros",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3aiY3NNaMAa79g6xc4-5yf30lEkKTNyK2ROPWCxM-C-0rCMRUCpCahSQ5XLA",
+    "source": "La Voz de Galicia",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un conductor se da a la fuga durante un dispositivo por un accidente en Oleiros con cinco vehículos implicados",
+        "source": "La Voz de Galicia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3aiY3NNaMAa79g6xc4-5yf30lEkKTNyK2ROPWCxM-C-0rCMRUCpCahSQ5XLA"
+      },
+      {
+        "title": "Un accidente con cinco vehículos en Oleiros interrumpió la circulación en la N-VI en sentido A Coruña",
+        "source": "La Opinión A Coruña",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf4y9CE3scIGUH_64lCJyYbRCsBZfR1tsYsumINsHXBfVNs2JBAxgquckycmI"
+      },
+      {
+        "title": "Una colisión múltiple entre varios vehículos en la N-VI deja varios heridos a su paso por Oleiros (A Coruña)",
+        "source": "El Español",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNU0ECAFpIXxocoaoz11BJjZybAF62azXEc0boFfcB1hLILp6G2wncIvSRF-o"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "0a39e0584c61bb8d",
+  "created_at": "2026-12-29T18:58:20.970123+05:30",
+  "image": {
+    "path": "images/0a39e0584c61bb8d.jpg",
+    "image_version": 18,
+    "alt": "Accidente múltiple en la N-VI a su paso por Oleiros",
+    "source": "La Voz de Galicia",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Incident aérien au-dessus du Kansas : un Airbus A220 de Delta évite une collision",
+  "description": "Un Airbus A220 de la compagnie Delta Air Lines, transportant 106 passagers, a évité de justesse une collision avec un jet privé au-dessus du Kansas.",
+  "category": "Actualités aéronautiques",
+  "image_query": "Delta Air Lines Airbus A220 aircraft",
+  "keywords": [
+    "Airbus A220 Delta",
+    "incident aérien Kansas",
+    "collision évitée Delta",
+    "sécurité aérienne États-Unis"
+  ],
+  "paragraphs": [
+    "Un Airbus A220 de la compagnie Delta Air Lines a évité une collision en plein vol au-dessus de l'État du Kansas. Selon les informations rapportées par plusieurs médias, dont Avi-Go et La Dépêche, l'appareil, qui transportait 106 passagers, a reçu un avis de résolution TCAS après une perte de séparation avec un jet d'affaires, identifié comme un Cessna Citation CJ3.",
+    "L'incident, qualifié de « proche » par les sources, a conduit l'avion à effectuer une manœuvre d'évitement. Le vol a pu se poursuivre et atterrir en toute sécurité. Les autorités compétentes devraient examiner les circonstances exactes de cet événement pour déterminer les causes de ce rapprochement dangereux dans l'espace aérien américain."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "NBC 5 Dallas-Fort Worth - DFW-bound Delta flight lands safely after close call over Kansas",
+      "url": "https://www.nbcdfw.com/news/local/dfw-bound-delta-flight-lands-safely-after-close-call-over-kansas/4122128/"
+    },
+    {
+      "title": "Cleveland.com - Delta flight carrying 106 passengers narrowly avoids private jet. What went wrong?",
+      "url": "https://www.cleveland.com/news/2026/12/delta-flight-carrying-106-passengers-narrowly-avoids-private-jet-what-went-wrong.html"
+    },
+    {
+      "title": "ladepeche.fr - Collision évitée de justesse : un Airbus A220 de Delta et un jet d'affaires frôlent l'accident au-dessus du Kansas - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNVpkYmttMzM4OEd3RXRxTjZIdWNEVDFCRGtVTlZxWFZDS3U0R20wYUpOMlVDeHphY0Zvc09jNnJHNDItenVxM1FVakdLZVNqR2haZVZycGZiNUN1cWRCX2FiN0lQcnJRMnFFaXlCTXh0Z3V1SXdyVTVVdFdlNHQ0M3NsZHVjMEhwbW1ZOG9pdGkyQUZKXzBLV19oOE1UMDhhZG5wVEl6bXAycjRUQm04cE9Vcks2aXFZYlo2U2F2SDV4aTNldWJ0XzVaUU1UOTVrMjJJNGVoNjUyOGRRSFhVTXh5ZVZDcWJOOFVJVm56dTE0cTA?oc=5"
+    },
+    {
+      "title": "Paris Match - « C’était vraiment proche » : un Airbus transportant 106 passagers évite de justesse une collision avec un jet privé - Paris Match",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTlhHU2h6VmkwYkFja2pJLTRwNk4zc1BFWFdYMF8wUXpWRzBMSHgtZVJtckFOal9UUnpnX3FoVm9nclgya1lKZWtUbEJSVjh5eWNEYzZiVU9NWDhnU1Eza3lGQ1I0czhKaDlIWGUwUXZDbDBRajlpNzdSWUF3eXg0cVliVUZzY3ZqYnRlYjktS3hiZWxoNHFWSjZMaDl3VEZPY0lBM3k2c21tcFZqYUlWMHQzaVFxSWkyaU1VUkhRQlpfSmZHcXZQSC1FOUxkazR6aUx1akg3NEZldkNGbXgw?oc=5"
+    },
+    {
+      "title": "Avi-Go - Un A220 de Delta reçoit un avis de résolution TCAS après une perte de séparation avec un Cessna Citation CJ3 au-dessus du Kansas - Avi-Go",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81azlTdmV3QjBWb2ZOalZ0WUFVRTBNT3ZuZFNoMTlnTzYwc0Y1Y2tyZE14aThzMmhGdE9ZSHZxZ28tUmRDSC1mSTk3Q1haMzhGNUZON09jVVZocWRWSGdZbk1Wb2x3ZWNxOWhqQTZxV0dKU3R0X3BaYnd0MDcyQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "airbus a220",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm205m6QXVUoHYydkLAe_RmpEIQ8DcsX8lAW8jDnYYF3To8G-2l4-sUolkGv8",
+    "source": "NBC 5 Dallas-Fort Worth",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "DFW-bound Delta flight lands safely after close call over Kansas",
+        "source": "NBC 5 Dallas-Fort Worth",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm205m6QXVUoHYydkLAe_RmpEIQ8DcsX8lAW8jDnYYF3To8G-2l4-sUolkGv8"
+      },
+      {
+        "title": "Delta flight carrying 106 passengers narrowly avoids private jet. What went wrong?",
+        "source": "Cleveland.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUVU5zs_qd0vuob9DLfrOQU3p_Tl3NT3jo_Qn-Hm5Skr97gQ3Zex0EaY8S3BQ"
+      },
+      {
+        "title": "Delta flight from MSP lands safely after jet descends into airspace over Kansas City",
+        "source": "5 EYEWITNESS NEWS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfnopHb0CTspIdz974Lno1B0zgOvni8M45p0CVLRDwa_1OBc5SK12f2jUbw-M"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "8e75205cf0dcade3",
+  "created_at": "2026-12-29T18:40:57.289057+05:30"
+}

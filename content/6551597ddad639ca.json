@@ -1,0 +1,66 @@
+{
+  "title": "Homens usam aluguel de temporada para furtar apartamentos em São Paulo",
+  "description": "Criminosos alugaram um apartamento por temporada em um condomínio de São Paulo para cometer furtos em outras três unidades do mesmo prédio na véspera de Natal.",
+  "category": "Polícia",
+  "image_query": "police investigation apartment building crime scene",
+  "keywords": [
+    "apartamento",
+    "furto em condomínio",
+    "aluguel por temporada",
+    "crime em São Paulo"
+  ],
+  "paragraphs": [
+    "Um grupo de homens utilizou o aluguel de um apartamento por temporada como estratégia para realizar furtos em um condomínio na cidade de São Paulo. Segundo informações do G1 e do Bnews, os suspeitos aproveitaram a estadia no imóvel para arrombar e furtar outras três unidades localizadas no mesmo prédio durante a véspera de Natal.",
+    "As autoridades investigam a ação dos criminosos, que teriam utilizado o acesso facilitado pelo aluguel temporário para cometer os delitos contra os vizinhos de condomínio."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Homens alugam apartamento por temporada e furtam outros três imóveis do mesmo prédio na véspera de Natal em SP",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/homens-alugam-apartamento-por-temporada-e-furtam-outros-tres-imoveis-do-mesmo-predio-na-vespera-de-natal-em-sp.ghtml"
+    },
+    {
+      "title": "Bnews - Apartamentos são arrombados e furtados por homens que alugaram imóvel por temporada no mesmo condomínio",
+      "url": "https://www.bnews.com.br/noticias/policia/apartamentos-sao-arrombados-e-furtados-por-homens-que-alugaram-imovel-por-temporada-no-mesmo-condominio.html"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "apartamento",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScJL3CwiMPJuIU7uMLylvSgxAiMp6oEOir_UdPWuKQTDpmJOtejbIh2_ZmW-U",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Homens alugam apartamento por temporada e furtam outros três imóveis do mesmo prédio na véspera de Natal em SP",
+        "source": "G1",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScJL3CwiMPJuIU7uMLylvSgxAiMp6oEOir_UdPWuKQTDpmJOtejbIh2_ZmW-U"
+      },
+      {
+        "title": "Apartamentos são arrombados e furtados por homens que alugaram imóvel por temporada no mesmo condomínio",
+        "source": "Bnews",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRzkmRAsMRcJG1gG3PcRO35jeYQwLnfYqtem7Duv06fTkVTiuE6-7bQ7-7BWI"
+      },
+      {
+        "title": "Susana Vieira deixa mansão onde morou por 20 anos e se muda para apartamento no Rio; fotos",
+        "source": "O GLOBO",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQy6jnWw-kNf-H9rgif-UCKXAfDexNTwpNXgbQVsQ20_CLi8SIsYOUOEUH4_VU"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "6551597ddad639ca",
+  "created_at": "2026-12-29T18:52:08.096523+05:30"
+}

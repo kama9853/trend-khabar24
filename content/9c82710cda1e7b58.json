@@ -1,55 +1,65 @@
 {
-  "title": "সাইবার হামলার আশঙ্কায় বাংলাদেশের একাধিক ব্যাংকের ডিজিটাল সেবা বন্ধ",
-  "description": "সাইবার হামলার ঝুঁকির কারণে বাংলাদেশের বেশ কয়েকটি ব্যাংকের অনলাইন ও ডিজিটাল সেবা সাময়িকভাবে বন্ধ রাখা হয়েছে। গ্রাহকদের মধ্যে এ নিয়ে উদ্বেগ দেখা দিয়েছে।",
+  "title": "টানা তিন দিন বন্ধ থাকবে দেশের সব ব্যাংক",
+  "description": "ব্যাংক হলিডে এবং সাপ্তাহিক ছুটির কারণে টানা তিন দিন ব্যাংকের সব ধরনের লেনদেন বন্ধ থাকার ঘোষণা দেওয়া হয়েছে।",
   "category": "অর্থনীতি",
-  "image_query": "cyber security bank server room digital banking",
+  "image_query": "Bangladesh bank building, closed bank sign, financial holiday",
   "keywords": [
-    "ব্যাংক সাইবার হামলা",
-    "অনলাইন ব্যাংকিং বন্ধ",
-    "ডিজিটাল ব্যাংকিং সেবা",
-    "ব্যাংক গ্রাহক নিরাপত্তা"
+    "ব্যাংক লেনদেন বন্ধ",
+    "ব্যাংক হলিডে",
+    "সাপ্তাহিক ছুটি ব্যাংক",
+    "ব্যাংকিং কার্যক্রম"
   ],
   "paragraphs": [
-    "সাইবার হামলার আশঙ্কায় বাংলাদেশের একাধিক ব্যাংক তাদের অনলাইন ও ডিজিটাল ব্যাংকিং সেবা সাময়িকভাবে বন্ধ রেখেছে। বিভিন্ন গণমাধ্যমের প্রতিবেদন অনুযায়ী, সম্ভাব্য ঝুঁকি এড়াতে এবং গ্রাহকদের নিরাপত্তার স্বার্থে এই সতর্কতামূলক ব্যবস্থা নেওয়া হয়েছে।",
-    "এদিকে, গ্রাহকদের টাকা খোয়া যাওয়ার অভিযোগও পাওয়া গেছে। প্রথম আলোর প্রতিবেদন অনুযায়ী, দুই ব্যাংকের গ্রাহকদের অর্থ চুরির ঘটনা ঘটেছে, যেখানে শফিকুল আলম নামের এক গ্রাহকের ১০ লাখ টাকা খোয়া যাওয়ার তথ্য উঠে এসেছে। এছাড়া পদ্মা ব্যাংকের কার্যক্রম বন্ধের প্রক্রিয়া নিয়েও আলোচনা চলছে, যা ব্যাংক খাতের বর্তমান পরিস্থিতিকে আরও জটিল করে তুলেছে।"
+    "ব্যাংক হলিডে এবং সাপ্তাহিক ছুটির কারণে বাংলাদেশে টানা তিন দিন ব্যাংকের সব ধরনের লেনদেন বন্ধ থাকবে বলে বিভিন্ন গণমাধ্যম সূত্রে জানা গেছে।",
+    "কালের কণ্ঠ, আজকের পত্রিকা এবং ঢাকা ট্রিবিউনসহ একাধিক সংবাদমাধ্যমের তথ্য অনুযায়ী, বছর শেষে এই ছুটির কারণে গ্রাহকদের ব্যাংকিং সেবা পেতে অপেক্ষা করতে হবে।"
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
+    3,
+    4,
     5,
-    6,
+    7,
     8,
-    10
+    11
   ],
   "sources": [
     {
-      "title": "প্রথম আলো - দুই ব্যাংকের গ্রাহকদের অর্থ চুরি, শফিকুল আলমের গেছে ১০ লাখ টাকা",
-      "url": "https://www.prothomalo.com/business/bank/tc4k0ro9t0"
+      "title": "Ajker Patrika - টানা তিন দিন ব্যাংকের লেনদেন বন্ধ",
+      "url": "https://www.ajkerpatrika.com/business/ajp5d5q2enks2"
     },
     {
-      "title": "bdnews24.com - সাইবার হামলার শঙ্কায় কয়েক ব্যাংকের অনলাইন ব্যাংকিং ব্ন্ধ",
-      "url": "https://bangla.bdnews24.com/business/c41cqu8pfv"
+      "title": "কালের কণ্ঠ - বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ",
+      "url": "https://www.kalerkantho.com/online/business/2026/12/29/1786219"
     },
     {
-      "title": "SAMAKAL - সাইবার হামলার শঙ্কায় ব্যাংকের ডিজিটাল সেবা বন্ধ, গ্রাহকের টাকা খোয়া যাওয়ার অভিযোগ - SAMAKAL",
-      "url": "https://news.google.com/rss/articles/CBMipAdBVV95cUxQQ2ZlYXNseVlsVmNkQTd6UENqRHJHUWx3MEMzQjctRGVfR0ZTZnRzMGhRdHh2NlpxRHVTZTJBNE95QW5WQy1CSWZuS2pEZkE0RV9veDdROFpya0VGUk0zLUhQTE1vVzVVZ2w5eFRYdlhkeHZYTE1RRFN2ZjF3RVNqSWQ0c0xEd2pjaUY3VU1GekduVWJNb05EV3dXQjFWX0dIWlVEQjl5akwtOU5PcTJtZzNNaXc5ZFlTd2dTdHJQYjcydUFQUi1CNER6UVE5Q05tTDYtdWppeVc4OXpRcFZDbWU5THhwaTJoWU5LOGo3SGRXLXFuNV9LS1BUUW5oN21NR0FEZDViQkRXZjA3ZHdDdU5tY0lnaWhHYVYxUy1LaUNlckNrZFVmRWRPS1V3QVhDbDRtRzZBQjdwZUd0Uk9Ea1FxMDd2VmFFa2pBN1BSUHFIZHhUM3VJRnJOT2ZjODZRQ1RvOEMtYmxIZUZhOEJyeVdDekpTM0ZZZEdYbWpRUGFUeFlsekI1dzN5RHpaTk85cWRvczNnODFEVkxsNEdWVFdZWXNfb3BBdmd4UG5HRkhRLVZHMUktbnUxbFhIZ1laRDlMOWpuYWc2NElYbjJuQ1p3SHJTZllTMDhlQmtLbkFZMGJZTmd6SEpkNXpVMmhubE9xX3J5NW1PRGo2aFU0ME1lcVBwZTJPdTRCemhJLTVtM1YwSDNjdElyNENWSnhDbThaR0NlamVjemdnNVUzenE0X3Bjb2stSnc5MWhCVWtNZFF4VFRZaG5ESTAwZWlCeS1pOGJXb1FRdEdiYl9WUjZSa2o2MGJ3aDY4d1ZNSlBkTUdtcnJ0OE5ZNk0tVllGRC1EYWtqRUpSc3NaX1N0Rm9nTUs5SU9LMFVqMGQtVVpXSU1zQnN4S1FBUDVxaFNnbVV5NnV3TFVMc0E4MmVUeGVfVWxBNXItMFgzRzZTQkNyYzVLZ3RGWXBiNFU4bkZleHBjck5tSHJOUlFOLXUxQ1FnaFpRS1lERmNIem1ITHN5RkNBLW42djlIcEpiU1hqSHJ2SFZOQnpvQzVQTnlZTWJYSlZKNGtEWkRMaGhOenZrWk5zS0t3LXhJRFd3MXkwNENtNkJyWWdwMjBsR0FMOWc1b1YxNzBWSk02SmRJRnYya3R2RElpalBCV09xRjZaZjY4dmY2M01YMWRqcG9IQUhBUUQzeXNrUldxMEtXNF9MVkJ4VXVORjlYSndHVE9td2M5dA?oc=5"
+      "title": "Dhaka Xpress - ব্যাংক হলিডে ও সাপ্তাহিক ছুটিতে টানা তিন দিন ব্যাংক লেনদেন বন্ধ",
+      "url": "https://www.thedhakaxpress.com/finance-trade/news/28710"
     },
     {
-      "title": "bvnews24 - সাইবার হামলার শঙ্কায় একাধিক ব্যাংকের ডিজিটাল সেবা বন্ধ, গ্রাহকদের উদ্বেগ - bvnews24",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByQjYwYjJYc0NCNDFYNDNjNFFuYkhBTFFya010aHczRjlfVHh5X2dsQjhKOGRCWlJfTXMxSERWLVY4cnhOT1ItY2pYSWRpTVBKYXg4a1NnNA?oc=5"
+      "title": "Dainik Shiksha - ব্যাংকে সব ধরনের লেনদেন বন্ধ বৃহস্পতিবার - Dainik Shiksha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVVaeDJDSUV0ckxBclJrdTQ4Um1hUWxfUllhZER6NzE4SjlUMV9JLUZaN3UxWXBjVV91aDVZbW9XUzJTaHlpaGJ2dFU5X0k2Y0NOSzcwMGlieUFnc1g3UkVKTzd6eXZROTV6ZnhxeV9jQk4wdlR5UTB0ZG9xR3ktUGtSS2Rabld4SFVOVUllc2Rzam9RWjRUMllKcVBrdlkxZmp4dXdjLVVtLVFZ?oc=5"
     },
     {
-      "title": "Jagonews24 - সাইবার হামলার শঙ্কা, একাধিক ব্যাংকের ডিজিটাল সেবা বন্ধ - Jagonews24",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11N2ZfczYxZWFOT3B1RmNVd2hKT1RJSVhaSVJOanJWWEFrZE5hQ25YenIzaXVQbk1rd1FmLThLU3lHTWR2VDJKR0g1RFR2U2Y5cUM1LU4xMFN1bEU?oc=5"
+      "title": "bvnews24 - বছর শেষে টানা তিনদিন ব্যাংক লেনদেন বন্ধ থাকবে - bvnews24",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LYVpxTUFPdEJhVUREWTl0QzNrWVd5U0kzZXZEN2E2bERVSVNTN0Q2LXZrVUY2SVIwbTZuU1ZBLVJXSzhSeVgzYTF5TjVDMGNFbmxzM3N4SQ?oc=5"
     },
     {
-      "title": "Dainik Shiksha - সাইবার হামলার শঙ্কায় বন্ধ একাধিক ব্যাংকের ডিজিটাল সেবা - Dainik Shiksha",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdEVDWkEzTm5ZNHJ6aS0xLVRHTTFHQ3duUk5mTDNFcExQeDJHaFJ2VE5wX2E3SEhpUU51eGVHSWtjQ1F6SHJPTmZpcVcxeEtyQ0o5WnVUb0hLU2VRdzFtbC1QdzVsUGVHanlFQllhNk1TTm10UU1TcUstZWkzYlpld0ZXN3QxY19WR3JLbEs5RGhRa1o1blQwNW5vSlBNX0Z4ako4UE5pR29OSnZLUU1FSEMzZXFLYlR0?oc=5"
+      "title": "এখন টিভি - বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ - এখন টিভি",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTF9CLVpQZUhJVzhFZHlIaU4wWi1NbVo2bHRfODJmeEJMYURlWUNGY0JKZUN2eXVJcEhDSEhwemxnVF9KZ29Ic3d1Yjc1eHY3X3NtM1pycUx5Mm5IYUhJYXdoYkY?oc=5"
+    },
+    {
+      "title": "Dhaka Tribune Bangla - বৃহস্পতিবার সব ব্যাংক বন্ধ থাকবে - Dhaka Tribune Bangla",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQZTFQMk1SN1dSQXlBNllTNmVkZ3dZVWRWQXdwc0dWcDAwX0hnYW11V29qQUljSVFtREZpS1NVdXpoZXZ4UUgzSWh2RzRSbHdoUTdmOGE4WTlkM1NtWkl2NlZTM1RoNHMyeHRabWNfM1d3dUZ4d2VHTEdoS2xZSkxkU2hZbl9QTm1UMkZGdXZ3ZjZ4UmRfOExGWDNxTVhZWTkxZjRCb2U3VTUzQXEwSDUxUnl6TzJMNUwzRUVsMWM1NW82bUZoQkNTU081c1hDRElzSFBJLV9OWFB2b0xPRmVmUEo2cWs1M2FlZkotaVNhZjMwSGNvRjNzTExHSjJ2NEtlMnhSd3FQWHQ4dFI2dThBdGYzQjRiVU5xM1lHQXAyNTgwRDgyVUVodzQ0UlZqdURHTndEcTVNVFlUa2tZMGRVWDVScXFuYlhoZ1VLaWhVVHZFRW9TeHdiQzRQSjVobURNSkVBZ3dVMWl1VzRDd1lfdVQ1M0padzVKa1JVbFRSd2ZWR1RTSjAxbks1SGVZQlkxNFFVcU84OG9EUVZUODVGSFpCODBNUGRvTWpJNlJhMm3SAbYDQVVfeXFMT2I2RmktbWtEOS15U2FtanozekVrcndqYjVnakNrMmk3SFliMi1PcjIzLW8zQ1dMWk9XcE9wRGh1MkllV2JzNW9memswVWE5SF9RYTlxTWQzb202MkwtOVUwQkVKVmk1aWJhU2VjNTJvbHQtWFBOaVBFZXVFYzlxNlo4ME9CVERsekMxY1ZUSGRpZ01LTGJZZGlmUC16MjUtc005ZHVBeF81ZGJMdkxOT19HbkdhYmJ5aFZ5SzZZaE9BTGs2YWhUUUMtS29jQTUxcGlQUTZnLXE5SU1sYlVBaHM4MXZoRGRnbHdUdmRYM05kWHN4emE1aXZ6anYwa1V1VmZzRjFFV3ZxaGRvM1Nmc29wdDBKdGN2cFBEX3lfM2F3Zjl6aTctRGgwRTItWkw4UWNVeHpxRlc5VklDU1d3Yi1iUHFoVXFtRnpmWkQ3Ri1fOGNqUE0xSlZ2ZEhycTYtR3JFU3BMUE5fUlp6MmdiVjRIMVNfZ001Y3JJTHdLOTBfV2QxOS1vZTIwdXVFNXZfQlZqeWt0akhTUmZMMEVSMWZqYkJ0QWZORlQ4Z3E0eGEyQTg3Yjdn?oc=5"
+    },
+    {
+      "title": "Ekattor Television - টানা তিন দিন বন্ধ থাকবে ব্যাংকের সব ধরনের লেনদেন - Ekattor Television",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wNnhPUXB3VTlDdmhUUWo0cEM3OGF3TjVvdG5NV0dVOC1tVVBZbml6bkQzeDAtdXJ4c2pCb2Z2TWhNaW01?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
@@ -57,30 +67,48 @@
   "topic": "ব্যাংক",
   "trend_search_volume": "1000+",
   "trend_search_min": 1000,
-  "trend_date": "Sun, 20 Dec 2026 16:40:00 -0800",
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzhIo57CtRQ9jU6B5bLrvLcbTzZLIkHxILoaYOk7LNFPn6LiCj1SLnNU7GmUs",
-    "source": "প্রথম আলো",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTohPt3BnFkLlhveQpT-ord2oi77cH1KtgwVbiJAM12LEH7VxVX48uw4XfuHP0",
+    "source": "Ajker Patrika",
     "publish_allowed": false,
     "related": [
       {
-        "title": "দুই ব্যাংকের গ্রাহকদের অর্থ চুরি, শফিকুল আলমের গেছে ১০ লাখ টাকা",
-        "source": "প্রথম আলো",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzhIo57CtRQ9jU6B5bLrvLcbTzZLIkHxILoaYOk7LNFPn6LiCj1SLnNU7GmUs"
+        "title": "টানা তিন দিন ব্যাংকের লেনদেন বন্ধ",
+        "source": "Ajker Patrika",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTohPt3BnFkLlhveQpT-ord2oi77cH1KtgwVbiJAM12LEH7VxVX48uw4XfuHP0"
       },
       {
-        "title": "সাইবার হামলার শঙ্কায় কয়েক ব্যাংকের অনলাইন ব্যাংকিং ব্ন্ধ",
-        "source": "bdnews24.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX6Hiocqh9pWQ87FR_GSmzHEg3bKYQgKy0fyogzy8_fV256OUtoZj9KALFS3I"
+        "title": "বৃহস্পতিবার ব্যাংকে সব ধরনের লেনদেন বন্ধ",
+        "source": "কালের কণ্ঠ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTwal1NUUtqrnDCgtVHKAnqhv1tNx4KZ_r6Nst1QiYdQtH_u3Bh6PXA45LqEM"
       },
       {
-        "title": "ব্যাংক খাতে হঠাৎ সাইবার হামলা কেন?",
-        "source": "Bangla Tribune",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNHOG6pKZAW8Y9A9zxzwHF-hcO-VAWK8WGYO7dvkAQR4_ePBQPSo441sBLQGQ"
+        "title": "ব্যাংক হলিডে ও সাপ্তাহিক ছুটিতে টানা তিন দিন ব্যাংক লেনদেন বন্ধ",
+        "source": "Dhaka Xpress",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTT8eBtu3gdPJZhWu18qDIAAtw2bly5oopu78mQ15yTONqZz0LKs1ix3MTGN4"
       }
     ]
   },
-  "date": "2026-12-21",
+  "date": "2026-12-29",
   "slug": "9c82710cda1e7b58",
-  "created_at": "2026-12-21T07:25:28.611977+05:30"
+  "created_at": "2026-12-29T18:41:07.053135+05:30",
+  "image": {
+    "path": "images/9c82710cda1e7b58.jpg",
+    "image_version": 18,
+    "alt": "টানা তিন দিন বন্ধ থাকবে দেশের সব ব্যাংক",
+    "source": "Ajker Patrika",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

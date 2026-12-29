@@ -1,0 +1,99 @@
+{
+  "title": "Nottingham Railway Station Reopens Following Security Alert",
+  "description": "Nottingham railway station has returned to normal operations after being evacuated due to a reported bomb threat that caused significant travel disruption.",
+  "category": "News",
+  "image_query": "Nottingham railway station, police cordon, train station evacuation",
+  "keywords": [
+    "Nottingham railway station",
+    "Nottingham station bomb threat",
+    "Nottingham station evacuation",
+    "train travel disruption Nottingham"
+  ],
+  "paragraphs": [
+    "Nottingham railway station has returned to normal operations following a temporary evacuation caused by a reported bomb threat. The security alert led to significant disruption for passengers, with train services affected while officers conducted a search of the premises.",
+    "Multiple local news outlets, including the Nottingham Post and West Bridgford Wire, confirmed that the station was cleared as a precaution. Authorities have since allowed the station to reopen, and travel services are returning to their regular schedules."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "West Bridgford Wire - Nottingham railway station returns to normal after reported bomb threat",
+      "url": "https://westbridgfordwire.com/nottingham-railway-station-returns-to-normal-after-reported-bomb-threat/"
+    },
+    {
+      "title": "The Star - “Security alert” disrupting train services as Nottingham Station evacuated",
+      "url": "https://www.thestar.co.uk/news/traffic-and-travel/security-alert-disrupting-train-services-as-nottingham-station-evacuated-9529890"
+    },
+    {
+      "title": "Yahoo News UK - Nottingham Station evacuated as security alert disrupts trains",
+      "url": "https://uk.news.yahoo.com/nottingham-station-evacuated-security-alert-103016010.html"
+    },
+    {
+      "title": "Nottingham Post - Bomb threat reported at Nottingham railway station as officers carry out search - Nottingham Post",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUwtZWFCR1Z5NTl0c3JVTHFpeDlaelJOQTUyYnNlcDFWMnlpT0pjYmpkb1JkSWl6enZreTJqLS1KQ3FuWGpnaTdsdUM3bkd2el9sd0cwR2xGMVp5YVdMT0RBOGFBTlFwZldjNEdUX0xFSnJod2JXLTNpOEl3RG9GWkh4WEZiZ1RsNnRUX3Qwak9LeUFEcjJfc1QyTDU0NE4zQ2c?oc=5"
+    },
+    {
+      "title": "Mansfield and Ashfield Chad - Residents hit by travel chaos following bomb threat at Nottingham railway station - Mansfield and Ashfield Chad",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFJublM2OTJuY2pDYzdIbUFqUEpZSFFCSUUyMlF5YXdjRkMxc2g3NmxWX28tcDhoOVdzaWFOMzFidlpNR3JwM3hOTmUwd2duS29tcTNfN3R5TVpNV19scVcxVHVkbmpTLUxMeS1uOHRiMlM0YzFJbFpJZkdnSWhQNklPcy1rWEhGQldFbG9iUmh2Q25HSDJSZ1dBdFNuell0WGppMzczclB4T3pEX2N5U1l1aE1sV2RGZ0JNLVRPUzhXUG5EVWlQSExMQUlEUFYyOVE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bomb threat",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFkmXmk0xdRKxA7VAH5rSQuN0eS2EPVZCicZQN6DHdH3Pa2zXv-3NkTIlISjM",
+    "source": "West Bridgford Wire",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nottingham railway station returns to normal after reported bomb threat",
+        "source": "West Bridgford Wire",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFkmXmk0xdRKxA7VAH5rSQuN0eS2EPVZCicZQN6DHdH3Pa2zXv-3NkTIlISjM"
+      },
+      {
+        "title": "“Security alert” disrupting train services as Nottingham Station evacuated",
+        "source": "The Star",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAT9_HtAkzpuCy6WlTkXE6s6I0bdpGnW44JYJpF9Ac20r_-tiViNQrPW2ZoZQ"
+      },
+      {
+        "title": "Nottingham Station evacuated as security alert disrupts trains",
+        "source": "Yahoo News UK",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXc7W6joQp-wodOggLVhpJ08kdQMTto0CjsCnoKCx3M_Rq05PqyhaOWLQdAH0"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "1ca654da24e5a174",
+  "created_at": "2026-12-29T18:50:20.306814+05:30",
+  "image": {
+    "path": "images/1ca654da24e5a174.jpg",
+    "image_version": 18,
+    "alt": "Nottingham Railway Station Reopens Following Security Alert",
+    "source": "West Bridgford Wire",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

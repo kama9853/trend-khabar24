@@ -1,0 +1,84 @@
+{
+  "title": "Projet d'aménagement du secteur Nod-Huel à Lannion",
+  "description": "Le quartier de Nod-Huel à Lannion s'apprête à entamer une transformation majeure visant à intégrer de nouveaux logements et espaces commerciaux sur 12 hectares.",
+  "category": "Actualités locales",
+  "image_query": "Lannion city urban development, construction site, Brittany architecture",
+  "keywords": [
+    "Lannion",
+    "Nod-Huel",
+    "aménagement urbain Lannion",
+    "projets immobiliers Lannion"
+  ],
+  "paragraphs": [
+    "Le secteur de Nod-Huel, situé à Lannion, est au cœur d'un projet de réaménagement d'envergure. S'étendant sur une surface de 12 hectares, cette zone est destinée à changer de visage grâce à une restructuration incluant la création de nouveaux logements et d'espaces commerciaux.",
+    "Cette transformation urbaine, rapportée par plusieurs sources locales, marque une étape importante pour le développement de ce quartier lannionnais, visant à moderniser l'offre résidentielle et économique de la commune."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Actu.fr - Logements, espaces commerciaux : sur 12 hectares à Lannion, le secteur de Nod-Huel va enfin changer de visage",
+      "url": "https://actu.fr/bretagne/lannion_22113/logements-espaces-commerciaux-sur-12-hectares-a-lannion-le-secteur-de-nod-huel-va-enfin-changer-de-visage_65224512.html"
+    },
+    {
+      "title": "Head Topics - Changement de visage du secteur Nod-Huel à Lannion - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLUtRcHpzTnFlaUZsbmFmeUl5RmpuZ0hqZVYtQmdvZlpxaTI1c0pzeU0tLTRtX19IeXExTlFvbEdPbW5aVWpEcHlkVHctSHd3d3Vsd0lHV244S3BBM0JrQU5Odnc3Skp5VTNWZk9rWjRmYUxSYk1HUFYtSTk4Qml1VFZkUFEtV1RUQS1QZ2MwdTU5ellR?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lannion",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 04:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMrZ1EJoM_Nc1Oi91ZheAIV3q5LaKARhciyaA2QD7FhTy0HLmUO_Rb8XuIaz4",
+    "source": "Le Télégramme",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "À Lannion, le TEDx explore les ressources avec huit voix inspirantes",
+        "source": "Le Télégramme",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMrZ1EJoM_Nc1Oi91ZheAIV3q5LaKARhciyaA2QD7FhTy0HLmUO_Rb8XuIaz4"
+      },
+      {
+        "title": "« Il y aura de l’émotion » : la 5e édition de TEDx Lannion dévoile les noms des trois premiers invités",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrsecUmSgSftcjapvpX2apwAptKTSEQhv-Zsz-vLGaUZHFMLX-RorP6CA-LNY"
+      },
+      {
+        "title": "Logements, espaces commerciaux : sur 12 hectares à Lannion, le secteur de Nod-Huel va enfin changer de visage",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMRLZtw75BUmX8rJ7PJiXo_qTQ2FgE7z9UCmCZG3d6bS2uNsXuvgSfHumHWQk"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "96c79b275c95565e",
+  "created_at": "2026-12-29T18:55:35.095562+05:30",
+  "image": {
+    "path": "images/96c79b275c95565e.jpg",
+    "image_version": 18,
+    "alt": "Projet d'aménagement du secteur Nod-Huel à Lannion",
+    "source": "Le Télégramme",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 284,
+    "original_height": 177,
+    "output_width": 284,
+    "output_height": 177
+  }
+}
