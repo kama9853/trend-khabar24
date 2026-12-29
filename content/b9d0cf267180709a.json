@@ -1,82 +1,90 @@
 {
-  "title": "Cybersécurité : une recrudescence d'attaques alimentées par l'IA",
-  "description": "Face à une multiplication des cyberattaques utilisant l'intelligence artificielle, les infrastructures critiques et les entreprises font face à des vulnérabilités accrues.",
+  "title": "Cybersécurité : la Chine appelle ses entreprises à se protéger face aux piratages dopés à l'IA",
+  "description": "Face à une recrudescence de cyberattaques utilisant l'intelligence artificielle, le gouvernement chinois exhorte les entreprises à renforcer leurs mesures de protection.",
   "category": "Technologie",
-  "image_query": "cybersecurity digital threat artificial intelligence",
+  "image_query": "cybersecurity digital protection artificial intelligence technology",
   "keywords": [
     "cybersécurité",
-    "cyberattaques",
     "intelligence artificielle",
-    "fuites de données",
-    "menaces informatiques"
+    "cyberattaques Chine",
+    "protection des entreprises",
+    "piratage informatique"
   ],
   "paragraphs": [
-    "Le paysage de la cybersécurité traverse une période critique marquée par une multiplication des cyberattaques. Selon Le Monde, l'utilisation massive d'outils d'attaque basés sur l'intelligence artificielle contribue à une flambée des fuites de données. Cette situation fragilise de nombreuses organisations, des institutions gouvernementales aux grandes entreprises privées, comme en témoignent les récents incidents signalés au ministère de l'Intérieur, chez Suez, TotalEnergies ou encore sur le portail Amendes.gouv.fr.",
-    "Les experts alertent sur une vulnérabilité structurelle, qualifiée par certains de « dette technologique » accumulée, qui laisse les systèmes de défense dépassés face à des pirates informatiques de plus en plus sophistiqués. Au-delà des infrastructures numériques, la menace s'étend désormais aux objets connectés et aux systèmes de gestion des commerces, poussant les autorités et les entreprises à renforcer leur vigilance face à ce qui est décrit comme une menace persistante et évolutive."
+    "Le gouvernement chinois a officiellement appelé les entreprises du pays à intensifier leurs dispositifs de cybersécurité. Cette directive fait suite à une vague de cyberattaques sophistiquées, facilitées par l'usage de l'intelligence artificielle, qui rendent la récupération des fonds dérobés particulièrement complexe, selon des informations rapportées par BFM et Le Figaro.",
+    "La Tribune confirme cette pression exercée par les autorités chinoises sur le secteur privé pour contrer les menaces numériques émergentes. Cette tendance s'inscrit dans un contexte global où l'IA est de plus en plus utilisée pour industrialiser les cyberattaques, un phénomène souligné par des experts du secteur comme Akram Azzam de Sia Partners."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
-    8,
-    9,
-    12
+    10
   ],
   "sources": [
     {
-      "title": "Le Monde.fr - Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html"
+      "title": "BFM - \"Récupérer les fonds devient extrêmement difficile\": le gouvernement chinois appelle les entreprises à renforcer leur cybersécurité après une vague de piratages dopés à l'IA",
+      "url": "https://www.bfmtv.com/tech/cybersecurite/recuperer-les-fonds-devient-extremement-difficile-le-gouvernement-chinois-appelle-les-entreprises-a-renforcer-leur-cybersecurite-apres-une-vague-de-piratages-dopes-a-l-ia_AD-202612290206.html"
     },
     {
-      "title": "BFM - \"Nous sommes à l'approche d'une pandémie\": bousculée par l’IA, affaiblie par une lourde dette technologique, la cybersécurité à bout de souffle",
-      "url": "https://www.bfmtv.com/tech/cybersecurite/nous-sommes-a-l-approche-d-une-pandemie-bousculee-par-l-ia-affaiblie-par-une-lourde-dette-technologique-la-cybersecurite-a-bout-de-souffle_AN-202612250145.html"
+      "title": "La Tribune - IA : la Chine presse ses entreprises de se protéger contre les cyberattaques",
+      "url": "https://www.latribune.fr/article/tech/intelligence-artificielle/48562003563204/ia-la-chine-presse-ses-entreprises-de-se-proteger-contre-les-cyberattaques"
     },
     {
-      "title": "Le Monde Informatique - Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies - Le Monde Informatique",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR3Nxb0o0ZDg3Z0ZmNVdMRUpZa3FneHBTMDhzcEd2R3R0bzdVU080Vklvd1VKLWRyRlpvNjQ2djlmS3NvTm1oRlNTb2RzLXh0OWxLc1ZvQ2lwc1NpT2tqSWh4Y3lmaGlVOFM1M0ZlS0pWRWRXSzhBbU9IMUpCdTFTMExBQl92clJCNUtlQm94bVdEOTlLUkNYaWpRRWx6WWxoNTlpUGwyUjdxUnhXZFhNRDB4MlNONzhoOGFjNC1uejV0NC1yWC1aRWNNclU5Zw?oc=5"
-    },
-    {
-      "title": "FrenchWeb.fr - Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy - FrenchWeb.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVRNNTk1cTR0X2VraUJnSlRoRzFxR3I5UVFWUzBjMGtabVhNTlBTZGtMMG5US3VHT2JFRFhpbUVhVXFNd0hwR05LVC1jQzk2THFydTk1OXlacmlrQjl0ZWRjOHhvOXR4WDBQWTFnWE1GNGw3WGtXSGd0MExWbUN1Ul9JUUlmcXNTa3VwZVVNRXFldWQ4RGszNFBYV0UxQ3V4UFRhOTVIX1J3Y2dzRDVZMVJUeXhsaDNSWk5adF9ocFBpd3lDRzBuQTlIT3RQY0VMVFYxci14VlI3azF0ZlBKeGI0SnlMUEdGRWl6Ny1GZEZ6QTduMDVrX1RoUThKY0I3dUhNWXl4STFBZXFLRlE?oc=5"
-    },
-    {
-      "title": "lanouvellerepublique.fr - Cybersécurité : le ministère de l’Intérieur ciblé par des « activités malveillantes » - lanouvellerepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnVEZ3BxYmlRQmtNdFVhOHc0eXVvckdwUkdscHZLakRST21lNU1GUU5ZSlhhUzQ3TDNiekVuRFctZ2Nxb0ZZenNDWm5wd0swbU8tZXRnaVBnWVlJUU9EZXI3NGlLanVDS0x6VndHcHpRTThydU5BY1VobG9FWE9MX04yeW5oR3hUVHFqU2duczNwNFhRTFMxYTlXd01uNWZaR2RtZzN6dGZRRU9xc2JMcVdNekd6WVdVWTRMeVdsdWxlT2N4UERzWVJ2WjFRcEs5?oc=5"
+      "title": "Le Figaro - Le gouvernement chinois demande aux entreprises de renforcer leur cybersécurité après une vague de piratages utilisant l'IA - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVHVhdDEyM0lGWVhZZXFiLTFJNWlYUUdVS01GUm9YVG1GSU5aS1hvVE0wOFZoTUMtemV2LUR6aXVyYjJtbU9wMWNXMjFUVklpUVdQNFdrNzdFbzZITDJwakNwQ1phWHZKaDMxSzh1MnVkRTNoQzd2R24yUmRKR2xLSUo0WUFpMDN2VnhhcWxHUE1lbloyYVI0ZThETWNUNFVuSXBlN3dzNk9NOVk0V0pmU0xuTWtuMC1LOVFyUzhQeGJON1pxbzdQQlZ6R3FEeTlOLUVIdlBnUjM4eTZwUGtpLUtyN2F1bi1JdF9XWWE5WXllV0htSWI5QURB?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "fr",
   "country": "France",
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "cybersécurité",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Fri, 25 Dec 2026 08:30:00 -0800",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Tue, 29 Dec 2026 03:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBnM4xPnkZv4pPIPHRgB085tqBs1dm9rbzinVICpZhw_1P0twvxCn4E9a5HYI",
-    "source": "Le Monde.fr",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjQ-4h6Otjp2i00vFmH0K1utB8IWOMTb8l32CEL_QAnOxa2ln09DUCXtkZxcg",
+    "source": "BFM",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-        "source": "Le Monde.fr",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBnM4xPnkZv4pPIPHRgB085tqBs1dm9rbzinVICpZhw_1P0twvxCn4E9a5HYI"
-      },
-      {
-        "title": "\"Nous sommes à l'approche d'une pandémie\": bousculée par l’IA, affaiblie par une lourde dette technologique, la cybersécurité à bout de souffle",
+        "title": "\"Récupérer les fonds devient extrêmement difficile\": le gouvernement chinois appelle les entreprises à renforcer leur cybersécurité après une vague de piratages dopés à l'IA",
         "source": "BFM",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1slkx1E_Dj9QV7Js_6MvivK4H892RyEsa6kdq1yEoMC4Zf8bTXJvUjl83YIE"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjQ-4h6Otjp2i00vFmH0K1utB8IWOMTb8l32CEL_QAnOxa2ln09DUCXtkZxcg"
       },
       {
-        "title": "“Ni panique, ni pause” : Comment réagir aux nouvelles menaces cyber liées à l’intelligence artificielle",
-        "source": "L'Usine Digitale",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVB6FXx-Vvn9WFaMOOOWNtyxQCu3bECxnRQtIbNDiKmDbOk35pC-BIro8RWjY"
+        "title": "IA : la Chine presse ses entreprises de se protéger contre les cyberattaques",
+        "source": "La Tribune",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqvUFYufI6iZn__fS0dRGGYrBOwyRxUwAC_IT37rFI3Cq3BQLshySO6fGCiDQ"
+      },
+      {
+        "title": "Selon certaines sources, les banques chinoises devraient augmenter leurs dépenses de cybersécurité en 2027, al",
+        "source": "Boursorama",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV3Kw5hr7PIrTbB48hqk9n0bHW3xkvqm9efDRP-1FIIiX0BkEgJ-qIxtU4fds"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "slug": "b9d0cf267180709a",
-  "created_at": "2026-12-25T22:40:06.547867+05:30"
+  "created_at": "2026-12-29T17:26:35.398037+05:30",
+  "image": {
+    "path": "images/b9d0cf267180709a.jpg",
+    "image_version": 18,
+    "alt": "Cybersécurité : la Chine appelle ses entreprises à se protéger face aux piratages dopés à l'IA",
+    "source": "BFM",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

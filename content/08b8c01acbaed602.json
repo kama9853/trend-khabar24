@@ -1,0 +1,90 @@
+{
+  "title": "भारतीय शेयर बाजार में गिरावट: सेंसेक्स और निफ्टी पर कच्चे तेल की कीमतों का असर",
+  "description": "कच्चे तेल की बढ़ती कीमतों, अमेरिकी बॉन्ड यील्ड और विदेशी फंडों की निकासी के कारण भारतीय शेयर बाजार में गिरावट दर्ज की गई।",
+  "category": "Business",
+  "image_query": "Indian stock market trading floor, Sensex Nifty chart, crude oil price impact",
+  "keywords": [
+    "भारतीय शेयर बाजार",
+    "सेंसेक्स गिरावट",
+    "निफ्टी आज",
+    "कच्चे तेल की कीमतें",
+    "अमेरिकी बॉन्ड यील्ड"
+  ],
+  "paragraphs": [
+    "टेलीग्राफ इंडिया और बिजनेसलाइन की रिपोर्ट के अनुसार, कच्चे तेल की बढ़ती कीमतों, अमेरिकी बॉन्ड यील्ड में उछाल और रुपये के मूल्य में गिरावट के कारण भारतीय शेयर बाजार में दबाव देखा गया। इस कारण सेंसेक्स में 337 अंकों की गिरावट दर्ज की गई और निफ्टी 25,275 के स्तर पर बंद हुआ।",
+    "द हिंदू की रिपोर्ट के अनुसार, बैंकिंग शेयरों में कमजोरी और विदेशी संस्थागत निवेशकों द्वारा फंड की निकासी भी बाजार में गिरावट का एक प्रमुख कारण रही। बाजार के जानकारों के अनुसार, वैश्विक कारकों और विदेशी फंडों के बाहर जाने से निवेशकों की धारणा प्रभावित हुई है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Telegraph India - Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275",
+      "url": "https://www.telegraphindia.com/business/rising-oil-prices-us-bond-yields-drag-sensex-down-337-points-nifty-ends-at-25275/cid/2196650"
+    },
+    {
+      "title": "BusinessLine - Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-29th-december-2026/article71865352.ece"
+    },
+    {
+      "title": "The Hindu - Stock markets down in early trade, dragged by banks, foreign fund outflows",
+      "url": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "trade",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvoNaso4ki9hW_cqcUrK5i0GhbHLr_Zw82orAnFmsqWE12da63-iDJRMd-5pQ",
+    "source": "Telegraph India",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rising oil prices, US bond yields drag Sensex down 337 points; Nifty ends at 25,275",
+        "source": "Telegraph India",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvoNaso4ki9hW_cqcUrK5i0GhbHLr_Zw82orAnFmsqWE12da63-iDJRMd-5pQ"
+      },
+      {
+        "title": "Stock Market Today Highlights, December 29: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
+        "source": "BusinessLine",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiphbm2CDXQAt4suSFNH8xMHqLQh9ssgIlWkLm7yFIWGZVCxdd6x6Fhq5j34A"
+      },
+      {
+        "title": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
+        "source": "The Hindu",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6JKVb_tt0GEIkjZ1gxbh1twCyF49SLMwtnZDP3ENjI92tcK35TZsmtnxOZ_g"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "08b8c01acbaed602",
+  "created_at": "2026-12-29T17:30:15.234220+05:30",
+  "image": {
+    "path": "images/08b8c01acbaed602.jpg",
+    "image_version": 18,
+    "alt": "भारतीय शेयर बाजार में गिरावट: सेंसेक्स और निफ्टी पर कच्चे तेल की कीमतों का असर",
+    "source": "Telegraph India",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

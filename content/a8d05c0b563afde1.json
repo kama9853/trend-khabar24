@@ -1,0 +1,85 @@
+{
+  "title": "Gesunde Ernährung: Warum Obst, Gemüse und Vollkorn entscheidend sind",
+  "description": "Aktuelle Studien unterstreichen die Bedeutung einer ausgewogenen Ernährung. Ein Mangel an Obst, Gemüse und Vollkornprodukten hat gravierende Auswirkungen auf die Lebenszeit.",
+  "category": "Gesundheit",
+  "image_query": "fresh fruits and vegetables, healthy food, balanced diet",
+  "keywords": [
+    "gesunde Ernährung",
+    "Obst und Gemüse",
+    "Vollkornprodukte",
+    "Lebensqualität Ernährung",
+    "Ernährungsgewohnheiten"
+  ],
+  "paragraphs": [
+    "Eine mangelhafte Ernährung, insbesondere ein zu geringer Konsum von Obst, Gemüse und Vollkornprodukten, hat laut aktuellen Berichten weitreichende Folgen für die Gesundheit. Wie unter anderem Spiegel und n-tv unter Berufung auf wissenschaftliche Studien berichten, führt eine unausgewogene Ernährung weltweit zu einem signifikanten Verlust an Lebensjahren.",
+    "Die Debatte um eine gesündere Lebensweise wird derzeit intensiv geführt. Während Experten betonen, dass eine bewusste Auswahl an Lebensmitteln essenziell ist, diskutieren Verbraucher auch über politische Maßnahmen, wie etwa die steuerliche Entlastung von gesundem Obst und Gemüse, um eine gesunde Ernährung für alle Bevölkerungsschichten zugänglicher zu machen."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Spiegel - Weltweite Studie: Diese drei schlechten Essgewohnheiten kosten die meisten Lebensjahre",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/ernaehrung-diese-drei-schlechten-essgewohnheiten-kosten-die-meisten-lebensjahre-a-23d00df2-e0a9-4c61-8197-eba34d6e3ca7"
+    },
+    {
+      "title": "n-tv.de - Zu wenig Obst, Gemüse, Vollkorn: Schlechte Ernährung kostet 186 Millionen Lebensjahre - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlFWWnJiRFYzaUh3NDFFeGlBQmE5TjBCRU50RXBDcUNjUFBnczlwaVZpaVpQVlR5YlJXdTBMR0FYbDQ2czNkbjVOVFl1dDljekZ1UnlsazhzU0pZZ2x1NmpqcEVhcmRsM0ZFLV9VNGNTQkF1RDg1VW01R1g2NGs4WDBYeHFFZVN3WUNSVWdHZjRSVV9sdlloNnJOMFY?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ernährung",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR52kzDYzrY-q6ogrPv461dlOHjwcNWr_qSpbRcCQ8aVVAmjENYKdG3dymV12E",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Weltweite Studie: Diese drei schlechten Essgewohnheiten kosten die meisten Lebensjahre",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR52kzDYzrY-q6ogrPv461dlOHjwcNWr_qSpbRcCQ8aVVAmjENYKdG3dymV12E"
+      },
+      {
+        "title": "Ein Apfel am Tag – reicht das wirklich, um gesund zu bleiben?",
+        "source": "STERN.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbQZhcSpJYAbzqxG60qj7r1Cv1lr--Qp7PZSebOHa4ohwGWySIpfCy7wVte00"
+      },
+      {
+        "title": "„Weshalb wird Obst und Gemüse nicht ohne MwSt. verkauft?“: Leser diskutieren zu Gesundheits-Studie",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxVEvjFHbAZM59Fiz48Rh7n4OEcH6nZ49U3WFiPCCbWD4S_xS9sIph1U4ylQ0"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "a8d05c0b563afde1",
+  "created_at": "2026-12-29T17:23:14.210260+05:30",
+  "image": {
+    "path": "images/a8d05c0b563afde1.jpg",
+    "image_version": 18,
+    "alt": "Gesunde Ernährung: Warum Obst, Gemüse und Vollkorn entscheidend sind",
+    "source": "Spiegel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
+  }
+}

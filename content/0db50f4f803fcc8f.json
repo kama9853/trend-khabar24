@@ -1,0 +1,71 @@
+{
+  "title": "Acidente na Dutra hoje: colisão com carreta causa morte e bloqueio no Rio",
+  "description": "Um grave acidente envolvendo uma carreta na Via Dutra, na altura de Jardim América, Zona Norte do Rio, resultou em morte e interdição das pistas centrais.",
+  "category": "Notícias",
+  "image_query": "Via Dutra highway accident truck traffic",
+  "keywords": [
+    "acidente na dutra hoje",
+    "trânsito via dutra rio de janeiro",
+    "acidente carreta dutra jardim américa",
+    "via dutra bloqueada"
+  ],
+  "paragraphs": [
+    "Um acidente envolvendo uma carreta na Rodovia Presidente Dutra (BR-116), na altura de Jardim América, na Zona Norte do Rio de Janeiro, resultou em uma morte e causou o bloqueio das pistas centrais da via. A ocorrência gerou reflexos significativos no trânsito da região.",
+    "Embora veículos de imprensa como G1, Tempo Real e R7 confirmem o acidente com carreta e o registro de óbito no local, há divergências nas fontes sobre a identidade da vítima, sendo citados tanto um motociclista quanto um pedestre atropelado. As autoridades seguem apurando as circunstâncias exatas do ocorrido."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "G1 - Motociclista morre em acidente com carreta na Dutra, na Zona Norte do Rio; trânsito na rodovia fica travado",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/acidente-na-via-dutra.ghtml"
+    },
+    {
+      "title": "Tempo Real - Acidente com carreta fecha as pistas centrais da Via Dutra na altura de Jardim América; um pedestre morre",
+      "url": "https://temporealrj.com/acidente-carreta-fecha-dutra/"
+    },
+    {
+      "title": "R7 - Homem morre atropelado após motorista perder o controle de carreta na Via Dutra",
+      "url": "https://noticias.r7.com/rio-de-janeiro/homem-morre-atropelado-apos-motorista-perder-o-controle-de-carreta-na-via-dutra-29122026/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "acidente na dutra hoje",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVro1zPTBMX4381D5sN-M5eSncSCaaLm8vPUL4-EYHZhvI38R8cdj5rhJtuIU",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Motociclista morre em acidente com carreta na Dutra, na Zona Norte do Rio; trânsito na rodovia fica travado",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVro1zPTBMX4381D5sN-M5eSncSCaaLm8vPUL4-EYHZhvI38R8cdj5rhJtuIU"
+      },
+      {
+        "title": "Acidente com carreta fecha as pistas centrais da Via Dutra na altura de Jardim América; um pedestre morre",
+        "source": "Tempo Real",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtYnUVHbzbFtYBnzwkVP4Ucfd3OwVan4zmxNkV9tJnsIhnPqqYw0VJH2z9tI8"
+      },
+      {
+        "title": "Homem morre atropelado após motorista perder o controle de carreta na Via Dutra",
+        "source": "R7",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOZR2XCEg7ND0hUES42eEbiB_jxj11x7gfv71pkd1sIpr4xx7Hz5b4Y4DQ42U"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "0db50f4f803fcc8f",
+  "created_at": "2026-12-29T17:33:01.993403+05:30"
+}

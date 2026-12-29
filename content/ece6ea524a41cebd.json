@@ -1,0 +1,94 @@
+{
+  "title": "Jorge Jesus mis à l'honneur lors du Final Four de la Coupe de la Ligue",
+  "description": "L'entraîneur Jorge Jesus sera officiellement honoré à l'occasion du Final Four de la Coupe de la Ligue portugaise qui se déroule à Leiria.",
+  "category": "Sport",
+  "image_query": "Jorge Jesus football coach",
+  "keywords": [
+    "Jorge Jesus",
+    "Coupe de la Ligue portugaise",
+    "Final Four Leiria",
+    "Allianz Cup"
+  ],
+  "paragraphs": [
+    "L'entraîneur de football Jorge Jesus fera l'objet d'un hommage officiel lors du tournoi du Final Four de la Coupe de la Ligue portugaise (Allianz Cup), organisé à Leiria. Cette distinction a été confirmée par plusieurs sources médiatiques, dont Record et Bom Dia.",
+    "Cet événement intervient dans un contexte sportif marqué par des discussions autour de la sélection nationale portugaise et de la situation de Cristiano Ronaldo, bien que l'hommage rendu à Jorge Jesus se concentre sur sa carrière et son implication dans le football national."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "BOM DIA - Portugal no Mundo - Jesus homenageado durante \"final four\" da Taça da Liga",
+      "url": "https://bomdia.eu/jesus-homenageado-durante-final-four-da-taca-da-liga/"
+    },
+    {
+      "title": "diadejogo.pt - Liga homenageia Jorge Jesus no dia da final em Leiria",
+      "url": "https://diadejogo.pt/noticias/liga-homenageia-jorge-jesus-no-dia-da-final-em-leiria-2026-12-28"
+    },
+    {
+      "title": "Record - Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
+      "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria"
+    },
+    {
+      "title": "jadwallive.com - Jorge Jesus sera honoré au Final Four de Leiria - jadwallive.com",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0bnFKS3JWcDBCc0JQLWoxcVNZdnNHblJOdFd2RHZlRktpVnVJamhIai02Mml2MHU5WXNJd09rMGJsZnN2N3BGVGZJSUM?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jorge jesus",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR13-0hZkmpExb9dDW-f2bNzGhX19khw6m54o9c6GuJNHZrPv5rBLujz24i6bQ",
+    "source": "BOM DIA - Portugal no Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jesus homenageado durante \"final four\" da Taça da Liga",
+        "source": "BOM DIA - Portugal no Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR13-0hZkmpExb9dDW-f2bNzGhX19khw6m54o9c6GuJNHZrPv5rBLujz24i6bQ"
+      },
+      {
+        "title": "Liga homenageia Jorge Jesus no dia da final em Leiria",
+        "source": "diadejogo.pt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGUTSdcVjy1g2m3uFs7E2J9gN9uXTuQXS6rzxZFNhjzEL2DYb3Y_vTVXC5Sto"
+      },
+      {
+        "title": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
+        "source": "Record",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLH1l9nnV115jrDWWQ38sdGgSZV6wdCUC8z-7-fbTtspgnRt2R8i8DUSS1hJM"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "ece6ea524a41cebd",
+  "created_at": "2026-12-29T17:36:10.669465+05:30",
+  "image": {
+    "path": "images/ece6ea524a41cebd.jpg",
+    "image_version": 18,
+    "alt": "Jorge Jesus mis à l'honneur lors du Final Four de la Coupe de la Ligue",
+    "source": "BOM DIA - Portugal no Mundo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

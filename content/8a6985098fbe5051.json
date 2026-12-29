@@ -1,0 +1,89 @@
+{
+  "title": "Juan Roig reflexiona sobre el propósito empresarial y la subida salarial en Mercadona",
+  "description": "El presidente de Mercadona, Juan Roig, destaca la importancia de los beneficios empresariales sin que sean el fin único, mientras se prepara una subida salarial para 2027.",
+  "category": "Economía",
+  "image_query": "Juan Roig Mercadona portrait",
+  "keywords": [
+    "Juan Roig",
+    "Mercadona",
+    "beneficios empresariales",
+    "subida sueldos Mercadona 2027"
+  ],
+  "paragraphs": [
+    "Juan Roig, presidente de Mercadona, ha señalado recientemente que, si bien la obtención de beneficios es un elemento indispensable para cualquier empresario, estos no deben constituir el propósito principal de la actividad, calificando de poco saludable centrarse exclusivamente en ellos.",
+    "Paralelamente, la cadena de supermercados ha anunciado una actualización en las condiciones laborales de su plantilla, con una subida de sueldos para los cajeros de Mercadona que entrará en vigor a partir del 1 de enero de 2027, según informa El HuffPost."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Confidencial - Juan Roig (77 años), dueño de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+      "url": "https://www.elconfidencial.com/economia/2026-12-29/1qrt-juan-roig-dueno-mercadona-beneficios-indispensable-empresario_4494965/"
+    },
+    {
+      "title": "Xataka - Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+      "url": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano"
+    },
+    {
+      "title": "El HuffPost - Esto es lo que cobrarán los cajeros de Mercadona desde el 1 de enero de 2027 tras la subida de sueldos anunciada por Juan Roig",
+      "url": "https://www.huffingtonpost.es/sociedad/esto-cobraran-cajeros-mercadona-1-enero-2027-subida-sueldos-anunciada-juan-roig-f202612.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "juan roig",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjWzJc6CoDfJoquNMHGhWmpYmE2JStkHXyxdAZiYm6c8wwu3cNfNrVrjJUF5M",
+    "source": "El Confidencial",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Juan Roig (77 años), dueño de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+        "source": "El Confidencial",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjWzJc6CoDfJoquNMHGhWmpYmE2JStkHXyxdAZiYm6c8wwu3cNfNrVrjJUF5M"
+      },
+      {
+        "title": "Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+        "source": "Xataka",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHRyA9CgpoytVE9rOi4ErulUHPCrqfTVSMF9mTODCd9_QdvVyXdjOpAlFjl6o"
+      },
+      {
+        "title": "Esto es lo que cobrarán los cajeros de Mercadona desde el 1 de enero de 2027 tras la subida de sueldos anunciada por Juan Roig",
+        "source": "El HuffPost",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0dsCjw1nFOpM5XkgtDyH02uT6t1mUlt16wvr6YA0CkavSDcoSHzeDRf1xYAY"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "8a6985098fbe5051",
+  "created_at": "2026-12-29T17:31:18.286042+05:30",
+  "image": {
+    "path": "images/8a6985098fbe5051.jpg",
+    "image_version": 18,
+    "alt": "Juan Roig reflexiona sobre el propósito empresarial y la subida salarial en Mercadona",
+    "source": "El Confidencial",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

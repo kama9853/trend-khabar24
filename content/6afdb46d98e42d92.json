@@ -1,0 +1,110 @@
+{
+  "title": "資生堂の事業動向と資生堂パーラーの最新情報",
+  "description": "資生堂の中国工場閉鎖やヘアケアブランドの現状、および資生堂パーラーの店舗リニューアルや季節限定スイーツに関する最新ニュースをまとめました。",
+  "category": "ビジネス",
+  "image_query": "Shiseido Parlour Ginza, Shiseido building",
+  "keywords": [
+    "資生堂",
+    "資生堂パーラー",
+    "中国工場",
+    "TSUBAKI",
+    "お年賀スイーツ"
+  ],
+  "paragraphs": [
+    "資生堂を巡っては、中国国内の自社工場をすべて閉鎖する方針が報じられています。また、かつて同社が展開していたヘアケアブランド「TSUBAKI」については、現在資生堂が手がけていないことが改めて注目されています。",
+    "一方、飲食事業を展開する資生堂パーラーでは、東京駅の八重洲ショップがリニューアルオープンしたほか、銀座の「BAR S」での期間限定カクテルの提供や、お年賀向けスイーツの販売など、年末年始に向けた展開が活発に行われています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NET-IB NEWS - 資生堂が中国の自社工場をすべて閉じる理由｜NetIB-News",
+      "url": "https://www.data-max.co.jp/article/88863"
+    },
+    {
+      "title": "ライブドアニュース - ヘアケアブランド「TSUBAKI」実は現在、資生堂は手がけていなかった (2026年12月28日掲載)",
+      "url": "https://news.livedoor.com/topics/detail/33169883/"
+    },
+    {
+      "title": "au Webポータル - 仲間由紀恵、広末涼子ら人気女優が出演したCMから20年…「TSUBAKI」はもう資生堂の商品ではなかった",
+      "url": "https://article.auone.jp/ed727772-bf88-4a68-9b47-97d74c36ddf0"
+    },
+    {
+      "title": "Yahoo!ニュース - 【東京駅】「資生堂パーラー 八重洲ショップ」がリニューアルオープン。手土産に最適な限定商品も登場（SPUR） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44bmltZ0JabHZEb2oySzdYaDRmYzlOWGlyVldfOXlGV1hGMVpYd1k5eC1kQkVhRzZnbmsxdmNtSUdqdWZHUmNuZTVxeE01ZmwtWnVwaE9XWUdSdUJtdnplay1UYmNFbGY1YU5BdkxXOHNZWmUzUnlZelM5dUtoa0E?oc=5"
+    },
+    {
+      "title": "日本経済新聞 - 資生堂パーラー、東京・銀座の「BAR S(バー エス)」で新しい年の訪れを華やかに彩る期間限定カクテルを展開 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yRlpqLTREQ3BRTHRSbHQ0d1ZzVWhSZ3dtS2NVeTlncFdudC1NNDQwY2hIRi04ZE5jcWkzbFBlNjVwbExoUU1kRE1mdWJyUXpGM0FzREh4SHBRM1U4WUFDMHM2dzh6aW9QT1JTag?oc=5"
+    },
+    {
+      "title": "ねとらぼ - 「お年賀用に毎年購入してます」　資生堂パーラーの“お正月スイーツ”に「高級感があり、値段も手頃」「パッケージも素敵」の声 | お菓子 ねとらぼリサーチ - ねとらぼ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EMU5mQjRReXJYa29vdW45Xy1jakNESi1ESlNtMHh0VUMwMl9KNm9kdzJnbDdBQmQ0S3pTY0hSNXBobzdaNElhNG52bngzZHF4NENDOFRUZU1wNGl6U3J1enFEY9IBaEFVX3lxTE5aUm5hVVFrMlZEZkhna25LUllkZ05qdEUtcHZVNElsWjhaQkdvbUpaSkc5R0N0b0RkOURKWmN6c1BQQTlmWU9ad2pnZXFmTDlQeGhYbEtDQWFoLVNlMUhmeGdndzd3bVFK?oc=5"
+    },
+    {
+      "title": "ｄメニューニュース - 【2027年】お年賀・迎春スイーツまとめ！モロゾフ「迎春 デンマーククリームチーズケーキ」、資生堂パーラー「ニューイヤーズスイーツ」など - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSTZRcmN4dUdmNkZ1M3BQV3NFQ19lY1QtcnppLVV3MUFRdnlURWxZMXFoWUFjb0VGaUd0NUxxUUdzakdiOE5acnNMdm9GY015MllPRXhTSlpzMTY2V2Q3LTE1OTZpbnk2ZTNqTnZDaDZubkHSAXhBVV95cUxQMHlIWENUR0RzWXFOUFJwU2E3dFJFVW4zb2Z5azZRQVJqOFFjM0k0UUhfcU5oQjNPMHJPMGN4aWVuODdvSk1ZVlNxZ0lDX1kxQ05LSXQyZWJCd2hBaHhwSFZ2WFByUC11Tm1weWRLbm9FMWhKZkZLQzU?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "資生堂",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 03:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKIEHPktAt2Ze1aBNFixfGtDU5HTEZG2X6DEnnY9A1RIKBpB3GAkR4t1e8vB0",
+    "source": "NET-IB NEWS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "資生堂が中国の自社工場をすべて閉じる理由｜NetIB-News",
+        "source": "NET-IB NEWS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKIEHPktAt2Ze1aBNFixfGtDU5HTEZG2X6DEnnY9A1RIKBpB3GAkR4t1e8vB0"
+      },
+      {
+        "title": "ヘアケアブランド「TSUBAKI」実は現在、資生堂は手がけていなかった (2026年12月28日掲載)",
+        "source": "ライブドアニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFvwnkWaNpZ7yqn6TdTduyXm6BrhbCVmhQ2HD5klabz2Gvu7_JVirrQ-GW5fQ"
+      },
+      {
+        "title": "仲間由紀恵、広末涼子ら人気女優が出演したCMから20年…「TSUBAKI」はもう資生堂の商品ではなかった",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2AAzTXUbCKQ0fnon9Sz2y68o3WiF-ibnU1ewsgJRwRYl93ENI3Y6sAtvEnrA"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "6afdb46d98e42d92",
+  "created_at": "2026-12-29T17:35:09.993431+05:30",
+  "image": {
+    "path": "images/6afdb46d98e42d92.jpg",
+    "image_version": 18,
+    "alt": "資生堂の事業動向と資生堂パーラーの最新情報",
+    "source": "NET-IB NEWS",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

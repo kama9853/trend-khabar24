@@ -1,0 +1,85 @@
+{
+  "title": "Elbvertiefung in Hamburg: Warum die volle Tiefe weiterhin nicht nutzbar ist",
+  "description": "Fünf Jahre nach der neunten Elbvertiefung bleibt die angestrebte Tiefe der Fahrrinne unerreichbar. Experten kritisieren die ökologischen Folgen für die Tideelbe.",
+  "category": "Wirtschaft",
+  "image_query": "Elbe river Hamburg container ship, dredging ship Elbe, Hamburg harbor infrastructure",
+  "keywords": [
+    "Elbvertiefung",
+    "Hamburg Hafen",
+    "Tideelbe",
+    "Fahrrinnenanpassung",
+    "Hafenwirtschaft Hamburg"
+  ],
+  "paragraphs": [
+    "Fünf Jahre nach Abschluss der neunten Elbvertiefung in Hamburg ist die angestrebte zusätzliche Tiefe von 30 Zentimetern für die Schifffahrt weiterhin nicht vollständig nutzbar. Wie der NDR berichtet, bleibt die Fahrrinne hinter den ursprünglichen Erwartungen zurück.",
+    "Parallel dazu wächst die Kritik an den ökologischen Auswirkungen des Projekts. Laut dem Hamburger Abendblatt warnen Experten davor, dass die Tideelbe durch die baulichen Maßnahmen außer Kontrolle geraten sei."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - Elbvertiefung fünf Jahre danach: Warum 30 Zentimeter Tiefe bis heute unerreichbar bleiben",
+      "url": "https://www.ndr.de/nachrichten/hamburg/fuenf-jahre-nach-elbvertiefung-in-hamburg-volle-tiefe-weiter-nicht-nutzbar,elbvertiefung-152.html"
+    },
+    {
+      "title": "Hamburger Abendblatt - Nach der neunten Elbvertiefung: „Die Tideelbe ist außer Kontrolle geraten“",
+      "url": "https://www.abendblatt.de/hamburg/wirtschaft/article413923155/nach-der-neunten-elbvertiefung-in-hamburg-die-tideelbe-ist-ausser-kontrolle-geraten.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "elbvertiefung",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_bLJ4QJiYbaM1PmH61ld3vgFwS3Pxs7RhBCc1r9wzQ3aBH7iiHqz4FBtLZ6w",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Elbvertiefung fünf Jahre danach: Warum 30 Zentimeter Tiefe bis heute unerreichbar bleiben",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_bLJ4QJiYbaM1PmH61ld3vgFwS3Pxs7RhBCc1r9wzQ3aBH7iiHqz4FBtLZ6w"
+      },
+      {
+        "title": "Nach der neunten Elbvertiefung: „Die Tideelbe ist außer Kontrolle geraten“",
+        "source": "Hamburger Abendblatt",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOzq_zMrwz-GtcLI_1JIJWTo-vREpOxV5f5j67l3PPmKFLGSbdrH3moI3CL3E"
+      },
+      {
+        "title": "Elbvertiefung in Hamburg: Volle Tiefe weiter nicht nutzbar",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-fvmkp2cBP-wxQ2jq5RBJxhgWAn05jpqCq8BavCDRx3Zg3hiSape7ejQu24U"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "91d0d78e4882d99b",
+  "created_at": "2026-12-29T17:36:02.246397+05:30",
+  "image": {
+    "path": "images/91d0d78e4882d99b.jpg",
+    "image_version": 18,
+    "alt": "Elbvertiefung in Hamburg: Warum die volle Tiefe weiterhin nicht nutzbar ist",
+    "source": "NDR.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

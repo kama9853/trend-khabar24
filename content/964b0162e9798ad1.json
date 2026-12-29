@@ -1,0 +1,89 @@
+{
+  "title": "El monasterio de Sant Pere de Rodes cerrará temporalmente por reformas",
+  "description": "El histórico monasterio de Sant Pere de Rodes, en el Empordà, permanecerá cerrado al público durante los próximos meses debido a la ejecución de obras de mejora.",
+  "category": "Cultura",
+  "image_query": "Sant Pere de Rodes monastery Catalonia",
+  "keywords": [
+    "monasterio Sant Pere de Rodes",
+    "cierre Sant Pere de Rodes",
+    "obras monasterio Empordà",
+    "turismo cultural Cataluña"
+  ],
+  "paragraphs": [
+    "El monasterio de Sant Pere de Rodes, situado en la comarca del Empordà, se prepara para un periodo de cierre temporal con el objetivo de llevar a cabo diversas obras de reforma en sus instalaciones.",
+    "Según informan medios como La Razón y El Periódico, el recinto permanecerá cerrado al público desde el 11 de enero hasta el 8 de marzo, periodo durante el cual se realizarán los trabajos de mantenimiento y mejora en este emblemático monumento catalán."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Periódico - Cierre inminente de una joya del Empordà: este monasterio entra en periodo de reformas",
+      "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/monasterio-sant-pere-rodes-cerrara-137873399"
+    },
+    {
+      "title": "La Razón - El monasterio de Sant Pere de Rodes cerrará por obras del 11 de enero al 8 de marzo",
+      "url": "https://www.larazon.es/cataluna/monasterio-sant-pere-rodes-cerrara-obras-11-enero-8-marzo_202612296b3390d5182d56027dbc0fe8.html"
+    },
+    {
+      "title": "El Nacional.cat - El monasterio de Sant Pere de Rodes estará cerrado durante tres meses para hacer obras",
+      "url": "https://www.elnacional.cat/es/cultura/monasterio-sant-pere-rodes-estara-cerrado-durante-tres-meses-hacer-obras_1746027_102.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "la razón",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Tue, 29 Dec 2026 02:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXu8pBJs359kunpsadDxKOv2ejfeMks80rjGJYJQKru4GLs_AORhVo9NFXmP4",
+    "source": "El Periódico",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cierre inminente de una joya del Empordà: este monasterio entra en periodo de reformas",
+        "source": "El Periódico",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXu8pBJs359kunpsadDxKOv2ejfeMks80rjGJYJQKru4GLs_AORhVo9NFXmP4"
+      },
+      {
+        "title": "El monasterio de Sant Pere de Rodes cerrará por obras del 11 de enero al 8 de marzo",
+        "source": "La Razón",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2OmrEvxlNrehzoZJRKuJwAa2IEzlHJKMMA1rRfPmf61q5z3iXFYlgcrDGTjY"
+      },
+      {
+        "title": "El monasterio de Sant Pere de Rodes estará cerrado durante tres meses para hacer obras",
+        "source": "El Nacional.cat",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5iatmcwTUBwZ8mIDtHvGsW8tpPwAJr-e_ty75PZGK8d309jp_PojYQK9Cb2g"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "964b0162e9798ad1",
+  "created_at": "2026-12-29T17:25:13.964538+05:30",
+  "image": {
+    "path": "images/964b0162e9798ad1.jpg",
+    "image_version": 18,
+    "alt": "El monasterio de Sant Pere de Rodes cerrará temporalmente por reformas",
+    "source": "El Periódico",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

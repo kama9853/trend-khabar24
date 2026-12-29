@@ -1,0 +1,89 @@
+{
+  "title": "El Principado autoriza sondeos de fluorita en Siero tras ocupar fincas privadas",
+  "description": "El Gobierno asturiano ha ordenado la ocupación forzosa de tres parcelas privadas en la zona de Siero para realizar prospecciones mineras de fluorita.",
+  "category": "Economía",
+  "image_query": "fluorite mining exploration Asturias",
+  "keywords": [
+    "sondeos fluorita Siero",
+    "mina fluorita Asturias",
+    "ocupación forzosa fincas Siero",
+    "prospección minera Siero"
+  ],
+  "paragraphs": [
+    "El Principado de Asturias ha iniciado el proceso para realizar sondeos de fluorita en la zona entre Gijón y Siero, tras verse obligado a decretar la ocupación forzosa de tres fincas privadas cuyos propietarios se negaban a permitir el acceso. Según informan El Comercio y La Nueva España, esta medida permitirá reactivar las prospecciones necesarias para determinar la viabilidad de la reapertura de la mina en la zona.",
+    "La Radiotelevisión del Principado de Asturias (RTPA) ha confirmado que la administración regional expropiará temporalmente las tres parcelas próximas a La Collada con el objetivo de llevar a cabo los trabajos de investigación geológica. La actuación se enmarca en los esfuerzos del Principado por evaluar la existencia de recursos minerales en el área."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Comercio - El Principado obliga a los tres vecinos que quedaban a permitir los sondeos para reabrir la mina de fluorita entre Gijón y Siero",
+      "url": "https://www.elcomercio.es/gijon/principado-obliga-tres-vecinos-quedaban-permitir-sondeos-20261228075526-nt.html"
+    },
+    {
+      "title": "La Nueva España - Los sondeos de fluorita en Gijón se reactivan con la \"ocupación forzosa\" de tres fincas privadas en la zona rural",
+      "url": "https://www.lne.es/gijon/2026/12/28/sondeos-fluorita-gijon-reactivan-ocupacion-137884470.html"
+    },
+    {
+      "title": "Radiotelevisión del Principado de Asturias - El Principado expropiará tres parcelas próximas a La Collada para hacer una prospección y saber si hay fluorita",
+      "url": "https://www.rtpa.es/noticias-asturias/2026-12-28/El-Principado-expropiara-tres-parcelas-proximas-a-La-Collada-para-hacer-una-prospeccion-y-saber-si-hay-fluorita_111798464021.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "siero",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 02:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2z_DxMI3ZC4vCu1k4SVwXeWF9JkJbIk9iCv6B-3d7qLnRthTsR4Sydt16JNU",
+    "source": "El Comercio",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El Principado obliga a los tres vecinos que quedaban a permitir los sondeos para reabrir la mina de fluorita entre Gijón y Siero",
+        "source": "El Comercio",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2z_DxMI3ZC4vCu1k4SVwXeWF9JkJbIk9iCv6B-3d7qLnRthTsR4Sydt16JNU"
+      },
+      {
+        "title": "Los sondeos de fluorita en Gijón se reactivan con la \"ocupación forzosa\" de tres fincas privadas en la zona rural",
+        "source": "La Nueva España",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk2VBvgK8av35XJIbYawcV2VE3BYq9mYjdVgWWe1egKm9IMp2qY7Tp3CH6O_Q"
+      },
+      {
+        "title": "El Principado expropiará tres parcelas próximas a La Collada para hacer una prospección y saber si hay fluorita",
+        "source": "Radiotelevisión del Principado de Asturias",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC2qqtVZD5QSuyjr_1Tm7Fuqd2-1L_z6r73kX9yiVC7nfNHu6KuaOWpe7Ulyk"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "e84646cbeb106ae6",
+  "created_at": "2026-12-29T17:34:43.990601+05:30",
+  "image": {
+    "path": "images/e84646cbeb106ae6.jpg",
+    "image_version": 18,
+    "alt": "El Principado autoriza sondeos de fluorita en Siero tras ocupar fincas privadas",
+    "source": "El Comercio",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 268,
+    "original_height": 188,
+    "output_width": 268,
+    "output_height": 188
+  }
+}
