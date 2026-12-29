@@ -1,0 +1,77 @@
+{
+  "title": "Nueva brecha de seguridad en la Agencia Estatal de Administración Tributaria expone datos de contribuyentes",
+  "description": "La Agencia Tributaria ha confirmado un segundo acceso no autorizado a su sede electrónica en menos de dos semanas, comprometiendo información personal de los contribuyentes.",
+  "category": "Economía",
+  "image_query": "Agencia Tributaria building Spain, cybersecurity data breach, digital security, Spanish tax office",
+  "keywords": [
+    "Agencia Estatal de Administración Tributaria",
+    "brecha de seguridad Agencia Tributaria",
+    "ciberataque Hacienda",
+    "datos contribuyentes expuestos",
+    "seguridad sede electrónica"
+  ],
+  "paragraphs": [
+    "La Agencia Estatal de Administración Tributaria ha alertado sobre un nuevo acceso no autorizado a su sede electrónica, marcando el segundo incidente de seguridad de este tipo en apenas dos semanas. Según informan diversos medios, esta brecha ha dejado expuestos datos personales de los contribuyentes, incluyendo información sensible como el domicilio fiscal y la fecha de nacimiento.",
+    "El organismo ha reconocido la incidencia, que se produce apenas diez días después de una alerta previa sobre vulnerabilidades en sus sistemas. La situación ha generado preocupación sobre la protección de la información almacenada por la administración, mientras las autoridades trabajan para evaluar el alcance del acceso indebido a los datos de los ciudadanos."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
+      "url": "https://www.elmundo.es/economia/2026/12/29/6b33ea23fdddff79598b458c.html"
+    },
+    {
+      "title": "Euronews.com - Hacienda sufre su segundo ciberataque en apenas 2 semanas que expone datos de contribuyentes",
+      "url": "https://es.euronews.com/2026/12/29/hacienda-sufre-su-segundo-ciberataque-en-apenas-2-semanas-que-expone-datos-de-contribuyent"
+    },
+    {
+      "title": "EL PAÍS - La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
+      "url": "https://elpais.com/economia/2026-12-29/la-agencia-tributaria-reconoce-nuevos-accesos-no-autorizados-a-datos-de-los-contribuyentes-10-dias-despues-de-la-primera-alerta.html"
+    },
+    {
+      "title": "Europa Press - La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica - Europa Press",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQk5Lcm9iM2d3VHExYTdadHhpZkVpOHRhS1Y2anlYZ3dRbF9Uc2Z6Z3ZNNDVYNW9sYUZLalh3eHZ6UHB6VTFKUWtzNlNfMUVSX2JxeWIxbG5lSFp4Tk1haVhnbE9NalF4ckFCa2gyTEpESzhzUzViUUdsRjF3NjJLUG01MHBaRi1ZNTVSVFFuZFN6U0gtTkN4ZGRGaTdUY19fRXJBZVdIV040WWI0YmZvTkhUZWhjV3Zwd2c5TktGMWdPaF9TNlQ4M1U5TkJvT282ZGoteDhvVGVlaTdLbjBNVHZyY0tUcVZZR0xFVzNXSGVocENYR2JwSC1XWQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "agencia estatal de administración tributaria",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK0zu50zixcyzZ6MEazGZyjFfVE0wz775XVFIYjn4RCcup_Hf_hZvu_XVScvc",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK0zu50zixcyzZ6MEazGZyjFfVE0wz775XVFIYjn4RCcup_Hf_hZvu_XVScvc"
+      },
+      {
+        "title": "Hacienda sufre su segundo ciberataque en apenas 2 semanas que expone datos de contribuyentes",
+        "source": "Euronews.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpCKf-6NVw7Sa_r0PbDE0hmKI4GPKDFnesj0vE3UGnoM9gFbtbsCF0O4jQ3CM"
+      },
+      {
+        "title": "La Agencia Tributaria reconoce nuevos accesos no autorizados a datos de los contribuyentes 10 días después de la primera alerta",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_oTOq3-CVBJn9rD7pQUjP8Dn8c19E4gBSEPVfm--JvCeIK5fIFklrUX-zBkY"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "dde0fb74c131d23a",
+  "created_at": "2026-12-30T01:15:22.813307+05:30"
+}

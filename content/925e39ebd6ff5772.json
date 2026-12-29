@@ -1,0 +1,89 @@
+{
+  "title": "Juan 'El Golosina' recibe el apoyo de la familia Flores tras el fallecimiento de su esposa",
+  "description": "Juan 'El Golosina', amigo cercano de los Flores, atraviesa sus primeras navidades tras la pérdida de su mujer, contando con el respaldo de la familia.",
+  "category": "Sociedad",
+  "image_query": "Juan El Golosina, Lolita Flores, family gathering",
+  "keywords": [
+    "Juan El Golosina",
+    "familia Flores",
+    "Lolita Flores",
+    "Juan El Golosina mujer fallecida"
+  ],
+  "paragraphs": [
+    "Juan 'El Golosina', conocido por su estrecha relación con la familia Flores, atraviesa un momento personal difícil tras el fallecimiento de su esposa. Según reportan medios como ¡HOLA! y Antena 3, el protagonista ha expresado que afronta estas fechas con gran tristeza, señalando que \"la soledad es muy dura\".",
+    "Ante esta situación, el entorno de los Flores ha querido arropar a Juan en sus primeras navidades sin su compañera. Lolita Flores ha invitado a 'El Golosina' a compartir la Nochebuena junto a sus hijos, Elena y Guillermo, y su sobrina Alba, reafirmando el vínculo de afecto que mantienen con él desde hace años."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "HOLA - Las Navidades más tristes de Juan 'El Golosina', amigo íntimo de la familia Flores, tras la muerte de su mujer: \"La soledad es muy dura\"",
+      "url": "https://www.hola.com/actualidad/20261229943504/juan-el-golosina-amigo-familia-flores-muerte-mujer/"
+    },
+    {
+      "title": "Antena 3 - Los Flores arropan a Juan \"El Golosina\" en sus primeras navidades sin su mujer: \"Es como mi familia de toda la vida\"",
+      "url": "https://www.antena3.com/programas/y-ahora-sonsoles/flores-arropan-juan-golosina-sus-primeras-navidades-mujer-como-familia-toda-vida_202612296b33e566182d56027dbc63f1.html"
+    },
+    {
+      "title": "Lecturas - Lolita Flores invita a Juan El Golosina a la Nochebuena con sus hijos Elena y Guillermo y su sobrina Alba",
+      "url": "https://www.lecturas.com/actualidad/lolita-flores-invita-a-juan-golosina-a-nochebuena-sus-hijos-elena-y-guillermo-y-su-sobrina-alba_203491"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "juan el golosina",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 11:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ0fZiv7IgoI-7IbCNSm1A_vEm_gHKFG7vq7QzgPlTFSoFn0sfCZ_9iygeE-I",
+    "source": "HOLA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Las Navidades más tristes de Juan 'El Golosina', amigo íntimo de la familia Flores, tras la muerte de su mujer: \"La soledad es muy dura\"",
+        "source": "HOLA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQ0fZiv7IgoI-7IbCNSm1A_vEm_gHKFG7vq7QzgPlTFSoFn0sfCZ_9iygeE-I"
+      },
+      {
+        "title": "Los Flores arropan a Juan \"El Golosina\" en sus primeras navidades sin su mujer: \"Es como mi familia de toda la vida\"",
+        "source": "Antena 3",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVcW2EzIcYZ---qWzIgD16mzUH6V60HVy_U2tE3i8Vp6Q0Clfg7uXhJU8MRSQ"
+      },
+      {
+        "title": "Lolita Flores invita a Juan El Golosina a la Nochebuena con sus hijos Elena y Guillermo y su sobrina Alba",
+        "source": "Lecturas",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShDQCy-ms8cMNptzTRE7-_sBzGjs4DuqNg9sBO4x66Ykf9QdOHmQOyllyRDMQ"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "925e39ebd6ff5772",
+  "created_at": "2026-12-30T01:08:50.726188+05:30",
+  "image": {
+    "path": "images/925e39ebd6ff5772.jpg",
+    "image_version": 18,
+    "alt": "Juan 'El Golosina' recibe el apoyo de la familia Flores tras el fallecimiento de su esposa",
+    "source": "HOLA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

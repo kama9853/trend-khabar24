@@ -1,61 +1,104 @@
 {
-  "title": "Innovation aus Singapur: Ultraschallhaut für die Altenpflege entwickelt",
-  "description": "Forscher in Singapur haben eine neue Ultraschallhaut entwickelt, die in der Altenpflege eingesetzt werden soll.",
-  "category": "Technologie",
-  "image_query": "ultrasound skin technology, medical innovation, elderly care research, Singapore science",
+  "title": "Anklage in Singapur: Cloud-Anbieter Megaspeed wegen Nvidia-Chip-Exporten im Visier",
+  "description": "Die Behörden in Singapur haben Anklage gegen den Cloud-Anbieter Megaspeed erhoben. Hintergrund sind Vorwürfe im Zusammenhang mit dem Schmuggel und illegalen Transfer von Nvidia-Chips.",
+  "category": "Wirtschaft",
+  "image_query": "Singapore skyline, Nvidia microchip, legal court gavel",
   "keywords": [
-    "Singapur Ultraschallhaut",
-    "Innovation Altenpflege",
-    "Medizintechnik Singapur",
-    "Forschung Altenpflege"
+    "Singapur Megaspeed Anklage",
+    "Nvidia Chip Schmuggel Singapur",
+    "Megaspeed Cloud-Anbieter",
+    "Nvidia Exportkontrolle Singapur"
   ],
   "paragraphs": [
-    "Wissenschaftler aus Singapur haben eine neue Technologie in Form einer sogenannten Ultraschallhaut vorgestellt. Wie The Portugal News berichtet, soll diese Entwicklung gezielt in der Altenpflege zum Einsatz kommen.",
-    "Weitere Details zur Funktionsweise oder dem geplanten Markteintritt der Technologie wurden in den vorliegenden Berichten nicht genannt."
+    "In Singapur wurde Anklage gegen den Cloud-Anbieter Megaspeed erhoben. Wie verschiedene Medien, darunter die Tagesschau und der Spiegel, berichten, steht das Unternehmen im Zentrum von Ermittlungen wegen mutmaßlicher Unregelmäßigkeiten beim Export von Nvidia-Chips.",
+    "Die Vorwürfe gegen das Unternehmen umfassen laut Berichten von heise online und dem Deutschlandfunk den mutmaßlichen Schmuggel sowie illegale Servertransfers der spezialisierten Hardware. Auch Finanzdelikte werden im Zusammenhang mit dem Fall genannt."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    1
+    1,
+    2,
+    3,
+    7,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "The Portugal News - Forscher aus Singapur entwickeln Ultraschallhaut für die Altenpflege",
-      "url": "https://www.theportugalnews.com/de/nachrichten/2026-12-19/forscher-aus-singapur-entwickeln-ultraschallhaut-fur-die-altenpflege/1133648"
+      "title": "tagesschau.de - Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
+    },
+    {
+      "title": "Spiegel - Nvidia-Affäre: Singapur klagt Cloudanbieter Megaspeed wegen Chip-Exports an",
+      "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28"
+    },
+    {
+      "title": "Deutschlandfunk - Mutmaßlicher Schmuggel von NVIDIA-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
+      "url": "https://www.deutschlandfunk.de/singapur-klagt-cloud-anbieter-megaspeed-an-102.html"
+    },
+    {
+      "title": "heise online - Singapur klagt früheren Nvidia-Kunden Megaspeed an - heise online",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnhHeVdpTk80OVF6ZmdaNGotNmk4OFByeVZsOU1KZTY5X25rRFRpdzllQWhHWGtlTDhPUzFteUNXcXdmRDlmeGZ3UUZ0UHZoQk55R2FNOFAzNE95SzlxLWwzRWVTX0JIUWpURzRaVC1vdHRINEdET3BMWGN3SUtLbVpHR1FpTkZodWwwbEw2YVR4UndKYXc?oc=5"
+    },
+    {
+      "title": "Investing.com Deutsch - Singapur erhebt Anklage gegen Megaspeed wegen mutmaßlichen Schmuggels von Nvidia-Chips - Investing.com Deutsch",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNXM5VU0wUGt5cEotVzljYzFLY0J4X3JBXzVnYVUwcE9QUUk1RHVoelZMa1gyMjFEd1VVVFRIVVk4XzBlVFBxN2tkM2prZzVYbnEzUXoyVTF6Nk16WWZSV0MxbnJvZFp4alhIUnJJQVI1ZENmdkdlNF85bGVRZWRBcFFHZmFESzB0eGZzWmJJQnpMbnRFRGx6cmpDUHhtbU42U0JXNHQ5Nm83T1JGM1liODV0d1kyRFNqNkZKalV6WjlrSUlKUllLZFEzXzdCSHl5Sm9oMFgzYks?oc=5"
+    },
+    {
+      "title": "Euronews.com - Singapur klagt Megaspeed wegen mutmaßlich illegaler Nvidia-Servertransfers an - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVQwSmlyUGxnT1R3YldVYmFhSzQ2bmFrdTdLc083RkNrdWJLOWpLNUlUVy1FWnRKNV9yUW1QSnNXbjNYWDBURjRqSFJLUmRQZk53NFZfYV9xSDlKN29WVWp6S3JHZFRWVnQ1SDBDUTFIeEJXNGRGT3FveWxGbXU2M1dxRWRocF95NzJBUWpTYWdhU00yTmRUWkNoS0xId2g2SlNoZks5WDdTSUNrVzBSQkNOTQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "de",
   "country": "Germany",
   "geo": "DE",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "singapur",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Sat, 19 Dec 2026 13:30:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 10:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkGikc7Xso1-zAHhMf5Gg7Vn4eeWLvTgD1dKiBaVDZKGDx8iUxxGeO9vKNfb4",
-    "source": "The Portugal News",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8fWdn7Hf0fiSQuZ9fSIlnX6u_jw6whg6mQnXwtDQ62IyzwQ_jWNoaFj3ieWs",
+    "source": "tagesschau.de",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Forscher aus Singapur entwickeln Ultraschallhaut für die Altenpflege",
-        "source": "The Portugal News",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkGikc7Xso1-zAHhMf5Gg7Vn4eeWLvTgD1dKiBaVDZKGDx8iUxxGeO9vKNfb4"
+        "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8fWdn7Hf0fiSQuZ9fSIlnX6u_jw6whg6mQnXwtDQ62IyzwQ_jWNoaFj3ieWs"
       },
       {
-        "title": "Eine eindrucksvolle Botschaft über die Freundschaft zwischen Vietnam und Thailand.",
-        "source": "Vietnam.vn",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvcIgQKEZ29rI5GRn0iaRIjBKHlXVzz0YSvscTpW-YT1dERaoaxfERgDmz2So"
+        "title": "Nvidia-Affäre: Singapur klagt Cloudanbieter Megaspeed wegen Chip-Exports an",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfEX1IiDRYOZVUa4YM8YSo9UzgWjSgt4btDNZZkooocWx_Zusd_qp_qer15YQ"
       },
       {
-        "title": "Stärkung der Grundlage für die Beziehungen zwischen Vietnam und Singapur in der neuen Phase.",
-        "source": "Vietnam.vn",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwpZ8ALS-sIE59DR1UZpsZ6I_yhRVrr91vNHFr_Zlje5nqMsByCnW9oNweq0o"
+        "title": "Mutmaßlicher Schmuggel von NVIDIA-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
+        "source": "Deutschlandfunk",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0zuk4R-yB2OKY3sZ14TVV5f9aWTYRQ3Q2mKAv3RyrNLNkkf2-3WfFFKcgpy0"
       }
     ]
   },
-  "date": "2026-12-20",
+  "date": "2026-12-30",
   "slug": "8cb491535f2512a2",
-  "created_at": "2026-12-20T03:31:18.520329+05:30"
+  "created_at": "2026-12-30T01:13:07.393436+05:30",
+  "image": {
+    "path": "images/8cb491535f2512a2.jpg",
+    "image_version": 18,
+    "alt": "Anklage in Singapur: Cloud-Anbieter Megaspeed wegen Nvidia-Chip-Exporten im Visier",
+    "source": "tagesschau.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 340,
+    "original_height": 148,
+    "output_width": 340,
+    "output_height": 148
+  }
 }
