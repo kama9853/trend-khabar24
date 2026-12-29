@@ -1,0 +1,85 @@
+{
+  "title": "Boston Celtics besiegen Cleveland Cavaliers und bauen Siegesserie aus",
+  "description": "Die Boston Celtics haben ihre beeindruckende Siegesserie in der NBA fortgesetzt. Gegen die Cleveland Cavaliers gelang dem Team der zwölfte Erfolg in Folge.",
+  "category": "Sport",
+  "image_query": "Boston Celtics vs Cleveland Cavaliers NBA game action",
+  "keywords": [
+    "Boston Celtics",
+    "Cleveland Cavaliers",
+    "NBA Ergebnisse",
+    "NBA Siegesserie",
+    "Basketball aktuell"
+  ],
+  "paragraphs": [
+    "Die Boston Celtics haben ihre Erfolgsserie in der NBA weiter ausgebaut. Wie unter anderem 'The Boston Globe' und 'KarloBag.eu' berichten, sicherten sich die Celtics gegen die Cleveland Cavaliers ihren zwölften Sieg in Folge.",
+    "Der entscheidende Faktor für den Erfolg war laut 'The Boston Globe' die Treffsicherheit der Celtics bei Distanzwürfen im letzten Spielabschnitt, durch die eine bis dahin ausgeglichene Partie zugunsten von Boston entschieden wurde."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The Boston Globe - Celtics’ long-range shooting in final term turns close game into their 12th consecutive victory",
+      "url": "https://www.bostonglobe.com/2026/12/28/sports/nba-game-score-celtics-cavaliers-td-garden/"
+    },
+    {
+      "title": "KarloBag.eu - Boston Celtics feiern zwölften Sieg in Folge gegen Cleveland - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbHAtcDRiWlp4Zi1pdnhzVlVrNmdQRlRQN2ZoaGVIMlFyNW1BbU8ybjM0dmRaLTAwc2RjVUtaWTRUYktIOHdZU3RVQ2d3NGt1NnRrZjhEa2tEZi1VTEJnTVRrZEgwNEFWUnJ1cEJUUEVUSmVWWmtCXzlFMFJLYXNTSjRkdG02NEphNHpnX21UTlltM2JVX0ZyUnQ4Y0NDOHhZamNFdU5xTi1PLU5uVWh3QzF0ZzNWVTg?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "celtics – cavaliers",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 18:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu8FKa0ol3Ohva2C3Yxmz2oWO3BIZ6JIvGJsHDQg-eQyNnpH-bIQzPfevcfrA",
+    "source": "Bleacher Report",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cavs vs. Celtics Game Recap, Box Score, Stats & Highlights for Harden, Tatum, Mitchell, George",
+        "source": "Bleacher Report",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu8FKa0ol3Ohva2C3Yxmz2oWO3BIZ6JIvGJsHDQg-eQyNnpH-bIQzPfevcfrA"
+      },
+      {
+        "title": "Boston Celtics vs. Cleveland Cavaliers - 3rd Quarter Highlights",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsYMcRN9soyvGJGu_9oIGQMod6-So8L0PVE2YN93QB0_j6uh7DzyBdqkj9VKc"
+      },
+      {
+        "title": "Celtics’ long-range shooting in final term turns close game into their 12th consecutive victory",
+        "source": "The Boston Globe",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR85IZ22QanAcpAcphF3mPKbsR4ynQqYNktNbtKeOqSoqEkeUunF_u3iXcK-SI"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "084eb90a809dde42",
+  "created_at": "2026-12-29T10:22:09.970086+05:30",
+  "image": {
+    "path": "images/084eb90a809dde42.jpg",
+    "image_version": 18,
+    "alt": "Boston Celtics besiegen Cleveland Cavaliers und bauen Siegesserie aus",
+    "source": "Bleacher Report",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Finanzminister Peter Kurth plant Sparkurs in Sachsen-Anhalt",
+  "description": "Finanzminister Peter Kurth kündigt für Sachsen-Anhalt einen Sparkurs sowie Investitionen an und hält trotz Kritik an geplanten Maßnahmen fest.",
+  "category": "Politik",
+  "image_query": "Peter Kurth politician Saxony-Anhalt, state parliament building Magdeburg",
+  "keywords": [
+    "Peter Kurth",
+    "Sachsen-Anhalt Sparkurs",
+    "Finanzminister Kurth",
+    "Landespolitik Sachsen-Anhalt"
+  ],
+  "paragraphs": [
+    "Der Finanzminister von Sachsen-Anhalt, Peter Kurth, hat einen umfassenden Sparkurs für das Bundesland angekündigt. Wie die Volksstimme berichtet, steht dabei unter anderem ein möglicher Stellenabbau im Fokus, während gleichzeitig Großinvestitionen geplant sind.",
+    "Trotz aufkommender Kritik, unter anderem an den geplanten Kita-Plänen, hält Kurth an seinem Kurs fest. In Interviews betonte er die Notwendigkeit, das Land strukturell umzubauen, um die finanzielle Zukunft zu sichern, wie die Mitteldeutsche Zeitung und DIE ZEIT berichten."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "DIE ZEIT - Sachsen-Anhalt: Kurth verteidigt Sparkurs und hält an Kita-Plänen fest",
+      "url": "https://www.zeit.de/news/2026-12/28/kurth-verteidigt-sparkurs-und-haelt-an-kita-plaenen-fest"
+    },
+    {
+      "title": "Volksstimme - 3.000 Stellen zu viel? Finanzminister Kurth kündigt Sparkurs und Groß-Investitionen an",
+      "url": "https://www.volksstimme.de/sachsen-anhalt/peter-kurth-afd-sparkurs-haushalt-stellenabbau-investitionen-4380720"
+    },
+    {
+      "title": "Mitteldeutsche Zeitung - Finanzminister Peter Kurth im Interview: Warum er Sachsen-Anhalt radikal umbauen will",
+      "url": "https://www.mz.de/mitteldeutschland/landespolitik/peter-kurth-finanzminister-sparkurs-interview-4380692"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "peter kurth",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 19:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFhrztgam7u03eUvVgRsBBrG0E_ILYuPRw7CtLF2mJvEaTgGOb1Vt9Lswnlc",
+    "source": "DIE ZEIT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sachsen-Anhalt: Kurth verteidigt Sparkurs und hält an Kita-Plänen fest",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLFhrztgam7u03eUvVgRsBBrG0E_ILYuPRw7CtLF2mJvEaTgGOb1Vt9Lswnlc"
+      },
+      {
+        "title": "3.000 Stellen zu viel? Finanzminister Kurth kündigt Sparkurs und Groß-Investitionen an",
+        "source": "Volksstimme",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXZgfaK3fG6NqmLJz_zPPWd59Sd7tOVnyBN3RVjqplGrjIMlynxDZ_BQfuATs"
+      },
+      {
+        "title": "Finanzminister Peter Kurth im Interview: Warum er Sachsen-Anhalt radikal umbauen will",
+        "source": "Mitteldeutsche Zeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0LanNxe2fhT8S0POX8MliSAX8q--GHbNFBfLXTbAaoWPjmHGVwC6K28Pzzrg"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "3cb6ba055ec69254",
+  "created_at": "2026-12-29T10:18:19.604221+05:30",
+  "image": {
+    "path": "images/3cb6ba055ec69254.jpg",
+    "image_version": 18,
+    "alt": "Finanzminister Peter Kurth plant Sparkurs in Sachsen-Anhalt",
+    "source": "DIE ZEIT",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

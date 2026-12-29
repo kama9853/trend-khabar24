@@ -1,17 +1,17 @@
 {
-  "title": "الشيخة حسينة تعلن نيتها العودة إلى بنغلاديش وسط انقسام سياسي",
-  "description": "تتزايد التوترات في بنغلاديش عقب إعلان رئيسة الوزراء السابقة الشيخة حسينة عن خططها للعودة إلى البلاد بعد فترة من النفي، وسط انقسام في الآراء حول هذه الخطوة.",
+  "title": "منع الشيخة حسينة من دخول بنغلاديش وسط تصاعد التوترات",
+  "description": "أفادت تقارير إعلامية دولية بمنع رئيسة وزراء بنغلاديش السابقة الشيخة حسينة من دخول البلاد بعد وصولها إلى الحدود الهندية، وسط تقارير عن وقوع اشتباكات.",
   "category": "أخبار دولية",
-  "image_query": "Sheikh Hasina, Bangladesh politics, Dhaka, former Prime Minister",
+  "image_query": "Sheikh Hasina, Bangladesh border, political unrest, protest",
   "keywords": [
     "الشيخة حسينة",
-    "عودة الشيخة حسينة",
-    "أخبار بنغلاديش",
-    "السياسة في بنغلاديش"
+    "بنغلاديش",
+    "الحدود الهندية",
+    "أخبار بنغلاديش"
   ],
   "paragraphs": [
-    "أفادت تقارير إعلامية، بما في ذلك رويترز والجزيرة نت، بأن رئيسة وزراء بنغلاديش السابقة، الشيخة حسينة، قد حددت موعداً لعودتها إلى البلاد بعد قضائها عامين في المنفى. وتأتي هذه الخطوة في وقت تشهد فيه الساحة السياسية في بنغلاديش حالة من الترقب والتوتر.",
-    "وأشارت هيئة الإذاعة البريطانية (BBC) وصحيفة سعودي جازيت إلى أن إعلان الشيخة حسينة عن نيتها العودة أثار انقساماً واسعاً داخل بنغلاديش، حيث تتصاعد التوترات السياسية المحيطة بمستقبلها السياسي في ظل التحديات القانونية والظروف التي رافقت خروجها من السلطة."
+    "أكدت مصادر إعلامية دولية، من بينها بي بي سي والجزيرة، أن رئيسة وزراء بنغلاديش السابقة الشيخة حسينة مُنعت من دخول البلاد بعد وصولها إلى الحدود الهندية. وتأتي هذه التطورات في وقت تشهد فيه المنطقة توترات أمنية متصاعدة.",
+    "وأشارت تقارير إخبارية إلى وقوع اشتباكات تزامنت مع محاولة عودة الشيخة حسينة، مما أسفر عن سقوط ضحايا، حيث أفادت مصادر بمقتل 7 أشخاص وسط تصاعد حدة الاضطرابات في محيط الحدود."
   ],
   "verified": true,
   "requires_review": true,
@@ -19,24 +19,49 @@
     1,
     2,
     3,
-    4
+    4,
+    6,
+    8,
+    10,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "BBC - Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.com/news/articles/crn44yd9q1d5o"
+      "title": "BBC - Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.com/news/articles/c68jj8vmkvpko"
     },
     {
-      "title": "Reuters - Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-ex-pm-hasina-return-home-after-two-years-exile-afp-reports-2026-12-23/"
+      "title": "Al Jazeera - Updates: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
     },
     {
-      "title": "Saudi Gazette - Tensions simmer as deposed Bangladesh PM Hasina signals bid to return home",
-      "url": "https://saudigazette.com.sa/article/667170/world/tensions-simmer-as-deposed-bangladesh-pm-hasina-signals-bid-to-return-home"
+      "title": "The Guardian - Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
     },
     {
-      "title": "الجزيرة نت - رغم حكم بإعدامها.. الشيخة حسينة تحدد موعد عودتها إلى بنغلاديش - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNWEpZc2xkVVEzQWdHdHhFM2dUYWlHWHRNbFFtTjZ4NTMzZlZ0aDBnLWczSWNwM2JtSE9BMzZaOGgzUFkxakdxdGVkYmtJY3hwMG03WVc2SXJHUkYwMFFCSWtYZm1WbHNXYmtiODh2aWdjRlRNT3Q4VUVhRVlvX05ibUVIejE1TG9lOHZvTVlDb2pZMi1ZYi1EcXZ3ZTBCX1lsLW1CWHl1REVuYVppZVVOWVNqaDRSTENYbnpvcjFwOEVVZ2FZNzlXWTI5X1RxTFlRSERBdzhIZDFGaW44TlRpcV9QZmpKU1RFcHhfR2lHZTFCbDFHODRlTGRpQTU1bmdEbm96M2VfOEppNzVjRVloeXVzWGptSjFEQXg4R0ZPaTlVZjdYWE5vMEszNGRINkFEUVpyLUxVZ1dsaTVHR1drMzZ3OXd3bl9QU0xj?oc=5"
+      "title": "الجزيرة نت - الشيخة حسينة: مُنعت من العودة إلى بنغلاديش - الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPMExwU0l6dmhhSVI4Q2o2cXVTdjh2dWFMWjc3X25KUWUwNEFHdFRQTFdvUVBnaG5vdWpKdVBUR0pfWm1oOG5lUHlRZ1ZMQ0JaZGtZQ2s2VFpiY0hRTFROYmx6WE9nS3VEZ2Q3Vk1hOVVWNjZ5TndJaHNGSnpHODE5ZzNCRHFodVFLSVdWNUlHUXZTa2ZwOTN1YVdNR0YzTGJROEp0SFFTMVVydmNjaGotZ3dXVklEcTJXdjlVUXdDYnZiNXNWRThqNFZrSTI2aGlGX3Z1d3EzYUFCQmFIYl9hamNKU2pVNWJ2YnRTWWRWVkxnZEFfRnlmendfaDFHNlE2UVQ2c3dLVDhILWJTdHhwb0Z2c0RKRVVUTE13c3R1VGFWVTJRUWhFbzE3ZjNmWFlmU2ZXMUFRZUZWUkVwTnUwRThYZDdkTlBzN2Jj?oc=5"
+    },
+    {
+      "title": "Euronews.com - سلطات بنغلادش تمنع رئيسة الوزراء المخلوعة الشيخة حسينة من العودة إلى البلاد - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUtnSF9meGxySExvaFlFTVJyZDdTWjJiMmxrNldkSGZ0NzJOZlA4NzlnR1FMQ1lkeC1rT2pIRUNFUDdkSFhMSWxSeXRIME9ZZGRwVlU0X2VYTGFhbkZNQ2dYNlNUaTdrNExoMHFGdDNrVlhzSVZPQUxTcUNrY29oc3lRR0tHQUFGcjM2SjFZQ2VybHlkVFZtTDVXOWJNbHBzMUNZcklNaDMyYmdvRXRRSGROVDRKcEhhQ290dTJHWTVJa1hONzZQcA?oc=5"
+    },
+    {
+      "title": "arabcanadanews.ca - منع Sheikh Hasina من العودة إلى Bangladesh.. مقتل 7 أشخاص وسط تصاعد الاشتباكات - arabcanadanews.ca",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1UzYmhpeVBkMmI0akNIaktsOThmMHRyRktQeFhlNC1TQ0o2U1c5LTFZSEE2aHVTVUJaUjdaNGpxS3JJdXBwMW1YbmxkRUtiTHFna3JaUURHRjZfU09sa0FPVmc5REstWGI1YjNzcTR4bFNCdXljQmlMcTM0ak53MWlKWjdJbG4wWGE4NnpBUlMySzlkWW8tMmxLWlBUckl4VzVGNXVHaEhHUjJXeUtpVTIwSEY?oc=5"
+    },
+    {
+      "title": "France 24 - بعد وصولها إلى الحدود الهندية... الشيخة حسينة تقول إنها مُنعت من دخول بنغلادش - France 24",
+      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxQSDF1MW5zT19OWXdqRzIzZUZKTFNoYUdGenpXcExZdlRZUllfVjZKRFZObkV0N0xDNmc5VWtKU0ZwanRrbzJ0YmduaENobE1HbHRvS0dwTmptZkVGUjE3aFkxS1E2RkRERmpjcGEwdVJKbkpJNVpZU1BlY0ZEUnM3S0pHWC1VYmRZcTZkYV9HM0djOUFoWm44bXd4Y1NWaktMaDUtLThBYWhkS0o4akFRdGt0dlZyN3U2YUE5WVVEV0ZHeXBGckFFTmU1MlR4N1doM1FHUDRXczYtSk44VEhGcEVNczlxWHA5elJUeGNCQTlna1EwN3hweU5IQTRoenRoTjJULWN6dVA5enNGN28xb2VCblNqZVgzVnBaaFdWeTctek83am9UenVCdllQZVJzWjUtYW80dHpuazFoVGVhOTZjOEpONTZMYWZ0TzNlLURYZk9FeGRNNHdoUXBSbVkzM0ZkdmxQZXJCUEttdEh0WU96YzJXalRrRHZPZEZmQ3Zycl9CMnVIRl8tOTdURmFqUXp4enVfTkRIWjBvVWQ2d1hOVE9YV1lYVGZFUXd3SHJ3aV9pM01VOEhFS2NWeUFNT0NtU1NOb3pJc0xkRTlJM2Zld2FSdFFlUWZESmdfdGx4dVk3OVVxMFZFbmVoR01QTzZFSjdLMUxySkdkLXBjand4bng3TWl5S2F4NnN1T2MxV1NHaTR5aDJ5cnVQa2ZUcGdLeGVxYzlabmlNRDZFZTdNRGZjUVdLQmxEVzN6X1dya1J4d1lneW90MkRZQWRzYmRPZ1dNdnlqaGkxOUdvQUNPSEtiVXM2Q2lZb1g3NTZIMnBZRHUzSTBuWG00ckJ5TGlPbzRDOG1UTWZMN2NjY0tscXBaMGJVWmFId1h3?oc=5"
+    },
+    {
+      "title": "العين الإخبارية - منع الشيخة حسينة من العودة إلى بنغلاديش - العين الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TZjNOYmtpOWRJNXBiS3VuTjFUb0s2WjRYSHI1aGtvb3VmTGxEMkhwQ1BhVDBMbnM5VkR3RXpueXZCWkFPVllQOHRYQWFWVlQ4YkZUQ1NILXZISWtZRUJWd0dKVkFSaTNNdmlMTzRVcU1fRUlkVEhz?oc=5"
+    },
+    {
+      "title": "جريدة القدس - الشيخة حسينة تفشل في العودة إلى بنغلاديش بعد منعها من عبور الحدود - جريدة القدس",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1aEtfWU1IWHQwcTZsMmdBNGE5Q1hXd1MwLXZjclRMZzN5WWpUUm1SSFloVHppVWR2V05YdVJvQ0MyR0xTQUVHTzlIczJySkl3LXNQQ3dlZzAzN3NqelliNjhJUTF2WnM4TVViMXk3Qk1UX1FnNV9NZF9iS0hhYm8?oc=5"
     }
   ],
   "published": false,
@@ -45,32 +70,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "sheikh hasina",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Thu, 24 Dec 2026 01:20:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 20:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh_lR-c5ATLw0Eu9PL_SCLU29rSmYrkjpkg4LsYuqpm6ovbxJgrqhpRM3i6Ek",
     "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "title": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh",
         "source": "BBC",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4u0bK_4XJhl9le81wwJmnL1Au1xlwonHv85wkpbFFGIUBSF_UilpBxMwRu4"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh_lR-c5ATLw0Eu9PL_SCLU29rSmYrkjpkg4LsYuqpm6ovbxJgrqhpRM3i6Ek"
       },
       {
-        "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-        "source": "Reuters",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2b24Y5CvMC5jowhhgN5dlUhKGH5-doLxf3wFTIN7EAZSVyVKrg01NcAZxXZc"
+        "title": "Updates: Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw8H0oCK05owNyhzFaG-LvoqadXzw0O00L8w5apND9TDvXSnfjCRrlqUjkNVM"
       },
       {
-        "title": "Tensions simmer as deposed Bangladesh PM Hasina signals bid to return home",
-        "source": "Saudi Gazette",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu_2Rs_BlkSPOjbcaHshTyZnRfRtFGKL17YusdNHkC5TdH-Djjbw2OfIKxwSg"
+        "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSudwfCsBHqthCpT16DSvvL4L0x7qxn1PNtbmzMLXNtwDfu4OT_9M8DulgD8d4"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "slug": "5b650c51e0e575bd",
-  "created_at": "2026-12-24T16:52:17.799920+05:30"
+  "created_at": "2026-12-29T10:14:10.501986+05:30"
 }

@@ -1,0 +1,84 @@
+{
+  "title": "فينيكس صنز يتغلب على غولدن ستيت واريورز في مواجهة مثيرة بدوري السلة الأمريكي",
+  "description": "تغطية لنتائج مباراة فينيس صنز ضد غولدن ستيت واريورز في دوري كرة السلة الأمريكي للمحترفين، مع تفاصيل حول غياب ستيفن كيري عن اللقاء.",
+  "category": "رياضة",
+  "image_query": "Phoenix Suns vs Golden State Warriors NBA game action",
+  "keywords": [
+    "فينيكس صنز ضد غولدن ستيت واريورز",
+    "نتائج دوري السلة الأمريكي",
+    "مباراة صنز وواريورز",
+    "إصابة ستيفن كيري"
+  ],
+  "paragraphs": [
+    "حقق فريق فينيس صنز فوزاً ضيقاً على غولدن ستيت واريورز بنتيجة 110-107 في مواجهة قوية ضمن منافسات دوري كرة السلة الأمريكي للمحترفين (NBA).",
+    "شهدت المباراة غياب نجم غولدن ستيت واريورز، ستيفن كيري، عن المشاركة بسبب إصابة تعرض لها في عظم الركبة اليمنى، وذلك وفقاً للتقارير الواردة من مصادر رياضية متعددة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "VAVEL.com - Golden State Warriors 107-110 Phoenix Suns, Highlights and points in NBA",
+      "url": "https://www.vavel.com/en-us/nba/2026/12/28/1285310-warriors-vs-suns-live-score-nba.html"
+    },
+    {
+      "title": "懂球帝 - Stephen Curry يُصاب بكدمة في عظم الركبة اليمنى ويغيب عن مواجهة Phoenix Suns - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DbmlEa20wX0ZuOEhVSUs4UXg4dGdQQ1dvZjhQODZ1OW5UelV5Z2tuNFVxakFUUFMzTW53RjNEN2tNVjhOZnRfZUU2d09PcW8?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "suns vs warriors",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 19:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkimzGNO8yaiKpEFSyuf-MaVpLnE1_yUkKywNMtcsvWBC5jDZ62_-ctIAVLB4",
+    "source": "VAVEL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Golden State Warriors 107-110 Phoenix Suns, Highlights and points in NBA",
+        "source": "VAVEL.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkimzGNO8yaiKpEFSyuf-MaVpLnE1_yUkKywNMtcsvWBC5jDZ62_-ctIAVLB4"
+      },
+      {
+        "title": "Golden State plays Phoenix for conference showdown",
+        "source": "FOX Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+      },
+      {
+        "title": "Experts Love These Prop Bets for Suns vs Warriors",
+        "source": "Sports Illustrated",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKLJSybHMDS-nTqi1YWiyWDD2Ar46NoYYVyRKNM73iq_4SCWuVt_OlzEyCyxs"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "1b25e565a632544c",
+  "created_at": "2026-12-29T10:16:22.156596+05:30",
+  "image": {
+    "path": "images/1b25e565a632544c.jpg",
+    "image_version": 18,
+    "alt": "فينيكس صنز يتغلب على غولدن ستيت واريورز في مواجهة مثيرة بدوري السلة الأمريكي",
+    "source": "VAVEL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 304,
+    "original_height": 166,
+    "output_width": 304,
+    "output_height": 166
+  }
+}

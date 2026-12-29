@@ -1,0 +1,72 @@
+{
+  "title": "JR予讃線で列車と車の衝突事故が発生、一部区間で運転見合わせ",
+  "description": "香川県高松市のJR予讃線で列車と車が衝突する事故が発生。車両が大破し、運転士が搬送されるなど影響が出ています。",
+  "category": "社会",
+  "image_query": "JR Yosan Line train accident, train and car collision, Japanese railway emergency",
+  "keywords": [
+    "JR予讃線",
+    "列車事故",
+    "高松市",
+    "衝突事故",
+    "運転見合わせ"
+  ],
+  "paragraphs": [
+    "香川県高松市のJR予讃線で、列車と車が衝突する事故が発生しました。NHKニュースおよびテレ朝NEWSによると、この事故で車は大破しており、運転士が搬送されたと報じられています。けが人の詳細な状況については現在確認が進められています。",
+    "この影響により、JR予讃線の高松〜坂出間などで運転見合わせが発生しています。RSK山陽放送によると、帰省ラッシュの時期と重なり、「マリンライナー」や「いしづち」の一部列車が運休となるなど、交通機関に大きな影響が出ています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NHKニュース - 【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179"
+    },
+    {
+      "title": "Yahoo!ニュース - 特急列車とトラックが接触 JR予讃線・高松〜坂出間 運転見合わせで帰省ラッシュ直撃「マリンライナー」19号〜36号「いしづち」5・7・9・10・12・14号が一部区間で運休【29日正午現在】（RSK山陽放送）",
+      "url": "https://news.yahoo.co.jp/articles/4fb7a0234ff8b71ff0c63ebbad68305b068f9127"
+    },
+    {
+      "title": "テレ朝NEWS - 【速報】JR予讃線 列車と車が衝突 車は大破 けが人情報確認中 香川・高松市",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000558747.html"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "列車事故",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 28 Dec 2026 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSO8au16GYV99ook92vzHoiUhmdbp9iIdqhQ1qSALxZD9095Q_FznEq17O50",
+    "source": "NHKニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【速報中】JR予讃線 列車と車の衝突事故 運転士搬送 車は大破",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSO8au16GYV99ook92vzHoiUhmdbp9iIdqhQ1qSALxZD9095Q_FznEq17O50"
+      },
+      {
+        "title": "特急列車とトラックが接触 JR予讃線・高松〜坂出間 運転見合わせで帰省ラッシュ直撃「マリンライナー」19号〜36号「いしづち」5・7・9・10・12・14号が一部区間で運休【29日正午現在】（RSK山陽放送）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8ZHkBOKizkcf1x6G39XT4IlwL-LacpqUht17NSAD-FypvrnFxd_iB4wb2DBc"
+      },
+      {
+        "title": "【速報】JR予讃線 列車と車が衝突 車は大破 けが人情報確認中 香川・高松市",
+        "source": "テレ朝NEWS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsENpTpgws6jrZXwvP_r6h_slMzjgJ-NKWyg6FXswHbq0XKOEHNQDvo_XP5ZU"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "319dc573dcc73409",
+  "created_at": "2026-12-29T10:13:42.522146+05:30"
+}
