@@ -1,0 +1,87 @@
+{
+  "title": "Bushfire Watch and Act Alerts Issued Across Multiple Australian States",
+  "description": "Emergency services have issued 'Watch and Act' bushfire alerts across Victoria, Western Australia, and Tasmania as extreme weather conditions threaten homes and communities.",
+  "category": "Emergency Services",
+  "image_query": "Australian bushfire emergency, fire crew, smoke plume, rural landscape",
+  "keywords": [
+    "bushfire watch and act",
+    "emergency bushfire warning",
+    "Victoria bushfire update",
+    "Western Australia fire alert",
+    "Tasmania bushfire news"
+  ],
+  "paragraphs": [
+    "Emergency authorities have issued 'Watch and Act' alerts across several states as extreme weather conditions heighten the risk of bushfires. In Victoria, residents near Dereel have been advised to monitor conditions as crews patrol the area, while the Early Warning Network has flagged alerts for Warrambine and Barunah Park. Meanwhile, in Western Australia, fires near Nannup and Whitby have prompted evacuation warnings, with reports indicating that a blaze in the South West has already burned through 539 hectares.",
+    "In Tasmania, a 'Watch and Act' alert is in place for Flinders Island as a bushfire travels toward Emita. These warnings follow a period of intense heat and catastrophic weather forecasts in various regions. Residents in affected areas are urged to stay informed through official channels and remain prepared to evacuate if conditions deteriorate further."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Herald Sun - Residents abandon fire-ravaged town ahead of catastrophic weather conditions",
+      "url": "https://www.heraldsun.com.au/leader/ballarat/dereel-residents-evacuate-town-near-ballarat-as-weather-conditions-set-to-worsen-tuesday-afternoon/news-story/63d7bcf60f09b8d3b797d4f49d497864"
+    },
+    {
+      "title": "The Courier | Ballarat, VIC - Crews patrolling Dereel fire as extreme fire conditions batter the region",
+      "url": "https://www.thecourier.com.au/story/9413157/fire-response-near-dereel-as-temperatures-head-for-high-30s/"
+    },
+    {
+      "title": "Early Warning Network - VIC Bushfire Watch & Act - Warrambine, Barunah Park - Monitor Conditions As They Are Changing - Early Warning Network",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRXduWU5OSTZmbktWV3A5LUo2MEp3SjZacDRXWEI5MzlYQmM0aW43UllDOE5icUJfN3dpVTNQZkU4b2Y5RzNpaE5aaFM4aHNlQlc4aWNrTUxMNnFLYlF4dEVHRWlHNlhKbFpMZmtJZVB3bmxCS0M5dUNCN24tV3Q4Yw?oc=5"
+    },
+    {
+      "title": "Pulse Tasmania - Watch and Act issued as Flinders Island bushfire travels towards Emita - Pulse Tasmania",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDFqV1I4YW5CMW1GVHNESGVTWHdjcTg0TGp2azBFbHNwM0RRSnVCM2U5bW5XeFNibEVPUTJma2VZRFlwaTNUQ1JoUlFZVTFMY2dsWTFCckE3aDFib3lrZS1MQkdjOVd0dklSRnltUnl3QzlOVXkxNDlCb05kb0lxc1Bmck92R3FqTzZxVTREMDJiUjVWVVp3a0hMWk1TUE5VcldQQXMzU0s?oc=5"
+    },
+    {
+      "title": "The West Australian - Nannup bushfire: Lives and homes under possible threat as fire burns through 539ha in WA’s South West - The West Australian",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0Q0b2ZWdEU1eVFxcHZjVnBKc0U1Y1diRm9rMTVIeWtmZk9tX3JXLVRwWW9Dc2RMRlNMZTBTb19kcGtLTmxIeUtTUEZ5WGw1Q1BvUUVBTlBKczZNVGFGcmtsRTRiUXc0YVhZUHY0ejZaUXZsZ1Q2bXhDUXZqWC1nMExvV0ljaGVVcEFyZ2syb09aVWZzTm43MjFUaUlpOVd6dkdUZDhxeVcwdUJlOVZ2ZFRJQTZqTXN0b2xieWkzMDFZeWVRdDE1cHhxaVhjdlZQVklsLWV4ZkhGUHNBWGN1VU5vMjFWU3FhR3VjelVkZkthOUXSAfgBQVVfeXFMT0NUbVlJU3FvZzJmQ2dGM0dQYUF3VGpWWW0zM3c1YjBZTFZoM19TVnhseHZVRmd6U1FKaEI4MWlXV1Fib2t4WHNkT0dBblJ3RVoxTWN1SnZ3d2ItVlFYQWVQLXdpajNoQVo0dzl4WlhHNWNVTWhoQjJPT2M1cXFFX3JSVlU2V0drTG00dnl6bjdTRkpGMzJFUUNtblRVbmdFNUVoTXBObFhuLTVwWkcwNnQtTFdTdmJWc3dQbTFWVTNtQTJoOVY5azhzUW5UN0h4dWJoSDVwXzNjRjJQS2xzU0FkUVI3VnRCUWx0TlR3VFBGM2RHX1ZuQU8?oc=5"
+    },
+    {
+      "title": "www.suaralandak.co.id - Whitby Bushfire Triggers Evacuation Warning as WA Fires Spread - www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GTDRybmlEZVNMQmFFd282X01pUENJNVZGUG5wRFAxUnVoU1VCZDlyNUlmRlp0SFVJS1VnaE4xc0hLaGRtc3NBbW92M0JrSm50NFp5bXJnSzlMa0tWTjNaQVY5b0ZxTkw5eXlGSzdwY3R2dUFQVzR4RzNR?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bushfire watch and act",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 19:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgdswXOifQxFvycKgs52n7CKB9vz_jINfvVEjCSJNtQIx4433tcN-B3NeTirk",
+    "source": "Herald Sun",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Residents abandon fire-ravaged town ahead of catastrophic weather conditions",
+        "source": "Herald Sun",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgdswXOifQxFvycKgs52n7CKB9vz_jINfvVEjCSJNtQIx4433tcN-B3NeTirk"
+      },
+      {
+        "title": "They didn’t know many of their neighbours before a fire destroyed their home. Now they have hugged everyone in town",
+        "source": "The Age",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJE1nqVKmfiastj2SKA87kxXqnPd2pXB-67VSNDMpx0uLoz7ZScIui3_BwxGo"
+      },
+      {
+        "title": "Crews patrolling Dereel fire as extreme fire conditions batter the region",
+        "source": "The Courier | Ballarat, VIC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHggig4NXF0J-vW9bz71Cf9DKsyDq0yT1FHlwVJLSAHC3j19cjKvNrlntdYS8"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "192052308cedbba2",
+  "created_at": "2026-12-29T09:25:47.557034+05:30"
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Three Dead Following Fatal Collision in Montreal",
+  "description": "A tragic vehicle collision in Montreal has resulted in three deaths, including a father and his one-year-old daughter, according to multiple reports.",
+  "category": "News",
+  "image_query": "Montreal police tape, emergency vehicles, city street scene",
+  "keywords": [
+    "Montreal collision",
+    "Montreal fatal crash",
+    "Snowdon neighbourhood accident",
+    "Montreal news"
+  ],
+  "paragraphs": [
+    "A fatal collision in Montreal's Snowdon neighbourhood has resulted in the deaths of three people. According to reports from La Presse, TVA Nouvelles, Radio-Canada, and CTV News, the victims include a father and his one-year-old daughter.",
+    "While initial reports confirmed the three fatalities, details regarding the circumstances of the crash remain a subject of local news coverage. Authorities are investigating the incident, which has drawn significant attention in the city."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "La Presse - Montréal | Trois personnes tuées dans une collision routière",
+      "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-28/montreal/trois-personnes-tuees-dans-une-collision-routiere.php"
+    },
+    {
+      "title": "TVA Nouvelles - Piétons happés mortellement: trois morts dont un père et sa fille d’un an",
+      "url": "https://www.tvanouvelles.ca/2026/12/28/collision-mortelle-un-pieton-happe-a-mort-et-un-garcon-de-4-ans-dans-un-etat-critique-a-montreal"
+    },
+    {
+      "title": "Radio-Canada - Une collision fait trois morts, dont une fillette d’un an, dans le quartier Snowdon",
+      "url": "https://ici.radio-canada.ca/article/info/2309925/collision-mortelle-deces-cote-des-neiges-snowdon-montreal"
+    },
+    {
+      "title": "CTV News - Father, 1-year-old daughter, and driver dead after Montreal park car crash - CTV News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2ZVdXJlckcyUVU1enJZUnFSc3VfeTN1RHJzYTNhWUJFUXFUV2dtSEh6WHBhLUpab01PZlRIcUsyYm42c2VVS0VDbWpMWXVlZGFwUVZGUkdadEQ2ZUZHUWROOWIxZWgxTmZRcS1uSHVGRS0xNTVON1gzRTEtVGVXQWVlZHRkMU1qR0hFbm51RGxtU2dpYmJ3Y1JLcENYazdHU2VZTm1rcw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "montréal",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Mon, 28 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSguMOWrdV18ZRQJgNyA3zgVnwhfgTP36a1zmdm_mSQYZ0JCQucn-4g9TZWxi8",
+    "source": "La Presse",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Montréal | Trois personnes tuées dans une collision routière",
+        "source": "La Presse",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSguMOWrdV18ZRQJgNyA3zgVnwhfgTP36a1zmdm_mSQYZ0JCQucn-4g9TZWxi8"
+      },
+      {
+        "title": "Piétons happés mortellement: trois morts dont un père et sa fille d’un an",
+        "source": "TVA Nouvelles",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpmJknchgE4bY654fiTbcY69XJKdof3aM9V7VPpNzA4AQjIRm5t6rI4HDN8SQ"
+      },
+      {
+        "title": "Une collision fait trois morts, dont une fillette d’un an, dans le quartier Snowdon",
+        "source": "Radio-Canada",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLACVLm2i5taqV3uVqJeh0fjO3AivETlpzpBDgGrTVHkzyNAY-QQYESqTTfJQ"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "6470dd16b9517f0b",
+  "created_at": "2026-12-29T09:18:45.214052+05:30"
+}

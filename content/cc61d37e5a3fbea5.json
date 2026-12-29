@@ -1,0 +1,90 @@
+{
+  "title": "NBA-Duell: Phoenix Suns gegen Golden State Warriors",
+  "description": "Informationen zum NBA-Spiel zwischen den Phoenix Suns und den Golden State Warriors am 29. Dezember 2026.",
+  "category": "Sport",
+  "image_query": "Phoenix Suns vs Golden State Warriors NBA basketball game",
+  "keywords": [
+    "Phoenix Suns",
+    "Golden State Warriors",
+    "NBA heute",
+    "NBA Spielplan",
+    "Basketball live"
+  ],
+  "paragraphs": [
+    "In der NBA-Saison 2026/2027 trafen die Phoenix Suns auf die Golden State Warriors. Das Spiel fand im Rahmen der 11. Spielwoche statt und wurde von verschiedenen Medien, darunter Sport.de und News.de, in Livetickern begleitet.",
+    "Berichten zufolge stand die Begegnung im Fokus der sportlichen Berichterstattung, wobei unter anderem Devin Booker als eine der prägenden Figuren für die Phoenix Suns hervorgehoben wurde, während die Golden State Warriors als ersatzgeschwächt beschrieben wurden."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Sports - Devin Booker Leads Suns vs. Shorthanded Warriors",
+      "url": "https://sports.yahoo.com/general/videos/devin-booker-leads-suns-vs-185312756.html"
+    },
+    {
+      "title": "Sport.de - Liveticker Phoenix Suns - Golden State Warriors | 11. Spielwoche, NBA 2026/2027 - Sport.de",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXlxalNXaFFydkdfSGZkaWtaU0xla3JYWjZ5dldPX0NET0lmSUM3N3laNHNsd1d2VmJsblBQTUZSQnA2RkE2UjRFUFBXTG5sNHc5VXg0QlkyRUxHX1NmU1Y0UVdXN3lBRlZ3enZLYjZNSXBxTzU4Qk9Sb0tOX1ROYkNDOUhBaTFDejBxSGpfWWRuUGxtYXo0VmJFV1hRdw?oc=5"
+    },
+    {
+      "title": "News.de - Phoenix Suns vs. Golden State Warriors heute live: NBA-Liveticker & Spielstand - News.de",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHdURDdwalNSLXpaeEx4LXpqSFE5VDQ3bnlkbDVCTkxzVVV1dFpSaWNMWEhPSGJnckdFbWFEUGhDdFNEQ29WX0g5TV91ZDJhYVdlLThoazR1eTdieksxRUlJMFRDeENVYk9NVTdnQ0dVWTlXUXJPV3JzaWlMSnNoUnZHclZMdWpRcnFsWG1tZ2NOWU9lSEptcm5BWm9kZDRud2lKMmFIbmliTzJKaUlTSWFn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "suns – warriors",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Mon, 28 Dec 2026 19:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Vu2kymBgp5UIQJc2jE3Vau3W9WjG0KMY7lLqhRMyXsUFuY6SwnJyAw-uu_c",
+    "source": "Sportsgambler",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Golden State Warriors vs Phoenix Suns Prediction, Picks & Odds | NBA Monday",
+        "source": "Sportsgambler",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Vu2kymBgp5UIQJc2jE3Vau3W9WjG0KMY7lLqhRMyXsUFuY6SwnJyAw-uu_c"
+      },
+      {
+        "title": "Devin Booker Leads Suns vs. Shorthanded Warriors",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTF3iOINMFNDTyeygVClz-PxegAu4KpUbYeA-2J1GMrEZo4V4tdR1kf3abfxk"
+      },
+      {
+        "title": "『𝑾𝑨𝑻𝑪𝑯 𝑳𝑰𝑽𝑬』Golden State Warriors vs Phoenix Suns NBA Basketball",
+        "source": "The Enterprise Journal",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeTTk9ApzRtWuIHK0PJsLgPDAfV6iP6l3ZwkgfvgUMwhMDAj5GeukQzrUXizc"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "cc61d37e5a3fbea5",
+  "created_at": "2026-12-29T09:36:13.317590+05:30",
+  "image": {
+    "path": "images/cc61d37e5a3fbea5.jpg",
+    "image_version": 18,
+    "alt": "NBA-Duell: Phoenix Suns gegen Golden State Warriors",
+    "source": "Sportsgambler",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

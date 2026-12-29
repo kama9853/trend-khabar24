@@ -1,0 +1,71 @@
+{
+  "title": "Fatal Pedestrian Collision Under Investigation in Windsor's Sandwich Town",
+  "description": "Authorities in Windsor, Ontario, are investigating a fatal collision involving a pedestrian who was struck by two vehicles on Sandwich Street.",
+  "category": "News",
+  "image_query": "Windsor police investigation, police tape, emergency vehicles, Sandwich Street",
+  "keywords": [
+    "Windsor pedestrian collision",
+    "Sandwich Street fatal accident",
+    "Windsor police investigation",
+    "pedestrian struck by vehicles"
+  ],
+  "paragraphs": [
+    "A pedestrian has died following a collision involving two vehicles in the Sandwich Town area of west Windsor. Local authorities are currently investigating the circumstances surrounding the incident on Sandwich Street.",
+    "Multiple news outlets, including CTV News, CBC, and the Windsor Star, have reported on the fatal event. The investigation into the collision remains ongoing."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CTV News - Pedestrian killed after being struck by two vehicles in west Windsor",
+      "url": "https://www.ctvnews.ca/windsor/article/pedestrian-killed-after-being-struck-by-two-vehicles-in-west-windsor/"
+    },
+    {
+      "title": "CBC - Sandwich Town collision involving a pedestrian is under investigation",
+      "url": "https://www.cbc.ca/news/canada/windsor/sandwich-town-collision-involving-a-pedestrian-is-under-investigation-9.7475540"
+    },
+    {
+      "title": "Windsor Star - Updated: Man, 52, fatally struck on Sandwich Street",
+      "url": "https://windsorstar.com/news/pedestrian-fatally-struck-on-sandwich-street/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "collision",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 28 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZf6bihbbLzNRvQpb6megZxC3fh9G9_PYEMU9zPO-Wf4QCjL9Ja_0And22t8o",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pedestrian killed after being struck by two vehicles in west Windsor",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZf6bihbbLzNRvQpb6megZxC3fh9G9_PYEMU9zPO-Wf4QCjL9Ja_0And22t8o"
+      },
+      {
+        "title": "Sandwich Town collision involving a pedestrian is under investigation",
+        "source": "CBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7DWaRl6myX_5zZOE51MLbKdS6jq8WZHf-WI2jznl02kGRSdUmO4e6jAi2eS4"
+      },
+      {
+        "title": "Updated: Man, 52, fatally struck on Sandwich Street",
+        "source": "Windsor Star",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvaGDZq-HlpsQymyslAd8SfB1JHh-5vxvYNX1UBfHLV6dlcWhA4NAwVK33KFw"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "f3b98ce49e6b8e2d",
+  "created_at": "2026-12-29T09:19:54.882470+05:30"
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Previsión de lluvias y nevadas en España según el modelo europeo",
+  "description": "El modelo meteorológico europeo anticipa la llegada de nuevas precipitaciones y nevadas en España a partir del 30 de diciembre, según Meteovigo.",
+  "category": "Meteorología",
+  "image_query": "weather map Spain, rain clouds, snow forecast, European weather model",
+  "keywords": [
+    "previsión lluvias España",
+    "meteovigo",
+    "nevadas España diciembre",
+    "modelo europeo meteorología",
+    "tiempo en España"
+  ],
+  "paragraphs": [
+    "El portal Meteovigo ha informado sobre las proyecciones del modelo europeo, que indican la llegada de nuevas precipitaciones sobre el territorio español durante los próximos siete días.",
+    "De acuerdo con la información recogida por BeritaJejaring.co.id, el mismo modelo meteorológico europeo prevé la aparición de lluvias y nevadas en diversas zonas de España a partir del 30 de diciembre."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Meteovigo Información Meteorológica - Así van a descargar las nuevas lluvias ☔​ sobre España durante los próximos siete días: cálculos del modelo europeo",
+      "url": "https://www.meteovigo.es/actualidad/asi-van-a-descargar-las-nuevas-lluvias-sobre-espana-durante-los-proximos-siete-dias-calculos-del-modelo-europeo.html"
+    },
+    {
+      "title": "BeritaJejaring.co.id - Modelo europeo prevé lluvias y nevadas en España desde el 30 de diciembre - BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0teU5IbXAzdzlGS1dOUzNCRE5RRFQ0MWtXRzZMamFGMHlzdVZKLS1jSlJwLWpQMld2UlNFUVJNODgybEpyclJ4YVBDZkFBNDBQVzJuOWx2SnRhUXlVWWxSZnU2Nmg2UFdnMzZEaWNFdHk5YjV1YmQwTA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "meteovigo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Mon, 28 Dec 2026 15:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFm2QxFKFDUNGmAXn5XUHDNOClY8oU0SviUlHAA2DWYSbzbkBtm4MRciETwno",
+    "source": "Meteovigo Información Meteorológica",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Así van a descargar las nuevas lluvias ☔​ sobre España durante los próximos siete días: cálculos del modelo europeo",
+        "source": "Meteovigo Información Meteorológica",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFm2QxFKFDUNGmAXn5XUHDNOClY8oU0SviUlHAA2DWYSbzbkBtm4MRciETwno"
+      },
+      {
+        "title": "¿Lloverá más en Nochevieja o en Año Nuevo? Así reparte las lluvias el modelo alemán a siete días",
+        "source": "Meteovigo Información Meteorológica",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZA3kZe2j7Jbv4Fxk5I_bUZwCs7CowTELJpqX5M99sqZHWa5XGGvHC5V23fRc"
+      },
+      {
+        "title": "El modelo canadiense dibuja más de 100 mm en el norte de España en los próximos siete días",
+        "source": "Meteovigo Información Meteorológica",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRcNOBgrY10TrJdg1NvN3Dz4b66Xb1lUkMO9jm4mNPLlNtfREOs7Vd3WJHaY"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "cc1c00074c8b7509",
+  "created_at": "2026-12-29T09:36:21.642982+05:30",
+  "image": {
+    "path": "images/cc1c00074c8b7509.jpg",
+    "image_version": 18,
+    "alt": "Previsión de lluvias y nevadas en España según el modelo europeo",
+    "source": "Meteovigo Información Meteorológica",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Collecte des déchets : des changements de calendrier prévus à Lorient en 2027",
+  "description": "À partir de 2027, le calendrier de collecte des bacs jaunes et noirs sera modifié à Lorient Agglomération, avec une inversion des semaines de passage.",
+  "category": "Actualités locales",
+  "image_query": "waste collection truck, recycling bins, Lorient city",
+  "keywords": [
+    "collecte des déchets Lorient",
+    "calendrier collecte déchets 2027",
+    "Lorient Agglomération déchets",
+    "gestion des déchets"
+  ],
+  "paragraphs": [
+    "Les modalités de ramassage des déchets vont évoluer au sein de Lorient Agglomération. À compter de 2027, le calendrier de collecte des bacs jaunes et noirs sera modifié, les semaines de passage étant inversées, selon les informations communiquées par Lorient Agglomération et relayées par Le Télégramme.",
+    "Cette mesure s'inscrit dans une organisation logistique revue pour la gestion des déchets sur le territoire. Les usagers sont invités à prendre note de ce changement de planning qui entrera en vigueur dès le début de l'année 2027."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Lorient Agglomération - Collecte des déchets des bacs jaune et noir : votre semaine de passage change en 2027",
+      "url": "https://www.lorient-agglo.bzh/actualites/toutes-les-actualites/actualite/news/collecte-des-dechets-des-bacs-jaune-et-noir-votre-semaine-de-passage-change-en-2027/"
+    },
+    {
+      "title": "Le Télégramme - Déchets : les semaines de collecte s’inversent en 2027 à Lorient Agglomération",
+      "url": "https://www.letelegramme.fr/morbihan/lorient-56100/dechets-les-semaines-de-collecte-sinversent-en-2027-a-lorient-agglomeration-7186766.php"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "déchet",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 28 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSURgg4on024EllLzQaHFZnz29YObhd_GYxnu-KrysMKUIuWXCA2eTumni62oU",
+    "source": "Lorient Agglomération",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Collecte des déchets des bacs jaune et noir : votre semaine de passage change en 2027",
+        "source": "Lorient Agglomération",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSURgg4on024EllLzQaHFZnz29YObhd_GYxnu-KrysMKUIuWXCA2eTumni62oU"
+      },
+      {
+        "title": "Bassin de Lacq : le calendrier de la collecte des déchets s’inverse en 2027",
+        "source": "La République des Pyrénées",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFpKaCJn7u2Fjpxm6f6YiRxqxDhmgSfJWKmbOUQrgyh68_Z2asQ8cPKvjZvwY"
+      },
+      {
+        "title": "Déchets : les semaines de collecte s’inversent en 2027 à Lorient Agglomération",
+        "source": "Le Télégramme",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAEeOsovV2_ylHhZkUQdotzFosyGc-EXy_d3HO25dLPJ8mQv0gCmC2eDWR238"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "f5f75abd90cb09d5",
+  "created_at": "2026-12-29T09:19:02.744534+05:30",
+  "image": {
+    "path": "images/f5f75abd90cb09d5.jpg",
+    "image_version": 18,
+    "alt": "Collecte des déchets : des changements de calendrier prévus à Lorient en 2027",
+    "source": "Lorient Agglomération",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

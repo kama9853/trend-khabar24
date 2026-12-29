@@ -1,24 +1,25 @@
 {
   "title": "Disparition de l'actrice Nathalie Baye en 2026",
-  "description": "Plusieurs médias français rapportent le décès de la célèbre actrice Nathalie Baye, survenu au cours de l'année 2026.",
+  "description": "Plusieurs médias français rapportent le décès de l'actrice Nathalie Baye au cours de l'année 2026 dans leurs rétrospectives annuelles.",
   "category": "Actualités",
-  "image_query": "Nathalie Baye actress portrait",
+  "image_query": "Nathalie Baye portrait",
   "keywords": [
     "Nathalie Baye",
     "décès Nathalie Baye",
-    "actrice française 2026",
-    "disparitions 2026"
+    "disparitions 2026",
+    "actrice française"
   ],
   "paragraphs": [
-    "L'actrice française Nathalie Baye figure parmi les personnalités dont le décès a été rapporté au cours de l'année 2026. Plusieurs publications, dont Le Dauphiné Libéré, 21News et Public.fr, ont inclus son nom dans leurs rétrospectives consacrées aux disparitions marquantes de cette année.",
-    "Ces sources classent l'actrice parmi les visages emblématiques du XXe siècle ayant marqué le public français. L'information a été relayée par divers médias nationaux dans le cadre de leurs bilans annuels sur les personnalités disparues en 2026."
+    "L'actrice française Nathalie Baye figure parmi les personnalités du monde du cinéma dont le décès est rapporté dans plusieurs rétrospectives consacrées à l'année 2026.",
+    "Des médias tels que Le Dauphiné Libéré, Gala, TF1 Info et La Voix du Nord ont inclus le nom de la comédienne dans leurs listes des personnalités disparues au cours de cette année."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
-    4,
-    5
+    2,
+    5,
+    6,
+    7
   ],
   "sources": [
     {
@@ -26,12 +27,16 @@
       "url": "https://www.ledauphine.com/societe/2026/12/26/bruno-salomone-nathalie-baye-clint-eastwood-ils-nous-ont-quittes-en-2026"
     },
     {
-      "title": "21News - Clint Eastwood, Michael Caine, Nathalie Baye, José van Dam… Ces visages du XXe siècle qui se sont éteints en 2026 - 21News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMENIT0c0QzN0TzhYdzByeTdEZXh6M0lpNnRhaWdWWDBaYzE5TjNfaURHM00xVkVOREh6UDBUVWdWdWRERWhYU2kxelhtanJsOGF4VGZKUlNzOVBkT1JTZDRLTTYycmM1WXZCWG1qa0FwVnJOVE51VFluU2lCb1hCenNHd2RmTDF1eTFXUmNTdE0tRHJRZU14eFRxR3JNSWpiNFg0a18ydFV1Y1lKNF9TaVpTOXNCS3FEVHNIY1d1LUNnSGF0V2xUWllFTFM?oc=5"
+      "title": "Gala - Tristes disparitions : Nathalie Baye, Catherine Ringer, Philippe Bouvard… Ces personnalités nous ont quittés trop tôt en 2026 - Gala",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPel8tREZKT2otWlkzdlhUSEVlNkJfWFY0Q0Z0azNBU1JOTTRTNmFlaDc5SnVfZExUeUdLZjNsSVgwd1pEWWl5T0ZNSDFIU3VSVEpsV1cxT2RvaEg5VGl1dmtlbDM1Ull0S2J1V0Zkb01LczFaY3pXRmxnNzFXLTlsVEJkRXVNczdNOWZWVTBIalJTYXFYcWxncGUxZzVsSWdlMGVmSHdRWXZ0Szg4ckFmTWlHMjZMaDdLV3pncnpvTFFoQTdpZXY3R2pDb0NnajdUZWdGU0NKSFlqTmFsLUhMcGpNMFkzS2lwM0xwajdPSGdVVEx4U19ZRkpfLWRLRDQ?oc=5"
     },
     {
-      "title": "Public.fr - Clint Eastwood, Nathalie Baye, Loana… Ces 11 personnalités disparues en 2026 qui ont ému la France - Public.fr",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdWJ1Q3NYZVRmX1htWVR4T2VwUzlCTENLbEsxMzFvX0FGVDhDZldaS3RsbkNaa1BwOFpCSDBjcEQ1cEZWX0RVc0pLN3ZYblBZVFVnQ2FWUjZGNUJ0QkZVV0llcl9US2k4TWcxRFotN1FJa21LME5tSkozVkxWYTFYaUdvTkwweFl6Y1FZelJ4ajF3NEctd2VweGNlaEpERnhOUzcyNVU1ejNDSW56RlpXdGg4cHQ3QlBH?oc=5"
+      "title": "La Voix du Nord - Nathalie Baye, William Sheller, Dolly Parton, Clint Eastwood... : ces disparitions qui ont marqué l’année 2026 - La Voix du Nord",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVk9CSFpkdkZRR3RYMHpqNklMaXZxX0U0TnNaWFB4ZTAtbnFtcF9QQXVNMW1fQkFrMnRDc005Rkt6QWI0UzNyRWlKWmJnbnV1c0VRU1EwMjc5ODJRSWJJLUZJal9KTkxDbzVUZHdPVXNzbjU3bnhQT01WYUtBd2lmcng0WE5OZGM4QkpEQ3BGNW9FeEw4eTQ3bGhtM0dXbHMzSHpsc3JqMEl6V0JHbDg4eTZiQm5TeVNwNGtNUy1UM2JFX1l0MlBhNFpaM2tLS0pjNWdiSmFSN2g?oc=5"
+    },
+    {
+      "title": "TF1 Info - EN IMAGES - Nathalie Baye, Catherine Ringer, Philippe Bouvard... Ces célébrités nous ont quittés en 2026 - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSmU1aXdVekhVVUFKZHlxVVdLMUxsZWkzMXZUNlptRmduQ2Y4OFpfc3dzaW5oRzhCMzlBOHJMNW0yZGNjYWV4Zk43ai13RHlvdDUzd1ZsbVpWdEFWMGNpenp3b3hBT2NROU8yZ0J4Z29hWGZ5R0NWZGJIMUx4c2ZhY1J4TDFPOGpVbExBSUQwcmpSM29fZjRnbXBlR1IyNmFabW9MZ1NjR3dYMHY2QnpDUEVXeF96NGlMd1p3X3NfaFpXOG5DM2cwUW8yWHk5N3hUUWRoOThFa3cxVERwS29SRUNqaw?oc=5"
     }
   ],
   "published": false,
@@ -42,30 +47,30 @@
   "topic": "nathalie baye",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Sat, 26 Dec 2026 08:20:00 -0800",
+  "trend_date": "Mon, 28 Dec 2026 15:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_VWlqAuRBaZeFeqL4ZuiXLenFQrd8_WleCq62f1Ur-KwkZ3kVe0fSE09NEq8",
-    "source": "Le Dauphiné Libéré",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXX_48T2a1N60Gc3NH1wNhLnlSF-WXz1UkPvdv3EdejLZnezDF1DXiAL3NOdA",
+    "source": "20 Minutes",
     "publish_allowed": false,
     "related": [
       {
+        "title": "Ces stars du cinéma disparues en 2026",
+        "source": "20 Minutes",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXX_48T2a1N60Gc3NH1wNhLnlSF-WXz1UkPvdv3EdejLZnezDF1DXiAL3NOdA"
+      },
+      {
         "title": "En images. Bruno Salomone, Nathalie Baye, Clint Eastwood... ils nous ont quittés en 2026",
         "source": "Le Dauphiné Libéré",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_VWlqAuRBaZeFeqL4ZuiXLenFQrd8_WleCq62f1Ur-KwkZ3kVe0fSE09NEq8"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt7_7pIc2JJa9tJtOclROc3G69f_rAcSlgwX2s9dXFNb6PcwN657lSBbE_5NU"
       },
       {
-        "title": "Rétrospective 2026 : Bruno Salomone, Kavinsky, Catherine Ringer, Ginette Kolinka... Les disparitions marquantes de 2026 en France",
-        "source": "Courrier picard",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFNyybYdz_1bKkxXul9mOt2J3IhqCu4zPZP79ZJ-x59kBYMZ5VPVel-VTDTu8"
-      },
-      {
-        "title": "Ils nous ont quitté en 2026",
-        "source": "VSD",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk86A8jUSDuWFUDQpzSflBtYOb7Q8qEwaQ3ch2uui6pC76dDgR72C7GgKn0GE"
+        "title": "Clint Eastwood, Bernadette Chirac, William Sheller, Catherine Ringer, Loana… Ces personnalités qui nous ont quittés en 2026",
+        "source": "La Montagne",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRLRTMuWybRehmX3X3Ft9tozKVfERHXUjzWYIb1IB2TV5Ivd9hHIWtmKiOIQo"
       }
     ]
   },
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "slug": "0390e403ae5ce765",
-  "created_at": "2026-12-26T22:20:38.066935+05:30"
+  "created_at": "2026-12-29T09:34:47.363288+05:30"
 }

@@ -1,0 +1,90 @@
+{
+  "title": "Washington Capitals besiegen Edmonton Oilers: Ovechkin erreicht Meilenstein",
+  "description": "Die Washington Capitals haben sich in der NHL gegen die Edmonton Oilers durchgesetzt. Alexander Ovechkin erzielte dabei seinen 1700. Karrierepunkt.",
+  "category": "Sport",
+  "image_query": "Alexander Ovechkin Washington Capitals Edmonton Oilers NHL game",
+  "keywords": [
+    "Washington Capitals",
+    "Edmonton Oilers",
+    "NHL Ergebnis",
+    "Alexander Ovechkin 1700 Punkte",
+    "Eishockey NHL"
+  ],
+  "paragraphs": [
+    "In der nordamerikanischen Eishockeyliga NHL haben die Washington Capitals das Duell gegen die Edmonton Oilers mit 4:2 für sich entschieden. Die Begegnung markierte das letzte Aufeinandertreffen der beiden Teams in der regulären Saison.",
+    "Ein besonderer Erfolg gelang dabei Alexander Ovechkin: Mit seiner Leistung in der Partie erreichte der Stürmer der Capitals die Marke von 1700 Punkten in seiner NHL-Karriere, wie unter anderem ESPN und Nacionale berichteten."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Capitals 4-2 Oilers (Dec 28, 2026) Game Recap",
+      "url": "https://www.espn.com/nhl/recap?gameId=401893015"
+    },
+    {
+      "title": "Oskaloosa Herald - Washington 4, Edmonton 2",
+      "url": "https://www.oskaloosa.com/sports/agate/washington-4-edmonton-2/article_be825d88-dd01-570b-8208-c42ac1e8ad3c.html"
+    },
+    {
+      "title": "Nacionale - Wie ging Capitals gegen Oilers aus? 4:2 für Washington, Owetschkin holt seinen 1700. Punkt - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTFBxdHJmcEstUkR4OVFfM3pFNHFKbXcxdi0xYTl5VnltVG0tZFVua0pIZ1hZU2dwelRnRzhvLW9NU0xQSWZsN2xaV2NOYmgyU04zUXdHbkwtY0dEYnNVRmR5X1hGckZwYzdTbWhsX3owRG53VTQtLWZoaC1rTEhvZ3dGMkVaZjBVZmE1ZTJ0NlJDQlV1Y29ZNDZjaUx4QlloVktuMUxnLTBZOS1p?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "capitals – oilers",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Mon, 28 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTun-mAqlj-3X_z1Bw9JFsuPjB6gj71eayQlIZZLf8uEwiKolSIIqNeP_IHqJM",
+    "source": "NHL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "NHL On Tap: Ovechkin, McDavid enter final regular-season meeting",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTun-mAqlj-3X_z1Bw9JFsuPjB6gj71eayQlIZZLf8uEwiKolSIIqNeP_IHqJM"
+      },
+      {
+        "title": "Capitals 4-2 Oilers (Dec 28, 2026) Game Recap",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1h9_bwExZfyUTcg4lPaJbRj6myLM-MVx8NQXIhD10gPb9CvErOKJ8zCFd-ss"
+      },
+      {
+        "title": "Washington 4, Edmonton 2",
+        "source": "Oskaloosa Herald",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnxD8iQsxbS39mZq4klK4BKszdoVWxMw4K6K_rCDJ723bWlryGxqdWZDaBLzE"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "64de23cc291a002d",
+  "created_at": "2026-12-29T09:28:29.733666+05:30",
+  "image": {
+    "path": "images/64de23cc291a002d.jpg",
+    "image_version": 18,
+    "alt": "Washington Capitals besiegen Edmonton Oilers: Ovechkin erreicht Meilenstein",
+    "source": "NHL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

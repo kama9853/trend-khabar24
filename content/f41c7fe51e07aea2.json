@@ -1,0 +1,84 @@
+{
+  "title": "El Consejo de Estado cuestiona las nuevas ratios infantiles de Milagros Tolón",
+  "description": "El Consejo de Estado advierte sobre la incertidumbre presupuestaria que generarían las nuevas ratios en el ciclo de 0 a 3 años propuestas por Milagros Tolón.",
+  "category": "Política",
+  "image_query": "Milagros Tolón Spanish politician",
+  "keywords": [
+    "Milagros Tolón",
+    "Consejo de Estado",
+    "ratios infantiles",
+    "educación 0-3 años"
+  ],
+  "paragraphs": [
+    "El Consejo de Estado ha emitido un informe crítico respecto a la propuesta de nuevas ratios para el ciclo de educación infantil de 0 a 3 años impulsada por Milagros Tolón. Según reportan medios como El Mundo y BeritaJejaring.co.id, el órgano consultivo ha advertido sobre la incertidumbre que esta medida podría provocar debido a su elevado coste presupuestario.",
+    "El dictamen pone en duda la viabilidad de los cambios planteados, señalando los riesgos económicos asociados a la implementación de estas nuevas ratios en el sistema educativo infantil."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "El Mundo - El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
+      "url": "https://www.elmundo.es/espana/2026/12/28/6b32ac26fc6c832c238b45a6.html"
+    },
+    {
+      "title": "BeritaJejaring.co.id - El Consejo de Estado cuestiona las ratios infantiles de Tolón",
+      "url": "https://beritajejaring.co.id/es/consejo-estado-ratios-infantiles-tolon"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "milagros tolón",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 16:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiDFII1SBEPFtdaPe5ziUMyXQkdTB8WGc-v1IXqDFiD5FZmfhegk55wMbK48k",
+    "source": "El Mundo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "El Consejo de Estado reprende a Milagros Tolón por las nuevas ratios en 0-3 años: alerta de la \"incertidumbre\" que traerán por su coste presupuestario",
+        "source": "El Mundo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiDFII1SBEPFtdaPe5ziUMyXQkdTB8WGc-v1IXqDFiD5FZmfhegk55wMbK48k"
+      },
+      {
+        "title": "El Consejo de Estado cuestiona las ratios infantiles de Tolón",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwVwx5wmU8SFlggmhoFDzQzD8QsheYBJh6Mqdn1F-vDEuGSW27VoA9d-S6QQM"
+      },
+      {
+        "title": "El nuevo gesto de Sánchez con Marruecos llega hasta el Gabinete de Mohamed VI con una condecoración española",
+        "source": "ESdiario",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsFTn-ZL2OaaFY0P73six7r_w_CPWh_opOXnXejIUbxBUrRMkWLKGHzQ-OObk"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "f41c7fe51e07aea2",
+  "created_at": "2026-12-29T09:28:46.828243+05:30",
+  "image": {
+    "path": "images/f41c7fe51e07aea2.jpg",
+    "image_version": 18,
+    "alt": "El Consejo de Estado cuestiona las nuevas ratios infantiles de Milagros Tolón",
+    "source": "El Mundo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

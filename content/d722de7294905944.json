@@ -1,0 +1,86 @@
+{
+  "title": "公務員や議員による飲酒運転の摘発が相次ぐ",
+  "description": "全国各地で公務員や地方議員による飲酒運転の摘発や懲戒処分が相次いで報告されています。自治体職員や市議会議員が関与する事案が複数報じられており、社会的な問題となっています。",
+  "category": "社会",
+  "image_query": "police car, breathalyzer test, traffic safety",
+  "keywords": [
+    "飲酒運転",
+    "公務員 懲戒処分",
+    "酒気帯び運転 逮捕",
+    "飲酒運転根絶"
+  ],
+  "paragraphs": [
+    "年末にかけて、全国で公務員や地方議員による飲酒運転の摘発が相次いでいます。秋田市では市議会議員が酒気帯び運転の疑いで現行犯逮捕されたほか、宮崎市では職員が酒気帯び運転の疑いで懲戒免職処分となりました。また、兵庫県明石市では職員が飲酒運転で事故を起こしたとして懲戒処分を受けています。",
+    "公務員による不祥事はこれにとどまらず、高知県教育委員会の職員が自転車の飲酒運転で罰金刑を受けた事例や、明石市で消防士長が虚偽の110番通報を行い懲戒処分を受けた事例も報告されています。各地で飲酒運転根絶に向けた啓発活動が行われる中、公的立場にある人物による相次ぐ違反行為が浮き彫りとなっています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 市職員ら１３人懲戒処分…飲酒運転の６３歳再任用職員・虚偽１１０番をした３２歳消防士長をそれぞれ停職（読売新聞オンライン）",
+      "url": "https://news.yahoo.co.jp/articles/7b62e334897e84424e559ab3cb829c18c402e013"
+    },
+    {
+      "title": "ｄメニューニュース - 後輩の携帯から「助けて」とウソの110番通報… 32歳消防士長を懲戒処分 飲酒運転で事故の職員も 兵庫・明石市",
+      "url": "https://topics.smt.docomo.ne.jp/article/mbs_news/region/mbs_news-3189423?fm=latestnews"
+    },
+    {
+      "title": "日テレNEWS NNN - 飲酒運転の疑い 秋田市議の男（61）を逮捕（2026年12月28日掲載）｜ABS NEWS NNN - 日テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUhXbUtBaHJGOWVSVVJDcm0tZ2h3RGtWM0ZDVjNpN2FrcWZ2MFNjTlYxcUZqZ2V1UWtGb3RWYnBwT3V0c2ZjT3VqZS1sb0FFeVBKZExHa3VTQVpJT0xrMzJRU3dzYUtRTUpRaFh2emhLUGRWdDNxQmpSYjgya0JsOWxVWnhXMTQ?oc=5"
+    },
+    {
+      "title": "NHKニュース - 酒気帯び運転の疑いで逮捕の宮崎市職員を懲戒免職 - NHKニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44YXV3WVh5SXlUUkNkTXBOTi13YVNtRWhQY3FMTmIyT1dPd29STXVMcGpyYkVRNWJxUE5NRWh5NjBKTEFlUjlnSUtrVXZ4ZGE5N0VPOFN1U0hvZUpVS01z?oc=5"
+    },
+    {
+      "title": "高知新聞 - 自転車を飲酒運転 高知県教委の会計年度職員に罰金１０万円 中村簡裁 - 高知新聞",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vOUZGWXF2LTNMSGRrR3pVZkcyTWNoOTRIWHlYSGlNSTFhTml1YTRvZkEwSVFpUXd3TWU2T0s2NURhcHpGeU45ZWxMdmh0T1NuTTRFLUFDVVkzaVdaRnVR?oc=5"
+    },
+    {
+      "title": "読売新聞 - 秋田市議を酒気帯び運転の疑いで現行犯逮捕…追突事故を起こし呼気検査で発覚 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUSHlaMDU1YWxCR0Nkc0dBeVR2V01RUGtwY2VxRy02eHg3QTF2RG5HS1JZcENtRml4SHRBbVpMemF4bWxzVVFJeFdtRFZUUFR1bU50d3d3OHR4QzNzYURNaUxNZktCV0VPNVJ3SkktOXF3Zw?oc=5"
+    },
+    {
+      "title": "神戸新聞 - 飲酒運転事故や虚偽110番など 明石市、管理職含む14人を処分 7人は通勤手当を不正受給|明石 - 神戸新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zQ3J2OHBnV0pvLVlqTFdrOGdHZFNlMi1zRmRTUWlOcVBCMHFzaC1FUWRHcGt3M05ZTkVMX1IydmUxMUVRTEpJVlVFTzBQYzNsTnpnWFJMUlRvQjJrSS1XVEVXN3ZXdmNYSTlsWA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "飲酒運転",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Mon, 28 Dec 2026 19:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1CqqQ95oektw6GRAlrgVOmmH7bv4UKq52XhX_HI-dZScb6oW0JJ1Dish888U",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "市職員ら１３人懲戒処分…飲酒運転の６３歳再任用職員・虚偽１１０番をした３２歳消防士長をそれぞれ停職（読売新聞オンライン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1CqqQ95oektw6GRAlrgVOmmH7bv4UKq52XhX_HI-dZScb6oW0JJ1Dish888U"
+      },
+      {
+        "title": "飲酒運転事故や虚偽110番など 明石市、管理職含む14人を処分 7人は通勤手当を不正受給|明石",
+        "source": "神戸新聞",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmcA_xaqPhFCUXjVDfqGD91U1zR8rHZQMTUVj1DMmMXYIZr03U7KYPkFsDvSE"
+      }
+    ]
+  },
+  "date": "2026-12-29",
+  "slug": "d722de7294905944",
+  "created_at": "2026-12-29T09:22:58.246683+05:30"
+}
