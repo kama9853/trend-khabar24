@@ -1,0 +1,90 @@
+{
+  "title": "Die Anstalt: Politsatire mit Max Uthoff und Claus von Wagner",
+  "description": "Informationen zur Ausstrahlung der Politsatire-Sendung Die Anstalt mit Max Uthoff, Maike Kühl und Claus von Wagner im TV-Programm.",
+  "category": "Unterhaltung",
+  "image_query": "Die Anstalt TV show stage",
+  "keywords": [
+    "Die Anstalt",
+    "Max Uthoff",
+    "Claus von Wagner",
+    "Politsatire",
+    "3sat Programm"
+  ],
+  "paragraphs": [
+    "Die Politsatire-Sendung „Die Anstalt“ ist Teil des TV-Programms und wird mit den Protagonisten Max Uthoff, Maike Kühl und Claus von Wagner ausgestrahlt.",
+    "Laut Angaben von 3sat und der ARD Mediathek ist die Sendung im Rahmen des Kabarett- und Comedy-Thementages am 30. Dezember 2026 für 21:46 Uhr gelistet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ARD Mediathek - Vorschau: Die Anstalt • Politsatire mit Max Uthoff, Maike Kühl und Claus von Wagner",
+      "url": "https://www.ardmediathek.de/tv-programm/6b062c634b1ce913eb0a13b0"
+    },
+    {
+      "title": "HÖRZU - Die Anstalt im TV Programm: 30.12. - 21:46 - 3sat",
+      "url": "https://www.hoerzu.de/tv-programm/die-anstalt-politsatire-mit-max-uthoff-maike-kuehl-und-claus-von-wagner/bid_205908656/"
+    },
+    {
+      "title": "TV Movie - 3satThementag: Kabarett & Comedy am 30. Dezember 2026 um 21:46 Uhr auf 3SAT",
+      "url": "https://www.tvmovie.de/tv/3satthementag-kabarett-und-comedy-epg-240464978"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "die anstalt",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwsvvIUx504rwswS2qTpUfZpzzFCvP8WKnlln-PkfWRzUpK_NMXc2q9tblVW0",
+    "source": "ARD Mediathek",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Vorschau: Die Anstalt • Politsatire mit Max Uthoff, Maike Kühl und Claus von Wagner",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwsvvIUx504rwswS2qTpUfZpzzFCvP8WKnlln-PkfWRzUpK_NMXc2q9tblVW0"
+      },
+      {
+        "title": "Die Anstalt im TV Programm: 30.12. - 21:46 - 3sat",
+        "source": "HÖRZU",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeIqml-MLHxr1n5KlFrjaarw0Lvsonqwza4n_MS6YIXgGm8N9p_tToBRB75dQ"
+      },
+      {
+        "title": "3satThementag: Kabarett & Comedy am 30. Dezember 2026 um 21:46 Uhr auf 3SAT",
+        "source": "TV Movie",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2TvMzXzUht0_uEZSd2p0UUilF6unu6ttKdNVHuOg3P4GqDvTVCz82DL9oJBo"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "09bc72206c1e79fa",
+  "created_at": "2026-12-31T04:07:18.189238+05:30",
+  "image": {
+    "path": "images/09bc72206c1e79fa.jpg",
+    "image_version": 18,
+    "alt": "Die Anstalt: Politsatire mit Max Uthoff und Claus von Wagner",
+    "source": "ARD Mediathek",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

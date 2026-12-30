@@ -1,32 +1,27 @@
 {
-  "title": "ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক জয় নিয়ে ফুটবল বিশ্বে আলোচনা",
-  "description": "ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক জয় এবং প্রিমিয়ার লিগের চলমান পরিস্থিতি নিয়ে বিস্তারিত তথ্য।",
+  "title": "ম্যানচেস্টার ইউনাইটেডের ট্রান্সফার টার্গেট রুবেল ফন বোমেলকে ওল্ড ট্র্যাফোর্ডে দেখা গেছে",
+  "description": "ম্যানচেস্টার ইউনাইটেডের সম্ভাব্য নতুন খেলোয়াড় রুবেল ফন বোমেলকে ওল্ড ট্র্যাফোর্ডে দেখা গেছে, যা ক্লাবটির ট্রান্সফার আলোচনার গুঞ্জনকে আরও বাড়িয়ে তুলেছে।",
   "category": "Sports",
-  "image_query": "Manchester United football team, Premier League match",
+  "image_query": "Ruben van Bommel Old Trafford Manchester United",
   "keywords": [
     "ম্যানচেস্টার ইউনাইটেড",
-    "ম্যান ইউ",
-    "প্রিমিয়ার লিগ",
-    "ফুটবল সংবাদ"
+    "রুবেল ফন বোমেল",
+    "ম্যান ইউ ট্রান্সফার",
+    "ওল্ড ট্র্যাফোর্ড"
   ],
   "paragraphs": [
-    "বিবিসি স্পোর্টসের প্রতিবেদন অনুযায়ী, ম্যানচেস্টার ইউনাইটেড প্রিমিয়ার লিগের সাম্প্রতিক ম্যাচে জয়লাভ করেছে। চেলসির জয়ের পাশাপাশি ম্যানচেস্টার ইউনাইটেডের এই জয় ফুটবল ভক্তদের মধ্যে আলোচনার জন্ম দিয়েছে।",
-    "তবে ডেভ স্পোর্টসের তথ্যে ম্যানচেস্টার ইউনাইটেডের সাম্প্রতিক পারফরম্যান্সের বিস্তারিত কোনো উল্লেখ নেই, সেখানে ক্রিস্টাল প্যালেস ও বোর্নমাউথের মধ্যকার ম্যাচ নিয়ে তথ্য দেওয়া হয়েছে। একাধিক স্বাধীন উৎস থেকে ম্যানচেস্টার ইউনাইটেডের জয়ের বিষয়টি নিশ্চিত হওয়া যায়নি।"
+    "ম্যানচেস্টার ইউনাইটেডের ট্রান্সফার টার্গেট হিসেবে পরিচিত রুবেল ফন বোমেলকে সম্প্রতি ওল্ড ট্র্যাফোর্ডে দেখা গেছে। গিভমি স্পোর্টসের প্রতিবেদন অনুযায়ী, সান্ডারল্যান্ডের বিপক্ষে ম্যাচ চলাকালীন তাকে গ্যালারিতে উপস্থিত থাকতে দেখা যায়, যা ক্লাবটির সাথে তার সম্ভাব্য চুক্তির গুঞ্জনকে জোরালো করেছে।",
+    "তবে এই তরুণ খেলোয়াড়কে নিয়ে কেবল ম্যানচেস্টার ইউনাইটেডই নয়, বায়ার্ন মিউনিখও আগ্রহী বলে বিভিন্ন আন্তর্জাতিক গণমাধ্যমে খবর প্রকাশিত হয়েছে। যদিও ম্যানচেস্টার ইউনাইটেডের পক্ষ থেকে এখন পর্যন্ত আনুষ্ঠানিকভাবে কোনো চুক্তির ঘোষণা দেওয়া হয়নি।"
   ],
   "verified": false,
-  "requires_review": false,
+  "requires_review": true,
   "source_ids": [
-    1,
     2
   ],
   "sources": [
     {
-      "title": "BBC - Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-      "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-    },
-    {
-      "title": "Dave.Sport - Crystal Palace vs Bournemouth Premier League Match Centre",
-      "url": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/"
+      "title": "GiveMeSport - Man Utd Transfer Target Spotted in Old Trafford Crowd Watching Sunderland Win",
+      "url": "https://www.givemesport.com/man-utd-want-to-sign-van-bommel-spotted-old-trafford-sunderland/"
     }
   ],
   "published": false,
@@ -35,32 +30,32 @@
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "man utd",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Sun, 27 Dec 2026 09:00:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 12:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU",
-    "source": "BBC",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIgwuLETIiGFlHIQ0r9ciAOKtVeefM8PDBsDQCoI4IJ5qqQqcj5PzaRp7Gt0o",
+    "source": "Bavarian Football Works",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-        "source": "BBC",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU"
+        "title": "Bayern Munich interested in PSV Eindhoven’s Ruben van Bommel",
+        "source": "Bavarian Football Works",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIgwuLETIiGFlHIQ0r9ciAOKtVeefM8PDBsDQCoI4IJ5qqQqcj5PzaRp7Gt0o"
       },
       {
-        "title": "Crystal Palace: Fan heaps praise on Anan Khalaili",
-        "source": "BBC",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMc90fMlEFznkERTTADd9SbaoClD-jGpjDOcRzZqvfcmz8qQQDyC8OtoeHwko"
+        "title": "Man Utd Transfer Target Spotted in Old Trafford Crowd Watching Sunderland Win",
+        "source": "GiveMeSport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgJ2TpoT7CLuj-PwzKpdegMChGSK9Jf6-ejNbIHQS-aBJliGLu2piHTSsdw6g"
       },
       {
-        "title": "Crystal Palace vs Bournemouth Premier League Match Centre",
-        "source": "Dave.Sport",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGGR631uo33hhy1gRBNytX5S5OPPlhsRpG7nMfAE3u8xog_4juPFAQIn2XMB4"
+        "title": "FC Bayern monitor son of their former midfielder for summer move",
+        "source": "Bulinews",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM9fktqIND3i3J8oY3ubcjXme4wM_7gDuI5biuu_a8emdJHDoP5nn6e3z-bRc"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "slug": "7b23e9179d673342",
-  "created_at": "2026-12-28T05:31:24.265456+05:30"
+  "created_at": "2026-12-31T04:08:01.225802+05:30"
 }

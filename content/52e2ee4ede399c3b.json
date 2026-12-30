@@ -1,0 +1,89 @@
+{
+  "title": "Everton vs Manchester City: EPL मैच का परिणाम और टीम अपडेट",
+  "description": "इंग्लिश प्रीमियर लीग (EPL) के हालिया मुकाबले में एवर्टन और मैनचेस्टर सिटी के बीच मैच का विवरण और टीम में हुए बदलावों की जानकारी।",
+  "category": "Sports",
+  "image_query": "Everton vs Manchester City football match, Premier League stadium",
+  "keywords": [
+    "EPL fixtures",
+    "Everton vs Manchester City",
+    "Premier League updates",
+    "EPL match results"
+  ],
+  "paragraphs": [
+    "इंग्लिश प्रीमियर लीग (EPL) के हालिया मुकाबले में एवर्टन और मैनचेस्टर सिटी के बीच खेला गया मैच 0-0 की बराबरी पर समाप्त हुआ। बीबीसी और ईएसपीएन की रिपोर्ट के अनुसार, इस मैच में मैनचेस्टर सिटी के मैनेजर एंज़ो मारेस्का ने गोलकीपर जियानलुइगी डोनारुम्मा को शुरुआती एकादश (starting XI) से बाहर रखा था।",
+    "ईएसपीएन और बीबीसी की रिपोर्ट के मुताबिक, डोनारुम्मा की जगह रुली को टीम में शामिल किया गया, जिसके बाद उनके प्रदर्शन को लेकर चर्चाएं तेज हो गई हैं। प्रीमियर लीग की आधिकारिक वेबसाइट ने भी मंगलवार के मैचों के मुख्य बिंदुओं पर प्रकाश डाला है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
+      "url": "https://www.bbc.com/sport/football/articles/cw2334r01velo"
+    },
+    {
+      "title": "Premier League - Key talking points from Tuesday's matches",
+      "url": "https://www.premierleague.com/en/news/4805129/key-talking-points-from-tuesdays-matches"
+    },
+    {
+      "title": "ESPN India - Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+      "url": "https://www.espn.in/football/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "epl fixtures",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUTFI1vZGpnE-MWZbh9O8ZihwAY_qcHemkbXrGLLuN1AwKMF9kImP_gqD0OMQ",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUTFI1vZGpnE-MWZbh9O8ZihwAY_qcHemkbXrGLLuN1AwKMF9kImP_gqD0OMQ"
+      },
+      {
+        "title": "Key talking points from Tuesday's matches",
+        "source": "Premier League",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-ztDSKrZouyIJ6cs13x4th8dkmD0BSGbvFk0MrWzOpJ6IcBSD6f4Ire-VySM"
+      },
+      {
+        "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+        "source": "ESPN India",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuD0A6dqLJYCBW3zyOAqkmlDIz7HoKs10KIXE0SmcXSNcujo8Z6tw-U5nvLoo"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "52e2ee4ede399c3b",
+  "created_at": "2026-12-31T04:03:35.392661+05:30",
+  "image": {
+    "path": "images/52e2ee4ede399c3b.jpg",
+    "image_version": 18,
+    "alt": "Everton vs Manchester City: EPL मैच का परिणाम और टीम अपडेट",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

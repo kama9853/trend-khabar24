@@ -1,0 +1,89 @@
+{
+  "title": "National Lottery Results: Lotto Jackpot Rolls to £2.8m for Final 2026 Draw",
+  "description": "The National Lottery Lotto jackpot has rolled over to £2.8 million for the final draw of 2026, following the results announced on Wednesday, 30 December.",
+  "category": "News",
+  "image_query": "National Lottery UK, Lotto draw balls, lottery ticket",
+  "keywords": [
+    "National Lottery results",
+    "Lotto winning numbers",
+    "Lotto jackpot 2026",
+    "UK National Lottery draw"
+  ],
+  "paragraphs": [
+    "The National Lottery Lotto jackpot has rolled over to an estimated £2.8 million for the final draw of 2026, according to reports from The Mirror. The draw took place on Wednesday, 30 December.",
+    "Multiple outlets, including The Independent and the Daily Express, confirmed that the winning Lotto and Thunderball numbers for the 30 December draw were released following the event. While international lottery results were also reported for the same date, the UK-specific jackpot update remains the focus for the final draw of the year."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Independent - National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 30 December",
+      "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-30-december-b3110340.html"
+    },
+    {
+      "title": "The Mirror - National Lottery results: Lotto jackpot rolls to £2.8m for last draw of 2026",
+      "url": "https://www.mirror.co.uk/news/uk-news/national-lottery-results-lotto-jackpot-38016271"
+    },
+    {
+      "title": "Daily Express - Winning Lotto numbers LIVE: Full National Lottery results with Thunderball on 30 December",
+      "url": "https://www.express.co.uk/news/uk/2278016/winning-lotto-numbers-live-30-december"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lotto results national lottery results",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 30 Dec 2026 14:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGhgYfSPEJvgraE6htQbHFiBNiHZTP9X1JBQnByzFDqJjRqxiuGjMz972KTMc",
+    "source": "The Independent",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 30 December",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGhgYfSPEJvgraE6htQbHFiBNiHZTP9X1JBQnByzFDqJjRqxiuGjMz972KTMc"
+      },
+      {
+        "title": "National Lottery results: Lotto jackpot rolls to £2.8m for last draw of 2026",
+        "source": "The Mirror",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz9_6kuxrlSGQMx0Cay5P3IJpWIOwugboeJpp2HOXNQz9XIwmnPZXbHAsPg7o"
+      },
+      {
+        "title": "Winning Lotto numbers LIVE: Full National Lottery results with Thunderball on 30 December",
+        "source": "Daily Express",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSOhKV2cUFejU4_rQicSysgJ4ttzYvZH4n8ISEjPr1Us3oXGs-w-LkDjg6r2g"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "566460cdab7c48d5",
+  "created_at": "2026-12-31T04:05:24.176651+05:30",
+  "image": {
+    "path": "images/566460cdab7c48d5.jpg",
+    "image_version": 18,
+    "alt": "National Lottery Results: Lotto Jackpot Rolls to £2.8m for Final 2026 Draw",
+    "source": "The Independent",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}
