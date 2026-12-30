@@ -1,61 +1,89 @@
 {
-  "title": "GTA V-এ বাস্তবসম্মত ফিজিক্স ও ফিডব্যাক যোগ করার নতুন মোড",
-  "description": "অ্যাসেটো করসা (Assetto Corsa) গেমের জন্য তৈরি একটি নতুন ফ্রি মোড ব্যবহার করে এখন GTA V গেমে বাস্তবসম্মত ফিজিক্স ও ফোর্স ফিডব্যাক উপভোগ করা সম্ভব।",
+  "title": "GTA 6 গেমের অগ্রগতি নিয়ে খেলোয়াড়দের ধীরগতি",
+  "description": "গেমস্পট এবং গেমার‍্যান্টের প্রতিবেদন অনুযায়ী, জিটিএ ৬ (GTA 6) গেমের গল্প শেষ করার ক্ষেত্রে খেলোয়াড়দের মধ্যে কোনো তাড়াহুড়ো দেখা যাচ্ছে না।",
   "category": "প্রযুক্তি",
-  "image_query": "GTA V gameplay, Assetto Corsa mod, video game physics",
+  "image_query": "GTA 6 gameplay screenshot",
   "keywords": [
-    "GTA V মোড",
-    "GTA V ফিজিক্স",
-    "Assetto Corsa GTA V",
-    "GTA V গেম আপডেট"
+    "GTA 6",
+    "জিটিএ ৬",
+    "গেমারদের আগ্রহ",
+    "GTA 6 গেম"
   ],
   "paragraphs": [
-    "বক্স দিস ল্যাপ (BoxThisLap)-এর প্রতিবেদন অনুযায়ী, অ্যাসেটো করসা (Assetto Corsa) গেমের জন্য একটি নতুন ফ্রি মোড বাজারে এসেছে। এই মোডটি ব্যবহার করে জনপ্রিয় গেম GTA V-তে আরও বাস্তবসম্মত ফিজিক্স এবং ফোর্স ফিডব্যাক যুক্ত করা সম্ভব হয়েছে।",
-    "এই মোডটি মূলত গেমারদের অভিজ্ঞতায় নতুন মাত্রা যোগ করার লক্ষ্য নিয়ে তৈরি করা হয়েছে, যা GTA V-এর ড্রাইভিং মেকানিক্সকে আরও উন্নত করে তোলে।"
+    "গেমস্পট এবং গেমস ডট জিজি-এর তথ্য অনুযায়ী, জিটিএ ৬ (GTA 6) গেমটি খেলার ক্ষেত্রে খেলোয়াড়দের মধ্যে গেমটি দ্রুত শেষ করার কোনো প্রবণতা দেখা যাচ্ছে না। পরিসংখ্যান বলছে, প্লে-স্টেশন ৫ (PS5) ব্যবহারকারী প্রায় ৯০ শতাংশ খেলোয়াড়ই এখনো গেমটির মূল গল্প শেষ করেননি।",
+    "গেমার‍্যান্টের প্রতিবেদন অনুযায়ী, জিটিএ ৬ এবং রেড ডেড রিডেম্পশন ২ গেমের শুরুর দিকের ধীরগতির গল্প নিয়ে কিছু খেলোয়াড় সমালোচনা করলেও, সামগ্রিকভাবে খেলোয়াড়রা গেমটি শেষ করার জন্য তাড়াহুড়ো করছেন না।"
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
-    1
+    1,
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "BoxThisLap - Assetto Corsa Gets a Free Mod That Brings Realistic Physics and Force Feedback to GTA V",
-      "url": "https://boxthislap.org/gta-v-assetto-corsa-mod-los-setto/"
+      "title": "GameSpot - GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+      "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/"
+    },
+    {
+      "title": "GameRant - Rockstar Fans Say GTA 6, Red Dead Redemption 2 Have the Same Problem",
+      "url": "https://gamerant.com/gta-6-rdr2-chapter-1-slow-criticism/"
+    },
+    {
+      "title": "games.gg - GTA 6 story unfinished for nearly 90% of tracked PS5 players",
+      "url": "https://games.gg/news/gta-6-ps5-story-completion-trophy-data/"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "gta v",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Tue, 29 Dec 2026 04:00:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 06:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvAmz98tpTTIePA1sgCU6EJphtcjkfe3tbL8mg7dpldCGJywnJtgW5A9fk_gU",
-    "source": "BoxThisLap",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjeGrlzfjOfxDb-RCNdmmvxWUL-l1ZlGGGR4e4D1ciETzRoIUv7XaYY34WUk",
+    "source": "GameSpot",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Assetto Corsa Gets a Free Mod That Brings Realistic Physics and Force Feedback to GTA V",
-        "source": "BoxThisLap",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvAmz98tpTTIePA1sgCU6EJphtcjkfe3tbL8mg7dpldCGJywnJtgW5A9fk_gU"
+        "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+        "source": "GameSpot",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjeGrlzfjOfxDb-RCNdmmvxWUL-l1ZlGGGR4e4D1ciETzRoIUv7XaYY34WUk"
       },
       {
-        "title": "GTA VI on Samsung Smart TVs",
-        "source": "Luxe Infinity",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnCbDNRDTCee-8umEk91g1zOL_Pia2FqLgTD-11AHfh7HWEheTfKu54N-Z-VY"
+        "title": "Rockstar Fans Say GTA 6, Red Dead Redemption 2 Have the Same Problem",
+        "source": "GameRant",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQC7fXKxsOSFkl8RM5-SuC-DgSJN4CndJNZKz0hXKe0erEh3ez8kMBwmgUnw2w"
       },
       {
-        "title": "No PlayStation, no problem: Cloud gaming gets a second chance",
-        "source": "Korea JoongAng Daily",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKaXB9aJmffkzHpcn693WiMul183Hf5tfiNJ3LxGKoT00NhBNdaY6c5EuzYyg"
+        "title": "GTA 6 story unfinished for nearly 90% of tracked PS5 players",
+        "source": "games.gg",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNJrugfdN87yCpIrSYgPcEn2MpVatzVxo0KktxHegbR8GCdD39lVmAhDBr12Y"
       }
     ]
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "45bb5bc38a91ce02",
-  "created_at": "2026-12-29T18:58:55.741190+05:30"
+  "created_at": "2026-12-30T22:14:22.719054+05:30",
+  "image": {
+    "path": "images/45bb5bc38a91ce02.jpg",
+    "image_version": 18,
+    "alt": "GTA 6 গেমের অগ্রগতি নিয়ে খেলোয়াড়দের ধীরগতি",
+    "source": "GameSpot",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

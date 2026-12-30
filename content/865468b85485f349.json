@@ -1,0 +1,84 @@
+{
+  "title": "The Rise of the Online Gig Economy in Organized Crime",
+  "description": "Reports indicate that criminal networks are increasingly leveraging the online gig economy to facilitate illegal activities and expand their operations.",
+  "category": "Crime",
+  "image_query": "cybercrime, digital technology, criminal network, global security",
+  "keywords": [
+    "organized crime",
+    "gig economy crime",
+    "criminal networks",
+    "online crime trends"
+  ],
+  "paragraphs": [
+    "Recent reports from the Wall Street Journal and Newser highlight a growing trend where criminal organizations are utilizing the online gig economy to streamline and expand their illicit operations. This shift suggests that digital platforms are being exploited to facilitate criminal tasks, effectively creating a new frontier for organized crime.",
+    "While these reports focus on the intersection of technology and criminal activity, international authorities continue to address broader organized crime challenges. Interpol recently reported 161 arrests across Latin America and Europe, while Europol has issued warnings regarding the development of a parallel financial system by criminal underworlds."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "WSJ - The Online Gig Economy Is Supercharging Organized Crime",
+      "url": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0"
+    },
+    {
+      "title": "Newser - Gig Economy's New Frontier: Organized Crime",
+      "url": "https://www.newser.com/story/402402/gig-economys-new-frontier-organized-crime.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "organized crime",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 07:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThSB1dmigoqgpX_Mk1ykk0rJjIFBlQqu28VbL2EWxnfhtmH8PI-0xS_cy1wxY",
+    "source": "WSJ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "The Online Gig Economy Is Supercharging Organized Crime",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThSB1dmigoqgpX_Mk1ykk0rJjIFBlQqu28VbL2EWxnfhtmH8PI-0xS_cy1wxY"
+      },
+      {
+        "title": "Gig Economy's New Frontier: Organized Crime",
+        "source": "Newser",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1D-KHFuo25HQQh-CA9h-3_BVSKP8isJd0LZJWNwtno7xnC_5LkNAioKPmL3M"
+      },
+      {
+        "title": "Teenage Hit Men Sought In a ‘Craigslist for Crime’ | The Wall Street Journal - newspaper",
+        "source": "Magzter",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEaD9fHaCijz-rf3ywW9Zwy1mb8m_RDelP0_zgI6VlbaSRjJ-ZtDCs2yqXRuk"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "865468b85485f349",
+  "created_at": "2026-12-30T22:06:21.816212+05:30",
+  "image": {
+    "path": "images/865468b85485f349.jpg",
+    "image_version": 18,
+    "alt": "The Rise of the Online Gig Economy in Organized Crime",
+    "source": "WSJ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

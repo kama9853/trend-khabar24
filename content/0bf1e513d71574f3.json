@@ -1,0 +1,76 @@
+{
+  "title": "Concerns Mount Over U.S. National Debt Levels and Fiscal Sustainability",
+  "description": "As U.S. national debt reaches record highs, analysts and officials debate the implications of rising interest costs and the potential for fiscal reform.",
+  "category": "Economy",
+  "image_query": "US Treasury building, national debt clock, US Capitol",
+  "keywords": [
+    "US national debt",
+    "US fiscal policy",
+    "national debt interest costs",
+    "US economic outlook"
+  ],
+  "paragraphs": [
+    "The United States is facing heightened scrutiny regarding its fiscal health as the national debt reaches record levels. According to reports from The Atlantic and 24/7 Wall St., the cost of servicing this debt has become a significant budgetary burden, with nearly 20 percent of collected federal revenue in fiscal 2026 directed toward interest payments alone.",
+    "Financial experts and lawmakers are increasingly discussing the long-term consequences of these rising obligations. The Financial Times reports that some officials suggest a crisis may be necessary to compel meaningful fiscal reform, while other outlets have noted the ballooning scale of the debt, which has reportedly reached $40.9 trillion."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "The Atlantic - A U.S. Debt Crisis Isn’t Coming—It’s Here",
+      "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/"
+    },
+    {
+      "title": "24/7 Wall St. - Nearly $1 of Every $5 the US Collected in Fiscal 2026 Went to Interest on the National Debt. Only 2 Programs Cost More",
+      "url": "https://247wallst.com/economy/2026/12/29/nearly-1-of-every-5-the-us-collected-in-fiscal-2026-went-to-interest-on-the-national-debt-only-2-programs-cost-more/"
+    },
+    {
+      "title": "Tasnim - US Debt Balloons to Record $40.9 Trillion amid Strikes on Cuba",
+      "url": "https://www.tasnimnews.ir/en/news/2026/12/30/3785072/us-debt-balloons-to-record-40-9-trillion-amid-strikes-on-cuba"
+    },
+    {
+      "title": "Financial Times - US debt crisis may be only way to force fiscal reform, warns senator - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUzZ1UlBJSXliY3RXejR0aDdtMk5rMUNfU1pJOFJrc1dRQk81VzFVSlE2OXpzeVdPU1RHOTVZdEx4bU9VaFJFTW5FQ3IxdmVIX2JuME5CWGlYZUpWUEJROVBQbmp5ZkVHWHhKWGdkRmJMM2VGaU00aWFSaGhfbkNYcDhGSms?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "debt",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAL5GPrIv4dtUYF4G7D40NRdLhjV4Mo9XD8b5f0BA6DkJxvtMyB--0WY2fXo8",
+    "source": "The Atlantic",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+        "source": "The Atlantic",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAL5GPrIv4dtUYF4G7D40NRdLhjV4Mo9XD8b5f0BA6DkJxvtMyB--0WY2fXo8"
+      },
+      {
+        "title": "Nearly $1 of Every $5 the US Collected in Fiscal 2026 Went to Interest on the National Debt. Only 2 Programs Cost More",
+        "source": "24/7 Wall St.",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9y1Rxe7vJpm9zjZqaEDNkhC9o4zEsk61VAZbBunwHVFijls_WyiPytSqv6vk"
+      },
+      {
+        "title": "US Debt Balloons to Record $40.9 Trillion amid Strikes on Cuba",
+        "source": "Tasnim",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtbPzRNouxMbL8rAYbWx1M5UWoT1yCgAiysQijMxxOehlSQCsK37H1V22euG4"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "0bf1e513d71574f3",
+  "created_at": "2026-12-30T22:04:49.878996+05:30"
+}

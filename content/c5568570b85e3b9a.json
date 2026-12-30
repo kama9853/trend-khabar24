@@ -1,0 +1,82 @@
+{
+  "title": "Rückruf von Matjesfilet wegen Listerien-Befall",
+  "description": "Wegen einer möglichen Kontamination mit Listerien wurden Heringsfilets nach Matjesart zurückgerufen. Verbraucher werden vor dem Verzehr gewarnt.",
+  "category": "Verbraucherschutz",
+  "image_query": "herring fillet, food safety recall, supermarket fish, listeria warning",
+  "keywords": [
+    "Matjes Rückruf",
+    "Listerien Heringsfilet",
+    "Seko Fisch Rückruf",
+    "Lebensmittelwarnung Fisch",
+    "Listerien Kontamination"
+  ],
+  "paragraphs": [
+    "Mehrere Medien berichten über einen aktuellen Rückruf von Heringsfilets nach Matjesart der Marke Seko. Grund für die Maßnahme ist eine mögliche Belastung mit Listerien, die ein Gesundheitsrisiko für Verbraucher darstellen können.",
+    "Die betroffenen Produkte sollten aufgrund der Infektionsgefahr nicht verzehrt werden. Der Rückruf betrifft laut NDR und Ruhr Nachrichten mehrere Bundesländer. Verbraucher werden dazu aufgerufen, die entsprechenden Chargen nicht zu konsumieren."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - Listerien-Befall bei Matjesfilet: Rückruf betrifft neun Bundesländer",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/rueckruf-heringsfilet-nach-matjesart-ist-mit-listerien-kontaminiert,rueckruf-108.html"
+    },
+    {
+      "title": "tagesschau.de - Saarland: Seko Heringsfilets wegen Listerienbefall zurückgerufen",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-seko-heringsfilets-wegen-listerienbefall-zurueckgerufen-102.html"
+    },
+    {
+      "title": "WELT - Listerien in Heringsfilets: Matjes von Seko zurückgerufen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/panorama_nt/article6b33f32e5a25007e0a370644/listerien-in-heringsfilets-matjes-von-seko-zurueckgerufen.html"
+    },
+    {
+      "title": "HNA - Fisch-Rückruf eingeleitet: Produkt enthält gefährliche Bakterien – Verzehr kann lebensbedrohlich sein - HNA",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXZGQzFuSVp0YmtkTFdzV2M5STJ1OVYwcV9QU21PU19obXZyMjVNZzJXdHVELU94THBuQlhLMkVIX3dRV0tMMDNDbTN0c2NaMktSSDMxSzk5WTZsVVN0bEVHc0VPd1BNVlJUdDJOWEFTU25KQWtUZGdrajNCejBzalFyRUxZR0pHeHRuTGZNbWJTMnRrN2tyRTlWWUczbjZQTGV3ZmctV0NCUC1RZFE?oc=5"
+    },
+    {
+      "title": "Ruhr Nachrichten - Fisch-Rückruf in zehn Bundesländern: Gesundheitsgefahr durch Listerien - nicht verzehren! - Ruhr Nachrichten",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTm82SmVWaWdjUTlrVjBRVzExRUtmZTFtdE04OFJnX1lyNjZuRS1MUFJ5TUZvbTNYNWUxUjlXNmNxZVdPR1NkcGVpaTFVeFdRSGVKM3VwVXAtSWg1Qm1RLWEzdVk3ZjE2eXZyeWxSQkE2NldsVFNoNjJzMmJkSVVoNGN5X3B1RkhtUVROZmZyVEtNY1hoYTJacENKX25oSm9ONFFIU0k1R1B4eWYwc1F4a2JhTFpFOUEwbjN3TFdrOXlHU3NoNXBz?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fische",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Wed, 30 Dec 2026 07:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVLcikaYl4bZhzAMMNoxlfE0q5jXzfQgMRlX9fUHHBAXKuRB3CHc6RUcQA6s8",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Listerien-Befall bei Matjesfilet: Rückruf betrifft neun Bundesländer",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVLcikaYl4bZhzAMMNoxlfE0q5jXzfQgMRlX9fUHHBAXKuRB3CHc6RUcQA6s8"
+      },
+      {
+        "title": "Saarland: Seko Heringsfilets wegen Listerienbefall zurückgerufen",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkvjkxCPAwVCI7dDd_wWi2I-LfkOKLkAC6B-4mU4-NTP_2VzAsTtQK6d2Sggw"
+      },
+      {
+        "title": "Listerien in Heringsfilets: Matjes von Seko zurückgerufen",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJWOI-vjJis8MlzebzPglsohi8IQtgt7VMGVS05a0l1DvM1BMyfcu-WiR9aJg"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "c5568570b85e3b9a",
+  "created_at": "2026-12-30T21:53:57.272638+05:30"
+}

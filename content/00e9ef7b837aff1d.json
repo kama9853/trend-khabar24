@@ -1,0 +1,76 @@
+{
+  "title": "Gericht bestätigt Unterrichtsausschluss nach „Würge-Challenge“ in Hannover",
+  "description": "Nachdem Schüler an einer Schule in Hannover an einer sogenannten „Würge-Challenge“ teilgenommen haben, hat ein Gericht den Unterrichtsausschluss eines beteiligten Schülers bestätigt.",
+  "category": "Bildung",
+  "image_query": "court building, school building, legal gavel",
+  "keywords": [
+    "Würge-Challenge Hannover",
+    "Unterrichtsausschluss Schüler",
+    "Gerichtsurteil Schule",
+    "Schulverweis Hannover"
+  ],
+  "paragraphs": [
+    "Ein Gericht hat den Unterrichtsausschluss eines Schülers in Hannover bestätigt, der zuvor an einer sogenannten „Würge-Challenge“ teilgenommen hatte. Wie unter anderem der NDR, der Spiegel und n-tv berichten, stufte das Gericht die Aktion als lebensgefährlich ein.",
+    "Die juristische Entscheidung stützt die Maßnahme der Schule, die den Schüler aufgrund der gefährlichen Teilnahme an der Challenge vom Unterricht suspendiert hatte. Die Legal Tribune Online (LTO) bestätigte ebenfalls, dass das Verwaltungsgericht den Ausschluss für rechtmäßig erklärte."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    8
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - \"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/nach-wuerge-challenge-schueler-bleibt-von-unterricht-ausgeschlossen-hannover,unterrichtsausschluss-100.html"
+    },
+    {
+      "title": "Spiegel - Hannover: Gericht bestätigt Unterrichtsausschluss nach »Würge-Challenge«",
+      "url": "https://www.spiegel.de/panorama/hannover-schueler-nach-wuerge-challenge-vom-unterricht-ausgeschlossen-a-9f7af150-a402-445e-bbf6-38855ab9268a"
+    },
+    {
+      "title": "n-tv.de - Gericht spricht von Lebensgefahr: Schüler nach \"Würge-Challenge\" von Unterricht suspendiert",
+      "url": "https://www.n-tv.de/panorama/Schueler-nach-Wuerge-Challenge-von-Unterricht-suspendiert-id31687743.html"
+    },
+    {
+      "title": "LTO.de - VG bestätigt: 'Würge-Challenge' führt zu Unterrichtsausschluss - LTO.de",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTVXc3dzbXNtYWQ3dFl3V1VHc1B3VEFMcldZdHcwbFVYLWpQUXlqUXFzekMwcUtlN0dhdTdZaXJETGpLTEhfMm0xTDZ4SGFoRlJPY2lKTWx0UlFfTXhFbUtrZTliT2Jnc3VFYkk5Y0pQWXg2QUVka2lPbUNNUjE0Qm5uM0VTcE1ZcFYtbFE0UmxETVR0VUVzdDUzTF9aOVVsLXY0RGN3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "schüler",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSxdtRRDhiH-AV6r94KWXqp4lPNUUlcxSkgTisTJE4F-PX4C9SIof6S4oAgg",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "\"Würge-Challenge\": Schüler in Hannover von Unterricht ausgeschlossen",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDSxdtRRDhiH-AV6r94KWXqp4lPNUUlcxSkgTisTJE4F-PX4C9SIof6S4oAgg"
+      },
+      {
+        "title": "Hannover: Gericht bestätigt Unterrichtsausschluss nach »Würge-Challenge«",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3cxL02yk7tANHplqmWVGNbfQ4PMJ1AH6UvMj2Q8zkz2emO7l0BIZTsSWDpsQ"
+      },
+      {
+        "title": "Gericht spricht von Lebensgefahr: Schüler nach \"Würge-Challenge\" von Unterricht suspendiert",
+        "source": "n-tv.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxM1DA29n2OEhmA6ACTX64iPRWJE6KcLBSH4Z0m_PFy2qrd08CyptAi-QiERY"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "00e9ef7b837aff1d",
+  "created_at": "2026-12-30T22:10:27.747180+05:30"
+}

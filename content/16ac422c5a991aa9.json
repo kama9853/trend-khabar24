@@ -1,0 +1,89 @@
+{
+  "title": "The Further Mis-Adventures of Cliff Booth: el proyecto vinculado a Quentin Tarantino",
+  "description": "Analizamos el impacto de The Further Mis-Adventures of Cliff Booth, la obra que explora el legado del personaje de Quentin Tarantino.",
+  "category": "Cine",
+  "image_query": "Quentin Tarantino, Cliff Booth, Once Upon a Time in Hollywood, movie poster",
+  "keywords": [
+    "The Further Mis-Adventures of Cliff Booth",
+    "Quentin Tarantino",
+    "Cliff Booth",
+    "películas de Quentin Tarantino"
+  ],
+  "paragraphs": [
+    "La obra titulada 'The Further Mis-Adventures of Cliff Booth' ha captado la atención del público, posicionándose en los listados de popularidad de Netflix. Este proyecto profundiza en la historia del icónico personaje creado originalmente por Quentin Tarantino para su filmografía.",
+    "Mientras que publicaciones como ScreenRant analizan los detalles narrativos y el destino del protagonista, medios como el Tehran Times han reportado proyecciones especiales de esta obra, la cual ha sido asociada en diversos informes con la dirección de David Fincher."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Netflix - THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Claims No. 1 in This Week’s Top 10",
+      "url": "https://www.netflix.com/tudum/articles/top-10-december-21-2026"
+    },
+    {
+      "title": "Tehran Times - Elahiyeh Book City to show David Fincher’s ‘The Further Mis-Adventures of Cliff Booth’",
+      "url": "https://www.tehrantimes.com/news/533610/Elahiyeh-Book-City-to-show-David-Fincher-s-The-Further-Mis-Adventures"
+    },
+    {
+      "title": "ScreenRant - What Happened To Cliff Booth & What His Final Line Meant In The Further Mis-Adventures Of Cliff Booth",
+      "url": "https://screenrant.com/does-cliff-die-in-the-further-mis-adventures-of-cliff-booth/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "quentin tarantino",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 07:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCTBYF2iHCHLlm-aWhqiXOJPOL_8Ai9UvRk_yq-xCGemGDIrYYFsV5uERU7YY",
+    "source": "Netflix",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH Claims No. 1 in This Week’s Top 10",
+        "source": "Netflix",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCTBYF2iHCHLlm-aWhqiXOJPOL_8Ai9UvRk_yq-xCGemGDIrYYFsV5uERU7YY"
+      },
+      {
+        "title": "Elahiyeh Book City to show David Fincher’s ‘The Further Mis-Adventures of Cliff Booth’",
+        "source": "Tehran Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP5igZESB30Qtv38EuTYtEex8RnN-lYG8rtwAnVb-9rrKkk3ClMfe3lGVpPCw"
+      },
+      {
+        "title": "What Happened To Cliff Booth & What His Final Line Meant In The Further Mis-Adventures Of Cliff Booth",
+        "source": "ScreenRant",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvkN_x5q_BPAR4AlUqVDXv_gdEO-y_i-QJgfvH59dORafAOWn02kDVGu-5u2w"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "16ac422c5a991aa9",
+  "created_at": "2026-12-30T22:07:11.180727+05:30",
+  "image": {
+    "path": "images/16ac422c5a991aa9.jpg",
+    "image_version": 18,
+    "alt": "The Further Mis-Adventures of Cliff Booth: el proyecto vinculado a Quentin Tarantino",
+    "source": "Netflix",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

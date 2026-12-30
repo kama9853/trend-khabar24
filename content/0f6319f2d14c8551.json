@@ -1,0 +1,85 @@
+{
+  "title": "Einstellung von tagesschau24: ARD und ZDF reduzieren Senderangebot",
+  "description": "Zum Jahreswechsel nehmen ARD und ZDF strukturelle Änderungen vor. Der Nachrichtensender tagesschau24 wird ebenso wie ARD alpha und One eingestellt.",
+  "category": "Medien",
+  "image_query": "tagesschau24 logo television studio",
+  "keywords": [
+    "tagesschau24 Einstellung",
+    "ARD ZDF Senderänderungen",
+    "ÖRR Kanäle wegfall",
+    "tagesschau24 Ende",
+    "ARD Spartensender"
+  ],
+  "paragraphs": [
+    "Zum Jahresende 2026 stellen ARD und ZDF mehrere ihrer Spartensender ein. Wie unter anderem der Standard und die Berliner Zeitung berichten, sind davon neben tagesschau24 auch die Kanäle ARD alpha und One betroffen.",
+    "Die Maßnahme ist Teil einer Neuordnung des Fernsehangebots der öffentlich-rechtlichen Rundfunkanstalten. Die Einstellung der Sender wurde durch verschiedene Medienberichte bestätigt, die den Wegfall der Programme zum Jahreswechsel thematisieren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "Der Standard - ARD und ZDF stellen ARD alpha, tagesschau24 und One mit Jahresende ein - Der Standard",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMG8xdlcybWg0QmcyZE1Ld3d4VVZ5NmRLY2RZYThoVWFHOWJyWmNfUkNxYVNoNTJBSkF5TkJlUF9ZbEx3WUJUWFZid2lQR25YZTVHbnlyYmxLV002TWxWR1gyYk96MUNuNWl4MXp2T2J1WlBueXZKRkJkNjZaYnMwSzg5aXNZRHpZY0JUWG40U2JiOVlMSW5WeUNKQ2JrR1lfU0prbTVtZG5IZVYyeWhVUjd6M3pkV1k?oc=5"
+    },
+    {
+      "title": "Berliner Zeitung - Drei Sender verschwinden: ARD und ZDF sortieren ihr Fernsehangebot neu - Berliner Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY01XcVZUSTNfSEVjVW5rVlA2UWpwWGROTm9kX2dONEcxUHFHZUUxckNub0xLcnA2TlM3VzV3c3JYRlVMcjMweFV0YW1iSWxDU1VLdkxyR2VNTWpCa0Foa2FkNllwTHp1YnRjMzFnV1F1ZHhkbHZvZF9jZjBUTnJXR1BhSUpPbkRaWVI4a1dUM19mVWJDNy1NdlNYQURHRWN1eml1S1NNU1JoTXNmOGJOdnlzZ3dGTktGWEE?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tagesschau24",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 30 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW855oHvjlJAUfYpgF9kRdXNF3sEciC990ELXrceSUkj-JZoEqLCTRGom_qj0",
+    "source": "Spiegel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ARD und ZDF: Welche Sender und Programme im neuen Jahr wegfallen",
+        "source": "Spiegel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW855oHvjlJAUfYpgF9kRdXNF3sEciC990ELXrceSUkj-JZoEqLCTRGom_qj0"
+      },
+      {
+        "title": "Welche ÖRR-Kanäle zum Jahresende wegfallen",
+        "source": "FAZ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD2rd_le-owUZFBONP6tvcJ68uwUiAQEV-SfM1FAn4u8UnaDk4QdFeraD015s"
+      },
+      {
+        "title": "Ende des Senders tagesschau24",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTY5_uj582nNK7bsFqX_4Ygi_kRI4DY4e7G6qObpZObw81a7jbaDESMDgpNzE"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "0f6319f2d14c8551",
+  "created_at": "2026-12-30T21:55:54.756284+05:30",
+  "image": {
+    "path": "images/0f6319f2d14c8551.jpg",
+    "image_version": 18,
+    "alt": "Einstellung von tagesschau24: ARD und ZDF reduzieren Senderangebot",
+    "source": "Spiegel",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 195,
+    "output_width": 259,
+    "output_height": 195
+  }
+}

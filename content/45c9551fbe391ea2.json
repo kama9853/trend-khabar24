@@ -1,0 +1,79 @@
+{
+  "title": "Menowin Fröhlich: Musikalische Neuorientierung und privates Wiedersehen",
+  "description": "Der ehemalige DSDS-Teilnehmer Menowin Fröhlich schlägt musikalisch neue Wege ein und berichtet von einer emotionalen Familienzusammenführung nach zwei Jahrzehnten.",
+  "category": "Unterhaltung",
+  "image_query": "Menowin Froehlich singer portrait",
+  "keywords": [
+    "Menowin Fröhlich",
+    "Menowin Fröhlich DSDS",
+    "Menowin Fröhlich Musik",
+    "Menowin Fröhlich Bruder"
+  ],
+  "paragraphs": [
+    "Der durch seine DSDS-Teilnahme bekannt gewordene Musiker Menowin Fröhlich plant laut Berichten von RTL eine neue musikalische Ausrichtung. Nachdem er zuvor Erfolge in Zusammenarbeit mit dem Rapper Sido feiern konnte, möchte sich der Künstler nun in eine andere Richtung orientieren.",
+    "Abseits der Bühne gibt es private Neuigkeiten aus dem Umfeld des Münchners: Wie t-online berichtet, kam es für Fröhlich zu einem emotionalen Ereignis, als er seinen Bruder nach einer Trennung von 20 Jahren erstmals wiedertraf."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "RTL.de - Mit Sido ganz oben – doch jetzt hat Menowin ganz andere Pläne!",
+      "url": "https://www.rtl.de/unterhaltung/stars/menowin-froehlich-nach-nummer-1-erfolg-mit-sido-geht-er-musikalisch-neue-wege-id31689799.html"
+    },
+    {
+      "title": "t-online – München - Menowin Fröhlich: Münchner DSDS-Sieger trifft Bruder nach 20 Jahren wieder",
+      "url": "https://muenchen.t-online.de/region/muenchen/id_101597136/menowin-froehlich-muenchner-dsds-sieger-trifft-bruder-nach-20-jahren-wieder.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "menowin fröhlich",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 30 Dec 2026 07:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc8VrMP-y8KbCHu5BbAbbUZ8MMyvKX-fMstjX5QXQEkvrKfPzbaXD5cDbZ1pM",
+    "source": "RTL.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Mit Sido ganz oben – doch jetzt hat Menowin ganz andere Pläne!",
+        "source": "RTL.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc8VrMP-y8KbCHu5BbAbbUZ8MMyvKX-fMstjX5QXQEkvrKfPzbaXD5cDbZ1pM"
+      },
+      {
+        "title": "Menowin Fröhlich: Münchner DSDS-Sieger trifft Bruder nach 20 Jahren wieder",
+        "source": "t-online – München",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqk5f-EpA_gN6fsWx8PfjZms29b0CtJc-V0ABQqssL90MuTzrOUcv-34_rv2s"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "45c9551fbe391ea2",
+  "created_at": "2026-12-30T22:03:16.322076+05:30",
+  "image": {
+    "path": "images/45c9551fbe391ea2.jpg",
+    "image_version": 18,
+    "alt": "Menowin Fröhlich: Musikalische Neuorientierung und privates Wiedersehen",
+    "source": "RTL.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
