@@ -1,0 +1,71 @@
+{
+  "title": "Zusammenstoß zweier F-16-Kampfjets bei Tucson",
+  "description": "Auf dem Rollfeld des Flughafens in Tucson kam es zu einem Zwischenfall mit zwei F-16-Kampfjets der Arizona National Guard, bei dem beide Piloten aussteigen mussten.",
+  "category": "Nachrichten",
+  "image_query": "F-16 fighter jet, Tucson airport, emergency response, military aircraft",
+  "keywords": [
+    "F-16 Unfall Tucson",
+    "Arizona National Guard F-16",
+    "Flugzeugkollision Tucson",
+    "F-16 Zwischenfall"
+  ],
+  "paragraphs": [
+    "Am Flughafen von Tucson, Arizona, kam es zu einem Zwischenfall mit zwei F-16-Kampfjets, die der 162. Einheit der Arizona National Guard zugeordnet sind. Laut Berichten von ABC15 Arizona und AZ Family kollidierten die Maschinen auf dem Rollfeld und fingen Feuer.",
+    "Beide Piloten mussten sich aus den Flugzeugen retten und wurden anschließend medizinisch untersucht, wie FOX 10 Phoenix berichtet. Die genauen Umstände des Vorfalls sind Gegenstand weiterer Untersuchungen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC15 Arizona - Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson",
+      "url": "https://www.abc15.com/news/state/aircraft-assigned-to-arizona-national-guards-162nd-wing-involved-in-incident-near-tucson"
+    },
+    {
+      "title": "AZ Family - Two F-16 jets collide, catch fire on Tucson airport taxiway; pilots evaluated",
+      "url": "https://www.azfamily.com/2026/12/29/two-f-16-jets-catch-fire-tucson-airport-pilots-evaluated/"
+    },
+    {
+      "title": "FOX 10 Phoenix - Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+      "url": "https://www.fox10phoenix.com/news/watch-fiery-f-16-crash-tucson-runway-forces-both-pilots-eject"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "f",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQunhfekG43Bl80iqRVcwV5P4uRUMgczYIsz8HukbyNJHTQt9Qm5CFDUt0SJj8",
+    "source": "ABC15 Arizona",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson",
+        "source": "ABC15 Arizona",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQunhfekG43Bl80iqRVcwV5P4uRUMgczYIsz8HukbyNJHTQt9Qm5CFDUt0SJj8"
+      },
+      {
+        "title": "Two F-16 jets collide, catch fire on Tucson airport taxiway; pilots evaluated",
+        "source": "AZ Family",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNcUg3-ztJBleNkiOHjNGmEtR9cNV1rAcYoI5h4JJOlQRppPueKL0X06XpB1A"
+      },
+      {
+        "title": "Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+        "source": "FOX 10 Phoenix",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdNBGT-SgTqxjzJ6Y7t6xbo3mN_b4AAD7aVkurQfPxNuqpnH-NUYxPC5Ar7g"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "af4f1f88eb07118a",
+  "created_at": "2026-12-30T07:20:54.291289+05:30"
+}

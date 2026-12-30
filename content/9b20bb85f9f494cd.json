@@ -1,0 +1,66 @@
+{
+  "title": "Terreiro de Candomblé é alvo de vandalismo e intolerância em Guarulhos",
+  "description": "Um terreiro de Candomblé em Guarulhos, na Grande São Paulo, foi invadido e teve imagens sagradas destruídas, gerando repúdio da comunidade religiosa.",
+  "category": "Notícias",
+  "image_query": "Candomble terreiro religious intolerance",
+  "keywords": [
+    "terreiro de candomblé",
+    "intolerância religiosa Guarulhos",
+    "vandalismo terreiro",
+    "ataque a terreiro"
+  ],
+  "paragraphs": [
+    "Um terreiro de Candomblé localizado em Guarulhos, na Grande São Paulo, foi alvo de uma invasão que resultou na destruição de imagens sagradas. O caso, que é tratado como um ato de intolerância religiosa, mobilizou a comunidade local.",
+    "Após o ocorrido, o pai de santo responsável pelo espaço afirmou que o grupo não será intimidado, declarando que os agressores não conseguirão derrubar a instituição. A informação foi reportada por veículos como o G1 e o Diário do Centro do Mundo."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "G1 - Terreiro de Candomblé é invadido e tem imagens destruídas em Guarulhos; 'Não vão derrubar a gente', diz pai de santo",
+      "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/terreiro-de-candomble-e-invadido-e-tem-imagens-destruidas-em-guarulhos-nao-vao-derrubar-a-gente-diz-pai-de-santo.ghtml"
+    },
+    {
+      "title": "Diário do Centro do Mundo - VÍDEO: Terreiro de Candomblé é invadido e tem imagens destruídas na Grande SP",
+      "url": "https://www.diariodocentrodomundo.com.br/terreiro-candomble-invadido-imagens-destruidas-guarulhos/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "terreiro de candomblé",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 17:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Zg4zU5LZKghyxr2s8zBfP3pY970w9Pnbr3FlWcJgy5K3cYdKqlQhFk4nmCA",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Terreiro de Candomblé é invadido e tem imagens destruídas em Guarulhos; 'Não vão derrubar a gente', diz pai de santo",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Zg4zU5LZKghyxr2s8zBfP3pY970w9Pnbr3FlWcJgy5K3cYdKqlQhFk4nmCA"
+      },
+      {
+        "title": "VÍDEO: Terreiro de Candomblé é invadido e tem imagens destruídas na Grande SP",
+        "source": "Diário do Centro do Mundo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHRa3PvQd335kHXRC3sk079jzxBagqtXpzw4AR_-EcmzJZRII5ZU882wWRbSs"
+      },
+      {
+        "title": "Terreiro de Candomblé é invadido e tem imagens destruídas em Guarulhos, na Grande SP",
+        "source": "G1",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHyhrHdB4ErlTiG0XAOQU2pKxsZfmaPE3QdDBL5P4u__FKwzGugXccoCY5f6E"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "9b20bb85f9f494cd",
+  "created_at": "2026-12-30T07:23:54.120517+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Texas Lottery to Implement New Identification Requirements for Ticket Purchases",
+  "description": "Starting in 2027, the Texas Lottery will require players to present an ID card when purchasing tickets as part of upcoming operational changes.",
+  "category": "News",
+  "image_query": "Texas Lottery ticket, lottery terminal, lottery retail store",
+  "keywords": [
+    "Texas Lottery",
+    "Texas Lottery ID requirement",
+    "TX Lottery changes 2027",
+    "lottery ticket purchase rules"
+  ],
+  "paragraphs": [
+    "The Texas Lottery is set to introduce significant changes to its retail operations, with new requirements for players purchasing tickets scheduled to take effect in 2027. According to reports from the San Antonio Express-News and MySA, the state lottery will mandate that customers present an identification card during the purchase process.",
+    "These updates follow broader announcements regarding shifts in how the Texas Lottery manages its sales and player interactions. While specific details on the implementation process are forthcoming, the move marks a notable change in the standard procedure for lottery participants within the state."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MySA - Major change to impact how players buy TX Lottery tickets in 2027",
+      "url": "https://www.mysanantonio.com/news/local/article/texas-lottery-change-22599719.php"
+    },
+    {
+      "title": "San Antonio Express-News - New year, new changes: Texas Lottery to require ID card during purchase",
+      "url": "https://www.expressnews.com/news/article/texas-lottery-id-card-22601454.php"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lottery",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ89HpZyEKg1V6qJ2FUxj2La_6u1RFM3Ox0_UTVjfM-Oh0md7HYKXE5KwOgN1w",
+    "source": "NBC 5 Dallas-Fort Worth",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Starting Friday, a major change will impact Texas Lottery sales",
+        "source": "NBC 5 Dallas-Fort Worth",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ89HpZyEKg1V6qJ2FUxj2La_6u1RFM3Ox0_UTVjfM-Oh0md7HYKXE5KwOgN1w"
+      },
+      {
+        "title": "Major change to impact how players buy TX Lottery tickets in 2027",
+        "source": "MySA",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7xn-SY7NOvMsWp2ntzESqXBykbCeTK4nyuYGZ2maQDT13J2t2TEx1v4Cq7ok"
+      },
+      {
+        "title": "New year, new changes: Texas Lottery to require ID card during purchase",
+        "source": "San Antonio Express-News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLjyfxw5pgEpRZN9SleCRa1dDi7INlKGMVwNgf661dZDhYPNlmBvABvdgBels"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "af7a400eb9e4bfe1",
+  "created_at": "2026-12-30T07:19:01.874825+05:30",
+  "image": {
+    "path": "images/af7a400eb9e4bfe1.jpg",
+    "image_version": 18,
+    "alt": "Texas Lottery to Implement New Identification Requirements for Ticket Purchases",
+    "source": "NBC 5 Dallas-Fort Worth",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

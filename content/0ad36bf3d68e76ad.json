@@ -1,0 +1,90 @@
+{
+  "title": "Atlanta Hawks vs Chicago Bulls: Duelo clave en la NBA",
+  "description": "Sigue la cobertura del enfrentamiento entre Atlanta Hawks y Chicago Bulls, un encuentro decisivo en la conferencia de la NBA.",
+  "category": "Deportes",
+  "image_query": "Atlanta Hawks vs Chicago Bulls NBA game action",
+  "keywords": [
+    "Hawks vs Bulls",
+    "NBA resultados",
+    "Atlanta Hawks",
+    "Chicago Bulls",
+    "partido NBA hoy"
+  ],
+  "paragraphs": [
+    "Los Atlanta Hawks y los Chicago Bulls se enfrentan en un importante duelo de conferencia en la NBA. El encuentro ha generado expectativas tanto en la cobertura deportiva como en los análisis de apuestas.",
+    "Según reportes de medios como MARCA y Atlanta News First, el partido es seguido de cerca por los aficionados al baloncesto. Por su parte, AccuScore ha señalado proyecciones sobre el resultado del enfrentamiento, destacando el desempeño de los equipos en la liga."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "MARCA - Hawks - Bulls LIVE. NBA latest updates",
+      "url": "https://www.marca.com/en/basket/nba/hawks-bulls/2026/12/30/02_0202_20261230_7407_7408-live.html"
+    },
+    {
+      "title": "AccuScore - Free NBA Pick of the Day (Dec 29): Chicago Bulls vs Atlanta Hawks — Chicago Bulls moneyline",
+      "url": "https://www.accuscore.com/articles/us-gold-2026-12-29-chi-atl"
+    },
+    {
+      "title": "Atlanta News First - Atlanta Hawks, Chicago Bulls meet for conference showdown | Watch on ANF",
+      "url": "https://www.atlantanewsfirst.com/2026/12/29/atlanta-hawks-chicago-bulls-meet-conference-showdown-watch-anf/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hawks - bulls",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVcJ0ag0jfsfZ5ius11FfHLgpxwuIbxbPT1MC5bKTkE19qAZLjEs8iB3xTTRk",
+    "source": "MARCA",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hawks - Bulls LIVE. NBA latest updates",
+        "source": "MARCA",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVcJ0ag0jfsfZ5ius11FfHLgpxwuIbxbPT1MC5bKTkE19qAZLjEs8iB3xTTRk"
+      },
+      {
+        "title": "Free NBA Pick of the Day (Dec 29): Chicago Bulls vs Atlanta Hawks — Chicago Bulls moneyline",
+        "source": "AccuScore",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxUxvE4fakxBpGv_gi6SNba_3wtZG-LTLepJsQvgfjD8jC-kWpxO3ukFZj-kw"
+      },
+      {
+        "title": "Atlanta Hawks, Chicago Bulls meet for conference showdown | Watch on ANF",
+        "source": "Atlanta News First",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY9Mzs-T_4E7Rgv_j4RGypll1wq1a6TlqcAX2Q8Q3fY82jlQ_fBLR83Mx-hnc"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "0ad36bf3d68e76ad",
+  "created_at": "2026-12-30T07:25:02.104821+05:30",
+  "image": {
+    "path": "images/0ad36bf3d68e76ad.jpg",
+    "image_version": 18,
+    "alt": "Atlanta Hawks vs Chicago Bulls: Duelo clave en la NBA",
+    "source": "MARCA",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 298,
+    "original_height": 169,
+    "output_width": 298,
+    "output_height": 169
+  }
+}
