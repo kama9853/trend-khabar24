@@ -1,0 +1,85 @@
+{
+  "title": "Darts-WM im Ally Pally: Überraschungen und sportliche Highlights",
+  "description": "Die PDC Darts-Weltmeisterschaft im Londoner Alexandra Palace sorgt für Spannung: Daryl Gurney besiegt Gian van Veen, während Luke Humphries weiterzieht.",
+  "category": "Sport",
+  "image_query": "Alexandra Palace Darts World Championship atmosphere",
+  "keywords": [
+    "Darts-WM 2027",
+    "Ally Pally",
+    "PDC Darts Ergebnisse",
+    "Daryl Gurney",
+    "Luke Humphries"
+  ],
+  "paragraphs": [
+    "Bei der PDC Darts-Weltmeisterschaft im Londoner Alexandra Palace, bekannt als „Ally Pally“, kam es zu einer Überraschung: Der an Nummer zwei gesetzte Gian van Veen musste sich nach einem Comeback von Daryl Gurney geschlagen geben. Dies berichten sowohl die BBC als auch The Guardian.",
+    "Währenddessen konnte sich Luke Humphries in seinem Match durchsetzen und in die nächste Runde einziehen. Das Turnier, das regelmäßig für sportliche Höhepunkte sorgt, zieht auch abseits der Bühne Aufmerksamkeit auf sich, etwa durch prominente Gäste oder historische Momente wie den ersten deutschen Neundarter der WM-Geschichte."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+      "url": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o"
+    },
+    {
+      "title": "The Guardian - Gurney fights back to stun second seed Van Veen while Humphries sails through",
+      "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ally pally",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU3x3YDZExD3UKfE0fJqm5bAZrq0hciHLG5qziVlGa2jZX43Y7iGp1RAYHcyE",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU3x3YDZExD3UKfE0fJqm5bAZrq0hciHLG5qziVlGa2jZX43Y7iGp1RAYHcyE"
+      },
+      {
+        "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ39g19Ns7y3n4IVohrxC3nB3WyGMVWTPN378cQ-5ltgWP8MxBellNzfPBAa6M"
+      },
+      {
+        "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+        "source": "PDC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTvfyRINrhqpHxhov0B7S2v_cgC5RNcTJUgQJ1oBU4UELnoD9ZDRxQWPU7R0s"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "7487e455396808bb",
+  "created_at": "2026-12-30T06:38:28.972315+05:30",
+  "image": {
+    "path": "images/7487e455396808bb.jpg",
+    "image_version": 18,
+    "alt": "Darts-WM im Ally Pally: Überraschungen und sportliche Highlights",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Negociações por Gabigol no Santos avançam após nova proposta",
+  "description": "As tratativas para a contratação de Gabigol pelo Santos ganharam novo fôlego após a apresentação de uma proposta atualizada pelo clube paulista.",
+  "category": "Esportes",
+  "image_query": "Gabigol Santos FC football player",
+  "keywords": [
+    "globo esporte santos",
+    "Gabigol Santos",
+    "negociação Gabigol",
+    "futebol mercado da bola"
+  ],
+  "paragraphs": [
+    "As negociações para o retorno de Gabigol ao Santos avançaram nos últimos dias. Segundo informações do ge, uma nova proposta enviada pelo clube santista, somada a um recuo do Cruzeiro nas tratativas, destravou o cenário para a possível contratação do atacante.",
+    "A CNN Brasil reportou que o Cruzeiro chegou a propor uma obrigação de compra ao Santos como parte do negócio. Do ponto de vista esportivo, a movimentação é vista como positiva, conforme análise publicada pelo UOL."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ge - Nova proposta do Santos e recuo do Cruzeiro destravam negociação por Gabigol; veja bastidores",
+      "url": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/nova-proposta-do-santos-e-recuo-do-cruzeiro-destravam-negociacao-por-gabigol-veja-bastidores.ghtml"
+    },
+    {
+      "title": "UOL - PVC: Vai quebrar? Do ponto de vista esportivo, Gabigol no Santos é bom",
+      "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/29/vai-quebrar-do-ponto-de-vista-esportivo-gabigol-no-santos-e-bom-diz-pvc.ghtm"
+    },
+    {
+      "title": "CNN Brasil - Cruzeiro propõe obrigação de compra ao Santos e pode receber \"bolada\" por Gabigol",
+      "url": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/cruzeiro-propoe-obrigacao-de-compra-ao-santos-e-pode-receber-bolada-por-gabigol/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "globo esporte santos",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgjXfGNhPJ4KtbjOFvKiYsiRNTlGVY--HQ_ziGiIcca-OuEJkOrEl0MnxVsjI",
+    "source": "ge",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nova proposta do Santos e recuo do Cruzeiro destravam negociação por Gabigol; veja bastidores",
+        "source": "ge",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgjXfGNhPJ4KtbjOFvKiYsiRNTlGVY--HQ_ziGiIcca-OuEJkOrEl0MnxVsjI"
+      },
+      {
+        "title": "PVC: Vai quebrar? Do ponto de vista esportivo, Gabigol no Santos é bom",
+        "source": "UOL",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsG85MUysp6_uzwnyesp37stDtvYQAHDnRaF4ss6f8seNGUOaSUrIuV0wrST8"
+      },
+      {
+        "title": "Cruzeiro propõe obrigação de compra ao Santos e pode receber \"bolada\" por Gabigol",
+        "source": "CNN Brasil",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQp5CFo5s4uwUHTxrdEWNaGgPP0Z6IHDl9ODFClIf8kbNZ3ViiAbNm1qxhZoA"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "027553ca85f2fdc0",
+  "created_at": "2026-12-30T06:40:18.462699+05:30",
+  "image": {
+    "path": "images/027553ca85f2fdc0.jpg",
+    "image_version": 18,
+    "alt": "Negociações por Gabigol no Santos avançam após nova proposta",
+    "source": "ge",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

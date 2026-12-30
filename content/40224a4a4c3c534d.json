@@ -1,0 +1,84 @@
+{
+  "title": "Benfica vence al Sporting de Lisboa en el clásico de la Primeira Liga",
+  "description": "El Benfica se impuso al Sporting de Lisboa en el derbi disputado en el Estádio da Luz, con goles de Lukébakio, Pavlidis y Prestianni.",
+  "category": "Deportes",
+  "image_query": "Benfica vs Sporting Lisbon derby Estádio da Luz",
+  "keywords": [
+    "Benfica vs Sporting Lisboa",
+    "resultado Benfica Sporting",
+    "Primeira Liga Portugal",
+    "clásico de Lisboa"
+  ],
+  "paragraphs": [
+    "El Benfica logró una victoria por 3-1 frente al Sporting de Lisboa en el encuentro correspondiente a la jornada 16 de la Primeira Liga, disputado en el Estádio da Luz. Según reportes, los goles que sellaron la remontada del equipo local fueron anotados por Lukébakio, Pavlidis y Prestianni.",
+    "El enfrentamiento, conocido como el clásico de Lisboa, generó gran expectativa y contó con un ambiente intenso, incluyendo el recibimiento de los aficionados a los autobuses de los equipos con bengalas. El resultado fue confirmado por diversas fuentes tras la conclusión del partido este 29 de diciembre de 2026."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "懂球帝 - Benfica 3-1 Sporting Lisboa: Lukébakio, Pavlidis y Prestianni anotan en la remontada - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4bGNoVVFaMk5Xd3hRbVNsUVNtOEpjYzd1c1hWQUJaN0pzZS05UkxjVFNOVGxKTUZJRDA0enRtbFdIMkVCRWVPZ3NvdmxtZGxILVhmVjl0UQ?oc=5"
+    },
+    {
+      "title": "Tribuna.com - Benfica - Sporting CP: Marcador en vivo, últimas noticias, resultados entre equipos 29/12/2026 - Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TbHJYWFdmbURDWFdLQklDSktuSFVSOE9WWDY3QWlsNmxCX0JUTnJtbGNJZUdqYkxpTGs5VDBBakJNMElPNmpOb0pWWUl0NlFI?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "posiciones de benfica contra sporting lisboa",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Benfica vs Sporting CP: Portuguese Primeira Liga stats & head-to-head",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+      },
+      {
+        "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
+        "source": "Sports Mole",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA"
+      },
+      {
+        "title": "'Game's back' - Viewers in awe as fans light flares to welcome bus for derby",
+        "source": "The Sun",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfK6K6ZE3U0Jubomuk3Nui35Pznlklw0v2AnquMQ01KKZrvHUdIbmRhwFSEcA"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "40224a4a4c3c534d",
+  "created_at": "2026-12-30T06:32:18.447909+05:30",
+  "image": {
+    "path": "images/40224a4a4c3c534d.jpg",
+    "image_version": 18,
+    "alt": "Benfica vence al Sporting de Lisboa en el clásico de la Primeira Liga",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

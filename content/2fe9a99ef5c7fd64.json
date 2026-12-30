@@ -1,0 +1,89 @@
+{
+  "title": "Chèque énergie 2026 : comment réclamer votre aide avant la date limite",
+  "description": "Les foyers n'ayant pas reçu leur chèque énergie 2026 disposent d'un délai limité pour effectuer une réclamation avant la fin de l'année.",
+  "category": "Consommation",
+  "image_query": "French energy bill, administrative documents, mailbox",
+  "keywords": [
+    "chèque énergie 2026",
+    "réclamation chèque énergie",
+    "date limite chèque énergie",
+    "aide au paiement énergie"
+  ],
+  "paragraphs": [
+    "Les ménages éligibles qui n'ont pas encore reçu leur chèque énergie pour l'année 2026 doivent agir rapidement. Selon les informations relayées par Selectra, RMC et SeniorActu, il est impératif de déposer une demande de réclamation avant le 31 décembre pour espérer percevoir cette aide financière.",
+    "Face à des difficultés d'accès au site officiel de l'État, qui connaît des périodes de fermeture, les usagers sont invités à suivre les procédures spécifiques pour régulariser leur situation. Les sources soulignent l'urgence de la démarche, alors que le délai imparti pour effectuer ces demandes arrive à son terme."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Selectra - Chèque énergie jamais reçu cette année : il reste jusqu'au 31 décembre pour le réclamer",
+      "url": "https://selectra.info/energie/actualites/marche/cheque-energie-2026-4-5-millions-foyers-recu"
+    },
+    {
+      "title": "SeniorActu - Chèque énergie 2026 non reçu : le site de l'État est fermé et le sera de nouveau avant la date limite, voici comment déposer votre demande à temps",
+      "url": "https://www.senioractu.com/Cheque-energie-2026-non-recu-le-site-de-l-Etat-est-ferme-et-le-sera-de-nouveau-avant-la-date-limite-voici-comment_a28604.html"
+    },
+    {
+      "title": "RMC - Chèque énergie: plus que quelques jours pour en faire la demande, voici la marche à suivre",
+      "url": "https://rmc.bfmtv.com/conso/maison/cheque-energie-plus-que-quelques-jours-pour-en-faire-la-demande-voici-la-marche-a-suivre_AN-202612290202.html"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cheque energie 2026",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQI2mH78gCW1R1DyeT3uYzbfLABfyRTGDMesFyN-6iW7ihfZFHUnY0Hqalt3YQ",
+    "source": "Selectra",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chèque énergie jamais reçu cette année : il reste jusqu'au 31 décembre pour le réclamer",
+        "source": "Selectra",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQI2mH78gCW1R1DyeT3uYzbfLABfyRTGDMesFyN-6iW7ihfZFHUnY0Hqalt3YQ"
+      },
+      {
+        "title": "Chèque énergie 2026 non reçu : le site de l'État est fermé et le sera de nouveau avant la date limite, voici comment déposer votre demande à temps",
+        "source": "SeniorActu",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNArLwvpY00ioifD9y3PfC4Qs_hDQpEjOFjgwtTaIRo-SEIS4DFpP-sKDlgfk"
+      },
+      {
+        "title": "Chèque énergie: plus que quelques jours pour en faire la demande, voici la marche à suivre",
+        "source": "RMC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZoZNArJKiiRN_FwI6jNOQ6FN8Buvg67Vq7mb8hDcTCVuaNnb_wZQFpAz_yM"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "2fe9a99ef5c7fd64",
+  "created_at": "2026-12-30T06:32:08.001877+05:30",
+  "image": {
+    "path": "images/2fe9a99ef5c7fd64.jpg",
+    "image_version": 18,
+    "alt": "Chèque énergie 2026 : comment réclamer votre aide avant la date limite",
+    "source": "Selectra",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

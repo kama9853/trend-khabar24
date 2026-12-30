@@ -1,0 +1,82 @@
+{
+  "title": "GoogleのAI「Gemini 4」コードがサイバー攻撃で流出、FBIが捜査へ",
+  "description": "Googleがサイバー攻撃を受け、主力AIモデル「Gemini 4」のコードが流出したことを公表しました。現在、FBIが捜査を進めています。",
+  "category": "テクノロジー",
+  "image_query": "Google logo, cybersecurity, artificial intelligence, data breach, FBI investigation",
+  "keywords": [
+    "Google",
+    "Gemini 4",
+    "サイバー攻撃",
+    "コード流出",
+    "FBI"
+  ],
+  "paragraphs": [
+    "Googleは、同社の主力生成AIモデルである「Gemini 4」のコードがサイバー攻撃によって流出したことを明らかにしました。複数の報道によると、この不正アクセスにより、Gemini 4の2つのモデルに関連するコードが盗まれたとされています。",
+    "この事態を受け、米連邦捜査局（FBI）が捜査を開始しました。Googleは今回の被害について公表しており、米IT大手におけるAIモデルのコード盗難事例として注目されています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5,
+    8
+  ],
+  "sources": [
+    {
+      "title": "CNBC - Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+      "title": "Financial Times - FBI investigates theft of Google’s state of the art AI model",
+      "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1"
+    },
+    {
+      "title": "日本経済新聞 - Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SHRob1FtUVAzLUhRZVZ1TXlTaER1TndKVEVhaEFFYjJXRUtmXzcxVVlwbjlMeEVReDVhR1NLUGR5R19iMHN2d184eFpESVFRTGFIQ1ZvbnlJT0o4Nng0cUhfSDJiQ08wcDhQMQ?oc=5"
+    },
+    {
+      "title": "ITmedia - Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMU5SRURGRjhxSGZwck9UVkRiZUtySGRYdWRxcXZKMVRoQVdVWXJuRjZFbU1zNmxheGdpUmMxeEFUckM2bTN4U3lJZ1Bhak1HR0tDQTRKY1hKVVREdlhkNFd4S1hzdVNadFE?oc=5"
+    },
+    {
+      "title": "Reuters - グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google gemini",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U"
+      },
+      {
+        "title": "Google is the latest victim of a cyberattack",
+        "source": "The Washington Post",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTexHyValxbozfBPDNHQtTCsrAlium8Wznv-sjE6JPNWgiOFT7ivUzM8qDbtf0"
+      },
+      {
+        "title": "FBI investigates theft of Google’s state of the art AI model",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4qG8opoN0Sn59MjXbee037gObefsP8wIrKe5kGOuTm8l0rcDRwCAT5sACeyw"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "173a60f327363a14",
+  "created_at": "2026-12-30T06:25:55.954593+05:30"
+}
