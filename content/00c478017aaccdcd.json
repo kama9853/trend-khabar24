@@ -1,0 +1,89 @@
+{
+  "title": "Chevys Fresh Mex Closes Multiple Northern California Locations",
+  "description": "The Mexican restaurant chain Chevys Fresh Mex has shuttered several locations across Northern California, including sites in Roseville and Elk Grove.",
+  "category": "Business",
+  "image_query": "Chevys Fresh Mex restaurant exterior",
+  "keywords": [
+    "Chevys Fresh Mex closures",
+    "Chevys Roseville closing",
+    "Elk Grove Chevys closed",
+    "Northern California restaurant news"
+  ],
+  "paragraphs": [
+    "The Mexican restaurant chain Chevys Fresh Mex has closed five locations in Northern California over the past two months, according to SFGATE. The closures include the Roseville restaurant, which shut its doors after operating for more than 30 years, as reported by ABC10.",
+    "Additionally, the Sacramento Bee reported that the Elk Grove location, which was the final Chevys restaurant in the Sacramento region, closed abruptly one month earlier than originally scheduled."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC10 - Chevys in Roseville says goodbye after more than 30 years",
+      "url": "https://www.abc10.com/article/money/business/chevys-in-roseville-says-goodbye-after-more-than-30-years/103-17dc030a-483f-4dee-9c2a-d72b7b27b385"
+    },
+    {
+      "title": "Sacramento Bee - Elk Grove Chevys, last in Sacramento region, abruptly closes month ahead of schedule",
+      "url": "https://www.sacbee.com/news/local/article318767501.html"
+    },
+    {
+      "title": "SFGATE - Bay Area-born Mexican chain closes 5 NorCal restaurants in 2 months",
+      "url": "https://www.sfgate.com/food/article/chevys-fresh-mex-closures-22601671.php"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sfgate",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 22:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMQXOVMIdbWuQDqBaNCu8gDdBz6TPXS9a4WJdYTY1pWIbS9VLw534IBN8EyfA",
+    "source": "ABC10",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Chevys in Roseville says goodbye after more than 30 years",
+        "source": "ABC10",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMQXOVMIdbWuQDqBaNCu8gDdBz6TPXS9a4WJdYTY1pWIbS9VLw534IBN8EyfA"
+      },
+      {
+        "title": "Elk Grove Chevys, last in Sacramento region, abruptly closes month ahead of schedule",
+        "source": "Sacramento Bee",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzQ5wBoqMbER4MQkk8_qLYE5uHgojD-Mx4DpUQ320z6JUZd3zSbechMBe2ZEM"
+      },
+      {
+        "title": "Bay Area-born Mexican chain closes 5 NorCal restaurants in 2 months",
+        "source": "SFGATE",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLuiv3hnB-vndHsledmLchI8vHQ2sOAVXF4ZiOOPGtQUdlnJPRJKFJghTN4ZA"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "00c478017aaccdcd",
+  "created_at": "2026-12-30T13:27:55.179329+05:30",
+  "image": {
+    "path": "images/00c478017aaccdcd.jpg",
+    "image_version": 18,
+    "alt": "Chevys Fresh Mex Closes Multiple Northern California Locations",
+    "source": "ABC10",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

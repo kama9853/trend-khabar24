@@ -1,61 +1,56 @@
 {
-  "title": "Alerta severo de tempestade: Defesa Civil emite avisos em diferentes regiões do Brasil",
-  "description": "Defesa Civil emite alertas severos de tempestade e granizo em diversas regiões do país, com registros de alagamentos e fatalidades no Rio Grande do Sul.",
+  "title": "Defesa Civil emite alerta severo de tempestade e calor extremo em diversas regiões do Brasil",
+  "description": "Órgãos de Defesa Civil e o Inmet alertam para a combinação de chuvas fortes, temporais e ondas de calor intenso que afetam múltiplos estados brasileiros.",
   "category": "Clima",
-  "image_query": "severe storm weather alert, heavy rain flooding, civil defense warning",
+  "image_query": "heavy rain storm clouds Brazil weather alert",
   "keywords": [
     "alerta severo de tempestade",
-    "Defesa Civil Rio Grande do Sul",
-    "chuvas intensas RS",
-    "alagamentos Rosário do Sul",
-    "alerta de granizo"
+    "previsão do tempo Brasil",
+    "Defesa Civil alerta",
+    "onda de calor Brasil",
+    "chuvas fortes São Paulo"
   ],
   "paragraphs": [
-    "A Defesa Civil tem emitido alertas severos de tempestade em diversas partes do Brasil. No Rio Grande do Sul, o órgão utilizou o sistema 'cell broadcast' para notificar moradores sobre chuvas volumosas e risco de temporais, especialmente nas proximidades de Rosário do Sul, Santa Maria e Santana da Boa Vista. Em Rosário do Sul, foram registrados 125mm de chuva, resultando em alagamentos e na confirmação de uma morte, conforme reportado pelo G1 e pela Folha de S.Paulo.",
-    "Além do Rio Grande do Sul, alertas severos de tempestade com risco de granizo foram emitidos pela Defesa Civil em outras regiões, incluindo o Litoral Norte, a cidade de São Carlos e áreas de São Paulo, como Guarulhos e a zona norte da capital. As autoridades recomendam atenção redobrada da população diante da instabilidade climática e do risco de eventos severos."
+    "Diversas regiões do Brasil estão sob alerta severo devido à combinação de altas temperaturas e a previsão de tempestades. Segundo a Defesa Civil, estados como São Paulo enfrentam chuvas fortes e persistentes, com registros de granizo e ventania em áreas como a Zona Leste da capital paulista. O Centro de Gerenciamento de Emergências Climáticas (CGE) aponta que o volume de chuvas em dezembro já superou a média esperada para o mês.",
+    "Além das precipitações, o Instituto Nacional de Meteorologia (Inmet) mantém alertas de grande perigo devido ao calor intenso, que deve afetar centenas de municípios até o Ano Novo. Em outras partes do país, como no Paraná e no Rio Grande do Sul, autoridades também emitiram avisos sobre o risco de tempestades severas, reforçando a necessidade de atenção da população diante das condições climáticas instáveis."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
-    2,
     3,
     4,
-    5,
     6,
-    7
+    7,
+    8
   ],
   "sources": [
     {
-      "title": "Defesa Civil do Rio Grande do Sul - Defesa Civil alerta SEVERO/CELL BROADCAST para CHUVA VOLUMOSA nas proximidades de Rosário do Sul",
-      "url": "https://www.defesacivil.rs.gov.br/defesa-civil-alerta-severo-cell-broadcast-para-tempestade-com-granizo-grande-atuam-nas-proximidades-de-julio-de-ca-6b2e803667490"
+      "title": "Folha de S.Paulo - Defesa Civil emite alerta severo para chuva forte e persistente em São Paulo - Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR25LNzlnZWZmdUE5Qmp2R0VOZ3QtZ1JSc24tRk9YZ3lPTVJUT2Q5Z09mSUNMUnhmblBtMDkwdkdUbm1KNFFnUTJ1MXlNZVZianc3SERKM1hkWEdXSHdkOGxZY2QtaERrbWgzUTlsVmJYbmJHVHhCSlRtOEpmdDVtWG5RbXRzUXpnY0FBSUQ5ZW50a1VfZG9DaFlHbjlYWVY2Z3NFaE8zaWthR0dvX1h3VW5Td0pGMUZhRVpsc3pzLU82dU1fd0phckZn?oc=5"
     },
     {
-      "title": "Folha de S.Paulo - Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
-      "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/mulher-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas-no-rio-grande-do-sul.shtml"
+      "title": "força do vale - RS tem alerta de tempestades severas e risco de tornados nesta quarta-feira - força do vale",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1B5Vnl0VVR6bXBwTDdtUk1LWVAyWGpWUGZpNFQ3dGwyWU9FU3c1YktDaU13TnZaYklJMHFmNzRzaEc3eGVITVduaVcwV1BDWWxoMi1xTmd5ZE1PSXQ4SVNRaU9Cc2lndTgxMkE0RUdzb2Npc1dlT0ZpYWY5UmtnT0VYaTdIcS1ja3MyRDRvUjI0SDJ6djZpZTJPRjZxdUx3SjdXNWFzcHY5WXMwaTVaRjlWcjRHb19OQ2FEVFNyNWE?oc=5"
     },
     {
-      "title": "G1 - Rosário do Sul (RS) registra alagamentos após 125mm de chuva; uma pessoa morreu",
-      "url": "https://g1.globo.com/rs/rio-grande-do-sul/video/rosario-do-sul-rs-registra-alagamentos-apos-125mm-de-chuva-uma-pessoa-morreu-15363707.ghtml"
+      "title": "sampi.net.br - GCN: Defesa Civil envia alerta severo de temporal para Franca e região - sampi.net.br",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUFgxMjdvXy1ZYkc0S19pVHcxNmZPSjVERzRWbVEwSUxwZEkwcE12UWF0Vm1qV2tBMF9uQ05QNVYtSEVoeGI3OVUxMDJ6bTJmNkltRHgxd0YxWFM4d1NfWGl1ajNRcVZBdlp4TzFGSEFCNGFFOHVZMVBidmRyWkl3V0EtT3MxeHAyTnpjWFFZUGJwbS16Z05seVM3MDZsZFVMdlJmRF9uMkRHaWRUM25aZEg5d0tPcXR6SDVrTDltajlfaGE1OFpGTDRVemFqTlE?oc=5"
     },
     {
-      "title": "GZH - Defesa Civil emite alerta \"cell broadcast\" para tempestade em Santana da Boa Vista; Santa Maria e Rosário do Sul têm risco alto de temporais - GZH",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYkNPQUpxcU9CT3MwdmlpX0VVX2IzMDJEX1JadklybndpN3JscnBuTTY4TTRld2V3c1NfWXVSbk52bWFBM243eThITjVJczAwOGRzX0tITXlBdG1BMzczb1VqR0ZpRkNEV1AxUzZsWDJLN0RMbzVuYjVTLVlqTjdha193U3NfOEZvX2xOVE9BREw4LVpFck5JNFBvSGxBZlk1eTJ2Ml9yZktzSkhoWi16YzM0SW5VRTVzMHFDVFc0TGJneHBkV2dydnZxbzVlbFhhTW8tb0pkY0M0dThHX2I5dVpHSUtTRjJkVnJoLXZNa18xSjdBN1o5STY5RHVObG1YSHZFek5n?oc=5"
+      "title": "Facebook - SÃO PAULO | Uma forte pancada de chuva, com ventania e granizo, atingiu o Tatuapé, na Zona Leste de São Paulo, na tarde desta terça-feira (29/12). Imagens feitas por volta das 16h40, do alto de um prédio, mostram a intensidade da precipitação e a queda de pedras de gelo, enquanto o sol ainda aparecia entre as nuvens.\n\nSegundo o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura, o calor intenso combinado à chegada da brisa marítima favoreceu a formação de nuvens carregadas. O boletim das 15h45 apontava média das temperaturas máximas de 35,2°C na capital, com previsão de pancadas isoladas e rápidas ao longo da tarde.\n\nDe acordo com o CGE, dezembro já acumulou 265,7 milímetros de chuva em São Paulo, cerca de 44,4% acima dos 184 milímetros esperados para o mês. Mesmo com as precipitações, toda a cidade permanece em estado de alerta para altas temperaturas desde 23 de dezembro.\n\nA Defesa Civil Municipal recomenda manter a hidratação, evitar exposição prolongada ao sol e  - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSTYxZ1VfamlKcVM2ZjBuZEZoY1h3Q1NvajV5VVo4bjRZdF9ZRkhaeVNkTDJYVC12eXZieHNaa3FxRWtqZW4zZFA4eEZyU21kRkdYREJNOTlwX05TMElBYnFBbXZCbEFyZ2s5MFBWQUdvN01jdWlYV3ZDUVBYTWM0VEt0S3lHU1pIXzhTU0RNOW5KUk1SMnRxTHNUVVdZY2N0S0hkeGlaUDVRTWFuNnl2LVpTTGdueVlzek4wR2Vac2s1c0tDei1ZUzc1dmZ0VVJvMlY0UTBTSmd2T0lQUVNjSl9NYWY?oc=5"
     },
     {
-      "title": "Gazeta de São Paulo - Apesar do calor de 36°C, temporal com granizo atinge regiões de São Paulo e leva Defesa Civil a emitir alerta severo para moradores de Guarulhos, zona norte e central - Gazeta de São Paulo",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVTZKLUIzX2xrR2E3QjFWYmZHbFZCSWF6Zktic1FHcVZVRDZrUUJuanRXa1Z2VUtVTGdiRWRqUEhrZURrV1U3eGtsZUVXaDhKMzJZVXFwUnpWWXVhbkNRMTdUaHBNdHJPcm5MSGpKc3RNTGdBRjZwaXU1MnJ0Z1RMczBGNUZQQi1qTUhpRnpGVXFBS0lBUGZHTWFRZ1haZTJGNEEyM2c4RksxVHlyenFKazE2cUprSFl5a1ZlYVNEQ01wb2x2RlFKWVNnWlRWNVQ0Q0dFYWllWHRydzRrcmxFeGxScTFiems5RFMtYmh4emZaOVJXU0JENHNCa3ppd1RCb1VHb2tGaWNTUDNLM3RvR0FIOFRITEJXX1NNTHJaa0JPUDlJV2c?oc=5"
+      "title": "Folha Metropolitana - Calor e chuva: Defesa Civil de SP alerta para novos temporais em meio a temperaturas altas - Folha Metropolitana",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnQ1TXNnZEdKbjJHTWhibkJQSjVra09mLWpfZXhUM2lVZGZCYTB3S1lHM09Ja2hGTUVfell1M1ktakFNRGx3bjFKU3BpQnJKd3V0MkJQbzFZTHNNMW9Sa2ZZczVxQmZnUllKQl9xT1FITl85TWFWWW5VUXlRSHg3eW54eUVoeXlVbzYwT29UUm9Wd2psZjB0RWcxc1NVdEYwREVSTUFwSW81S2syLTlzVElsZWtDV3lnTEZhZnB5MUpuUQ?oc=5"
     },
     {
-      "title": "Visor Notícias - Defesa Civil dispara alerta severo de tempestade no Litoral Norte - Visor Notícias",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEpIQUFDRDhFQWZPUnVKRzRNSGRuMkFkUlhQMHZsblVMcjlLWi13Nm9NMW9yRWNHeVhRZkRkYXRpRFJvMmgzZG9nRFhic1pjUzF3RER2NjNoZ0F4bDN3bnB2Nnc3YkMyTGxzTVByNnZRVzVnRmtXTWUxM1hnb0Rib0J0SWx2YVNraEc4RXU1WVhIcWZKeFFHQ1NVVQ?oc=5"
-    },
-    {
-      "title": "São Carlos em Rede - Defesa Civil emite alerta severo de tempestade com risco de granizo para São Carlos e região - São Carlos em - São Carlos em Rede",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc2w4Y0JnY0Y0RnUyQ2JlQVB4WGc3LUoxel9iVTZPQXllMGhiVWRORm9qS1lqZ2Yta0ExcDEtOW1fckNYV2NzcWQ4Zy05Z1hpbU1odHFTRVJpaG1BZEJqWW9RWDdzaGdVeEJsclFEU0t5X0dZRFpXYkVwLTBrSXZ6U0RBOXIxSjdyQzhfUzlPUXlCbXZxM1llMktKS3B6YU11RDlacTMzdnl3alpkN0lETXozUGphUWJJc3ZUcU95SkNfUdIBxwFBVV95cUxOLVQ5eHhCX3Utb2N3eVFiLWZoQzhPcjhGS0thcGNBaGNRZU05OHpqbmhTTmZoVjZHZnNhU0JjczFDVDEtS0N0dy00aUlhMnNQa3RrTVRONHBjTXYtR041ZzZiYzU3UW54UllaWHFBLThXVnZWTkVKcXJ1VmFFc1RkMjdsMEVBVEtrdVdTSkgzVGtqMXZCU0JmamhKNjRmVmo5TmwzaXJkaFpXTGhOTVVEYXFVTHRiYi1ORGpFOTdtVkpTeDM1aDRr?oc=5"
+      "title": "OFATOMARINGA.COM - Defesa Civil do Paraná alerta para risco de tempestades na região norte de Maringá - OFATOMARINGA.COM",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3dSVFVDR0NJZnI2bnlVTHo0Z253RENJelozVjFYUDNRcGFFSW9rcnl0bGtIQ2NYNUdXenBPSWdVVk9KbGpVUnN6aXJ3SzNTbk1lb2RENXVQU3dkNWF1SHZHSHV4d0g0dkdwRG40RHZYOHJtNWFTYlh1akxTY056TVpYYmhrMTVKUmMyU2NCbTM3YTdYOWgxNF9tODczU3NoOV81bTAwZjdPcjZ00gGyAUFVX3lxTE9aN3k2RlMtUnl5QWFOMjJBS0hIZERaM3ltQmR0UGwyQXBMQVhJa0RWMEl2UlZVNkpqQmE2T1B6c1NyeDFhX0dLbkJ1SnBKWDgydkkydTlPcHRsb2F4bmR0WWVidTdnOG4xTFVJNUVSelI2NGNuaW83X01nWk9HWmJNSk5iQjZQUG5zOXNNMGpQcGFkcWtWZGVLeVprSW1CcUZSbnBFQ1JESVRXZS0tWFVoVkE?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "pt",
   "country": "Brazil",
   "geo": "BR",
@@ -63,30 +58,15 @@
   "topic": "alerta severo de tempestade",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Sat, 26 Dec 2026 11:00:00 -0800",
+  "trend_date": "Tue, 29 Dec 2026 20:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE-Cbs5GCPo2kCQuu40EiJwWcmzbJLHY0ZgpPULnycgZmoOD-Ty-LZkBQ4e64",
-    "source": "Defesa Civil do Rio Grande do Sul",
+    "url": "",
+    "source": "",
     "publish_allowed": false,
-    "related": [
-      {
-        "title": "Defesa Civil alerta SEVERO/CELL BROADCAST para CHUVA VOLUMOSA nas proximidades de Rosário do Sul",
-        "source": "Defesa Civil do Rio Grande do Sul",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE-Cbs5GCPo2kCQuu40EiJwWcmzbJLHY0ZgpPULnycgZmoOD-Ty-LZkBQ4e64"
-      },
-      {
-        "title": "Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
-        "source": "Folha de S.Paulo",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYRexzwdOMWOY6Tv8vzis8FI1AMPS7XrK0r-aCK3iBcVKQJeFz42BvA0CABWA"
-      },
-      {
-        "title": "Rosário do Sul (RS) registra alagamentos após 125mm de chuva; uma pessoa morreu",
-        "source": "G1",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS154bUKTnwSR22ax8TcWMJkHgTjJAde6Fgf9RIO8PxMZPMD0E-ToVyomh0b3g"
-      }
-    ]
+    "related": []
   },
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "slug": "3d884f262415c2ff",
-  "created_at": "2026-12-27T01:04:29.527262+05:30"
+  "created_at": "2026-12-30T13:39:09.066140+05:30",
+  "image": {}
 }

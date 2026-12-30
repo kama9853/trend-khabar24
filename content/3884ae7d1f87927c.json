@@ -1,0 +1,89 @@
+{
+  "title": "Tesla Model 3: Käufer entdeckt Unfallhergang durch Bordcomputer",
+  "description": "Ein 18-Jähriger hat ein als Totalschaden eingestuftes Tesla Model 3 für 15.000 Dollar erworben und konnte den Unfallhergang anhand von Videodaten des Bordcomputers nachvollziehen.",
+  "category": "Technologie",
+  "image_query": "Tesla Model 3, damaged electric car, Tesla interior screen",
+  "keywords": [
+    "Tesla Model 3 Unfall",
+    "Tesla Bordcomputer Daten",
+    "Tesla Totalschaden gekauft",
+    "Tesla Dashcam Aufnahmen"
+  ],
+  "paragraphs": [
+    "Ein 18-jähriger Käufer hat ein als Totalschaden deklariertes Tesla Model 3 für einen Preis von 15.000 US-Dollar erworben. Wie verschiedene Medien berichten, gelang es dem neuen Besitzer, durch die Auswertung der im Fahrzeug gespeicherten Daten des Bordcomputers den genauen Hergang des Unfalls zu rekonstruieren.",
+    "Die gespeicherten Videodaten ermöglichten es dem Käufer, die Ereignisse nachzuvollziehen, die zu dem wirtschaftlichen Totalschaden des Elektrofahrzeugs geführt hatten. Die Berichte von Quellen wie Yahoo Autos, shattered.io und Supercar Blondie bestätigen übereinstimmend, dass der Zugriff auf diese internen Aufzeichnungen Aufschluss über die Vorgeschichte des Fahrzeugs gab."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Autos - USB drive shows 18-year-old rebuilder exactly how his $15,000 Tesla was wrecked",
+      "url": "https://autos.yahoo.com/classic-and-collector/articles/usb-drive-shows-18-old-040700330.html"
+    },
+    {
+      "title": "shattered.io - Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video",
+      "url": "https://shattered.io/teen-buys-totaled-tesla-model-3-15000-finds-crash-footage-dec-29/"
+    },
+    {
+      "title": "Supercar Blondie - Teen buys written-off Tesla Model 3 for $15,000 and discovers surprising truth about what happened to it after checking built-in computer",
+      "url": "https://supercarblondie.com/written-off-tesla-model-3-in-built-computer/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tesla model 3",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD6MkcZLfWbGcMlfJx_zPE6IOIJTMNrDTcUwwuTDt4PF7GC0E6eCsnoZTa450",
+    "source": "Yahoo Autos",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "USB drive shows 18-year-old rebuilder exactly how his $15,000 Tesla was wrecked",
+        "source": "Yahoo Autos",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD6MkcZLfWbGcMlfJx_zPE6IOIJTMNrDTcUwwuTDt4PF7GC0E6eCsnoZTa450"
+      },
+      {
+        "title": "Teen Buys Totaled Tesla Model 3 for $15,000, Finds Crash Video",
+        "source": "shattered.io",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTO-MKo1nKt0kKZMrTLFEiwFJmvdsPktmgwyvEhoaGJ720uX05gLlXXJSeO4c"
+      },
+      {
+        "title": "Teen buys written-off Tesla Model 3 for $15,000 and discovers surprising truth about what happened to it after checking built-in computer",
+        "source": "Supercar Blondie",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKBxukqZ8ZsQyamnP0-iCPtWiAPZ5hYVmPQca0SUF272gAtbFwpf-GdOsWdXg"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "3884ae7d1f87927c",
+  "created_at": "2026-12-30T13:38:42.710162+05:30",
+  "image": {
+    "path": "images/3884ae7d1f87927c.jpg",
+    "image_version": 18,
+    "alt": "Tesla Model 3: Käufer entdeckt Unfallhergang durch Bordcomputer",
+    "source": "Yahoo Autos",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Kentucky Grants Trainer's License to Borell Following Legal Dispute",
+  "description": "After a prolonged legal battle, Kentucky racing authorities have officially granted a trainer's license to Borell.",
+  "category": "Sports",
+  "image_query": "horse racing track, racehorse trainer, Kentucky horse racing",
+  "keywords": [
+    "Borell trainer license",
+    "Kentucky horse racing news",
+    "horse racing trainer licensing"
+  ],
+  "paragraphs": [
+    "Borell has been granted a trainer's license in Kentucky, marking the conclusion of a long-standing legal dispute regarding the application.",
+    "The decision to issue the license was reported by both Thoroughbred Daily News and Horse Racing Nation, confirming the end of the regulatory challenge."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Thoroughbred Daily News - Borell Granted Trainer's License in Kentucky",
+      "url": "https://www.thoroughbreddailynews.com/borell-granted-trainers-license-in-kentucky/"
+    },
+    {
+      "title": "Horse Racing Nation - After long legal battle, Ky. grants Borell a training license",
+      "url": "https://www.horseracingnation.com/news/After_long_legal_battle_Ky_grants_Borell_a_trainer_license_123"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "horse racing",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKawFJLT9kwWw44o9KV5tBfAI5BUnGJ1erk2prcwO56JRuibPslrPlRtVaZUk",
+    "source": "Thoroughbred Daily News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Borell Granted Trainer's License in Kentucky",
+        "source": "Thoroughbred Daily News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKawFJLT9kwWw44o9KV5tBfAI5BUnGJ1erk2prcwO56JRuibPslrPlRtVaZUk"
+      },
+      {
+        "title": "After long legal battle, Ky. grants Borell a training license",
+        "source": "Horse Racing Nation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrYyXqYCu0J-7fG3ngl2NE8m6KK2oHffFS2aZUh2UEy0uLzFbTy1Rar0ykS5Y"
+      },
+      {
+        "title": "Leopardstown Christmas Festival: Lossiemouth eases to victory in December Hurdle",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROHCnFASYyXINKmIqmidM2eAtVSujPhU4Q71cCfSknw7mJrW1zoOvqlOLiV4I"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "79097bf8161d5de4",
+  "created_at": "2026-12-30T13:29:48.516107+05:30",
+  "image": {
+    "path": "images/79097bf8161d5de4.jpg",
+    "image_version": 18,
+    "alt": "Kentucky Grants Trainer's License to Borell Following Legal Dispute",
+    "source": "Thoroughbred Daily News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 263,
+    "original_height": 191,
+    "output_width": 263,
+    "output_height": 191
+  }
+}

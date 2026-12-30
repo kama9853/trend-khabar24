@@ -1,45 +1,35 @@
 {
-  "title": "Man Charged With Murder After Reporting Christmas Morning Shooting in Montgomery County",
-  "description": "A man who contacted 911 to report a shooting on a Texas highway on Christmas morning has been arrested and charged with murder.",
-  "category": "Crime",
-  "image_query": "police tape, crime scene investigation, Montgomery County Sheriff's Office",
+  "title": "Montgomery Police 911 System Restored Following Hit-and-Run Incident",
+  "description": "The Montgomery Police Department's 911 emergency system has been restored after a hit-and-run accident caused a temporary power outage.",
+  "category": "Public Safety",
+  "image_query": "emergency dispatch center, police department building, 911 operator",
   "keywords": [
-    "Montgomery County shooting",
-    "Christmas morning murder charge",
-    "911 caller arrested",
-    "Texas highway shooting"
+    "Montgomery police 911 outage",
+    "911 system hit and run",
+    "emergency services power outage",
+    "Montgomery emergency dispatch"
   ],
   "paragraphs": [
-    "A man has been charged with murder following a shooting incident that occurred on Christmas morning in Montgomery County, Texas. According to reports from ABC13 Houston and Click2Houston, the suspect was taken into custody after he contacted 911 to report the shooting of a woman found along the Grand Parkway.",
-    "The victim was discovered deceased on the highway. Law enforcement officials confirmed the arrest of the individual who placed the emergency call, as the investigation into the circumstances surrounding the death continues."
+    "The Montgomery Police Department experienced a temporary disruption to its 911 emergency system following a hit-and-run incident. According to reports from WSFA and WAKA 8, the collision resulted in a power outage that affected the department's ability to receive emergency calls.",
+    "Authorities have since addressed the situation, and the system has been restored. No further details regarding the suspect involved in the hit-and-run were immediately provided."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    1,
-    2,
-    3,
-    11
+    6,
+    7
   ],
   "sources": [
     {
-      "title": "KHOU - Man charged with murder after woman found shot to death along Grand Parkway on Christmas morning",
-      "url": "https://www.khou.com/article/news/crime/montgomery-county-grand-parkway-san-jacinto-river-police-investigation/285-03ee916e-4c32-4eb5-b01e-569c7ba3f82f"
+      "title": "WSFA - Hit-and-run causes temporary 911 outage for Montgomery police - WSFA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOazhWVTY3b3FFRkIzQjg4ZW9BS3I3c3ppcmNmMDFxWGg1VnJ4X25pbkxkQzdyOGlSU29sR21OS29fR1p6bTZqNjhXQ251eVdMdzRCZ0t5MmZPRGtPeGVjYVhrYkw4T3Z0Y3hDdjI3UEp6dU5CNHJhRy03djdhMnhyc080OC1JOVZSMnJRa3Y4al9aWFNm?oc=5"
     },
     {
-      "title": "ABC13 Houston - Woman killed on Christmas morning in Montgomery Co., 911 caller arrested, sheriff's office says",
-      "url": "https://abc13.com/post/woman-killed-christmas-morning-montgomery-911-caller-arrested-sheriffs-office-says/20195812/"
-    },
-    {
-      "title": "Fox News - 911 caller detained after woman found shot dead on Texas highway on Christmas morning",
-      "url": "https://www.foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning"
-    },
-    {
-      "title": "Click2Houston - Man calls 911 to report Christmas morning shooting, faces murder charge in Montgomery County - Click2Houston",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOakgyWGN3VXpYb2VBUXhHTUlCMGtXVmowWmJtei1wY1RpdUVOOVJPU0prcXVhTEx4aXVaTzFSdkxYb3ViTEJvbmE3RW80RS1jS196ckhXNThIV0dneGVrVU9URThrVktlLWNucEJPd0c1SDI3YV94SS1Zc0tGUXM5VTU5dmxrVWVSWUQ4Q0pKd29fekZkY1o3M01VbTVuZlJCTll6UjRRQ3YySVFidEZwM29aN2tZWHVPMzBJRjBmcURkTHlRRTdIZlBaVDR1NmhBdnpGOEFHS0toUm8x?oc=5"
+      "title": "WAKA 8 - Hit-and-run temporarily knocks out power to Montgomery Police Department’s 911 system - WAKA 8",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdHI2MndNSndFMG5teHExV21uMGctSzdvTzZQZVBtQjFDamthVzMzUjU4cmFEXzYzdkprdnVta0c3aGN6Q1VYS0RNd0oyV29XNHdxUG5FeDd4Q2o3OXdJakNhRTV2dzVmeGkzaVpwRXBGRHd4TWt4X05VekZWZTQ3Rjc2UDhhVzhNclh3aFZoeGs0bERWUjNDUHVkYmJkVmxveXVhb1lVZUZ1d0J1SHFrcVNSX191amNY?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "United States",
   "geo": "US",
@@ -47,30 +37,48 @@
   "topic": "911",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Fri, 25 Dec 2026 23:20:00 -0800",
+  "trend_date": "Tue, 29 Dec 2026 23:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzIJsb34RLLpcKQQldfuW2Ogw96Jg0chTWVoyzco2z0Ef0Mzmj7xiK88xFdxo",
-    "source": "KHOU",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8InsGotgH_j8WpjOfPNumokJ0OsdLg1zOKFGbvDB3YC7dFD_BtMymbXqkpUU",
+    "source": "NewsBreak: Local News & Alerts",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Man charged with murder after woman found shot to death along Grand Parkway on Christmas morning",
-        "source": "KHOU",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzIJsb34RLLpcKQQldfuW2Ogw96Jg0chTWVoyzco2z0Ef0Mzmj7xiK88xFdxo"
+        "title": "Woman calls 911 after spouse witnesses highway accident, Hartford CT",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8InsGotgH_j8WpjOfPNumokJ0OsdLg1zOKFGbvDB3YC7dFD_BtMymbXqkpUU"
       },
       {
-        "title": "Woman killed on Christmas morning in Montgomery Co., 911 caller arrested, sheriff's office says",
-        "source": "ABC13 Houston",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLfbBZ-_kPexOVmGafjJ5Fe46NGbtkKn2Gsv33lH_pRGrX-HAd0vCysWWbtNg"
+        "title": "Open-line 911 call with no response, Sacramento CA",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDdyE1fO5tXe-vHDO1eiD0sHyql7sApczKGygdLI3n5D667Buvok1JD5KU1E"
       },
       {
-        "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
-        "source": "Fox News",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA99_kkGTSJv7kLaCdg4e59uZvewMHn-f38e_fJw1ayAvpccmWY6dzJ4os7kA"
+        "title": "Suspicious 911 open line with noises at apartment, Sacramento CA",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMDdyE1fO5tXe-vHDO1eiD0sHyql7sApczKGygdLI3n5D667Buvok1JD5KU1E"
       }
     ]
   },
-  "date": "2026-12-26",
+  "date": "2026-12-30",
   "slug": "593f0095c8251e79",
-  "created_at": "2026-12-26T13:54:43.280343+05:30"
+  "created_at": "2026-12-30T13:36:12.719024+05:30",
+  "image": {
+    "path": "images/593f0095c8251e79.jpg",
+    "image_version": 18,
+    "alt": "Montgomery Police 911 System Restored Following Hit-and-Run Incident",
+    "source": "NewsBreak: Local News & Alerts",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
 }

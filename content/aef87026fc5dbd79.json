@@ -1,0 +1,84 @@
+{
+  "title": "অবসর জল্পনা উড়িয়ে দিলেন স্টিভ স্মিথ",
+  "description": "অস্ট্রেলিয়ার তারকা ক্রিকেটার স্টিভ স্মিথ তার অবসর নিয়ে ছড়িয়ে পড়া গুঞ্জন ভিত্তিহীন বলে উড়িয়ে দিয়েছেন।",
+  "category": "Sports",
+  "image_query": "Steve Smith Australian cricket team",
+  "keywords": [
+    "স্টিভ স্মিথ",
+    "অস্ট্রেলিয়া ক্রিকেট দল",
+    "স্টিভ স্মিথের অবসর",
+    "ক্রিকেট সংবাদ"
+  ],
+  "paragraphs": [
+    "অস্ট্রেলিয়ার তারকা ব্যাটার স্টিভ স্মিথ তার অবসর নিয়ে সম্প্রতি ছড়িয়ে পড়া গুঞ্জন সরাসরি নাকচ করে দিয়েছেন। বিভিন্ন সংবাদমাধ্যমের প্রতিবেদন অনুযায়ী, স্মিথ জানিয়েছেন যে এই ধরনের খবর তার কাছে সম্পূর্ণ নতুন এবং তিনি অবসরের কথা ভাবছেন না।",
+    "ক্রিকইনফো এবং ক্রিকবাজের প্রতিবেদন অনুযায়ী, স্মিথ এই জল্পনাগুলোকে ভিত্তিহীন বলে উড়িয়ে দিয়েছেন। মেলবোর্ন টেস্ট চলাকালীন তার অবসর নিয়ে নানা আলোচনা শুরু হলেও, তিনি নিজে এই বিষয়ে কোনো ইঙ্গিত দেননি।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Cricinfo - 'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+      "url": "https://www.cricinfo.com/story/steven-smith-quashes-retirement-rumours-but-unsure-about-mcg-return-1568835"
+    },
+    {
+      "title": "Cricbuzz - 'It's all news to me' - Steve Smith on retirement rumours",
+      "url": "https://www.cricbuzz.com/cricket-news/141472/its-all-news-to-me-steve-smith-on-retirement-rumours"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "australia cricket team",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 22:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEwoRv-6JM0WhwfqJ5JzKZUW8arRZ-KE9D5oA2OHKRfk3Qjj460x0vJuQU7o",
+    "source": "Cricinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "'News to me' - Smith quashes retirement rumours but unsure about MCG return",
+        "source": "Cricinfo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMEwoRv-6JM0WhwfqJ5JzKZUW8arRZ-KE9D5oA2OHKRfk3Qjj460x0vJuQU7o"
+      },
+      {
+        "title": "'It's all news to me' - Steve Smith on retirement rumours",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcIb16W1PKhttkWNUOBn5-SOhmO-gV-W-BvKr3GkxkkNlchEaSpntK1CfZnLw"
+      },
+      {
+        "title": "Australia vs NZ LIVE: Smith responds to retirement rumours as Aussies bat on to keep series alive",
+        "source": "SMH.com.au",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLDveHDBx27qu2cN0sE_oQ98QbC2p4R-2aWBHm9YwUlCmCRs9D1-V8-tsONFo"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "aef87026fc5dbd79",
+  "created_at": "2026-12-30T13:44:22.508881+05:30",
+  "image": {
+    "path": "images/aef87026fc5dbd79.jpg",
+    "image_version": 18,
+    "alt": "অবসর জল্পনা উড়িয়ে দিলেন স্টিভ স্মিথ",
+    "source": "Cricinfo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

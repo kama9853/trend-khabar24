@@ -1,0 +1,71 @@
+{
+  "title": "Health Risks and Cyclone Impact in Mayotte",
+  "description": "Reports indicate rising health concerns regarding leptospirosis in Mayotte alongside ongoing emergency efforts following a recent cyclone.",
+  "category": "Health and Safety",
+  "image_query": "Mayotte landscape, medical emergency, tropical cyclone aftermath",
+  "keywords": [
+    "Mayotte leptospirosis",
+    "Mayotte cyclone impact",
+    "health risks Mayotte",
+    "Mayotte emergency response"
+  ],
+  "paragraphs": [
+    "Health authorities in Mayotte have highlighted an increased risk of leptospirosis, noting that the high-risk period for the disease begins in January. Medical reports from Univadis further discuss the clinical management of severe cases of the infection on the island.",
+    "In addition to public health challenges, emergency operations are underway following a cyclone. According to New Age BD, the Red Cross has reported a loss of contact with 350 personnel in the affected areas of Mayotte."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Le Journal de Mayotte - Leptospirose : à Mayotte, la période à risque commence en janvier",
+      "url": "https://lejournaldemayotte.yt/articles/leptospirose-a-mayotte-la-periode-a-risque-commence-en-janvier"
+    },
+    {
+      "title": "Univadis - Leptospirose grave à Mayotte : quelles souches en réanimation ?",
+      "url": "https://www.univadis.fr/viewarticle/leptospirose-grave-%C3%A0-mayotte-quelles-souches-en-2026a1001dft?uuid=2b90aefd-4da1-433d-b8f4-0a884e7d43ab"
+    },
+    {
+      "title": "New Age BD - Red Cross loses contact with 350 of its people in cyclone-hit Mayotte - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91NFdRSkZ1RTBMQi1WYU85RGlOeFQzdE1uajE3dHlwb0xDUDIxSnE4dE9FTTM1dF90MVVsUjRsV0g5VDJ5d1lXZFRDeGdWU0dtcF9uSXBEMS1nWXNoRmtVYlg0UVJhZVVJSndvTVVYS3h3QQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mayotte",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJuBx8QMbHdFzeeUkRIaxnYIfMZqLdGKrU9j2pV8L7-PXDOiukoQbgvX2HBA",
+    "source": "Le Journal de Mayotte",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leptospirose : à Mayotte, la période à risque commence en janvier",
+        "source": "Le Journal de Mayotte",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJuBx8QMbHdFzeeUkRIaxnYIfMZqLdGKrU9j2pV8L7-PXDOiukoQbgvX2HBA"
+      },
+      {
+        "title": "Leptospirose grave à Mayotte : quelles souches en réanimation ?",
+        "source": "Univadis",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStC7H9WOoQoiR14amSTRhPION00QT3DqqDtP-XwKO6gmxyOahVd9xth4PX_RI"
+      },
+      {
+        "title": "Manganèse dans l'eau du robinet : l'Agence Régionale de Santé publie des résultats des contrôles sanitaires",
+        "source": "Outre-mer La 1ère",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhi0R0FOkJGLhP1ksF25QK551ijef4d8454cmqcS4RMoyfeakdISi8e4UGbMk"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "e49fbafed96aeb54",
+  "created_at": "2026-12-30T13:26:26.576416+05:30"
+}

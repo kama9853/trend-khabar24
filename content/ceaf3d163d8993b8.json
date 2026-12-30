@@ -1,0 +1,84 @@
+{
+  "title": "UK population projected to shrink by 2027",
+  "description": "New analysis suggests the UK population could decline in 2027, with over-65s expected to outnumber those under 18 for the first time.",
+  "category": "News",
+  "image_query": "UK population statistics, demographic change, elderly population UK",
+  "keywords": [
+    "UK population projection",
+    "UK demographic trends",
+    "UK population decline 2027",
+    "over-65s population UK"
+  ],
+  "paragraphs": [
+    "The UK population could experience a decline in 2027 for the first time in over four decades, according to projections from a thinktank reported by The Guardian.",
+    "Data indicates that the number of people aged 65 and over is expected to surpass the number of individuals under 18, a demographic shift highlighted by both The Guardian and This is Money."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+      "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time"
+    },
+    {
+      "title": "This is Money - Over-65s will outnumber under-18s in the UK for the first time",
+      "url": "https://www.thisismoney.co.uk/money/article-16400679/over-65s-outnumber-18s-UK-NHS-social-care.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "world news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 22:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5lUq3pnZNsv6d6Ih8NsjcKt3Aj3AfCkG-5EN6C7Rd4-f6S_HTXC55k84fdoA",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Blue Lights shift is over, now it's D-Notice for NI screenwriter",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5lUq3pnZNsv6d6Ih8NsjcKt3Aj3AfCkG-5EN6C7Rd4-f6S_HTXC55k84fdoA"
+      },
+      {
+        "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRUTo_ueliUf1Ua0eM-z6K30gchbnCAPZMGNocMK2WvJYcrgxAcukz5qilOi8"
+      },
+      {
+        "title": "Over-65s will outnumber under-18s in the UK for the first time",
+        "source": "This is Money",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBbVkM25KR_UBhnmUXq7usft3XMzjiRbcLlFAmuIT2igFgzFgeDfEdCr8cdQQ"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "ceaf3d163d8993b8",
+  "created_at": "2026-12-30T13:31:35.042899+05:30",
+  "image": {
+    "path": "images/ceaf3d163d8993b8.jpg",
+    "image_version": 18,
+    "alt": "UK population projected to shrink by 2027",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

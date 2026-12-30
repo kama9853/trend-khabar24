@@ -1,0 +1,66 @@
+{
+  "title": "Alexandr Wang, responsable de l'IA chez Meta, présente ses excuses après des propos polémiques",
+  "description": "Le responsable de l'intelligence artificielle chez Meta, Alexandr Wang, a présenté des excuses suite à la diffusion d'enregistrements où il tenait des propos dénigrants sur l'humanité.",
+  "category": "Technologie",
+  "image_query": "Alexandr Wang Meta AI portrait",
+  "keywords": [
+    "Alexandr Wang Meta",
+    "polémique Alexandr Wang",
+    "intelligence artificielle Meta",
+    "excuses Alexandr Wang"
+  ],
+  "paragraphs": [
+    "Alexandr Wang, responsable de l'intelligence artificielle chez Meta, a présenté des excuses publiques après la fuite d'enregistrements audio provenant d'une retraite privée. Selon le New York Times et CNN, il y tenait des propos insultants envers les humains, suggérant que l'intelligence artificielle finirait par les remplacer.",
+    "Ces déclarations ont suscité une vive controverse, poussant le dirigeant à s'expliquer sur ses commentaires. Si les médias ont largement relayé cette polémique, d'autres sources comme Nacionale se sont également penchées sur les réflexions plus larges d'Alexandr Wang concernant la redistribution des richesses générées par l'IA, en faisant référence au modèle norvégien."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+    },
+    {
+      "title": "CNN - Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+      "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "alexandr wang",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8OW00LrJLdIMDsfImCPEOypAbbt89qljYU52LzvpWFXINR3BTFYthxo70_R8",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8OW00LrJLdIMDsfImCPEOypAbbt89qljYU52LzvpWFXINR3BTFYthxo70_R8"
+      },
+      {
+        "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+        "source": "CNN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpgWyTanHsWK83U5XoYChnELHh_K5XK_vcYXbF9KXziKlO7wn340IyTaF1-YA"
+      },
+      {
+        "title": "What did Alexandr Wang mean by 'like Norway'? How Norway shares its oil wealth, and what AI money might copy",
+        "source": "Nacionale",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ0EDlE8axkJIoll5OpUg1zBKnX73O7y7AF3jGsHJlzGTbjCQl_ucOUtPn8qQ"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "706d8f299ac69564",
+  "created_at": "2026-12-30T13:32:11.183599+05:30"
+}

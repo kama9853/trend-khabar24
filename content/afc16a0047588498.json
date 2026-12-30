@@ -1,0 +1,77 @@
+{
+  "title": "Google confirma el robo de código de sus modelos de IA Gemini tras un ciberataque",
+  "description": "Google ha reportado un ciberataque ocurrido durante la Navidad en el que fueron sustraídos fragmentos de código vinculados a sus modelos de inteligencia artificial Gemini.",
+  "category": "Tecnología",
+  "image_query": "Google Gemini logo, cybersecurity data breach, server room",
+  "keywords": [
+    "Google hackeado",
+    "robo código Gemini",
+    "ciberataque Google",
+    "seguridad IA Google",
+    "brecha de seguridad Google"
+  ],
+  "paragraphs": [
+    "Google ha confirmado que sufrió un ciberataque durante el periodo navideño, resultando en la sustracción de código relacionado con sus modelos de inteligencia artificial Gemini. Según reportes de medios como la BBC, The Guardian y Reuters, el incidente afectó a un entorno de pruebas de la compañía.",
+    "La empresa tecnológica ha señalado que el acceso no autorizado permitió a los atacantes obtener fragmentos de código de vanguardia. Este suceso ha puesto de relieve los riesgos de seguridad en el desarrollo de tecnologías de IA, aunque Google ya ha iniciado las investigaciones pertinentes para evaluar el alcance del incidente."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "BBC - Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
+    },
+    {
+      "title": "The Guardian - Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    },
+    {
+      "title": "Reuters - Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+    },
+    {
+      "title": "El Universal - Google sufre ciberataque y hackers roban código de modelos de Gemini; el ataque informático ocurrió en Navidad - El Universal",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRFByczg0SzQxLXdrNGJHcjd6SWE2LWM5SE5rdjFBYl9qNkFobUpWbVlETmEzSzQyVWdfSldxeGxHNUtkRXJJVTZESmdEX1NVTGhjSW8wTDBRNS1wN2ptZGFMbXA0dFExcUpqRl9BOHhQeURUV1l4UHJrWVJLN09UZktoOWF4X3FPWGZNejh0d0M2TDZHQWh0bUx2dTlReHVCWmZtSWhuWlhJbmFGN0ZnU20tZjVzcHd5Rm1CSDBEVHN6aldkbzc4cE9vUkZmdWp4UU14UFZiOGRLVDlJNFk5Zl9uSEfSAfgBQVVfeXFMUGlncFdiNTBUVGZIM3BHMFdhb3Q4U3BEckQ2U0FYTUJRUzU0aWJXOXR0UU5nbTZVT1pjXzduMVpueFJKZEFvM3ZFdUFVZDRldWh2MHo5Z251MHNFMnM3SFE3ZDU0aW45anVIUVoyZVY1bDhiQk1pV1hZbXhuVkg5V0RHOU16LVZzZW1NeFZQb0REOGswLWVOcW1PN2d3N3VONjd6bHpyTmZ1aWFPX3FSWk9UcW9fdjNDc0QzM0I1eEF0cU81NXFacGRBODZjU05KdWRlM0J3ZUtJNERwT084ZEljeXppSmZDMGpRcU13ZUxtaEpTTlU1MTI?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google hacked",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 23:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0kQEgY2z_2CQN2iwuX8h20f3SKoGJ_mfkJ9TePyCuP78IoqDC6_WgJV7fYvs",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0kQEgY2z_2CQN2iwuX8h20f3SKoGJ_mfkJ9TePyCuP78IoqDC6_WgJV7fYvs"
+      },
+      {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT2-UpTXZ1muT9HFSI3_Ki3d8Oq0e4oSU0u2PTsy9WgVyjNiJYycyHS1b6jc8"
+      },
+      {
+        "title": "Google says hacker stole code of two Gemini AI models in data breach",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLHpUKEDhWrTYTqSMVqwcpPIDDVivRrK_oRbYgtRCCIjOMpJ5ufpFQbaHSKYk"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "afc16a0047588498",
+  "created_at": "2026-12-30T13:28:47.291923+05:30"
+}
