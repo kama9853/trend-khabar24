@@ -1,0 +1,77 @@
+{
+  "title": "KI-Vorwürfe gegen Autor Kailum Graves: Werke aus Publikationen entfernt",
+  "description": "Der australische Autor Kailum Graves sieht sich mit Vorwürfen konfrontiert, generative KI für seine literarischen Texte genutzt zu haben. Verlage haben erste Werke bereits entfernt.",
+  "category": "Kultur",
+  "image_query": "Kailum Graves author, literature, artificial intelligence, book writing",
+  "keywords": [
+    "Kailum Graves",
+    "KI in der Literatur",
+    "Kailum Graves Vorwürfe",
+    "generative KI Autor",
+    "Literaturpreise KI"
+  ],
+  "paragraphs": [
+    "Der australische Autor Kailum Graves, der im vergangenen Jahr mehrere Literaturpreise für sein Debütwerk erhielt, steht derzeit im Zentrum einer Kontroverse. Wie unter anderem die BBC und The Guardian berichten, wird dem Schriftsteller vorgeworfen, in großem Umfang generative Künstliche Intelligenz für seine Texte verwendet zu haben.",
+    "Infolge dieser Anschuldigungen haben erste Magazine damit begonnen, Beiträge von Graves aus ihrem Programm zu entfernen. Wie der Sydney Morning Herald berichtet, weist der Autor die Vorwürfe zurück. Aktuell wird zudem geprüft, inwiefern die ihm verliehenen Literaturpreise, darunter der Furphy-Preis, von der Debatte betroffen sind."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "BBC - AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.com/news/articles/cjy55nv46xzpo"
+    },
+    {
+      "title": "The Guardian - Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+    },
+    {
+      "title": "SMH.com.au - Award-winning Brisbane author denies using AI after work pulled by publisher",
+      "url": "https://www.smh.com.au/national/queensland/brisbane-author-s-work-pulled-by-publisher-amid-ai-allegations-20261229-p61p6y.html"
+    },
+    {
+      "title": "Around Prague - Kailum Graves und die KI-Vorwürfe: Furphy-Preis wird geprüft - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmVkUWx2TmUwXy12U215Q0dzemFuN3ZSMllaM1VxU1pnV2t5WHhqVHRseE1pcTFpaXo5ODFYbUgzLWU1STBWRko5U2laamd2a1liSVhUTDRXM3A1VFBHMmFqUVhzYlBnZzVBSktBOW1hejBuenpOWkpweXRWeUpqSmRnUHNHS1dHNVgzaXpHRHBFWkIzTERGaEdRM18ybUdFdElJYW9KR0hvR1E3Q192a3Z3?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kailum graves",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAcFTyGc1V-tFJ8CCpK4RIMJpiN7pOs24slnEjp3K8B1g2-Bm1l17uESfU4u0",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAcFTyGc1V-tFJ8CCpK4RIMJpiN7pOs24slnEjp3K8B1g2-Bm1l17uESfU4u0"
+      },
+      {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI36JL2jq-h5WgIkS7rQJtYZGHCkwzpA-u_NkCdrvi0TVNop-RVbLKvAB2yL0"
+      },
+      {
+        "title": "Award-winning Brisbane author denies using AI after work pulled by publisher",
+        "source": "SMH.com.au",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRynilsH-6FHiJgUXQrKv06RWJpZPCIt8qxmdTMVsZ87j0Yv2bYnmTYXT0qBXM"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "78974bc6f27f1b1d",
+  "created_at": "2026-12-30T14:26:52.468124+05:30"
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Alerte à la bombe sur un vol Frontier Airlines à New York",
+  "description": "Les passagers d'un avion de la compagnie Frontier Airlines ont été contraints de débarquer à l'aéroport de New York suite à une alerte à la bombe.",
+  "category": "Actualités internationales",
+  "image_query": "Frontier Airlines airplane at airport, emergency vehicles, airport security",
+  "keywords": [
+    "alerte à la bombe",
+    "Frontier Airlines",
+    "aéroport New York",
+    "évacuation avion"
+  ],
+  "paragraphs": [
+    "Les passagers d'un avion de la compagnie Frontier Airlines ont dû être évacués à l'aéroport de New York après le déclenchement d'une alerte à la bombe. Selon plusieurs sources, dont Le Figaro et Boursorama, l'alerte mentionnait la présence potentielle d'explosifs à bord de l'appareil.",
+    "L'incident a nécessité une intervention immédiate des autorités pour sécuriser l'avion et procéder aux fouilles nécessaires. Le Midi Libre rapporte que les passagers ont été contraints de débarquer en plein vol suite à ces menaces, confirmant une situation d'urgence prise en charge par les services aéroportuaires."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Le Figaro - Les passagers d’un avion forcés de débarquer à New York après une alerte à la bombe mentionnant plusieurs explosifs à bord",
+      "url": "https://www.lefigaro.fr/international/les-passagers-d-un-avion-forces-de-debarquer-a-new-york-apres-une-alerte-a-la-bombe-mentionnant-plusieurs-explosifs-a-bord-20261229"
+    },
+    {
+      "title": "Boursorama - Une alerte à la bombe entraîne l'évacuation d'un avion de Frontier Airlines à l'aéroport de New York",
+      "url": "https://www.boursorama.com/bourse/actualites/une-alerte-a-la-bombe-entraine-l-evacuation-d-un-avion-de-frontier-airlines-a-l-aeroport-de-new-york-66c5cfd2ed8976d9443173cce4bdc5d0"
+    },
+    {
+      "title": "Yahoo Actualités - Un avion de Frontier Airlines a été fouillé à New York après une alerte à la bombe",
+      "url": "https://fr.news.yahoo.com/avion-frontier-airlines-%C3%A9t%C3%A9-fouill%C3%A9-041124958.html"
+    },
+    {
+      "title": "Midi Libre - \"Cinq à six bombes à bord de notre appareil\" : les passagers d’un avion contraints de débarquer après une alerte en plein vol - Midi Libre",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMXIwWW9jMFEwODhfMDF1ZDZyZUlqazZVQWxoODdGQjMweWxCY1VyaFRHdWY0WXBmcFljTTg2MnVIbjR3UzhSS3ViYXhvZU1XeGFXUGFkRzR6OEJDdnM3VlZHQmh4WkpjbklPbi1md0ZacTB2RUxtRHpiRnpLWmp2RTRCUkFTdTZPU2hvenpWTWIyaHBqRGdmR1JmUWJua3lEVnNPSFhaVl9uV3kwb2NfWHhyWXhDaGJwamlsMnFJNG52SmV5STh5eDkySkRnWV92SG5FVFZYbkxlVmdDb2tOLV9kNVgwVjRxNFhJYkhScEFvZjQxck44YWxORWdRZw?oc=5"
+    },
+    {
+      "title": "TradingView - Une alerte à la bombe entraîne l'évacuation d'un avion de Frontier Airlines à l'aéroport de New York - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ONXNhbjVhdWJ0S2o5Vjc0MlRtNUEzMmxhT1hQSXBndnVOMlZtaEh4TzB5RkI0RnZKVGpJa24xalJ2cWxiZC1BNHJtdUJzUjByZDNuQkRBMnBDaFRWTm1EZy1SRjRKZWs2VUFBbVZxN2EwN2wyVVY0?oc=5"
+    },
+    {
+      "title": "Le Journal de Montréal - Un avion de Frontier Airlines évacué à l’aéroport LaGuardia après une alerte à la bombe - Le Journal de Montréal",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUS1WQ3luanJ5cWtVTGc1REJUN0dUNlNfSGVjc0swVFZONm92bG5uejJrRmMwdFJ6cEowSDN3bFRsTWthRWRydkp0ME5xWk0zcG9mZFVuWVRnSTFyNkw2MnVvUndraWZLTTJNRkdsWXJ0OHJ6YmIxQWVpV3plNVdJTkd0RURlVWc4dEVEUXhFTmRtNFB5V3NFSEpmcUdqVEVZQ0RGTGtDVzJoaFNWTFIwZ0lYMUtmejhkN2dxR0dNaXVYYllOYzFuODN2TQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bombe",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHm4OiE3x2jMvXM0yg5i9sZpMJ9YTbSClKVz78_f_G_O6KrkYKReC-LnAbTc",
+    "source": "Le Figaro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Les passagers d’un avion forcés de débarquer à New York après une alerte à la bombe mentionnant plusieurs explosifs à bord",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHm4OiE3x2jMvXM0yg5i9sZpMJ9YTbSClKVz78_f_G_O6KrkYKReC-LnAbTc"
+      },
+      {
+        "title": "Un avion de Frontier Airlines a été fouillé à New York après une alerte à la bombe",
+        "source": "Yahoo Actualités",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrgGOKs_UvqZlG8kxdyKpInbiicsISkwEiPKfi7jDYsF02HBgXU0XxfdKhvuQ"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "352f1f7989ba9afa",
+  "created_at": "2026-12-30T14:22:03.719089+05:30"
+}

@@ -1,33 +1,37 @@
 {
-  "title": "التحالف يعترض هجمات جوية للحوثيين باتجاه السعودية",
-  "description": "أعلن التحالف العربي عن اعتراض صاروخ وطائرات مسيرة أطلقها الحوثيون باتجاه المملكة العربية السعودية، في ظل استمرار التوترات الأمنية.",
-  "category": "أخبار أمنية",
-  "image_query": "Saudi Arabia defense system, military interception, Patriot missile",
+  "title": "التحالف يعلن اعتراض هجمات جوية حوثية استهدفت المملكة",
+  "description": "أعلن التحالف العربي عن اعتراض وتدمير صواريخ كروز وطائرات مسيرة أطلقها الحوثيون باتجاه المملكة العربية السعودية، وسط تأكيدات رسمية بمواصلة الدفاع عن أمن البلاد.",
+  "category": "أخبار سياسية",
+  "image_query": "Saudi Arabia air defense system, Houthi missile attack aftermath, Saudi coalition military",
   "keywords": [
-    "التحالف العربي",
-    "الحوثيون",
-    "السعودية",
-    "اعتراض صاروخ",
-    "طائرات مسيرة"
+    "هجمات الحوثيين على السعودية",
+    "اعتراض صواريخ حوثية",
+    "أمن المملكة العربية السعودية",
+    "التحالف العربي"
   ],
   "paragraphs": [
-    "أفادت تقارير إخبارية نقلاً عن الجزيرة نت، أن قوات التحالف العربي نجحت في اعتراض صاروخ باليستي وطائرتين مسيرتين أطلقها الحوثيون باتجاه الأراضي السعودية.",
-    "كما أشارت تقارير إضافية من المهرية نت إلى استهداف الحوثيين لمعسكر سعودي، حيث تمكن التحالف من اعتراض الطائرة المسيرة المستخدمة في الهجوم، دون ورود تفاصيل إضافية حول وقوع إصابات أو أضرار مادية."
+    "أعلن التحالف العربي عن نجاح قوات الدفاع الجوي في اعتراض وتدمير صاروخين من نوع كروز وطائرتين مسيرتين تم إطلاقهما باتجاه المملكة العربية السعودية، وذلك وفقاً لما أوردته صحيفة صراحة الإلكترونية.",
+    "يأتي هذا في وقت أكد فيه مجلس الوزراء السعودي التزام المملكة بمواصلة الدفاع عن أمنها واستقرارها بكل حزم، في ظل استمرار التهديدات التي تستهدف منشآت الطاقة والمناطق الحيوية، وفقاً لتقارير إعلامية متطابقة."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    6,
+    8,
+    10,
     11
   ],
   "sources": [
     {
-      "title": "الجزيرة نت - التحالف يعترض صاروخا ومُسيرتين أطلقها الحوثيون باتجاه السعودية - الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTXNQM3dCcU8wVFFaYkFVeExZYVVlUVVxR2FIS2k4V1VqUXFLdEdLZEhodi1fcVFvTk94OWlqVk1OY0EwYXlzdzlaYUZXbFJ4SGR3QWpwRy1kMVVfU3ZseGFldVJFSF96c01fcVFaa0JPMXFZeXdicjZRWkVlYWtrQ185NGg3cUY3X0hGUGhKQVFlTnJlaDVtOS03dmlUOElRakdEZlgxT0UzS2VmNDBJdk1Gb2dkbXUwN2tkR0NhS1ZMN2hlTEZBbWlJeEh0ZGdiVWF0QUhtUXlMSFJUUUtXdlFVMjBQU3ZrenZJVEp5a01QdXhWN1pBbEg4ZEZqd09pUjFIQVZETHp3Wl9yNWdvQTQ5ZENSN0FuRHdWMUNDZDlUWVFiTTdxbmVCQVNMMW40MVdwSDJDbHR2d2V1OHY4Y185VU93ZVY1SHB4T2dXMW5XdEE?oc=5"
+      "title": "صحيفة صراحة الإلكترونية - التحالف: اعتراض وتدمير صاروخين من نوع كروز وطائرتين مسيرتين أُطلقت باتجاه المملكة - صحيفة صراحة الإلكترونية",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPX0VRS1hlWDFpckQ5bzVmai1sUkw4ZWRNaElEQjA1T2pFRFVRWFZ6U1JSUDVnLUpvbWxGZVBCYVZtdHRvUlphSmZCTFVqc0N1aGZJWUVwaFYwejQ4eXBETm1JTzFqbnVZVWViVG9uZ2xVX19wYVcyLUp1eUR2TWJIMmk1bmZ1MTZBVU90S1FHbnVqRVJ0OGh2d212WkJEWUhRdDZTUjlVZ2hWemZ6NmRidWdZYTQybXp4X0JrM1E3TmNBU1Y5Rzl3cC1scjhzcXN3Nm84UHNWa21DejIwVGJRUnFEQk45Snh1eTRUZG05OHhpQ1ExVVhEUmhaRXNkcjVpUFpOTjZQQzZncGtNdjBaSmwtX0JocFQwRy1HMkpRcnphcUczTEgtM2R1bjFSY2pmUXdhdkYwdzlCNFJ4QjJpeHh5cw?oc=5"
     },
     {
-      "title": "المهرية نت - Houthis Target Saudi Camp; Coalition Intercepts Drone - المهرية نت",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzZWcnI2T1dsMG9QWjhNc3pLX3AwTHUxbFhTYWd1cjc2WThXVHlUcHBwMmV4Y1FsNERRbFVreDl2RERJeW4xSm1vVGw2cnFUcS1ibTVnQjVqWkNnVnUxWTM1bFcwalkzdmhzS3RRandnN2RsNTlEV1JMbjgtVG1iT1p6b1lXM3M?oc=5"
+      "title": "شبكة يافا الإخبارية - Saudi Cabinet: We will continue to defend the Kingdom's security resolutely - Yaffa News Network - شبكة يافا الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwdmt1V01HQXZDUUxRbV8tdDg5Umc4RWtsSTdfR280RWZQTjRIbkdPUjhDR3JhZ1Y5X3FwcFdVN0pwTXg2WjJHMldMeFlIQTQx?oc=5"
+    },
+    {
+      "title": "Oz Arab Media - الحوثيون يعلنون استهداف منشآت طاقة سعودية ويحذرون الموانئ - Oz Arab Media",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOUjhocklyLVpLZ1IxSjRMMTVEVEhJN1pkYzhGVldmUXZIc045U2RPOEpfX2ZiTGZNWmlyaWhHQkl3NE5uQ095LWhIcjNKRC1GRXBuVUFUUjVFVm5IdTROVVFaVFB0Z3dMVnJnbXNDSGtkUlBUOUpVbVV5N2hNUU83MWFfY3hwYmJnN21sdUIwVGR6YTY1Z2cwV1ByWmhLaVBCell4cGd1SHVhREVpTEdsX1lSWTI5NmFWT1NiX2IwaEtuZXVuV3RrSDFIQzg3ZHVqbkIxS0FKSm01WFZObjZNYzFJaXlZM001c0xmYVZoQ1NaTy1zTlNKeEluVlA2Z3AtaDB1Qk4ya3ZkblhVVzNvTUQ2TTRZVHNMaE1TWDR6SWNlRE8xZTRmeFc4d3NtVFg5LXBPLTYtRmp0aHJaOEs2Rw?oc=5"
     }
   ],
   "published": false,
@@ -38,30 +42,30 @@
   "topic": "সৌদি আরব",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Wed, 23 Dec 2026 10:10:00 -0800",
+  "trend_date": "Tue, 29 Dec 2026 23:40:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVBvFnvt83Le_mwaoZ0uDgtdewqEyo0M6S5rBLASzT9QcgWE0IWJGl-uDmw-0",
-    "source": "thenews24.com",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8bQski4hyMJjCkUfdtK9R-Q-eVD8yhJIVr_EiaM5MiBO0iEicvR_AmaKPQGg",
+    "source": "দৈনিক ইনকিলাব",
     "publish_allowed": false,
     "related": [
       {
-        "title": "যৌথভাবে যুদ্ধবিমান ও ড্রোন উৎপাদন করতে চায় সৌদি-তুরস্ক",
-        "source": "thenews24.com",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVBvFnvt83Le_mwaoZ0uDgtdewqEyo0M6S5rBLASzT9QcgWE0IWJGl-uDmw-0"
+        "title": "রিয়াদে হুথিদের ক্ষেপণাস্ত্র হামলার নিন্দা জানাল বাংলাদেশ",
+        "source": "দৈনিক ইনকিলাব",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8bQski4hyMJjCkUfdtK9R-Q-eVD8yhJIVr_EiaM5MiBO0iEicvR_AmaKPQGg"
       },
       {
-        "title": "যুদ্ধবিমান ও ড্রোন যৌথভাবে তৈরি করতে চায় তুরস্ক ও সৌদি আরব",
+        "title": "সৌদিতে ক্ষেপণাস্ত্রের ধ্বংসাবশেষে নিহত ২, বাংলাদেশীসহ আহত ২৪",
+        "source": "Barishal Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK14QkHG5LC-chU0rsMDy2ktlQcxoX-v_J6HtPi17cEwzgmDYVfw5qqYhXlxM"
+      },
+      {
+        "title": "রিয়াদে হুথি‌দের হামলায় এক বাংলাদেশি আহত, তীব্র নিন্দা ঢাকার",
         "source": "দৈনিক এদিন",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ4b79ezDtb9g3yiM3gdAIOrb3Pu9F-dF2goS_1mr2xh8su95t5w12y2hJGCc"
-      },
-      {
-        "title": "যৌথ অস্ত্র উৎপাদনের আলোচনায় দুই প্রভাবশালী মুসলিম দেশ",
-        "source": "Bangla Tribune",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOrqMzDlbaPeEU58nFh19dEVEeKDhC8P8B30IUzg85E6wTfSOxr2vNftyTLe0"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRPphaUkPpAPU60Rz1eof1pmh70SKK0g6PBOF6pVNx2CLQ34FiwdXHJqkHbDc"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2026-12-30",
   "slug": "a94254de7da24dc6",
-  "created_at": "2026-12-24T00:28:06.155152+05:30"
+  "created_at": "2026-12-30T14:24:45.433174+05:30"
 }

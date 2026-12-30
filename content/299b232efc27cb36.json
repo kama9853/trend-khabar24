@@ -1,0 +1,81 @@
+{
+  "title": "UKHSA issues cold weather health alert for England",
+  "description": "The UK Health Security Agency has issued a yellow cold weather health alert across England as temperatures are forecast to drop significantly.",
+  "category": "Health",
+  "image_query": "UK Health Security Agency UKHSA sign, winter weather UK, snow and ice, cold weather warning",
+  "keywords": [
+    "UKHSA cold weather alert",
+    "cold weather health alert England",
+    "yellow weather warning UK",
+    "UK winter health advice"
+  ],
+  "paragraphs": [
+    "The UK Health Security Agency (UKHSA) has issued a yellow cold weather health alert covering all regions of England. The alert comes as the country faces a period of plunging temperatures and a cold snap, prompting authorities to urge residents to take necessary precautions.",
+    "Regional reports confirm that the alert is in effect across multiple areas, including the South East, Norfolk, West Sussex, and Essex. Health officials are advising the public to prepare for the freezing conditions as temperatures are expected to remain low."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "BBC - Cold weather health alert issued across South East",
+      "url": "https://www.bbc.co.uk/news/articles/ck4ggm7d0erpo"
+    },
+    {
+      "title": "EDP24 - Cold-health alert issued for Norfolk as temperatures plunge amid cold snap",
+      "url": "https://www.edp24.co.uk/news/26852571.yellow-cold-health-alert-issued-norfolk-amid-cold-snap/"
+    },
+    {
+      "title": "SussexWorld - Cold health alert issued across West Sussex as residents urged to take precautions",
+      "url": "https://www.sussexexpress.co.uk/news/weather/cold-health-alert-issued-across-west-sussex-as-residents-urged-to-take-precautions-9531240"
+    },
+    {
+      "title": "The Independent - Cold weather health alert is issued for all areas of England - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWVaZnF4di1CWlRkbGVzVEJ3Ykl5UmR0OXY2cHZhWl9aemlRRUU5VlBadVRtNENxSFdnYk0zb2lBaVBFb3RPSGdXZmJoNS1fYjdpUHBwUXAzaGhITUhjMzhOQ2ZMTmQzeHF3MDFBc1l5X2VkTGZLRU5MeVdRdEJzQ3U5b1pYNnhTTVo2VHp0cTlsX3Jj?oc=5"
+    },
+    {
+      "title": "https://www.essexcountynews.co.uk/ - Cold health alert issued for Essex as temperatures set to plunge below freezing - https://www.essexcountynews.co.uk/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjVsUUJObkxCVEFKRS1xSV9nMHNQT1ZBT0FJazRuYlNWa0dOalcyVW9jQlRodHZGUUJpUlJ0VG8wZTAxVXBmUUV6US1kX1l0OU5XMG9ieXlhd0cydUszMnlpR08yS2t6cGpQS1pFSTZJMzFOM2Y2ejBVdEg2V0hfcGUzZ092bzBiN2NnbUFFVkhKdDJaNFVOX3NEMjc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ukhsa cold weather alert",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6XSzjCDAz7bgSFmlNcd0ePuNM0J1hxSEi1gClWsrH9XL-i-UdnGCr56XQ0os",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cold weather health alert issued across South East",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6XSzjCDAz7bgSFmlNcd0ePuNM0J1hxSEi1gClWsrH9XL-i-UdnGCr56XQ0os"
+      },
+      {
+        "title": "Cold-health alert issued for Norfolk as temperatures plunge amid cold snap",
+        "source": "EDP24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEi4XDKDkiIiiJVfMCM-HNoQniOJYM5f1pVUxaLzHhs0nV4U0KZ_qtZmlOS5s"
+      },
+      {
+        "title": "Cold health alert issued across West Sussex as residents urged to take precautions",
+        "source": "SussexWorld",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjLykfst9hvmjQNCn1B5JPdJuJs3Hz_RTwLRmrBgUwZAeHQU-enaNt-s8NKrw"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "299b232efc27cb36",
+  "created_at": "2026-12-30T14:21:37.691885+05:30"
+}

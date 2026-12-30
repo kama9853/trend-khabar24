@@ -1,0 +1,76 @@
+{
+  "title": "Fermeture administrative du restaurant Master Poulet à Villeurbanne pour travail dissimulé",
+  "description": "Le restaurant Master Poulet de Villeurbanne a été contraint de fermer ses portes pour une durée d'un mois suite à la découverte de plusieurs cas de travail dissimulé.",
+  "category": "Faits divers",
+  "image_query": "fast food restaurant exterior, police tape, Villeurbanne street",
+  "keywords": [
+    "Master Poulet Villeurbanne",
+    "fermeture administrative Villeurbanne",
+    "travail dissimulé restaurant",
+    "contrôle préfecture Villeurbanne"
+  ],
+  "paragraphs": [
+    "Le restaurant Master Poulet, situé à Villeurbanne, fait l'objet d'une fermeture administrative d'une durée d'un mois. Cette décision fait suite à un contrôle ayant mis en évidence des pratiques de travail dissimulé au sein de l'établissement.",
+    "Selon les informations rapportées par plusieurs médias, dont Le Figaro et Le Progrès, au moins six salariés non déclarés ont été identifiés lors de l'inspection. Les rapports mentionnent également des conditions de rémunération irrégulières, incluant des paiements en espèces et la présence d'un « stagiaire » rémunéré à hauteur de 5 euros de l'heure."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "La Voix du Nord - Un Master Poulet fermé par la préfecture : les employés « au black » étaient payés 1450 euros en virements",
+      "url": "https://www.lavoixdunord.fr/1767589/article/2026-12-29/un-master-poulet-ferme-par-la-prefecture-les-employes-au-black-etaient-payes"
+    },
+    {
+      "title": "Le Figaro - Travail dissimulé de salariés afghans : le restaurant Master Poulet de Villeurbanne fermé pour un mois",
+      "url": "https://www.lefigaro.fr/lyon/travail-dissimule-de-salaries-afghans-le-restaurant-master-poulet-de-villeurbanne-ferme-pour-un-mois-20261229"
+    },
+    {
+      "title": "Actu.fr - Un \"stagiaire\" à 5 euros de l'heure à la caisse : ce Master Poulet fermé pour travail dissimulé près de Lyon",
+      "url": "https://actu.fr/auvergne-rhone-alpes/villeurbanne_69266/un-stagiaire-a-5-euros-de-l-heure-a-la-caisse-ce-master-poulet-ferme-pour-travail-dissimule-pres-de-lyon_65229917.html"
+    },
+    {
+      "title": "Le Progrès - Au moins six salariés non déclarés : le fast-food Master Poulet de Villeurbanne contraint de baisser le rideau un mois - Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGZvYnZheG4wY0tTMllXclB3aFVQQXFzXzRpZ29RVDBfQWNmcWpUOUt2UG9fTG80X0RzOFJNOG5qVWhQa3NleVRlLWk5QWJMMnRiWXFRdmlYNnBPZW1mcDg4OFowWmNiODhXQ1Mxd0VZRnZPcGZfZ3FSYmtVaW5NNDFlRzctZ1dDWTdwdDJ3djJzaTd4MWlmZ1lySy1USzhzLVQyQWI2VXZUVmJuRjI5amRGQ19TelNIaHpPTnNfZ2tzcW82UHVodkdEaVFWTUtzQmxwUjllUkh1MVpBUnc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "master poulet - villeurbanne",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Tue, 29 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Clwp9xSvWkzzOXKrFGWg16mkWMwZ7m6rThe4FqObCFBcKWzr01dVdYbtVRc",
+    "source": "La Voix du Nord",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un Master Poulet fermé par la préfecture : les employés « au black » étaient payés 1450 euros en virements",
+        "source": "La Voix du Nord",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Clwp9xSvWkzzOXKrFGWg16mkWMwZ7m6rThe4FqObCFBcKWzr01dVdYbtVRc"
+      },
+      {
+        "title": "Travail dissimulé de salariés afghans : le restaurant Master Poulet de Villeurbanne fermé pour un mois",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-vosY5uA0TYRlXQ2L8HS9wLEIPnR-TygXWUURAAkZFl8PDnouSqUi_DtMap8"
+      },
+      {
+        "title": "Un \"stagiaire\" à 5 euros de l'heure à la caisse : ce Master Poulet fermé pour travail dissimulé près de Lyon",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGOjeBwmuCN29Zra99ruSu1w0Qf6H_4W5cfam9r3OjhUH4XDzwQpPN9m6vWZE"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "293a49677d883cac",
+  "created_at": "2026-12-30T14:27:25.147907+05:30"
+}

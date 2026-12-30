@@ -1,0 +1,84 @@
+{
+  "title": "Licenciement abusif : un salarié obtient 35 000 euros après avoir utilisé un véhicule de service",
+  "description": "Un salarié licencié pour avoir utilisé un véhicule de service en raison d'une panne de sa voiture personnelle a obtenu 35 000 euros d'indemnités devant la justice.",
+  "category": "Justice",
+  "image_query": "car keys, legal gavel, company car",
+  "keywords": [
+    "véhicule de service",
+    "licenciement abusif",
+    "indemnités prud'hommes",
+    "utilisation véhicule professionnel"
+  ],
+  "paragraphs": [
+    "Un salarié a obtenu gain de cause devant la justice après avoir été licencié pour avoir utilisé le véhicule de service de son entreprise. L'homme avait emprunté la voiture professionnelle suite à une panne de son propre véhicule le 31 décembre.",
+    "Selon les informations rapportées par L'Indépendant et Cadremploi, le tribunal a tranché en faveur du salarié, condamnant l'employeur à lui verser 35 000 euros d'indemnités pour ce licenciement jugé injustifié."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "L'Indépendant - Sa voiture ne démarre pas, il prend le véhicule de service du travail : son employeur le vire mais le salarié parvient à obtenir 35 000 euros d'indemnités devant la justice",
+      "url": "https://www.lindependant.fr/2026/12/30/sa-voiture-ne-demarre-pas-il-prend-le-vehicule-de-service-du-travail-son-employeur-le-vire-mais-le-salarie-parvient-a-obtenir-35-000-euros-dindemnites-13723974.php"
+    },
+    {
+      "title": "Cadremploi - Sa voiture tombe en panne le 31 décembre, il emprunte celle de son employeur : licencié, il obtient 35 000 euros en justice",
+      "url": "https://www.cadremploi.fr/actualites-emploi/463-article-panne-voiture/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "véhicule",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Wed, 30 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbtsdDqE7W7ZTvO75E5TxpzwCeVHJH-eIUEnTlKZp3nZ7xv-cnOMdalYKmjD0",
+    "source": "L'Indépendant",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sa voiture ne démarre pas, il prend le véhicule de service du travail : son employeur le vire mais le salarié parvient à obtenir 35 000 euros d'indemnités devant la justice",
+        "source": "L'Indépendant",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbtsdDqE7W7ZTvO75E5TxpzwCeVHJH-eIUEnTlKZp3nZ7xv-cnOMdalYKmjD0"
+      },
+      {
+        "title": "Sa voiture tombe en panne le 31 décembre, il emprunte celle de son employeur : licencié, il obtient 35 000 euros en justice",
+        "source": "Cadremploi",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7yHaHfikuhDr2sSISNYnFk1SLhuL7IkmGmpJu8SE_AbjZH6S_KJSYmuQVj3g"
+      },
+      {
+        "title": "À partir de ce mercredi, vous pouvez conduire de nouveaux véhicules avec votre permis B",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ81prszT6L_Tsf6LzARiQ_e_Nop3VGBfucFF-VzUhS6upkc25wZVcGHI-5C0"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "a1bcd9fe2b01f064",
+  "created_at": "2026-12-30T14:14:47.719442+05:30",
+  "image": {
+    "path": "images/a1bcd9fe2b01f064.jpg",
+    "image_version": 18,
+    "alt": "Licenciement abusif : un salarié obtient 35 000 euros après avoir utilisé un véhicule de service",
+    "source": "L'Indépendant",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 169,
+    "output_width": 299,
+    "output_height": 169
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Google confirms theft of Gemini AI model code in cyber-attack",
+  "description": "Google has confirmed that hackers accessed and stole code linked to two of its Gemini AI models during a recent data breach.",
+  "category": "Technology",
+  "image_query": "Google logo, artificial intelligence, cybersecurity, server room",
+  "keywords": [
+    "Google Gemini AI hack",
+    "Google data breach",
+    "stolen AI code",
+    "Gemini AI models security"
+  ],
+  "paragraphs": [
+    "Google has confirmed that a cyber-attack resulted in the theft of code associated with two of its Gemini artificial intelligence models. The breach, which occurred over the Christmas period, has prompted an investigation into the incident.",
+    "While reports from various outlets including the BBC and Reuters confirm the theft of the proprietary code, the Financial Times reports that the FBI is investigating the matter. Concerns have been raised regarding the potential misuse of the stolen technology, with some analysts suggesting the code could be repurposed as cyberweapons."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    },
+    {
+      "title": "BBC - Google Says AI Code Stolen in Hack",
+      "url": "https://www.bbc.co.uk/iplayer/episode/l0059952/google-says-ai-code-stolen-in-hack"
+    },
+    {
+      "title": "Financial Times - FBI investigates theft of Google’s state of the art AI model",
+      "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Reuters - Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "google hack ai code stolen",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT2-UpTXZ1muT9HFSI3_Ki3d8Oq0e4oSU0u2PTsy9WgVyjNiJYycyHS1b6jc8",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT2-UpTXZ1muT9HFSI3_Ki3d8Oq0e4oSU0u2PTsy9WgVyjNiJYycyHS1b6jc8"
+      },
+      {
+        "title": "Google Says AI Code Stolen in Hack",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB57VnwmpyjajNe0RTYyTOKRZDSD5uIub9GaXXmzi2TTJ-dfzhrjGzYrVARdo"
+      },
+      {
+        "title": "FBI investigates theft of Google’s state of the art AI model",
+        "source": "Financial Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4qG8opoN0Sn59MjXbee037gObefsP8wIrKe5kGOuTm8l0rcDRwCAT5sACeyw"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "47c67c98d7772d94",
+  "created_at": "2026-12-30T14:25:19.317803+05:30"
+}

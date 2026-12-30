@@ -1,0 +1,94 @@
+{
+  "title": "Einbruch in Mosbach: Unbekannte entwenden 20 Kilogramm Roastbeef",
+  "description": "In einer Gaststätte in Mosbach kam es zu einem ungewöhnlichen Diebstahl. Unbekannte Täter entwendeten 20 Kilogramm Roastbeef aus den Räumlichkeiten.",
+  "category": "Kriminalität",
+  "image_query": "butcher shop meat display, police investigation scene, restaurant interior",
+  "keywords": [
+    "Mosbach Einbruch",
+    "Diebstahl Gaststätte Mosbach",
+    "20 Kilo Roastbeef gestohlen",
+    "Polizeimeldung Mosbach"
+  ],
+  "paragraphs": [
+    "Bei einem Einbruch in eine Gaststätte in Mosbach ist es zu einem kuriosen Diebstahl gekommen. Wie unter anderem der SWR und die Rhein-Neckar-Zeitung berichten, entwendeten unbekannte Täter 20 Kilogramm Roastbeef aus dem Betrieb.",
+    "Der Vorfall, der auch von weiteren Medien wie n-tv und der Welt aufgegriffen wurde, ereignete sich im Neckar-Odenwald-Kreis. Die Ermittlungen zu dem Einbruch dauern an."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "SWR - Proteinreiche Beute: Einbrecher stehlen 20 Kilo Roastbeef",
+      "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/mannheim/20-kilo-roastbeef-geklaut-in-mosbach-100.html"
+    },
+    {
+      "title": "n-tv.de - Baden-Württemberg: Diebe stehlen 20 Kilo Roastbeef aus Gaststätte",
+      "url": "https://www.n-tv.de/regionales/baden-wuerttemberg/Diebe-stehlen-20-Kilo-Roastbeef-aus-Gaststaette-id31688537.html"
+    },
+    {
+      "title": "Rhein-Neckar-Zeitung - Mosbach: Einbrecher stehlen 20 Kilogramm Roastbeef",
+      "url": "https://www.rnz.de/region/regionalticker/polizeiberichte_artikel,-Mosbach-Einbrecher-stehlen-20-Kilogramm-Roastbeef-_arid,2522323.html"
+    },
+    {
+      "title": "WELT - Diebe stehlen 20 Kilo Roastbeef aus Gaststätte - WELT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM2ZzSVhHMjZzXzRZaUVfRmQ3U0hHM1kxemgzY2lJYzhSQXNJUV9jajB1Wk1ad05GNkNWN0p4VDNpSkFFQUtxVVZvT3BuZGpfY3JhOEpmOGdoOEhodUhoQkcxOEQzZXJMTVN3X0hUbk8yMHFaTE9NeVp2Z1FBa1pxdFJ6SWFGUFlUQ1NObkRPSTVJNUUwa0pScnV0MzJuWXFtelMzOWFCM0xRNjZWb1lQa0lYTGxEWHpyRktyZTgtTXR2NTJ1aEhHdk5JVEpUeUk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mosbach",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Tue, 29 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwARSN9qVEGLskWtJBJTNvdV-cyqz2sZUZ0zNk8mq-ATKYwb1RCvoI8AYeWA8",
+    "source": "SWR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Proteinreiche Beute: Einbrecher stehlen 20 Kilo Roastbeef",
+        "source": "SWR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwARSN9qVEGLskWtJBJTNvdV-cyqz2sZUZ0zNk8mq-ATKYwb1RCvoI8AYeWA8"
+      },
+      {
+        "title": "Baden-Württemberg: Diebe stehlen 20 Kilo Roastbeef aus Gaststätte",
+        "source": "n-tv.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYqTralnYErzrirB8__X2NA8BAOUb2UcV3d2RgtIZIsl_ClDhXpV4kC6FkdpU"
+      },
+      {
+        "title": "Mosbach: Einbrecher stehlen 20 Kilogramm Roastbeef",
+        "source": "Rhein-Neckar-Zeitung",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWB0QwARO6XcpPKdN82md7dQCa98cytejrKBJ4qyVCEWW1RXNH9Ws4XmxXRp0"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "d13b0776abbc95fd",
+  "created_at": "2026-12-30T14:24:17.508282+05:30",
+  "image": {
+    "path": "images/d13b0776abbc95fd.jpg",
+    "image_version": 18,
+    "alt": "Einbruch in Mosbach: Unbekannte entwenden 20 Kilogramm Roastbeef",
+    "source": "SWR",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

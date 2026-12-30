@@ -1,0 +1,94 @@
+{
+  "title": "Baum stürzt in Hagen auf Regionalbahn: Keine Verletzten",
+  "description": "In Hagen ist ein Baum auf eine Regionalbahn gestürzt und hat eine Fensterscheibe durchschlagen. Es wurde niemand verletzt.",
+  "category": "Nachrichten",
+  "image_query": "train accident, fallen tree on train, railway incident, Hagen train station",
+  "keywords": [
+    "Hagen Baum Regionalbahn",
+    "Zugunfall Hagen",
+    "Regionalbahn Hagen Vorfall",
+    "Baum auf Zug Hagen"
+  ],
+  "paragraphs": [
+    "In Hagen kam es zu einem Zwischenfall im Bahnverkehr, als ein Baum auf eine Regionalbahn stürzte. Wie unter anderem der WDR und die Westfalenpost berichten, durchschlug der Baum dabei eine Fensterscheibe des Zuges.",
+    "Trotz des Schadens am Fahrzeug gab es laut übereinstimmenden Medienberichten, darunter auch Informationen der Tagesschau, keine Verletzten. Die Beteiligten kamen mit dem Schrecken davon."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "WDR - Riesiges Glück in Hagen: Baum stürzt auf Zug, verletzt wird niemand",
+      "url": "https://www1.wdr.de/nrw/ruhrgebiet/hagen/baum-stuerzt-auf-zug-goldbergtunnel-100.html"
+    },
+    {
+      "title": "WAZ - Hagen: Baum stürzt auf Regionalbahn",
+      "url": "https://www.waz.de/video/article414059914/hagen-baum-stuerzt-auf-regionalbahn.html"
+    },
+    {
+      "title": "Westfalenpost - Baum stürzt auf Regionalbahn in Hagen und durchschlägt Fensterscheibe",
+      "url": "https://www.wp.de/lokales/hagen/article414059630/baum-stuerzt-auf-regionalbahn-in-hagen-und-durchschlaegt-fensterscheibe.html"
+    },
+    {
+      "title": "tagesschau.de - Nordrhein-Westfalen: Glück im Ungklück: Baum stürzt in Hagen auf Zug - tagesschau.de",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUxPRlhNZU5VSFdQSnJIYlI4UU5MVWtfUzc0VUJfaUxKT1ZqRUxhSkNBcF93NW9Ob0FZSnJPTXlDY1RZdHZQdE9uNUtaRFRDdmU2QXJsaHEtZU9jZmgtQUxCTnJ4bmFSaXJRWGVZTFMzM1VlX0Ezc2pTcHhpbWNkWEI0bmhSMTJUUmU3ZjJMX3ZINC1oVzkwczFabGYwSkwxdWtLRElNbmJWazZ2dDItTURCR3prcE1qSkZmd2R0V24?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "hagen",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Tue, 29 Dec 2026 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwUEvZtH2HTUT1RhoFd7QfygojPwsqWfvlku8mJ8r6ZCQKQUKUiSJpIx_q-fw",
+    "source": "WDR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Riesiges Glück in Hagen: Baum stürzt auf Zug, verletzt wird niemand",
+        "source": "WDR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwUEvZtH2HTUT1RhoFd7QfygojPwsqWfvlku8mJ8r6ZCQKQUKUiSJpIx_q-fw"
+      },
+      {
+        "title": "Hagen: Baum stürzt auf Regionalbahn",
+        "source": "WAZ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlfDenTe028LQpb3d179u133SypntFSq-tAjvt4gfvYUmGS-A2uLlygUFjwNQ"
+      },
+      {
+        "title": "Baum stürzt auf Regionalbahn in Hagen und durchschlägt Fensterscheibe",
+        "source": "Westfalenpost",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0eWiovHXfjbjB-y95ZWzm78tgk9aIFONDIglmjn_YlaYUmjCwdxvnHHAYTdI"
+      }
+    ]
+  },
+  "date": "2026-12-30",
+  "slug": "c8504d2d092e04b3",
+  "created_at": "2026-12-30T14:19:50.568290+05:30",
+  "image": {
+    "path": "images/c8504d2d092e04b3.jpg",
+    "image_version": 18,
+    "alt": "Baum stürzt in Hagen auf Regionalbahn: Keine Verletzten",
+    "source": "WDR",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
