@@ -1,0 +1,97 @@
+{
+  "title": "データセンター建設の急増と地域住民の懸念、各地で広がる課題",
+  "description": "AI需要の拡大に伴いデータセンターの建設が世界的に加速する中、日本国内では地域住民とのトラブルや環境負荷が課題となっており、建設ルールの整備を求める声が高まっています。",
+  "category": "経済",
+  "image_query": "data center construction, server room, urban development, infrastructure",
+  "keywords": [
+    "データセンター",
+    "データセンター建設",
+    "地域住民",
+    "AI需要",
+    "インフラ整備"
+  ],
+  "paragraphs": [
+    "AI技術の急速な普及を背景に、世界各地でデータセンターの建設ラッシュが続いています。日本国内においても、都市部での巨大なデータセンター建設が相次いでおり、住民からは騒音や環境への影響に対する不安の声が上がっています。一部地域では、計画の透明性や責任の所在を問う住民による提訴も行われており、京都新聞などのメディアは、地域社会との共生を図るための新たなルールの必要性を指摘しています。",
+    "一方で、データセンター需要の拡大は電力供給や物流網にも大きな負荷をかけています。経済面では電力大手による新たな供給手法の模索や、関連ハードウェア需要の急増が注目される一方、海外では水不足などの地域課題も顕在化しています。また、データセンターを巡る不正なチップ持ち出しや密輸といったセキュリティ上のリスクも報じられており、建設需要の拡大に伴う多角的な課題への対応が急務となっています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 社説：データセンター 地域の公害化防ぐルールを（京都新聞）",
+      "url": "https://news.yahoo.co.jp/articles/73efa223b025f772256eccc424132c31e6dbc21f"
+    },
+    {
+      "title": "朝日新聞 - 東京に巨大データセンター、事業主はSPC 住民不安「責任どこが」 [東京都]",
+      "url": "https://www.asahi.com/articles/ASVDR35LFVDROXIE047M.html"
+    },
+    {
+      "title": "沖縄タイムス社 - 「自宅の目の前に巨大データセンターが」市は計画を把握していたが… 駅前に“ＡＩ工場”は違法だと住民らが提訴",
+      "url": "https://www.okinawatimes.co.jp/articles/-/1999610"
+    },
+    {
+      "title": "東京新聞 - 「もう耐えられない」未明の数時間しか水が出ない…データセンター建設ラッシュに揺れるインドネシアの島 - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaclRKS3hILWZkSy0wV2dUa0ozNmstczd3bzRaVmFJNXg4OFNhN2EwNmZ5QV85SFBlTHd4ZDR4dzViRFVFUll0NXB4VHNzVEwteWtj?oc=5"
+    },
+    {
+      "title": "日本経済新聞 - 電力大手にデータセンター特需 原発・再エネで新たな供給手法 - 日経ヴェリタス - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92cW92dHBDQjhpelRQbU1QLW1Zb0VkeldwbXFqYWQwYjl2YjViWVFVTV95Smwta2V5UnI4VEtEQlg4ZlJUWUlJQ3p4RElnMXFOLUNIc0NtVzNUckF0a2g0MFBRcDRibWZuOXMwS1AyRjEwaEJiR2IxS1NWUU9sZw?oc=5"
+    },
+    {
+      "title": "TBS NEWS DIG - 世界貿易、過去最高へ－AI・データセンター需要旺盛、物流網に負荷 フォトギャラリー | TBS CROSS DIG with Bloomberg - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTkxNTRjV2J3c1hnckI1YkgxNWwycGpJQlFpVUF2UWVYMk1sOU4zRVdFNHZ6RWcxb2lIdmdBTU16SkhQVVZMM1A3WHEzRHFBMzQ5OU9JLVNhTmtWbjZlT3ZUdEdsMnpLVmVUNGFqWjR0X2FFdkprTklsOTB0ekhQandhZGVMMEE?oc=5"
+    },
+    {
+      "title": "京都新聞デジタル - 社説：データセンター 地域の公害化防ぐルールを - 京都新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sWVE0a3QwZXFaNzh4cFZOcXhLMTNhS01yVFBEWUV1TkVoSzNGNzY3Y0xOMHU1dERhNUdOZXBBSnlkZnFIdm1sT1I1aHJsN3pyWjA0YnQ0bzY?oc=5"
+    },
+    {
+      "title": "株探 - データセクが大幅安、エヌビディア製ＧＰＵがデータセンターから持ち出されたと報道 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGM2tKZ2xJbGtfWDg0QXhZZXpCQXBSdTRhSGVkQlZDdmhnRWd6ajhOcDk4V3pzeXhwbmg2N3k1dW5HRmE2XzM3c1N3ZWNqZXdkYlJfODJkb01QTUhNUW5BVw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "データセンター",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "社説：データセンター 地域の公害化防ぐルールを（京都新聞）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk"
+      },
+      {
+        "title": "東京に巨大データセンター、事業主はSPC 住民不安「責任どこが」 [東京都]",
+        "source": "朝日新聞",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFAbI3bxoFJcWAMvhSJvIM27VB77aEXdOIoLPAGpc0f9Kl9vwZ6QTbr5mRLUA"
+      },
+      {
+        "title": "「自宅の目の前に巨大データセンターが」市は計画を把握していたが… 駅前に“ＡＩ工場”は違法だと住民らが提訴",
+        "source": "沖縄タイムス社",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfUItS_6P8QSVyJurIQRGGjHPoQKqhzLQqHd2WvZUhqRc6J1ebkes50LnpvyA"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "9822a8c9bca88d86",
+  "created_at": "2026-12-31T03:35:33.930307+05:30"
+}

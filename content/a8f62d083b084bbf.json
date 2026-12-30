@@ -1,0 +1,71 @@
+{
+  "title": "Cyberattaque : les IBAN de clients professionnels de la Caisse d'Épargne exposés",
+  "description": "La Caisse d'Épargne a émis une alerte suite à une cyberattaque visant le prestataire iPaidThat, exposant potentiellement les IBAN de certains clients professionnels.",
+  "category": "Cybersécurité",
+  "image_query": "Caisse d'Epargne bank logo, cybersecurity data breach, digital security",
+  "keywords": [
+    "cyberattaque Caisse d'Epargne",
+    "fuite IBAN Caisse d'Epargne",
+    "iPaidThat cyberattaque",
+    "sécurité bancaire clients professionnels"
+  ],
+  "paragraphs": [
+    "La Caisse d'Épargne a récemment alerté ses clients professionnels concernant une cyberattaque ayant entraîné une exposition potentielle de leurs coordonnées bancaires (IBAN). Selon les informations rapportées par Cyberattaque.org et FrenchBreaches, cet incident de sécurité ne provient pas directement des systèmes de la banque, mais d'une intrusion chez le prestataire iPaidThat, spécialisé dans la facturation électronique.",
+    "Face à cette situation, des recommandations ont été diffusées pour accompagner les clients professionnels concernés dans la sécurisation de leurs comptes. Les sources consultées, dont Mediaterranee, soulignent l'importance de la vigilance pour les entreprises dont les données auraient pu être compromises lors de cet incident."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cyberattaque.org - La Caisse d’Épargne alerte après une cyberattaque",
+      "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/"
+    },
+    {
+      "title": "FrenchBreaches - Caisse d’Épargne : des IBAN potentiellement exposés chez iPaidThat",
+      "url": "https://frenchbreaches.com/alertes/caisse-epargne-cyberattaque-ipaidthat-iban-facturation-electronique-myacfiu9wv1wjznh51m"
+    },
+    {
+      "title": "Mediaterranee - Client pro de la Caisse d’Épargne, que faire si mon IBAN a été exposé ?",
+      "url": "https://www.mediaterranee.com/3032026-client-pro-de-la-caisse-depargne-que-faire-si-mon-iban-ete-expose.html"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque caisse d épargne",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 30 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8tHDGmG4mVKiAfiCC_25YHZ_MbiwqPI6x0I-CshDId2tbSzC0PipYTysyWqY",
+    "source": "Cyberattaque.org",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La Caisse d’Épargne alerte après une cyberattaque",
+        "source": "Cyberattaque.org",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8tHDGmG4mVKiAfiCC_25YHZ_MbiwqPI6x0I-CshDId2tbSzC0PipYTysyWqY"
+      },
+      {
+        "title": "Caisse d’Épargne : des IBAN potentiellement exposés chez iPaidThat",
+        "source": "FrenchBreaches",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3t58WxvD9vJgk7RPWG_zHrmEKwsBvTtEwDs6GU_uEYazUIemVwqLIlaXrIKk"
+      },
+      {
+        "title": "Client pro de la Caisse d’Épargne, que faire si mon IBAN a été exposé ?",
+        "source": "Mediaterranee",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcZAVdssN3avmzvQ8wAyh9ybUVbzAWUkouTu_kSjSFjRjnWU5yLTVpIFzfrSc"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "a8f62d083b084bbf",
+  "created_at": "2026-12-31T03:31:54.249350+05:30"
+}

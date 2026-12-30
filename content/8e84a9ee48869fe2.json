@@ -1,0 +1,89 @@
+{
+  "title": "Premier League: Ipswich Town gegen FC Chelsea am 18. Spieltag",
+  "description": "Informationen zur Begegnung zwischen Ipswich Town und dem FC Chelsea im Rahmen des 18. Spieltags der Premier League Saison 2026/2027.",
+  "category": "Sport",
+  "image_query": "Ipswich Town vs Chelsea FC Premier League match",
+  "keywords": [
+    "Premier League Tabelle",
+    "Ipswich Town FC Chelsea",
+    "Premier League 18. Spieltag",
+    "Fußball England aktuell"
+  ],
+  "paragraphs": [
+    "Im Rahmen des 18. Spieltags der Premier League Saison 2026/2027 trifft Ipswich Town auf den FC Chelsea. Die Partie wird von verschiedenen Medien als Live-Ereignis begleitet.",
+    "Laut Berichten von sport.de endete die Begegnung zwischen Ipswich Town und dem Chelsea FC mit einem 0:2-Ergebnis. Weitere Details zur aktuellen Tabellensituation gehen aus den vorliegenden Quellen nicht hervor."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Eurosport - Premier League - Ipswich Town vs. FC Chelsea heute live im Ticker: Reds gastieren bei den Villans - Liveticker",
+      "url": "https://www.eurosport.de/fussball/premier-league/2026-2027/ipswich-town-fc-chelsea_mtc21883232/live-commentary.shtml"
+    },
+    {
+      "title": "RTL.de - Ipswich Town vs. FC Chelsea – Top Quotenboost bei Betano am 30.12.2026",
+      "url": "https://www.rtl.de/sportwetten/quotenboost/ipswich-town-vs-fc-chelsea-30-12-2026/"
+    },
+    {
+      "title": "sport.de - Aufstellung Ipswich Town - Chelsea FC 0:2 LIVE | 18. Spieltag, Premier League 2026/2027",
+      "url": "https://www.sport.de/fussball/england-premier-league/ma12153676/ipswich-town_chelsea-fc/aufstellung/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "premier league tabelle",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-9tvV0N7yDlo2aPc1TZvwKbR2S1I6T5d3Nablu5kP_VsO4N1E6mR5avNaiLg",
+    "source": "Eurosport",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Premier League - Ipswich Town vs. FC Chelsea heute live im Ticker: Reds gastieren bei den Villans - Liveticker",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-9tvV0N7yDlo2aPc1TZvwKbR2S1I6T5d3Nablu5kP_VsO4N1E6mR5avNaiLg"
+      },
+      {
+        "title": "Ipswich Town vs. FC Chelsea – Top Quotenboost bei Betano am 30.12.2026",
+        "source": "RTL.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSduerknxAIjotHOKqES-s3rde5Oepu4gtYECzxThw4XUkXu-gHeasNVx8bKM"
+      },
+      {
+        "title": "Aufstellung Ipswich Town - Chelsea FC 0:2 LIVE | 18. Spieltag, Premier League 2026/2027",
+        "source": "sport.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrxHG3ljLnygrFBe9_0KLBFKOPok78ByDGpMtWGHaJFxLaX3xMpEgdTpYg1ls"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "8e84a9ee48869fe2",
+  "created_at": "2026-12-31T03:36:26.514588+05:30",
+  "image": {
+    "path": "images/8e84a9ee48869fe2.jpg",
+    "image_version": 18,
+    "alt": "Premier League: Ipswich Town gegen FC Chelsea am 18. Spieltag",
+    "source": "Eurosport",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 198,
+    "original_height": 255,
+    "output_width": 198,
+    "output_height": 255
+  }
+}

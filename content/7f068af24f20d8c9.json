@@ -1,0 +1,89 @@
+{
+  "title": "El Departamento del Tesoro establece nuevas reglas para emisores de stablecoins bajo la Ley GENIUS",
+  "description": "El Departamento del Tesoro de EE. UU. ha publicado las normas finales de la Ley GENIUS, que regulan a los emisores estatales de stablecoins a partir de enero de 2027.",
+  "category": "Economía",
+  "image_query": "US Treasury building, cryptocurrency stablecoin regulation, financial technology policy",
+  "keywords": [
+    "Ley GENIUS",
+    "regulación stablecoins",
+    "Departamento del Tesoro",
+    "normas cripto 2027"
+  ],
+  "paragraphs": [
+    "El Departamento del Tesoro de los Estados Unidos ha emitido las normas definitivas relacionadas con la Ley GENIUS, las cuales establecen un marco regulatorio específico para los emisores estatales de stablecoins. Según reportes de Crypto News y JD Supra, esta normativa busca formalizar la supervisión de estos activos digitales en el sector financiero.",
+    "La implementación de la Ley GENIUS está programada para el 18 de enero. Analistas de Bloomingbit han señalado que, si bien la medida marca un paso importante en la regulación, se espera que el impacto inicial en el sector bancario sea limitado en términos de ganancias inmediatas."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Crypto News - Treasury sets GENIUS Act rules for state stablecoin issuers",
+      "url": "https://crypto.news/treasury-genius-act-state-stablecoin-rules/"
+    },
+    {
+      "title": "bloomingbit - BitPlanet Says GENIUS Act’s Jan. 18 Rollout Will Bring Limited Gains for Banks",
+      "url": "https://en.bloomingbit.io/feed/news/127656"
+    },
+    {
+      "title": "JD Supra - 120th Congress to Convene, Treasury Issues GENIUS Act Final Rule, OCC Considers Revising Operational Backstop Requirement and SEC Rescinds Trade-Through Rule",
+      "url": "https://www.jdsupra.com/legalnews/120th-congress-to-convene-treasury-3714322/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "new rules",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZdo-cRScYmfK0UTRAEaH1qlI8Ni4fCGgGx3fW__3W5nrXFRg71V9oKJjuNzc",
+    "source": "Crypto News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Treasury sets GENIUS Act rules for state stablecoin issuers",
+        "source": "Crypto News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZdo-cRScYmfK0UTRAEaH1qlI8Ni4fCGgGx3fW__3W5nrXFRg71V9oKJjuNzc"
+      },
+      {
+        "title": "BitPlanet Says GENIUS Act’s Jan. 18 Rollout Will Bring Limited Gains for Banks",
+        "source": "bloomingbit",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNXZjqOVx9JtfoR2z66lJncZ3mW75Y7_SArIFnpsG1U-L5D4VfieAS5rIcCh8"
+      },
+      {
+        "title": "120th Congress to Convene, Treasury Issues GENIUS Act Final Rule, OCC Considers Revising Operational Backstop Requirement and SEC Rescinds Trade-Through Rule",
+        "source": "JD Supra",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOhM4yiHDRjl93TgVPzHB3pcXNEcrUiu1E9nxvGgro9DMcwpu6ItINNrgvLrw"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "7f068af24f20d8c9",
+  "created_at": "2026-12-31T03:35:15.941663+05:30",
+  "image": {
+    "path": "images/7f068af24f20d8c9.jpg",
+    "image_version": 18,
+    "alt": "El Departamento del Tesoro establece nuevas reglas para emisores de stablecoins bajo la Ley GENIUS",
+    "source": "Crypto News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 291,
+    "original_height": 173,
+    "output_width": 291,
+    "output_height": 173
+  }
+}

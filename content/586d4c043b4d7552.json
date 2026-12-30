@@ -1,0 +1,62 @@
+{
+  "title": "日銀が政策金利を1.5%へ引き上げ、為替動向が今後の重要要因に",
+  "description": "日本銀行が政策金利を1.5%に引き上げました。総裁は為替相場の動向が今後の金融政策において重要であるとの認識を示しています。",
+  "category": "経済",
+  "image_query": "Bank of Japan headquarters, Japanese yen, interest rate graph",
+  "keywords": [
+    "政策金利",
+    "日銀",
+    "利上げ",
+    "為替相場",
+    "金融政策"
+  ],
+  "paragraphs": [
+    "日本銀行は政策金利を1.5%に引き上げました。山陽新聞や佐賀新聞などの報道によると、日銀総裁は今後の金融政策運営において、為替相場の動向が重要な要因になるとの考えを示しています。",
+    "今回の利上げを受け、住宅ローン金利への影響も注目されています。朝日新聞によると、大手5行は住宅ローンの変動金利を据え置く一方、一部では4月に大幅な引き上げが行われる可能性も報じられています。また、ゴールドオンラインは、金利上昇が住宅ローンやアパートローンの返済額に与える影響について注意を促しています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "ゴールドオンライン - 政策金利、31年ぶりの高水準に…金利が0.5％ずつ上昇すると〈住宅ローン〉〈アパートローン〉の返済額はいくら増える？【不動産鑑定士がシミュレーション】 - ゴールドオンライン",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tVGY3bGtVMFVKMG5aMW53ak9wem5nU2xRMnhuMlExOHVQZ3hTank1S09SWHpPb3NiQUxkWlVtRVAyQ0FVVWVGcC1OVndLeklRS1E?oc=5"
+    },
+    {
+      "title": "朝日新聞 - 大手5行、住宅ローン変動金利据え置き 一部は4月に大幅引き上げも - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUTJuVVp0WExBNUxKSm1ZZ0ZEQWVURUN6WVc4bURaNEN4MVJMem9pU3U0SWliV2VvYndUVXBzLU0tQ1c0Ujdsa0hRYlNKVTBDNkVQb2lYYTluSVlQM1QwN3cycnB3WUE?oc=5"
+    },
+    {
+      "title": "山陽新聞 - 総裁「為替相場動向が重要要因」 日銀が１・５％に利上げ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85OHRLMm5uNzJzMWEyRFBaRDVkNnpyVFJ3cXd5SG9NUFBNTGYwQnozWWlJLTktenJ2Mjk2WTVaVGx3b2tpSW1YS2FPUFFIY2RMcW95S2kyRkpOSHVTSTRrX2NGNEhMaWZJX0hVMTlaR25QVDRjZmc?oc=5"
+    },
+    {
+      "title": "佐賀新聞 - 【写真・画像】総裁「為替相場動向が重要要因」 日銀が１・５％に利上げ | | 全国のニュース - 佐賀新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96ZUZGX0JCM3ZiS3ZNMjQ2QlhqakZNWXZjc3VtLWZONEtsdXBndVhRRkNWbWlaYUdta21nOVVybHNRZ1oxYmVMV1FsTmh0Y25INHdIMld0RWQweFB3akdmSWZXN3k?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "政策金利",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 13:50:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2026-12-31",
+  "slug": "586d4c043b4d7552",
+  "created_at": "2026-12-31T03:43:06.747957+05:30",
+  "image": {}
+}

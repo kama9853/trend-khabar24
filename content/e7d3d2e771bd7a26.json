@@ -1,0 +1,90 @@
+{
+  "title": "Hibernian FC hit with SPFL stand closure following pyrotechnic displays",
+  "description": "Hibernian FC faces a double stand closure at Easter Road after the SPFL imposed disciplinary sanctions regarding the use of pyrotechnics by fans.",
+  "category": "Sports",
+  "image_query": "Hibernian FC Easter Road stadium, SPFL football match",
+  "keywords": [
+    "Hibernian FC",
+    "SPFL",
+    "Easter Road",
+    "pyrotechnics",
+    "SPFL disciplinary"
+  ],
+  "paragraphs": [
+    "Hibernian FC has been issued a disciplinary sanction by the SPFL, resulting in the closure of two stands at Easter Road. The club confirmed the outcome following an investigation into the use of pyrotechnic displays by supporters at matches.",
+    "The BBC and the Edinburgh News report that the club has faced pressure to address the issue, with officials warning fans that further incidents could lead to additional punishments from authorities."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Hibs hit with double stand closure over pyro displays",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o"
+    },
+    {
+      "title": "Hibernian FC - Club Statement: SPFL Disciplinary Outcome",
+      "url": "https://www.hibernianfc.co.uk/news/2026/december/28/club-statement--spfl-disciplinary-outcome/"
+    },
+    {
+      "title": "Edinburgh News - Club appeal to fans to ditch pyros - or risk more punishment by Hampden authorities",
+      "url": "https://www.edinburghnews.scotsman.com/sport/football/hibs/hibs-ultras-hit-easter-road-ban-spfl-hammer-club-pyrotechnic-displays-9529231"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "spfl table",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRJmGFDqrSxzLgLWNKm4mzpsUStX1DaDQ7lJvnghtfBK6mes3mmMEPCYJrdCw",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Hibs hit with double stand closure over pyro displays",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRJmGFDqrSxzLgLWNKm4mzpsUStX1DaDQ7lJvnghtfBK6mes3mmMEPCYJrdCw"
+      },
+      {
+        "title": "Club Statement: SPFL Disciplinary Outcome",
+        "source": "Hibernian FC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzxOqLG148kDXLmembgNpwdgpnLDM0mXc-O4HpL9lHRvB5gFbnWohuY9f4PNI"
+      },
+      {
+        "title": "Club appeal to fans to ditch pyros - or risk more punishment by Hampden authorities",
+        "source": "Edinburgh News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhYkEfBHnKCwjF1CsOI2Z1WNmHyPIpUxWvfk7ks33SSsjDaPTZbW4OXNHxJIc"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "e7d3d2e771bd7a26",
+  "created_at": "2026-12-31T03:43:32.085300+05:30",
+  "image": {
+    "path": "images/e7d3d2e771bd7a26.jpg",
+    "image_version": 18,
+    "alt": "Hibernian FC hit with SPFL stand closure following pyrotechnic displays",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

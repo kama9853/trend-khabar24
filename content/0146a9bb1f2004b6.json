@@ -1,0 +1,84 @@
+{
+  "title": "Brentford vence Coventry City por 3 a 1 na Premier League",
+  "description": "O Brentford superou o Coventry City com gols de Jaidon Anthony, Igor Thiago e Fabio Carvalho em partida válida pela Premier League.",
+  "category": "Esportes",
+  "image_query": "Brentford FC football match celebration",
+  "keywords": [
+    "Coventry City x Brentford",
+    "resultado Coventry City x Brentford",
+    "Premier League 2026",
+    "gols Brentford"
+  ],
+  "paragraphs": [
+    "O Brentford garantiu a vitória sobre o Coventry City por 3 a 1 em partida disputada no dia 30 de dezembro de 2026. Segundo informações da BBC e da ESPN, os gols da equipe visitante foram marcados por Jaidon Anthony, Igor Thiago e Fabio Carvalho.",
+    "O confronto, que contou com a expulsão de um jogador do Coventry City, marcou um momento importante na temporada da Premier League. Antes da partida, veículos de imprensa brasileiros haviam destacado as expectativas para o duelo e as opções de transmissão para o público local."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
+      "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt"
+    },
+    {
+      "title": "ESPN - Coventry 1-3 Brentford (Dec 30, 2026) Game Analysis",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401878730"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "classificações de coventry city x brentford",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Wed, 30 Dec 2026 13:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJUDnL6iegjYWICgTaKYULxPpV0k_ppkUAMJNIMpJS6gbedgagwrkRl0HZ5M",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJUDnL6iegjYWICgTaKYULxPpV0k_ppkUAMJNIMpJS6gbedgagwrkRl0HZ5M"
+      },
+      {
+        "title": "Coventry 1-3 Brentford (Dec 30, 2026) Game Analysis",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOClrWHek486cUGl5WFbbRReIeE40EBnAjhZO2dqVWM6jjc2tQluqPcIHdRng"
+      },
+      {
+        "title": "Coventry City v Brentford confirmed team news: Caoimhín Kelleher and Kevin Schade start at CBS Arena",
+        "source": "Brentford FC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4-NcQukp9Lo_LgHyQ6jqbnGu-V4xNGXFD06KfMQR0teb4s7hwK0EQUQwyy5g"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "0146a9bb1f2004b6",
+  "created_at": "2026-12-31T03:32:11.970637+05:30",
+  "image": {
+    "path": "images/0146a9bb1f2004b6.jpg",
+    "image_version": 18,
+    "alt": "Brentford vence Coventry City por 3 a 1 na Premier League",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

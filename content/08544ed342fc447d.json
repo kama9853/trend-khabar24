@@ -1,0 +1,89 @@
+{
+  "title": "जर्मनी में डॉयचे बान की नाइट कंस्ट्रक्शन: ताउनस रूट पर रेल यातायात प्रभावित",
+  "description": "जर्मनी के ताउनस क्षेत्र में डॉयचे बान द्वारा किए जा रहे रात के निर्माण कार्यों के कारण रेल सेवाओं में बदलाव और नाइट ब्लॉकेज की जानकारी।",
+  "category": "International News",
+  "image_query": "Deutsche Bahn train, railway construction site, Germany train tracks",
+  "keywords": [
+    "डॉयचे बान निर्माण कार्य",
+    "जर्मनी रेल सेवा अपडेट",
+    "ताउनस रेल मार्ग",
+    "fnp समाचार"
+  ],
+  "paragraphs": [
+    "जर्मनी में डॉयचे बान (Deutsche Bahn) द्वारा ताउनस क्षेत्र के विभिन्न मार्गों पर रात के समय निर्माण कार्य किए जा रहे हैं। इन कार्यों के कारण बैड होमबर्ग, फ्रेडरिकसडॉर्फ, फ्राइडबर्ग और रोडेलहाइम के बीच रेल सेवाओं में बाधा आने की संभावना है।",
+    "fnp.de और FAZ की रिपोर्ट के अनुसार, जनवरी से शुरू होने वाले इन कार्यों के चलते रात के समय रेल मार्ग बंद रहेंगे, जिससे यात्रियों को आवागमन में असुविधा का सामना करना पड़ सकता है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "DB Konzern - Nachtarbeiten zwischen Bad Homburg – Friedrichsdorf, Friedberg (Hess) – Friedrichsdorf und Friedrichsdorf – Rödelheim",
+      "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Nachtarbeiten-zwischen-Bad-Homburg-Friedrichsdorf-Friedberg-Hess-Friedrichsdorf-und-Friedrichsdorf-Roedelheim-14121094"
+    },
+    {
+      "title": "fnp.de - Monatelange Nachtsperrungen bei der Bahn",
+      "url": "https://www.fnp.de/lokales/hochtaunus/bad-homburg-ort47554/s5-gesperrt-monatelange-nacht-baustellen-zwischen-roedelheim-und-friedrichsdorf-94658128.html"
+    },
+    {
+      "title": "FAZ - Deutsche Bahn: Einschränkungen auf Taunus-Strecken von Januar an",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/deutsche-bahn-einschraenkungen-auf-taunus-strecken-von-januar-an-201802756.html"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fnp",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdPvsj2gIytxVXImp9kGSK8Db3YkM_tGzRTtHYYdgqvFf813m1GZHuoImyEA",
+    "source": "DB Konzern",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Nachtarbeiten zwischen Bad Homburg – Friedrichsdorf, Friedberg (Hess) – Friedrichsdorf und Friedrichsdorf – Rödelheim",
+        "source": "DB Konzern",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdPvsj2gIytxVXImp9kGSK8Db3YkM_tGzRTtHYYdgqvFf813m1GZHuoImyEA"
+      },
+      {
+        "title": "Monatelange Nachtsperrungen bei der Bahn",
+        "source": "fnp.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL6QSpelYKftlmgMCSjfrCaVwJgIZ3RjRR0zcyvkZuPX3vr3G9zg9Rml1SrHo"
+      },
+      {
+        "title": "Deutsche Bahn: Einschränkungen auf Taunus-Strecken von Januar an",
+        "source": "FAZ",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhXF50mb4LnZPy9BHX5nkBoTv2KYt00Hon3x_N8cIIGXBPk_pwf3zz71RUwPo"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "08544ed342fc447d",
+  "created_at": "2026-12-31T03:41:49.507569+05:30",
+  "image": {
+    "path": "images/08544ed342fc447d.jpg",
+    "image_version": 18,
+    "alt": "जर्मनी में डॉयचे बान की नाइट कंस्ट्रक्शन: ताउनस रूट पर रेल यातायात प्रभावित",
+    "source": "DB Konzern",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 450,
+    "original_height": 112,
+    "output_width": 450,
+    "output_height": 112
+  }
+}

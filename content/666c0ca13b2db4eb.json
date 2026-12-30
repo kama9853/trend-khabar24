@@ -1,0 +1,77 @@
+{
+  "title": "Severe Winter Storms Bring Flooding and Blizzard Conditions to California",
+  "description": "A powerful atmospheric river is impacting California with heavy rain, blizzard conditions, and flash flooding, prompting travel disruptions and emergency concerns.",
+  "category": "World News",
+  "image_query": "California flooding, winter storm, heavy rain, blizzard, emergency response",
+  "keywords": [
+    "California storms",
+    "California flooding",
+    "atmospheric river California",
+    "California blizzard",
+    "California weather update"
+  ],
+  "paragraphs": [
+    "A powerful winter storm system, fueled by an atmospheric river, is currently impacting California with heavy rainfall, blizzard conditions, and the threat of flash flooding. According to reports from multiple outlets including CBC and The Guardian, the severe weather has led to significant disruptions, including the closure of Yosemite National Park.",
+    "Meteorological conditions are expected to persist through the New Year, with NBC News reporting a tornado threat in the Los Angeles area. As the storm shifts, authorities are monitoring the potential for catastrophic flooding, while residents are advised to prepare for continued heavy precipitation and snow across the state."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    6,
+    11
+  ],
+  "sources": [
+    {
+      "title": "CBC - Massive winter storm brings flood, blizzard conditions to California",
+      "url": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473"
+    },
+    {
+      "title": "The Guardian - Huge storm slams California, flooding towns and prompting Yosemite to close - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQk5aUlQ0QzRySlppSlpfOERUcDJOQ1lNbDRpTzVESEJMRl8tdlEwbE0tS3hTMTk3YXMxTUxWbUJ0b0tFZlRVdldVQ29LeUZZTkJQZ200aTNJRGxMSTZmVnR3dGN3TTg5cTZzZkFHVmdMLXNuYndSOXgtMXlZLVFCYmJyM2FaT093VmJF?oc=5"
+    },
+    {
+      "title": "NBC News - Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5"
+    },
+    {
+      "title": "Los Angeles Times - Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzJmdHA3Zjg1LTkxWDVvSkdFNHBfSU5TVlJxSlJYT1gtUlNXa1B1aXhPTXo0NktTaThMTjlHaUNKY3J1cVpEaC1CaUlDX1czbGNuTnZOQzdndlJOSTB6cFVUZENQbF96T1RaT2xvSGRrYVE5by0yLU5hczk0VWI2c2ItaTdpNUdUTlhpRm0yQW84V2hO?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "california storms flooding",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRouxPqyqozfENe3Fp6NdyqpnFBxQmz_2TCb2a1bSA1IcTfb4ByqTYisq0e4h4",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Massive winter storm brings flood, blizzard conditions to California",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRouxPqyqozfENe3Fp6NdyqpnFBxQmz_2TCb2a1bSA1IcTfb4ByqTYisq0e4h4"
+      },
+      {
+        "title": "See Pictures of the Storms Slamming California",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYpzRUfu8A0zZOjdQMej_aSb79T4DaamYtuppcosreNxnSMZG0iemTxng7DNg"
+      },
+      {
+        "title": "Live updates: California storm hammering state with flooding rain, blinding snow",
+        "source": "CNN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfG_alscBrhnQro4TRduLqO90CEa0SYoJU-NTR4zsHgJFyK9Q6GnGyNUy6WBo"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "666c0ca13b2db4eb",
+  "created_at": "2026-12-31T03:37:36.755076+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Situación del Manchester United y el Leeds en la Premier League",
+  "description": "Mauricio Pochettino se mantiene enfocado en el rendimiento del Manchester United, mientras el Leeds United escala posiciones en la tabla de la Premier League.",
+  "category": "Deportes",
+  "image_query": "Mauricio Pochettino Manchester United Premier League stadium",
+  "keywords": [
+    "premier league table",
+    "Manchester United Pochettino",
+    "Leeds United Premier League",
+    "clasificación Premier League"
+  ],
+  "paragraphs": [
+    "El entrenador del Manchester United, Mauricio Pochettino, ha declarado que no presta atención a la tabla de la Premier League en medio de las dificultades actuales que atraviesa el equipo, según informa la BBC. El técnico argentino se mantiene centrado en el trabajo diario del club.",
+    "Por otro lado, la competición inglesa registra movimientos en la parte alta de la clasificación. Según reportes de La Nación, el Leeds United ha ascendido hasta la cuarta posición tras una victoria por 5-0 frente al Hull City, consolidando su buen momento en el torneo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    8
+  ],
+  "sources": [
+    {
+      "title": "BBC - Man Utd news: Pochettino not looking at Premier League table amid struggles",
+      "url": "https://www.bbc.com/sport/football/articles/c52eerng29mxo"
+    },
+    {
+      "title": "La Nación - High-flying Leeds up to fourth in the Premier League with 5-0 rout of Hull - La Nación",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmgzQXZwMENMa3c3ZlU5TmREQUlfMGZKYlBNSWFUNGxUMnBCVzM5YXdWY0VYZlVSX3EyZ1B1MzQySnotdHFqTFhEdHFsZ2QyY0NCazhENXVxYWwtaUEtSFFGcDJLbEtWY2NaUUNjbE5JUTNJbTJZcnlSMlMwUGtCT1M5ejVBb1RYeHVYenZjZ1RpV1M3VVVYMlZoZm9ZcjJudmEzVmlBLUNpcFlGd0JmSV9sSlVxbUtYRy1F?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "premier league table",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYj0Z5DOxIgeJac8NZHcso5T4WBUWHAJk7Z_ALwS0qx5gTF_6Hu26Cb0JwLZU",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Man Utd news: Pochettino not looking at Premier League table amid struggles",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYj0Z5DOxIgeJac8NZHcso5T4WBUWHAJk7Z_ALwS0qx5gTF_6Hu26Cb0JwLZU"
+      },
+      {
+        "title": "Pochettino's message to Man Utd fans as 2026 draws to close",
+        "source": "Manchester United",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuEsK3BgxtF11OVDCEuQyFET6hhdfZ-CI4CKts919Bc9SnvQwc7sMThInDEWg"
+      },
+      {
+        "title": "Mauricio Pochettino’s record against Sunderland ahead of crucial Man Utd clash",
+        "source": "United In Focus",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6SxH93g1r8IqWLSENDImpTdzfdBUswsDvi9QdHh4QpQRWGwKbJDbjKu8fNIE"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "5d0a83766170e26d",
+  "created_at": "2026-12-31T03:41:06.455934+05:30",
+  "image": {
+    "path": "images/5d0a83766170e26d.jpg",
+    "image_version": 18,
+    "alt": "Situación del Manchester United y el Leeds en la Premier League",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

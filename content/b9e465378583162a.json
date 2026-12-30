@@ -1,0 +1,89 @@
+{
+  "title": "佐川急便が1月1日より宅配便運賃を平均13.8％値上げへ",
+  "description": "佐川急便は1月1日より宅配便の運賃を改定し、平均13.8％の値上げを実施します。170サイズは25％増の4,200円となる見込みです。",
+  "category": "経済",
+  "image_query": "Sagawa Express delivery truck",
+  "keywords": [
+    "佐川急便",
+    "運賃改定",
+    "宅配便 値上げ",
+    "佐川急便 料金"
+  ],
+  "paragraphs": [
+    "佐川急便は、1月1日より宅配便の運賃を改定し、平均で13.8％の値上げを実施することを発表した。ビジネス＋ITおよびDXマガジンの報道によると、今回の改定により荷物を送る際の料金体系が変更される。",
+    "特に大きな荷物については引き上げ幅が大きく、170サイズは従来の料金から25％増となる4,200円に設定される見通しである。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に（ビジネス＋IT）",
+      "url": "https://news.yahoo.co.jp/articles/cbc3d4eb2c1282d3a57b5d916c25b9d452a39813"
+    },
+    {
+      "title": "DXマガジン - 佐川急便が1月1日から値上げ！ 平均13.8％の運賃改定、荷物を送る料金はいくら変わる？",
+      "url": "https://dxmagazine.jp/news/953129/"
+    },
+    {
+      "title": "ビジネス+IT - 佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に",
+      "url": "https://www.sbbit.jp/article/cont1/189790"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "佐川急便",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 13:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWYupEWTM_zaPjMY1KNo0MsAlq5_w4UD25gA3IeCF_v0lFcL2is1wGE5gSWw",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWYupEWTM_zaPjMY1KNo0MsAlq5_w4UD25gA3IeCF_v0lFcL2is1wGE5gSWw"
+      },
+      {
+        "title": "佐川急便が1月1日から値上げ！ 平均13.8％の運賃改定、荷物を送る料金はいくら変わる？",
+        "source": "DXマガジン",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_biyXkZsTLU05k0N-vVpWuawnJEleK6wiGalYXSwNoUa-lscaz16BIlN2Pvc"
+      },
+      {
+        "title": "佐川急便が1月1日から宅配便を値上げ 平均13.8％、170サイズは25％増の4,200円に",
+        "source": "ビジネス+IT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5Qd50U5vMK7yjmouhZtz30sJxJ6udLaq8hnTgB7sYW64IdEGZb6AeiCnjNYw"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "b9e465378583162a",
+  "created_at": "2026-12-31T03:41:32.394889+05:30",
+  "image": {
+    "path": "images/b9e465378583162a.jpg",
+    "image_version": 18,
+    "alt": "佐川急便が1月1日より宅配便運賃を平均13.8％値上げへ",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}
