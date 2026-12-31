@@ -1,0 +1,89 @@
+{
+  "title": "অ্যাস্টন ভিলার বিপক্ষে লিভারপুলের ৫-২ গোলের জয়",
+  "description": "প্রিমিয়ার লিগের ম্যাচে টাইরোন মিংসের লাল কার্ডের পর ঘুরে দাঁড়িয়ে অ্যাস্টন ভিলার বিপক্ষে ৫-২ গোলের জয় পেয়েছে লিভারপুল।",
+  "category": "Sports",
+  "image_query": "Aston Villa vs Liverpool football match, Tyrone Mings red card",
+  "keywords": [
+    "অ্যাস্টন ভিলা",
+    "লিভারপুল",
+    "প্রিমিয়ার লিগ",
+    "টাইরোন মিংস"
+  ],
+  "paragraphs": [
+    "প্রিমিয়ার লিগের ম্যাচে অ্যাস্টন ভিলার বিপক্ষে ৫-২ গোলের বড় জয় পেয়েছে লিভারপুল। বিবিসি, দ্য গার্ডিয়ান এবং স্কাই স্পোর্টসের প্রতিবেদন অনুযায়ী, শুরুতে দুই গোলে পিছিয়ে থাকলেও লিভারপুল দুর্দান্তভাবে ম্যাচে ফিরে আসে।",
+    "ম্যাচের মোড় ঘুরিয়ে দেওয়ার পেছনে বড় ভূমিকা ছিল অ্যাস্টন ভিলার খেলোয়াড় টাইরোন মিংসের লাল কার্ড। এই ঘটনার পর লিভারপুল ম্যাচে আধিপত্য বিস্তার করে এবং টানা পাঁচটি গোল করে জয় নিশ্চিত করে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+      "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
+    },
+    {
+      "title": "The Guardian - Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+    },
+    {
+      "title": "Sky Sports - Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+      "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aston villa",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWP5Hn_WasHYBrvU9z-zWccEfx-_jgzJqX8iUKamup6OjTaBONW0Q6t2_GbaE",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWP5Hn_WasHYBrvU9z-zWccEfx-_jgzJqX8iUKamup6OjTaBONW0Q6t2_GbaE"
+      },
+      {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReJvakwR5YYyP1rmjHq7oyHN3AabhtJRmyd9GyivTIHuFZVVVREpcgqmYN3d8"
+      },
+      {
+        "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjW4V1cIW26RzAfqn49XGatsqjnswuU1lex_aeFR6g9UAs8uVQZsov5BZ7Aw8"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "e147119b08d47df5",
+  "created_at": "2026-12-31T08:18:40.514119+05:30",
+  "image": {
+    "path": "images/e147119b08d47df5.jpg",
+    "image_version": 18,
+    "alt": "অ্যাস্টন ভিলার বিপক্ষে লিভারপুলের ৫-২ গোলের জয়",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

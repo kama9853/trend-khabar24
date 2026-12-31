@@ -1,0 +1,84 @@
+{
+  "title": "Projeto que criminaliza a misoginia tem votação adiada para 2027",
+  "description": "A Câmara dos Deputados adiou a votação do projeto de lei que visa criminalizar a misoginia, deixando a pauta para o próximo ano legislativo.",
+  "category": "Política",
+  "image_query": "Brazilian National Congress building, legislative session, politics",
+  "keywords": [
+    "PL da Misoginia",
+    "Câmara dos Deputados",
+    "criminalização da misoginia",
+    "pautas Congresso 2027"
+  ],
+  "paragraphs": [
+    "A votação do projeto de lei que propõe a criminalização da misoginia no Brasil foi adiada pela Câmara dos Deputados, com a previsão de que o tema seja retomado apenas em 2027. A medida integra um conjunto de propostas que ficaram pendentes no Congresso Nacional ao final de 2026.",
+    "O debate sobre a criminalização da misoginia é apontado como um dos temas que devem marcar a agenda legislativa no próximo ano, conforme reportado por veículos como o bahia.ba e a Gazeta 24 Horas Rio. A pauta segue em discussão em um cenário de expectativas sobre o avanço de propostas conservadoras no Legislativo."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "bahia.ba - PL da Misoginia e menoridade penal devem marcar o Congresso em 2027",
+      "url": "https://bahia.ba/politica/pl-da-misoginia-e-menoridade-penal-devem-marcar-o-congresso-em-2027/"
+    },
+    {
+      "title": "Gazeta 24 Horas Rio - Câmara adia votação de projeto que criminaliza a misoginia para 2027",
+      "url": "https://gazeta24horasrio.com.br/2026/12/26/camara-adia-votacao-de-projeto-que-criminaliza-a-misoginia-para-2027"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "misoginia",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 17:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSemvNFwBw80RETl0MoXoPCpl8sl7kBm2ZA3qbWcY0iCizuc-BoWV0Iak7WBN8",
+    "source": "Folha de S.Paulo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Opinião - Wilson Gomes: Como se converte a divergência política em cumplicidade moral",
+        "source": "Folha de S.Paulo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSemvNFwBw80RETl0MoXoPCpl8sl7kBm2ZA3qbWcY0iCizuc-BoWV0Iak7WBN8"
+      },
+      {
+        "title": "PL da Misoginia e menoridade penal devem marcar o Congresso em 2027",
+        "source": "bahia.ba",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR09r82BJpxg9loCCJjJhCmgxu8DfAwvZlEPQBkY4P6PivkmvI3GeGeqOvtnW8"
+      },
+      {
+        "title": "Câmara adia votação de projeto que criminaliza a misoginia para 2027",
+        "source": "Gazeta 24 Horas Rio",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt1U8vMWr6qRyUFrn52p4ku78RHdR1kOlBkEfJsInauHOBMY9pqhdlc-qVP1c"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "133eb8b53ff604ca",
+  "created_at": "2026-12-31T08:24:24.986591+05:30",
+  "image": {
+    "path": "images/133eb8b53ff604ca.jpg",
+    "image_version": 18,
+    "alt": "Projeto que criminaliza a misoginia tem votação adiada para 2027",
+    "source": "Folha de S.Paulo",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

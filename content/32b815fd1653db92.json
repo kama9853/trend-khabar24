@@ -1,0 +1,85 @@
+{
+  "title": "NBA : Le match entre les Chicago Bulls et les Boston Celtics",
+  "description": "Suivez les dernières informations et le suivi en direct de la rencontre de saison régulière NBA opposant les Chicago Bulls aux Boston Celtics.",
+  "category": "Sport",
+  "image_query": "Chicago Bulls vs Boston Celtics NBA game",
+  "keywords": [
+    "Chicago Bulls",
+    "Boston Celtics",
+    "NBA en direct",
+    "résultats NBA",
+    "match NBA"
+  ],
+  "paragraphs": [
+    "La rencontre de saison régulière de NBA opposant les Chicago Bulls aux Boston Celtics a fait l'objet d'un suivi en direct, comme rapporté par VAVEL et Eurosport. Les plateformes spécialisées ont proposé des mises à jour sur le score et les statistiques de la partie.",
+    "Avant le coup d'envoi, plusieurs médias sportifs avaient analysé les enjeux de ce duel, soulignant notamment la présence de Jayson Tatum côté Boston, tout en proposant des pronostics sur l'issue de cette confrontation."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "VAVEL.com - Celtics vs Bulls LIVE, Live Score, Box Score Stats and NBA Play-by-Play (61-57)",
+      "url": "https://www.vavel.com/en-us/nba/2026/12/30/1285568-celtics-vs-bulls-live-score-updates-stats-and-nba-regular-season-play-by-play.html"
+    },
+    {
+      "title": "Eurosport - Chicago Bulls - Boston Celtics en direct - NBA : Basketball Scores & Résultats - 31/12/2026 - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBtcUp3NmU4ZVQ4U2tfamdsVThGVmtMM2ppdTJHdlJPR3VuVDJUNGJPbHZrQl9ERk1zQmJJYTBBLUp3NVM1X3RNeXZyOXhtZWhnS3NWdVRKQ3UzTFlleGJjbkNQN0UxV0RRckR2VUNEbEZhdndEZ05DeGNUZkZrVjdaZU5tcVlFbHFJM1hzMmlacEZXWHlNa3ktd2l6VFZIZXRZ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bulls – celtics",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 16:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT32NeT6APK-bwc0YxCkVsasrUBICxNf5nG8X-UtM9PwjnlYX7Q8mYY4xPLcHo",
+    "source": "VAVEL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Celtics vs Bulls LIVE, Live Score, Box Score Stats and NBA Play-by-Play (61-57)",
+        "source": "VAVEL.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT32NeT6APK-bwc0YxCkVsasrUBICxNf5nG8X-UtM9PwjnlYX7Q8mYY4xPLcHo"
+      },
+      {
+        "title": "Chicago Bulls vs. Boston Celtics - 1st Quarter Highlights",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAeiFAjli81Tey74qHPr2rjkBu3hzK0pqsrWDRzDxrVfdAQ4ob1JQDPSwI4t0"
+      },
+      {
+        "title": "LIVE WATCH ALONG: Can the Bulls PULL OFF an Upset Against Jayson Tatum & Boston?",
+        "source": "BVM Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStF06NYhJSPuwSOwPVvb8TAxWlsgctFveVewODkry-SSxXLRHJEoxKHDT0LRU"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "32b815fd1653db92",
+  "created_at": "2026-12-31T08:03:01.587515+05:30",
+  "image": {
+    "path": "images/32b815fd1653db92.jpg",
+    "image_version": 18,
+    "alt": "NBA : Le match entre les Chicago Bulls et les Boston Celtics",
+    "source": "VAVEL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

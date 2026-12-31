@@ -1,0 +1,95 @@
+{
+  "title": "NBA : Le Utah Jazz affronte les New York Knicks",
+  "description": "Retour sur la rencontre de NBA opposant le Utah Jazz aux New York Knicks, marquée par une performance notable de Keyonte George à la passe.",
+  "category": "Sport",
+  "image_query": "Utah Jazz vs New York Knicks NBA game action",
+  "keywords": [
+    "Utah Jazz",
+    "New York Knicks",
+    "NBA résultats",
+    "Keyonte George",
+    "NBA 30 décembre 2026"
+  ],
+  "paragraphs": [
+    "Le Utah Jazz a accueilli les New York Knicks lors d'une rencontre de saison régulière de NBA disputée le 30 décembre 2026. Ce duel a attiré l'attention des observateurs, notamment en raison de la prestation individuelle du meneur du Jazz, Keyonte George, qui a distribué 17 passes décisives au cours de la partie.",
+    "La rencontre, qui a fait l'objet de nombreuses analyses et pronostics avant le coup d'envoi, s'inscrit dans le calendrier dense de la ligue nord-américaine de basket-ball. Les statistiques et les faits de jeu de ce match ont été largement relayés par les médias spécialisés, confirmant l'activité intense de la franchise de l'Utah face à l'équipe new-yorkaise."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Reuters Connect - NBA: New York Knicks at Utah Jazz",
+      "url": "https://www.reutersconnect.com/item/nba-new-york-knicks-at-utah-jazz/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODg3ODA"
+    },
+    {
+      "title": "NBA.com - Knicks vs Jazz Game Notes | December 30, 2026",
+      "url": "https://knicks.com/news/knicks-vs-jazz-game-notes-december-30-2026"
+    },
+    {
+      "title": "Yahoo Sports - I traced all 17 of Keyonte George’s assists against the Knicks",
+      "url": "https://sports.yahoo.com/nba/articles/traced-17-keyonte-george-assists-142100202.html"
+    },
+    {
+      "title": "Eurosport - Utah Jazz - New York Knicks en direct - NBA : Basketball Scores & Résultats - 31/12/2026 - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUkZmYXlfaUZBMUdEanJQbllBb0daYWxHd3pYblZiYnZocVhEU2dpeVN2T19DSTc4QWxnWVFnM0VOTVJkQUR0eE84Y0dBUW1WZEgyaVZsRmNRRGNYQk44VFNEck85Z2JnYnpnMGVCeVdfbUNHUzZMRm9CU2ZwcFVKU2RMT0NVeXFJem82dXdwa0x5MS1ZREh0YXlBUW9RM00?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jazz – knicks",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM3au58NJwdjJgHllhW5fui5rGcgRtVGvsGGN5B2oC9u6JLA7jlB0w2LqWIlc",
+    "source": "Reuters Connect",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "NBA: New York Knicks at Utah Jazz",
+        "source": "Reuters Connect",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM3au58NJwdjJgHllhW5fui5rGcgRtVGvsGGN5B2oC9u6JLA7jlB0w2LqWIlc"
+      },
+      {
+        "title": "Knicks vs Jazz Game Notes | December 30, 2026",
+        "source": "NBA.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQj1IXekPNjZeIK9kAhwtrkItUZDiJXm3h0vulwSGANbsLdfIbs_cA_hzpTfVs"
+      },
+      {
+        "title": "I traced all 17 of Keyonte George’s assists against the Knicks",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_8WBwx4by_vABNPmda6payk34h_j7eEbntFhvaJdlL-F257rzR0UhWE8vgG8"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "d416d5483fd71eb2",
+  "created_at": "2026-12-31T08:17:20.375158+05:30",
+  "image": {
+    "path": "images/d416d5483fd71eb2.jpg",
+    "image_version": 18,
+    "alt": "NBA : Le Utah Jazz affronte les New York Knicks",
+    "source": "Reuters Connect",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

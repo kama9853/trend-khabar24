@@ -1,40 +1,45 @@
 {
-  "title": "Kritik an Sonys Plänen zur Nutzung von PlayStation 5-Nutzerdaten für KI-Training",
-  "description": "Sony steht in der Kritik, da das Unternehmen Nutzerdaten der PlayStation 5 für das Training von Künstlicher Intelligenz verwenden darf, ohne dass eine Deaktivierung möglich ist.",
-  "category": "Technologie",
-  "image_query": "PlayStation 5 console controller gaming",
+  "title": "PlayStation 5: Aktuelle Entwicklungen zum Jahreswechsel 2026/2027",
+  "description": "Ein Überblick über die aktuelle Situation der PlayStation 5 zum Jahresende 2026, inklusive neuer Spiele für PlayStation Plus und technischer Modifikationen.",
+  "category": "Technologie & Gaming",
+  "image_query": "PlayStation 5 console, gaming controller, Sony gaming setup",
   "keywords": [
-    "PlayStation 5 KI-Training",
-    "Sony Nutzerdaten PS5",
-    "Datenschutz PlayStation 5",
-    "Sony KI-Richtlinien"
+    "PlayStation 5",
+    "PS5 Spiele Januar 2027",
+    "PlayStation Plus Januar 2027",
+    "PS5 Modifikationen"
   ],
   "paragraphs": [
-    "Sony sieht sich aktuell mit Kritik konfrontiert, da das Unternehmen Nutzerdaten der PlayStation 5 für das Training von Künstlicher Intelligenz einsetzen darf. Wie unter anderem Golem.de und GameStar berichten, ist eine Deaktivierung dieser Datennutzung durch die Spieler nicht vorgesehen.",
-    "Die Empörung über diese Praxis folgt auf eine Anpassung der Datenschutzrichtlinien durch Sony. Laut Play3.de sorgt die Regelung, die es dem Konzern ermöglicht, Spielerdaten für KI-Zwecke zu verwenden, auch Monate nach der Implementierung für anhaltende Diskussionen unter Nutzern."
+    "Zum Jahreswechsel 2026/2027 steht die PlayStation 5 weiterhin im Fokus der Gaming-Community. Wie verschiedene Quellen berichten, wurde das Line-up für den PlayStation Plus-Dienst im Januar 2027 bereits angekündigt. Ab dem 5. Januar 2027 sollen Abonnenten Zugriff auf neue Titel erhalten, darunter Berichten zufolge Ghost of Yōtei und Kena.",
+    "Neben offiziellen Spieleveröffentlichungen gibt es technische Entwicklungen rund um die Konsole. So wurde laut Golem.de eine Modifikation namens PSWLoader vorgestellt, die es ermöglichen soll, Windows 11 nativ auf der PlayStation 5 auszuführen. Zudem berichten Fachmedien wie XboxDynasty über den Einsatz von QSSR-Technologien, um die Bildqualität in ausgewählten Spielen zu verbessern."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    1,
-    2,
-    3
+    8,
+    9,
+    10,
+    12
   ],
   "sources": [
     {
-      "title": "Golem.de - Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik",
-      "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html"
+      "title": "Play Experience - PlayStation Plus: Gratis-Spiele im Januar 2027 vorgestellt - Play Experience",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkQ0d3BraXA0bzNnRnV5bnZtaFp4LVQ4OGl4RV9JZEFKQlR4YmFtY0VoWElJdDJRX0xwRkYzS09mWl9uTVNHNjZSTXlGYkhEb1VqTnFReHV3M2t1blhPaXRLaEk2MU9faUt0eHh2QXlXdV93eWMxWEZFb3R3MWpEeGZQZkQzRWNzS3EwbWxWOTJTeWt4czg0?oc=5"
     },
     {
-      "title": "GameStar - Sony darf eure PlayStation-Daten jetzt fürs KI-Training nutzen – und abschalten geht nicht",
-      "url": "https://www.gamestar.de/artikel/playstation-ki-sony,3465649.html"
+      "title": "Golem.de - PSWLoader: Mod macht natives Windows 11 auf der Playstation 5 möglich - Golem.de",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczFsLXFERElORklZSnhTbzBCd1BfSzdxQi13Q2UtZGhTNHhISlVmRXJCaWRIYWFuNFVnUmMzYzB0OUVTZzJ0WWRZeW9kV205akJCNlA0UXdJa1hTcXV5WEg1RjEwMmtIQmN2MUIyZHZKSG4xMngyeTdQQ19Va2NJUlZXdWMwZ29ueU53TE9mMmJINEUtVzd6aXJscFl0d3Rmd3p1ZDFBdlVHcU95YXFqVzNn?oc=5"
     },
     {
-      "title": "PLAY3.DE - PS5: Sony darf Spielerdaten für KI-Training nutzen und sorgt Monate nach angepasster Datenschutzrichtlinie für Empörung",
-      "url": "https://www.play3.de/2026/12/28/ps5-sony-darf-spielerdaten-fuer-ki-training-nutzen-und-sorgt-monate-nach-angepasster-datenschutzrichtlinie-fuer-empoerung/"
+      "title": "Meteora Web - PlayStation Plus Januar 2027, vier Spiele ab dem 5. Januar mit Ghost of Yōtei und Kena - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTEd2elBidGxiTWRtRjdZRDJRVURGcEFmRUJ5eHZtSFgtYlRGekFpMm9WOXBKSDFMZndBVDFPVFZqd2tjY0dKeHE4elROa2JhOUI2VGQ1RG94QWJLN3RsUGpRRzJKSkU2VnUwOThmbURaaFpyNE5xSHFTd3E3WjJIX1lUdjd2RThGMzM2eGlaeko?oc=5"
+    },
+    {
+      "title": "XboxDynasty - PlayStation 5 : QSSR holt aus drei Spielen mehr Bildqualität - XboxDynasty",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1l3dFVIYVR3X2k1WEhEVjNvNzhYQ1ZPSzhHRXRCNWYyQXEyU1ZlOEsteFlzZGE0bmctTWs1RGp2dmEtRmlpQXk2OXR3RDVzazZENk0zV1hERlBoeE1RUVVsZDV0MGVyMTBSUHFLMVJicFBlbERHYkVPZG5fcWFKaUE3Z1hsQ21UVmxfUFdDSWFUQWtSRzUw?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "de",
   "country": "Germany",
   "geo": "DE",
@@ -42,30 +47,48 @@
   "topic": "playstation 5",
   "trend_search_volume": "1000+",
   "trend_search_min": 1000,
-  "trend_date": "Mon, 28 Dec 2026 04:20:00 -0800",
+  "trend_date": "Wed, 30 Dec 2026 16:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBOsZApkALlZEZSXC57kB2WRv8pJ9QttXt4yYTZVlwXF27msV0ICfrn30nPTI",
-    "source": "Golem.de",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR6sb6OsxnZ2CY1mNunBCb3JxaV6Epuvgnq8Es0d6qgDcmcj8WD6sPVW_qWpA",
+    "source": "IGN Deutschland",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik",
-        "source": "Golem.de",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBOsZApkALlZEZSXC57kB2WRv8pJ9QttXt4yYTZVlwXF27msV0ICfrn30nPTI"
+        "title": "Was wir 2027 von PlayStation erwarten können",
+        "source": "IGN Deutschland",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR6sb6OsxnZ2CY1mNunBCb3JxaV6Epuvgnq8Es0d6qgDcmcj8WD6sPVW_qWpA"
       },
       {
-        "title": "Sony darf eure PlayStation-Daten jetzt fürs KI-Training nutzen – und abschalten geht nicht",
-        "source": "GameStar",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRj37--2yTyZdgHdeUqRo9sRKpWRHo2Zq7jhi-McNWzZEfvmQ3Hwpb6Cy64wE"
-      },
-      {
-        "title": "PS5: Sony darf Spielerdaten für KI-Training nutzen und sorgt Monate nach angepasster Datenschutzrichtlinie für Empörung",
+        "title": "PS5: Forza vorn, God of War Laufey im Aufwind - Vorbesteller-Charts im Überblick -",
         "source": "PLAY3.DE",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9etGPk4g8uKah6fMXPApAqkAoel4jGiyQDrqzmIv8e0aeKRjne0m7Ty63JGc"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcWayI3hihEZu_ZyLxDgrk7LY9c54EA0j_kBm1IHEfQdSpF_XWGcLvR0Hok8"
+      },
+      {
+        "title": "Sony hat eine vollständige Liste von 19 hochkarätigen PS5-Veröffentlichungen für 2027 enthüllt, Füllerprojekte ausgenommen.",
+        "source": "GameGPU",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSLJtbtehybeVDFMXldno6axwa6kdUm6sEFxHj3CCqmmJOWNbV0vOUgRX3YRE"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "slug": "937debf2d47ade77",
-  "created_at": "2026-12-28T18:30:57.073732+05:30"
+  "created_at": "2026-12-31T08:06:01.230458+05:30",
+  "image": {
+    "path": "images/937debf2d47ade77.jpg",
+    "image_version": 18,
+    "alt": "PlayStation 5: Aktuelle Entwicklungen zum Jahreswechsel 2026/2027",
+    "source": "IGN Deutschland",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

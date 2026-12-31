@@ -1,0 +1,76 @@
+{
+  "title": "Cyberattaques : aucune confirmation d'incident spécifique à la Caisse d'Épargne",
+  "description": "Face à une vague de cyberattaques sans précédent en Europe, le gouvernement français défend les mesures de protection préventives, sans mentionner la Caisse d'Épargne.",
+  "category": "Cybersécurité",
+  "image_query": "cybersecurity digital protection server room",
+  "keywords": [
+    "cyberattaque France",
+    "sécurité bancaire",
+    "vague de cyberattaques",
+    "protection des données"
+  ],
+  "paragraphs": [
+    "Alors qu'une vague de cyberattaques qualifiée de « sans précédent » touche plusieurs pays européens, le Premier ministre français a annoncé une volonté d'accélérer les mesures de défense, selon Outre-mer La 1ère. De son côté, le ministre Sébastien Lecornu a justifié la mise en place de coupures préventives pour protéger les infrastructures nationales, rapporte Mediaterranee.",
+    "Bien que des incidents de cybersécurité aient été signalés dans le secteur bancaire en Belgique et aux Pays-Bas, entraînant des limitations de services, aucune source officielle ou média ne confirme à ce jour une cyberattaque visant spécifiquement la Caisse d'Épargne. Les informations disponibles se concentrent sur une menace cyber globale et des incidents isolés chez d'autres opérateurs, comme Canal+."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Reuters - Belgian and Dutch banks continue to limit services due to cyber threats",
+      "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+    },
+    {
+      "title": "The Brussels Times - Two Belgian banks take websites and apps offline over cyber threat",
+      "url": "https://www.brusselstimes.com/2467229/two-belgian-banks-take-websites-and-apps-offline-over-cyber-threat"
+    },
+    {
+      "title": "Mediaterranee - Cyberattaques en France, Lecornu défend les coupures préventives - Mediaterranee",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNjdzcG1yNHFnU2UzeW9CZVdvSEhqWHBCcjJRUmVDQ3kyY0FXbzJvNnBKMjhjTm4xZ0lvenZTRG0wQThycTRyOXB5NGluNXBaNDFpX0R2Um5JY3NoRjFxc2ltZV9HYkRKbVoxcTRyQzlTRnAzQ1dSNEwySHhMekZoSy1qYUg3UmkxSTcweUE5LXU1eGVabkJBQ0IwanV2UzNXTEhxSmtTRUVVUQ?oc=5"
+    },
+    {
+      "title": "Outre-mer La 1ère - Face à une vague de cyberattaques \"sans précédent\", le Premier ministre veut \"accélérer\" - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3NJZmFjUG11VzZibmlPWHJxWnREUm9MWUZfM1A4V2oyXzhLaXZNVjdZNTQ0WllodWJMS0I4ZXhYS3BYX21mTzRhM0ZRMHcwSGY1enp5ZmN3WUtWRTYwVDVqMHcyWEJ3bmhKRmpmSE5YM3hRalVZUzZlclZCWUVVMTFZUXdaWGlfUkw4Q2NSSjZYVGNCSU14ZjN5VWExa1M2dGxxWDNsOTdnY2laRnV4cHNrNGtBRjNiNVBXZTVYbE1aY1hrNEVUNG9SMVNhVlVOV0g5eTJkOUpTQ0U?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cyberattaque caisse d épargne aujourd hui",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 16:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsHXWna8MsNEO2hq7rmoEB3z9g2FKrVW5eXsMSOF2u0Yg5MUpyGRFnl66-i4M",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsHXWna8MsNEO2hq7rmoEB3z9g2FKrVW5eXsMSOF2u0Yg5MUpyGRFnl66-i4M"
+      },
+      {
+        "title": "More than 7 in 10 people in the Netherlands were told their personal data was stolen",
+        "source": "NL Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhQ7S_ok6wj9hwBEz0dzIxXLDcZvr9U4LPVznqWd7IA4ETWZ3KaSW9Ea1NiEY"
+      },
+      {
+        "title": "Two Belgian banks take websites and apps offline over cyber threat",
+        "source": "The Brussels Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQI_AuYZ3jCljYJ_6NlTwbS2PMFNFKPov5vp22uOcFFwIgoRkGAE46L3Khgt9U"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "33725e6af914fd14",
+  "created_at": "2026-12-31T08:04:49.244020+05:30"
+}

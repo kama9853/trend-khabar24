@@ -1,0 +1,89 @@
+{
+  "title": "নিউক্যাসল ইউনাইটেড ও নটিংহ্যাম ফরেস্টের ম্যাচ ড্র",
+  "description": "নিউক্যাসল ইউনাইটেড এবং নটিংহ্যাম ফরেস্টের মধ্যকার প্রিমিয়ার লিগের ম্যাচটি ২-২ গোলে ড্র হয়েছে। ম্যাচে ড্যান বার্ন লাল কার্ড পেয়েছেন।",
+  "category": "Sports",
+  "image_query": "Newcastle United vs Nottingham Forest match, St James' Park football",
+  "keywords": [
+    "নিউক্যাসল ইউনাইটেড বনাম নটিংহ্যাম ফরেস্ট",
+    "প্রিমিয়ার লিগ ফুটবল",
+    "নিউক্যাসল বনাম নটিংহ্যাম ফরেস্ট ড্র",
+    "ড্যান বার্ন লাল কার্ড"
+  ],
+  "paragraphs": [
+    "নিউক্যাসল ইউনাইটেড এবং নটিংহ্যাম ফরেস্টের মধ্যকার প্রিমিয়ার লিগের সাম্প্রতিক ম্যাচটি ২-২ গোলে ড্র হয়েছে। সেন্ট জেমস পার্কে অনুষ্ঠিত এই ম্যাচে নটিংহ্যাম ফরেস্ট দুই গোল পিছিয়ে থেকেও ঘুরে দাঁড়িয়ে ড্র নিশ্চিত করে।",
+    "দ্য গার্ডিয়ান এবং বিবিসির প্রতিবেদন অনুযায়ী, এই ম্যাচে নিউক্যাসলের খেলোয়াড় ড্যান বার্ন লাল কার্ড দেখে মাঠ ছাড়েন। ম্যাচটি চার গোলের রোমাঞ্চকর লড়াই হিসেবে গণ্য হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report"
+    },
+    {
+      "title": "BBC - Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off",
+      "url": "https://www.bbc.com/sport/football/live/cm4gg284p3qjt"
+    },
+    {
+      "title": "Around Prague - Who Won Newcastle vs Nottm Forest? 2-2 Draw as Forest Fight Back From Two Goals Down",
+      "url": "https://aroundprague.cz/en/news/sport/who-won-newcastle-vs-nottm-forest-2-2-draw-as-forest-fight-back-from-two-goals"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "newcastle united f.c. vs nottingham forest standings",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Wed, 30 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoRNjv07fkY4CUY12I02Jl0ltjBDkcNpcrd57gwUBrFqLAkA-xiHy7VbVHPKk",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoRNjv07fkY4CUY12I02Jl0ltjBDkcNpcrd57gwUBrFqLAkA-xiHy7VbVHPKk"
+      },
+      {
+        "title": "Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-CMoLiHgY8U9d_tz2tGv4Byk5f3Mk_FVWa1O78jGHbJ-oiRn_aBVfRTQRLn8"
+      },
+      {
+        "title": "Who Won Newcastle vs Nottm Forest? 2-2 Draw as Forest Fight Back From Two Goals Down",
+        "source": "Around Prague",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYGRQQE0d6SRRaybwjNukCVfi3QV82HL9OFP9Ot67ob85-gDP8rALAnqLidsE"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "76119903c91df859",
+  "created_at": "2026-12-31T08:09:03.822204+05:30",
+  "image": {
+    "path": "images/76119903c91df859.jpg",
+    "image_version": 18,
+    "alt": "নিউক্যাসল ইউনাইটেড ও নটিংহ্যাম ফরেস্টের ম্যাচ ড্র",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}

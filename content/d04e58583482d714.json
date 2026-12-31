@@ -1,0 +1,81 @@
+{
+  "title": "Sicherheit und Feierlichkeiten zum Jahreswechsel 2026",
+  "description": "Ein Überblick über die Sicherheitsvorkehrungen, politische Debatten um Feuerwerk und Veranstaltungen zum Jahreswechsel 2026.",
+  "category": "Nachrichten",
+  "image_query": "New Year's Eve fireworks, public celebration, safety warning",
+  "keywords": [
+    "Silvester 2026",
+    "Sicherheit an Silvester",
+    "Feuerwerk Debatte",
+    "Jahreswechsel Veranstaltungen"
+  ],
+  "paragraphs": [
+    "Der Jahreswechsel 2026 bringt unterschiedliche Ansätze in Europa mit sich. Während in den Niederlanden für Silvester 2026 lediglich Feuerwerk der Klasse F1 zugelassen ist, wie MojaNiderlandia.pl berichtet, wird in Polen weiterhin über ein generelles Verbot von Feuerwerkskörpern diskutiert. Laut Wprost haben sich Vertreter verschiedener politischer Parteien zu dieser Thematik geäußert.",
+    "Parallel dazu betonen Sicherheitsbehörden, wie die Polizei in Wałbrzych, die Bedeutung eines verantwortungsbewussten Umgangs mit Pyrotechnik, um einen sicheren Jahreswechsel zu gewährleisten. Für Unterhaltung sorgen derweil öffentliche Veranstaltungen, darunter ein Auftritt von Robbie Williams in Katowice, während in anderen Regionen wie Kassel lokale Übersichten über das Programm zum Jahreswechsel informieren."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Wprost - Czy fajerwerki powinny być zakazane? Politycy PiS, KO, Lewicy i Konfederacji zabrali głos",
+      "url": "https://www.wprost.pl/kraj/12546012/czy-fajerwerki-powinny-byc-zakazane-politycy-pis-ko-lewicy-i-konfederacji-zabrali-glos.html"
+    },
+    {
+      "title": "Komenda Miejska Policji w Wałbrzychu - Bezpieczny Sylwester - bawmy się z głową i przywitajmy Nowy Rok bezpiecznie!",
+      "url": "https://walbrzych.policja.gov.pl/dba/aktualnosci/bieza/192197,Bezpieczny-Sylwester-bawmy-sie-z-glowa-i-przywitajmy-Nowy-Rok-bezpiecznie.html"
+    },
+    {
+      "title": "HNA - Das ist los in Kassel – die Übersicht vom 30. Dezember bis 3. Januar - HNA",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObm1vbjc1cUFwUGRpZzB3R1hLVXJEMFJEMXktUGtRU1BsZ1g3c3NHN0dSVHVndmdLNFAwRTg3LUZtNlktRlpOWVRQaDhRU1lyTEtNbGlMZEVHdDM4cXRveFhfc2ZHMndQdEZnZ3dzUTZCYjJrM3pDYnBzdTVRUWgyMHJILU5aN1JCZ2RIY0ZMT3lrNzZicnE3ZGg2RkRZQnpEbjN1Tzh3?oc=5"
+    },
+    {
+      "title": "KarloBag.eu - Robbie Williams in Katowice: Auftritt zum Jahreswechsel - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXAzdTVBWEF1SWhNdWNlMWtxUGxCUmxTbS0yUTlPdkNWdnBoRGQ0bzhBWFFPdFZTbjBZUWVFZlJWY00yT25yZFBXUGh5MTdOWk1GQi1VWGRUTWlQWHQ2b3hYMm9PYkJlSElmbGdJcE9hQjVkSWZCbzZxcjZaNU9pVGJfcHlndkRudElaMWlUaVhtTFJBeEJKbkdiSW9jRGRMdmRUQnhSLVJqYnNFMWR2cnNYcWpSX2c?oc=5"
+    },
+    {
+      "title": "MojaNiderlandia.pl - Silvester 2026 in den Niederlanden: Nur Klasse F1 erlaubt, Shows in Amsterdam und Rotterdam - MojaNiderlandia.pl",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUW9OT3Q5eXpHaG9xMzFsNU9FNjN6RW5WLXRNRmR1anhlbE9jUEJ3SmpoNjMyZ1dzdklSdGRueFh2VWVqQVJCQXN5R3JWWUZmbVNNTDhUZmZrZFZmczlSMG1qNlhZMkdZLTkyblFXaGR0TEtIczkyZ2VfNlIyNUdEODcwOWw0b0JSb1I3RWJUV0FUazVCem4zZEpqMUhLTF91V3lzd1JOODNkNkVkbnpvZmtwMEUyN3JTTHB3WFZOUjE3cjN0WVE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sylwester",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 17:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmiMT_sUpT819QZf0CDhlGgm1PVyoo8dyekN0szHYrSW_nEUtdYDSiRaXch0g",
+    "source": "Wprost",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Czy fajerwerki powinny być zakazane? Politycy PiS, KO, Lewicy i Konfederacji zabrali głos",
+        "source": "Wprost",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmiMT_sUpT819QZf0CDhlGgm1PVyoo8dyekN0szHYrSW_nEUtdYDSiRaXch0g"
+      },
+      {
+        "title": "Bezpieczny Sylwester - bawmy się z głową i przywitajmy Nowy Rok bezpiecznie!",
+        "source": "Komenda Miejska Policji w Wałbrzychu",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQe4Y8WSLUc4eWHHeQQT653UX7NTw3xGpXiMFDjpgs1vlLINpww1Bi-ijWaO4M"
+      },
+      {
+        "title": "(Nie)cicha noc [FELIETON] -",
+        "source": "Onet",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOD8CmUlNhmLrP8ymRIjsumHM91IzUhCfqnzf_ieURltyj_gqFpDV6Dz1sb00"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "d04e58583482d714",
+  "created_at": "2026-12-31T08:23:58.352511+05:30"
+}

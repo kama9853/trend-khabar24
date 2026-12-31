@@ -1,0 +1,89 @@
+{
+  "title": "Kostenlose Nutzung öffentlicher Verkehrsmittel am Neujahrstag in türkischen Metropolen",
+  "description": "Am 1. Januar bieten Ankara, Istanbul und Izmir kostenlose Fahrten mit ausgewählten Schienensystemen an, wie offizielle Quellen berichten.",
+  "category": "Nachrichten",
+  "image_query": "public transport Istanbul, Marmaray train, Ankara metro, New Year public transport",
+  "keywords": [
+    "Öffentliche Verkehrsmittel 1. Januar",
+    "Kostenlose Fahrt Neujahr Türkei",
+    "Marmaray kostenlos Neujahr",
+    "Nahverkehr Istanbul Ankara Izmir"
+  ],
+  "paragraphs": [
+    "Wie aus Berichten von Cumhuriyet, TRT Haber und İnternet Haber hervorgeht, wurde im türkischen Amtsblatt eine Regelung für den 1. Januar veröffentlicht. Demnach werden ausgewählte Schienensysteme in den Städten Ankara, Istanbul und Izmir an diesem Tag kostenlos nutzbar sein.",
+    "Zu den betroffenen Verbindungen zählen laut den Quellen insbesondere die Linien Marmaray, İZBAN sowie Başkentray. Diese Maßnahme ermöglicht den Bürgern am Neujahrstag eine gebührenfreie Nutzung dieser spezifischen öffentlichen Verkehrsmittel."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Cumhuriyet - Resmi Gazete'de yayımlandı: 1 Ocak için 'toplu taşıma' kararı",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-1-ocak-icin-toplu-tasima-karari-2569164"
+    },
+    {
+      "title": "TRT Haber - Ankara, İstanbul ve İzmir'deki bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+      "url": "https://www.trthaber.com/haber/gundem/ankara-istanbul-ve-izmirdeki-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968408.html"
+    },
+    {
+      "title": "İnternet Haber - Yeni yılın ilk gününde Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+      "url": "https://www.internethaber.com/yeni-yilin-ilk-gununde-marmaray-izban-ve-baskentray-ucretsiz-olacak-2473930h.htm"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "yılbaşı",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Wed, 30 Dec 2026 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLKW5uiyiQc_FBfysToBkVUvZfZOE2KjVeufaOT7eo3i-MFxWnrJm-SayND48",
+    "source": "Cumhuriyet",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Resmi Gazete'de yayımlandı: 1 Ocak için 'toplu taşıma' kararı",
+        "source": "Cumhuriyet",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLKW5uiyiQc_FBfysToBkVUvZfZOE2KjVeufaOT7eo3i-MFxWnrJm-SayND48"
+      },
+      {
+        "title": "Ankara, İstanbul ve İzmir'deki bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+        "source": "TRT Haber",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPgB_pew2k1z6uORILTiwQ9am0dThgEPRzhuSqcA94CeCS1nj_WFc7ZauUnCE"
+      },
+      {
+        "title": "Yeni yılın ilk gününde Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+        "source": "İnternet Haber",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUBNXJWLwyU8Zm6orN_-9wwJbYj26eGgYeWCNScyv1LgTM1A-n70O6D-AzHac"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "c79dac9c1c007338",
+  "created_at": "2026-12-31T08:09:59.992577+05:30",
+  "image": {
+    "path": "images/c79dac9c1c007338.jpg",
+    "image_version": 18,
+    "alt": "Kostenlose Nutzung öffentlicher Verkehrsmittel am Neujahrstag in türkischen Metropolen",
+    "source": "Cumhuriyet",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

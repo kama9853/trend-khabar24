@@ -1,0 +1,67 @@
+{
+  "title": "Recent Updates from the QMJHL",
+  "description": "Catch up on the latest developments in the Quebec Maritimes Junior Hockey League, including recent game results and player roster changes.",
+  "category": "Sports",
+  "image_query": "QMJHL hockey game action",
+  "keywords": [
+    "QMJHL news",
+    "LHJMQ results",
+    "Cape Breton Eagles",
+    "Anthony Catanzariti",
+    "QMJHL roster updates"
+  ],
+  "paragraphs": [
+    "The Cape Breton Eagles recently secured a victory following a strong five-goal performance, according to reporting from RDS.",
+    "In other league news, the Canadian Hockey League reports that Anthony Catanzariti is set to finish the current season playing in the LHM."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "RDS - Poussée de cinq buts et une victoire des Eagles",
+      "url": "https://www.rds.ca/hockey/lhjmq/article/poussee-de-cinq-buts-et-une-victoire-des-eagles/"
+    },
+    {
+      "title": "Canadian Hockey League - Anthony Catanzariti terminera la saison dans la LHM",
+      "url": "https://chl.ca/lhjmq-tigres/article/anthony-catanzariti-terminera-la-saison-dans-la-lhm"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lhjmq",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVFR_fpnFfyX5LlbGydRv0H_ORAUt76VM-9Sx6GpNDwyJaXcfFzTlneT9rmU",
+    "source": "RDS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Poussée de cinq buts et une victoire des Eagles",
+        "source": "RDS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVFR_fpnFfyX5LlbGydRv0H_ORAUt76VM-9Sx6GpNDwyJaXcfFzTlneT9rmU"
+      },
+      {
+        "title": "LHJMQ : Les Eagles congédient leur entraîneur-chef (Hockey)",
+        "source": "RDS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIZbbtqRLInbOu7M3NSl01e-A47vWRj71go-GwEW4Hb0KRPNTEtNmN22DjOn4"
+      },
+      {
+        "title": "Anthony Catanzariti terminera la saison dans la LHM",
+        "source": "Canadian Hockey League",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD9FSJIWkqmrWvVejtaMxrkqpbK08u22vs0FqcCjBZ0uLjAMb6gBAw35yoBGU"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "dc8561f7524bc25f",
+  "created_at": "2026-12-31T08:08:02.422987+05:30"
+}
