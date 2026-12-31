@@ -1,0 +1,90 @@
+{
+  "title": "九州自動車道の年末年始渋滞予測と交通状況",
+  "description": "年末年始の帰省ラッシュに伴う九州自動車道の渋滞予測と、基山PA付近などの混雑状況について解説します。",
+  "category": "社会",
+  "image_query": "Kyushu Expressway traffic congestion",
+  "keywords": [
+    "九州自動車道",
+    "年末年始",
+    "渋滞予測",
+    "帰省ラッシュ",
+    "NEXCO西日本"
+  ],
+  "paragraphs": [
+    "年末年始の帰省ラッシュが続く中、九州内の高速道路では混雑が予想されています。NEXCO西日本によると、1月1日には九州自動車道の基山パーキングエリア付近などで最大5キロの渋滞が発生すると予測されています。",
+    "KBC九州朝日放送や福岡TNCニュースなどの報道によると、年末年始期間中は各地で渋滞が発生しており、利用者は最新の交通情報を確認することが推奨されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    6,
+    8
+  ],
+  "sources": [
+    {
+      "title": "KBC九州朝日放送 - 帰省ラッシュ続く 九州自動車道の年末年始の渋滞予測｜KBCニュース - KBC九州朝日放送",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rQWctLW1fR0JEbFp5aHdtX0o0SEpjeDdhc0c4Z0l6bklRMmpVWE5ndEpVTjh1UTVZbi1MaWw1LW9adUtNVGZUdlJGNnBPMnZ5cXpPRHRGaHdhVEV1UUdqTFRKcWNxdWhVLVNxSXRB?oc=5"
+    },
+    {
+      "title": "福岡TNCニュース - 【1月1日(金)】九州道の基山PA付近などで最大5キロ予想 九州内の高速道路 年末年始の渋滞予測 NEXCO西日本 - 福岡TNCニュース",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ySy1RV2ROSlo3Z1hqeW5RcEI1bV9oZUQyVTYwcUtyQTNpbWFNbzhwcmRwVFpGcnlVenA4bXpDckt1dmRDM2JEcmZ0SVNaSGxqdDNkaWo5cXdPc2EyOTVGb21XOA?oc=5"
+    },
+    {
+      "title": "au Webポータル - 帰省ラッシュ続く 九州自動車道の年末年始の渋滞予測 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RX0dSaFZxekZNNVFYV000NGZNeFRVZDN5NEhWOUJuMlRlVWJjdy14WlRVRDBrVk00cEZ0TmUtQTZ4UTJ1UE9OWGRkMFRsdHpscnR3dk0zUHpKY2tBSmpJWFJVaHFacGpITW14dXBn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "九州自動車道",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWRbpmrOO2vJQgb44RFXCzedfFX0gjkr3lGpLf_RNeBlbtwbkfNOKjYjguUIc",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【年末年始の渋滞予想】「帰りは早めに出たい…」1月2日・3日の上りに渋滞が集中、関越道で最大40kmの予測が出ています（Uターンの上りが混む日と時間帯）（LIMO）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWRbpmrOO2vJQgb44RFXCzedfFX0gjkr3lGpLf_RNeBlbtwbkfNOKjYjguUIc"
+      },
+      {
+        "title": "「年末年始最大の渋滞」ことしは「2日」 例年より早いピーク 通過に「最大3時間」も",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXEQnwZ77bsILdg8BcrhGSbZ_3M_u31dtvHqbX-RrUnPwgSEmahgUaneIRwLA"
+      },
+      {
+        "title": "年末の帰省ラッシュ続く 高速道路はきょう下りピーク",
+        "source": "テレ朝NEWS",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYqwAJptEvJ5Uuzj5WMprTpuTh4thktyCAMO7spHGQxxBfkU_7srmZ-2s87oM"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "d5f6917c67a734cf",
+  "created_at": "2027-01-01T04:43:35.173862+05:30",
+  "image": {
+    "path": "images/d5f6917c67a734cf.jpg",
+    "image_version": 18,
+    "alt": "九州自動車道の年末年始渋滞予測と交通状況",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 260,
+    "original_height": 194,
+    "output_width": 260,
+    "output_height": 194
+  }
+}

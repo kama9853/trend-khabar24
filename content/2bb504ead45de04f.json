@@ -1,0 +1,71 @@
+{
+  "title": "Drame à Valence : un père de famille tué par un commando",
+  "description": "Un père de famille a été mortellement touché à Valence par un commando recruté pour intimider la population, selon plusieurs sources médiatiques.",
+  "category": "Faits divers",
+  "image_query": "Valence France police investigation crime scene",
+  "keywords": [
+    "Valence fait divers",
+    "père de famille tué Valence",
+    "narcotrafiquants Valence",
+    "intimidation population Valence"
+  ],
+  "paragraphs": [
+    "Un père de famille a été tué à Valence dans des circonstances tragiques. Selon BFM, Le Parisien et France 3 Régions, la victime a été abattue par un commando dont l'objectif était d'intimider la population locale.",
+    "Les autorités et les médias soulignent la détresse des proches face à cet acte qualifié de mort gratuite. Les investigations se poursuivent pour identifier les membres de ce groupe lié, selon Le Parisien, à des réseaux de narcotrafiquants ayant utilisé des fusils mitrailleurs lors de l'attaque."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BFM - Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
+      "url": "https://www.bfmtv.com/police-justice/valence-thierry-pere-de-famille-tue-au-hasard-par-un-commando-recrute-pour-intimider-la-population_AN-202612310499.html"
+    },
+    {
+      "title": "Le Parisien - « Mort pour rien » : à Valence, l’insondable détresse des proches du père de famille tué par des narcotrafiquants",
+      "url": "https://www.leparisien.fr/faits-divers/mort-pour-rien-a-valence-linsondable-detresse-des-proches-du-pere-de-famille-tue-par-des-narcotrafiquants-31-12-2026-EVJOCGFLENGE7FSKY6A7FEVMTM.php"
+    },
+    {
+      "title": "France 3 Régions - Père de famille tué à Valence : les tirs au fusil mitrailleur visaient à \"intimider la population\"",
+      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/valence/pere-de-famille-tue-a-valence-les-tirs-au-fusil-mitrailleur-visaient-a-intimider-la-population-3473513.html"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bfm direct",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 31 Dec 2026 14:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE63UmlmwEtpkPWl4-KfwISNjZeMx4WivDSectfUdnoGAJ53YzYowc02JkR2Y",
+    "source": "BFM",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
+        "source": "BFM",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE63UmlmwEtpkPWl4-KfwISNjZeMx4WivDSectfUdnoGAJ53YzYowc02JkR2Y"
+      },
+      {
+        "title": "« Mort pour rien » : à Valence, l’insondable détresse des proches du père de famille tué par des narcotrafiquants",
+        "source": "Le Parisien",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT199HlD-1N853L0DFNooIVNPy5uLKbFWZ2szV_YikFgicPLW-qUvrVHzuQSOA"
+      },
+      {
+        "title": "Père de famille tué à Valence : les tirs au fusil mitrailleur visaient à \"intimider la population\"",
+        "source": "France 3 Régions",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSZKwFvrd2n5fIsDhQHEZxPv2ahJZglHPhzYtoJnobxQq4qwaAcP6gblOvQ5Y"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "2bb504ead45de04f",
+  "created_at": "2027-01-01T04:32:49.146116+05:30"
+}

@@ -1,67 +1,95 @@
 {
-  "title": "Recent Updates from the QMJHL",
-  "description": "Catch up on the latest developments in the Quebec Maritimes Junior Hockey League, including recent game results and player roster changes.",
+  "title": "LHJMQ Updates: Recent Game Results and Championship Outlook",
+  "description": "Catch up on the latest LHJMQ developments, including recent game outcomes for the Remparts and Tigres, and analysis on championship favorites.",
   "category": "Sports",
-  "image_query": "QMJHL hockey game action",
+  "image_query": "LHJMQ hockey game action",
   "keywords": [
-    "QMJHL news",
     "LHJMQ results",
-    "Cape Breton Eagles",
-    "Anthony Catanzariti",
-    "QMJHL roster updates"
+    "Quebec Maritimes Junior Hockey League",
+    "Remparts de Québec",
+    "LHJMQ championship favorites",
+    "Tigres de Victoriaville"
   ],
   "paragraphs": [
-    "The Cape Breton Eagles recently secured a victory following a strong five-goal performance, according to reporting from RDS.",
-    "In other league news, the Canadian Hockey League reports that Anthony Catanzariti is set to finish the current season playing in the LHM."
+    "The Quebec Maritimes Junior Hockey League (LHJMQ) concluded the year with significant action on the ice. The Remparts de Québec secured their 28th victory of the season to close out the calendar year, as reported by the Journal de Québec. Meanwhile, the Tigres de Victoriaville delivered a dominant performance, defeating the Océanic with a final score of 9-2, according to the Canadian Hockey League.",
+    "As the season progresses, discussions regarding the league's competitive landscape have intensified. Reports from Arsenal Sports and cwibc.co.id highlight ongoing interest in player transactions and the integration of American players, while Val-d'Or has emerged as a notable favorite to contend for the LHJMQ final."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
-    2
+    2,
+    3,
+    5
   ],
   "sources": [
     {
-      "title": "RDS - Poussée de cinq buts et une victoire des Eagles",
-      "url": "https://www.rds.ca/hockey/lhjmq/article/poussee-de-cinq-buts-et-une-victoire-des-eagles/"
+      "title": "arsenalsports.ca - LHJMQ : transactions, joueurs américains et favoris pour la finale",
+      "url": "https://arsenalsports.ca/fr/medias/segments/lhjmq-transactions-joueurs-americains-et-favoris-p-cg7e2l"
     },
     {
-      "title": "Canadian Hockey League - Anthony Catanzariti terminera la saison dans la LHM",
-      "url": "https://chl.ca/lhjmq-tigres/article/anthony-catanzariti-terminera-la-saison-dans-la-lhm"
+      "title": "Journal de Québec - Les Remparts s’offrent une 28e victoire pour terminer l'année",
+      "url": "https://www.journaldequebec.com/2026/12/31/les-remparts-soffrent-une-28e-victoire-pour-terminer-lannee"
+    },
+    {
+      "title": "Canadian Hockey League - The Tigres stun the Océanic! Océanic 2 Tigres 9 - Canadian Hockey League",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWVLNzdUNFJEdld1UGJBVXExMDJnSjNSOGlvOEFQbnZyZ1BWdmg5RTBYODZncHNnUGNndjdFTmRqclRmb2tQVGh5dkIzd0NkVHJrV0Yxd0syZEwwdVVTbC01ekg0aVhxNExDWWptX1NwU1ZxR1A2dHo2MG5zQ3F3U0hn?oc=5"
+    },
+    {
+      "title": "cwibc.co.id - Val d'Or Emerges as Favorite for LHJMQ Final - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvTUhjYjVpV0UzNTR3VWMyV1dYZkFZUEN1RkJYT1FRb3FWR09Gd1NEaGRtUWI0SmF1OUprTUpLQmpxb2lrWVpFXzM4UVNtcEphY2s3S05CMnFTajdUWFdF?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Canada",
   "geo": "CA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "lhjmq",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Wed, 30 Dec 2026 18:20:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 31 Dec 2026 14:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVFR_fpnFfyX5LlbGydRv0H_ORAUt76VM-9Sx6GpNDwyJaXcfFzTlneT9rmU",
-    "source": "RDS",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6lzX-yQ2R5GLnLOHVAbm8wuAaCGgCXCcTuFN4x4VWa1EyJM6Py47PAc7rtrE",
+    "source": "arsenalsports.ca",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Poussée de cinq buts et une victoire des Eagles",
-        "source": "RDS",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCVFR_fpnFfyX5LlbGydRv0H_ORAUt76VM-9Sx6GpNDwyJaXcfFzTlneT9rmU"
+        "title": "LHJMQ : transactions, joueurs américains et favoris pour la finale",
+        "source": "arsenalsports.ca",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6lzX-yQ2R5GLnLOHVAbm8wuAaCGgCXCcTuFN4x4VWa1EyJM6Py47PAc7rtrE"
       },
       {
-        "title": "LHJMQ : Les Eagles congédient leur entraîneur-chef (Hockey)",
-        "source": "RDS",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIZbbtqRLInbOu7M3NSl01e-A47vWRj71go-GwEW4Hb0KRPNTEtNmN22DjOn4"
+        "title": "Mondial junior et transactions LHJMQ : le cas LaCombe fait jaser",
+        "source": "arsenalsports.ca",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHD85nMXavzsc-NaTIbSh8Rqgo8hIBO1uD8Taoufu8AE6Jlsfbg1xZsPjg6sE"
       },
       {
-        "title": "Anthony Catanzariti terminera la saison dans la LHM",
-        "source": "Canadian Hockey League",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD9FSJIWkqmrWvVejtaMxrkqpbK08u22vs0FqcCjBZ0uLjAMb6gBAw35yoBGU"
+        "title": "Les Remparts s’offrent une 28e victoire pour terminer l'année",
+        "source": "Journal de Québec",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqOQvDLVCMTp_r_oLUxxZuTSqecQYLlkwhAtfrT5jwYcfjg_gnwGGjJS_MirM"
       }
     ]
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "dc8561f7524bc25f",
-  "created_at": "2026-12-31T08:08:02.422987+05:30"
+  "created_at": "2027-01-01T04:38:16.978321+05:30",
+  "image": {
+    "path": "images/dc8561f7524bc25f.jpg",
+    "image_version": 18,
+    "alt": "LHJMQ Updates: Recent Game Results and Championship Outlook",
+    "source": "arsenalsports.ca",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
 }

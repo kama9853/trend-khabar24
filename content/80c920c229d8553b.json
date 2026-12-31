@@ -1,0 +1,66 @@
+{
+  "title": "Cuban perspectives on US relations and drone capabilities",
+  "description": "Residents in Havana express concerns over potential US strikes, while reports emerge regarding CIA assessments of Cuban drone technology.",
+  "category": "International News",
+  "image_query": "Havana street scene, US-Cuba relations, drone technology",
+  "keywords": [
+    "Cuba US relations",
+    "Havana residents news",
+    "CIA drone assessment",
+    "US strikes Cuba"
+  ],
+  "paragraphs": [
+    "Residents in Havana have expressed a desire for improved living conditions while questioning the potential effectiveness of US strikes, according to reports from the BBC.",
+    "Separately, MS NOW reports that the CIA had determined Cuban drones were incapable of reaching the US mainland prior to any military action."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"
+    },
+    {
+      "title": "MS NOW - Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+      "url": "https://www.ms.now/news/before-attack-cia-determined-cuban-drones-could-not-hit-u-s-mainland-source-says"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cuban donald trump",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXd5WyVKQkKLe6g5-bhfLhu--AQnBDSx7ofR6UDXEP5A7AYYKBH6zo-mg3_VY",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXd5WyVKQkKLe6g5-bhfLhu--AQnBDSx7ofR6UDXEP5A7AYYKBH6zo-mg3_VY"
+      },
+      {
+        "title": "Before U.S. attacked, CIA determined Cuban drones incapable of hitting U.S. mainland, source says",
+        "source": "MS NOW",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZLcrN3Yg3DJXuT6gfuBmuG3wDOKnOt088dyFIVAbpIK0-E7UclxZ8IUf68kg"
+      },
+      {
+        "title": "Cuba 'in limbo': BBC reports from island after US strikes",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROivrTNSm_HAeoFD64qIC5xRbVmdfFxTPX2TQxSoH__M1rP90vcGijFY6TOX4"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "80c920c229d8553b",
+  "created_at": "2027-01-01T04:38:08.644440+05:30"
+}

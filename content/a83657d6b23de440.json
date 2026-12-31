@@ -1,0 +1,66 @@
+{
+  "title": "Acidente grave na BR-376 deixa feridos e bloqueia rodovia",
+  "description": "Colisão envolvendo carreta e diversos veículos na BR-376, em Guaratuba, resulta em feridos graves e interdição da via.",
+  "category": "Trânsito",
+  "image_query": "traffic accident BR-376 highway Brazil",
+  "keywords": [
+    "acidente BR-376",
+    "trânsito Guaratuba",
+    "colisão rodovia BR-376",
+    "acidente grave BR-376"
+  ],
+  "paragraphs": [
+    "Um grave acidente envolvendo uma carreta e múltiplos veículos foi registrado na BR-376, na altura de Guaratuba. Segundo informações do Blog do Esmael, a carreta atingiu sete veículos, deixando três pessoas feridas.",
+    "O portal Banda B reportou que, devido à colisão, um dos carros foi arremessado para fora da pista. O trecho da rodovia precisou ser interditado para o atendimento às vítimas, que apresentam estado grave de saúde."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Blog do Esmael - Carreta atinge 7 veículos na BR-376 e fere três em Guaratuba",
+      "url": "https://www.esmaelmorais.com.br/acidente-br-376-guaratuba-carreta-sete-veiculos/"
+    },
+    {
+      "title": "Banda B - Carro é atingido por outro veículo e arremessado para fora da pista na BR-376; acidente deixa três feridos graves e trecho interditado",
+      "url": "https://www.bandab.com.br/transito/carro-atingido-por-outro-veiculo-arremessado-para-fora-da-pista-br-376-acidente-deixa-tres-feridos-graves-trecho-interditado/"
+    }
+  ],
+  "published": false,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "veículo",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 31 Dec 2026 14:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRjkth9LNeQwV-Jw2SAuU_-vLSnz7jILb7VTrdqe8qKKbZSQTQm3JqzNIUzn0",
+    "source": "G1",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Homem com CNH cassada e suspeita de embriaguez é preso após provocar acidente com três vítimas em estado gravíssimo no PR; bebê está na UTI",
+        "source": "G1",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRjkth9LNeQwV-Jw2SAuU_-vLSnz7jILb7VTrdqe8qKKbZSQTQm3JqzNIUzn0"
+      },
+      {
+        "title": "Carreta atinge 7 veículos na BR-376 e fere três em Guaratuba",
+        "source": "Blog do Esmael",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkUmI_zZBmDW7Uecrb09YwX13kHpfZR5yXw0Wc2aI05ChVhXExf3hrGvdLw0c"
+      },
+      {
+        "title": "Carro é atingido por outro veículo e arremessado para fora da pista na BR-376; acidente deixa três feridos graves e trecho interditado",
+        "source": "Banda B",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLQsDpU2F08U6PT1Be4FkkjXM9-lswF2VqRht-xQgyr2v_pxw91az8yYlHe1A"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "a83657d6b23de440",
+  "created_at": "2027-01-01T04:34:41.338998+05:30"
+}

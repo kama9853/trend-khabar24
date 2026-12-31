@@ -1,0 +1,71 @@
+{
+  "title": "RTVE news coverage and Spanish political developments",
+  "description": "An overview of recent Spanish political discourse involving Cayetana Álvarez de Toledo and current programming updates from RTVE.",
+  "category": "Politics",
+  "image_query": "RTVE headquarters building, Spanish Congress of Deputies",
+  "keywords": [
+    "RTVE directo",
+    "Cayetana Álvarez de Toledo",
+    "Spanish politics news",
+    "Telediario RTVE"
+  ],
+  "paragraphs": [
+    "Recent reports from RTVE include updates via their Telediario broadcast. The public broadcaster continues to provide coverage of national events and political developments within Spain.",
+    "In the political sphere, the PSOE has criticized Cayetana Álvarez de Toledo, suggesting she has struggled to adapt to her role in Congress. Meanwhile, various media outlets have commented on her recent public statements and political positioning."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "elDiario.es - La marquesa Cayetana comienza a dar lecciones de etiqueta a los campesinos",
+      "url": "https://www.eldiario.es/politica/marquesa-cayetana-comienza-dar-lecciones-etiqueta-campesinos_129_13764944.html"
+    },
+    {
+      "title": "Europa Press - El PSOE acusa a Álvarez de Toledo de no asumir que preside el Congreso y augura que dará \"tardes de gloria\" a Feijóo",
+      "url": "https://www.europapress.es/nacional/noticia-psoe-acusa-alvarez-toledo-no-asumir-preside-congreso-augura-dara-tardes-gloria-feijoo-20261229195217.html"
+    },
+    {
+      "title": "RTVE.es - TELEDIARIO 2 - RTVE.es",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hN3BxMWxDUVl2cnZkSjllU0tld3FqLVlVZkRiYklucVZlVFhJZzBPc2JYVDBjVVpmb3Q1a3dPWFQ5MHNBV005SmJXZHRNUDFGWTVwblFQaHJzaENsTURDXzVzQks2TVU3RFR1ejN4WQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rtve directo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 14:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVcwoJiY58Ext9zLhRfOdJGJNCdy7RiGXoyUAWsoCEluXf8UtOVF4PDZlTxc",
+    "source": "elDiario.es",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "La marquesa Cayetana comienza a dar lecciones de etiqueta a los campesinos",
+        "source": "elDiario.es",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHVcwoJiY58Ext9zLhRfOdJGJNCdy7RiGXoyUAWsoCEluXf8UtOVF4PDZlTxc"
+      },
+      {
+        "title": "El PSOE acusa a Álvarez de Toledo de no asumir que preside el Congreso y augura que dará \"tardes de gloria\" a Feijóo",
+        "source": "Europa Press",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqdvqsnEg419LM4WhcdRl23C19vfnN-Ysos6Y1rxYh_tN-Cl1JzwJGnhpxBS8"
+      },
+      {
+        "title": "Un cargo donde brillar",
+        "source": "Libertad Digital",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBueQeDG96ZS-frBWitkPQRtrrqkzA7s_FTjLx4TlpFCZ36jq1hw4PZ46IIQc"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "94457d6a1e756294",
+  "created_at": "2027-01-01T04:39:24.794139+05:30"
+}
