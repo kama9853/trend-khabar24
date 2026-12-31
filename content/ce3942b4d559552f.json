@@ -1,0 +1,84 @@
+{
+  "title": "La película de Tom Hanks y Clint Eastwood llegará a Netflix en enero",
+  "description": "La aclamada cinta protagonizada por Tom Hanks y dirigida por Clint Eastwood se incorporará al catálogo de Netflix a partir de enero de 2027.",
+  "category": "Cine",
+  "image_query": "Tom Hanks Clint Eastwood Sully movie",
+  "keywords": [
+    "Tom Hanks Netflix",
+    "Clint Eastwood Tom Hanks",
+    "estrenos Netflix enero 2027",
+    "películas Tom Hanks"
+  ],
+  "paragraphs": [
+    "La película protagonizada por Tom Hanks y dirigida por Clint Eastwood, estrenada originalmente en 2016, se sumará al catálogo de la plataforma de streaming Netflix durante el mes de enero de 2027.",
+    "El largometraje, que fue reconocido en su año de lanzamiento como una de las producciones más destacadas, estará disponible para los suscriptores del servicio a partir del próximo mes, según reportan medios especializados como Collider y Men's Journal."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Collider - Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
+      "url": "https://collider.com/clint-eastwood-sully-streaming-netflix-january-2027/"
+    },
+    {
+      "title": "Men's Journal - Tom Hanks and Clint Eastwood's 2016 Movie, Ranked Among the Year's Best, Coming to Netflix",
+      "url": "https://www.mensjournal.com/entertainment/tom-hanks-and-clint-eastwoods-2016-movie-ranked-among-the-years-best-coming-to-netflix"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tom hanks",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1_OPdBZKWgI6b2OdzldCnxy6kVRpJj-EzwyA7wtpeKHWNbtXCi1itj_KGxlw",
+    "source": "Collider",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
+        "source": "Collider",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1_OPdBZKWgI6b2OdzldCnxy6kVRpJj-EzwyA7wtpeKHWNbtXCi1itj_KGxlw"
+      },
+      {
+        "title": "Tom Hanks and Clint Eastwood's 2016 Movie, Ranked Among the Year's Best, Coming to Netflix",
+        "source": "Men's Journal",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_0y9MYKkP-LzoGw8j9S2PaP_SuysHu_2yPlMgaJj5deyVhS4kORFhdpK1jhM"
+      },
+      {
+        "title": "Clint Eastwood’s Hit Tom Hanks Movie Officially Debuts on Netflix in January",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNipERCoqVcfmEpig405ImtN8HfxsZwVQybe_kHSwyQCQcxGkMlaZo43afTHw"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "ce3942b4d559552f",
+  "created_at": "2027-01-01T05:00:23.022534+05:30",
+  "image": {
+    "path": "images/ce3942b4d559552f.jpg",
+    "image_version": 18,
+    "alt": "La película de Tom Hanks y Clint Eastwood llegará a Netflix en enero",
+    "source": "Collider",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

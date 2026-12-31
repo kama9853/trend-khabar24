@@ -1,0 +1,66 @@
+{
+  "title": "La mairie de Paris au cœur des débats politiques",
+  "description": "La gestion et les prises de position de la mairie de Paris font l'objet de discussions, allant de la polémique sur ses relations diplomatiques à des propositions sur le logement.",
+  "category": "Politique",
+  "image_query": "Paris City Hall, Hotel de Ville Paris, French politics",
+  "keywords": [
+    "mairie de Paris",
+    "actualité politique Paris",
+    "Ian Brossat BHV",
+    "relations diplomatiques mairie de Paris"
+  ],
+  "paragraphs": [
+    "La mairie de Paris se retrouve sous le feu des critiques, notamment après des informations rapportées par Boulevard Voltaire concernant ses relations diplomatiques avec le régime cubain.",
+    "Par ailleurs, sur le plan local, l'élu Ian Brossat a récemment sollicité la réquisition provisoire du bâtiment du BHV, selon Libération, afin de transformer l'espace en centre d'hébergement d'urgence."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Boulevard Voltaire - Quand la dictature cubaine remercie… la mairie de Paris ! - Boulevard Voltaire",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXFiVndDV090SkFxWDZwblZldnY1UVZPcWpzTDd4cG9WWEVZemJ0WG9WUVNkcEJLaWFFTVZHU3NFZDJLZC02TXJNWTJ5SGc1MkNucS1pWDVxNWdULWE2NXhxTEtBRm9XSVRaNFZwWVdWNkd6R2c4VE1vcC1YZjRia1pHajlhaXc?oc=5"
+    },
+    {
+      "title": "Libération - Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence» - Libération",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQX1p3SHRBdU5zYXEwQUNBa01xMTNZVTJsUnpCS1FTN3FZVVUtbjVBb3RTb2RSOG5GM0pDVG51aXlHRUE3M2dldDZ5aG9OaC1xOWRzeTJVTE8xTTA1NVdYd3h4VGdJS3R0bFRtbkRiN2tCYmJoZW9la045Sll6YkQxb3o4Y3NDZUJlZmVZelQ5Z0Rxd1pQbmxaQ3lxcWlQeEViU041Sl9BT0JxZU4xVnVqZmlzNGowTWI5bXJKdHJEY2U5bHQzckluOHo3dVlQQnlpUTlpSzdyQnZteVBGZGRsWVJPaEVPaU5QbVdOYmh6a1AtYUNEUGRlcGtlTWVmOXZtYVNMakZWTVg0SE1XVEM1YWprZl95ZmcxNnJkZg?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "maire paris",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt9GXgQQ_s_cDB2epfffuKb0uX8VwumHZGiTs2pWp_rFywMTg8843MkRv8mnY",
+    "source": "Outre-mer La 1ère",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cuba : LFI défend son idée d'envoyer la Marine nationale dans les Antilles françaises",
+        "source": "Outre-mer La 1ère",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt9GXgQQ_s_cDB2epfffuKb0uX8VwumHZGiTs2pWp_rFywMTg8843MkRv8mnY"
+      },
+      {
+        "title": "Après l’attaque contre Cuba, la gauche communiste et insoumise tente de rallumer la flamme révolutionnaire",
+        "source": "Mediapart",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb_43Gmkfwh0QsLWJyAYxycn3OjLdNrCuWOoUU0SJ0QUSCS1Umq_8Ss-dkBIo"
+      },
+      {
+        "title": "“Vive Cuba libre” versus “dictature détestable” : sur la nature du régime cubain, Mélenchon et Glucksmann aux antipodes",
+        "source": "Le Nouvel Obs",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIviph7Lldboz6EgCsrsKOlpjNG2Lj3gg-PdRNnO7JU-3K8zWRbOa-jzAm_0k"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "f152d786ecfdbd47",
+  "created_at": "2027-01-01T05:03:47.222840+05:30"
+}

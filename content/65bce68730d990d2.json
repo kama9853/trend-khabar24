@@ -1,0 +1,89 @@
+{
+  "title": "Rekordverkäufe bei der niederländischen Staatsloterij zum Jahreswechsel",
+  "description": "Die niederländische Staatsloterij verzeichnete zum Jahreswechsel Rekordverkäufe, trotz technischer Probleme am Silvestertag.",
+  "category": "Wirtschaft",
+  "image_query": "Staatsloterij lottery ticket, Dutch New Year's Eve, Oudejaarslot",
+  "keywords": [
+    "Staatsloterij Rekordverkäufe",
+    "Niederländische Lotterie Silvester",
+    "Oudejaarslot Gewinnchancen",
+    "Staatsloterij Störung"
+  ],
+  "paragraphs": [
+    "Die niederländische Staatsloterij hat zum diesjährigen Jahreswechsel nach Angaben von NU.nl einen neuen Verkaufsrekord erzielt. Trotz des hohen Interesses an den sogenannten Oudejaarsloten kam es laut Berichten von De Telegraaf am Silvestertag zu technischen Störungen bei der Lotterie.",
+    "Während viele Teilnehmer auf einen Gewinn hoffen, thematisiert AD.nl die statistischen Gewinnchancen beim Kauf eines Oudejaarslot. Die Berichte verdeutlichen das hohe öffentliche Interesse an der Lotterie zum Jahreswechsel, trotz der gemeldeten IT-Probleme."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NU - Jaarwisseling | Toch geknal in meerdere steden, recordverkoop voor Staatsloterij",
+      "url": "https://www.nu.nl/binnenland/6421483/jaarwisseling-toch-geknal-in-meerdere-steden-recordverkoop-voor-staatsloterij.html"
+    },
+    {
+      "title": "AD.nl - Oudejaarslot gekocht? Zo groot is de kans dat je iets wint",
+      "url": "https://www.ad.nl/video/productie/oudejaarslot-gekocht-zo-groot-is-de-kans-dat-je-iets-wint-15568807"
+    },
+    {
+      "title": "De Telegraaf - Storing bij Staatsloterij op oudejaarsdag",
+      "url": "https://www.telegraaf.nl/binnenland/storing-bij-staatsloterij-op-oudejaarsdag/166936814.html"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "staatsloterij",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy9AvXu2Dyalus3hloRhXFidcHekEkabnzhPbWtREQyFWsVFjSLKRQDi2kUcM",
+    "source": "NU",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jaarwisseling | Toch geknal in meerdere steden, recordverkoop voor Staatsloterij",
+        "source": "NU",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy9AvXu2Dyalus3hloRhXFidcHekEkabnzhPbWtREQyFWsVFjSLKRQDi2kUcM"
+      },
+      {
+        "title": "Oudejaarslot gekocht? Zo groot is de kans dat je iets wint",
+        "source": "AD.nl",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWwzLaYw13A4ddfTIx0DmdlTPCOaK1iqeZLkCuTcSriP3vwZNRPsXXDxA6UKg"
+      },
+      {
+        "title": "Storing bij Staatsloterij op oudejaarsdag",
+        "source": "De Telegraaf",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSFFTX6mvq-AAUSezFFqRgQ-4nZVlC5SKZTg0cQrWpdC11Kb1ef-ALuO3QCUI"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "65bce68730d990d2",
+  "created_at": "2027-01-01T05:02:23.481083+05:30",
+  "image": {
+    "path": "images/65bce68730d990d2.jpg",
+    "image_version": 18,
+    "alt": "Rekordverkäufe bei der niederländischen Staatsloterij zum Jahreswechsel",
+    "source": "NU",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 259,
+    "original_height": 194,
+    "output_width": 259,
+    "output_height": 194
+  }
+}

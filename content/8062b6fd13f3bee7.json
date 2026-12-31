@@ -1,0 +1,89 @@
+{
+  "title": "Neujahr 2027: Öffnungszeiten und weltweite Feierlichkeiten",
+  "description": "Ein Überblick zum Neujahr 2027: Informationen zu Geschäftsöffnungszeiten, Handelszeiten an der Börse und weltweiten Feierlichkeiten zum Jahreswechsel.",
+  "category": "Nachrichten",
+  "image_query": "New Year celebration, fireworks, calendar 2027",
+  "keywords": [
+    "Neujahr 2027",
+    "Öffnungszeiten Neujahr",
+    "Jahreswechsel 2027",
+    "Börse Neujahr"
+  ],
+  "paragraphs": [
+    "Zum Jahreswechsel 2027 bereiten sich weltweit Menschen auf die Feierlichkeiten zum Neujahrstag vor. Während in vielen Regionen die Feierlichkeiten im Fokus stehen, berichten internationale Medien über organisatorische Aspekte wie Geschäftsöffnungszeiten. Laut Berichten von 'The Independent' und 'Gulf Coast News and Weather' werden einige US-amerikanische Einzelhandelsketten am Neujahrstag geschlossen bleiben.",
+    "Auch an den Finanzmärkten gibt es Anpassungen: Wie 'Der Aktionär' berichtet, gelten für den Jahreswechsel 2026/2027 spezifische Handelszeiten an der Börse. Parallel dazu finden weltweit kulturelle Veranstaltungen statt, darunter Konzerte und öffentliche Feiern, die den Übergang ins neue Jahr markieren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Gulf Coast News and Weather - What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+      "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994"
+    },
+    {
+      "title": "The Independent - Three US grocery store chains to close for New Year’s Day",
+      "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html"
+    },
+    {
+      "title": "Der Aktionär - Börse an Silvester 2026 und Neujahr 2027: Handelszeiten im Überblick - Der Aktionär",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEh0ZnduTTNSTXRIU3ZsNGxBQUNxbmNvckJjY3J2NHlZR3JxbU5obVZmODBzOTlBZDhkWW0tN3dmdktuakw1eVkwcUdZbWo4X05oOU8zTVF2TmFsYUxNd2J3akRmRldDSHQxaURzTE1fWlJwZDFmZmZlc25LRktYMHVib3Y2Zkg1dGxsYlpBY2hXbFltaWtON1A2XzdURTFFVjRsU1VkaDlRT1lSTmptWkN4aEljQUZlbTR5cjlIcXlud0I2NWc?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "new year's day",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4LVoJM-DJzr_6PxOPBoJzGDmnY93lr6K4ND0uALfxA9xc30XHLvHxXWs",
+    "source": "Gulf Coast News and Weather",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+        "source": "Gulf Coast News and Weather",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4LVoJM-DJzr_6PxOPBoJzGDmnY93lr6K4ND0uALfxA9xc30XHLvHxXWs"
+      },
+      {
+        "title": "Three US grocery store chains to close for New Year’s Day",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsPY14q_4C2KYghYecaVLTdXJbYQY2wghrxWLJ6Cf9VuBKDErTr5nheODL29o"
+      },
+      {
+        "title": "Aldi opening hours over the New Year’s period",
+        "source": "Newswav",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHiV6_C1Whq6UBFmVWFENPmYsCA7oWmyQfbs2_HhqhFDvP9_nYRdPEuk-Rukg"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "8062b6fd13f3bee7",
+  "created_at": "2027-01-01T05:00:06.092819+05:30",
+  "image": {
+    "path": "images/8062b6fd13f3bee7.jpg",
+    "image_version": 18,
+    "alt": "Neujahr 2027: Öffnungszeiten und weltweite Feierlichkeiten",
+    "source": "Gulf Coast News and Weather",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 100,
+    "original_height": 100,
+    "output_width": 100,
+    "output_height": 100
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "iOS脆弱性を狙うハッカーの脅威、数億台のiPhoneにリスクの可能性",
+  "description": "iOSの脆弱性を悪用した攻撃キットの存在が報じられ、数億台規模のiPhoneがリスクにさらされていると専門家が警告しています。最新OSへのアップデートが推奨されています。",
+  "category": "テクノロジー",
+  "image_query": "iPhone security warning, cyber security, hacker concept, smartphone vulnerability",
+  "keywords": [
+    "iPhone 脆弱性",
+    "iOS アップデート",
+    "ハッカー 攻撃",
+    "セキュリティリスク",
+    "スマホ OS更新"
+  ],
+  "paragraphs": [
+    "iOSの脆弱性を悪用し、数億台規模のiPhoneが攻撃リスクにさらされている可能性があると専門家が指摘しています。報道によると、ハッカー集団がiOS攻撃キット「d0wnp0ur」を用いた試験を行っているとの情報があり、最大3億5000万台の端末が影響を受ける恐れがあるとされています。",
+    "これを受け、古いOSを搭載したスマートフォンを狙う不正サイトの存在も確認されており、専門家は最新のOSへアップデートするよう強く呼びかけています。また、金融機関においても、古いiOS環境ではアプリの利用が制限されるなどの影響が出始めています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    5,
+    9
+  ],
+  "sources": [
+    {
+      "title": "Reuters - 数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家",
+      "url": "https://www.reuters.com/jp/business/technology/AQAJQJ6JTRI67MWPPSM7OWQENA-2026-12-31/"
+    },
+    {
+      "title": "BigGo ファイナンス - ハッカー集団、iOS攻撃キット「d0wnp0ur」を実サイトで試験 最大3億5000万台のiPhoneが露出の恐れ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qOFk3aE14RGdxZ0drZTFseXp3d2ZMby1STlByUjV5U2xTVUlNZzY3VlNMcHNFeEY1WGl0OXpPbFQxNHFrT2p3MVNmQkI5YjVtdEZYSXRxZHNPZk0yU1VGUGN5eVgydXg0S0JGRkNfckdjb2R3?oc=5"
+    },
+    {
+      "title": "매일경제 - iPhone 3億5000万台にハッキングの危険…今すぐアップデートを - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aT2lJZGF5dWVsTXBXaExTdmxnOUI2WHlLUXpXZmQ1NUpCWGVaLWJ4WVhQTGs2cm91OGV1MlhyWHhUS2E2VXFsSTVvLWRoU3c?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ハッカー",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 31 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWMf1fF97JTD8rr2y3E6cW8vRpjxT2qqXpPWzk0Qnu_9SAAt1eglgeeZWJT8c",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWMf1fF97JTD8rr2y3E6cW8vRpjxT2qqXpPWzk0Qnu_9SAAt1eglgeeZWJT8c"
+      },
+      {
+        "title": "三菱UFJ銀行、iOS 18未満のiPhoneで1月12日から順次アプリにログイン不可 PCにも影響する場合も",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMvGxN0QYu4bmrrSc7U8fap-4-uKTd0_bV1-GD2Kpcx_s6-OzXSvHxk8LtraM"
+      },
+      {
+        "title": "古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”",
+        "source": "NHKニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH4MLMRy5JPrP5XlxRFD1Lf2lxhAbZuNqaMQJhUn12tAYyiC4ia7Zz-3XlqnY"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "383a3e0e8167420d",
+  "created_at": "2027-01-01T05:06:05.937147+05:30",
+  "image": {
+    "path": "images/383a3e0e8167420d.jpg",
+    "image_version": 18,
+    "alt": "iOS脆弱性を狙うハッカーの脅威、数億台のiPhoneにリスクの可能性",
+    "source": "Reuters",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Die Geheimnisse der Kreml-Uhr: Wann beginnt das neue Jahr?",
+  "description": "Historiker beleuchten die Geschichte der berühmten Turmuhr am Spasski-Turm und klären die Frage, wann genau das neue Jahr nach dem Glockenschlag beginnt.",
+  "category": "Kultur",
+  "image_query": "Spasskaya Tower clock Moscow Kremlin",
+  "keywords": [
+    "Spasski-Turm Uhr",
+    "Kreml-Uhr",
+    "Neujahr Glockenschlag",
+    "Geschichte der Kreml-Uhr"
+  ],
+  "paragraphs": [
+    "Anlässlich des Jahreswechsels rückt die berühmte Uhr am Spasski-Turm in Moskau in den Fokus. Wie Lenta News berichtet, haben Historiker neue Details über die Funktionsweise und die Geheimnisse des historischen Zeitmessers enthüllt.",
+    "Gleichzeitig wird in Medienberichten von Neva.Today und Readovka die Frage diskutiert, welcher Glockenschlag den offiziellen Beginn des neuen Jahres markiert. Dabei steht die Debatte im Raum, ob das neue Jahr bereits mit dem ersten Läuten oder erst mit dem zwölften Schlag der Kreml-Uhr beginnt."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Lenta News - Историк раскрыл секреты часов на Спасской башне",
+      "url": "https://lenta.news/news/2026/12/31/istorik-raskryl-sekrety-chasov-na-spasskoy-bashne/"
+    },
+    {
+      "title": "Neva.Today - Когда наступает Новый год под бой курантов — с первым перезвоном или 12-м ударом?",
+      "url": "https://neva.today/news/2026/12/31/818589"
+    },
+    {
+      "title": "Readovka - Куранты: в полночь говорит Москва",
+      "url": "https://readovka.news/news/254136"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "куранты",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAYR8Iv2mPwk8VnkStNEVqpSs_EjHFUYGNjvZwq1UlF1SJUS2e8hMznKlUjlE",
+    "source": "Lenta News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Историк раскрыл секреты часов на Спасской башне",
+        "source": "Lenta News",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAYR8Iv2mPwk8VnkStNEVqpSs_EjHFUYGNjvZwq1UlF1SJUS2e8hMznKlUjlE"
+      },
+      {
+        "title": "Когда наступает Новый год под бой курантов — с первым перезвоном или 12-м ударом?",
+        "source": "Neva.Today",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI8f3XNkPuoUh4FfyBchg0AHlnGUEuBps_N1PhY6y1n5exnIqDNe1guNfFUyE"
+      },
+      {
+        "title": "Куранты: в полночь говорит Москва",
+        "source": "Readovka",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkqx1mC2HKycWGeKA4yZ4n_uSBNM6gVr-6Lx6nMkOABdbbgQ-sZ6kwq3FCkbs"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "52a2e2325dc8fe80",
+  "created_at": "2027-01-01T05:04:46.830954+05:30",
+  "image": {
+    "path": "images/52a2e2325dc8fe80.jpg",
+    "image_version": 18,
+    "alt": "Die Geheimnisse der Kreml-Uhr: Wann beginnt das neue Jahr?",
+    "source": "Lenta News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

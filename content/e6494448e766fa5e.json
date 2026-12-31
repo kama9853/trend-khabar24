@@ -1,0 +1,87 @@
+{
+  "title": "Silvester 2026: Regionale Unterschiede beim Böllerverbot in Deutschland",
+  "description": "Während in vielen deutschen Städten spezifische Verbotszonen für Feuerwerk gelten, führen grenzüberschreitende Käufe und Kontrollen zu Diskussionen.",
+  "category": "Nachrichten",
+  "image_query": "fireworks, New Year's Eve, police control, pyrotechnics",
+  "keywords": [
+    "Böllerverbot",
+    "Silvester 2026",
+    "Feuerwerk Regeln",
+    "Pyrotechnik Kontrolle",
+    "Silvester Verbotszonen"
+  ],
+  "paragraphs": [
+    "Zum Jahreswechsel 2026 gelten in Deutschland erneut unterschiedliche Regelungen bezüglich der Verwendung von Pyrotechnik. Während in Städten wie Heilbronn, Karlsruhe und München gezielte Verbotszonen eingerichtet wurden, gibt es in anderen Regionen wie Berlin kein generelles Böllerverbot, obwohl dort laut taz.de rund 5.000 Kilogramm Pyrotechnik beschlagnahmt wurden.",
+    "Die Situation an der Grenze zu den Niederlanden bleibt angespannt. Trotz eines dortigen Böllerverbots berichten Medien wie NDR und WELT, dass Personen Feuerwerk in Deutschland erwerben, welches teilweise an der Grenze beschlagnahmt wird. In den Niederlanden kam es trotz der Verbotslage zu Vorfällen, darunter ein Todesfall nahe der deutschen Grenze."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    7,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NDR.de - Trotz Böllerverbot: Niederländer kaufen Feuerwerk in Deutschland - und verlieren es an der Grenze",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/osnabrueck_emsland/feuerwerk-in-niedersachsen-gekauft-an-der-grenze-beschlagnahmt,feuerwerk-kontrolle-100.html"
+    },
+    {
+      "title": "WELT - Silvesternacht: Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+      "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html"
+    },
+    {
+      "title": "taz.de - Berliner Silvester ohne Böllerverbot: 5.000 Kilo Pyrotechnik beschlagnahmt - taz.de",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BUnlWc2dCckZQZzhaV2R6VXh2X1dHTjBSTFMzdElTVUY1RmFtcTlfQ01aNVFTYVhETEp3YmF3UDRQeEd3Q1EzcmdoYUNHbE9maFZuQWpERFpVS0QxQTFzcHl2MkZMWGVSVjItc3VFTQ?oc=5"
+    },
+    {
+      "title": "ka-news - Exklusive Zonen: Diese Silvester-Hotspots in Karlsruhe bleiben 2026 böllerfrei - ka-news",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX0paUkdMOVltcnRITGltN1EzTUJSLWx6SjFmemFxWmRTY256c1RvVGJDbXpnRnFwSkczWjJUa3k3d1FDclVGRHNxNzVJdU1KcHdEaENJaTVRelZWQ1hjUENRSnpteV95VE9CbmVoaXVZN0pOT0d0aUR6RVVBeE9IclNPRFhBZlNJN3NNOExXY3NLTWRPRC1XNG1jWTVmNDViWk1iaHg4Y1ROYldJa1lXOWNBcWhtc3VaU3ZqX0M2UXdYYk9MVXJET2tTczFvSGV2MTBkNFpoVQ?oc=5"
+    },
+    {
+      "title": "Stimme - Heilbronn setzt erneut auf Böllerverbot – diese Regeln gelten zum Jahreswechsel - Stimme",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS19mWHJYU3YwQlY2d3JwZEYwNFlIQUQwNmREWHBfRzQ2WUR3dDdMd3NCbGNvVXRoZmFLWi1Ic3g3UWhmRnA3REVoTGRJdkxqTFlTUkhfZ2txSnpHWWNETDQwTk1JLVRrSlQ2clEwT0xKRXNpRDA3Rk9NMFRkdU5FVGs2OV95S3pOT2NGOURybG9FNFhSOUFndW8zTTJCWEotWmY0N01EbF8yMVpINzgtWEhBYnFXZGdQeE54bGxoZmgwdUszaHdjY25PNnNWOFpMWk5YLVJ5UWJZa2VjdmZCSDFCdUJzUQ?oc=5"
+    },
+    {
+      "title": "TZ - Silvester in München und Region: Mögliche Verbotszonen und Regeln im Überblick - TZ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDVodU5DbEdTc3N2LWZLc3h3bVQxc3FxSC1USmNBUWNobDRWN0YtaU15N1VuZGlFQUFoaFkyTE9OSTk5YldnVzcxakNlUnp3VzBhWE5EMmhiYlVFbFBwMHlsYjBGZWdvREhmQ2lEbFhCS1pDaUlvMmN1TjFtUzlsb0Z6NnQtWmhqejQzaDhaa2RmOHQ3NTUxZi1NLUVuYzVyVmp5Tw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "böllerverbot",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5Wd79L9A_qhmJxHNWPvSLLY1xysc6DN_mx1rOkGBWqSOGlfHTv7UT29AngQ",
+    "source": "NDR.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trotz Böllerverbot: Niederländer kaufen Feuerwerk in Deutschland - und verlieren es an der Grenze",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5Wd79L9A_qhmJxHNWPvSLLY1xysc6DN_mx1rOkGBWqSOGlfHTv7UT29AngQ"
+      },
+      {
+        "title": "Silvesternacht: Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+        "source": "WELT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs497TdKSxn-MNVQzNEM9EElvpVlFFrJofzO9x2BY5lmCVyBtlR8b_38PGlkc"
+      },
+      {
+        "title": "Weniger Kontrollen, mehr Umsatz: Zweiter Verkaufstag bringt Pyro-Händlern etwas mehr Kundschaft",
+        "source": "RP Online",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiFmPef5ZyaLlGOcZ4PTHyrYgE1HvfO6LFDYvIl-N0dKZBDv-RxIGnT3Hqavs"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "e6494448e766fa5e",
+  "created_at": "2027-01-01T05:01:07.092946+05:30"
+}

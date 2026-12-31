@@ -1,0 +1,85 @@
+{
+  "title": "Fitness concerns for Australian stars ahead of Sydney cricket test",
+  "description": "Australian cricketers Matthew Renshaw and Mitchell Starc face fitness uncertainty as the team prepares for the series finale against New Zealand at the SCG.",
+  "category": "Sports",
+  "image_query": "Sydney Cricket Ground SCG cricket match, Australian cricket team training",
+  "keywords": [
+    "Sydney cricket test",
+    "SCG Test finale",
+    "Australia vs New Zealand cricket",
+    "Matthew Renshaw fitness",
+    "Mitchell Starc injury"
+  ],
+  "paragraphs": [
+    "The Australian cricket team is managing fitness concerns for key players Matthew Renshaw and Mitchell Starc ahead of the upcoming series finale at the Sydney Cricket Ground (SCG). According to reports from ABC News and cricket.com.au, both players are considered \"touch and go\" for the final match against the Black Caps.",
+    "The Sydney test follows a draw at the MCG, where rain prevented a result in the third match of the series. As the teams prepare for the decider, speculation continues regarding potential changes to the Australian squad, with some reports suggesting players could face exclusion as the team looks to secure a series victory."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+      "url": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478"
+    },
+    {
+      "title": "cricket.com.au - Renshaw, Starc 'touch and go' ahead of SCG Test finale",
+      "url": "https://www.cricket.com.au/news/4629653/andrew-mcdonald-talks-matthew-renshaw-fitness-mitchell-starc-hamstring-fourth-test-new-zealand-sydney-scg-india-tour-squad-announcement"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sydney cricket test",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 31 Dec 2026 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdou2G0Jw-a4c4tPnB2e4YdB8SXfRKxxu6NNvp3yWaRV4eNOVBBNTnlrwB_qU",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdou2G0Jw-a4c4tPnB2e4YdB8SXfRKxxu6NNvp3yWaRV4eNOVBBNTnlrwB_qU"
+      },
+      {
+        "title": "Renshaw, Starc 'touch and go' ahead of SCG Test finale",
+        "source": "cricket.com.au",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXVxOFFXoRONSOHk-NSp7a0b2CJF1JaRMbulMZpcZnV0AVhZiBeLT5dl8ECGQ"
+      },
+      {
+        "title": "'End is nigh': Two Aussie stars facing the axe for Sydney cricket Test",
+        "source": "Yahoo News Australia",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxDVuQ7-hgSutrvM0AwDDlGEp5EE5ef2d6loH6IJhreCB0FKT7q2fDZat80Ow"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "e9efd7a2ced4dfb0",
+  "created_at": "2027-01-01T05:03:29.741795+05:30",
+  "image": {
+    "path": "images/e9efd7a2ced4dfb0.jpg",
+    "image_version": 18,
+    "alt": "Fitness concerns for Australian stars ahead of Sydney cricket test",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

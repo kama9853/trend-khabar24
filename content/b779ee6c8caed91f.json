@@ -1,0 +1,77 @@
+{
+  "title": "U.S. Issues Regional Security Alert for Caribbean Following Cuba Strikes",
+  "description": "The U.S. State Department has issued a rare regional security alert for the Caribbean, impacting diplomatic missions and travelers following recent strikes involving Cuba.",
+  "category": "World News",
+  "image_query": "U.S. State Department building, Caribbean travel, diplomatic security, Cuba flag",
+  "keywords": [
+    "Caribbean security alert",
+    "U.S. State Department travel warning",
+    "Cuba strikes",
+    "Caribbean travel safety",
+    "diplomatic security alert"
+  ],
+  "paragraphs": [
+    "The U.S. State Department has issued a rare regional security alert covering the Caribbean, citing concerns over regional instability following recent strikes involving Cuba. The warning, which has been noted by diplomatic missions, including those in Canada, advises travelers and personnel to remain vigilant.",
+    "According to reports from CTV News and the U.S. Embassy, the alert follows complex developments regarding Cuba. While the situation remains fluid, the U.S. government has characterized the warning as a regional measure to ensure the safety of Americans and diplomatic staff in the area."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "CTV News - U.S. issues security alert to diplomatic missions including Canada following Cuba strikes",
+      "url": "https://www.ctvnews.ca/world/article/us-issues-security-alert-to-diplomatic-missions-including-canada-following-cuba-strikes/"
+    },
+    {
+      "title": "U.S. Embassy & Consulates in Canada (.gov) - Regional Security Alert: Caribbean",
+      "url": "https://ca.usembassy.gov/regional-security-alert-caribbean/"
+    },
+    {
+      "title": "ABC News - Breaking News, Latest News and Videos - US State Department issues rare regional warning for Caribbean after Cuba attack",
+      "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+    },
+    {
+      "title": "WSVN - State Department issues regional security alert for Caribbean due to ‘complex’ relations with Cuba; travelers at MIA react to warning - WSVN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42a21NZC1IREpKd1FFMlZhbzRJNF85aUJTMUFjQ1d3YnRSOW1lNEFneW16VmFSX29WVjdvOGhZczk3ZUJpYVNyWDlJWENTTzR5Z2c1dVdud0hrZGFqdm9PLVljUG91Y2ItNENqLXhB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "caribbean security alert",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 31 Dec 2026 15:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd8Ej0SuB9Zlo-kMICD8wCFxDyShb65LEwy73L5jz9eFSjPC6b-i4m6SMkR0M",
+    "source": "CTV News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "U.S. issues security alert to diplomatic missions including Canada following Cuba strikes",
+        "source": "CTV News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd8Ej0SuB9Zlo-kMICD8wCFxDyShb65LEwy73L5jz9eFSjPC6b-i4m6SMkR0M"
+      },
+      {
+        "title": "Regional Security Alert: Caribbean",
+        "source": "U.S. Embassy & Consulates in Canada (.gov)",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAh8lpzELDU_DyWAEGaMzBiYphMZMJCa-Tvjxgg2y-3tHG03Goh9XgygqDQM"
+      },
+      {
+        "title": "US State Department issues rare regional warning for Caribbean after Cuba attack",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWIsGzdGmRXn15Vk0yZwMqxb69ENxcO43nIZOjY1d6sBC_0vgcJLNSV_krfeE"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "b779ee6c8caed91f",
+  "created_at": "2027-01-01T04:58:21.861136+05:30"
+}
