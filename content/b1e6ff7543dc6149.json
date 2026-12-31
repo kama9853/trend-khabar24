@@ -1,0 +1,71 @@
+{
+  "title": "চার্জিং স্টেশনে অগ্নিকাণ্ডের পর সব ইলেকট্রিক ট্রাক তুলে নিচ্ছে জানুস",
+  "description": "অস্ট্রেলিয়ার চার্জিং স্টেশনে অগ্নিকাণ্ডের ঘটনার পর জানুস ইলেকট্রিক তাদের সমস্ত ব্যাটারিচালিত ট্রাকের বহর অবসরের ঘোষণা দিয়েছে।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "Janus Electric truck, electric vehicle charging station fire, battery fleet",
+  "keywords": [
+    "জানুস ইলেকট্রিক",
+    "ইলেকট্রিক ট্রাক অগ্নিকাণ্ড",
+    "অস্ট্রেলিয়া জানুস ইলেকট্রিক",
+    "ব্যাটারিচালিত ট্রাক"
+  ],
+  "paragraphs": [
+    "অস্ট্রেলিয়ার চার্জিং স্টেশনে অগ্নিকাণ্ডের ঘটনার পর জানুস ইলেকট্রিক (Janus Electric) তাদের সমস্ত ব্যাটারিচালিত ট্রাকের বহর অবসরের ঘোষণা দিয়েছে। এবিসি নিউজ এবং ইয়াহু ফাইন্যান্সের প্রতিবেদন অনুযায়ী, মুরব্যাংকে একটি চার্জিং স্টেশনে অগ্নিকাণ্ডের ঘটনার পর কোম্পানিটি গ্রাহকদের তাদের ট্রাকগুলো ব্যবহার বন্ধ রাখার পরামর্শ দিয়েছে।",
+    "তদন্তকারীরা অগ্নিকাণ্ডের সম্ভাব্য উৎস শনাক্ত করার পর কোম্পানিটি এই সিদ্ধান্ত নিয়েছে। এদিকে, এই ঘটনাকে কেন্দ্র করে ন্যাশনালস পার্টির একজন এমপি সরকারি অনুদানপ্রাপ্ত ইলেকট্রিক ট্রাক প্রকল্পের নিরাপত্তা নিয়ে অডিট বা নিরীক্ষার দাবি জানিয়েছেন।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ABC News & Headlines – Australian Broadcasting Corporation - EV company urges customers to ground trucks after charging station fire",
+      "url": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694"
+    },
+    {
+      "title": "Yahoo Finance Australia - Janus Electric to retire entire Australian battery fleet as investigators identify likely source of Moorebank fire",
+      "url": "https://au.finance.yahoo.com/news/janus-electric-retire-entire-australian-233100427.html"
+    },
+    {
+      "title": "2GB - ‘Ideology over safety’ – Nationals MP calls for audit of electric truck grant",
+      "url": "https://www.2gb.com/ideology-over-safety-nationals-mp-calls-for-audit-of-electric-truck-grant/"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "janus",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwo3_XkQcVuHEHUYrBktDRKgaD_qzK4-6o54Q4Plr_gAgbTqAcglLy3TbM6WA",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "EV company urges customers to ground trucks after charging station fire",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwo3_XkQcVuHEHUYrBktDRKgaD_qzK4-6o54Q4Plr_gAgbTqAcglLy3TbM6WA"
+      },
+      {
+        "title": "Janus Electric to retire entire Australian battery fleet as investigators identify likely source of Moorebank fire",
+        "source": "Yahoo Finance Australia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToWN0-oxrTOqk2tc2HpIbJlQs0J8nYz2NP1JrInqyXPV_npQTHYzwLd5EuMTQ"
+      },
+      {
+        "title": "‘Ideology over safety’ – Nationals MP calls for audit of electric truck grant",
+        "source": "2GB",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-lI7Hbgu_vTiH3qpqgLp2jeBA9Qpc0X3-0rSdRqE4DK-8fD-9jQ24UxDZ1dM"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "b1e6ff7543dc6149",
+  "created_at": "2026-12-31T15:24:29.653920+05:30"
+}

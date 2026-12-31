@@ -1,0 +1,84 @@
+{
+  "title": "Jeff Bezos Highlights AI Startup Efficiency Gains",
+  "description": "Jeff Bezos claims his AI startup, Prometheus, has significantly reduced engineering timelines, completing months of work in just 12 hours.",
+  "category": "Technology",
+  "image_query": "Jeff Bezos, artificial intelligence, technology innovation",
+  "keywords": [
+    "Jeff Bezos",
+    "Prometheus AI",
+    "AI startup engineering",
+    "Jeff Bezos technology news"
+  ],
+  "paragraphs": [
+    "Jeff Bezos has stated that his AI startup, Prometheus, is capable of performing complex engineering tasks in 12 hours that would typically require a team of engineers between six and nine months to complete.",
+    "The claims regarding the startup's efficiency have been reported by multiple outlets, highlighting the significant reduction in development time attributed to the company's AI capabilities."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance - Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jeff-bezos-says-ai-startup-150006752.html"
+    },
+    {
+      "title": "International Business Times Australia - Jeff Bezos Says His $41 Billion AI Startup Did Months of Engineering Work in 12 Hours: What Prometheus Does",
+      "url": "https://www.ibtimes.com.au/jeff-bezos-prometheus-ai-engineering-work-12-hours-1882525"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jeff bezos",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 31 Dec 2026 01:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgbTHerI1tkeTGO785U7rJc7YPS4QF5jssvypQZRUz5Q0j0e30Rv0BEeBlE_Y",
+    "source": "Yahoo Finance",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jeff Bezos Says His AI Startup Does in 12 Hours What Takes a Team of Engineers 6 to 9 Months",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgbTHerI1tkeTGO785U7rJc7YPS4QF5jssvypQZRUz5Q0j0e30Rv0BEeBlE_Y"
+      },
+      {
+        "title": "Jeff Bezos Calls AI a Bubble While Amazon Spends $77 Billion a Quarter. Should Shareholders Worry?",
+        "source": "24/7 Wall St.",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl37Vps4qm-oV0mUX96rDJNlEyJKejKFZnufz1fWWV30jRcKFTOzT3tsEpUDU"
+      },
+      {
+        "title": "Jeff Bezos Says His $41 Billion AI Startup Did Months of Engineering Work in 12 Hours: What Prometheus Does",
+        "source": "International Business Times Australia",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhAJ4s_YG-DxVB7xIlzWDob3uK9qBefsdNZyBTKfpCeSZ3Q0HnU09kBwXtjJY"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "b7eecfd3731d04e7",
+  "created_at": "2026-12-31T15:34:17.500844+05:30",
+  "image": {
+    "path": "images/b7eecfd3731d04e7.jpg",
+    "image_version": 18,
+    "alt": "Jeff Bezos Highlights AI Startup Efficiency Gains",
+    "source": "Yahoo Finance",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

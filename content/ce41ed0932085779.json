@@ -1,0 +1,89 @@
+{
+  "title": "New Year's Eve Weather Forecast: Cold Front and Rain Expected in Taiwan",
+  "description": "Meteorological reports indicate a cold front and rainy conditions are expected to impact New Year's Eve celebrations across parts of Taiwan, potentially obscuring New Year's Day sunrise views.",
+  "category": "Weather",
+  "image_query": "Taiwan New Year's Eve weather, rainy night city, cold front, weather forecast map",
+  "keywords": [
+    "New Year's Eve weather",
+    "Taiwan weather forecast",
+    "cold front Taiwan",
+    "New Year's Day sunrise"
+  ],
+  "paragraphs": [
+    "As residents prepare for New Year's Eve celebrations, multiple news outlets are warning of a shift in weather conditions. Reports from China Times, Miaoli News, and Mirror Media indicate that a cold front is expected to arrive, bringing rain that may affect outdoor festivities.",
+    "Meteorological analysis suggests that the incoming cold air and cloud cover will likely reduce the probability of clear views for the traditional New Year's Day sunrise. Officials and weather experts are advising the public to prepare for colder temperatures and wet conditions during the transition into the new year."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "中時新聞網 - 別被好天氣騙了！粉專曝冷氣團馬上要來了「還轉雨」：能救一個是一個- 生活",
+      "url": "https://www.chinatimes.com/realtimenews/20261231003738-260405"
+    },
+    {
+      "title": "苗栗時報 - 影音/大陸冷氣團又要來了 北東跨年雲雨攪局 元旦曙光機率低",
+      "url": "https://www.miaoli-news.com.tw/archives/4158767"
+    },
+    {
+      "title": "鏡週刊Mirror Media - 跨年夜恐雨中倒數 鄭明典揭變天時間」",
+      "url": "https://www.mirrormedia.mg/external/setn_1964665"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "跨年夜",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Wed, 30 Dec 2026 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURLvYljQhxszvlcRhBt-kLyltUIToDJuc1OydWy4Rv-u8XMuZ1hxOCCrT7mc",
+    "source": "中時新聞網",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "別被好天氣騙了！粉專曝冷氣團馬上要來了「還轉雨」：能救一個是一個- 生活",
+        "source": "中時新聞網",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURLvYljQhxszvlcRhBt-kLyltUIToDJuc1OydWy4Rv-u8XMuZ1hxOCCrT7mc"
+      },
+      {
+        "title": "影音/大陸冷氣團又要來了 北東跨年雲雨攪局 元旦曙光機率低",
+        "source": "苗栗時報",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-2QJk4RhI7cDMqP2dAGycJznYJyaVRG5CAzxl5uQNEqHYJrIj6IR8SchY7gk"
+      },
+      {
+        "title": "跨年夜恐雨中倒數 鄭明典揭變天時間」",
+        "source": "鏡週刊Mirror Media",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9mpLLWV4Da1bQgPljO6nQp2dMUiaYR15V3ohGd0kRSGrBd8e6UXLvPArOGo"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "ce41ed0932085779",
+  "created_at": "2026-12-31T15:28:17.880699+05:30",
+  "image": {
+    "path": "images/ce41ed0932085779.jpg",
+    "image_version": 18,
+    "alt": "New Year's Eve Weather Forecast: Cold Front and Rain Expected in Taiwan",
+    "source": "中時新聞網",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 262,
+    "original_height": 192,
+    "output_width": 262,
+    "output_height": 192
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Aktuelle Entwicklungen in der National Hockey League (NHL)",
+  "description": "Ein Überblick über die aktuelle Saison der National Hockey League, inklusive Spielerbewertungen, Spielberichten und aktuellen Team-Nachrichten.",
+  "category": "Sport",
+  "image_query": "NHL hockey game action shot",
+  "keywords": [
+    "National Hockey League",
+    "NHL Saison 2026/27",
+    "NHL Spieler",
+    "Eishockey Nachrichten"
+  ],
+  "paragraphs": [
+    "Die National Hockey League (NHL) befindet sich mitten in der Saison 2026/27. Während der Spielbetrieb mit Begegnungen wie zwischen den Boston Bruins und den Buffalo Sabres oder den Vancouver Canucks und den Seattle Kraken weiterläuft, stehen auch individuelle Leistungen im Fokus. Laut Analysen von NHL.com und Daily Faceoff zählen Spieler wie Jack und Quinn Hughes sowie Nikita Kucherov zu den prägenden Akteuren der aktuellen Ära.",
+    "Abseits des Eises gibt es jedoch auch personelle Veränderungen: Wie LAOLA1 berichtet, haben die Tampa Bay Lightning ihren Starstürmer Nikita Kucherov suspendiert. Gleichzeitig berichten Medien wie sport.ORF.at und Blick von aktuellen Spielerfolgen, darunter ein Assist von Marco Rossi beim Sieg der Vancouver Canucks sowie eine erfolgreiche Aufholjagd der Los Angeles Kings unter Beteiligung von Kevin Fiala."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    6,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "NHL.com - Jack, Quinn Hughes among top players in 2026, according to Dan Rosen",
+      "url": "https://www.nhl.com/news/dan-rosen-weekly-national-hockey-list-top-players-in-2026"
+    },
+    {
+      "title": "Daily Faceoff - The top 5 NHL right wingers of 2026",
+      "url": "https://www.dailyfaceoff.com/news/top-5-nhl-right-wingers-2026-nikita-kucherov-matthew-tkachuk-mitch-marner-david-pastrnak-martin-necas-lightning-panthers-golden-knights-bruins-avalanche"
+    },
+    {
+      "title": "BVM Sports - Top 5 NHL Right Wingers of 2026: Kucherov Leads the List",
+      "url": "https://bvmsports.com/2026/12/30/top-5-nhl-right-wingers-of-2026-kucherov-leads-the-list/"
+    },
+    {
+      "title": "sport.ORF.at - Rossi liefert Assist bei Vancouver-Sieg - sport.ORF.at",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PdXl1c2JwdWtVdUlsazRlUl9tWjRxTzI1TTIzYU9hT0ZRaU03d2dzeWQyWlZ6V1Rna19mbmgyRGtvM1p4QkZPV0p4aVRXdw?oc=5"
+    },
+    {
+      "title": "Blick - NHL: Fiala jubelt nach Kings-Aufholjagd - Blick",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXV4ODJsVjU5MnROMzVMU0U2VTEzYnNzUUNiZVRoTTJlWFNNNGZkQ0I4RnRpQnQ0RVBZVkV4VzBFTVlSWDFyVEEtTWU1czRDNkd1c0ItOGZxRHVUV29hUW44TTFKQkJOUVdkb3hiWHdlUmROTHA2UUJHWGhrOTFKU09lYWhUZUprVzZnR1JYQVY?oc=5"
+    },
+    {
+      "title": "LAOLA1 - Tampa Bay Lightning suspendieren Starstürmer Kucherov - LAOLA1",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmk5bkVaRnh3SWc5R1VuME5CcGZuRS1BeHRHUGpxbU9qWl9sNEZUNUxUYWhVVXVjVUVVTUhBMjB4MnBXMEM3VzgwWDVPc1FDSnEyM19xRzRDdGR3RG1mcllSN0hNbW9pWEpNeVdIS056M2F0R0VhLXRNcU12dVJncDV3NW5ueUhHQVBGWjNFTG10QngtbF9QeHp1Rk9jQzNPNzNCUXZQME1yMGowQUlkb2dNbDNlUQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "national hockey league",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsXGuSxidC_caCkWX9MeTz2PsQBGLvsQYff73HlHh9Kr9dGHiLW1L89nMtggo",
+    "source": "NHL.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jack, Quinn Hughes among top players in 2026, according to Dan Rosen",
+        "source": "NHL.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsXGuSxidC_caCkWX9MeTz2PsQBGLvsQYff73HlHh9Kr9dGHiLW1L89nMtggo"
+      },
+      {
+        "title": "The top 5 NHL right wingers of 2026",
+        "source": "Daily Faceoff",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6clnQl7OXCMV8YLybfnRLW70di-2Fy6EX8net-HCRpoUmZvKVURzL0ZA3JeM"
+      },
+      {
+        "title": "Top 5 NHL Right Wingers of 2026: Kucherov Leads the List",
+        "source": "BVM Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBBOjTE61CIEJSSJrV8FhpOzPM07LMGL1jFjClfEWMeUEHhvkQbQMACgvc6rs"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "f6b8452d49d63db6",
+  "created_at": "2026-12-31T15:28:26.687384+05:30",
+  "image": {
+    "path": "images/f6b8452d49d63db6.jpg",
+    "image_version": 18,
+    "alt": "Aktuelle Entwicklungen in der National Hockey League (NHL)",
+    "source": "NHL.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

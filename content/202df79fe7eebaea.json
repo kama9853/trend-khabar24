@@ -1,48 +1,48 @@
 {
-  "title": "تصاعد التوترات الأمنية في ولاية القضارف السودانية",
-  "description": "تقارير حول اشتباكات عسكرية في ولاية القضارف السودانية وسط اتهامات متبادلة وتصاعد التوتر على الحدود مع إثيوبيا.",
-  "category": "أخبار دولية",
-  "image_query": "Gedaref Sudan border conflict",
+  "title": "مقتل مصور قناة الجزيرة في هجوم بطائرات مسيرة على مدينة القضارف",
+  "description": "استشهد مصور قناة الجزيرة الطيب حسن إثر استهداف طائرات مسيرة لمدينة القضارف السودانية، وسط تقارير عن تصدي الجيش لهجمات جوية.",
+  "category": "أخبار السودان",
+  "image_query": "Sudan Al-Qadarif city, drone attack aftermath, Al Jazeera journalist",
   "keywords": [
     "القضارف",
     "السودان",
-    "الحدود السودانية الإثيوبية",
-    "معبر القلابات",
-    "الدعم السريع"
+    "الطيب حسن",
+    "الجزيرة",
+    "هجوم مسيرات"
   ],
   "paragraphs": [
-    "شهدت ولاية القضارف في شرق السودان تصاعداً في التوترات الأمنية عقب إعلان الجيش السوداني عن تصديه لهجمات واسعة، متهماً قوات الدعم السريع بشنها انطلاقاً من الأراضي الإثيوبية، وهو ما أدى إلى إغلاق معبر القلابات الحدودي.",
-    "وفي حين أفادت تقارير بنزوح آلاف المدنيين من مناطق القلابات ودوكه، نفت إثيوبيا انطلاق أي هجمات من أراضيها، بينما وصفت الخارجية السودانية التطورات بأنها \"إعلان حرب\"، وسط مخاوف متزايدة بشأن الأمن الغذائي في المنطقة."
+    "أفادت تقارير إعلامية باستشهاد مصور قناة الجزيرة، الطيب حسن، نتيجة استهداف طائرة مسيرة لمدينة القضارف في السودان. وأشارت مصادر إخبارية إلى أن الهجوم طال فندقاً في المدينة، مما أدى إلى وقوع ضحايا، في حين فتح الجيش السوداني تحقيقاً في الحادثة.",
+    "وتضاربت الأنباء حول الجهة المسؤولة عن الهجوم، حيث ذكرت مصادر عسكرية لوسائل إعلام أن المسيرات انطلقت من قاعدة أصوصا في إثيوبيا، بينما لم تعلن أي جهة مسؤوليتها رسمياً عن العملية. يأتي هذا في وقت أعلن فيه الجيش السوداني تصديه لهجمات جوية متعددة استهدفت المدينة خلال الساعات الماضية."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    5,
-    7,
+    1,
+    2,
+    6,
     8,
-    11,
     12
   ],
   "sources": [
     {
-      "title": "الشرق - الجيش السوداني يعلن إحباط هجوم للدعم السريع بولاية القضارف: انطلق من إثيوبيا - الشرق",
-      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNaEl6UDI4ZFh6ajZvdVN2MjdFZkl6T2pERzJQVHVzRmV3NXdQTXRxcG05V201ZTk5Tzc1TEdfOWhVNkdaaE0ydTBqS0xZZW9jVkZjZ2ZXOHZ2d3ZfTTliXy1rLWFVcktxdWFFREZYQThiU05QLTJWTGlldWQzb0hCQ213dFJ6ZTZCSnhEc0MyNlQyWUdqQWJxY2N0LWN1Uk9jRlV5RVNHZE0xVGNHaXNaeU1OeWNISUdTRnZMa0p2b3dPekFCUDhncFNBczFuaVpZWHZlMndFRmZ0bTcxZmhMT2ZnZGtTdnRUZ25xYUlnRGdjUlJEU2ZNMTJEZ1VKMi15bE1aRHNvS0VSLU1QVG5GTy0zWGloczA4Zk01LVJYME5aUjlyRF9aT3hiU25ib0d2enNNWkI1aXJwb0ZLR0N6SlhtbGdERE0tQm9Uc1lFelJjNzJhUU9PVTJfRDJWb055MExTYlR5eUhaYlR3Nkc1RFlRRUpHdTZpb2c1MlZYT3g3S2RKbGIzSTRWcUNvcUF4YW9zamE2bFBZOUZ4REQwekZoNWlYRm1oRnNhWGkxb0xzbTIyN2ZJbGk2dUVLRU5sdEo4Q0hJWmdhUFQ0UHloRGFzNU9ZVDBZZjJfdmxGVG85a3AySlJMaDdIZkhzNFk4?oc=5"
+      "title": "الجزيرة نت - استشهاد مصور الجزيرة الطيب حسن باستهداف مسيّرة في القضارف بالسودان والجيش يفتح تحقيقا",
+      "url": "https://www.aljazeera.net/news/2026/12/31/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%85%D8%B5%D9%88%D8%B1-%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8"
     },
     {
-      "title": "اندبندنت عربية - انفجار المعارك على حدود السودان مع إثيوبيا وإغلاق معبر القلابات - اندبندنت عربية",
-      "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxNZkg1SGZkOGFOWTBWbEYwcUljaGd2dkprRnkyUVc0enFOZDRHM3lTQmxuZWs4WXI3T3p4NkpzNGJVNjVfTVE0Nmx3bzgxT3M1eDBpR3pNS0tfeFRiYW9FUGNUVkFlMzIxQXhMbGxVQVJNZmhwaDZPNkN5aHJwVWtFWmhyUGR1TVc5MWRXWlIwNVF0UmpvUmxzTXFleEZkVzhhSVNqZ25hMGhudjNHYXpCeW1tQTZkM2x3Sm5VTHh1bzlQcTlzRGdpcVZhejdNLWRQRlp3aTdHU3o0elFWR0tVaHQ3cFVPQWtucU9LNmdQOVdwYUE4ZHZVaGtKek10R2dkaEVfOWhhcU1aNnhWVHdxVmRTODVvakswMXY1TUtDSnk2cy1rOVhhY18xYTFuUTlOcmRrelZsSVIwM0JVY0w4a1NjWFUxWmV3SGhWTElLRjdGUEtTaE4wOEhNa25JSkxMX0dxaVdrV25Jd2V4Ql96blZIbGtZaVVfOE12MWV0OG5SX096bVZHb0MtdDhBWUVXaDNIdjVzd0cxMnFaeDhITjdudHR0ZWlVWE5kVm03dVJsZHF4bDhqX25kOXZ5dS1VOWFRRFN0TXVfeXhKa1ZDX05pRTR3ZlBFRGRYMnB2elBtV3Z1dFR0MzZjOFFXNm5vWXFiWmFSQWh2ckVpbWhjZU05enBYUkpSUUU4c1pHaFRndl9MUHZxQ1JtSWRQWE5vNGoySGVRbXdCUDlfZHVwaDRQaE4yYnJQLVQ2VXQ4TlVyblk2YWk2TXY5VGhGRFdTWHFVQzFRa01VRVRBZ0xEc3lGeTA3V0hlZ2NNb0tXMG5XaWl3dVJicA?oc=5"
+      "title": "العربية - مسيرات استهدفت القضارف انطلقت من قاعدة أسوسا في إثيوبيا",
+      "url": "https://www.alarabiya.net/arab-and-world/sudan/2026/12/31/%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81-%D8%A7%D9%86%D8%B7%D9%84%D9%82%D8%AA-%D9%85%D9%86-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D8%B3%D9%88%D8%B3%D8%A7-%D9%81%D9%8A-%D8%A7%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7"
     },
     {
-      "title": "Dabanga Radio TV Online - نزوح 5,500 شخص من القلابات ودوكه بولاية القضارف جراء هجوم الدعم السريع - Dabanga Radio TV Online",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPMk41N3lNVElGUXpPRlpjX3VoLUdkTk44aDhDelJFTU92SzJKSXVtdjJrWklPajlZLXpKTkZyalZqNVYyd25ZOW8tTXdjNEtyb1pta3lGNC1tUm5Oa2VKZnBadk4teDRpUVEyR1A2Mm9qQTBVVmk2eWVXaU12ZjR6U2dWTkp5LVVsdVJpdTU4UmdsZkxqUDNzNG1NNGhFNlRfU1B0S1kzNFA4SzQwMk1uazBqZDFKQUdsSGF3cWU1anAteTA1eURhZkVIVW8wVmRGX0p5UlhISVJWMXE1VXY2TGpYUHFSNlBoLTgyWDA3SksyTlZYT0Z1emRfSEdKc2JoazJiajlIWXdTWWVQYXZRazVkSUlVTW9reFRRc3VoQVhub1RIdDVXeEVxN2Rmdmo3amNIMzJuREZocUNsbjFBWWg3WDA3Rko5WkRQRVlTaDBMbmswTTBGMUVIS1N6UWtVU1plVw?oc=5"
+      "title": "مونت كارلو الدولية - مقتل مصور لقناة الجزيرة في هجوم بطائرات مسيرة على مدينة القضارف السودانية - مونت كارلو الدولية",
+      "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxQUFVCT0tPLU84c2d3U3JFalZSWndpb1dKcFgzQUMwbmlPcG8wQVYyTHdBVWlvX2lDWVo4Tk5wWXZseERBSlJKc0hjNHJfWWJyekxtdzZ4UkpZWV9PUkdHb1RzaGllX0JmWlNDSEM2dXFVbHI2WUN6T0RSUzNsVFFzeUtPeG11U2V4SnpZYlRHYXNLdWNnbkVkZU80SGp2bm1IUW9nVUwyY2hzTzNQc0RnMkpwMEhEVTFVcHc5ME5ldU5lcG03Q291UmJBZDZMQzZzeF9vTmRHNU9TM3cxbERQdHNfMGw4WUVrZUc0MGlleTRRUEJoakV6eUx4RGg0aklENW1jbGJuMi1YT1VyS2VpXzVnWjV1MlVjdy15M1Y0V3o3WEJmSFpPM05UT1AyMk1zLVZGRFgxdDh0LVZiYlJjaWliYlM4MnV6NEZrZnlWMWx4cUQ1c1M1MWdHQmF4LUdUczZVbDE4WWRKSDYwVEY5elBZQnJ2MWNhUFVGMFI1X2ZTWl84ME9MV1RaNWhmc0VIMGxGMkVoTDhWRi1kR0kwQUtmRHItZUQ0a0N0UWNNMWZRU0pza0hEVWFsbmRZQlZoMExNVVFBdHRVNk9KYUVFNU5EWjJCajVkeTBKQkFvQnFmTnBFXzVrM3cxaGVKTVZVY2hWWDhmaGxicDl6V0d3ejN5YVJUQ3BKdzFadE1iWW41ejEyd1ZnOV96R3ZBX0w2TEY2NGZCZ0pad0s0SDFCY3ZIRFB6ZzZVQUVSd1FyQjlOT0U4ZlZMU3dVdm1PTDFmMVhSOFptVVg0YzVWMkdJZENndHBkejBJV3UwZHRjY2l1OGtrM1dUNlE3SWxsajZ2cVk4d3Nzem14MXhEaFE5dkt0RkJXdUxtUEpMT3VSYlREZXBnQUJrYVZHUTF2TENXbDJzSlF5YTRRM2hCQjRFSHl5cG4wZw?oc=5"
     },
     {
-      "title": "سودان تربيون - الجيش يعلن صد هجوم واسع على «القضارف» والسودان يحمّل إثيوبيا المسؤولية - سودان تربيون",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jRERoNzNpS095VHZEdUxVclNmcnpZUEoySnBUcFAzazJraUJWTFBjUzhDclNNUlNDUEpCQVBKdXFFOGl6N1dkcmYwblZmVVQw?oc=5"
+      "title": "Anadolu Ajansı - السودان.. مقتل مصور قناة الجزيرة في هجوم بمدينة القضارف - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNVmpvbUExc3JWMHgxN2tzZ3JQbW9wd3NJOTczU1hMZU1FdGNQUlM4M01hQXpyS2tZam5PRkpOOVNZNzNXWnJEX2ZIeTVMZUNRREdYOWItTzY1cGZTZ2JwY1NnSGNCcm00Vmk0VjFnZDRRVUZzXzJMVTdMY3k2WkpxUW5qN3B3WGVDd3Y2allWbDA5Q2lBR256RmJZMDltQXJZU0Z3SUkwVzhtX2duMVdHc3JiQ0FZX2xfdWZLai1WS3ZtcnpnSkFvTVJERlRuLVd5SHhQSmNuVURKS0VqVkZpNWl0aWh1Q1RITF9XOGRSWDRNWGVjUmxsOUpIdm1hdTlvbjJSVUxBWTNrTEtJdkRFczlEd3VUWWM0SjNSRTV3S2RvN1ExZjAxRFRZbW0ycFQwa0d2bV9udHlna2tXOWpMOENuUU9Cd2ZvZ3BEX0dfRWhBX2xJV2ZyenZpSUtpZGpmeHVtMmU5bjByZTVzdjdoTjNVaVRKNGhNWkR0RWh6cHgtY3JSTzh6YkZES3hXWDRDVFNOQk5TT0ZrVjVsVEpnMWV1Qk1USERJbXpoSkdKcjI5NlZFajhSTVpHSnZvV2FNVVRkaXBFallTRlJTbkpfWGJxall4X3hDME9iUw?oc=5"
     },
     {
-      "title": "BBC - إثيوبيا تنفي انطلاق هجمات على السودان من أراضيها، والخارجية السودانية تعتبر ما جرى \"إعلان حرب\" - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKOFdHWFBua0t3OTF6T3FCVkFIMDlfVlpqY093cE1pVy05eTlGNlZNMjdBdG4ycXZndGFhNVhVdnlxSnNXTlhzNG14YW83SmtSUElLNHVMVFkxbUxOcUHSAWNBVV95cUxPQW1oNUo1X2Z4dHp6RWlzZjJ3dEdrQ2ZDMC16RmtNVTNtYVdha0F1MjhVZS1XZ2Z3S25FQVNtcFNsWGdLLUVxb2JyLTRBaFhfbGNWUGNxQ2pHRGdhZW9odmRTQ1k?oc=5"
+      "title": "اليوم السابع - استشهاد المصور الصحفى الطيب حسن باستهداف مسيرة فى القضارف بالسودان - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQemFIWWJ3YjNtQU1aNVVWMHBIWTlHMWRTVEVXYjBCY0dkUmFhVnRzbmtuU0VPRGpGY2RyZFVMMGRfRXFaRm1iYi12dThLNmd6Rk1HNDZ6blA2bjhUenpXb0NZMkZOMTFVaUs0QndjOWV4ZkFoYTNaVFliNTAyY2h3V1RrbVJBeTVtMU5ua09zTEk5VUEzVG5nampPQ0NrdnpRZzRjbloxTWdBR1lMTkhaMjBQcjlPSUF4TE1oR1hDZ09jU05xbEZSSUtCUUNVemdwcGQ4aGJqR2tWSnhjc0FUUlRxSkxsSU0zMFNHNVpIV0VoR0d2WVVFd2Nhb1pkM1M3TmVyVDRwOWowNVV5R2dGVWFVa2x3SWtlSGdWSGpYVlhEbnp5cG1USUJaNDBZTm9ZMk1QU1lOZmVaR2p3dU5HdmFKQ2NPMHJsc1pGZ3JNaXJnMnlaVXhpZThkWWI1NnhySkNzck5CdVR3ekVtMko2WHNIdEpvU1pGeWQ3UXhRTlhXR1FPSDRVQ0JTbG85Ti00SkQ5bi1iT0N2RXp2TjhxOEREQ016SUlMN0FDcUdFaHRENHRhdXJub3Zwa3RTRzZOUWJ4Wk9DeEZuV2poV0RCQkxzdDk3TUs4Y0wzOW11NWZVd1VZTWpWcURYd2RlT2VmTnptQW4wZkEzbkZpNkt0SGwwVTdIdGNjamRGcEdMYXBiNnZOSTNnS3V5MDNNMmRCSmtaeVV0WnotTWxmTDBN0gGqBEFVX3lxTE1rSHVQMEpOamcxNXJMRk83bFZ3RENCNEVCVFpidWp5MUxsek5YZ3NibENGbVhsS25tc29pXzlBRWh0Ul9GRFN4VWl5SHN6UVVDUndONWZuX0w5Tm45UzRZUkhmcXBtM25pYUF3emtWT1RVb2ZnNEtMeGdfS01qbk9zajZJclNpcFMxSUEwOEpyOFBkekJmOVJGcHg0QUdCOEZBNGgtTmFOLTQtUnhBcHU0dDN4TVhSSGV2WjlKWFFVWnNkSm5taGFFSjBpNU9rOXVnN2JXVnp5V3RpMTRjRW45RzNHbEpwNlkyME1sLUpjakZaWGZ5Y2ZCZkVVTEZMVWk3TTk4OGxLcXNuaWNIOTExOGEteU1aREJZczZjUGpXMVlCX09aYWJNSmE0dFNpMHR6NUFOdWtOQWNvcmNETmktRVdpUlBjT1k2RTl2WUJZdjZtVFBRcjB4Z255dGx1YXRIYzVoNXY0c0lCYUctb0dIeXFSWm1hZlYxYzdRa1N3cE1mcVZUSGk1SDdBVUY5ZHAxZGgyQjdKbWR2YkhaX3A3Z2YtVmVpSGcyMkxTeFNaMHVrSVYwdzFCN2lBZ1FDSk80bGFKOE1GdzRpaXBlM3Q1eVEtZ2tpak1QUU9fRUZwRUdsUFVDSU8xbFcwWGdmYlprX2xPY0FBOTlKdTJXcUExTzBtYjBNVUo4SGt5TmRKRHVSYTZ3d3VpMUlpd05EOFlXdlptYWhrV3Vn?oc=5"
     }
   ],
   "published": false,
@@ -51,32 +51,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "القضارف",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Sun, 27 Dec 2026 00:30:00 -0800",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Thu, 31 Dec 2026 00:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzoGlhWFawpZ3aAMx8caq_Nl7RZR-gP8Lnkea-LZRq4cN5aS_z0u2kMZ7Sfcg",
-    "source": "CNN Arabic",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRdGBTuE5Dlxcg_WJQfgQziHNSm5lz91E9ESCavN-ST8zAaY_g6Zx3npQq_AU",
+    "source": "الجزيرة نت",
     "publish_allowed": false,
     "related": [
       {
-        "title": "خارجية أمريكا تعلق على هجمات الدعم السريع الأخيرة بالسودان..ماذا قالت؟ | CNN Arabic | CNN",
-        "source": "CNN Arabic",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzoGlhWFawpZ3aAMx8caq_Nl7RZR-gP8Lnkea-LZRq4cN5aS_z0u2kMZ7Sfcg"
+        "title": "استشهاد مصور الجزيرة الطيب حسن باستهداف مسيّرة في القضارف بالسودان والجيش يفتح تحقيقا",
+        "source": "الجزيرة نت",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRdGBTuE5Dlxcg_WJQfgQziHNSm5lz91E9ESCavN-ST8zAaY_g6Zx3npQq_AU"
       },
       {
-        "title": "الجيش السوداني يوثق ضرب مركبات للدعم السريع قادمة من إثيوبيا",
+        "title": "مسيرات استهدفت القضارف انطلقت من قاعدة أسوسا في إثيوبيا",
         "source": "العربية",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQahr_s_JtjgXkwIHCb0vpAS1FMox6LEnhJQN40fG1_-QFnIenKl3N9_Yosbdc"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsBVkBCX-AJrGYByJDe8SkslH3sw_NlA94jH8F4Zy-n1RTJ4xOn81iUoBrKdQ"
       },
       {
-        "title": "أزمة «القلابات» تفاقم التوتر بين السودان وإثيوبيا",
+        "title": "طائرات مسيرة تستهدف فندقاً في مدينة سودانية قرب الحدود مع إثيوبيا",
         "source": "الشرق الأوسط",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4x47LMPU20GdTRkA_8TDmbXbZ2CGZApm2g7YoMekXQehfGm0BngulwQyWqro"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV6520aIdm411yUh1yWBroA9-6SGVmsvQQuvkRrPmVu2wKbqHDstYEd57jaP0"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2026-12-31",
   "slug": "202df79fe7eebaea",
-  "created_at": "2026-12-27T14:20:57.195719+05:30"
+  "created_at": "2026-12-31T15:26:00.831471+05:30"
 }

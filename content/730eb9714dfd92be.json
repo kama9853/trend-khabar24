@@ -1,0 +1,66 @@
+{
+  "title": "भारत में अवैध खनन और पर्यावरण संरक्षण की चुनौतियां",
+  "description": "भारत में अवैध खनन के खिलाफ संघर्ष और पर्यावरण संरक्षण से जुड़ी घटनाओं का विवरण।",
+  "category": "Environment",
+  "image_query": "illegal mining protest India, environmental conservation activist",
+  "keywords": [
+    "अवैध खनन",
+    "पर्यावरण संरक्षण",
+    "खनन के खिलाफ संघर्ष",
+    "भारत में अवैध पत्थर खनन"
+  ],
+  "paragraphs": [
+    "पर्यावरण संरक्षण के लिए संघर्ष का एक उदाहरण किंकरी देवी का है, जिन्होंने 48 खनन मालिकों के खिलाफ कानूनी लड़ाई लड़ी थी। वनइंडिया कन्नड़ की रिपोर्ट के अनुसार, उन्होंने संसाधनों की कमी के बावजूद पर्यावरण को बचाने के लिए यह कदम उठाया था।",
+    "दूसरी ओर, प्रजावाणी की रिपोर्ट के अनुसार, कर्नाटक के कुनिगल में आश्रय स्थलों के नाम पर अवैध पत्थर खनन का आरोप लगाया गया है, जिसके विरोध में स्थानीय स्तर पर प्रदर्शन भी हुए हैं।"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Oneindia Kannada - ಶಿಕ್ಷಣವಿಲ್ಲ, ಹಣವಿಲ್ಲ; ಆದರೂ 48 ಗಣಿಗಾರಿಕೆ ಮಾಲೀಕರ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಕಿಂಕ್ರಿ ದೇವಿ!",
+      "url": "https://kannada.oneindia.com/news/india/kinkri-devi-the-woman-who-took-on-48-mining-owners-to-save-the-environment-recognized-on-internatio-479269.html"
+    },
+    {
+      "title": "Prajavani - illegal stone mining | ಕುಣಿಗಲ್: ಆಶ್ರಯ ನಿವೇಶನ ನೆಪದಲ್ಲಿ ಅಕ್ರಮ ಕರಿಕಲ್ಲು ಗಣಿಗಾರಿಕೆ ಆರೋಪ",
+      "url": "https://www.prajavani.net/district/tumakuru/kunigal-illegal-stone-mining-allegation-bjp-jds-protest-4499819"
+    }
+  ],
+  "published": false,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ಗಣಿಗಾರಿಕೆ",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTawAgAA1sYz_8IIp8fM-ZmUY93ptXPQ1P12xJVv9If3RcApoCDsOWCa0wJb4s",
+    "source": "Oneindia Kannada",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "ಶಿಕ್ಷಣವಿಲ್ಲ, ಹಣವಿಲ್ಲ; ಆದರೂ 48 ಗಣಿಗಾರಿಕೆ ಮಾಲೀಕರ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಕಿಂಕ್ರಿ ದೇವಿ!",
+        "source": "Oneindia Kannada",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTawAgAA1sYz_8IIp8fM-ZmUY93ptXPQ1P12xJVv9If3RcApoCDsOWCa0wJb4s"
+      },
+      {
+        "title": "illegal stone mining | ಕುಣಿಗಲ್: ಆಶ್ರಯ ನಿವೇಶನ ನೆಪದಲ್ಲಿ ಅಕ್ರಮ ಕರಿಕಲ್ಲು ಗಣಿಗಾರಿಕೆ ಆರೋಪ",
+        "source": "Prajavani",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl7dA5NF6M5Ubq2Y1A2IbBxRYg6HrAMiAmQtDPtKfb36Y6dATcZmQIV--XQTg"
+      },
+      {
+        "title": "kunigal illegal mining | ಕುಣಿಗಲ್: ಮಾದಪ್ಪನಹಳ್ಳಿಯಲ್ಲಿ ಅಕ್ರಮ ಕಲ್ಲುಗಣಿಗಾರಿಕೆ ವಿರೋಧಿಸಿ ಗ್ರಾಮಸ್ಥರ ಪ್ರತಿಭಟನೆ",
+        "source": "Prajavani",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuLD5bgw1N4zF4-wRpH-PRaVHoMyXZ7qAtGU7KzmT2TZMR2GyqSYz-WM2-rBA"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "730eb9714dfd92be",
+  "created_at": "2026-12-31T15:32:34.658402+05:30"
+}

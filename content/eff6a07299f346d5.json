@@ -1,0 +1,90 @@
+{
+  "title": "London New Year's Eve Fireworks: Viewing and Travel Guide",
+  "description": "Planning to watch the London New Year's Eve fireworks? Find information on viewing locations for those without tickets and essential travel updates for London transport.",
+  "category": "Travel & Events",
+  "image_query": "London New Year's Eve fireworks display, London skyline at night",
+  "keywords": [
+    "London New Year's Eve fireworks",
+    "watch London fireworks without tickets",
+    "New Year's Eve London transport",
+    "London Tube services New Year's Eve",
+    "fireworks near me London"
+  ],
+  "paragraphs": [
+    "As London prepares for its annual New Year's Eve fireworks display, residents and visitors are advised to plan their travel in advance. According to the BBC, various road and station closures will be in effect across the capital to manage the event.",
+    "For those without tickets to the official display, Time Out reports that there are alternative locations to view the celebrations. Additionally, the London Evening Standard has provided guidance on last train times for the Tube, Overground, and National Rail services to help attendees navigate home safely after the festivities."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - New Year's Eve road and station closures in London",
+      "url": "https://www.bbc.co.uk/news/articles/cq4ggemnm38no"
+    },
+    {
+      "title": "Time Out Worldwide - Where to watch London’s New Year’s Eve 2026 fireworks if you don’t have tickets",
+      "url": "https://www.timeout.com/london/news/london-new-years-eve-fireworks-2026-best-places-to-watch-without-ticket-122926"
+    },
+    {
+      "title": "London Evening Standard - Last trains home from London on New Year’s Eve: Guide to Tube and rail services",
+      "url": "https://www.standard.co.uk/news/transport/last-trains-london-new-years-eve-tube-services-overground-national-rail-b1310640.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fireworks near me",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Thu, 31 Dec 2026 01:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfQSjRyRo8t11TLi8OVcOZepFLmYmvhWPQsVBP2sYF5tuN7HKYttpBXwk07UU",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "New Year's Eve road and station closures in London",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfQSjRyRo8t11TLi8OVcOZepFLmYmvhWPQsVBP2sYF5tuN7HKYttpBXwk07UU"
+      },
+      {
+        "title": "Where to watch London’s New Year’s Eve 2026 fireworks if you don’t have tickets",
+        "source": "Time Out Worldwide",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpXtPS13qGODmQBsOiWqRcenpMQl2RpWgZy6eWOBf3h6YNSVSyNcFjFigIFFQ"
+      },
+      {
+        "title": "Last trains home from London on New Year’s Eve: Guide to Tube and rail services",
+        "source": "London Evening Standard",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREed83AH0VcH45-STvN8MKk44GonkPMGE__QaSB02ac87cpgXU6UHkgsc5cg4"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "eff6a07299f346d5",
+  "created_at": "2026-12-31T15:31:09.590463+05:30",
+  "image": {
+    "path": "images/eff6a07299f346d5.jpg",
+    "image_version": 18,
+    "alt": "London New Year's Eve Fireworks: Viewing and Travel Guide",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

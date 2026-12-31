@@ -1,0 +1,90 @@
+{
+  "title": "Rising Costs in Youth Soccer Prompt Calls for Greater Affordability",
+  "description": "As expenses for youth soccer programs increase across the United States, local clubs and organizations are seeking ways to ensure the sport remains accessible to all families.",
+  "category": "Sports",
+  "image_query": "youth soccer players on field, kids playing soccer, youth sports equipment",
+  "keywords": [
+    "youth soccer costs",
+    "affordable youth sports",
+    "youth soccer programs",
+    "equitable youth soccer",
+    "kids soccer"
+  ],
+  "paragraphs": [
+    "Families across the United States are facing rising financial barriers to participation in youth soccer. Reports from Nebraska and Oklahoma highlight that as the costs associated with club sports continue to climb, some families are finding it increasingly difficult to keep up with the expenses required to keep their children in the game.",
+    "In response to these economic challenges, some organizations are working to provide more affordable and equitable options. According to the Inquirer, leaders in the soccer community are emphasizing the need for greater accessibility, particularly following a surge in interest in the sport. These efforts aim to ensure that financial constraints do not prevent children from participating in youth soccer programs."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Nebraska Public Media - As sports costs rise, Nebraska soccer club aims to give kids an affordable option",
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/as-sports-costs-rise-nebraska-soccer-club-aims-to-give-kids-an-affordable-option/"
+    },
+    {
+      "title": "The Oklahoman - Youth sports are expensive in Oklahoma. Parents say it pays off",
+      "url": "https://www.oklahoman.com/story/sports/youth/2026/12/30/oklahoma-youth-sports-are-expensive-some-families-cant-keep-up/93277093007/"
+    },
+    {
+      "title": "Inquirer.com - The World Cup boosted demand for youth soccer. These leaders want it to be more equitable.",
+      "url": "https://www.inquirer.com/soccer/youth-soccer-one-philly-club-temple-20261227.html"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "kids soccer",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 00:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwHiSem_eTB6RZYioRzr9fAu7SaqN9Y5Y_t5vQQ4ziNgc_PDU3Q017YLQkJCo",
+    "source": "Nebraska Public Media",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "As sports costs rise, Nebraska soccer club aims to give kids an affordable option",
+        "source": "Nebraska Public Media",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwHiSem_eTB6RZYioRzr9fAu7SaqN9Y5Y_t5vQQ4ziNgc_PDU3Q017YLQkJCo"
+      },
+      {
+        "title": "Youth sports are expensive in Oklahoma. Parents say it pays off",
+        "source": "The Oklahoman",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBXACnRNMRqH0BSQbSTiM2ZQVvm_qXGQmmi5Q6r8_84xrArwY8awV-XoRUIIg"
+      },
+      {
+        "title": "The World Cup boosted demand for youth soccer. These leaders want it to be more equitable.",
+        "source": "Inquirer.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmw-VheckKn-DpQqMexTEAJ0i4BUyL4Qqrb7pUiq-hhp4oi0uW2VTPjdIIp0g"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "5538a933b5892d7d",
+  "created_at": "2026-12-31T15:24:46.655038+05:30",
+  "image": {
+    "path": "images/5538a933b5892d7d.jpg",
+    "image_version": 18,
+    "alt": "Rising Costs in Youth Soccer Prompt Calls for Greater Affordability",
+    "source": "Nebraska Public Media",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

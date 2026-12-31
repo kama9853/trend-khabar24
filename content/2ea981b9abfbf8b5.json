@@ -1,71 +1,99 @@
 {
-  "title": "দেশের বাজারে স্বর্ণের দাম ও ভবিষ্যৎ পূর্বাভাস",
-  "description": "বাংলাদেশের বাজারে স্বর্ণের দামের সাম্প্রতিক পরিবর্তন এবং ২০২৭ সালে স্বর্ণের দাম নিয়ে সম্ভাব্য পূর্বাভাসের তথ্য জানুন।",
+  "title": "দেশের বাজারে স্বর্ণের দামে বড় পতন: ৩১ ডিসেম্বর ২০২৬",
+  "description": "৩১ ডিসেম্বর ২০২৬ তারিখে দেশের বাজারে স্বর্ণের দাম কমেছে। টানা কয়েক দফা দরপতনের ফলে বছরের শেষ সময়ে এসে সোনার দামে বড় ধরনের পরিবর্তন লক্ষ্য করা গেছে।",
   "category": "অর্থনীতি",
-  "image_query": "gold jewelry, gold price chart, Bangladesh gold market",
+  "image_query": "gold jewelry market, gold price chart, gold bars",
   "keywords": [
     "আজকের স্বর্ণের দাম",
-    "স্বর্ণের দামের আপডেট",
-    "বাংলাদেশে স্বর্ণের বাজার",
-    "স্বর্ণের দামের পূর্বাভাস"
+    "স্বর্ণের বাজারদর",
+    "সোনার দাম কমেছে",
+    "৩১ ডিসেম্বর ২০২৬ স্বর্ণের দাম"
   ],
   "paragraphs": [
-    "বাংলাদেশ প্রতিদিনের প্রতিবেদন অনুযায়ী, দেশের বাজারে স্বর্ণের দাম আবারও হ্রাস পেয়েছে। তবে ঢাকা টাইমস ২৪-এর তথ্যমতে, বিশ্ববাজারে দরপতনের বিপরীতে স্থানীয় বাজারে স্বর্ণের দাম বৃদ্ধির প্রবণতাও লক্ষ্য করা গেছে।",
-    "দৈনিক ইত্তেফাকের প্রতিবেদন অনুযায়ী, ২০২৭ সালে স্বর্ণের দাম প্রতি ভরি ২ লাখ টাকা পর্যন্ত পৌঁছাতে পারে বলে আশঙ্কা করা হচ্ছে। স্বর্ণের বাজারমূল্যের এই অস্থিরতা ও ভবিষ্যৎ পূর্বাভাস নিয়ে সাধারণ মানুষের মধ্যে আগ্রহ তৈরি হয়েছে।"
+    "৩১ ডিসেম্বর ২০২৬ তারিখে দেশের বাজারে স্বর্ণের দামে বড় ধরনের পতন লক্ষ্য করা গেছে। বিভিন্ন সংবাদমাধ্যমের তথ্য অনুযায়ী, টানা কয়েক দফা দরপতনের ফলে স্বর্ণের দাম উল্লেখযোগ্য হারে কমেছে। বিডিনিউজ টোয়েন্টিফোর ডটকমের প্রতিবেদন অনুযায়ী, চার দিনে তিন দফায় সোনার দাম ৩,৬৭৪ টাকা পর্যন্ত হ্রাস পেয়েছে।",
+    "বছরের শেষ লেনদেন পর্বে স্বর্ণের এই দরপতনকে ২০১৩ সালের পর সবচেয়ে বড় বার্ষিক পতন হিসেবে উল্লেখ করা হয়েছে। গালফ বাংলাসহ একাধিক গণমাধ্যম জানিয়েছে, টানা তিন দফা দাম কমার ফলে ২২ ক্যারেটসহ বিভিন্ন মানের স্বর্ণের নতুন দর নির্ধারিত হয়েছে। তবে আন্তর্জাতিক বাজারের প্রভাব ও স্থানীয় চাহিদার ভিত্তিতে এই দামের পরিবর্তন নিয়মিত পর্যবেক্ষণ করছেন সংশ্লিষ্টরা।"
   ],
-  "verified": false,
-  "requires_review": true,
+  "verified": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    5,
+    8
   ],
   "sources": [
     {
-      "title": "bd-pratidin.com - দেশের বাজারে আবারও কমল স্বর্ণের দাম",
-      "url": "https://www.bd-pratidin.com/economy/2026/12/30/1345257"
+      "title": "RTV News - দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনা",
+      "url": "https://rtvonline.com/economy/424329"
     },
     {
-      "title": "The Daily Ittefaq - ২০২৭ সালে স্বর্ণের ভরি ছুঁতে পারে ২ লাখ টাকা",
-      "url": "https://www.ittefaq.com.bd/828830/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AD-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%9B%E0%A7%81%E0%A6%81%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A7%A8-%E0%A6%B2%E0%A6%BE%E0%A6%96-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE"
+      "title": "Bangla Tribune - ফের পতনে স্বর্ণের দাম নামলো যেখানে, আজ ভরি কত?",
+      "url": "https://www.banglatribune.com/business/990972/%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%A4%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%AF%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%9C-%E0%A6%AD%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%A4"
     },
     {
-      "title": "Dhakatimes24 - বিশ্ববাজারে পতনের পর আরও বাড়ল স্বর্ণের দাম",
-      "url": "https://www.dhakatimes24.com/2026/12/30/419899"
+      "title": "bdnews24.com - চার দিনে তিন দফায় সোনার দাম কমল ৩,৬৭৪ টাকা",
+      "url": "https://bangla.bdnews24.com/business/70achr2nge"
+    },
+    {
+      "title": "Bangla Affairs - টানা তিন দফা কমল স্বর্ণের দাম, আজকের দর কত? - Bangla Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQSmhSWTRiSFBmQlBXNFNMeXZESk1KTjdjSF82cXpaUU9aQlZYMTNUNmFtajA5em11UWdYWDIwXzgtTm03bFNSSHBka1VfMmFVZjFaUzlvUTViekItT1BwSUFhNFAzSkpKaHJmUkwtTzR4czFVMkpFN3pqUC1XQlNIZnljcTBJT1VHZzk3bGdZc244OHQxUkZxM2psLVRWMHVadGJFT3lENWhrZDRoSjlpcFh5MGtRMk9SUTNfZmZFRXpESlpQZ2ZXOU1KZXhCQnNBSXlIZmw2LUhjUDVjSDRnN19EbDF1Z0Q5dk1UQkxUSTJtc3dEVkpYdnBENGNMeXI2YVhwZlVsRnlmeFVneHV3anRNcEVaX19xYVowQVJaV19GOThLODZOWFNob2lFV1VUVkNPd1VKOWVJbGtSWVdPWUVR?oc=5"
+    },
+    {
+      "title": "Gulf Bangla - ২০১৩ সালের পর সবচেয়ে বড় বার্ষিক দরপতনের পথে সোনার দাম - Gulf Bangla",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DSnhGcFVFVkhTZU1WNnVoR2tHS29LTTZ0dXVubG1SODRVR3hidTNnVWNVenhaSlYwaWpQLTRaSHVnVlBUTnZEa3RRdXFOOWhXb1dIek1qRHo?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "আজকের স্বর্ণের দাম",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Tue, 29 Dec 2026 21:30:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Wed, 30 Dec 2026 22:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGavqcNx_HXoK99cMd2CwRQVXquS2Vt8rtIUdahnG8YYZ-82sL-s33j3X8i-I",
-    "source": "bd-pratidin.com",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHY3IxUIaS1GVBJX39hHKgAhdlKVCBo1j6NN9XnRVpxcB1JppKqjXjnL4lf3o",
+    "source": "RTV News",
     "publish_allowed": false,
     "related": [
       {
-        "title": "দেশের বাজারে আবারও কমল স্বর্ণের দাম",
-        "source": "bd-pratidin.com",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGavqcNx_HXoK99cMd2CwRQVXquS2Vt8rtIUdahnG8YYZ-82sL-s33j3X8i-I"
+        "title": "দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনা",
+        "source": "RTV News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHY3IxUIaS1GVBJX39hHKgAhdlKVCBo1j6NN9XnRVpxcB1JppKqjXjnL4lf3o"
       },
       {
-        "title": "২০২৭ সালে স্বর্ণের ভরি ছুঁতে পারে ২ লাখ টাকা",
-        "source": "The Daily Ittefaq",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSgUqWrELmtHs-AvBmCUjq79mLXhUds56HjECg38uwGsSfM9dxScpp7k31bjU"
+        "title": "ফের পতনে স্বর্ণের দাম নামলো যেখানে, আজ ভরি কত?",
+        "source": "Bangla Tribune",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVEkvhajnOcZQfLJrF8CrFyUT5nM_eb_dy1IHxuQXi5Xfp2gjkoIlxQzMPoko"
       },
       {
-        "title": "বিশ্ববাজারে পতনের পর আরও বাড়ল স্বর্ণের দাম",
-        "source": "Dhakatimes24",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGLZiitQwU9H_uLiDg7ETMJOtDLBkw-bNcHcdiE27DmRsC0c1idWDZzlfmrek"
+        "title": "চার দিনে তিন দফায় সোনার দাম কমল ৩,৬৭৪ টাকা",
+        "source": "bdnews24.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFmsWkzYPQV6y7ewmOVYzNC3YswcDofxnCiY4LEQ3JbMJxuuK7c8ybfT8jwec"
       }
     ]
   },
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "2ea981b9abfbf8b5",
-  "created_at": "2026-12-30T13:31:09.221444+05:30"
+  "created_at": "2026-12-31T15:36:59.733075+05:30",
+  "image": {
+    "path": "images/2ea981b9abfbf8b5.jpg",
+    "image_version": 18,
+    "alt": "দেশের বাজারে স্বর্ণের দামে বড় পতন: ৩১ ডিসেম্বর ২০২৬",
+    "source": "RTV News",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }
