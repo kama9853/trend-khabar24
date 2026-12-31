@@ -1,0 +1,71 @@
+{
+  "title": "Cyberattaque de France Titres : données personnelles potentiellement compromises",
+  "description": "Le ministère de l'Intérieur confirme une fuite de données suite à une cyberattaque visant la plateforme France Titres, entraînant une suspension temporaire du service.",
+  "category": "Actualités",
+  "image_query": "France Titres logo, cybersecurity, data breach, French Ministry of Interior",
+  "keywords": [
+    "France Titres cyberattaque",
+    "fuite de données France Titres",
+    "piratage ANTS",
+    "sécurité informatique ministère de l'Intérieur"
+  ],
+  "paragraphs": [
+    "La plateforme France Titres, anciennement connue sous le nom d'ANTS, fait l'objet d'une suspension de ses services à la suite d'une cyberattaque. Le ministère de l'Intérieur a confirmé que des données à caractère personnel ont pu être dérobées lors de cet incident, selon des informations rapportées par Franceinfo et Le Monde.",
+    "En réponse à cette intrusion, Laurent Nuñez a annoncé la fermeture du site pour une durée de trois jours afin de mener les investigations nécessaires. Les autorités compétentes sont actuellement mobilisées pour évaluer l'ampleur de la fuite et sécuriser les systèmes informatiques de l'administration."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "franceinfo - Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+    },
+    {
+      "title": "BFM - Cyberattaque: le site France Titres (ex-ANTS) sera fermé pendant les trois prochains jours, annonce Laurent Nuñez",
+      "url": "https://www.bfmtv.com/police-justice/video-cyberattaque-le-site-france-titres-ex-ants-sera-ferme-pendant-les-trois-prochains-jours-annonce-laurent-nunez_VN-202612310410.html"
+    },
+    {
+      "title": "Le Monde.fr - France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "france info",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Thu, 31 Dec 2026 08:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEW9L1fzDyFRNoSLJhxfQVa7cvRlENL5MuvJzsYn7uUI9qjH6-eqsX1Pa_RYI",
+    "source": "franceinfo",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Le ministère de l'Intérieur confirme que \"des données à caractère personnel\" ont pu être dérobées\", après la cyberattaque de France Titres",
+        "source": "franceinfo",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEW9L1fzDyFRNoSLJhxfQVa7cvRlENL5MuvJzsYn7uUI9qjH6-eqsX1Pa_RYI"
+      },
+      {
+        "title": "Cyberattaque: le site France Titres (ex-ANTS) sera fermé pendant les trois prochains jours, annonce Laurent Nuñez",
+        "source": "BFM",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqlZVN128wxbw9eplhiENje-IG85Y1V0_2ZDhPyMMlsXpINYqva_47aY6YdGI"
+      },
+      {
+        "title": "France Titres : la plateforme suspendue à la suite d’un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+        "source": "Le Monde.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkWOt-b2oSCzpWRC0goe6ymwTh2ltKXR6iozL5e67gxi0WuqHa5OXhAhR9MQ8"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "01df4d493e6ad97e",
+  "created_at": "2026-12-31T23:21:44.008960+05:30"
+}

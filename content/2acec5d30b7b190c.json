@@ -1,0 +1,83 @@
+{
+  "title": "Dima Zhilkin Scores First World Juniors Goal",
+  "description": "According to TSN and Oakville News, Dima Zhilkin has scored his first goal at the World Juniors, with his performance being a talking point of the tournament",
+  "category": "Sports",
+  "image_query": "Dima Zhilkin hockey player",
+  "keywords": [
+    "Dima Zhilkin",
+    "World Juniors",
+    "Canada hockey"
+  ],
+  "paragraphs": [
+    "Dima Zhilkin has finally scored his first goal at the World Juniors, as reported by TSN. His performance has been a topic of discussion, with Oakville News noting that his dash has been a talking point of the tournament.",
+    "While multiple sources mention Zhilkin's participation in the World Juniors, only TSN and Oakville News provide specific information about his goal and performance."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "TSN - 'Dog out there': Motivated by warm-up chirps, Zhilkin finally gets first World Juniors goal",
+      "url": "https://www.tsn.ca/video/2026/12/31/dog-out-there-motivated-by-warm-up-chirps-zhilkin-finally-gets-first-world-juniors-goal/"
+    },
+    {
+      "title": "Oakville News - Dima Zhilkin's dash has been a talking point of the World Juniors",
+      "url": "https://www.oakvillenews.org/local-sports/dima-zhilkins-dash-has-been-a-talking-point-of-the-world-juniors-13180861"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dima zhilkin",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 31 Dec 2026 09:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTt4JkEHUEXlkTmkvuviqJSgPiFNyB2asZx2anJk4YS_8fcwk_OTwyjFxBAKQ",
+    "source": "TSN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "'Dog out there': Motivated by warm-up chirps, Zhilkin finally gets first World Juniors goal",
+        "source": "TSN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTt4JkEHUEXlkTmkvuviqJSgPiFNyB2asZx2anJk4YS_8fcwk_OTwyjFxBAKQ"
+      },
+      {
+        "title": "Dima Zhilkin's dash has been a talking point of the World Juniors",
+        "source": "Oakville News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSntNSfwrgMBt32pFpHsmPYTO8onydfjtwEK3aW02WxTASdCjiNMkytm1ei4bc"
+      },
+      {
+        "title": "Canada poised for Czechia showdown on New Year's Eve at world juniors",
+        "source": "CBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3QoUII0k_zBj_WvzTH3Jh_VRWR8SaTtVaNzbOqIl7HyOCl6VWFrhTrQvNhsc"
+      }
+    ]
+  },
+  "date": "2026-12-31",
+  "slug": "2acec5d30b7b190c",
+  "created_at": "2026-12-31T23:23:35.149295+05:30",
+  "image": {
+    "path": "images/2acec5d30b7b190c.jpg",
+    "image_version": 18,
+    "alt": "Dima Zhilkin Scores First World Juniors Goal",
+    "source": "TSN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}
