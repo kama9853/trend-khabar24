@@ -1,32 +1,38 @@
 {
-  "title": "حقيقة زيادة عدد اللاعبين الأجانب في دوري روشن السعودي",
-  "description": "توضيح حول الأنباء المتداولة بشأن زيادة عدد اللاعبين الأجانب في دوري روشن السعودي للموسم المقبل وفقاً لمصادر صحفية.",
-  "category": "رياضة",
-  "image_query": "Saudi Pro League football match, professional soccer players, stadium",
+  "title": "مقتل مصور قناة الجزيرة الطيب حسن في هجوم بمدينة القضارف السودانية",
+  "description": "تغطية إخبارية حول مقتل مصور قناة الجزيرة الطيب حسن إثر هجوم استهدف فندق الربوة في مدينة القضارف السودانية، ومراسم تشييعه في أم درمان.",
+  "category": "أخبار دولية",
+  "image_query": "Al Jazeera cameraman Al-Tayeb Hassan, Al-Qadarif Sudan, funeral ceremony",
   "keywords": [
-    "دوري روشن السعودي",
-    "اللاعبون الأجانب في الدوري السعودي",
-    "أخبار دوري روشن",
-    "زيادة عدد الأجانب في الدوري السعودي"
+    "مقتل مصور الجزيرة",
+    "الطيب حسن",
+    "هجوم القضارف",
+    "السودان",
+    "قناة الجزيرة"
   ],
   "paragraphs": [
-    "نفت مصادر لصحيفة «الجزيرة» وجود أي توجه لزيادة عدد اللاعبين الأجانب في أندية دوري روشن السعودي خلال الموسم المقبل.",
-    "يأتي هذا التوضيح في ظل نقاشات مستمرة في الوسط الرياضي حول تأثير تواجد اللاعبين الأجانب على مستوى المنافسة الفنية وفرص اللاعب السعودي، حيث تتناول تقارير إعلامية مختلفة تداعيات قرار رفع عدد الأجانب إلى 16 لاعباً في الدوري."
+    "أفادت تقارير إعلامية بمقتل مصور قناة الجزيرة، الطيب حسن، نتيجة هجوم استهدف فندق الربوة في مدينة القضارف السودانية، حيث كان يقيم عدد من الصحفيين. وقد أكدت مصادر إعلامية متعددة وقوع الحادث الذي أدى إلى وفاة المصور.",
+    "وفي سياق متصل، جرت مراسم وداع وتشييع للراحل الطيب حسن في مدينة أم درمان. وتأتي هذه التطورات في وقت أشارت فيه تقارير أخرى إلى تعرض مدينة القضارف لهجمات بطائرات مسيرة انطلقت من قاعدة أسوسا في إثيوبيا."
   ],
-  "verified": false,
-  "requires_review": false,
+  "verified": true,
+  "requires_review": true,
   "source_ids": [
     1,
-    2
+    2,
+    3
   ],
   "sources": [
     {
-      "title": "جريدة الجزيرة - مصادر «الجزيرة»...لازيادة في عدد اللاعبين الأجانب في الموسم المقبل",
-      "url": "https://www.al-jazirah.com/2026/20261209/sp4.htm"
+      "title": "BBC - الطيب حسن: مقتل مصور قناة الجزيرة في هجوم على فندق الربوة في القضارف السودانية حيث يقيم عدد من الصحفيين",
+      "url": "https://www.bbc.com/arabic/articles/ck8ddgr7dz2no"
     },
     {
-      "title": "Kooora - توسع فني أم ضغط جديد على اللاعب السعودي.. ماذا يعني قرار الـ16 أجنبيًا في دوري روشن؟",
-      "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%86%D9%8A-%D8%A7%D9%94%D9%85-%D8%B6%D8%BA%D8%B7-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A--%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B9%D9%86%D9%8A-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%8016-%D8%A7%D9%94%D8%AC%D9%86%D8%A8%D9%8A%D9%8B%D8%A7-%D9%81%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86/blt5e75b00784987705"
+      "title": "العربية - مسيرات استهدفت القضارف انطلقت من قاعدة أسوسا في إثيوبيا",
+      "url": "https://www.alarabiya.net/arab-and-world/sudan/2026/12/31/%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81-%D8%A7%D9%86%D8%B7%D9%84%D9%82%D8%AA-%D9%85%D9%86-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D8%B3%D9%88%D8%B3%D8%A7-%D9%81%D9%8A-%D8%A7%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7"
+    },
+    {
+      "title": "الجزيرة نت - ووري الثرى في أم درمان.. وداع مؤثر لمصور الجزيرة الطيب حسن",
+      "url": "https://www.aljazeera.net/news/2026/12/31/%D9%88%D8%AF%D8%A7%D8%B9-%D9%85%D8%A4%D8%AB%D8%B1-%D9%84%D9%85%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8-%D8%AD%D8%B3%D9%86"
     }
   ],
   "published": false,
@@ -35,32 +41,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "الجزيرة",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Tue, 8 Dec 2026 14:40:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 19:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvxdOlIW2sHOpEWeHYc9v2bYPssu7f6cC-gD3tAgjsLLY4zEE5iJv4OBLVFMM",
-    "source": "جريدة الجزيرة",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSriMgAjO-RP2LqHmI_WC3fOgTIFGa3cGK_iNu6e7KWkFj0A7yiADvBBfKYYNo",
+    "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "مصادر «الجزيرة»...لازيادة في عدد اللاعبين الأجانب في الموسم المقبل",
-        "source": "جريدة الجزيرة",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvxdOlIW2sHOpEWeHYc9v2bYPssu7f6cC-gD3tAgjsLLY4zEE5iJv4OBLVFMM"
+        "title": "الطيب حسن: مقتل مصور قناة الجزيرة في هجوم على فندق الربوة في القضارف السودانية حيث يقيم عدد من الصحفيين",
+        "source": "BBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSriMgAjO-RP2LqHmI_WC3fOgTIFGa3cGK_iNu6e7KWkFj0A7yiADvBBfKYYNo"
       },
       {
-        "title": "توسع فني أم ضغط جديد على اللاعب السعودي.. ماذا يعني قرار الـ16 أجنبيًا في دوري روشن؟",
-        "source": "Kooora",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNgZ2TYwRW_Lw8nWVCONV7QTM54EdpWhdCIYdFrPT4FasFhPtJWIi2lTFL1LM"
+        "title": "مسيرات استهدفت القضارف انطلقت من قاعدة أسوسا في إثيوبيا",
+        "source": "العربية",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsBVkBCX-AJrGYByJDe8SkslH3sw_NlA94jH8F4Zy-n1RTJ4xOn81iUoBrKdQ"
       },
       {
-        "title": "الأجانب.. لماذا لا نرفع العدد إلى 20 أو 30!؟",
-        "source": "جريدة الرياض",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1RFMf8VX6wjvt1NgwrBWzKyAj0xkTvQwLLj0mqkj-IADl12OcQNufJj7Dz2A"
+        "title": "ووري الثرى في أم درمان.. وداع مؤثر لمصور الجزيرة الطيب حسن",
+        "source": "الجزيرة نت",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAoRJAhqHlapes4-e-VcrArxckYRUAC3elaWPzA3sebwvgnnuBh-ip2BeeLLk"
       }
     ]
   },
-  "date": "2026-12-09",
+  "date": "2027-01-01",
   "slug": "d670dcabf343c61c",
-  "created_at": "2026-12-09T08:35:59.305555+05:30"
+  "created_at": "2027-01-01T09:31:58.738139+05:30"
 }

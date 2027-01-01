@@ -1,0 +1,61 @@
+{
+  "title": "চট্টগ্রামের সীতাকুণ্ডে সেনা সদস্যের বাড়িতে ডাকাতি, লুট ১১ লাখ টাকা",
+  "description": "চট্টগ্রামের সীতাকুণ্ডে এক সেনা সদস্যের পরিবারকে জিম্মি করে ১১ লাখ টাকার বেশি অর্থ লুটের ঘটনা ঘটেছে। এ বিষয়ে বিস্তারিত তথ্য তুলে ধরা হলো।",
+  "category": "অপরাধ",
+  "image_query": "Sitakunda police station, crime scene investigation, Bangladesh police",
+  "keywords": [
+    "সীতাকুণ্ডে ডাকাতি",
+    "চট্টগ্রামে সেনা সদস্যের বাড়িতে লুট",
+    "সীতাকুণ্ড অপরাধ সংবাদ",
+    "১১ লাখ টাকা লুট"
+  ],
+  "paragraphs": [
+    "চট্টগ্রামের সীতাকুণ্ডে এক সেনা সদস্যের বাড়িতে দুর্ধর্ষ ডাকাতির ঘটনা ঘটেছে। ঢাকা ট্রিবিউনের প্রতিবেদন অনুযায়ী, ডাকাতরা ওই সেনা সদস্যের পরিবারকে জিম্মি করে ১১.৫ লাখ টাকা লুট করেছে।",
+    "দ্য বিজনেস স্ট্যান্ডার্ডের তথ্যমতে, ডাকাতরা সেনা সদস্যের স্ত্রী ও কন্যাকে অস্ত্রের মুখে জিম্মি করে ১১.৫৫ লাখ টাকা হাতিয়ে নিয়েছে। এই ঘটনায় এলাকায় চাঞ্চল্যের সৃষ্টি হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Dhaka Tribune - Robbers loot Tk11.5 lakh after holding army man's family hostage in Chittagong",
+      "url": "https://www.dhakatribune.com/bangladesh/nation/429226/robbers-loot-tk11.5-lakh-after-holding-army-man-s"
+    },
+    {
+      "title": "The Business Standard - Army man's wife, daughter held at knifepoint as robbers loot Tk11.55 lakh in Sitakunda",
+      "url": "https://www.tbsnews.net/bangladesh/army-mans-wife-daughter-held-knifepoint-robbers-loot-tk1155-lakh-sitakunda-1648511"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tk11",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Thu, 31 Dec 2026 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBl4wC7BpLubS21XUzW4_4sa71P-D1Z5h9WmJotPOJSUZCtkZy4ORj5_dauEk",
+    "source": "Dhaka Tribune",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Robbers loot Tk11.5 lakh after holding army man's family hostage in Chittagong",
+        "source": "Dhaka Tribune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBl4wC7BpLubS21XUzW4_4sa71P-D1Z5h9WmJotPOJSUZCtkZy4ORj5_dauEk"
+      },
+      {
+        "title": "Army man's wife, daughter held at knifepoint as robbers loot Tk11.55 lakh in Sitakunda",
+        "source": "The Business Standard",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRM-avCmz5KRzoQra9jpd3DCATYxdPOgJsm4x5yDsvK9kUGKwEVUZRhyJwo2OQ"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "14d303bd8be693f0",
+  "created_at": "2027-01-01T09:32:58.080246+05:30"
+}

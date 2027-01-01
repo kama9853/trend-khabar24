@@ -1,0 +1,89 @@
+{
+  "title": "King Charles III Leads Royal Family in Official Engagement Rankings",
+  "description": "Recent reports indicate that King Charles III has topped the list of the most active members of the British Royal Family regarding official engagements.",
+  "category": "World News",
+  "image_query": "King Charles III official engagement",
+  "keywords": [
+    "King Charles III",
+    "British Royal Family engagements",
+    "Royal family activity 2026",
+    "King Charles III news"
+  ],
+  "paragraphs": [
+    "Recent reports from French media outlets, including Paris Match, Voici, and Closer, have highlighted a ranking of the most active members of the British Royal Family based on their official engagements. According to these sources, King Charles III has recorded a high number of public duties, surpassing other members of the family, including Princess Anne.",
+    "The reports suggest that the King has maintained a significant schedule of official appearances despite health challenges. These findings are based on data regarding the official engagements conducted by the monarchy throughout 2026."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Paris Match - Charles en forme, Camilla à la traîne, Kate quasi figurante... le classement des membres les plus actifs du clan Windsor dévoilé",
+      "url": "https://www.parismatch.com/charles-en-forme-camilla-traine-kate-quasi-figurante-classement-membres-plus-actifs-clan-windsor-devoile-22W2WF44ZWGmKTNOzflpjO"
+    },
+    {
+      "title": "Voici - Le nombre officiel des engagements de la famille royale britannique pour 2026 a été dévoilé : découvrez qui a été le plus occupé",
+      "url": "https://www.voici.fr/royaute/le-nombre-officiel-des-engagements-de-la-famille-royale-britannique-pour-2026-a-ete-devoile-decouvrez-qui-a-ete-le-plus-occupe-833289"
+    },
+    {
+      "title": "Closer - Charles III : malgré sa maladie, le roi pulvérise tous les records et double même la princesse Anne",
+      "url": "https://www.closermag.fr/royautes/charles-iii-malgre-sa-maladie-le-roi-pulverise-tous-les-records-et-double-meme-la-princesse-anne-3677238"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "roi charles",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 19:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRxbPVFQ27xT3fDbd6JFpCLUI-L4Tr3PFFUjNMXAJ4u-y6Kr2Wn7yV9Va89hQ",
+    "source": "Paris Match",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Charles en forme, Camilla à la traîne, Kate quasi figurante... le classement des membres les plus actifs du clan Windsor dévoilé",
+        "source": "Paris Match",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRxbPVFQ27xT3fDbd6JFpCLUI-L4Tr3PFFUjNMXAJ4u-y6Kr2Wn7yV9Va89hQ"
+      },
+      {
+        "title": "Le nombre officiel des engagements de la famille royale britannique pour 2026 a été dévoilé : découvrez qui a été le plus occupé",
+        "source": "Voici",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU1zwvU0txD14xxGmZCHFc5dGpKiovTIgfK7d11eIlrKpkMtM9TtJWSdgsSLM"
+      },
+      {
+        "title": "Charles III : malgré sa maladie, le roi pulvérise tous les records et double même la princesse Anne",
+        "source": "Closer",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8y7bye2JK0OQjIcZMEWzzhOD3KR1sVnVF9iUveMmuR8Fr6zV5OGZz7IiG1m8"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "92eaea196b218cf7",
+  "created_at": "2027-01-01T09:33:56.642027+05:30",
+  "image": {
+    "path": "images/92eaea196b218cf7.jpg",
+    "image_version": 18,
+    "alt": "King Charles III Leads Royal Family in Official Engagement Rankings",
+    "source": "Paris Match",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 265,
+    "original_height": 190,
+    "output_width": 265,
+    "output_height": 190
+  }
+}
