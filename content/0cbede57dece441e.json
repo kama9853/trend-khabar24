@@ -1,0 +1,84 @@
+{
+  "title": "Le studio A24 fait l'acquisition du Los Feliz Theatre à Los Angeles",
+  "description": "Le studio de production indépendant A24 renforce sa présence dans le secteur de l'exploitation cinématographique en rachetant le célèbre Los Feliz Theatre.",
+  "category": "Cinéma",
+  "image_query": "A24 logo, Los Feliz Theatre Los Angeles, independent cinema",
+  "keywords": [
+    "A24 rachat Los Feliz Theatre",
+    "actualité cinéma indépendant",
+    "studio A24 Los Angeles",
+    "salle de cinéma Los Feliz"
+  ],
+  "paragraphs": [
+    "Le studio de production indépendant A24 a officialisé l'acquisition du Los Feliz Theatre, situé à Los Angeles. Cette opération marque une nouvelle étape pour la société, qui s'implante directement dans le domaine de l'exploitation cinématographique.",
+    "L'information, rapportée par le Los Angeles Times et The Hollywood Reporter, confirme l'achat de cette salle emblématique par le studio, bien que les détails financiers de la transaction n'aient pas été communiqués."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Los Angeles Times - A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre"
+    },
+    {
+      "title": "The Hollywood Reporter - A24 Buys Movie Theater In Los Angeles",
+      "url": "https://www.hollywoodreporter.com/business/business-news/a24-buys-movie-theater-in-los-angeles-1236787838/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cinema",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFSBiFPvXL7bo8Vc5e1KF78vF6CJVcPbwV6j5r9tcAfIZU-EOfM4WQN0sk3Qo",
+    "source": "The Japan Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cinema’s arrival in Japan 130 years ago",
+        "source": "The Japan Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFSBiFPvXL7bo8Vc5e1KF78vF6CJVcPbwV6j5r9tcAfIZU-EOfM4WQN0sk3Qo"
+      },
+      {
+        "title": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+        "source": "Los Angeles Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdY8m6ZOTvUnogm8EKkGfdhpyMcMfb5Ctt-f5VPYLc-bmIpzChgYk0bD_RkzM"
+      },
+      {
+        "title": "A24 Buys Movie Theater In Los Angeles",
+        "source": "The Hollywood Reporter",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnJQMcBhkgni43hC5mV4QSzqjYe1Oc9L2zjgt-W_Lsbh7MSGDsglcjZ-YeSLo"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "0cbede57dece441e",
+  "created_at": "2027-01-01T17:30:58.948248+05:30",
+  "image": {
+    "path": "images/0cbede57dece441e.jpg",
+    "image_version": 18,
+    "alt": "Le studio A24 fait l'acquisition du Los Feliz Theatre à Los Angeles",
+    "source": "The Japan Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

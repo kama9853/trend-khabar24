@@ -1,54 +1,57 @@
 {
-  "title": "बंधन बैंक पर साइबर हमला: बैंकिंग सेवाओं पर असर और सुरक्षा को लेकर चिंता",
-  "description": "हालिया रिपोर्टों के अनुसार बंधन बैंक साइबर हमले की चपेट में आ गया है। जानें इस घटना और बैंकिंग सुरक्षा से जुड़ी ताजा जानकारी।",
-  "category": "Business",
-  "image_query": "Bandhan Bank building, cybersecurity digital security, banking technology, cyber attack concept",
+  "title": "बंधन बैंक खाते से 8.13 करोड़ रुपये की साइबर धोखाधड़ी",
+  "description": "देहरादून में ग्राफिक एरा एजुकेशनल सोसायटी के बंधन बैंक खाते से बिना ओटीपी के 24 ट्रांजेक्शन के जरिए 8.13 करोड़ रुपये की धोखाधड़ी का मामला सामने आया है।",
+  "category": "अपराध",
+  "image_query": "cyber security, bank fraud, digital banking, cyber crime investigation",
   "keywords": [
-    "बंधन बैंक साइबर अटैक",
-    "Bandhan Bank cyber attack",
-    "बैंकिंग साइबर सुरक्षा",
-    "बंधन बैंक न्यूज़",
-    "साइबर हमला"
+    "बंधन बैंक साइबर फ्रॉड",
+    "ग्राफिक एरा बैंक धोखाधड़ी",
+    "देहरादून साइबर क्राइम",
+    "बिना ओटीपी बैंक फ्रॉड"
   ],
   "paragraphs": [
-    "हालिया मीडिया रिपोर्टों के अनुसार, बंधन बैंक को साइबर हमले का सामना करना पड़ा है। विभिन्न समाचार स्रोतों, जैसे जागरण और एनडीटीवी इंडिया, ने बताया है कि पिछले कुछ दिनों में कई भारतीय बैंक साइबर अपराधियों के निशाने पर रहे हैं, जिनमें बंधन बैंक भी शामिल है।",
-    "इस घटना के बाद बैंक ने अपने ग्राहकों के लिए सुरक्षा संबंधी अपडेट जारी किए हैं। वित्त मंत्रालय ने भी इस तरह की साइबर सुरक्षा घटनाओं को लेकर निर्देश दिए हैं। हालांकि, हमले की गंभीरता और ग्राहकों के डेटा पर इसके प्रभाव की विस्तृत जानकारी अभी स्पष्ट नहीं है।",
-    "अमर उजाला और आज तक की रिपोर्टों के अनुसार, पिछले 15 दिनों में लगभग 9 बैंक साइबर हमलों का शिकार हुए हैं। इस श्रृंखला में बंधन बैंक का नाम जुड़ने से बैंकिंग क्षेत्र में सुरक्षा को लेकर चिंताएं बढ़ गई हैं।"
+    "देहरादून में एक बड़ी साइबर धोखाधड़ी का मामला सामने आया है, जहां ग्राफिक एरा एजुकेशनल सोसायटी के बंधन बैंक खाते से साइबर ठगों ने 8.13 करोड़ रुपये उड़ा लिए। विभिन्न मीडिया रिपोर्ट्स के अनुसार, यह पूरी राशि 24 अलग-अलग ट्रांजेक्शन के जरिए निकाली गई।",
+    "सबसे चौंकाने वाली बात यह है कि यह धोखाधड़ी बिना किसी ओटीपी (OTP) या अलर्ट के अंजाम दी गई। खबरों के मुताबिक, ठगों ने इस रकम को 10 अलग-अलग बैंकों के खातों में स्थानांतरित किया। मामले की गंभीरता को देखते हुए जांच जारी है।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
+    1,
+    2,
+    3,
     4,
     5,
-    6,
-    7,
     8,
     10
   ],
   "sources": [
     {
-      "title": "Jagran - एसबीआई-एक्सिस के बाद अब बंधन बैंक पर साइबर अटैक, 15 दिन में निशाने पर रहे 9 बैंक - Jagran",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaTNvZ0hYeVAtcGNhSEpBc1pXS0hsLVlHeVVOUTY0VmpneE8yaXViSXJZZ1VoRG5oaVFNMVZCOTFDbklxQ1oxNnFQb015T2xpZHhqVmxfR0JkRjJ6MFV2bE9xN2wxSUNPaVUyclpaTm1XcmtJQnBlSmlybWtHNnJ6RXNBR2lFNV9ta2xkbXFlM0tRX0lvZUNPanBPbnpqY1dpSTFyakN2d3hIczllQnlLZUpPU0Y2cVlWcDV3Wkw0QWVjSkU?oc=5"
+      "title": "Navbharat Live - न कोई OTP, न कोई अलर्ट, बंधन बैंक के खाते में साइबर ठगों ने लगाई बड़ी सेंध, 24 बार में निकाले ₹8.13 करोड़",
+      "url": "https://navbharatlive.com/uttarakhand/dehradun-cyber-fraud-8-13-crore-bandhan-bank-graphic-era-society-88-percent-money-recovered-aks03"
     },
     {
-      "title": "Nai Dunia - Bandhan Bank पर भी हुआ साइबर अटैक, वित्त मंत्रालय ने जारी किए निर्देश - Nai Dunia",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdy1Bdk16RzdvcTVaX2o5TkZXaDRFWXdtSFlMcThGTEpMdnBXV1ZIR2taZ3NZM2g2eEM5RHhFeV9NZG80MjF3V2U3bVdTQmpaR2tfMHZJOEJyZFJpUHl2OTZDZ0NaVTdXb3BTQUdVekpDUXZBUlZxWnJDRkpCbE1EYWVHWlV0RWVBQ1Q1YnRMVlRGSjJGR3pmNHhEMGlKMDVzRHdfUF9nY2l3RGhheUpuTldYWnRpTWlla2FhZTlwZTdPM0VHZThZWl9xLUYzZGJ3WWpvNExGSmk4WTRwci1ZZERNZHc0S1Z4LWg5Y0xyNlpkX0RReEI4RXRweFBteHhTbFRLV0c4Z1NlT1RF?oc=5"
+      "title": "AajTak - बिना OTP, बिना मंजूरी... ग्राफिक एरा के बैंक खाते से 24 बार में निकल गए 8.13 करोड़, 10 बैंकों तक पहुंची रकम",
+      "url": "https://www.aajtak.in/india/uttarakhand/story/dehradun-8-crore-vanishes-graphic-era-society-bank-account-24-transactions-without-otp-lcla-strc-2735308-2026-12-31"
     },
     {
-      "title": "Amar Ujala - एक्सिस के बाद अब बंधन बैंक पर भी साइबर हमला: जीवनसाथी और ज्वायम में भी डेटा ब्रीच, अबतक नौ बैंक बने शिकार - Amar Ujala",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYm1wVUNCSWF3Q001UjFaUjhsYXloZ2dCczRVb0lXM3ctSTZVX1BxOERkcVhjVlhXSFNxVE50RHJtVWFrN3dzYjZvYWpMQUR5YXIyTEtxeUdvbXJzV1A4UlZJTWR4bnU5UGtNRUtJRUNOQU96QzFqVGNBMmNtazJ0SmsycHJjaGlzZmtURzlDUE9XNWlUZXkyUWRSU3pxVjRPRWU5Y19vd0JKd0gxdGNpVUJaaVNoNkdtMHBKcmZUSTJHSDY1d1NZa0o2YkxSWmctcU9aWEtXSnlUQzJPWlluRlBvbEdOZWtHSUE?oc=5"
+      "title": "ThePrint Hindi - साइबर ठगों ने बिना ओटीपी ग्राफिक एरा के खाते से 8.13 करोड रुपये उड़ाये",
+      "url": "https://hindi.theprint.in/india/cyber-fraudsters-siphoned-off-rs-8-13-crore-from-graphic-era-account-without-otp/1115822/"
     },
     {
-      "title": "NDTV India - SBI, Axis के बाद अब Bandhan Bank पर साइबर अटैक: बैंक ने ग्राहकों के लिए जारी किया बड़ा अपडेट - NDTV India",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdG52aVRyaG1DOWRQMEZ3VWxnVnlWY0JwVUJjTlNja2RWblZyUmJsemp5b0tTODY1ZmV5OHcweTdPX2lQME5aVklIZDdkdkM1TFZ5TTV4RjBLSUFqRVdRNjBpcUZQaGN2MjA1YTJvMlE4LXRZelRMck1xb01ENXhKV2R0Y3F4dUVoZHBQSTBRamZ6a2FwUzBWV01qYWZEMGQ1ZUtpb1dvemMxSURXdVNacnhKX2VyUk1IU3QtYkFiY3dLTi1HdUlfcnZ6NWxNZmFrUHVJb3VHd2N6bHVHdDBaSl9xdERmZUE?oc=5"
+      "title": "Jagran - बिना OTP बंधन बैंक के खाते से उड़ाए ₹8.13 करोड़, 24 ट्रांजैक्शन में 10 बैंकों में भेजी रकम; कैसे हुआ ये फ्रॉड? - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0ZiV1NHaEFIU09PZk52ZFpiMVM4cDVmOXpnTk1KQWdkbTgyYzlzVmZvS1ZoODBYMUNnTUdqQ041bE5WVWtqR0tuNURWQUhFaXJ1aGxPTWl0dUVxdEdSXzhGZ0ZYUjhnMllRdTNQNF9XTEYxZlBqMmtSWFdDdUJFRWtGZWdGTGd2WmNDc3kwSXVCZS1PekVtV1RqeUdKWVhkREVaSUpoeU43dHNja2c?oc=5"
     },
     {
-      "title": "ABP News - Cyber Attack: आज फिर देश के एक और बैंक पर साइबर अटैक, खतरे में है आपकी गाढ़ी कमाई! - ABP News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX3NIMWdNZTI1VXFOR1dTRlFlTXVBUl93OEZiUThZWE5qU1NzeVlia3FwSlZrWUFtUUJ4Y1dOWHphYU55ZDFCajFFUmNub2hhdkdJM2ZoQmZ4c1BDckdGa1VBWG53a3BtSnNERDBZaGlvcTMzZko1ZVRBS1NMVEdRcWpNWFFTV2k2UDZfU1R0dVJTVWQ1RTQ2N3BkejN0Rkc0SGVNd2JHdFV1aTh6c1VyNHlGaUE1eTZMX3FRMmRQbjlBQzh0R0JyOGd4Z1JhcnlEeXBHOVJ1R3RHa1HSAeABQVVfeXFMT1JFRDkwYlY3RWM4WjZPSEdicmt2eWlFcU41S2hpeHhnWXlXWm9OZ1YzRjR0QndCZmVqYlh5MU1fRnlqODJ4cXcwQWktaVFVVHZDYmFYLVBaRkJxd0dqMVZrazMtU0hGd0h0alY3ZHEwelJLM1Vsc1BObDhNS21YTXVTYlVEY2o2ZXhnNzIyR09qek50emlqMnNza0M1QzBSMFJNaG1GODJiQ0JVb3pORU5mek1JeU9RRnpxSUhQa00tWDVaQ0VGdkdtSklGa0lmYTJaeDlGeUJsaXZOQ2Z0Ul8?oc=5"
+      "title": "NavaBharat - न कोई OTP, न कोई अलर्ट, बंधन बैंक के खाते में साइबर ठगों ने लगाई बड़ी सेंध, 24 बार में निकाले ₹8.13 करोड़ - NavaBharat",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmlIaVRUaHdPN3dseDdZcm5scVpvSzBNUjdwUXBiOXdvV25qUGtVRkZwNUZyekZlNVg5NWZrbmIxRlZXbnJPS21vaDB2NDNpSzVZOVpiYlIxRGVYalg0YVlpenZIWi1rT2RnbmJ3ZWdLYlRib3RnNGZkczNKbVp5d3d5YnlMQzY1WHZ4WkI1ZXZka0VLZEV6RWczN1d1UHN1aTRmYldhTFp1T2RtREQxd015UUVjb3VUb2RmZTF5azh0U3lfZm1oRw?oc=5"
     },
     {
-      "title": "Prabhat Khabar - BOI, Axis के बाद Bandhan Bank पर साइबर अटैक, ग्राहकों को कितना नुकसान? - Prabhat Khabar",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRnVwTnlvdjFaNVk0LUV3NFJhelFqZXAyNm9UbmZjeWJRLUVqVUdocS10M1VDQmpUNHRIcFpPcndBZ1JoS3VsczA2NlJVU242bmM1ZXRJYzdwSTRDLTFtVFN2M2dPLWNWcFFqTTNLT05odGdjNXdoMW9DRTZGdnlKYWhRN0lZX0UzSzR0bk9QWUl1bnhxSXJfQTFmNGR2UmJZbTVscnJjeFFWY3ZyQk5IUjRwS25CLWh0WXA4YnNn0gHDAUFVX3lxTFB4NHFvZElpbGJYaFhXalJjUDlwWEVMUUhfa3ZZY2JReTRFT3pNOThxQ2oyTFUxVDhZUFI1a0pBT1RKcmhrQXhMOEpsYzB1SlFPajN1UF9iaEpoRzVKVjVvblhfRzhoeWI1VV9QMVAwbHlJQWJJMFR3dEdnZHZyeTZONVMwSDdqSlhnWWk4c2ZuVnVCeWVsU1VyRmVCbTZ6RTRUenlHbzZxVW1mVF8yTDctRF9vZERKOU5CbWUzdXQwZzFWTQ?oc=5"
+      "title": "Amar Ujala - देहरादून: बंधन बैंक में साइबर सेंध, ग्राफिक एरा एजुकेशनल सोसायटी के खाते से उड़ाए 8.13 करोड़, ऐसे किया खेल - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQajFzWHBUVExRbEdxdVJKdkhQSnVMZ3F6VmI2SGZYNXJWaF9VbXYwMjNpTVR3R1BPNzFRQVIwNHZqR3MxVjVBMXpveGxZVzlTZGJWT1lHWG9JSVlfbDVyUGxkSzBsWUhxbV9BSVVLZWhVV1pIQzUwSTZGNFFTLTlWbG1xM3JHUWlaQmQ2NngxYXdDcVF4RjVnVFc1UmVRWGFQSG03dmQ2cThBSGpoZ0xoaGVmYlRzTWlCLUpkUi1OV1A0RkVaNW5IekdYQkJVSFlZeE1EREVhMNIB3AFBVV95cUxQcW8zWXNndHV6SHJFcFQzV0dneE05QkVJX194clhXYktaenJmMV9Za0RyaHdXQ0cxc3dTY0hPa2I3MjBGaFVKRklWenp3bkRoSldPc0RHbUFTWWp4aW84bW1IMElGeWRGV3cxVnJfYVhfcVdSai03ZkNsbDhxYlotQVhsWTFVZXNrTjA4dzBoMXRYYWVzVU9RU053d0JXNU5fSm50OHdVeHkxNnEtQlhTNGxNMGR5N0p4dExfZjgtVXZMRHJpam93NVNhcTNuUzcyVmhNM2tHYTFyaXRo?oc=5"
+    },
+    {
+      "title": "ETV Bharat - देहरादून में ग्राफिक एरा के खाते से 8.13 करोड़ की साइबर ठगी, बिना OTP के हुए 24 ट्रांजेक्शन - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaTQ2TnpmQmNuWEpiWm5GWm5RSVJvZGZUZXd5Zm9tY25NM05UTTJmU1dpZTRoSWxOZ1huU0tqWjhESDFoallQTkl5X3JGdHEyMWJuZ212TFdKYWdyazhFNWdfb3JUSWp2SmlHczh5UG9rbDRxUDlqSGlwMjNyYXI0ZUFQTzdPWC1EOVZTeG9HSjJQanJVT0Q0VUk4WFNSTVpFMFY1NFdjQzdVc3pnUWRmRFRaNFFmdEdnM2s0NnJQOUNoYUhpV0hWRHk1bWNUMHA1S2FPSVFmb3RZME1qNnJuMl9PX0tmQdIB6wFBVV95cUxPZm9qOXBvb2oyYUlET1V4QWk4ekxhZy0xVHVrZDNZU0I1YjdyWEE1ZlFLYTJ4VV8zMmZUZS1JcDNhVnpvVHUycnpJWEhva2tSb2Vzc2dYUlV2VVQ3QVJCd0R5NXJOOG9xM1pvOXdSU2poNi1vckIxX3NGVGhWYmRRaXF4WWh6YmNvWVN4YjhYRmpGclhlVDJ0TkZLa0Nna3ZRanVoMkIteVdZa2VMYnMxUVplb2FLaHh0dHkxQUx6N2lZcHdxcy1YUWp5b2xfQmxiTmxBeTdvaDJDbFBpMkN4TWZUNG9DRjVmZU9r?oc=5"
     }
   ],
   "published": false,
@@ -57,32 +60,32 @@
   "geo": "IN",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "बंधन बैंक",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Mon, 28 Dec 2026 20:20:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 03:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVhHg11w7zX1fW34lJOJdem46DKCW5Qzed7oLgO_5leqU0ZlklhfN3TWG1wV4",
-    "source": "AajTak",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU84HPCcr24gVCc1a0zrmZzbrUUvqg5TtsiCsSvq0N_o8bebzs03GBvCCIUK4",
+    "source": "Navbharat Live",
     "publish_allowed": false,
     "related": [
       {
-        "title": "रोज एक नया बैंक, अब बंधन बैंक भी आया साइबर संकट में, जानिए कौन सी सेवाएं बाधित",
+        "title": "न कोई OTP, न कोई अलर्ट, बंधन बैंक के खाते में साइबर ठगों ने लगाई बड़ी सेंध, 24 बार में निकाले ₹8.13 करोड़",
+        "source": "Navbharat Live",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU84HPCcr24gVCc1a0zrmZzbrUUvqg5TtsiCsSvq0N_o8bebzs03GBvCCIUK4"
+      },
+      {
+        "title": "बिना OTP, बिना मंजूरी... ग्राफिक एरा के बैंक खाते से 24 बार में निकल गए 8.13 करोड़, 10 बैंकों तक पहुंची रकम",
         "source": "AajTak",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVhHg11w7zX1fW34lJOJdem46DKCW5Qzed7oLgO_5leqU0ZlklhfN3TWG1wV4"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJnXwbEWlWNegEqMmQSgBffzFNHjoXjBs3VH98oxy4XAOM1he-uyF82pRJFW4"
       },
       {
-        "title": "बैंकों को निशाना बना रहे साइबर ठग, अब Axis Bank के सिस्टम में हुई साइबर सिक्योरिटी ब्रीच; ग्राहकों की बढ़ीं",
-        "source": "India TV Hindi",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrwGKqV-sEc84KeyM66v7CgWFru-Fxba2JZlJ5DFnoDlrjGZCyJg0rQb30xj4"
-      },
-      {
-        "title": "30 घंटों में हैक हुई चौथी भारतीय वित्तीय संस्था, 15 दिन में 11वां केस | कौन-कौनसी वित्तीय संस्थाएं हो चुकी हैं हैक? | Inshorts",
-        "source": "Inshorts",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAnyqVmAGeOqOy5bG0bIE9Ifgild17lF9Igho4bhisUYd2H_jFpF91OVIWzK8"
+        "title": "साइबर ठगों ने बिना ओटीपी ग्राफिक एरा के खाते से 8.13 करोड रुपये उड़ाये",
+        "source": "ThePrint Hindi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEdJJhdbSYE4VJRLIk55u_zvyE_QW2mf8Mw4Gd8cBvu28UnVMAnToXOuwPiyw"
       }
     ]
   },
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "slug": "096ef36ebc952918",
-  "created_at": "2026-12-29T10:21:52.313562+05:30"
+  "created_at": "2027-01-01T17:33:16.712046+05:30"
 }

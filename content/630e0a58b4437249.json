@@ -1,0 +1,94 @@
+{
+  "title": "Destaques do esporte: Conquistas e campeonatos ao redor do mundo",
+  "description": "Confira as últimas notícias sobre campeonatos esportivos, incluindo o título de futebol americano da Long Beach Poly e vitórias no xadrez mundial.",
+  "category": "Esportes",
+  "image_query": "sports championship trophy celebration",
+  "keywords": [
+    "Long Beach Poly futebol americano",
+    "World Blitz Championship",
+    "campeonatos esportivos 2027",
+    "Snoop Dogg Long Beach Poly"
+  ],
+  "paragraphs": [
+    "O time de futebol americano da Long Beach Poly encerrou o ano de 2026 com uma conquista histórica ao vencer o campeonato estadual. A vitória foi celebrada com o anúncio de que o rapper Snoop Dogg presenteará a equipe com anéis comemorativos, conforme reportado pelo The562.org e confirmado por veículos como Yahoo Sports e Central Oregon Daily.",
+    "No cenário internacional do xadrez, Magnus Carlsen sagrou-se vencedor do World Blitz Championship. O torneio, que terminou no final de dezembro de 2026, foi marcado por declarações do enxadrista sobre a organização do evento, segundo informações da World Chess."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "The562.org - Top 10 Moments of 2026: No. 1 Long Beach Poly Football Makes History With State Championship Run",
+      "url": "https://www.the562.org/2026/12/31/top-10-moments-of-2026-no-1-long-beach-poly-football-makes-history-with-state-championship-run/"
+    },
+    {
+      "title": "Central Oregon Daily - Snoop Dogg has 'rings and things coming' for Long Beach Poly football",
+      "url": "https://www.centraloregondaily.com/sports/snoop-dogg-has-rings-and-things-coming-for-long-beach-poly-football/article_9d8a1521-320e-5bfb-9a38-15590e15dfc8.html"
+    },
+    {
+      "title": "Yahoo Sports - Snoop Dogg has 'rings and things coming' for Long Beach Poly football",
+      "url": "https://sports.yahoo.com/high-school-sports/articles/snoop-dogg-rings-things-coming-065156370.html"
+    },
+    {
+      "title": "World Chess - Magnus Carlsen venceu o World Blitz Championship. Primeiro, disse aos árbitros que eles precisam de uma babá. - World Chess",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fbEpsVkpyRF9WbEZWMExvWGhhZGZMbEZvTEEzNlJ2eGk1N2tLQ3VUaFlqd0tfUERqSGtuMDd1eVVsZ3dhTmt4LV9NWUlnaENsWGtST1BsbHBxQTc1eGlLYk1GSnVvN0RqcjRZWG5IVXpTMjBjSV9UMlpsTQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "championship",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 03:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnsYtY5KcZr0B0fggvs7uFyYLZ3yuB3l9EkRubMJLV0DrOIP9Qe_HgFaozHis",
+    "source": "The562.org",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Top 10 Moments of 2026: No. 1 Long Beach Poly Football Makes History With State Championship Run",
+        "source": "The562.org",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnsYtY5KcZr0B0fggvs7uFyYLZ3yuB3l9EkRubMJLV0DrOIP9Qe_HgFaozHis"
+      },
+      {
+        "title": "Snoop Dogg has 'rings and things coming' for Long Beach Poly football",
+        "source": "Central Oregon Daily",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlRDvr_UKxF1wux5c3bw0Rn1RVVQbp1SACptgJYU9nzh8fYJLKKZcgSMBtUKo"
+      },
+      {
+        "title": "Snoop Dogg has 'rings and things coming' for Long Beach Poly football",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQt0oqgxqmlaSfMOAmZG8MKHVAAdKM07utaPlHdHwyls7wosSpN6nqu3SD3iw"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "630e0a58b4437249",
+  "created_at": "2027-01-01T17:35:49.181405+05:30",
+  "image": {
+    "path": "images/630e0a58b4437249.jpg",
+    "image_version": 18,
+    "alt": "Destaques do esporte: Conquistas e campeonatos ao redor do mundo",
+    "source": "The562.org",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 280,
+    "original_height": 180,
+    "output_width": 280,
+    "output_height": 180
+  }
+}

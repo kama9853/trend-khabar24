@@ -1,45 +1,55 @@
 {
-  "title": "पाकिस्तान में सिंध प्रांत के बंटवारे को लेकर सियासी घमासान",
-  "description": "पाकिस्तान में सिंध प्रांत के संभावित बंटवारे को लेकर राष्ट्रपति आसिफ अली जरदारी और सेना प्रमुख के बीच मतभेद सामने आए हैं, जबकि भारत के गृह मंत्री अमित शाह के बयान पर भी वहां चर्चा तेज है।",
-  "category": "International News",
-  "image_query": "Asif Ali Zardari, Sindh province Pakistan, Pakistan political crisis",
+  "title": "भारत और पाकिस्तान ने परमाणु प्रतिष्ठानों और कैदियों की सूची का आदान-प्रदान किया",
+  "description": "नए साल के मौके पर भारत और पाकिस्तान ने 1988 के समझौते के तहत अपने परमाणु प्रतिष्ठानों और जेलों में बंद कैदियों की सूची साझा की है।",
+  "category": "अंतरराष्ट्रीय समाचार",
+  "image_query": "India Pakistan diplomatic relations, nuclear facilities exchange, border security",
   "keywords": [
-    "पाकिस्तान सिंध विवाद",
-    "आसिफ अली जरदारी",
-    "सिंध प्रांत बंटवारा",
-    "पाकिस्तान की राजनीति"
+    "भारत पाकिस्तान परमाणु सूची",
+    "भारत पाकिस्तान कैदी आदान-प्रदान",
+    "भारत पाकिस्तान संबंध 2027",
+    "परमाणु प्रतिष्ठान सूची"
   ],
   "paragraphs": [
-    "पाकिस्तान में सिंध प्रांत के बंटवारे की चर्चाओं के बीच वहां का राजनीतिक माहौल गरमाया हुआ है। दैनिक भास्कर और पांचजन्य की रिपोर्ट के अनुसार, राष्ट्रपति आसिफ अली जरदारी ने सिंध के विभाजन का कड़ा विरोध किया है। जरदारी ने स्पष्ट किया है कि वे इस मामले में किसी भी कानूनी दस्तावेज पर हस्ताक्षर नहीं करेंगे, भले ही इसके लिए उन्हें गंभीर परिणाम भुगतने पड़ें।",
-    "इस मुद्दे पर पाकिस्तान में आंतरिक तनाव के साथ-साथ बाहरी बयानों की भी चर्चा है। आजतक और एबीपी न्यूज के अनुसार, भारत के गृह मंत्री अमित शाह के सिंध से जुड़े एक बयान के बाद पाकिस्तान में राजनीतिक हलचल तेज हो गई है, जिसे लेकर वहां के नेताओं ने अपनी प्रतिक्रिया दी है।"
+    "नए साल के अवसर पर एक स्थापित परंपरा का पालन करते हुए, भारत और पाकिस्तान ने एक-दूसरे के साथ अपने परमाणु प्रतिष्ठानों और सुविधाओं की सूची का आदान-प्रदान किया है। यह प्रक्रिया 1988 में हुए एक द्विपक्षीय समझौते के तहत पूरी की गई, जिसका उद्देश्य दोनों देशों के बीच परमाणु ठिकानों पर हमले को रोकना है।",
+    "इसके साथ ही, दोनों देशों ने अपनी-अपनी जेलों में बंद कैदियों और मछुआरों की सूची भी साझा की है। विभिन्न मीडिया रिपोर्ट्स के अनुसार, भारत ने पाकिस्तान से भारतीय कैदियों की रिहाई और उनकी स्वदेश वापसी की प्रक्रिया में तेजी लाने का आग्रह किया है।"
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     2,
     5,
-    7
+    6,
+    7,
+    9
   ],
   "sources": [
     {
-      "title": "AajTak - 'अमित शाह ने वहां तूफान मचाया हुआ है...', सिंध पर दिए एक बयान से क्यों घबराया पाकिस्तान?",
-      "url": "https://www.aajtak.in/world/story/khawaja-asif-amit-shah-sindh-province-row-pakistan-bilawal-bhutto-ntc-aktw-rptc-2735443-2026-12-31"
+      "title": "India TV Hindi - तनाव के बीच भारत-पाकिस्तान ने उठाया बड़ा कदम, एक-दूसरे को सौंपी परमाणु प्रतिष्ठानों की लिस्ट",
+      "url": "https://www.indiatv.in/india/national/india-and-pakistan-exchanged-list-of-nuclear-installations-and-facilities-under-agreement-signed-in-1988-2027-01-01-1262681"
     },
     {
-      "title": "Dainik Bhaskar - पाकिस्तान में सिंध बंटवारे पर आर्मी चीफ और राष्ट्रपति आमने-सामने: जरदारी बोले- हाथ कटवा लूंगा, लेकिन कानून ...",
-      "url": "https://www.bhaskar.com/g/international/news/asif-ali-zardari-opposes-sindh-division-karachi-statement-140152814.html"
+      "title": "AajTak - पाकिस्तान के पास कितने परमाणु अड्डे? भारत को मिली पूरी लिस्ट",
+      "url": "https://www.aajtak.in/world/story/india-and-pakistan-exchange-list-of-nuclear-installations-and-facilities-1st-january-2027-ntcppl-dskc-2736188-2027-01-01"
     },
     {
-      "title": "ABP News - अमित शाह के बयान से पाकिस्तान में सियासी तूफान, सिंध के बंटवारे पर ख्वाजा आसिफ - ABP News",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUDQ5dk1HeVhPYWd4ZVdTc2h4YURoTUd1cVJBNTAyMEtiblAwQVZSRWVNZEhUMTdtU2NJZ1VVQ216SERCRVlIN24xeENwM182SENnSXVIcEVjMHhwZmJRenR4N0JObDlZNFNXc3p4U2E0S1JQN3RQQk93YnBnWUI1bUFudWQ2UjdmSnRKRTN5R3RRaEZmNUx6VVd3T05GeUZGYVotWmpmamNJZmZuN1diUXdPbTIycDlVZEhmQ2pfSzdHMHJ1OGM4aTg2Qmptdzg3eVdiMWd1N29MaXAxRm45aUFyNjF0WmdmbUo0OdIB8gFBVV95cUxPdzlscnZsTDlTVHJCdEU3eTZXSnZfX0dmcVYzZkpoZEg1LV9jQUE3ek5lOE5ZRndMN1lQaTVlVGNwTF8zeVhRVkxtQnQzNkRtdmtSMzloRzBGbG4zSWZzN0JUOFlpc3g1bWRpY0Fqd2Y1NUFnRElXWHMybnh6YXJkUEtTTnR3bTU2R25yTnNIMktDRVJ6S0RYbFJsUWxHaHhodG5zMU9kMXhwYjZ5d1A3cEs0UXpMUW1iX1ktQlhXM2hQY0Z0LUhsRWZvX0dwMzJWY2Y0RjZFR2wwRk0zOVlPdGQzcU5YVkNweHF0UV9hUVRodw?oc=5"
+      "title": "DD News - भारत-पाकिस्तान ने एक-दूसरे की जेलों में बंद कैदियों और मछुआरों की सूची का किया आदान-प्रदान - DD News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2wwMm9tVV82d0FWY1RXaEdCRThFd0pBTzVxcFlFcDdGbDEwVlBmOGtVZm94dUZLLVYxLUZRNHh3alJ2WWZORnlOUUNJX29wTncweG9CZFo2bHlqZy04WUowWXlyLXJtWnh6UTJwX01WeHhaWnppUnZNZ0pJUG1yTVJ1elJ0SGxiemRFNGM4SzI1RVRHT3N1LU9GNVo5X1VXU2haQnFSczBwZVdCSFhB?oc=5"
     },
     {
-      "title": "Panchjanya - ‘हाथ कटवाना मंजूर, लेकिन हस्ताक्षर नहीं करूंगा’, पाकिस्तान के राष्ट्रपति जरदारी और आसिम मुनीर में ठनी - Panchjanya",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSUlvVkVoQjE5Mk1iczlramV4WnViT3ozVnFJTnhkYkF6N2luZE9CbHpwSTVuS0ZpdXAxRFZKeEtxMk03dk1ZZ2dQT05oZVBvaURWMkFZU1dqXy1wMjBVUXdqSDFLaDg3UGVobHNpS3huVXVfNEN2azlPc1MwRXJzc1FXUzlzUjFSRFVEVFIzdGI2TE5UbFFnRlNKY2hsTjdzOGF6Nzlyb0JrRnBMR1gwbTk2VVRMUnNqUWpTbld3emtIMUQyU2dIWnZhTDc3ajd60gHWAUFVX3lxTE5CS1l3NWk5Nl9wTUhpUWtMdGhmWG83alNkbEJ5c2N3R1ktZzJuV01WVTBIM1QtdGdCUUY2Tzc1X1NUQ0JrUUNtNzNmd1VybEdmRUNNMnZqNzVCSFBjLUNvM2JfTGEtMWRKNlhtbWNMTDlhQlhvQXpRRW5QR28wSkt0Ry1hZ1BCRy1jUUVnZTZQUVkxNU5qT1QyWkczTFl5ajhiZmsyTWZGZ2pqMU1ValFoX2Z0c3Qxd1JoQmZDX290akFrVVdjWExtbWVJR0pyVGRtOXFTMmc?oc=5"
+      "title": "Navbharat Live - भारत-पाकिस्तान ने एक-दूसरे को दी अपने परमाणु ठिकानों की लिस्ट, नए साल पर निभाई गई परंपरा - Navbharat Live",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDQ2QV9BRFFheFg5YjBoOHlOY2hVSzVuM0R5MEdVeUdsd0NmWHc3N29mcFZxT0dvMWVjRE9QNTFnZFlpSHJZSkU5OHo3Zkc2WjkySUxHX1N4emU4U1FmMFZDQTB5QnF0R2tPY0p6YkhkN1lLZldKRWlBNDBlMmZybDVVZXRrOG9qOW5kM3lfdkxjT3VPekNGZdIBpgFBVV95cUxQYlE5NEZPOVd1bVBlcm95bUV5dldMZ1lGamlWb0JuWG1zaVVVNldwclI3TFRHdlpRU180UGozekowSTIyVWNSN2tLRURTQVhGM3lmbUxRNVlaM19VT3pteHFyTnVIc2RwaHUwWldadFNBenFsdzUzcmVWM0p5akt0bHlDZVdPM2VUZVcxWmtBODE3bGdnU01Vb01KX2FCVnVkYXZ6amtB?oc=5"
+    },
+    {
+      "title": "Jagran - भारत ने पाकिस्तान से की 196 भारतीय कैदियों को रिहा करने की मांग, वापसी की प्रक्रिया में तेजी लाने का आग्रह - Jagran",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkZZSzRPSUJxY0xVNVFOenFnV3VVMXNXLURLa25OUnpjZlN4ZTEwMzRoNmhZSk5RUVd4NmRheUcyRVQ0NzBGdmVnOS1CS1pqbUZpaVRFdk02MFhLUmJPM2N5WU5hY2N4RUROOGFTSU8td3lFZHFfb3pEQVdOQXJQcEMzZkVZeVY5djAwV1ZLdlRhQkVMbGJneTIyYVBHTDdkNFptcGh3?oc=5"
+    },
+    {
+      "title": "Amar Ujala - पाकिस्तान की जेलों में कितने भारतीय बंद?: कैदियों-मछुआरों की रिहाई पर भारत सख्त, दोनों देशों ने साझा की सूची - Amar Ujala",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUxFbmVDTWFMWF9ISkQ1Q3cwRVZyNEJjLVhSa2NvaFdJWGFySDd2LS1uT2FFY3k2d0xndXR4Rm84UjVXRnRyZG1QTXZ1M21yMG1yR0Zic192TlhwY1FZaHZOb2k5MnByUDdnVVN6cXRiM29PbjVabkdfQ09CVG1rcWdzSnUzd3pKUktTckZRcnBzOGtXcmVMNWVya0RSNTZDVUo2UVkwakh3b0RycHNUd3R2eUJ6TXhBSksxUdIBwgFBVV95cUxNV2Z4YV9nN2IwZ1R1WE9YU053TkRTRkVIYUdFbkpmV05OTmVhLWtsb1loOTg5a3M4OWJnVGFxQUNnRlhsZjVRdGNGZ3BpWE1lOW5ZaV9JSGJDamY2bnR6TWs0NWtHWEtUM2hzM2pNNmcyRTJrM21GY0RaWkc2MEZ6eUo4OUtMSHljcFBhVUJtTEg4SWhxeXJ5NUx0M01UaDkxUmZYQVBwWm1KYl9QZUVvSUdZSUgxNWFfRVljd2ZPNjdCUQ?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "hi",
   "country": "India",
   "geo": "IN",
@@ -47,30 +57,48 @@
   "topic": "पाकिस्तान",
   "trend_search_volume": "1000+",
   "trend_search_min": 1000,
-  "trend_date": "Thu, 31 Dec 2026 01:00:00 -0800",
+  "trend_date": "Fri, 1 Jan 2027 03:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTwsnVjJKk6RPEFYEwbjgg_drTmKoKt1JIK_oEP4yuWrQB9zvNQTJ-ef9cjU",
-    "source": "AajTak",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg34IhuwGc1WtVOf3rlKxSqhAG2CqbkFdwZf7CKmKnLVaotHwnADV3Fa35XjY",
+    "source": "India TV Hindi",
     "publish_allowed": false,
     "related": [
       {
-        "title": "'अमित शाह ने वहां तूफान मचाया हुआ है...', सिंध पर दिए एक बयान से क्यों घबराया पाकिस्तान?",
-        "source": "AajTak",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQTwsnVjJKk6RPEFYEwbjgg_drTmKoKt1JIK_oEP4yuWrQB9zvNQTJ-ef9cjU"
-      },
-      {
-        "title": "पाकिस्तान में सिंध बंटवारे पर आर्मी चीफ और राष्ट्रपति आमने-सामने: जरदारी बोले- हाथ कटवा लूंगा, लेकिन कानून ...",
-        "source": "Dainik Bhaskar",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR8RPiJZ_SYNr637Lq1x0hGh2NhLNy_Oj9FxAYYEtws06JpdyP8mL9ac_kfdY"
-      },
-      {
-        "title": "Special Report Full: मुनीर की तैयारी पर बिलावल का वार, सिंध के लिए आर-पार !",
+        "title": "तनाव के बीच भारत-पाकिस्तान ने उठाया बड़ा कदम, एक-दूसरे को सौंपी परमाणु प्रतिष्ठानों की लिस्ट",
         "source": "India TV Hindi",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuylOjwBWqecKFyDJw3ma7US6GL9OHmbcwQ6TY8dN0036KoPWCOjsij5nKeso"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg34IhuwGc1WtVOf3rlKxSqhAG2CqbkFdwZf7CKmKnLVaotHwnADV3Fa35XjY"
+      },
+      {
+        "title": "पाकिस्तान के पास कितने परमाणु अड्डे? भारत को मिली पूरी लिस्ट",
+        "source": "AajTak",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH8p7-dhuPjpWAl435i4q-g6VzGOpFDjokZ7YcAdZF8QlprUpV45hSwOK4Uis"
+      },
+      {
+        "title": "भारत ने पाकिस्तान से भारतीय कैदियों की रिहाई और स्वदेश वापसी में तेजी लाने का अनुरोध किया",
+        "source": "ThePrint Hindi",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEdJJhdbSYE4VJRLIk55u_zvyE_QW2mf8Mw4Gd8cBvu28UnVMAnToXOuwPiyw"
       }
     ]
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "42ed7a9b91bc34bb",
-  "created_at": "2026-12-31T15:22:55.389683+05:30"
+  "created_at": "2027-01-01T17:23:04.676679+05:30",
+  "image": {
+    "path": "images/42ed7a9b91bc34bb.jpg",
+    "image_version": 18,
+    "alt": "भारत और पाकिस्तान ने परमाणु प्रतिष्ठानों और कैदियों की सूची का आदान-प्रदान किया",
+    "source": "India TV Hindi",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

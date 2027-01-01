@@ -1,82 +1,99 @@
 {
-  "title": "Overview of Local News and Community Initiatives Across the United States",
-  "description": "A summary of recent local news reports, including community charity efforts, infrastructure developments, and administrative updates across various U.S. regions.",
+  "title": "Local News Outlets Reflect on 2026 and Look Ahead to 2027",
+  "description": "As 2026 concludes, local news organizations across the United States are publishing year-in-review summaries and identifying key stories and figures to watch in the coming year.",
   "category": "Local News",
-  "image_query": "community center, local government building, charity event, public park",
+  "image_query": "local newspaper office, community journalism, newsroom, year in review",
   "keywords": [
-    "local community news",
-    "charity toy drive",
-    "local government updates",
-    "community infrastructure projects",
-    "local nonprofit support"
+    "2026 year in review",
+    "local news stories",
+    "community journalism",
+    "2027 news outlook"
   ],
   "paragraphs": [
-    "Communities across the United States are highlighting various local initiatives, ranging from charitable efforts to administrative changes. In New Castle, the Evan's Monumental Gifts toy drive successfully provided support to over 330 children, while Berger's Body & Glass in Wahpeton is engaging in local partnerships to give back to the community. Additionally, The Leadville Herald has outlined new giving options for local nonprofits.",
-    "In the public sector, Scott Koeppel has returned to his role as the Kendall County administrator. Meanwhile, Chattanooga has officially opened its newly redesigned 30,000-square-foot Chattown Skatepark, marking a significant addition to local recreational infrastructure."
+    "As the year 2026 comes to a close, various local news outlets across the United States have published retrospective reports summarizing the most significant events and stories of the year. Publications including TribLIVE, the Inquirer, and the Mon Valley Independent have released year-in-review features covering regional developments, ranging from political shifts to community-specific milestones.",
+    "In addition to reflecting on past events, some outlets are looking toward the future. The Philadelphia Tribune has highlighted individuals, locations, and topics to monitor in 2027, while the National Trust for Local News has announced new leadership for its weekly newspaper division, signaling ongoing organizational changes within the local media landscape."
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": false,
   "source_ids": [
     1,
     2,
     3,
-    8,
+    10,
     12
   ],
   "sources": [
     {
-      "title": "The Leadville Herald - Giving options outlined for local nonprofits",
-      "url": "https://www.leadvilleherald.com/news/giving-options-outlined-for-local-nonprofits/article_c3ce9363-c926-4e2d-a1ef-b10473e54546.html"
+      "title": "TribLIVE.com - Editorial: 2026 in review",
+      "url": "https://triblive.com/opinion/editorial-2026-in-review/"
     },
     {
-      "title": "WSPY NEWS - Scott Koeppel returns as Kendall County administrator",
-      "url": "https://www.wspynews.com/news/local/scott-koeppel-returns-as-kendall-county-administrator/article_6290c2a3-94ca-4bbd-9a4e-cadd4867d84a.html"
+      "title": "Inquirer.com - Booming data centers, ICE detention, a Dem trifecta, and Pa.’s other biggest stories in 2026",
+      "url": "https://www.inquirer.com/news/pennsylvania/pennsylvania-2026-year-in-review-data-centers-immigration-measles-capitol-20261231.html"
     },
     {
-      "title": "WTVC - Chattanooga opens redesigned 30,000-square-foot Chattown Skatepark",
-      "url": "https://newschannel9.com/news/local/chattanooga-opens-redesigned-30000-square-foot-chattown-skatepark"
+      "title": "Mon Valley Independent - A year to remember in the Mon Valley",
+      "url": "https://www.monvalleyindependent.com/2026/12/31/a-year-to-remember-in-the-mon-valley-20261231-1021-445131/"
     },
     {
-      "title": "Wahpeton Daily News - Berger's Body & Glass gives back through local partnerships - Wahpeton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM1NEZUhFc0xxUnJud3NvaFAzU1phYXo2UEpWRDh2TnA2NExUTFZnSkJ0V3E2ZDJFTHJlMWVJOWpWaHpBaWhIdjZHRTlTbmphNFZQNkNucDJ0OElrcEtFOEpBanFRUmZMemYzY2hMclZHYmdNeWZ5Vkp1LXphYVQxWVFzem84REUtV1o4OXBXUEdCODZReWdmMjFXeTBlc1Zu?oc=5"
+      "title": "The Philadelphia Tribune - Philly's 27 people, places and things to watch in 2027 | Local News | phillytrib.com - The Philadelphia Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUk1rYUpfTFpjWWo5cTgxQXpVcTZzcDVTaUMwU2t3QkJSYXZtRDk1cklFa1hWZnVxSzhaQ0dFX2drcEliY3JDaTlnbDdBVERnUHkyNVdaS1NMdEViMUVHUzc3TjVRZDI0QV9hVThuaGJfb0pxZGszemF1RlRpaTVENzBzdVZoTm13cmt5VGNpNndUM2EyaW9QaFdrMjRkYnRpcnlhTHhwSUE2RTlfUGpsRk1IdHl6N29oZkw0eHBFZzZvc3dBNkY3X2x0dmJSVVY2UWF5R2ExMEk2aUR5b1E?oc=5"
     },
     {
-      "title": "New Castle News - Evan's Monumental Gifts toy drive helps over 330 children - New Castle News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbVZscndVbzZTYW0tTFhMbElFTHFsbW1xVm1NcFp3NFJWSVM5OERxRGY3NFdBd1RfQkRhRlVkeFFaU2xUa2ZIQl9ZcjBHYW00Ul9zX0tYdGVoUVpzYVUzdlViTmhuTHJxNFM5NkZyX01wLUllaDNEYnlrQU92V24zWHVxNkpNaW53TC1ON2pTOVVZLUVXQURyNEVUeUk2Q2NxLURSLWNMT0FGVkUyRW5qbVJnM1FmamowOVUxVmhBYWxzNWIyMjNFRnBjYndiQkZIemVkV3dudDVoVDM5TlR6aTBBRF9idw?oc=5"
+      "title": "Vermont Business Magazine - National Trust for Local News names leader of weekly papers - Vermont Business Magazine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXpLTmVudkZzZEhLclZtVVJvZGNvbkUxVHFHS1FkdmJ1SExfRVh0QjNXQWkxbHRNUmFXZGVzYUI1ZTBCemdZRl9tNHd5ejc4RFl5LTVoMFRCQ1hEaXdGalFoZDVaOHpXM2paR3NwaW9pTHZpNkt0ZUJRaGdSa2xwUTM3VjRid3NtY1dvWjRBdkItNTlmTUlhcjZ1a1BTZw?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "United States",
   "geo": "US",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "local news",
-  "trend_search_volume": "200+",
-  "trend_search_min": 200,
-  "trend_date": "Thu, 24 Dec 2026 05:10:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 03:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHk7EtRW2Zcq24kUBRHowel7S8VygjxIBSxrCYEhwVTDjnvjWqfdrBaRK3RLY",
-    "source": "The Leadville Herald",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZfPS7cZcrRF54zyIwOlTwUGi8tsKCavQTS7gKHF4CY81a38gzHF0OMEElRWg",
+    "source": "TribLIVE.com",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Giving options outlined for local nonprofits",
-        "source": "The Leadville Herald",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHk7EtRW2Zcq24kUBRHowel7S8VygjxIBSxrCYEhwVTDjnvjWqfdrBaRK3RLY"
+        "title": "Editorial: 2026 in review",
+        "source": "TribLIVE.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZfPS7cZcrRF54zyIwOlTwUGi8tsKCavQTS7gKHF4CY81a38gzHF0OMEElRWg"
       },
       {
-        "title": "Scott Koeppel returns as Kendall County administrator",
-        "source": "WSPY NEWS",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz2rwlN4KafKtDwbWh7Zpd-d9qSscw2qFnHaooX6mZ5f_U3UUAF6XsugmMya4"
+        "title": "Booming data centers, ICE detention, a Dem trifecta, and Pa.’s other biggest stories in 2026",
+        "source": "Inquirer.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS68fK1N0ny476xF5osB__7HMtcUHmcuKfNnR9EybtUygEYdWAvv-pf96oOsZY"
       },
       {
-        "title": "Chattanooga opens redesigned 30,000-square-foot Chattown Skatepark",
-        "source": "WTVC",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs0Wfqyy0Ai1IOKp0coYEBVCIMeRm5UJuV1OLwNdaNDvyr6-yvfli78EDa1mQ"
+        "title": "A year to remember in the Mon Valley",
+        "source": "Mon Valley Independent",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Y4p7_XDscPuVb9tY8RO_Ma_QkIGMd5mlGCqM_Z6zihBHV373_xj6Jap2YmA"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2027-01-01",
   "slug": "3e66303fc0f682ce",
-  "created_at": "2026-12-24T19:22:15.946361+05:30"
+  "created_at": "2027-01-01T17:34:58.157644+05:30",
+  "image": {
+    "path": "images/3e66303fc0f682ce.jpg",
+    "image_version": 18,
+    "alt": "Local News Outlets Reflect on 2026 and Look Ahead to 2027",
+    "source": "TribLIVE.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 194,
+    "original_height": 259,
+    "output_width": 194,
+    "output_height": 259
+  }
 }

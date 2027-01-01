@@ -1,0 +1,89 @@
+{
+  "title": "Jorge Lorenzo analiza a los favoritos para el Mundial de MotoGP 2027",
+  "description": "El expiloto Jorge Lorenzo comparte sus predicciones sobre los favoritos al título de MotoGP 2027 ante los cambios en la parrilla.",
+  "category": "Deportes",
+  "image_query": "Jorge Lorenzo MotoGP rider",
+  "keywords": [
+    "Jorge Lorenzo",
+    "MotoGP 2027",
+    "favoritos MotoGP",
+    "campeonato mundial motociclismo"
+  ],
+  "paragraphs": [
+    "El expiloto Jorge Lorenzo ha ofrecido su perspectiva sobre la próxima temporada de MotoGP, señalando a los que considera los tres favoritos para alzarse con el título mundial en 2027. Según informan medios como LaSexta y SPORT, Lorenzo destaca que el campeonato afronta cambios significativos, especialmente tras la salida de Marc Márquez de la competición.",
+    "La parrilla de 2027 se presenta como una de las más competitivas, reuniendo a un total de 13 campeones que suman 24 títulos mundiales, de los cuales cinco corresponden a la categoría reina, según datos recogidos por Motorsport.com España."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "LaSexta - Lorenzo elige sus tres favoritos para el mundial 2027: \"Ahora que se va Márquez...\"",
+      "url": "https://www.lasexta.com/noticias/deportes/motor/lorenzo-elige-sus-tres-favoritos-mundial-2027-ahora-que-marquez_202612296b33d929187d0d4959c36182.html"
+    },
+    {
+      "title": "Motorsport.com España - La parrilla 2027 reúne a 13 campeones y 24 títulos mundiales, solo cinco de MotoGP",
+      "url": "https://es.motorsport.com/motogp/news/parrilla-2027-motogp-13-campeones-20-titulos-mundiales/10883682/"
+    },
+    {
+      "title": "SPORT - Jorge Lorenzo señala a los tres favoritos de MotoGP para 2027: \"Cambian muchas cosas\"",
+      "url": "https://www.sport.es/es/noticias/motor/moto-gp/jorge-lorenzo-senala-tres-favoritos-mundial-motogp-2027-137897525"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jorge lorenzo",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 03:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfwQhGd3W2ZI3KzevlNbn0XycJA1ivEGR0E9E2UcbcuWR9BrwFIZg3_dAuV1A",
+    "source": "LaSexta",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Lorenzo elige sus tres favoritos para el mundial 2027: \"Ahora que se va Márquez...\"",
+        "source": "LaSexta",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfwQhGd3W2ZI3KzevlNbn0XycJA1ivEGR0E9E2UcbcuWR9BrwFIZg3_dAuV1A"
+      },
+      {
+        "title": "La parrilla 2027 reúne a 13 campeones y 24 títulos mundiales, solo cinco de MotoGP",
+        "source": "Motorsport.com España",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQ-Dngia6XFZpeWVzcQTZ_nLYml_bQ5yp0lMYw2MGFQanOg9Q2kcPupZJs2CE"
+      },
+      {
+        "title": "Jorge Lorenzo señala a los tres favoritos de MotoGP para 2027: \"Cambian muchas cosas\"",
+        "source": "SPORT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_1BRvW2XMnoul9uz8_xIwVtP1_HGmPV5P2D4ChRkmziwTXOsrQDyiL9xlOPk"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "a64c170d6383f17b",
+  "created_at": "2027-01-01T17:34:15.743328+05:30",
+  "image": {
+    "path": "images/a64c170d6383f17b.jpg",
+    "image_version": 18,
+    "alt": "Jorge Lorenzo analiza a los favoritos para el Mundial de MotoGP 2027",
+    "source": "LaSexta",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

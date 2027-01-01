@@ -1,0 +1,77 @@
+{
+  "title": "تحديثات ترتيب دوري البيغ باش الأسترالي ومواجهات الفرق",
+  "description": "تعرف على آخر تحديثات جدول ترتيب دوري البيغ باش الأسترالي (BBL) ومستجدات فرق سيدني سيكسرز وملبورن رينيغيدز في المنافسات الحالية.",
+  "category": "الرياضة",
+  "image_query": "Big Bash League cricket match, Sydney Sixers, Melbourne Renegades",
+  "keywords": [
+    "ترتيب دوري البيغ باش",
+    "نتائج دوري البيغ باش الأسترالي",
+    "سيدني سيكسرز",
+    "ملبورن رينيغيدز",
+    "جدول مباريات BBL"
+  ],
+  "paragraphs": [
+    "تشهد منافسات دوري البيغ باش الأسترالي (BBL) تحديثات مستمرة في جدول الترتيب والنتائج، حيث يواصل فريق سيدني سيكسرز الإعلان عن تشكيلاته استعداداً للمواجهات القادمة، بما في ذلك مباريات رأس السنة.",
+    "في المقابل، يواجه فريق ملبورن رينيغيدز تحديات في مسيرته بالبطولة، حيث أشارت تقارير إلى تعرض الفريق لهزيمة بفارق ضئيل في إحدى مبارياته الأخيرة رغم البداية القوية، وذلك في ظل استمرار الفعاليات الرياضية المرافقة للموسم في ملاعب مثل MCG."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "Sydney Sixers - Sixers lock in squad for New Year's Clash | BBL Squad Update",
+      "url": "https://www.sydneysixers.com.au/news/4629651/sixers-lock-in-squad-for-new-years-clash-bbl-squad-update"
+    },
+    {
+      "title": "Daily Observer - Renegades suffer one-run defeat despite strong start",
+      "url": "https://observerbd.com/news/617735"
+    },
+    {
+      "title": "Melbourne Renegades - MATCH DAY GUIDE: SUMMER GADZE SESSION AT THE MCG",
+      "url": "https://www.melbournerenegades.com.au/news/4628696/summer-gadze-session"
+    },
+    {
+      "title": "懂球帝 - جدول ترتيب دوري البيغ باش الأسترالي (BBL) 2026، معدل NRR، النتائج المباشرة والمواعيد - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GZnFYQm9WOGtqYlZRNGQ1MFdIZ0ptMUlVdlZnejc0aDRETjJkcUF4OTU1MVcyWWtJN1FoaDhZa3FQR3h3TlF4aDJhM1VqMHM?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sydney sixers vs melbourne renegades standings",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 01:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CwEaM44ywte-BgxjEf1jJGaqBYUh-QB8NnhjUWituX39YHC2JVgg5m5aedA",
+    "source": "Sydney Sixers",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Sixers lock in squad for New Year's Clash | BBL Squad Update",
+        "source": "Sydney Sixers",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1CwEaM44ywte-BgxjEf1jJGaqBYUh-QB8NnhjUWituX39YHC2JVgg5m5aedA"
+      },
+      {
+        "title": "Renegades suffer one-run defeat despite strong start",
+        "source": "Daily Observer",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMc3-5ajNaav1hcRkleOE62Ei5L0GsTTJBHXxmcaeNk8XNyuRZ7rhhUzNtROY"
+      },
+      {
+        "title": "MATCH DAY GUIDE: SUMMER GADZE SESSION AT THE MCG",
+        "source": "Melbourne Renegades",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW2U6qQg-3PBaMcmCs_fSRSoNbt_Xb2_OA2IwPEuMlLRx3ylbA8htDuxolqTY"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "f1e53df1a6f8e15f",
+  "created_at": "2027-01-01T17:24:21.487328+05:30"
+}

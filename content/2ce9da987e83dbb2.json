@@ -1,81 +1,94 @@
 {
-  "title": "বাংলাদেশে শেখ হাসিনার প্রবেশে বাধা ও বর্তমান পরিস্থিতি",
-  "description": "সাবেক প্রধানমন্ত্রী শেখ হাসিনার বাংলাদেশে প্রবেশের চেষ্টা ও বর্তমান রাজনৈতিক পরিস্থিতি নিয়ে বিভিন্ন গণমাধ্যমের প্রতিবেদন।",
-  "category": "রাজনীতি",
-  "image_query": "Sheikh Hasina, Bangladesh border, political protest",
+  "title": "তেঁতুলিয়া সীমান্তে বিএসএফ সদস্য আটক",
+  "description": "পঞ্চগড়ের তেঁতুলিয়া সীমান্তে অবৈধভাবে অনুপ্রবেশের দায়ে বিএসএফের এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)।",
+  "category": "জাতীয়",
+  "image_query": "BGB border security Bangladesh India border",
   "keywords": [
-    "শেখ হাসিনা",
-    "বাংলাদেশ রাজনীতি",
-    "পেট্রাপোল সীমান্ত",
-    "বাংলাদেশ পরিস্থিতি"
+    "তেঁতুলিয়া সীমান্ত",
+    "বিএসএফ সদস্য আটক",
+    "বিজিবি",
+    "বাংলাদেশ ভারত সীমান্ত"
   ],
   "paragraphs": [
-    "বিভিন্ন গণমাধ্যমের প্রতিবেদন অনুযায়ী, সাবেক প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশে প্রবেশের চেষ্টা করেছিলেন বলে জানা গেছে। এবিপি আনন্দ এবং দ্য ডেইলি স্টার বাংলার তথ্যমতে, পেট্রাপোল সীমান্তে তাকে বাংলাদেশে প্রবেশ করতে দেওয়া হয়নি। এই ঘটনায় তিনি আক্ষেপ প্রকাশ করেছেন বলে বিভিন্ন সংবাদমাধ্যমে উল্লেখ করা হয়েছে।",
-    "এদিকে, বর্তমান রাজনৈতিক পরিস্থিতির প্রেক্ষাপটে ভারত সরকার বাংলাদেশে অবস্থানরত তাদের নাগরিকদের জন্য সতর্কতা জারি করেছে। অন্যদিকে, বাংলাদেশ ব্যাংকের নামে ছড়িয়ে পড়া একটি জাল সার্কুলার নিয়েও কর্তৃপক্ষ সতর্ক থাকার আহ্বান জানিয়েছে।"
+    "পঞ্চগড়ের তেঁতুলিয়া সীমান্ত দিয়ে অবৈধভাবে বাংলাদেশে অনুপ্রবেশের সময় ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)।",
+    "দ্য ডেইলি ইত্তেফাক, প্রথম আলো এবং দ্য ডেইলি ক্যাম্পাসের প্রতিবেদন অনুযায়ী, স্থানীয়দের সহায়তায় বিজিবি ওই বিএসএফ সদস্যকে আটক করে। এ বিষয়ে আইনগত প্রক্রিয়া চলমান রয়েছে।"
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    2,
+    1,
     3,
-    6,
-    8,
-    9
+    5,
+    8
   ],
   "sources": [
     {
-      "title": "ABP Ananda - Sheikh Hasina: জিরো পয়েন্ট থেকে ফিরে চোখে জল শেখ হাসিনার, আবার চেষ্টা করব, গলায় আক্ষেপের",
-      "url": "https://bengali.abplive.com/news/my-father-liberated-the-country-bangladesh-now-the-illegal-authority-did-not-allow-me-to-go-says-sheikh-hasina-1203306"
+      "title": "The Daily Ittefaq - তেঁতুলিয়া সীমান্তে বিএসএফ সদস্যের অবৈধ অনুপ্রবেশ, বিজিবির হাতে আটক",
+      "url": "https://www.ittefaq.com.bd/829269/%E0%A6%A4%E0%A7%87%E0%A6%81%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AB-%E0%A6%B8%E0%A6%A6%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AC%E0%A7%88%E0%A6%A7-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%B6"
     },
     {
-      "title": "দ্য ডেইলি স্টার বাংলা - ভারতের পেট্রাপোলে গণমাধ্যমের সামনে শেখ হাসিনা | পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা",
-      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994031"
+      "title": "The Daily Campus - বিএসএফের এক সদস্যকে আটক করল বিজিবি",
+      "url": "https://thedailycampus.com/government/290180"
     },
     {
-      "title": "TV9 Bangla - Sheikh Hasina: ‘যে দেশ আমার বাবা স্বাধীন করেছে…’, বাংলাদেশে ঢুকতে না পেরে কান্নায়... - TV9 Bangla",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVlRZHZyMFdYUWRaOG1yU2FPdjdidC1TOENzem1ZeWh4NnAtc3NSUnlXUVFoR1RzZ3l5REpOSkhJRlhtOHMwdlNPV3l1bXJyb29tVkt1Y1A1TEpuaWRKdUVmUWs2bm1BQjNYR2ZOM1FMcC1PQ0dSUW9LUHRDM0tyOGFpdXNKQ1Y2SUhwajlWdm1Fa244ZWZ6STE1Z3h1ZnVlYVl4akVPRdIBrAFBVV95cUxPVWYwZG1OYTY2ODBndHp4ZXhQLXl0bkVaRXZwRnZUQ2ViX1pUeWRLejBPQWlROVhGY1BPWEJNMEtLY1JBeTliVTdRUzZoeXRPMFVmSVQyZzJNMjluLWxaN3o2V0lReVQ4aW55WXp0MFptVWRqbmFWRV9TVnBBV09sLVpBQVpPdmZ1T2dVQjQ2RWQybXVMVTM4aGxHOFBOU3JaUGpkWVF2M0xFeV9u?oc=5"
+      "title": "প্রথম আলো - তেঁতুলিয়ায় বাংলাদেশে অনুপ্রবেশ করা বিএসএফ সদস্য স্থানীয়দের হাতে আটক - প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrWnd5VndwWTdiSFBQeEVfdlpGLWY3V0FaMzEtMktZaFpxLUUwczJDa19nZGpCTGlvYktOQl85UEMtT2JVSDJCVGNxcjV1ZmJ0RjdsY1pkZk9fQXE1ZDdmNVNkUXlqeUtU0gF2QVVfeXFMTm5BVGp6RWhrSnBYLS1aYWNzaEZUTEhtSkh2TUZXWFBmaG9aZC1mWG8zeDFZRm84R2xMY2RfYzVCcFVFTV83YU4zVmN3eUNhWTQzX3A4UmI1dDE3MWw5QW00VDhEVzhSeWVibnJsQ3V6ZVI2am8ydw?oc=5"
     },
     {
-      "title": "Bangla Tribune - বাংলাদেশে ভারতীয় নাগরিকদের জন্য সতর্কতা জারি দিল্লির - Bangla Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxPd2x5YXlWbkV0ZE1QMGJZMk54Njd6cy1wQzdnR2ZDaFhyb1ZKM1pqaXA5dVFMTklaaWN6djFQZVB5dURjeVZ5SnVMMmd5MHdYbWxmRHg5NjJDTEpwQnJHQzZSMDR6eGNxbjNWcVVoV2RmSjFoRW02QVc3VU1ucUpHNDNNTmNzRmkyemdFUXNXX1U5cTV2dXdneE1Pc0JhaVZsd1NvbDktUS1NRGVyX0JQdVN6dEVMc09ZSzhmeUg0SmxFazM3aS12TmsxcVBSQkNlbmFtTkRiYnFaSGJPdXBIQVp0cEw2STRiaEl5aWlpenNhdVlYRXdVNHJwZHFLbkY2VGJBVXZja2NrYi1Ma2RNMG1hTl9NQ2x6VVZEemFuSlZ5cGdZTko0RndZaXRjejY3aGtsVU9lRU9zd2N6bE1hX1lBU0FRQnBTdHcwMnFGeDRsVGV3dGRjX1NPTk9wWlNLdFphNzROQlhmYTFqZ09hcERnTk9MQkpvOTNINVVQNUp4UHFMY0xoTlloU3dqam8tZDljZnZGVDltNEp4N3djRTZreWJKV0VsZkN1Qlg3X2R2MHg3T192NkI4dGRuR0xJQ0pJRDIxNGRxRlpHdzFkMG54M1lfVjNTNjdUVV91UlpjcGRVRk9kbXNUMEVLbmxSYU9wS01PeldtNkFwX1lsSjlVdldzMzMtWXNpN0wwNVFnOVFaWFJVZG44RnFMR19UZGtvd1J5LUJpeVJzaXNXMUkzTXpzMzFEdWx30gHABEFVX3lxTE9rTElBTGg4QjF1WXhOWnNsNThZX2ZQVmhRSkdzaVJHTHFBUkg2LU00UDN0NFBfQjhGU1B6c05qYTA5ZXlqLWM1VmtPZXZfX3Jmbmd5TjItQzRkV21HcmpGa09IYkdoa0Vldm9MTFJyc09XQkp6UTFfSVlsVnBnbVJCcmxqSGkyNVZsekNPMTltZUNBeUE5VHFTZF9ZdVhNVnlLbTlkZ0g4c2Z4UzJwY2dLZUNsMjA3NU1nWEJ6eXZDR1kzQ2loVkJWU0xhQVo5V2dna2ZxXzhFS2dvMm9kWnJHUHU5VjZSZGhpWEZHaFZiSDdKUjl2dmJBMUVqMjZLQ0RmcU1PMldVbXllZWFpazB3c0VyZU1rTG9jYXZXWkZfZ0UzTjdwcG1SWndfOWs1RS1rVzFuVmRJRFhheEotaWFYYWRtMGt3S1VfSERTXzRiTmRTeUx3N1dUR3B3LXo5ZXZxY2hPUDhkZ2ZzV3g3cGF3YlNCSUxkQmUzQmpCN1RoN1RFOUdnVFUyVEwyYTd6UkszWGNmY1JhbHhVLV9KdTMzQlFVRnpHbjZMdnB4bW9pX0hNUmRuRm9RRURPTzExdTFpUlVTYkZjMFNWaGNBNERBdzFmbnQ3cmNHQUZkVVVDTUt0ZnByc3F3bHprcE5lQXBIb1BrYk9IOGJuWmpjdUJ3bEVkbng4N250Z3drX0h0NWtmUmxJYU5xbld2N0hMektPN3NIV255T3dtOVRBRjdsMVQzSllVdWhMTU5fbmNOeQ?oc=5"
-    },
-    {
-      "title": "বাণিজ্য প্রতিদিন - বাংলাদেশে ভারতীয়দের জন্য সর্বোচ্চ সতর্কতা জারি - বাণিজ্য প্রতিদিন",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORjk5M2lObHZQUnNiWWEtR04zRWI3VUkybHQzVkpsR003MDBiZ1lvNkV2TEUzYWp0RzJIalREdG9LMTlOcWdiekFmdmpKNmdfdUdYTmQ4eWNZUG5PQV9heTJXcWRHX0RORGR5UjExQUk1SlpfcmpEMHNnTWhzMVZPMVBMZzJmVVpWNlVpMi1kbUUxTWNRZGVrWHhJOC1nZjhub0VDc1FYSDl4V0hMdVdKRUpOZnhxeU5PSGNWbmYxbkVNZ1Bmb2d0XzFCM2pzQVdPRGZrdU5OUGxWXzgyemNkd2xWVWNybVNVM0tEOElBaExSODl2ZGVLREFXT1Npbm80MmhQU09IZDFmc0hEZTF4cW5rMHRUXzRNVTdKakpUc1l3R0ZyUXd6S21lSUtSTWpHd3VkZ2JUV2VpVGgtdmt6amVYX1ZWdFZBQ3c1akVlMW0tUVJrRHBzSVhn?oc=5"
+      "title": "Bangla Tribune - এবার আরেক সীমান্ত দিয়ে বাংলাদেশে ঢুকে পড়লেন বিএসএফ সদস্য, স্থানীয়দের হাতে আটক - Bangla Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQR0VmSlNQakhPQ0pHXzZlUVYzVTQxY1E5UV9ZZXVBVFFnQWxtNHE4QmNDNmtXeVJkd0NYa25vcDRvdGlXc1hIRVpUZC1idXV3bWZLYVhVSDVEa0pEaDBHdGNTZ1JMMlAxTkV3YXNQU3hkYUxCYmhPd2pneGNqc09JUlZaTTlzRTN6TVJ1bVNxb0lIUlZhaFhoRmJ0M3l2aTVHbE5CSUtuUVlBdFVLN2ZmNE14ZkgzcXQzUkxWVUhXWTBnTmlBeGpPSi1KWUZVeFU1UjB4NHdDNWtyYkpwRnRiYzlXb1M0ZFV5aDZLZnJWVUJsZTJRN1hwb1FUNXpuSTlaSllKQ3U2cDZZZlpONDN0czFCMmJVa3Q5a3EwdEc5Y2xhWDVwWGpfUWU4MjlOdWlJUDBFTm9rNjVMM1pwOWhPSXdQT2h2d2ZxMTFFT1FET1o0VlBQRG5xTU5aVzlXMXZYeFB2SExjVmJ5ZFBwYldjM1VmOF84aENUdGVNRl9GQW1scEEtY013RV9JMHRoYkhsRlN3Q3luYlcyVFk2cU5uOE1IVDhPYVVzdmR2R05jU1AwMVM0QTRCZUFuZUhsTWx6QUpIVXdPSmttTTQ1RlZzd0NYZ1VTT3Z0akdwRTVHT0tjV0FvbFdMSVFjX2tNTEU0QjU3Xy1xU3JPVHB3YjJ0TFJzUUh4eHZmSVk0OTV4VTY4QnJlTmJIV0tZT2JqdWc0WGxuc2RvZEo5Unp2TU1VU2RQR2hNYzlsOTNSc2hjSmZMNlZpMkNvUndPcTdhb0tKX1ktazlMalJhWm5UdjNaYmxLTHNJWFdIbG11X2xFakfSAfYEQVVfeXFMTTNSMXVBQXlsRmRXTDh6ZXBQbEF3bFhxRXBTU0NjQUtIQVZWa2pidUNVODZwVF9vX1g1RFMzR1NEUDdWMVlRU3pBVkVYSENxYU1OWUM1SkZMWW9GMTdGdnBCZUJoNF9YdlVaSGxGQ3FXWF9ROEF1VEo2eldNZlBtU1NRUkxsdlNzQXBNQVBLWXZ3V0F0NVdLUWU3a1N0VGdSMm9HbUxqMW1RbXItR0pUajRaakE1YmxuMUFqb3hIMzZMUG1uV1FXSUhSRjZPT3dJY25Rd25ZNno0WUpCbVlJdElMckFqbXIwb2NzTGM4VFJaRDBXT2RNQ2tNZmQwOUJ2Z3EyZUdCa2tMaEpLSXVsbTZnWGJfM09XVHYxVXBmSWRDS20wY0p3TWJKTXJIR0pmeE9jbnFrLUQ4Vm5CSnFGdmVPRjFaQ3VOZGE1cTY3bFlNS1lfcWNRY1VYNUhHU1RxVkpLaEktTU1vTWZhNEMybktxZ2NfU1g1OFk1STVJeFBOWVJkNG85dnU2NjFuQ2RUeV9RNHVxa01ORDJOUFRhaWItUmpKaFRWeXhHYUJ3YUVuMjRsZEt0OFZjVEdlaXFWWC1SeW00OTR2RGM0Ymo1V3ZNZXhwTTBQdGc1UGtrZk9HTlVZdmVRc0ZYVVdYNHgwY0o2ZDl6LWZYb1NnSVBmazdtUjN5REZPNlF0ZFJmVkdvWnhxckYyVi0tMGNvbHNhWUliV1MweVVSWmlTZGxzV1dnNlZXb0tBVU9YQWhqeU1nbGZvOWJCUUJuNldTcElqd3dna3BtYldrV2NocUxROW8yb3o5LVFYZHNwVmV4Ql9wdElzNHln?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "bn",
   "country": "Bangladesh",
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "বাংলাদেশ",
-  "trend_search_volume": "20000+",
-  "trend_search_min": 20000,
-  "trend_date": "Mon, 28 Dec 2026 00:30:00 -0800",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 1 Jan 2027 01:10:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoHX1ElDhw3T7B-2bUoTyxi49SCjS-ETyVUf-4cdxUd71xUYK705EaSe01nzU",
-    "source": "The Business Standard",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF2U2WhVnTAIobdyNfk4Pj-C06EyAXgI2ISjB0nqPCZONZIX425WlQr6tK73M",
+    "source": "The Daily Ittefaq",
     "publish_allowed": false,
     "related": [
       {
-        "title": "হাসিনা ফিরে যাচ্ছেন: আনন্দবাজার",
-        "source": "The Business Standard",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoHX1ElDhw3T7B-2bUoTyxi49SCjS-ETyVUf-4cdxUd71xUYK705EaSe01nzU"
+        "title": "তেঁতুলিয়া সীমান্তে বিএসএফ সদস্যের অবৈধ অনুপ্রবেশ, বিজিবির হাতে আটক",
+        "source": "The Daily Ittefaq",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF2U2WhVnTAIobdyNfk4Pj-C06EyAXgI2ISjB0nqPCZONZIX425WlQr6tK73M"
       },
       {
-        "title": "Sheikh Hasina: জিরো পয়েন্ট থেকে ফিরে চোখে জল শেখ হাসিনার, আবার চেষ্টা করব, গলায় আক্ষেপের",
-        "source": "ABP Ananda",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWR9gHQHg0dyqzn5zCI49isTVDvT--JN5WsD7Sf7B24sITUcebR6Gn7wktVPg"
+        "title": "ঢাবি শাখা নিষিদ্ধ ছাত্রলীগের সহসভাপতি সাগর গ্রেপ্তার",
+        "source": "কালের কণ্ঠ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx4ZbqDxgZPXhu5P9LaI3mfdNhQqmJooAwTqFyBxSLRYI3LDsym2XJmAOziLM"
       },
       {
-        "title": "ভারতের পেট্রাপোলে গণমাধ্যমের সামনে শেখ হাসিনা | পেট্রাপোল সীমান্তে ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা",
-        "source": "দ্য ডেইলি স্টার বাংলা",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG0D_lYaH1FMGMS6sXuR_8JMS9W3D0gqvE5hof-bRWbMKTW8MdXbCyHOYRkeo"
+        "title": "বিএসএফের এক সদস্যকে আটক করল বিজিবি",
+        "source": "The Daily Campus",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToFA0FW9NLlp4VKqSJbheg1njq7nLD7_oIeaifQ-MEYSkDH70lf33A7ejM7Lg"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "slug": "2ce9da987e83dbb2",
-  "created_at": "2026-12-28T15:49:30.460753+05:30"
+  "created_at": "2027-01-01T17:26:22.404093+05:30",
+  "image": {
+    "path": "images/2ce9da987e83dbb2.jpg",
+    "image_version": 18,
+    "alt": "তেঁতুলিয়া সীমান্তে বিএসএফ সদস্য আটক",
+    "source": "The Daily Ittefaq",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
 }

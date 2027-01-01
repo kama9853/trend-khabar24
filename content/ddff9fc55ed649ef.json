@@ -1,47 +1,67 @@
 {
-  "title": "চট্টগ্রাম বিশ্ববিদ্যালয়ে সংঘর্ষ ও গোলাগুলিতে দুই কর্মী নিহত",
-  "description": "চট্টগ্রাম বিশ্ববিদ্যালয়ের ১ নম্বর গেট ও রেলক্রসিং এলাকায় সংঘর্ষ ও গোলাগুলির ঘটনায় যুবলীগ ও ছাত্রলীগের দুই কর্মী নিহত হয়েছেন।",
-  "category": "জাতীয়",
-  "image_query": "Chittagong University campus security, police investigation, Bangladesh news",
+  "title": "পিরোজপুরে বাসে হেলপারকে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার",
+  "description": "পিরোজপুরে বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় এক যুবলীগ নেতাকে গ্রেপ্তার করেছে পুলিশ।",
+  "category": "অপরাধ",
+  "image_query": "Pirojpur bus arson incident, Bangladesh police arrest, Jubo League leader",
   "keywords": [
-    "চট্টগ্রাম বিশ্ববিদ্যালয় সংঘর্ষ",
-    "যুবলীগ কর্মী নিহত",
-    "চবি গোলাগুলি",
-    "ছাত্রলীগ যুবলীগ সংঘর্ষ"
+    "পিরোজপুরে বাসে হেলপার হত্যা",
+    "যুবলীগ নেতা গ্রেপ্তার",
+    "বাসে অগ্নিসংযোগ",
+    "পিরোজপুর অপরাধ সংবাদ"
   ],
   "paragraphs": [
-    "চট্টগ্রাম বিশ্ববিদ্যালয়ের ১ নম্বর গেট ও রেলক্রসিং এলাকায় সংঘর্ষ ও গোলাগুলির ঘটনায় দুইজন নিহত হয়েছেন। বিভিন্ন সংবাদমাধ্যমের তথ্য অনুযায়ী, নিহতরা যুবলীগ ও ছাত্রলীগের কর্মী হিসেবে পরিচিত।",
-    "বাংলা ট্রিবিউন, সমকাল এবং আরটিভি নিউজসহ একাধিক গণমাধ্যমের প্রতিবেদনে এই সংঘর্ষ ও প্রাণহানির বিষয়টি উঠে এসেছে। তবে এই ঘটনায় বিস্তারিত তদন্ত ও পরিস্থিতি নিয়ন্ত্রণে আইন-শৃঙ্খলা রক্ষাকারী বাহিনীর তৎপরতা অব্যাহত রয়েছে।"
+    "পিরোজপুরে বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় এক যুবলীগ নেতাকে গ্রেপ্তার করা হয়েছে। বিভিন্ন সংবাদমাধ্যমের প্রতিবেদন অনুযায়ী, বাসে অগ্নিসংযোগ ও হেলপারকে হত্যার অভিযোগে তাকে গ্রেপ্তার করা হয়।",
+    "ঘটনাটি নিয়ে একাধিক গণমাধ্যম নিশ্চিত করেছে যে, সংশ্লিষ্ট মামলায় ওই যুবলীগ নেতাকে আইনের আওতায় আনা হয়েছে। তবে এই ঘটনার বিস্তারিত তদন্ত চলমান রয়েছে।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    4,
+    3,
     6,
-    9
+    7,
+    9,
+    10,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "Bangla Tribune - সংঘর্ষের সময় গোলাগুলিতে নিষিদ্ধ ছাত্রলীগ-যুবলীগের দুই কর্মী নিহত",
-      "url": "https://www.banglatribune.com/country/chitagong/990290/%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
+      "title": "Ekattor Television - বাসে অগ্নিসংযোগ করে হেলপারকে পুড়িয়ে হত্যা, যুবলীগ নেতা গ্রেপ্তার",
+      "url": "https://ekattor.tv/news/354238"
     },
     {
-      "title": "SAMAKAL - চবির ১ নম্বর গেটে গোলাগুলি, দুজন নিহতের দাবি",
-      "url": "https://samakal.com/whole-country/article/390619/%E0%A6%9A%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A7%A7-%E0%A6%A8%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A6%97%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%A6%E0%A7%81%E0%A6%9C%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF"
+      "title": "ঢাকা ডায়েরি - পিরোজপুরে বাসে অগ্নিসংযোগে হেলপার হত্যা মামলার আসামি যুবলীগ নেতা গ্রেপ্তার",
+      "url": "https://thedhakadiary.com/news/35043/pirojpure-base-ognisngzoge-helpar-htza-mamlar-asami-zubleeg-neta-greptar"
     },
     {
-      "title": "কালবেলা - চট্টগ্রামে দুপক্ষের গোলাগুলি, যুবলীগ-ছাত্রলীগের ২ কর্মী নিহত - কালবেলা",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XU2JZclllZkV4NXJ5MENDaEpEU2lIVG9RNzNQTC10QW1lb3dtVnBDMjVvNnV4NHg5bExoSUpDWjF5eG43VWNQQjc4dldvb2doWjB4enIzYWk1R0k1ZDF1Ng?oc=5"
+      "title": "Ajker Patrika - পিরোজপুরে বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার",
+      "url": "https://www.ajkerpatrika.com/bangladesh/pirojpur/ajp7qmapr5nzz"
     },
     {
-      "title": "RTV News - চবির রেলক্রসিংয়ে সংঘর্ষ ও গোলাগুলি, নিহত ছাত্রলীগ ও যুবলীগের ২ কর্মী - RTV News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZ2lYSnBUNHJDR19JMWFMUjA0QVpLYXN6c015T1RSbi1fVDV2YUxFYVQ1NUpCMFprU0tyREFVaTl6THNNZDdKbk43VmtkN09Oa18tUHRvZjM?oc=5"
+      "title": "Shomoyer Alo - পিরোজপুরে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যা, যুবলীগ নেতা গ্রেফতার - Shomoyer Alo",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90dVF6YVlCNUlkUEJPVzBocHRIRm5odDR1dm96aVJpdXRybUNHWTBKU0pKLVBLVTJrRnJQaFl5MmRVLTNZR3haSHQzUExnUEct?oc=5"
     },
     {
-      "title": "Barta Bazar - চবির ১ নম্বর গেটে গোলাগুলি, ছাত্রলীগ ও যুবলীগের দুই কর্মী নিহত - Barta Bazar",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93MllzWkFVYnY3dmJjQlNVLUwzWnlVc1FHTG5kWEU2VllCS2swbzJYX0NxMkxBazhPRy1xcDdJWTg2ci1nX2kzR3Vkaw?oc=5"
+      "title": "দেশ রূপান্তর - ঘুমন্ত হেলপারকে পুড়িয়ে হত্যা মামলায় যুবলীগ নেতা গ্রেপ্তার - দেশ রূপান্তর",
+      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOdzdkRG5JVmxyZldDa2xUMk9YYWNnTWVGLTV3UVNzcUgwQ1BaeXJyUTNLeHFNNEUyR3Jld0pWSVB0TU5RUWxTakN4Zm5jRlZETGlyMC1TbFpxYk9YbGd6NW9OVHRPTGthV0tWQjV1NndkcTNmUnpuS2pUMEVyOEllTFl0ci12cGNpY3BOc1NMdXpURG44ZGk5S0FVM1pBX0lXdkNPN2hVbUhaZGJxeWs0Y3k5RnhEZHhJVm5yR1ZmblB6SEVRTTJRTThZOURmQmd2UjlrekRqQlgzYXpUQk5NTEtBNm41VHFybzVuWlRqWVZVbHVINHJhNlJ2eWZuUjg3RDZuYW1VZ2JER21NTm5oazJ6N2V3TldjTml5a0xkN0Z2eVplMW53YWdJY3k3bEdJblFkS3RhUGRudVl1cVo3MElUdVVrMUxhM1ZQMHRrdjJnMUVfbldjTVpUd1Rxd0lNODYwcHFoZ25tQThsaF9CZDI4YWJRSF9ubUdJM3RKbXVWcGNtbGZzejVRTDVKQlExMGxtU2FMQ3J3bHZqZ05yNnZLek1kSjFfTGNBck0tTl96SlgtTVRYVGstaXFQUXZBUndYb0NzS3FVWGJFMU9wYnlPTUV0ZHpLVzN6Nmx0WGp6M0FBdmY3NDQzZFVWOFZmM2ZYVzN2VnVpQzB2YzVnV1JPWG1sd05YMDE0LXZ6cnd4UW1yRFJheUR4bVJCTGpJWlVOMmMwbUx2LU4wOVB0Tjl3TDRISVNOSDRmUzdUVXrSAcYEQVVfeXFMUHE0UUZqQ2xBcGlLNEJPZTYxb1QxTDlpbzIyNEhjc0t3ZldIckxwMmRUOU1MMGxubW9nSjc3MUxjeVBDRkZzMXFEOUxHaTJ3UHNzeXZCTnV0ZklQLXdfcnVZcUMwRTBWZi1wSEdVY3kybkpfMU9JLW9KQWxteWh4T1VjVXJQSGF3dFRVZzdEVV93elBMY3RSRy0wVmgyalhacXVmdFF5WlYzc2QwUUFSbDFKeE1heFNDcHgtMkNJYkVlbVBQSW5IODBwYmxVa1NBWmxRYjlEQjhtdHprdXBNOElxbVZmbUxHNU9tRkd1N3BUX2lNQWZDMTdLbXdkTnpGeHJLNmhYNmNhZjlhNW1VamwwQndXRDZDOS1YelhNMXgtREpDUTA2SFJocHo3OW5BSW5uLXAtUWN5ZzRIRkdTTkFZa1cySkFHaWEzNUJTQXlyWktlaW53RUVHRHhZbkJyeWQ0OG9lUFAtcFFxRm1KdmlLaU03V3BZVkVyU0p6al9CXzR2WEVYTkNheHlGbkZlRlhpcWkwaFRSVEV0am1YbjJBLTRsekZDeThqMHVYR0szSkNGNTd2TnNoT3llMzhpb0tmT0hDNkxfWEJBdV94cGlZT2hXLThTNjNaRG1LQlpLSVRvSWV0R2VxUFVSaVYyb00ySDNUQmVXbEZTNktfTXJ4QVkxQjZEal9xRXFaNjl2MjVqOS1VUkJSSVVtaXZIVWZWUFFHUmh5QlYyOG9QMWVNa0hlazNhVVRrSEY3eE5NdFVmY3V3?oc=5"
+    },
+    {
+      "title": "Daily Bangla Post - বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার - Daily Bangla Post",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWYlJwdlVxWGtWamItNXd1MmZ3NWhYT1pPMmpieVVPRE9uVmh4Zi1NQXRET3lKLVZqUVRrakg3ZF9OOXlETzItMlhXR1VYV2hwdm1Z?oc=5"
+    },
+    {
+      "title": "FNS24 - পিরোজপুরে বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যা, যুবলীগ নেতা গ্রেপ্তার - FNS24",
+      "url": "https://news.google.com/rss/articles/CBMigwZBVV95cUxNNTVXaGJTcGtpb0FiZXFaMDg0RFhRa1ltSmg3TlBXNzZkVk8zX25CTVUyZWt1SzZVNVFaSWlrNjZhM1JzVzAzRExOOVBKR2U3ai1hVHhMdmJPUW9BM1VjNlpDWFVEemxKT3k2c2tkb0dwTmhxRFFxak1VZGJxWlJLbHhaUXVES0s2Q2JkNlhjWTFLd2RzdElnQnVrZEYxT2JxZGVtN0dka3l6VnBDN2ZHd3RkUlBSZUxXakNhendPOTFSNkJzMVZSZ1pfZ2Q5clFrNS1mZVd0MFNCUDBaY3F5VU9WN1lsbHVQZ1VQZXdlSDMyRXRMVEcxYm5ZUHdmd3dNS0VpajFHenlwRXVoakx6bjdQVUJSakxFQzlNbURxNXJDVEFVNHMtQWZiNWQ1T1FLWUh1UnpBalRrNmJ1MVEtMWgxR2xEM1ptS29YSHE5NHpRNlpFNWF1Q0JLazVsbV9rVnRZcUU1YU9LajYyMEFTOFdvNDh4QndhemZmY3ZIcENQVVdHQlo0WndPQXZJaE85eHk0a3V4RTlISUZCMTdBUmM5V0Y1Y3hxU3BaMkc1ZllkUUE4SC1LemhOamZEel9HTTlLWC1ZNmRUbC0td0dSSlQ4SUU5TjNDLVdCejNmdm5CaEd3VDFxM2VLQXFjSWJYLUViX1k0dTJORzFhSVd1ak02S0hmdlNpTVlHLXRrS1pCeHh2XzJoSVZXQjZ5RS1TS1d3Sm9jRkxoY0QwV1JGV2xjVWR5Y3BEbDd1bmhqV3ZTNkJPQU03MkRyOUtPYUFiZEZzaFdoLWhwVkhWaC1iOHBOaTFJTnBSdjVpR2lPQWNTTFVOcmNlZVI0MHhVS0k5cllYOTQ4WlZkQzFqbFh3S0p3WndxOENnbE9HMlB4bS1zeGxlSnA3THE3b05sU1E4ZlhEMnBuTVZoNl9OWjY0anpYMWJCRHhlbVZfVkxzTGhHOVl1RmZ6VmI1ejZTWlh0T1luWjczeDRlZTUxUkJEd0FvTkZFVlRsdGZJWk9oQmxJcms?oc=5"
+    },
+    {
+      "title": "Daily Observer - বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার - Daily Observer",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zY0JmbjF6UTEzZG43SzRzeUZHSkZpWUhuZURyLVcxZWE5TnJza3o4dFNBcTlMRFNqekJhT2d5TTlWWFBJbzdZY0wyODBFUQ?oc=5"
+    },
+    {
+      "title": "খোলা কাগজ অনলাইন - পিরোজপুরে বাস শ্রমিককে পুড়িয়ে হত্যা মামলায় যুবলীগ নেতা গ্রেপ্তার - খোলা কাগজ অনলাইন",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4UXFYSzAxVDBzV3RxU3ZOSEUyRnhpNnN0SmpZMTlqZk94NmdxcXZwaWdmOGpJR25fcTNSTHpscUhrRUx4UUd5VlhYVQ?oc=5"
     }
   ],
   "published": false,
@@ -50,32 +70,32 @@
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "যুবলীগ",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Sun, 27 Dec 2026 18:40:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 03:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ83zmEHVHb94Ay-dIgc9kIoVaAOU5R4MD-Bx2wdTXAE9NKM0Mf0ZoTpaYuS4",
-    "source": "Bangla Tribune",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt4iMO7T03dwDQb3kgy0Mo6KdP_a7h0hHfQVcNAmHKMm6UPRCr53D2YwmPRuc",
+    "source": "Ekattor Television",
     "publish_allowed": false,
     "related": [
       {
-        "title": "সংঘর্ষের সময় গোলাগুলিতে নিষিদ্ধ ছাত্রলীগ-যুবলীগের দুই কর্মী নিহত",
-        "source": "Bangla Tribune",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ83zmEHVHb94Ay-dIgc9kIoVaAOU5R4MD-Bx2wdTXAE9NKM0Mf0ZoTpaYuS4"
+        "title": "বাসে অগ্নিসংযোগ করে হেলপারকে পুড়িয়ে হত্যা, যুবলীগ নেতা গ্রেপ্তার",
+        "source": "Ekattor Television",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt4iMO7T03dwDQb3kgy0Mo6KdP_a7h0hHfQVcNAmHKMm6UPRCr53D2YwmPRuc"
       },
       {
-        "title": "চবির ১ নম্বর গেটে গোলাগুলি, দুজন নিহতের দাবি",
-        "source": "SAMAKAL",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfGyMFwva50LRSIhj2X4Zl7PnjBtDd8fHj2IUy0Kn93Fzyp7QRxn7ubXr70mg"
+        "title": "পিরোজপুরে বাসে অগ্নিসংযোগে হেলপার হত্যা মামলার আসামি যুবলীগ নেতা গ্রেপ্তার",
+        "source": "ঢাকা ডায়েরি",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK9WImfWEgb_3oJLC_4HFOQOioBXsLHWbaF-VNmJP09s1rAZFJgJAjK7KcnGw"
       },
       {
-        "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
-        "source": "প্রথম আলো",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnYMvJt8bM2fS3b7mKAUJRlkxd5rb-SsFPT8zPdexr_2q8buqq8WRhN_2olGY"
+        "title": "পিরোজপুরে বাসে ঘুমন্ত হেলপারকে পুড়িয়ে হত্যার ঘটনায় যুবলীগ নেতা গ্রেপ্তার",
+        "source": "Ajker Patrika",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdxqd6IaFD5xjXvS_AmS43UqLkMj3aKueXQDvaujEyA_E2dLHnnJ0jSbpZi5s"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "slug": "ddff9fc55ed649ef",
-  "created_at": "2026-12-28T09:39:55.640598+05:30"
+  "created_at": "2027-01-01T17:28:10.655219+05:30"
 }

@@ -1,0 +1,89 @@
+{
+  "title": "Une traileuse disqualifiée d'une course de 100 km pour un problème technique",
+  "description": "Une athlète a été disqualifiée après avoir remporté un trail de 100 km en raison d'un équipement non conforme, une décision qui suscite des débats au sein de la communauté.",
+  "category": "Sport",
+  "image_query": "trail runner running race mountain",
+  "keywords": [
+    "trail",
+    "disqualification trail",
+    "course 100 km",
+    "traileuse disqualifiée"
+  ],
+  "paragraphs": [
+    "Une traileuse a vu sa victoire sur une course de 100 km annulée après 11 heures d'effort. Selon les informations rapportées par La Dépêche et RMC Sport, l'athlète a été disqualifiée car il manquait le câble de sa batterie externe, un élément jugé nécessaire selon le règlement de l'épreuve.",
+    "Cette décision, qui entraîne également la perte de sa prime de victoire, a provoqué une vive réaction dans le milieu du trail. Comme le souligne u-Trail, cet incident technique soulève des interrogations et divise les pratiquants sur la sévérité des règles appliquées lors de telles compétitions."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ladepeche.fr - Elle gagne une course de 100 km après 11 h d'effort, mais on lui retire sa victoire et les milliers d'euros de prime : il lui manquait le câble de sa batterie externe",
+      "url": "https://www.ladepeche.fr/2027/01/01/elle-gagne-une-course-de-100-km-apres-11-h-deffort-mais-on-lui-retire-sa-victoire-et-les-milliers-deuros-de-prime-il-lui-manquait-le-cable-de-sa-13727146.php"
+    },
+    {
+      "title": "RMC Sport - Elle gagne une course de 100km mais est disqualifiée pour une histoire de câble: l'improbable mésaventure d'une traileuse chinoise",
+      "url": "https://rmcsport.bfmtv.com/rmc-running/elle-gagne-une-course-de-100km-mais-est-disqualifiee-pour-une-histoire-de-cable-l-improbable-mesaventure-d-une-traileuse-chinoise_AV-202612310453.html"
+    },
+    {
+      "title": "u-Trail - Stupeur : après 84 km de trail, la gagnante du TORX CHN100 se fait disqualifier pour un détail qui divise les traileurs",
+      "url": "https://www2.u-trail.com/stupeur-apres-84-km-de-trail-la-gagnante-du-torx-chn100-se-fait-disqualifier-pour-un-detail-qui-divise-les-traileurs/"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "trail",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0_6NB0h98VUpaSxr_ZN6L1OkSS_BhEg_Wxmslwnp3BqAv0ld9TlCDG-PJU3g",
+    "source": "ladepeche.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Elle gagne une course de 100 km après 11 h d'effort, mais on lui retire sa victoire et les milliers d'euros de prime : il lui manquait le câble de sa batterie externe",
+        "source": "ladepeche.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0_6NB0h98VUpaSxr_ZN6L1OkSS_BhEg_Wxmslwnp3BqAv0ld9TlCDG-PJU3g"
+      },
+      {
+        "title": "Elle gagne une course de 100km mais est disqualifiée pour une histoire de câble: l'improbable mésaventure d'une traileuse chinoise",
+        "source": "RMC Sport",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnkJdC22Ltmh4Lh2qsNTZC_9aetC96s6dFpCAh35XU5PK_yMRPXWBZaQpLmQM"
+      },
+      {
+        "title": "Stupeur : après 84 km de trail, la gagnante du TORX CHN100 se fait disqualifier pour un détail qui divise les traileurs",
+        "source": "u-Trail",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUjeAM-xyzdD3qBcggJH2ouHYeBNZ_rHZu-JjZyO4CnSMKtbPjOuyWGOSFq6E"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "3547678eb248bb9d",
+  "created_at": "2027-01-01T17:27:27.794071+05:30",
+  "image": {
+    "path": "images/3547678eb248bb9d.jpg",
+    "image_version": 18,
+    "alt": "Une traileuse disqualifiée d'une course de 100 km pour un problème technique",
+    "source": "ladepeche.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 169,
+    "output_width": 299,
+    "output_height": 169
+  }
+}

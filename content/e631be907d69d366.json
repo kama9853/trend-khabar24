@@ -1,26 +1,32 @@
 {
-  "title": "অসমের নগাঁওয়ে ১৬টি হোটেল সিল ও নিষিদ্ধ মাংস উদ্ধার",
-  "description": "অসমের নগাঁওয়ে অভিযান চালিয়ে ১৬টি হোটেল সিল করেছে প্রশাসন এবং ২৬৩ কেজি নিষিদ্ধ মাংস উদ্ধারের পাশাপাশি ১০ জনকে আটক করা হয়েছে।",
-  "category": "অপরাধ",
-  "image_query": "Assam police raid hotel, illegal meat seizure",
+  "title": "ইসরায়েলি সেনাবাহিনীতে আত্মহত্যার হার ১৬ বছরের মধ্যে সর্বোচ্চ",
+  "description": "ইসরায়েলি প্রতিরক্ষা বাহিনীর (আইডিএফ) তথ্য অনুযায়ী, গত এক বছরে ২৬ জন সেনা আত্মহত্যা করেছেন, যা গত ১৬ বছরের মধ্যে সর্বোচ্চ।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "IDF soldiers, Israel military, mental health awareness",
   "keywords": [
-    "নগাঁও হোটেল সিল",
-    "অসম নিষিদ্ধ মাংস উদ্ধার",
-    "নগাঁও অপরাধ সংবাদ"
+    "ইসরায়েলি সেনা আত্মহত্যা",
+    "আইডিএফ সেনা মৃত্যু",
+    "ইসরায়েল সামরিক বাহিনী",
+    "ইসরায়েলি সেনাদের মানসিক স্বাস্থ্য"
   ],
   "paragraphs": [
-    "অসমের নগাঁওয়ে একটি বিশেষ অভিযানে ১৬টি হোটেল সিল করেছে স্থানীয় প্রশাসন। দ্য ওয়াল-এর প্রতিবেদন অনুযায়ী, এই অভিযান চলাকালীন ২৬৩ কেজি নিষিদ্ধ মাংস উদ্ধার করা হয়েছে।",
-    "এই ঘটনায় জড়িত থাকার অভিযোগে মোট ১০ জনকে আটক করা হয়েছে বলে জানা গেছে। ঘটনার পরবর্তী আইনি প্রক্রিয়া চলমান রয়েছে।"
+    "দ্য টাইমস অব ইসরায়েল এবং দ্য জেরুজালেম পোস্টের প্রতিবেদন অনুযায়ী, ইসরায়েলি প্রতিরক্ষা বাহিনী (আইডিএফ) জানিয়েছে যে গত এক বছরে ২৬ জন সেনা আত্মহত্যা করেছেন। এই সংখ্যাটি গত ১৬ বছরের মধ্যে সর্বোচ্চ।",
+    "জেরুজালেম পোস্টের তথ্যমতে, ২০২৬ সালে মোট ১১৩ জন ইসরায়েলি সেনার মৃত্যু হয়েছে। যদিও আত্মহত্যার প্রচেষ্টার হার কমেছে, তবুও আত্মহত্যার ঘটনা বৃদ্ধির বিষয়টি উদ্বেগজনক হিসেবে দেখা হচ্ছে।"
   ],
-  "verified": false,
+  "verified": true,
   "requires_review": true,
   "source_ids": [
-    11
+    1,
+    3
   ],
   "sources": [
     {
-      "title": "TheWall - অসমের নগাঁওয়ে ১৬ হোটেল সিল, ২৬৩ কেজি নিষিদ্ধ মাংস উদ্ধার! ধৃত ১০ - TheWall",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWtxaXJzMkI2LXJwN0NpTllSQm1qT2NJLTRxWEo0OUwtQkhzc3NRQ292NnBsTTdMdVRpRU9kZk1DVEhmeXhkclJqUnJXMHFMSGVKTlY1RW96bU1PQnhYdmpMM2RGaHBrMkduUlFtWEt0LTQyNnNXUG1odDlCeV9lNlA3c283c2p2MnU2NndTVVd5TTNLdmRtWWY2LU1nSi14MENSS044RXdMcTjSAbABQVVfeXFMT2dWR1BGY0ZHZ2V2cHVHejhPYkpmUDYyckdIZWhySkJnb1pRZUY5WDZwZERBb1k1VWJSM2Q5LXJvSy0zbkhCNUVta0ZFX0xUMWlHX0tuTGZGYm9sQlY5S0hVV1liNWYza3ZxS3I3eExfR0RScXRvNlZlSzhZeVM4cWJQNkJQMkJDV2wyajVSVnZkQ3RxcnM2LTB3dlBtaU5ZZ1BLeVBzTUdIR0JGOENfR0U?oc=5"
+      "title": "The Times of Israel - IDF data shows 26 soldiers died by suicide in past year, hitting 16-year high",
+      "url": "https://www.timesofisrael.com/idf-data-shows-26-soldiers-died-by-suicide-in-past-year-hitting-16-year-high/"
+    },
+    {
+      "title": "The Jerusalem Post - IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
+      "url": "https://www.jpost.com/israel-news/article-919993"
     }
   ],
   "published": false,
@@ -31,30 +37,30 @@
   "topic": "16",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Fri, 25 Dec 2026 02:40:00 -0800",
+  "trend_date": "Fri, 1 Jan 2027 02:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSaXYgufjj4d2N1GcKXcYrYkZ1BtALKJrAd40mySdLpBRfLritThTvETvqjYc",
-    "source": "13newsnow.com",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr1RGZ5JjwpKaezYjvbfBhDP7UjpW7z0OXDvp8Y_n3vpVfh-msmCAhPQvxdwM",
+    "source": "The Times of Israel",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Virginia's first 16 Handles location comes to Newport News",
-        "source": "13newsnow.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSaXYgufjj4d2N1GcKXcYrYkZ1BtALKJrAd40mySdLpBRfLritThTvETvqjYc"
+        "title": "IDF data shows 26 soldiers died by suicide in past year, hitting 16-year high",
+        "source": "The Times of Israel",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr1RGZ5JjwpKaezYjvbfBhDP7UjpW7z0OXDvp8Y_n3vpVfh-msmCAhPQvxdwM"
       },
       {
-        "title": "Mix and match frozen yogurt flavors at Virginia's first 16 Handles location",
-        "source": "13newsnow.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSaXYgufjj4d2N1GcKXcYrYkZ1BtALKJrAd40mySdLpBRfLritThTvETvqjYc"
+        "title": "113 Israeli soldiers killed in 2026, including 26 by suicide",
+        "source": "شبكة يافا الإخبارية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzsdZlGaTeDUKutVQUI67QOBzb8PdkNYjPiNzoqxLrFH_uwAGD_O1VUuI-Hhk"
       },
       {
-        "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence, Colston Loveland are set to return; Zach Charbonnet ruled out with concussion",
-        "source": "Yahoo Sports",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnCRZmfOvZAHHFvn4YGGXoaPX-dYwWkvxI7SmYvEbgoDm6_BdcbYrr8Y9521Q"
+        "title": "IDF records 113 military deaths in 2026, suspected suicides rise despite drop in attempts",
+        "source": "The Jerusalem Post",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq0RndHWY9NbCldrzJb1k0gjOn1HWwdUiPJKieN7XuMXSB5-l1dYdlU703XK8"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "slug": "e631be907d69d366",
-  "created_at": "2026-12-25T18:29:27.669172+05:30"
+  "created_at": "2027-01-01T17:31:32.894518+05:30"
 }

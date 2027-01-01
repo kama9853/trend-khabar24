@@ -1,37 +1,42 @@
 {
-  "title": "Edmonton Police Investigate Suspicious Christmas Morning Death",
-  "description": "The Edmonton Police Service is investigating a suspicious death that occurred in a central Edmonton home on Christmas morning.",
+  "title": "Fatal Collision in North Edmonton Involves Suspected Street Racers",
+  "description": "A 23-year-old man has died following a vehicle collision in north Edmonton that police believe involved street racing.",
   "category": "News",
-  "image_query": "Edmonton Police Service vehicle, police tape, city of Edmonton street",
+  "image_query": "Edmonton police cruiser, emergency scene, police tape, north Edmonton street",
   "keywords": [
-    "Edmonton police investigation",
-    "suspicious death Edmonton",
-    "Christmas morning death Edmonton",
-    "EPS investigation"
+    "Edmonton fatal crash",
+    "north Edmonton collision",
+    "street racing Edmonton",
+    "Edmonton police investigation"
   ],
   "paragraphs": [
-    "The Edmonton Police Service (EPS) has launched an investigation into a suspicious death that took place on Christmas morning. According to reports from CTV News, CityNews Edmonton, and the Edmonton Journal, the incident occurred at a residence located in central Edmonton.",
-    "Authorities have officially deemed the circumstances surrounding the man's death as suspicious. No further details regarding the identity of the deceased or the specific nature of the investigation have been released by police at this time."
+    "A 23-year-old man was killed in a fatal collision in north Edmonton, according to reports from local media. Police stated that the incident involved vehicles that appeared to be street racing at the time of the crash.",
+    "Authorities are currently investigating the circumstances surrounding the collision. Multiple outlets, including Global News, CBC, and the Edmonton Journal, have confirmed that police are treating the incident as a suspected case of street racing."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    6
   ],
   "sources": [
     {
-      "title": "CTV News - ‘Suspicious’ Christmas morning death under investigation: EPS",
-      "url": "https://www.ctvnews.ca/edmonton/article/suspicious-christmas-morning-death-under-investigation-eps/"
+      "title": "Global News - Man dead after car rammed by street racers in north Edmonton: Police",
+      "url": "https://globalnews.ca/news/12211317/north-edmonton-137-avenue-fatal-collision/"
     },
     {
-      "title": "CityNews Edmonton - Police investigating man’s death Christmas morning in Central Edmonton home",
-      "url": "https://edmonton.citynews.ca/video/2026/12/26/police-investigating-mans-death-christmas-morning-in-central-edmonton-home/"
+      "title": "CBC - Fatal north Edmonton crash involved vehicles that 'appeared to be racing,' police say",
+      "url": "https://www.cbc.ca/news/canada/edmonton/fatal-north-edmonton-crash-involved-vehicles-that-appeared-to-be-racing-police-say-9.7478398"
     },
     {
-      "title": "Edmonton Journal - Christmas morning death deemed suspicious by police",
-      "url": "https://edmontonjournal.com/news/christmas-morning-death-deemed-suspicious-by-police/"
+      "title": "CTV News - 23-year-old killed after suspected street racers hit car",
+      "url": "https://www.ctvnews.ca/edmonton/video/2026/12/31/23-year-old-killed-after-suspected-street-racers-hit-car/"
+    },
+    {
+      "title": "Edmonton Journal - Man, 23, struck and killed by suspected street racers in north Edmonton - Edmonton Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFWWdlbWhVMENkMkN6QWgyeVdjZkdhN1p5VlZjelFhU3I2d2xLMTQ1cTh1Mm0zbHE2Vlo3U2N4Sk5KNGJrNEg5eXo5ZmVSVlAtUEZCTm5MX0ZUd1RUUjNPTDI2SzdQSHNOa181a2gwZldHM1AtQncxTS1PeVl1QnM?oc=5"
     }
   ],
   "published": false,
@@ -42,30 +47,30 @@
   "topic": "edmonton",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Sat, 26 Dec 2026 22:40:00 -0800",
+  "trend_date": "Thu, 31 Dec 2026 22:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4UXHZ3Cr4nTALId8vEHY4Y3uxS_ckQYkGEIezrfIxhDYHFDv328PzDXrXLZg",
-    "source": "CTV News",
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPzsXV77glO-zwcjB0VQ2iDyz03jV-8C0ICvjLnY_qqkDxw7oQMFO3wRwS350",
+    "source": "Global News",
     "publish_allowed": false,
     "related": [
       {
-        "title": "‘Suspicious’ Christmas morning death under investigation: EPS",
+        "title": "Man dead after car rammed by street racers in north Edmonton: Police",
+        "source": "Global News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPzsXV77glO-zwcjB0VQ2iDyz03jV-8C0ICvjLnY_qqkDxw7oQMFO3wRwS350"
+      },
+      {
+        "title": "Fatal north Edmonton crash involved vehicles that 'appeared to be racing,' police say",
+        "source": "CBC",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjhsMV9tr-ugPVtYHJJbnyn6kxXUg2FYGkwYD0cCwdBdKeiinJKBohrcVXIx4"
+      },
+      {
+        "title": "23-year-old killed after suspected street racers hit car",
         "source": "CTV News",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4UXHZ3Cr4nTALId8vEHY4Y3uxS_ckQYkGEIezrfIxhDYHFDv328PzDXrXLZg"
-      },
-      {
-        "title": "Police investigating man’s death Christmas morning in Central Edmonton home",
-        "source": "CityNews Edmonton",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbxnMhLU6j9JfZ0yf_FDHhiEirT0MTf5STgWe8-wqcSaKaeh-UMmoXxTLMRJI"
-      },
-      {
-        "title": "Christmas morning death deemed suspicious by police",
-        "source": "Edmonton Journal",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGXHO7-LGfViqhtZwS2cnTGC6LYDgIS_gf34ekOQnV-67zIXtjTu6Jl42t8C4"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQudgM6h1YShyZ10QDkfri_2QNFiIGTPS6xGEEdnEgAfo6nZkyaroE3Ig_LMX8"
       }
     ]
   },
-  "date": "2026-12-27",
+  "date": "2027-01-01",
   "slug": "9312c82b93bd0f8d",
-  "created_at": "2026-12-27T14:27:32.588414+05:30"
+  "created_at": "2027-01-01T17:33:41.940553+05:30"
 }

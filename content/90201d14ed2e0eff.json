@@ -1,0 +1,61 @@
+{
+  "title": "日本ファクトチェックセンターが誤情報公開の不祥事、再発防止策を策定",
+  "description": "日本ファクトチェックセンターがAIを用いて生成した実在しない発言を誤って公開した問題を受け、9項目の再発防止計画を策定しました。",
+  "category": "テクノロジー",
+  "image_query": "fact checking, misinformation, digital media, technology ethics",
+  "keywords": [
+    "日本ファクトチェックセンター",
+    "誤情報",
+    "ファクトチェック",
+    "再発防止計画"
+  ],
+  "paragraphs": [
+    "山陽新聞の報道によると、日本ファクトチェックセンターがAIを使用して抽出した「実在しない発言」を誤って公開する事案が発生しました。",
+    "この事態を受け、同センターは信頼回復に向けた9項目の再発防止計画を策定し、今後の運用体制の見直しを進める方針です。"
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    4
+  ],
+  "sources": [
+    {
+      "title": "山陽新聞 - 日本ファクトチェックセンターが誤情報公開 AIで抽出した“実在しない発言”を掲載…9項目の再発防止計画 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZYm8tbG42bGp1YV83ZEpnaFlZUWtJZVhtTUxCZnJMZWJKbzNRN2UwRjY2M05zU1Nwb2NGaG12OUZzM1dEQmVHTnNSbDFDam9WODF5ZGM2cFM?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ファクト",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyNgkVdzd7QNNRDlwEN6y9TDTruNnwIJPZO4TlDa5EXa4lm74fPI9y033UTjA",
+    "source": "BuzzFeed",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "The CIA Has A Heart Attack Gun, And 42 More Facts We Learned This Year That Sound Fake But Are 100% Real",
+        "source": "BuzzFeed",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyNgkVdzd7QNNRDlwEN6y9TDTruNnwIJPZO4TlDa5EXa4lm74fPI9y033UTjA"
+      },
+      {
+        "title": "What If Fact-Checking … Actually Works?",
+        "source": "KQED",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkb41apitIpJozlv5I7PQYMTGRwX2lIGveEaDYXZjy8JW7Kd5t1pMvcxbCHyE"
+      },
+      {
+        "title": "Got a squishy for Christmas? Here's how to check it's safe",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHapIuwQzu8c4vvFbF3vJ6mUI12urDcmhOC8x7wkxqIZYww26Gm0ISbIZhCcI"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "90201d14ed2e0eff",
+  "created_at": "2027-01-01T17:36:05.763225+05:30"
+}

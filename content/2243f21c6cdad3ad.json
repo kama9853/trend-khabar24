@@ -1,0 +1,85 @@
+{
+  "title": "両国国技館から白鵬の優勝額が撤去、初場所を前に姿を消す",
+  "description": "大相撲の聖地である両国国技館から、元横綱・白鵬の最後の優勝額が外されたことが報じられました。初場所の開催を控える中での動きとなります。",
+  "category": "スポーツ",
+  "image_query": "Ryogoku Kokugikan sumo arena",
+  "keywords": [
+    "両国国技館",
+    "白鵬",
+    "優勝額",
+    "大相撲",
+    "初場所"
+  ],
+  "paragraphs": [
+    "両国国技館に掲げられていた元横綱・白鵬の最後の優勝額が、初場所の開催を前に撤去され、姿を消したことが明らかになった。サンケイスポーツなどの報道により、館内から同力士の優勝額が外されたことが伝えられている。",
+    "大相撲の歴史を象徴する両国国技館では、過去の優勝力士の額が掲示されるのが恒例となっているが、今回の措置により白鵬の額が館内から取り除かれることとなった。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Yahoo!ニュース - 両国国技館から白鵬が消える、初場所前に最後の優勝額が外され姿を消す（サンケイスポーツ）",
+      "url": "https://news.yahoo.co.jp/articles/83ce502d11a3475dd32f460e375cf76a299eb9ad"
+    },
+    {
+      "title": "サンスポ - 両国国技館から白鵬が消える、初場所前に最後の優勝額が外され姿を消す",
+      "url": "https://www.sanspo.com/article/20270101-ZCSYR33YAJGNFJ6ZC4CD3KPPXM/"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "両国国技館",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 03:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvDoMt_uJNTD6pXmvfYZgvUnisy74mcyerTQf2cgDrSbxzDy2Q8xDtVFfCteM",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "両国国技館から白鵬が消える、初場所前に最後の優勝額が外され姿を消す（サンケイスポーツ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvDoMt_uJNTD6pXmvfYZgvUnisy74mcyerTQf2cgDrSbxzDy2Q8xDtVFfCteM"
+      },
+      {
+        "title": "両国国技館から白鵬が消える、初場所前に最後の優勝額が外され姿を消す",
+        "source": "サンスポ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8sv04QXsCj2y4rq_zxePyFcrsTyuDtkkPWtI3977ub9fk4elTmRJ3xUrSWlo"
+      },
+      {
+        "title": "【紅白】さだまさし、“大恩人”倉本聰さんにささげる「北の国から」 二宮和也「ニヤニヤしながら観ていると思います」（オリコン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ6QGrLeRFHIs0ys2c046FGAiSpbK9jBTvF7R0YxmYRD5-GK4JdHrosmfldH4"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "2243f21c6cdad3ad",
+  "created_at": "2027-01-01T17:28:02.113078+05:30",
+  "image": {
+    "path": "images/2243f21c6cdad3ad.jpg",
+    "image_version": 18,
+    "alt": "両国国技館から白鵬の優勝額が撤去、初場所を前に姿を消す",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 293,
+    "original_height": 172,
+    "output_width": 293,
+    "output_height": 172
+  }
+}
