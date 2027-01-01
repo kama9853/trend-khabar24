@@ -1,0 +1,84 @@
+{
+  "title": "Turkish Airlines plant Ausbau der Airbus-Flotte",
+  "description": "Turkish Airlines beabsichtigt, ihre Bestellung für Airbus-Flugzeuge deutlich zu erweitern, darunter eine Verdreifachung der Order für den A350F.",
+  "category": "Wirtschaft",
+  "image_query": "Turkish Airlines Airbus A350 aircraft",
+  "keywords": [
+    "Turkish Airlines Airbus Bestellung",
+    "Airbus A350F Order",
+    "Turkish Airlines Flottenausbau",
+    "Airbus A350-1000 Bestellung"
+  ],
+  "paragraphs": [
+    "Die Fluggesellschaft Turkish Airlines plant eine signifikante Erweiterung ihrer Airbus-Flotte. Wie unter anderem der aeroTELEGRAPH und die airportzentrale.de berichten, beabsichtigt die Airline, ihre Bestellung für das Frachtmodell Airbus A350F zu verdreifachen.",
+    "Darüber hinaus strebt das Unternehmen an, die Anzahl der bestellten Passagiermaschinen vom Typ A350-1000 deutlich zu erhöhen. Die Anpassungen unterstreichen die Wachstumspläne der Fluggesellschaft im internationalen Luftverkehr."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "aeroTELEGRAPH - Turkish Airlines verdreifacht Order für Airbus A350 F - und will deutlich mehr A350-1000",
+      "url": "https://www.aerotelegraph.com/flugzeuge/turkish-airlines-verdreifacht-order-fuer-airbus-a350-f-und-will-deutlich-mehr-a350/b5hvjc0"
+    },
+    {
+      "title": "airportzentrale.de - Turkish Airlines will Bestellung für Airbus A350F verdreifachen – mehr A350-1000 geplant - airportzentrale.de",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjdUcHAyWlluVURCa0RCTW84NjlBZFpGSWFLNjNKUGo5ZmhxMlRiRHRQRU9weE5fLVpFQUxqV0x1WVh0N0xnZ1R1WGFvMGpJcTR6c1NfSktnb3g3THVKV05mWXB1QWdkRjdfbWxSMGsyemZtX3VMZnNBeTNHZEpxbDM1Zi1EVk8zVk1Db0ZzcENqOUp1MndHRUxFR2xjN0VFcllrNVZ1ZUJPNlR4aDFLQXM2TS0zYlpBaGZzTTZLZGEySTA?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bestellung",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbwcWLWmcA6ZnkGy8vPVKuW9Kz7ruNA9-R1lisKo6B5YGDPIkD6r_943PW6GU",
+    "source": "MarketScreener Deutschland",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Newgen Software Technologies Limited erhält und akzeptiert Bestellung eines in Indien ansässigen Unternehmens für unbefristete Softwarelizenzen im Zusammenhang mit einer Lösung zur Kreditvergabe, einem Kreditmanagementsystem, einem Dokumente",
+        "source": "MarketScreener Deutschland",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbwcWLWmcA6ZnkGy8vPVKuW9Kz7ruNA9-R1lisKo6B5YGDPIkD6r_943PW6GU"
+      },
+      {
+        "title": "Milliardendeal geändert: Airbus soll sein Flaggschiff Dutzende Male liefern",
+        "source": "Hamburger Abendblatt",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5RcYrWryFsMFFsTA7UgNfqfKCVinJXfrEmyKoOdOCwY8DYtUYydDyjzoYwUg"
+      },
+      {
+        "title": "Turkish Airlines verdreifacht Order für Airbus A350 F - und will deutlich mehr A350-1000",
+        "source": "aeroTELEGRAPH",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuJaQhc-5Nli0ULR3lwpQZrqLTsBIibny8O0o6A-isEQuFadppZ4Z0vrLjQew"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "be228eb7b34edbf6",
+  "created_at": "2027-01-02T01:03:40.534885+05:30",
+  "image": {
+    "path": "images/be228eb7b34edbf6.jpg",
+    "image_version": 18,
+    "alt": "Turkish Airlines plant Ausbau der Airbus-Flotte",
+    "source": "MarketScreener Deutschland",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

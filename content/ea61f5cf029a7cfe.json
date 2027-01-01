@@ -1,0 +1,84 @@
+{
+  "title": "UK Implements Historic Generational Tobacco Ban",
+  "description": "The United Kingdom has officially enacted a landmark law prohibiting the sale of tobacco products to anyone born after 2008, aiming to create a smoke-free generation.",
+  "category": "World News",
+  "image_query": "UK cigarette shop sign, no smoking symbol, London street scene",
+  "keywords": [
+    "UK generational tobacco ban",
+    "UK smoking ban 2027",
+    "tobacco sales law UK",
+    "smoke-free generation UK"
+  ],
+  "paragraphs": [
+    "The United Kingdom has officially implemented a groundbreaking law designed to create a smoke-free generation by banning the sale of tobacco products to individuals born after 2008. According to reports from AP News and Reuters, the legislation makes the UK the first country in Europe to enforce such a generational prohibition on tobacco sales.",
+    "The policy, which took effect on January 1, 2027, effectively ensures that those currently under the age of 18 will never be legally able to purchase cigarettes or other tobacco products in the country. While the law marks a significant shift in public health policy, the BBC notes that concerns regarding the prevalence of vaping remain as the new regulations come into force."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "AP News - Britain enacts groundbreaking law to create a smoke-free generation",
+      "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3"
+    },
+    {
+      "title": "Reuters - Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "generational tobacco ban",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvEV2dlW_FJ5jLXF9F29V-rps3i7r92mcwusWDUusd5fGKuHkGPibftERqdKM",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvEV2dlW_FJ5jLXF9F29V-rps3i7r92mcwusWDUusd5fGKuHkGPibftERqdKM"
+      },
+      {
+        "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+        "source": "WRAL",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-lWG7ZKT13c43GduBHsYjETfx5eSSluyMZX9b7VQL6eyUi5qJFreCZCL89ns"
+      },
+      {
+        "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+        "source": "AP News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_AfmWHP7ko0u9ZNW9Eu8D2dLPSsYzQF-deRXqDXvJ07H3JiGH83oLCdxQn6c"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "ea61f5cf029a7cfe",
+  "created_at": "2027-01-02T00:51:08.129666+05:30",
+  "image": {
+    "path": "images/ea61f5cf029a7cfe.jpg",
+    "image_version": 18,
+    "alt": "UK Implements Historic Generational Tobacco Ban",
+    "source": "The New York Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 272,
+    "original_height": 185,
+    "output_width": 272,
+    "output_height": 185
+  }
+}

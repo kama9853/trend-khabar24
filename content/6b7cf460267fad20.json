@@ -1,0 +1,72 @@
+{
+  "title": "Restaurant Chain Bankruptcies Reach Record Highs Amid Economic Pressures",
+  "description": "A surge in restaurant chain bankruptcies has been reported as businesses face rising inflation, debt costs, and refinancing challenges heading into 2027.",
+  "category": "Business",
+  "image_query": "restaurant interior, bankruptcy sign, financial chart, fast food chain",
+  "keywords": [
+    "restaurant chain bankruptcy",
+    "restaurant industry trends 2027",
+    "restaurant inflation impact",
+    "restaurant debt refinancing",
+    "restaurant business news"
+  ],
+  "paragraphs": [
+    "The restaurant industry is facing significant financial instability, with reports indicating that restaurant bankruptcies reached a record high in 2026. According to CNBC and Bloomberg, major franchise owners are struggling under the weight of inflation and rising debt costs, leading to an increase in bankruptcy filings across the sector.",
+    "Industry analysts suggest that these pressures are expected to persist into 2027. Briefs Finance reports that a 'refinancing cliff' and ongoing securitization strains are creating a difficult environment for many chains, forcing some to navigate complex financial restructuring while others continue to operate."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "CNBC - Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    },
+    {
+      "title": "Bloomberg - Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026"
+    },
+    {
+      "title": "Briefs Finance - Refinancing Cliff and Securitization Strains Are Pressuring Restaurants into 2027",
+      "url": "https://www.briefs.co/news/refinancing-cliff-and-securitization-strains-are-pressuring/"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "restaurant chain",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdhOJ4W6D3rDMCglcwq8E6oWxq64mSAbyIu4nbjP8p_SW6EOx0QZNMwDIHJGo",
+    "source": "CNBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Restaurant bankruptcies hit record high in 2026",
+        "source": "CNBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdhOJ4W6D3rDMCglcwq8E6oWxq64mSAbyIu4nbjP8p_SW6EOx0QZNMwDIHJGo"
+      },
+      {
+        "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
+        "source": "Bloomberg",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrPM7cNr_vhkd3tfbgrsAnKC4chjOwJStlCQRpovshvBn0D_e2jKLfTYLL-RE"
+      },
+      {
+        "title": "Refinancing Cliff and Securitization Strains Are Pressuring Restaurants into 2027",
+        "source": "Briefs Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6IUa6RSRTEY6QhO2SbhedjpSzacnzaYqotzuzNA0Vmz8qZz09x7rVzotlxaU"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6b7cf460267fad20",
+  "created_at": "2027-01-02T00:51:25.608867+05:30"
+}

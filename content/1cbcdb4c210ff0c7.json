@@ -1,0 +1,95 @@
+{
+  "title": "Sturmtief „Eric“: Frankreich von schweren Unwettern getroffen",
+  "description": "Das Sturmtief „Eric“ hat in Frankreich zu massiven Stromausfällen geführt und zieht nun weiter in Richtung Deutschland.",
+  "category": "Nachrichten",
+  "image_query": "storm damage France, wind gusts, power outage, weather warning",
+  "keywords": [
+    "Sturmtief Eric",
+    "Unwetter Frankreich",
+    "Sturm Deutschland",
+    "Stromausfall Frankreich",
+    "Wetterwarnung"
+  ],
+  "paragraphs": [
+    "Das Sturmtief „Eric“ hat am Neujahrstag in Frankreich für erhebliche Schäden gesorgt. Wie unter anderem „DIE ZEIT“ und die „Berliner Zeitung“ berichten, sind infolge des Sturms rund 400.000 Haushalte ohne Strom. Die Auswirkungen des Unwetters führten zudem zu Sicherheitsmaßnahmen in Paris, wo unter anderem der Eiffelturm für Besucher geschlossen wurde.",
+    "Nach den schweren Verwüstungen in Frankreich bewegt sich das Sturmtief nun weiter in Richtung Deutschland. Medienberichten zufolge, darunter der „Tagesspiegel“ und „RP Online“, wird erwartet, dass die Ausläufer des Sturms auch deutsche Regionen erreichen könnten. Meteorologen verzeichnen bereits Böenspitzen von bis zu 150 km/h im Zusammenhang mit dem Tiefdruckgebiet."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "DIE ZEIT - Unwetter in Frankreich: 400.000 Haushalte in Frankreich durch Sturm ohne Strom",
+      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2027-01/sturmtief-eric-frankreich-wetter-bretagne-meteo-france-gxe"
+    },
+    {
+      "title": "Der Tagesspiegel - Nach Unwettern in Frankreich: Sturmtief „Eric“ zieht auf Deutschland zu",
+      "url": "https://www.tagesspiegel.de/gesellschaft/panorama/nach-unwettern-in-frankreich-sturmtief-eric-zieht-auf-deutschland-zu-16473762.html"
+    },
+    {
+      "title": "Berliner Zeitung - Sturmtief „Éric“: Hunderttausende Kunden in Frankreich ohne Strom – Paris schließt den Eiffelturm",
+      "url": "https://www.berliner-zeitung.de/article/sturmtief-eric-hunderttausende-kunden-in-frankreich-ohne-strom-paris-schliesst-den-eiffelturm-10751090"
+    },
+    {
+      "title": "RP Online - Bahnstörungen und Stromausfälle: Sturmtief „Eric“ trifft Frankreich mit Sturmböen – und zieht nach Deutschland - RP Online",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVBNZ2lBWU5VZzM5N2FwYXhzZUdWdGQzM05qeUlkc2pDT1dETl8wS09jTURTMFc3TEFGM0UyVFI4Z1Q2TTJBUjFDczIxNFE0Vm5DeUZLZEpnaWhIUmJKaEtEbnJFenN3RC1xUFhRUnZUbVdJU0twZkhTdDctUG9zN2tTR1NsS3Z3c00zUXNDLTZ1eEROWEJXUjV0ZDZBNVBBcnNwbGxiZklYQXUxUGg4NFhTUnp1ZXM1Q18zRVRwSmEzT25p?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sturm eric",
+  "trend_search_volume": "10000+",
+  "trend_search_min": 10000,
+  "trend_date": "Fri, 1 Jan 2027 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqyFh129C4Om4X_XikcPzrKipwJxguRlHtXdAPf-nP_6RhL1LtoponbxXzVXk",
+    "source": "DIE ZEIT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Unwetter in Frankreich: 400.000 Haushalte in Frankreich durch Sturm ohne Strom",
+        "source": "DIE ZEIT",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqyFh129C4Om4X_XikcPzrKipwJxguRlHtXdAPf-nP_6RhL1LtoponbxXzVXk"
+      },
+      {
+        "title": "Nach Unwettern in Frankreich: Sturmtief „Eric“ zieht auf Deutschland zu",
+        "source": "Der Tagesspiegel",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTauCUNUTx22aEYh-UJWxS3a63Y5hLew49UyAQZLLiBKSWhSU0msyfHTkiGV7A"
+      },
+      {
+        "title": "Sturmtief „Éric“: Hunderttausende Kunden in Frankreich ohne Strom – Paris schließt den Eiffelturm",
+        "source": "Berliner Zeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTPevlcebxd2O8GooCBRR3uQUPTLrbPB_BrsVYpuCHHYOX1RAjfczj4DbaDTc"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "1cbcdb4c210ff0c7",
+  "created_at": "2027-01-02T00:51:43.201582+05:30",
+  "image": {
+    "path": "images/1cbcdb4c210ff0c7.jpg",
+    "image_version": 18,
+    "alt": "Sturmtief „Eric“: Frankreich von schweren Unwettern getroffen",
+    "source": "DIE ZEIT",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

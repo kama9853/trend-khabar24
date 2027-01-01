@@ -1,0 +1,66 @@
+{
+  "title": "Langeais : une voiture percute une maison le soir du Nouvel An",
+  "description": "Un accident spectaculaire s'est produit à Langeais lors de la nuit du Nouvel An, lorsqu'une voiture a foncé dans une habitation avant que le conducteur ne prenne la fuite.",
+  "category": "Faits divers",
+  "image_query": "car accident house damage, police investigation, Langeais street",
+  "keywords": [
+    "accident voiture Langeais",
+    "voiture dans une maison Langeais",
+    "délit de fuite Langeais",
+    "faits divers Indre-et-Loire"
+  ],
+  "paragraphs": [
+    "La commune de Langeais, en Indre-et-Loire, a été le théâtre d'un accident de la route inhabituel lors de la nuit du Nouvel An. Selon les informations rapportées par ici.fr et La Nouvelle République, un véhicule a percuté une habitation.",
+    "À la suite de cet impact, le conducteur du véhicule a pris la fuite. Les circonstances exactes de cet événement font l'objet d'une attention particulière, alors que les autorités cherchent à identifier l'auteur des faits."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ici.fr - Langeais : une voiture fonce dans une habitation le soir du Nouvel an, le conducteur prend la fuite",
+      "url": "https://www.ici.fr/centre-val-de-loire/indre-et-loire-37/langeais/langeais-une-voiture-fonce-dans-une-habitation-le-soir-du-nouvel-an-le-conducteur-prend-la-fuite-7198962"
+    },
+    {
+      "title": "lanouvellerepublique.fr - Près de Tours, une voiture fonce dans sa maison pendant la nuit du Nouvel an : le conducteur prend la fuite",
+      "url": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/langeais/pres-de-tours-une-voiture-fonce-dans-sa-maison-pendant-la-nuit-du-nouvel-an-le-conducteur-prend-la-fuite-1798805597"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "langeais",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 1 Jan 2027 10:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf95mnkD9HHvQqaHM_7BDsRe2xJaZ3iznVpDAZIU0Hbr50dIDNALMKJm3Vl1Y",
+    "source": "ici.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Langeais : une voiture fonce dans une habitation le soir du Nouvel an, le conducteur prend la fuite",
+        "source": "ici.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf95mnkD9HHvQqaHM_7BDsRe2xJaZ3iznVpDAZIU0Hbr50dIDNALMKJm3Vl1Y"
+      },
+      {
+        "title": "Près de Tours, une voiture fonce dans sa maison pendant la nuit du Nouvel an : le conducteur prend la fuite",
+        "source": "lanouvellerepublique.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0IpCHGer0B4JbqvETnSfO-osvLP4OARlGIIZEGJxLU1Xab_y-lRUpALAymNg"
+      },
+      {
+        "title": "L’association des Vieilles maisons françaises veut valoriser et sauvegarder le patrimoine à Langeais",
+        "source": "lanouvellerepublique.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7FdLMWJnjISuDiCs8dnVu8MJaIrEdWz9SeLlBrx4bUPpESZ6bvqL8HyqNkN4"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "3c70e722ea48352c",
+  "created_at": "2027-01-02T00:57:05.644767+05:30"
+}

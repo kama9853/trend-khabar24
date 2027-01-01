@@ -1,0 +1,71 @@
+{
+  "title": "Canadian Member of Parliament Introduces Petition Against Aid to Ukraine",
+  "description": "A Canadian parliamentarian has introduced a petition calling for the cessation of financial and military assistance to Ukraine, citing concerns over corruption.",
+  "category": "Politics",
+  "image_query": "Canadian Parliament building, Ottawa, Canadian flag",
+  "keywords": [
+    "Canada petition Ukraine aid",
+    "Canadian parliamentarian Ukraine funding",
+    "Canada foreign aid policy",
+    "Ukraine assistance petition Canada"
+  ],
+  "paragraphs": [
+    "A member of the Canadian Parliament has officially introduced a petition urging the government to halt all forms of assistance to Ukraine. According to reports from multiple outlets, the initiative calls for an end to financial and military support, with proponents of the petition alleging corruption within the Ukrainian government.",
+    "The move has been documented by several international news sources, which confirm that the petition was formally presented in the Canadian legislative body. The proposal reflects ongoing debates regarding the scope and nature of Canada's international aid commitments."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Українська правда - В Канаде депутат подала петицию с призывом не помогать \"коррумпированной Украине\"",
+      "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070336/"
+    },
+    {
+      "title": "ВФокусе Mail - Канадский парламентарий внес петицию об отказе от помощи Украине",
+      "url": "https://vfokuse.mail.ru/news/69658650-kanadskij-parlamentarij-vnes-peticiyu-ob-otkaze-ot-pomoshi-ukraine/"
+    },
+    {
+      "title": "УНИАН - В Канаде представили петицию с призывом прекратить помощь Украине",
+      "url": "https://www.unian.net/world/v-kanade-predstavili-peticiyu-s-prizyvom-prekratit-pomoshch-ukraine-13609038.html"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "петиция",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 10:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbl5c6QJhLkL8vBk5EuWIp0dvlSpwYgV6D7Sbc76uiitET3IbSFBrPonihMpo",
+    "source": "Українська правда",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "В Канаде депутат подала петицию с призывом не помогать \"коррумпированной Украине\"",
+        "source": "Українська правда",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbl5c6QJhLkL8vBk5EuWIp0dvlSpwYgV6D7Sbc76uiitET3IbSFBrPonihMpo"
+      },
+      {
+        "title": "Канадский парламентарий внес петицию об отказе от помощи Украине",
+        "source": "ВФокусе Mail",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkV5Gjo5mF8wTR_aTROQ6lIWlsSXUOKGnAdTj3o8OjlBhSfXhXJZ_avhXgYTY"
+      },
+      {
+        "title": "В Канаде представили петицию с призывом прекратить помощь Украине",
+        "source": "УНИАН",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlae18Fn90gfaEPyEuk1sUWbmG1_ju44QC-tvnsjFq5NhVKq6axq4qbvI5sQw"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "215804a905417db2",
+  "created_at": "2027-01-02T01:05:03.406525+05:30"
+}

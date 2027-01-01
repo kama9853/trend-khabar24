@@ -1,0 +1,76 @@
+{
+  "title": "Brand in Seniorenheim in Trier: 14 Personen verletzt",
+  "description": "Bei einem Brand in einem Seniorenheim in Trier wurden 14 Bewohner, Mitarbeiter und Einsatzkräfte verletzt und in Krankenhäuser eingeliefert.",
+  "category": "Nachrichten",
+  "image_query": "fire department emergency operation nursing home",
+  "keywords": [
+    "Brand Trier Seniorenheim",
+    "Großeinsatz Feuerwehr Trier",
+    "Verletzte Seniorenheim Trier",
+    "Trier Nachrichten"
+  ],
+  "paragraphs": [
+    "Am Neujahrsmorgen kam es in einem Seniorenheim in Trier zu einem Brand, bei dem nach Angaben der Stadt Trier und des Volksfreunds insgesamt 14 Personen verletzt wurden. Zu den Betroffenen zählen Bewohner, Mitarbeiter sowie Einsatzkräfte, die zur medizinischen Versorgung in umliegende Kliniken gebracht wurden.",
+    "Die Feuerwehr war mit einem Großeinsatz vor Ort, um die Flammen in dem betroffenen Zimmer zu löschen. Die genauen Hintergründe des Vorfalls sind Gegenstand der laufenden Berichterstattung."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "sources": [
+    {
+      "title": "SWR - Großeinsatz der Feuerwehr an Neujahr: Feuer in Seniorenheim",
+      "url": "https://www.swr.de/swraktuell/rheinland-pfalz/trier/brand-am-neujahrsmorgen-in-seniorenheim-trier-100.html"
+    },
+    {
+      "title": "Stadt Trier - Brand in Trierer Seniorenheim – 14 Verletzte (Update 12.30 Uhr)",
+      "url": "https://www.trier.de/aktuelles/nachrichten/21026.Brand-in-Trierer-Seniorenheim--14-Verletzte-Update-12.30-Uhr.html"
+    },
+    {
+      "title": "Volksfreund - Zimmer steht in Flammen: Brand in Trierer Seniorenheim – 14 Bewohner, Mitarbeiter und Retter in Kliniken",
+      "url": "https://www.volksfreund.de/blaulicht/trier-brand-im-seniorenheim-boehmerstrasse-14-verletzte_aid-160836691"
+    },
+    {
+      "title": "WEB.DE - Flammen in Trierer Seniorenheim - WEB.DE",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXBCNnNlUFRETDQwMWZmZHZOcnpOMlF1dFdtQVNmV1pIWmdrYUdUb25WUk5Mdkhhb3lTTk80ai1iU1lNY3Z6cERJck9qRXhobHh0empxaGNpVXJRS2VjQVFNZHFxX3I3QTh1LURyR2tUYW1rRDdvSlk2NEk3R1pJUm5lQkNsWi1Eb0lkLUt5UnFaV2c?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "trier",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 10:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtVpTKJIPQRbp6AH9G0RwntR12f_HGiehFNhAd9Bmu2gk_L1_BlPKxwtDS5g",
+    "source": "SWR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Großeinsatz der Feuerwehr an Neujahr: Feuer in Seniorenheim",
+        "source": "SWR",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtVpTKJIPQRbp6AH9G0RwntR12f_HGiehFNhAd9Bmu2gk_L1_BlPKxwtDS5g"
+      },
+      {
+        "title": "Brand in Trierer Seniorenheim – 14 Verletzte (Update 12.30 Uhr)",
+        "source": "Stadt Trier",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsXHbA4PLGiSeY7WY_-XFqvf0txvyV2snnobJcHut0Syrxe-1um72_AKX0QGI"
+      },
+      {
+        "title": "Zimmer steht in Flammen: Brand in Trierer Seniorenheim – 14 Bewohner, Mitarbeiter und Retter in Kliniken",
+        "source": "Volksfreund",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICXblXeGKyw-X8Andwe5n2PIDBKWxN7vKdHxy3WB6E_qSRppsahcbKUibwl4"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "732be1d6d6a2350d",
+  "created_at": "2027-01-02T01:01:50.567129+05:30"
+}
