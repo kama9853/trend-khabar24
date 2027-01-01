@@ -1,0 +1,120 @@
+{
+  "title": "SpaceX Launches Grok 5 Beta Following AI Model Development",
+  "description": "SpaceX has introduced the beta version of its Grok 5 artificial intelligence model, which reportedly features 1.8 trillion parameters and has been tested on engineering benchmarks.",
+  "category": "Technology",
+  "image_query": "artificial intelligence server room technology",
+  "keywords": [
+    "Grok 5",
+    "SpaceX AI",
+    "Grok 5 beta",
+    "Elon Musk AI"
+  ],
+  "paragraphs": [
+    "SpaceX has officially launched a beta version of its latest artificial intelligence model, Grok 5. According to reports from SiliconANGLE and 9to5Mac, the model is currently available to select users, including those on the Ultra plan, and is designed to provide faster response times within the Grok bot interface.",
+    "The model, which reportedly utilizes a 1.8 trillion parameter architecture, has been subjected to various performance evaluations. While some sources like Dealroom and Wccftech note that the model achieved a score of 60 on the Artificial Analysis intelligence index, other outlets including AI Weekly and Arageek have reported that it currently ranks behind models from OpenAI and Anthropic.",
+    "Technical details regarding the development of Grok 5 have also emerged, with 36Kr reporting that the model was trained using 220,000 GB300 chips over an 11-day period. Despite the ongoing beta release, there has been no official confirmation regarding a date for a wider public rollout."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Nacionale - Can you use Grok 5 yet? Only in a beta: apply, or use it on the Ultra plan, reportedly; no public release date - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVzFYeTF4OEdPbFRwRnp3dnhkUVZwTUptUk5PM29naFJJWGtiWmZqb3NyLTRONTY2MWVVMEdianY2c1hUbE5iZGU5RG1wdWk1dU5WT05QejdKUmVubHVEZ085TmZmSHRYaWdJWnFreE5JQmFsNUZxOXJKOGZFVU80b0FYeEVNOEI2Sy1lOGZNcEdod1M4SWxEckdtME5LbVc3WlkwNw?oc=5"
+    },
+    {
+      "title": "36Kr - Elon Musk Trained Grok 5 Using 220,000 GB300 Chips in Just 11 Days on New Year's Eve, Breaking Silicon Valley's Big 3 Tech Giants' Long-Standing Dominant Pattern - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTa3VCLV9oRm80LUFrN2V4dGdsU1BQclhCQnBPdExXRzVaSkVqa0sxSklxeWw5Y0EtX0NvVWR2ZmN6VGhOUlJyUlRvZFRjWVlWNnJj?oc=5"
+    },
+    {
+      "title": "SiliconANGLE - SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests - SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5"
+    },
+    {
+      "title": "AI Weekly - Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVI0Z3hEeHVLdmM4V1BYLUZLREVCd3JlempqNC1maUhoN2ZCVWkyZmpuRlpZVWpvRW1nUGZQbFB5MUZSc0NueHE0NjYxeTBfVmxzZjFwNTRXMjBpajk3ZzNScmlTZlZ1T0Z2QW5PbWdqNnFseTF1MmY0dU1QQkYxcjRWWDBZZlJwWWVCSHdLR3I0MWZ2?oc=5"
+    },
+    {
+      "title": "9to5Mac - Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRzgxYmZsN25TTGQ2WWlaWGxqUkdQZUpuc3lHc3BUMEdqNlNEdjBNYW9rNnVSM1dQQkEtck5QaFlLYV9Nb2FFakNsck05bFJwWkNPX0lYZ0VoNThBSWdR?oc=5"
+    },
+    {
+      "title": "ClashReport - Grok 5 Enters Closed Beta With 1.8 Trillion Parameters and Discounts - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2IxRXJVdDZaZ2lCbnB4Q0Z2RVNiRGZQUXJMVUxlZ1lVdy1hMmEydFdKYVVNbEFZUk9CNFVhVGlnQ1o3MWk2Nzg2eEw3ZldyZWpKX0Q3dTd6ZUZZcFNuNTJFbkVPN3VKRTVueG52T0o0M2ppN0pOUWduYThwNkRYZm83eHJPZWEwRjYtTkVnV0x1NlpYUV8tUDBUU2FYZGRGYS1oSHJLaGlDUEZoczFPZk94d3AxNFhnRWFBcS1vNkNFTUE3?oc=5"
+    },
+    {
+      "title": "www.trendingtopics.eu - Grok 5: SpaceX Bounces Back as the New No. 3 in AI - www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pZGNhWGhYNlBkU0xrOUNobTN3cWF3Z1dZYUtFRG9zQ3d1aHpmakQxTEhQYnBQRnZBUnpma0s3OTE2WWcyOGlVMkg0ZmN5c3QybUFqY0I3MXNMMHNxMW9WdlY5cXBSS1ZQV0VvWA?oc=5"
+    },
+    {
+      "title": "Dealroom - SpaceX's Grok 5 beta nearly doubles benchmark score to 60 - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWnkzMkQ5SmZ4MG9TdWZDS2kzaU9GODhXcmdDcHhZdEtlYU8weTJYbUlmV1kxRWs3bkJjN1FaSjhnNWZmOXlvMlg0eXdLVmQ0WndqQ3F1LUVDYURnUVpTUmxQVFZ2bm1SaTktWGpJeXJzSkd2ZTAtWUJlb2RXQkV5ekV5OVBqdzc1OV9LNnBwd2t5cGU4aVE?oc=5"
+    },
+    {
+      "title": "Arageek - Grok 5 ranks fourth on Artificial Analysis index, behind only Anthropic and OpenAI models - Arageek",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnktUDA2eHZrQUJLVXp6UGVPd2M3MHFwWmIxQmhkTVhoaWNhR0VNT0g3NmdTb1JXc1RqME5ZSUZyeDd4bU9BQVdsMU5Xbkk0QV9kZWNTMWNNUkQ1b2FVMnV1Z05oX2l2RWpPTC1LZWlBSE9FZk5qRGhjV2pXTVNzSmZVTmU3Y2VmYkhidi05MFViNjlOZDZ6WXdqdVN3V09CaUxpSVl1VDVCNFE0enQxRUcwWGZyUQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grok 5",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAmP5pGi7RD2p7rU94YM4WTv2Irh2fPncKKYiGrHFDt3GlNNZogbmMv1V3kw",
+    "source": "spacexsi.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+        "source": "spacexsi.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAmP5pGi7RD2p7rU94YM4WTv2Irh2fPncKKYiGrHFDt3GlNNZogbmMv1V3kw"
+      },
+      {
+        "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxSSi4xdJxRJudy9w-ImzhFeIZ8lZ7O3eViqNesN358MBgdO2ljJPHx3bvny8"
+      },
+      {
+        "title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot [Updated]",
+        "source": "Wccftech",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2TLxXgM2b91cI7YGfmhPomGVGCJDo1hqtP59sXbOEsoH0y8PeqNOcgJTzF1I"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "e02868d963a9088d",
+  "created_at": "2027-01-01T09:15:22.348533+05:30",
+  "image": {
+    "path": "images/e02868d963a9088d.jpg",
+    "image_version": 18,
+    "alt": "SpaceX Launches Grok 5 Beta Following AI Model Development",
+    "source": "spacexsi.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}

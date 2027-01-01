@@ -1,0 +1,85 @@
+{
+  "title": "Grok AI প্রশিক্ষণে অ্যানথ্রোপিকের প্রযুক্তি ব্যবহারের অভিযোগ",
+  "description": "স্পেসএক্স তাদের Grok AI মডেল প্রশিক্ষণের জন্য অ্যানথ্রোপিকের ক্লড প্রযুক্তি ব্যবহার করেছে বলে বিভিন্ন আন্তর্জাতিক সংবাদমাধ্যমে প্রতিবেদন প্রকাশিত হয়েছে।",
+  "category": "প্রযুক্তি",
+  "image_query": "Elon Musk Grok AI logo, Anthropic Claude AI interface, SpaceX technology",
+  "keywords": [
+    "Grok AI",
+    "Elon Musk",
+    "Anthropic",
+    "SpaceX",
+    "Claude AI"
+  ],
+  "paragraphs": [
+    "নিউ ইয়র্ক টাইমস এবং ব্যারনস-এর প্রতিবেদন অনুযায়ী, ইলন মাস্কের কোম্পানি স্পেসএক্স তাদের কৃত্রিম বুদ্ধিমত্তা মডেল 'Grok AI' প্রশিক্ষণের জন্য অ্যানথ্রোপিকের 'ক্লড' (Claude) প্রযুক্তি ব্যবহার করেছে বলে অভিযোগ উঠেছে। এই ঘটনাটি বর্তমানে প্রযুক্তি বিশ্বে বেশ আলোচনার জন্ম দিয়েছে।",
+    "প্রতিবেদনগুলোতে দাবি করা হয়েছে যে, এই প্রযুক্তি ব্যবহারের বিষয়টি অ্যানথ্রোপিকের সাথে স্পেসএক্সের ব্যবসায়িক সম্পর্কের ক্ষেত্রে অস্বস্তিকর পরিস্থিতির সৃষ্টি করেছে। তবে এই বিষয়ে সংশ্লিষ্ট কোম্পানিগুলোর পক্ষ থেকে বিস্তারিত কোনো আনুষ্ঠানিক বিবৃতি পাওয়া যায়নি।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "title": "Barron's - SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
+      "url": "https://www.barrons.com/articles/spacex-stock-anthropic-claude-grok-ai-3da96430"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grok ai",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 17:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI"
+      },
+      {
+        "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTELC3m1ie2oaRkF_pe9VsxVSr0LkXDtxpJNwC6v1CxDgvQyImPLnbjzaPWsMQ"
+      },
+      {
+        "title": "SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.",
+        "source": "Barron's",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6-fnAx2c8vrW54VaZXn5bACyFThKoZnYsJRfegJES8DCbLbioQ12WTvgjSZc"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "52d25ee7938ad6e6",
+  "created_at": "2027-01-01T09:16:22.162813+05:30",
+  "image": {
+    "path": "images/52d25ee7938ad6e6.jpg",
+    "image_version": 18,
+    "alt": "Grok AI প্রশিক্ষণে অ্যানথ্রোপিকের প্রযুক্তি ব্যবহারের অভিযোগ",
+    "source": "The New York Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "New Year 2027: Global celebrations and weather warnings for London",
+  "description": "As the world welcomes the New Year 2027, London faces a 12-hour snow alert due to Storm Eric, while global celebrations continue despite reports of localized evacuations.",
+  "category": "World News",
+  "image_query": "New Year fireworks celebration, London snow, global New Year festivities",
+  "keywords": [
+    "New Year 2027",
+    "London snow alert",
+    "Storm Eric",
+    "New Year celebrations"
+  ],
+  "paragraphs": [
+    "As the world rings in the New Year 2027, celebrations have taken place across the globe, from Sydney to New York. In some regions, the festivities were marked by reports of evacuations during firework displays, according to WP Turystyka.",
+    "For those in the United Kingdom, preparations for the holiday are being impacted by weather conditions. Londynek.net reports that a 12-hour snow alert has been issued for parts of London as Storm Eric approaches."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    4
+  ],
+  "sources": [
+    {
+      "title": "TVN24 - Od Sydney po Nowy Jork. Tak świętowali mieszkańcy różnych zakątków świata",
+      "url": "https://tvn24.pl/swiat/nowy-rok-2027-relacja-na-zywo-w-tvn24-pl-st9412584"
+    },
+    {
+      "title": "WP Turystyka - Ewakuacja przed pokazem fajerwerków. Ludzie uciekali w popłochu",
+      "url": "https://turystyka.wp.pl/ewakuacja-przed-pokazem-fajerwerkow-ludzie-uciekali-w-poplochu-7367567654353312a"
+    },
+    {
+      "title": "Londynek.net - 12-godzinny alert śnieżny dla części Londynu w Nowy Rok. Nadciąga sztorm Eric - Londynek.net",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUWM5dnFxQ3oxQzV5bHdoTmlJZWRaT0xwS2RKb0ZzQ1k5T1lUVmxPSHFjdE05eE9ZcUJ5RmNUVWFtcFJIUHNlN2podkpnazcwMnIyZGxnZFQxc28zRGlkb0xkYWV4blhqRkM4YnpIMkE4Z3czNjV0cnVMclhrb1BCbGFrTno3bXFfMFNpM0xMdUtBanNseWlXYm1qNUViVUxBMTFoYTFqWXJ3ZHpVSUZZWXVDd1BValdUYmdkeHIyTGhJTGU4Q3ZXS0Y2V1dvd1BoOUtsSmoxT2ZMYjRmNjhYZS1mNXhFLUNwZFQxZ28yd0U5LUxIY0dLeWs5OUZicTItNmdEeEVva251YVBxSkgxWXBscEtKLUdPUU1qVDF4Ui1WYVk0ZG56cUxPZ3V4Zw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "nowy rok",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9SXYXSuzcIRoCkBlSudlteNlCSTL8FqoJgN5UIdCoTCcyPXAdZaOj8NlIg0w",
+    "source": "TVN24",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Od Sydney po Nowy Jork. Tak świętowali mieszkańcy różnych zakątków świata",
+        "source": "TVN24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9SXYXSuzcIRoCkBlSudlteNlCSTL8FqoJgN5UIdCoTCcyPXAdZaOj8NlIg0w"
+      },
+      {
+        "title": "Ewakuacja przed pokazem fajerwerków. Ludzie uciekali w popłochu",
+        "source": "WP Turystyka",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSch6sK8jbYENDH4WTY7kDFsVd6hW0FnEsXnbeE5y7OkxvSeh-QRoHdnGPoe0c"
+      },
+      {
+        "title": "Przywitali Nowy Rok jako pierwsi. Wśród nich mieszkańcy osady Poland",
+        "source": "PolsatNews.pl",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRSF6v2EAsjV9IQAiOY6EY7N88NiKeOe7hF-TFnGUmwjKVpVOzcZ6Whxmmm0A"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "2af737aca6a12f45",
+  "created_at": "2027-01-01T09:16:47.435323+05:30"
+}

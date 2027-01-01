@@ -1,0 +1,89 @@
+{
+  "title": "L'Europe face aux défis politiques et sécuritaires en 2027",
+  "description": "Alors que l'année 2027 s'ouvre, l'Europe se prépare à une période électorale cruciale sous la présidence lituanienne, marquée par des enjeux budgétaires et sécuritaires majeurs.",
+  "category": "Politique internationale",
+  "image_query": "European Union flag, European Parliament, European political landscape",
+  "keywords": [
+    "Europe 2027",
+    "présidence lituanienne Europe",
+    "élections Europe 2027",
+    "avenir de l'Europe"
+  ],
+  "paragraphs": [
+    "L'année 2027 s'annonce comme une période charnière pour le continent européen. Selon le journal Libération, la Lituanie entame une présidence jugée décisive, devant naviguer entre des questions budgétaires complexes et les enjeux liés à la situation en Ukraine.",
+    "Le climat politique est également sous tension, le journal l'Opinion qualifiant 2027 d'année électorale à haut risque pour l'Europe. Dans ce contexte, Emmanuel Macron a profité de ses derniers vœux pour appeler à une Europe plus unie, forte et souveraine, comme le rapporte BFM."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    6,
+    8,
+    9
+  ],
+  "sources": [
+    {
+      "title": "l'Opinion - 2027, année électorale à haut risque pour l’Europe - l'Opinion",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGJSY2h4R1hqenJpU1FmY1EwVXVSMzlYSFVzc2c4Zl9SbEJPLUozcWpsMGZIUFNKUGxOSjhUc2FCQ2ZpS3d1N2c2RWlHWGNEeGRCX0p0TWFqcFA1S1o1VlpPdHh4aS1QNl9FcS1FZ2ZpWjlfLUx6NE1BNlNsRWZheWpZVDdFOEtrbG94VnRpSQ?oc=5"
+    },
+    {
+      "title": "Libération - Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe - Libération",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOeXZwZkJHM0wzVzNfWGhDa2UtT1kwNnBGSFIxcms3Z1VUYUp1TGhtOG5XVjMwLXVILWRRdUFsUWJialpHSC1lZjljbHEzOS1mXzl6Vk1RWS1zaFV6ak92TUxEQmo0bms3RmlWc2NkRWgtUmlMMlJONXhscmNlWTA5M0htSmNEZWhTVUw5NFF0VVQ4LXZJZGtPNzI4RHlsWG53elBjay0zNmdQT0tWLU95TS01QThPOE1HUDg4OFFxaFZKNUhZa1BZcWVRZ041MU5adjBSMm5LbDgwWHExYmQ5dlpXWVdsMHMzWVpoZWl4cVA1M2M2a2l1eC1YQjFSVmx3TEZRcnl0RQ?oc=5"
+    },
+    {
+      "title": "BFM - Emmanuel Macron appelle à une Europe \"plus unie, forte et souveraine\" lors de ses derniers vœux - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRXU5dTgwSnVSZG4wbEJaTi1FMFB1dG5NS0hza2RXZm1SMElGam0wTFFDNkZvUUlwc05vdWNpclR0NXVrcEwybzAzSmV2cXEwZW56TXRxOGk4TVVSaFFBYlZRd3VRaXJkYlNGdi03c2dHZkl6WFFMMHdYYmZBUGs2dGU3WThMd2VKT2xFSDZBQThyeUMxOFJQMGk4MnpQUy00bHhsV0VTU2hhR3JEckdLLWtsaGY3dmtTNDU0LWVRdktJSW5Pay03a1NsMEZyc1NQamVHVk9YVHlCMnVyVXJKZllIcGhzZw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "europe",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 17:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_AEoXVbyv2SjWtUMyIl424ty52Wsg1OBbrtI8t2kFSXC2aXYvLwWHz60g44Q",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Russia-Ukraine war: New year ceasefire appears to hold",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_AEoXVbyv2SjWtUMyIl424ty52Wsg1OBbrtI8t2kFSXC2aXYvLwWHz60g44Q"
+      },
+      {
+        "title": "Trump and Putin discuss final steps of fragile holiday truce",
+        "source": "Axios",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3hGUf2NYmDg1h_dTlCV_O_sDhRdlfSo5Xp6715wbXzHlGvZR05jcoIeiRSEY"
+      },
+      {
+        "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+        "source": "DW.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNipmX-YR2UxySGU_2OwKzXruxDg30CO9-firEklDkP5j8E-c2YY2loctfR5E"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "d137869505452881",
+  "created_at": "2027-01-01T09:17:22.049117+05:30",
+  "image": {
+    "path": "images/d137869505452881.jpg",
+    "image_version": 18,
+    "alt": "L'Europe face aux défis politiques et sécuritaires en 2027",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "xAI-এর নতুন Grok 5 কৃত্রিম বুদ্ধিমত্তা নিয়ে আলোচনা",
+  "description": "xAI তাদের নতুন Grok 5 কৃত্রিম বুদ্ধিমত্তা মডেলের ক্লোজড বিটা সংস্করণ উন্মুক্ত করেছে, যা ১.৮ ট্রিলিয়ন প্যারামিটার বিশিষ্ট।",
+  "category": "Technology",
+  "image_query": "Grok AI logo, Elon Musk xAI technology, artificial intelligence neural network",
+  "keywords": [
+    "Grok 5",
+    "xAI",
+    "কৃত্রিম বুদ্ধিমত্তা",
+    "Grok 5 বিটা সংস্করণ"
+  ],
+  "paragraphs": [
+    "xAI তাদের নতুন কৃত্রিম বুদ্ধিমত্তা মডেল 'Grok 5'-এর ক্লোজড বিটা সংস্করণ উন্মুক্ত করেছে। বিভিন্ন সূত্রের দাবি অনুযায়ী, এই মডেলে ১.৮ ট্রিলিয়ন প্যারামিটার ব্যবহার করা হয়েছে, যা পূর্বের মডেলের তুলনায় উল্লেখযোগ্যভাবে উন্নত।",
+    "ইলন মাস্কের মালিকানাধীন এই প্রযুক্তিটি নিয়ে বিভিন্ন মহলে আলোচনা চলছে। ট্রেডার্স ইউনিয়নের তথ্য অনুযায়ী, মাস্ক দাবি করেছেন যে Grok 5 কৃত্রিম বুদ্ধিমত্তা এবং সুপার ইন্টেলিজেন্সের ক্ষেত্রে শীর্ষস্থানে রয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "spacexsi.com - Introducing Grok 5 | SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "title": "Traders Union - Elon Musk: Grok 5 is not nerfed and ranks #1 for AI/SI work",
+      "url": "https://tradersunion.com/news/market-voices/show/4929266-grok-ai-si-score/"
+    },
+    {
+      "title": "CEO Economy - xAI opens closed beta of 1.8 trillion-parameter Grok 5, doubling prior benchmark score",
+      "url": "https://ceoeconomy.com/article/xai-opens-closed-beta-of-1-8-trillion-parameter-grok-5-doubling-prior"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "grok 5",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAmP5pGi7RD2p7rU94YM4WTv2Irh2fPncKKYiGrHFDt3GlNNZogbmMv1V3kw",
+    "source": "spacexsi.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+        "source": "spacexsi.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAmP5pGi7RD2p7rU94YM4WTv2Irh2fPncKKYiGrHFDt3GlNNZogbmMv1V3kw"
+      },
+      {
+        "title": "Elon Musk: Grok 5 is not nerfed and ranks #1 for AI/SI work",
+        "source": "Traders Union",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhe8yPTGpfGCk8oiF50n1LSYX6_ceGCN9HznfMimBoviICvlnv-RKoiaqcatU"
+      },
+      {
+        "title": "xAI opens closed beta of 1.8 trillion-parameter Grok 5, doubling prior benchmark score",
+        "source": "CEO Economy",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHGd-0K8JIr5BgD7RY2RPk59P_cMDRTkr-05IPPGOdB05litlVyLPLX7BjctE"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "fd9b99db6e835f72",
+  "created_at": "2027-01-01T09:17:56.132306+05:30",
+  "image": {
+    "path": "images/fd9b99db6e835f72.jpg",
+    "image_version": 18,
+    "alt": "xAI-এর নতুন Grok 5 কৃত্রিম বুদ্ধিমত্তা নিয়ে আলোচনা",
+    "source": "spacexsi.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}

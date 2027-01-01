@@ -1,0 +1,102 @@
+{
+  "title": "Silvester-Unfälle und tragische Ereignisse zum Jahreswechsel",
+  "description": "Berichte über tödliche Unfälle und Verletzungen durch Feuerwerkskörper sowie ein schweres Busunglück in der Türkei prägen die Nachrichtenlage zum Jahreswechsel.",
+  "category": "Nachrichten",
+  "image_query": "fireworks, emergency medical services, accident scene",
+  "keywords": [
+    "Silvester Unfälle",
+    "Feuerwerkskörper Verletzungen",
+    "Busunglück Türkei Silvester",
+    "Silvester Sicherheit",
+    "Böllerunfälle"
+  ],
+  "paragraphs": [
+    "Zum Jahreswechsel kam es zu verschiedenen tragischen Vorfällen. Wie unter anderem n-tv und Die Zeit berichten, gab es in Deutschland einen tödlichen Unfall im Zusammenhang mit Feuerwerkskörpern. Zudem warnen Mediziner eindringlich vor den Gefahren durch Böller; Chirurgen berichten von zunehmend schweren Verletzungen, die häufig Amputationen von Fingern oder Händen erforderlich machen.",
+    "International ereignete sich ein schweres Unglück in der Türkei, bei dem ein Reisebus auf einer vereisten Straße verunglückte. Laut Berichten von RTL, WEB.DE, der Berliner Morgenpost und der MOPO kamen dabei mindestens 23 Menschen ums Leben. Unabhängig davon gab es in Deutschland weitere Berichte über ein eingestürztes Haus in Leverkusen, das ebenfalls mit Sicherheitsmaßnahmen für Silvester in Verbindung gebracht wurde."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "BR - Verletzungen durch Feuerwerkskörper an Silvester – Ärzte warnen",
+      "url": "https://www.br.de/nachrichten/bayern/verletzungen-durch-feuerwerkskoerper-an-silvester-aerzte-warnen,VfJ6Aol"
+    },
+    {
+      "title": "ARD Mediathek - MDR aktuell live - Verletzt durch Silvesterböller: Wovor ein Notfallmediziner warnt - hier anschauen",
+      "url": "https://www.ardmediathek.de/video/mdr-aktuell-live/verletzt-durch-silvesterboeller-wovor-ein-notfallmediziner-warnt/mdr/Y3JpZDovL21kci5kZS9iZWl0cmFnL2Ntcy80OTI4NDJkZi0yYzAyLTRmY2UtOTI4NC1mYjg4NTljZmM2MTk"
+    },
+    {
+      "title": "FOCUS online - „Somit sind wir häufig auch nicht mehr in der Lage, die Hände und Finger überhaupt zu retten, sondern können nur noch amputieren.“",
+      "url": "https://www.focus.de/gesundheit/ratgeber/boellerunfaelle-werden-laut-chirurgin-immer-schlimmer-sind-haeufig-nicht-mehr-in-der-lage-haende-und-finger-zu-retten-sondern-koennen-nur-noch-amputieren_a8c88f2b-2484-4e4b-9056-74e2bae1f3ad.html"
+    },
+    {
+      "title": "DIE ZEIT - Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester - DIE ZEIT",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3FyUDN0OVBTaVZsb1NfZl9PcTg2bGNXZ2pRb01hQnl5NnRuTV8xenpjNVlZaE14MmxNb29nRHhHNkRnNVRwUUNZZUg2UFkySlQ0Ylp4R01fWFBPMFVsNXN0aXpkVWVuRWRoQWhPQUVVMmkzeTB5N1N2QkVCWWpSNjEtaVljelk?oc=5"
+    },
+    {
+      "title": "n-tv.de - Feuerwerkskörper aus Deutschland: Tödlicher Silvester-Unfall trotz Böllerverbots in den Niederlanden - n-tv.de",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTERvTktySm5aRlVfLTVYZUlLZzlndTJHUUdVRjJhSWw1eEdKaUIxVnFLWlNwX0lVNXBUYnRFZmhWYW9HcW1BQWFUQVcteUNpQnJnU0VweHJZYUN4Z1R6VFlZZWpuM2ZDVzBvOVRVRm1sMUVGY2tkaGw3VkNkWnI3dkdZS3dHd3d3eS1NcjFyb1VSbnpmal9mOVhzU19iQ2JPUmt3Vmt5cl9HUDJmdzhSNnV4RQ?oc=5"
+    },
+    {
+      "title": "RTL.de - Türkei: 23 Tote bei Reisebus-Unglück auf vereister Straße – Silvester-Reise endet fatal - RTL.de",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVU5JNzNwMDBOS2V3TnI4NEtHdjRlbm9TeTBaNkJ4TjY3V1pEdlpid3diXzBQRXVWclU1VXpBVnRnOGRtd25KdWNxcHBld2FEbjl6NUxHTFB3b0hfUmZoUHgtRVhQUl9tdURjRE1MbEI3cXlnS215UGhFNmZnLUh1QzFIUnptQmllUDFHdnI3SF9BQ3JUUEROa2JFNHdQWndtYzJKMlpkRFQ2X0VXMk1vSG5UXy1udy10djZfVzd6eHhlUktTdWc?oc=5"
+    },
+    {
+      "title": "WEB.DE - Bus stürzt in die Tiefe – Silvesterreise in Türkei endet tödlich - WEB.DE",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOEVNNEFzZHcwaUhaSEQzSjdRSTB5c1l0aTZpRUh4aFdhX3U5RG9SaU9XVUxuMHg0T1g5dGtva1ZfSjZrR3dFaE9QTVVhanZSdE1EV1c2d3U0RnRJT2JmbGhDMmg4UVpNSVV6WndNT1R3eDNhS1Y4cUVGdEo3ZG9ZaWwzN194eHJaeUFsOXoyUVh5QV9sT18tRDI0cVFzVTF5aTZSbWE1bXZCd3EyTUNpM2t6U3ZWeDQ?oc=5"
+    },
+    {
+      "title": "Berliner Morgenpost - Türkei: Reisebus stürzt 50 Meter in die Tiefe – mindestens 23 Tote - Berliner Morgenpost",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObVExYzN2bUs1SlhFTGxqU09fR183b3p0Q05UTjZfbTdpYndjWDJmMzNxNVV4enBoSFVtS1RpZjhZbk12ekxEVTQ2S1hnTWdVR0NEenJWdi1sZm5rRktYRTctSTdWU2lheWdDQjBhTG9HZXY3cHBMZG9hQ05RSmlzU0NBQTVoUjR1UDJQMzdERUpwcG1FeHM5STYwVVBWbGl2X2ZxUzB6dFZVX1o4bU1zMk5nVEdXcTYwX2gwdVU5enllcldHdmFpSmFVanJ2UQ?oc=5"
+    },
+    {
+      "title": "MOPO - Silvesterreise endet in Katastrophe: 23 Tote in der Türkei - MOPO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2tSc2V4LVZ1UUNoRWN5cnpoWWFTYkpNeHA2aGxPOUVzM3FFX1hjYmFSTXVULXhSeHFUc2wzalhFVDhnZE1Hek43dnpGellKc05lSjBLZnpobm5KZ3J0SzcxVmhwelBoR3pHcmJ4ZDNCQkJKaENvbndfVmhLaU15QXlta3lVeDkyY2toOUtadGZrQjRLQXVSZ09uLUxEU2pxbFV5R2xMb3ZRdmI3ZTZnWA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "silvester tote",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Thu, 31 Dec 2026 17:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOxyq4XV363hnz_-GMyLNJN4chvdQORd3i15xplLjiUgYCx0O5kk5TRyEm_80",
+    "source": "BR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Verletzungen durch Feuerwerkskörper an Silvester – Ärzte warnen",
+        "source": "BR",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOxyq4XV363hnz_-GMyLNJN4chvdQORd3i15xplLjiUgYCx0O5kk5TRyEm_80"
+      },
+      {
+        "title": "MDR aktuell live - Verletzt durch Silvesterböller: Wovor ein Notfallmediziner warnt - hier anschauen",
+        "source": "ARD Mediathek",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpDiBzuGvHeLY_VfnnoBBH2_vjyyWBZFZk_8S4n4T5yTPMvBKScBV13FMcSSs"
+      },
+      {
+        "title": "„Somit sind wir häufig auch nicht mehr in der Lage, die Hände und Finger überhaupt zu retten, sondern können nur noch amputieren.“",
+        "source": "FOCUS online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzCPzEulQABkprlhgXVHLMogIaGaP8dJ7D1VOYJOvInSI-ADwIvxGigazPq_g"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "2b75450396124a6d",
+  "created_at": "2027-01-01T09:17:13.219943+05:30"
+}
