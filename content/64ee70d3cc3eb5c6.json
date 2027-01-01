@@ -1,0 +1,89 @@
+{
+  "title": "New Year's Eve in Vancouver: Transit Updates and Event Status",
+  "description": "As Vancouver rings in 2027, residents can access free public transit services, though official downtown fireworks remain off the schedule for the eighth consecutive year.",
+  "category": "News",
+  "image_query": "Vancouver city skyline night, public transit bus, New Year's Eve celebration",
+  "keywords": [
+    "New Year's Eve Vancouver",
+    "TransLink free transit",
+    "Vancouver New Year's Eve fireworks",
+    "Vancouver public transit schedule"
+  ],
+  "paragraphs": [
+    "Vancouver residents ringing in 2027 were provided with free public transit services across the region, as confirmed by TransLink and reported by CBC. The initiative aimed to support road safety throughout the New Year's Eve celebrations.",
+    "Despite the transit availability, the city did not host official fireworks in the downtown core, marking the eighth consecutive year without the traditional display. While various local events were planned, the absence of a centralized municipal fireworks show remained a notable feature of the city's holiday landscape."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    6
+  ],
+  "sources": [
+    {
+      "title": "CBC - Free public transit, extended service across much of B.C. this New Year's Eve",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/2026-new-years-eve-bc-public-transit-road-safety-9.7457739"
+    },
+    {
+      "title": "Langley Advance Times - TransLink offers free New Year’s Eve service",
+      "url": "https://langleyadvancetimes.com/2026/12/29/translink-offers-free-new-years-eve-service/"
+    },
+    {
+      "title": "Daily Hive - No New Year's Eve fireworks in Downtown Vancouver for eighth straight year - Daily Hive",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWTdLWFFxWHUwQ0kzRDc2Q21ObGVmYnZlRU5UM0xYYnY5VVUwV2FrYjRGZ3NkSEthMHNtQWFZUkNXaS01dlZ4Ykl6Yk40VW1QZ3E0djhsLVh3YVdzX050MXFzRlVtMGRhanc3bkZzQU1YYlJVZ3NyaUg1eGtJWi1vc1VkejFaODlLNDJVTUdCRzJNREk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "new year countdown vancouver bc",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhrXcDi_uaLUVz0PMXB2FYdc7twdgdr8ZiPzScyKvc0BlWqf5hBWNnMzV5C7o",
+    "source": "CBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Free public transit, extended service across much of B.C. this New Year's Eve",
+        "source": "CBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhrXcDi_uaLUVz0PMXB2FYdc7twdgdr8ZiPzScyKvc0BlWqf5hBWNnMzV5C7o"
+      },
+      {
+        "title": "TransLink offers free New Year’s Eve service",
+        "source": "Langley Advance Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvow0TyQyAOWQvzFnCiBl-3hts4KES3WLNbBCi_8Rlo_TCjjgCPW-7GFQak_M"
+      },
+      {
+        "title": "Nanaimo bus hours extended for New Year’s Eve, RCMP say they will be vigilant",
+        "source": "Nanaimo News Bulletin",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8jvalgrNDJY1N-7sB8D2V97dnVGC2O1bPOVrEOFjNYd2AXoKTrUwqcjgxeic"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "64ee70d3cc3eb5c6",
+  "created_at": "2027-01-01T18:16:45.565867+05:30",
+  "image": {
+    "path": "images/64ee70d3cc3eb5c6.jpg",
+    "image_version": 18,
+    "alt": "New Year's Eve in Vancouver: Transit Updates and Event Status",
+    "source": "CBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

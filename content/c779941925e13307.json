@@ -1,0 +1,66 @@
+{
+  "title": "Accident sur la RN165 : trois gendarmes percutés lors d'une intervention liée à un sanglier",
+  "description": "Trois gendarmes ont été percutés par une voiture sur la RN165 dans le Finistère alors qu'ils intervenaient sur un accident impliquant un sanglier.",
+  "category": "Faits divers",
+  "image_query": "gendarmerie vehicle road accident warning lights",
+  "keywords": [
+    "accident sanglier RN165",
+    "gendarmes percutés Finistère",
+    "accident Quimperlé",
+    "sanglier route"
+  ],
+  "paragraphs": [
+    "Trois gendarmes ont été percutés par une voiture sur la RN165, dans le département du Finistère, alors qu'ils étaient en intervention suite à un accident impliquant un sanglier, selon les informations rapportées par Ouest-France et Le Télégramme.",
+    "Les circonstances précises de cet accident survenu à Quimperlé ont nécessité l'intervention des secours, la circulation ayant été impactée sur cet axe routier."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - Ils sont appelés pour un accident avec un sanglier : trois gendarmes percutés par une voiture sur la RN165 en Finistère",
+      "url": "https://www.ouest-france.fr/faits-divers/accidents/ils-sont-appeles-pour-un-accident-avec-un-sanglier-trois-gendarmes-percutes-par-une-voiture-sur-la-rn165-en-finistere-424683f4-05c9-11f2-8f3f-4b9fb244b22a"
+    },
+    {
+      "title": "Le Télégramme - Appelés pour un accident avec un sanglier sur la RN165, trois gendarmes percutés par une voiture à Quimperlé",
+      "url": "https://www.letelegramme.fr/finistere/quimperle-29300/la-circulation-coupee-sur-la-rn165-a-quimperle-en-raison-dun-accident-7187782.php"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sanglier",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 1 Jan 2027 03:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5bo1zBDLNlIaA4NWnTdOIoX9d36tRDuoYEiLVCJfoYk6cxOKDZunDjcfl81w",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ils sont appelés pour un accident avec un sanglier : trois gendarmes percutés par une voiture sur la RN165 en Finistère",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5bo1zBDLNlIaA4NWnTdOIoX9d36tRDuoYEiLVCJfoYk6cxOKDZunDjcfl81w"
+      },
+      {
+        "title": "Appelés pour un accident avec un sanglier sur la RN165, trois gendarmes percutés par une voiture à Quimperlé",
+        "source": "Le Télégramme",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCxM9aZddAf-hTkalMFJFqdpvJa3LfDXQQQwgOeae4uyUIxclrdJGJsjlye2M"
+      },
+      {
+        "title": "Ils sont appelés pour un accident avec un sanglier : trois gendarmes percutés par une voiture sur la RN165 en Finistère",
+        "source": "maville.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFjdGHf4MdRTONJPv07SaofgHoHL_RZd7mbiqHvGAJTKe_QQ8KcSZI-2HvfRM"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "c779941925e13307",
+  "created_at": "2027-01-01T18:08:00.403104+05:30"
+}

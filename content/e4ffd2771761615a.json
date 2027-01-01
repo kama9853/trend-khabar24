@@ -1,0 +1,100 @@
+{
+  "title": "Datadog : incident de sécurité résolu après une fuite d'identifiants",
+  "description": "La société de cybersécurité Datadog a confirmé une fuite d'identifiants d'un employé ayant affecté certains comptes de son réseau de partenaires, assurant que le problème est désormais résolu.",
+  "category": "Cybersécurité",
+  "image_query": "Datadog logo, cybersecurity, data breach, server room",
+  "keywords": [
+    "Datadog",
+    "incident de sécurité Datadog",
+    "fuite de données Datadog",
+    "cybersécurité",
+    "réseau de partenaires Datadog"
+  ],
+  "paragraphs": [
+    "La société de cybersécurité Datadog a confirmé avoir été victime d'un incident de sécurité impliquant l'accès non autorisé aux données de certains membres de son réseau de partenaires. Selon l'entreprise, cet accès a été rendu possible par la fuite des identifiants d'un employé.",
+    "Suite à cet événement, Datadog a annoncé que le problème avait été identifié et remédié. Malgré cette résolution, l'annonce de la brèche a entraîné une baisse du cours de l'action de la société sur les marchés financiers, dans un contexte de vigilance accrue concernant la sécurité des systèmes informatiques."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    7,
+    8,
+    11
+  ],
+  "sources": [
+    {
+      "title": "marketscreener.com - Datadog confirms that the leak of an employee's credentials affected some Datadog Partner Network accounts and says the issue is remediated",
+      "url": "https://www.marketscreener.com/news/datadog-confirms-that-the-leak-of-an-employee-s-credentials-affected-some-datadog-partner-network-ac-ce7959d9da81f525"
+    },
+    {
+      "title": "Seeking Alpha - Datadog reports security incident involving partner data (DDOG)",
+      "url": "https://seekingalpha.com/news/4687859-datadog-reports-security-incident-involving-partner-data"
+    },
+    {
+      "title": "Zonebourse Suisse - La société de cybersécurité Datadog affirme avoir résolu un problème touchant son réseau de partenaires après la fuite d’identifiants d’un employé - Zonebourse Suisse",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWDd5alA4bXB1VFU1dG5nQ01ISGI5Vk9NWVJkUGRLVWZFTml0cmtlVlk1TXNaY2lqMEtyQy0wQzhLSE5PbGJ3YW5xSnpGRTR1TXRPaFFFTVdNaFVGVV9HdWdKR0o1ZkhBQUpFSkx3QVVYcmZnMUJhaHl2YVNGaGdUbE1uUWhhdVRnVGVLQTNvWG8yMjVIOUNXSklQUV9LM1FvREJkOHhCaWVOMWt6b3lETHBNa2tNOExZWm1JbDZaX2U5R2pKLTdvbkdGNHhqZ05ZdDRrWnd2RE9aVUV5NDZETkFWTlZCY0V5alhyNlUxMzBkZw?oc=5"
+    },
+    {
+      "title": "Économie Matin - Datadog confirme un incident de sécurité dans son réseau de partenaires - Économie Matin",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSUxrV3JhNFhrMWVtVVlWUDBCMWktNFdpNnFqcmpFME5EekNOY1ZOR1NWWFJwRkNMUVdiYVVwSjY2eVpGUzNOb0JMMjV3Z0NpMk91LU9fVGtSaXVVT3ZOUnVxdGs0NkpjQldhMXBRcm80UjFFUDgxcWY3T1RzaFVUWTVRM3VMaHNxTFRKY2hoTFBxUG9ySVNTSw?oc=5"
+    },
+    {
+      "title": "Boursorama - La société de cybersécurité Datadog affirme que le problème lié à son réseau de partenaires a été résolu après - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNSy13VmFZNFRtVmFiRXRhbW9JV09JOFhqVmhCSW9ObHZIMk4tTE1mRmhRR0wzckVqenpRQnlTRnBjV05hbHlBbEpzTFpMTVBLSW1BRWd0b1c2MGg5MGdWVVpaczRvT1UzTjUzMG9hREM2OG85WHN6ZWpGVzZxd3lnRmtqenZhQlUzMGVjSnpObEFJX25naVF4WVp2V1lsQzlLS0p4WHFQNVlPcjN4Z1Z4aXlocTNqRWpFaS1fU0JnSExzTFRndm95WHBJUE5TTVotbENOZTVUZnhwS0YwajBtZ0VrSFpqcUdPcWwzXzhRS2lhSTd3UE1wTU1VaXBOc1NnN2ozWTFTSHhSd3hvdnlEanV5VmpLTmRXbk1JdUpvemUzeXBMcm1nYmhCY2s4TVM3V3dJVjZjWHpOZTdMNURLQmh6Q0JUdzVlLVRN0gHQAkFVX3lxTE9TZEplSFdiLXpHakJ3RVgtazVxT3NOellMU0JOR0VMb0JpS25yeXI2QUloLXFmVzBXaVFsWFM5ZGxib0Z0aW0tazNmaEhycHQyLTU1TmY0WG1jM0F2SlhrVWtaZGs4OWJhSFVhQ1BYN0YtYUdXZTRMbEZDemh6ZS1LMFc4a1dxbTA1WThYdFZFUDRfWGdzYXFwaWxTUDZGZUR1Y2stUU0tU1BtdVB4QkZveXlxcE12SUwtb1hJZWxjWlRYYnhnbXNibHcyRnByOUNWbmQ3Q2thOUJVVmU5cXk4TmZxbFBmdDBtaEpuV1JpZURoT3JvalNNVlVhdDVBcTBTY0lWdjIxaTgtbndOdXZhSms5b1NsejNCVjNCQVhwektvUUJGNFJMRzVNTmRXZ2hrUUNyVXBNTEc1VWNxdmRjR0kzQ0w2VjB3amdtMDhYRQ?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "datadog",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcbAPn70nlALlTbix5FejvzPSYmFKN6g3-RNtIzTDQqS1Y0eE3YxRDvuosFL8",
+    "source": "marketscreener.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Datadog confirms that the leak of an employee's credentials affected some Datadog Partner Network accounts and says the issue is remediated",
+        "source": "marketscreener.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcbAPn70nlALlTbix5FejvzPSYmFKN6g3-RNtIzTDQqS1Y0eE3YxRDvuosFL8"
+      },
+      {
+        "title": "Datadog reports security incident involving partner data (DDOG)",
+        "source": "Seeking Alpha",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS752b6oMSZWc24DLisMkUe7N1yRsh2T5tvLz6UoKXvCYnc8j_5UgvT44Bc2OA"
+      },
+      {
+        "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+        "source": "Yahoo Finance",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA9GEHSL6p2423ceiOGoghF1CEVhxa39fehgoRUXtx8ruRv7hN8GaHKl8B9kc"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "e4ffd2771761615a",
+  "created_at": "2027-01-01T18:11:54.295000+05:30",
+  "image": {
+    "path": "images/e4ffd2771761615a.jpg",
+    "image_version": 18,
+    "alt": "Datadog : incident de sécurité résolu après une fuite d'identifiants",
+    "source": "marketscreener.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 224,
+    "original_height": 224,
+    "output_width": 224,
+    "output_height": 224
+  }
+}

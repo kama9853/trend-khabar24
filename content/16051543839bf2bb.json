@@ -1,0 +1,71 @@
+{
+  "title": "京都市バスで乗客の閉じ込め事案が発生、車内点検ミスが原因",
+  "description": "京都市バスの終点にて、車内で寝ていた女性乗客が閉じ込められる事案が発生しました。市側は「車内点検ミス撲滅宣言」を発表する中で起きた今回の事態について報告しています。",
+  "category": "社会",
+  "image_query": "Kyoto City Bus, public transportation, bus interior",
+  "keywords": [
+    "京都市バス",
+    "閉じ込め",
+    "車内点検ミス",
+    "京都新聞"
+  ],
+  "paragraphs": [
+    "京都新聞などの報道によると、京都市バスの終点において、車内で就寝していた女性乗客が閉じ込められる事案が発生したことが分かりました。",
+    "京都市交通局は現在「車内点検ミス撲滅宣言」を掲げて対策に取り組んでいる最中であり、今回の事態を受けて再発防止が改めて求められています。"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "京都新聞デジタル - 京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中",
+      "url": "https://www.kyoto-np.co.jp/articles/-/1853706"
+    },
+    {
+      "title": "UQライフ - 【速報】京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中",
+      "url": "https://portal.uqmobile.jp/detail/1/2/5/10406_5_r_20261231_1798728141849944"
+    },
+    {
+      "title": "Yahoo!ニュース - 京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中 （京都新聞）",
+      "url": "https://news.yahoo.co.jp/articles/dca63287e4ba47cb04cb4d59aa2fe87379e6f5a5"
+    }
+  ],
+  "published": false,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "京都新聞",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-T9HSQ7h0mLv0eMYIK4tOm2Rru7aSjmDgZZxqddiR9zTKQQEoeR-oS18-SBU",
+    "source": "京都新聞デジタル",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中",
+        "source": "京都新聞デジタル",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-T9HSQ7h0mLv0eMYIK4tOm2Rru7aSjmDgZZxqddiR9zTKQQEoeR-oS18-SBU"
+      },
+      {
+        "title": "【速報】京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中",
+        "source": "UQライフ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4Ga8UmR4ePYG4GQN2QE0Ptrv1Dw9sTOW-YdGfqa4gCRQUgFNdiTxbiaszR_0"
+      },
+      {
+        "title": "京都市バス、終点で寝ていた女性乗客を閉じ込め 「車内点検ミス撲滅宣言」発表中 （京都新聞）",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtN0SSpq0mUjZ9HVee-pXmCAfsMY6bJ1R74-YHZGAVQoGkiawpZFYr5tLQvs"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "16051543839bf2bb",
+  "created_at": "2027-01-01T18:19:31.935165+05:30"
+}

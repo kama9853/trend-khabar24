@@ -1,0 +1,84 @@
+{
+  "title": "चटगांव के पहाड़तली में भीषण आग, 12 घर जलकर राख",
+  "description": "बांग्लादेश के चटगांव स्थित पहाड़तली इलाके में लगी भीषण आग से 12 घर जलकर खाक हो गए। स्थानीय प्रशासन ने प्रभावित परिवारों को सहायता का आश्वासन दिया है।",
+  "category": "World News",
+  "image_query": "fire incident Chattogram Pahartali slum damage",
+  "keywords": [
+    "चटगांव आग",
+    "पहाड़तली आग की घटना",
+    "बांग्लादेश में आग",
+    "चटगांव समाचार"
+  ],
+  "paragraphs": [
+    "बांग्लादेश के चटगांव स्थित पहाड़तली इलाके में एक भीषण आग लगने की घटना सामने आई है। विभिन्न मीडिया रिपोर्ट्स के अनुसार, इस हादसे में 12 घर पूरी तरह से जलकर राख हो गए हैं।",
+    "घटना के बाद स्थानीय प्रशासन के प्रशासक ने प्रभावित परिवारों को हर संभव सहायता और उनके साथ खड़े रहने का आश्वासन दिया है। आग लगने के कारणों की जांच की जा रही है।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    3
+  ],
+  "sources": [
+    {
+      "title": "কালবেলা - পাহাড়তলীতে আগুনে ১২ ঘর ছাই, পাশে থাকার আশ্বাস চসিক প্রশাসকের",
+      "url": "https://www.kalbela.com/country-news/367175"
+    },
+    {
+      "title": "bhorerdarpan.com - চট্টগ্রামের পাহাড়তলীতে বস্তিতে আগুন, পুড়ল ১২ বসতঘর",
+      "url": "https://bhorerdarpan.com/archives/204309"
+    }
+  ],
+  "published": true,
+  "language": "hi",
+  "country": "India",
+  "geo": "IN",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "আগুন",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 04:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEQUEbt6RR8g5vDqDUpc7Diic21k_1af3Vb7t3trf5e8TwAx3C-CYQihCBQDI",
+    "source": "কালবেলা",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "পাহাড়তলীতে আগুনে ১২ ঘর ছাই, পাশে থাকার আশ্বাস চসিক প্রশাসকের",
+        "source": "কালবেলা",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEQUEbt6RR8g5vDqDUpc7Diic21k_1af3Vb7t3trf5e8TwAx3C-CYQihCBQDI"
+      },
+      {
+        "title": "চট্টগ্রামে চুলার আগুনে চার বসতঘর পুড়ে ছাই",
+        "source": "Ajker Patrika",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdj83qvmsCUx8KFizG1jo6Je0r0PhfnSTxOIakwi8-jflXhuAyguC3S1fu8QM"
+      },
+      {
+        "title": "চট্টগ্রামের পাহাড়তলীতে বস্তিতে আগুন, পুড়ল ১২ বসতঘর",
+        "source": "bhorerdarpan.com",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZKYl2s6Wu2qfbs7epDoMR9JdCZCbQoBXn0q5pxa0MPI0c5AMIYfRmyUWFgSU"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "7d83db951f1db143",
+  "created_at": "2027-01-01T18:16:19.633593+05:30",
+  "image": {
+    "path": "images/7d83db951f1db143.jpg",
+    "image_version": 18,
+    "alt": "चटगांव के पहाड़तली में भीषण आग, 12 घर जलकर राख",
+    "source": "কালবেলা",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

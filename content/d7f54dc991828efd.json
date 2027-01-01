@@ -1,0 +1,67 @@
+{
+  "title": "Tödlicher Unfall mit Kugelbombe in Karstädt",
+  "description": "In Karstädt in der Prignitz ist ein 31-jähriger Mann bei einem tragischen Unfall mit einer Kugelbombe in der Silvesternacht ums Leben gekommen.",
+  "category": "Nachrichten",
+  "image_query": "fireworks accident police investigation caution",
+  "keywords": [
+    "Karstädt",
+    "Kugelbombe",
+    "Silvester Unfall",
+    "Prignitz",
+    "Tödlicher Böllerunfall"
+  ],
+  "paragraphs": [
+    "In der brandenburgischen Gemeinde Karstädt kam es in der Silvesternacht zu einem tödlichen Zwischenfall. Wie unter anderem T-Online und die Berliner Morgenpost berichten, verstarb ein 31-jähriger Mann bei der Handhabung einer Kugelbombe.",
+    "Der Vorfall ereignete sich in der Region Prignitz. Weitere Details zu den genauen Umständen des Unglücks wurden von den Behörden bisher nicht weiter ausgeführt, jedoch bestätigten mehrere Medien den Tod des Mannes im Zusammenhang mit dem Einsatz des Feuerwerkskörpers."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    8
+  ],
+  "sources": [
+    {
+      "title": "T-Online - Silvester-Unglücke: Kugelbombe tötet 31-Jährigen, 39-Jähriger stirbt in Niedersachsen",
+      "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101599344/brandenburg-kugelbombe-toetet-31-jaehrigen-in-karstaedt.html"
+    },
+    {
+      "title": "Berliner Morgenpost - Silvesterparty in Brandenburg endet tödlich: Mann zündet Kugelbombe – und stirbt - Berliner Morgenpost",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdk13WDBsdElGQlBsT2liWjIwSGFwOVZvVkFLYWdhMUhaZ0FJUHVfYkZBNDEtRU9PcmhMRW13ZEhReWY4ejlYS1lSbGtBWWxZc3FYam1ZVDZZaWtmUXVyMGdCeWpNS2MxWTBUb2YyZnNFSGhqZ29FTFRfR1FDTDdIVEdvck1wMk1NamZieW40Xzd5MHJORVZJVzdOMUxmZnB3dFMwbHRQTFNOUFFuNUZ5SjB1N01ONmFMMWZDVjdEaFZ3UFJOT1Z0bmR3SjgyY0hkMmRra0k1RQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "karstädt",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 1 Jan 2027 04:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxc-8pzn74mlHS-sQ-oxQd_1BAnnB13tIfqmS7D-US_FjpxGiy_IXzzyzZ94U",
+    "source": "WELT",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Neujahr: 31-Jähriger stirbt durch Kugelbombe – Minderjährige greifen Polizei an – Polizeichef „wütend“ ++ Liveticker",
+        "source": "WELT",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxc-8pzn74mlHS-sQ-oxQd_1BAnnB13tIfqmS7D-US_FjpxGiy_IXzzyzZ94U"
+      },
+      {
+        "title": "Silvester-Unglücke: Kugelbombe tötet 31-Jährigen, 39-Jähriger stirbt in Niedersachsen",
+        "source": "T-Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPFdyWOnW3Nq_gvBAEsmQnY6VnkPKpGsl7AYWLv0i-4KqurNaY6Lox47RsYAE"
+      },
+      {
+        "title": "Silvester 2026: Unfallkrankenhaus behandelt 20 Böllerverletzte in Berlin – Mann stirbt bei Pyro-Unfall in Brandenburg",
+        "source": "Der Tagesspiegel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWGslxwbP_LsLMpI6fMeeTnCEKp4JNuRqqnULUco3xMyBYzBpVOElxgt5Numw"
+      }
+    ]
+  },
+  "date": "2027-01-01",
+  "slug": "d7f54dc991828efd",
+  "created_at": "2027-01-01T18:09:18.524607+05:30"
+}
