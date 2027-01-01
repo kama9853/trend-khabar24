@@ -1,0 +1,84 @@
+{
+  "title": "Actualités à Vitré : changements au 1er janvier 2027",
+  "description": "Découvrez les dernières informations concernant Vitré, incluant les nouvelles règles pour le logement social et les prévisions météorologiques locales.",
+  "category": "Actualités locales",
+  "image_query": "Vitré France city street, Brittany landscape",
+  "keywords": [
+    "Vitré",
+    "logement social Vitré",
+    "météo Vitré",
+    "actualités Vitré"
+  ],
+  "paragraphs": [
+    "À compter du 1er janvier 2027, de nouvelles dispositions entrent en vigueur concernant l'accès au logement social dans le pays de Vitré, modifiant les procédures pour les demandeurs, selon les informations rapportées par Head Topics.",
+    "Par ailleurs, les services météorologiques ont établi les prévisions pour la ville de Vitré et ses environs pour cette journée du 1er janvier 2027, comme l'indique Ouest-France."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    3,
+    6
+  ],
+  "sources": [
+    {
+      "title": "Ouest-France - Météo. Quel temps est-il prévu à Vitré et ses environs le vendredi 1 janvier 2027 ? - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0pEVDJldkJ5aU5TdjhGUVRMaTVhQ0RwQVY0Ujd1cWxqTU5oald4bDdBbVI0NmtaV2hNWFYxY2ZaendnZ2VnQTZxYzNnX014ZVVkQUdzQ2tOUEFZc1BGR1NuQmZySm5wblNMSkFiYkY1eWJ5ejdQTld4bl9wWnp2b0xiS0J1MmFGNDdYRVhDalE3YXlYM3h4bTJHOVliQk5GRXRCOFI3eGFBTnl0Z1VUU2ljM1hVdnc?oc=5"
+    },
+    {
+      "title": "Head Topics - Logement social dans le pays de Vitré : ce qui change pour les demandeurs à partir du 1er janvier 2027 - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmZiMHo3S18wMDNGTDljdjkxN1UtQWY5MFNwdVpTUlBEMDhHdnhLODBhczJGeENzM2dhUkRKakVXTlZ1d2RETnl2N1d4UVdjU0VxaVAtclFZNXA4bFE2bTFyLVdqVDBEZXRBcXhCVjhGeWlfazVLZTZzNUtJZS0wWkh3TDYyVVVudUtraTZUREs1R2F3ZXZSWEpGVDU?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "vitré",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw3i9zY_RxYdo7pOAljOlWJi1scnYoOfKIud8jQIeiO6O6gILc0wzebYZ9VqA",
+    "source": "Actu.fr",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Accident près de Vitré : une voiture et une moto se percutent, deux blessés évacués par les pompiers",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw3i9zY_RxYdo7pOAljOlWJi1scnYoOfKIud8jQIeiO6O6gILc0wzebYZ9VqA"
+      },
+      {
+        "title": "Commentez sur l'article \"Le Journal de Vitré - Accident près de Vitré : une voiture et une moto se percutent, deux blessés évacués par les pompiers\"",
+        "source": "Actu.fr",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsgFceY5X4lQm-Hv_LGAurphO9504siFU2EZZdj3a_NJ3mpEAHOnTDrA72VuI"
+      },
+      {
+        "title": "Chabanière. Il réalise des armes « de A à Z » : Tristan, artisan en armurerie, a ouvert son atelier",
+        "source": "Le Progrès",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaQQWwC4G7_SvWoCpbjXyl4WkrfkFNoIVtFP_nBjbsCrlCxROU0ZbBWAPOgqg"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "747a3e31cc87642d",
+  "created_at": "2027-01-02T02:10:17.471219+05:30",
+  "image": {
+    "path": "images/747a3e31cc87642d.jpg",
+    "image_version": 18,
+    "alt": "Actualités à Vitré : changements au 1er janvier 2027",
+    "source": "Actu.fr",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Wettervorhersage für Polen: Warnungen vor starkem Wind",
+  "description": "Aktuelle Wetterinformationen für Polen: Während für Częstochowa Prognosen für das Jahr 2027 vorliegen, warnt der IMGW für den 2. Januar vor starkem Wind in der Region Schlesien.",
+  "category": "Wetter",
+  "image_query": "weather forecast Poland, wind warning, clouds and sky",
+  "keywords": [
+    "Wettervorhersage Polen",
+    "Wetter Częstochowa",
+    "Unwetterwarnung Schlesien",
+    "pogoda jutro",
+    "IMGW Wetterwarnung"
+  ],
+  "paragraphs": [
+    "Für den 2. Januar 2027 wurde vom polnischen Wetterdienst IMGW eine Warnung der ersten Stufe vor starkem Wind für die Region Schlesien herausgegeben, wie das Portal 'Tylko Śląsk' berichtet. Die Warnung betrifft unter anderem die Städte Katowice, Gliwice und Sosnowiec.",
+    "Unabhängig davon berichtet 'Życie Częstochowy i powiatu' über allgemeine Wetterprognosen für den Beginn des Jahres 2027 in der Stadt Częstochowa."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Życie Częstochowy i powiatu - Jaką pogodą przywita nas 2027 rok? Jest prognoza dla Częstochowy",
+      "url": "https://zycieczestochowy.pl/jaka-pogoda-przywita-nas-2027-rok-jest-prognoza-dla-czestochowy/"
+    },
+    {
+      "title": "Tylko Śląsk - Pogoda na jutro, sobota 02.01: Katowice, Gliwice, Sosnowiec. Ostrzeżenie IMGW 1. stopnia, silny wiatr",
+      "url": "https://tylkoslask.pl/pogoda-na-jutro-katowice-gliwice-sosnowiec-02-01-2027/"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "pogoda jutro",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 1 Jan 2027 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoV9R8Hxda0krseix7r1puG4kD1Zg7tww0JXN6b22i2YjdNBrxgAaTZIJ5P_A",
+    "source": "Życie Częstochowy i powiatu",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jaką pogodą przywita nas 2027 rok? Jest prognoza dla Częstochowy",
+        "source": "Życie Częstochowy i powiatu",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoV9R8Hxda0krseix7r1puG4kD1Zg7tww0JXN6b22i2YjdNBrxgAaTZIJ5P_A"
+      },
+      {
+        "title": "Pogoda na jutro, sobota 02.01: Katowice, Gliwice, Sosnowiec. Ostrzeżenie IMGW 1. stopnia, silny wiatr",
+        "source": "Tylko Śląsk",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgmGn7XxkKGyBWgwVy4Uq0bmMPYMqF0PlF8iQ99Pm_8OhAfqpPP2cYHlyic8k"
+      },
+      {
+        "title": "Pogoda Bielsko-Biała, Cieszyn 01.01.2027 (piątek): częściowe zachmurzenie, od 1°C do 5°C",
+        "source": "Tylko Śląsk",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYg11J3o_sVGhhWcGSZ9HNVAmPmW1cgna3G49kKAZkYdba0ipmIH5oFaWnlww"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6fb073499b4fd785",
+  "created_at": "2027-01-02T02:09:08.244166+05:30",
+  "image": {
+    "path": "images/6fb073499b4fd785.jpg",
+    "image_version": 18,
+    "alt": "Wettervorhersage für Polen: Warnungen vor starkem Wind",
+    "source": "Życie Częstochowy i powiatu",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 287,
+    "original_height": 176,
+    "output_width": 287,
+    "output_height": 176
+  }
+}

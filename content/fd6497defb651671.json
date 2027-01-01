@@ -1,0 +1,94 @@
+{
+  "title": "プレミアリーグ：リーズ・ユナイテッド対エヴァートン戦の最新情報",
+  "description": "プレミアリーグのリーズ・ユナイテッド対エヴァートン戦に向けたチーム状況と最新の試合情報をまとめました。",
+  "category": "スポーツ",
+  "image_query": "Leeds United vs Everton football match",
+  "keywords": [
+    "リーズ・ユナイテッド",
+    "エヴァートン",
+    "プレミアリーグ",
+    "サッカー試合情報"
+  ],
+  "paragraphs": [
+    "プレミアリーグのリーズ・ユナイテッド対エヴァートン戦が開催される。試合を控える中、リーズのダニエル・ファルケ監督は、一部の選手について試合直前まで起用を判断する方針であることを明かした。",
+    "一方で、リーズのアーロンソン選手については、中足骨骨折のため欠場し、復帰は3月以降になる見通しであることが報じられている。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Leeds United v Everton: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates"
+    },
+    {
+      "title": "Leeds United | Official Website - ‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+      "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash"
+    },
+    {
+      "title": "Sky Sports - Leeds vs Everton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+      "url": "https://www.skysports.com/football/live-blog/13610873/leeds-vs-everton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+    },
+    {
+      "title": "懂球帝 - プレミアリーグ: リーズのアーロンソン、中足骨骨折でエヴァートン戦欠場 復帰は3月以降に - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PbDAwZ3A2Vl9vRER4UEd1YzRLbUZTUG83a2pCOFM1WUE5MmNMNk00RHcyU3NDbWNXU2g3VTEydVhSLUt1a280QUlCYm9DNmhVdTRVM3hLdw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "リーズ u 対 エヴァートン",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 1 Jan 2027 11:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRo_f3FC_lsKYUiBW9ljQOmSMqoUU9RCRfYuJkxSghvfYgS12R9yDnsAeOAEg",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leeds United v Everton: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRo_f3FC_lsKYUiBW9ljQOmSMqoUU9RCRfYuJkxSghvfYgS12R9yDnsAeOAEg"
+      },
+      {
+        "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+        "source": "Leeds United | Official Website",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2_KClu2eY0ELa8XJFo9QoBHHI7beFb0MVJCwl7Qof95VsuSC_GybBMzopxHA"
+      },
+      {
+        "title": "Leeds vs Everton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHsmjD1jcoK96nS1IligrRANbb7zzBwM4s6XQcskAwzVw8yCQEpyzH6OI9OWs"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "fd6497defb651671",
+  "created_at": "2027-01-02T02:10:34.621486+05:30",
+  "image": {
+    "path": "images/fd6497defb651671.jpg",
+    "image_version": 18,
+    "alt": "プレミアリーグ：リーズ・ユナイテッド対エヴァートン戦の最新情報",
+    "source": "The Guardian",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 251,
+    "original_height": 201,
+    "output_width": 251,
+    "output_height": 201
+  }
+}

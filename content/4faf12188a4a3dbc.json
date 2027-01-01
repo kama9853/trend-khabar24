@@ -1,0 +1,71 @@
+{
+  "title": "Man in critical condition following New Year's Day stabbing in Cheetham Hill",
+  "description": "A man is fighting for his life in hospital after being stabbed in Cheetham Hill, North Manchester, on New Year's Day.",
+  "category": "Crime",
+  "image_query": "Manchester police cordon, Cheetham Hill street, emergency services UK",
+  "keywords": [
+    "Cheetham Hill stabbing",
+    "Manchester crime news",
+    "New Year's Day stabbing Manchester",
+    "Greater Manchester police investigation"
+  ],
+  "paragraphs": [
+    "A man has been left in critical condition following a stabbing incident in Cheetham Hill, North Manchester, on New Year's Day. Reports from the Manchester Evening News and The Bury Times confirm that the victim is currently receiving hospital treatment for his injuries.",
+    "The Mirror reports that the man is fighting for his life following the attack. Authorities have launched an investigation into the incident, though further details regarding potential suspects or the circumstances surrounding the stabbing have not yet been released."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Manchester Evening News - Horror on New Year's Day as man stabbed in Cheetham Hill",
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/horror-new-years-day-man-35126454"
+    },
+    {
+      "title": "The Bury Times - Man in critical condition after stabbing in north Manchester on New Year’s Day",
+      "url": "https://www.burytimes.co.uk/news/26859560.man-critical-condition-new-years-day-stabbing/"
+    },
+    {
+      "title": "The Mirror - Man fighting for life in hospital after New Year's Day stabbing in Manchester",
+      "url": "https://www.mirror.co.uk/news/uk-news/manchester-police-stabbing-man-injured-38029962"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "manchester evening news",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm9dSTYDeZWjZFSl2m8RkRoCG4Fg5aU17roz-XTGyO_HkLsZzufA4uhYncMkI",
+    "source": "Manchester Evening News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Horror on New Year's Day as man stabbed in Cheetham Hill",
+        "source": "Manchester Evening News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm9dSTYDeZWjZFSl2m8RkRoCG4Fg5aU17roz-XTGyO_HkLsZzufA4uhYncMkI"
+      },
+      {
+        "title": "Man in critical condition after stabbing in north Manchester on New Year’s Day",
+        "source": "The Bury Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStc9gDak_epjrQ-ZLSk4vGv61Lrr--zyNXbFElW06lqbSHzMZJaDfPFiWOBVo"
+      },
+      {
+        "title": "Man fighting for life in hospital after New Year's Day stabbing in Manchester",
+        "source": "The Mirror",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2NycxTQt2_709NxL39k1IiSy69AXd4xqkW3kbkwf3pU8iVY2yefKda2VoX1U"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "4faf12188a4a3dbc",
+  "created_at": "2027-01-02T02:13:10.685755+05:30"
+}

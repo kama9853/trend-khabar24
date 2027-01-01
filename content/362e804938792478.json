@@ -1,0 +1,84 @@
+{
+  "title": "Ashton Kutcher: Vom Hollywood-Star zum KI-Investor",
+  "description": "Der Schauspieler Ashton Kutcher rückt verstärkt als Investor im Bereich Künstliche Intelligenz in den Fokus, wie aktuelle Berichte nahelegen.",
+  "category": "Unterhaltung",
+  "image_query": "Ashton Kutcher, technology investor, artificial intelligence, business portrait",
+  "keywords": [
+    "Ashton Kutcher",
+    "Ashton Kutcher KI",
+    "Ashton Kutcher Investment",
+    "Anthropic Ashton Kutcher"
+  ],
+  "paragraphs": [
+    "Der Schauspieler Ashton Kutcher vollzieht laut Medienberichten einen deutlichen Wandel in seiner beruflichen Laufbahn. Während er in der Vergangenheit vor allem durch seine Rollen in Hollywood-Produktionen und Sitcoms bekannt wurde, wird er nun vermehrt als bedeutender Akteur in der Technologiebranche wahrgenommen.",
+    "Wie sowohl Fox News als auch The American Bazaar berichten, wird Kutcher mit einer Investition in das KI-Unternehmen Anthropic in Verbindung gebracht, wobei in den Berichten eine Summe von 7,5 Milliarden US-Dollar genannt wird. Diese Entwicklung markiert eine strategische Neuausrichtung des Künstlers hin zum Bereich der Künstlichen Intelligenz."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The American Bazaar - Ashton Kutcher’s $7.5 billion Anthropic bet: From Hollywood to AI",
+      "url": "https://americanbazaaronline.com/2026/12/22/ashton-kutcher-anthropic-investment-7-5-billion-495188/"
+    },
+    {
+      "title": "Fox News - Ashton Kutcher pivots from Hollywood scandal, sitcom to $7.5B AI power player",
+      "url": "https://www.foxnews.com/entertainment/ashton-kutcher-pivots-hollywood-scandal-sitcom-7-5b-ai-power-player"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "ashton kutcher",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 12:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm-_DGeGwijcvW0b8J_bkOz--5VOOs6VK-uXG6LpyiCb0K37lzJEhG_3unQjs",
+    "source": "GigWise",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Ashton Kutcher's House: The Farmhouse Above Beverly Hills",
+        "source": "GigWise",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm-_DGeGwijcvW0b8J_bkOz--5VOOs6VK-uXG6LpyiCb0K37lzJEhG_3unQjs"
+      },
+      {
+        "title": "Ashton Kutcher’s $7.5 billion Anthropic bet: From Hollywood to AI",
+        "source": "The American Bazaar",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Bj3IUD7xbnio__AHes2ItNB1H9AOPFH3oV9VKEybEsf9LSgLPxe4_euQDKg"
+      },
+      {
+        "title": "Ashton Kutcher pivots from Hollywood scandal, sitcom to $7.5B AI power player",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKlif1EjpLV5YJQn_WchQjWslxzXEgb42MCmwxe420Gi4cWa6O4H0O9fQb8eA"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "362e804938792478",
+  "created_at": "2027-01-02T02:15:00.061201+05:30",
+  "image": {
+    "path": "images/362e804938792478.jpg",
+    "image_version": 18,
+    "alt": "Ashton Kutcher: Vom Hollywood-Star zum KI-Investor",
+    "source": "GigWise",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

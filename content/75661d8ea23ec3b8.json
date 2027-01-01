@@ -1,0 +1,76 @@
+{
+  "title": "Schlägerei in Leipzig Lausen-Grünau: Sechs Verletzte nach Silvestereinsatz",
+  "description": "Nach einer gewaltsamen Auseinandersetzung im Leipziger Stadtteil Lausen-Grünau wurden sechs Personen verletzt. Die Polizei war mit einem Großaufgebot vor Ort.",
+  "category": "Blaulicht",
+  "image_query": "Leipzig police car, emergency services, crime scene tape, German police",
+  "keywords": [
+    "Lausen-Grünau",
+    "Leipzig Schlägerei",
+    "Polizeieinsatz Leipzig",
+    "Silvesternacht Leipzig"
+  ],
+  "paragraphs": [
+    "In der Silvesternacht kam es im Leipziger Stadtteil Lausen-Grünau zu einer gewaltsamen Auseinandersetzung, bei der insgesamt sechs Personen verletzt wurden. Wie unter anderem die Leipziger Volkszeitung und Blick.de berichten, musste die Polizei aufgrund der Schlägerei ausrücken.",
+    "Medienberichten zufolge kam bei dem Vorfall auch eine Schreckschusswaffe zum Einsatz. Die Hintergründe der Auseinandersetzung sind Gegenstand polizeilicher Ermittlungen. Die verletzten Personen erlitten nach Angaben von Die Sachsen News leichte Verletzungen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "sources": [
+    {
+      "title": "LVZ - Leipziger Volkszeitung - Leipzig: Sechs Verletzte in Lausen-Grünau nach Schlägerei",
+      "url": "https://www.lvz.de/lokales/leipzig/leipzig-sechs-verletzte-in-lausen-gruenau-nach-schlaegerei-3I7RLMOF6FFSNBYZSV6FGZ5WJ4.html"
+    },
+    {
+      "title": "BLICK.de - Leipzig: Polizei rückt nach Schlägerei mit Schreckschusswaffe aus",
+      "url": "https://www.blick.de/leipzig/schlaegerei-in-leipzig-sechs-menschen-bei-einsatz-zu-neujahr-verletzt-artikel14538941"
+    },
+    {
+      "title": "Die Sachsen News - Schlägerei in Leipzig-Lausen-Grünau: Sechs Personen verletzt",
+      "url": "https://www.diesachsen.de/blaulicht/auseinandersetzung-in-leipzig-sechs-menschen-leicht-verletzt-3217483"
+    },
+    {
+      "title": "News.de - Polizeimeldung Leipzig, 01.01.2027: Einsätze in der Silvesternacht, Brände, Auseinandersetzung mit mehreren Verletzten, Automatensprengungen - News.de",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnRIcndHTVh6OFJPRzFldXdfTDFoTm5oajFlSUVKZjlQTHY0OXBFeW1xdGp4eUIxUXA0ZlVpeHhOWExicWZ2RjJvQW5xRTY0Mmdva3h5Y2R6cnJZcGRxM3VtSHRWdjVTU3BRQ19ZSlllLVppODRUN3RvRHJmTEg4cm5SR1VmNWoxa1VFTmtBMWVuelhnd2hxbFp5b1FjWHFVZldCYlJ3V1pMNzE1R2c?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "lausen-grünau",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_b9P1DYTDvQ03mvMixc-WL44wsyhszFyKSaWHBLWJ5zQC-Fo_qAMJFoiIlsQ",
+    "source": "LVZ - Leipziger Volkszeitung",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leipzig: Sechs Verletzte in Lausen-Grünau nach Schlägerei",
+        "source": "LVZ - Leipziger Volkszeitung",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_b9P1DYTDvQ03mvMixc-WL44wsyhszFyKSaWHBLWJ5zQC-Fo_qAMJFoiIlsQ"
+      },
+      {
+        "title": "Leipzig: Polizei rückt nach Schlägerei mit Schreckschusswaffe aus",
+        "source": "BLICK.de",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdS4OAI5m63sjIRwvGKSrt61IddooFoUUzC0iGN8dUYWUxD0vAJCbRV7H7CEA"
+      },
+      {
+        "title": "Schlägerei in Leipzig-Lausen-Grünau: Sechs Personen verletzt",
+        "source": "Die Sachsen News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE6jbmK46isXCN_M0mA3YbDeycOPhd4Fo9_co_LTrlI7-3t3rG-nL-37O2W6w"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "75661d8ea23ec3b8",
+  "created_at": "2027-01-02T02:17:25.242870+05:30"
+}

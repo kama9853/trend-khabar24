@@ -1,0 +1,61 @@
+{
+  "title": "Stromausfall in Haste: Aktuelle Störungsmeldungen und Vorsorgemaßnahmen",
+  "description": "In Haste wurde ein Stromausfall gemeldet. Erfahren Sie, wie Sie sich mit einer Notfallausrüstung auf solche Ereignisse vorbereiten können.",
+  "category": "Lokales",
+  "image_query": "power outage, emergency kit, electrical grid, Haste Germany",
+  "keywords": [
+    "Stromausfall Haste",
+    "Stromausfall aktuell",
+    "Notfallausrüstung Checkliste",
+    "Stromstörung heute"
+  ],
+  "paragraphs": [
+    "Für die Gemeinde Haste wurde am 1. Januar 2027 ein Stromausfall gemeldet. Laut Berichten von News.de liegen derzeit Störungen im Netzgebiet der Westfalen Weser Netz GmbH vor.",
+    "Der SWR weist in diesem Zusammenhang auf die Bedeutung einer privaten Notfallvorsorge hin. Eine Checkliste für einen griffbereiten Notfallsack soll Bürgern helfen, für den Ernstfall bei einem länger anhaltenden Stromausfall besser gewappnet zu sein."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "News.de - Stromausfall in Haste heute, 01.01.2027: Diese Störungen liegen aktuell vor",
+      "url": "https://www.news.de/lokales/856664082/stromausfall-haste-aktuell-westfalen-weser-netz-gmbh-stoerung-heute/1/"
+    },
+    {
+      "title": "SWR - Checkliste für den Ernstfall: Diese Dinge gehören in jeden griffbereiten Notfallsack - SWR",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa08zaWZXWVlpYWoxMEJXVmpFRURDRzltd2tJaks0NlhrR3c0SERiSFIxSEctYWg4aHZFNW12RW5CaWR6V1NNa2V0MWFYQjk2b3JveWxMdW5mQ0NrMGNPeHpLSHViSlFfTTZmd1g2dkp5QmJRZTJqLTNicTVZLVVHc3A2UHdGWUtFUklic0VacXBTWGVnamx1ZmpnTmgtbkhJS2lyMm1R?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "stromausfall aktuell",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 12:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3NwYaieJyrfZ33OUhI-GuP_xfzeeEufrqsiAexKkKuEeh8TUHHsHNrIsY3G0",
+    "source": "News.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Stromausfall in Haste heute, 01.01.2027: Diese Störungen liegen aktuell vor",
+        "source": "News.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3NwYaieJyrfZ33OUhI-GuP_xfzeeEufrqsiAexKkKuEeh8TUHHsHNrIsY3G0"
+      },
+      {
+        "title": "Stromausfall in Ausleben heute, 01.01.2027: Diese Störungen liegen aktuell in Ottleben vor",
+        "source": "News.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvEI5z6mXfQJvzde9Pxu5BeZlg4S-HLcxZxako1NNbjBt-1Isml7opeN9_saM"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "fbec8ce3b759a9ef",
+  "created_at": "2027-01-02T02:16:08.734917+05:30"
+}

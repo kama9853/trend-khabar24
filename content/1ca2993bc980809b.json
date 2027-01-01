@@ -1,33 +1,53 @@
 {
-  "title": "年末年始は強い冬型に警戒　北日本から西日本で警報級大雪の恐れ",
-  "description": "年末から年始にかけて日本列島は強い冬型の気圧配置となり、北日本から西日本にかけて警報級の大雪となる可能性があります。帰省や移動の際は最新の気象情報にご注意ください。",
+  "title": "正月三が日は大雪に警戒 北陸から北海道で交通への影響も",
+  "description": "2027年正月三が日は、北陸から北海道にかけて大雪となる恐れがあります。気象庁や各メディアは、交通機関の乱れやUターンへの影響に警戒を呼びかけています。",
   "category": "社会",
-  "image_query": "heavy snow in Japan, winter weather forecast, snow covered landscape",
+  "image_query": "heavy snow in Japan, winter storm, snowy landscape, public transport disruption",
   "keywords": [
     "天気予報 雪",
-    "警報級大雪",
-    "年末年始 天気",
-    "冬型気圧配置",
-    "大雪警戒"
+    "大雪 警戒",
+    "正月 天気",
+    "Uターン 影響",
+    "暴風雪"
   ],
   "paragraphs": [
-    "気象庁の発表によると、12月31日から1月2日ごろにかけて、日本列島は強い冬型の気圧配置となる見込みです。この影響により、北日本から東日本、西日本にかけて「警報級の大雪」となる可能性があるとして、警戒が呼びかけられています。",
-    "また、tenki.jpなどの気象情報では、新春寒波がUターンラッシュに影響を与える可能性や、元日にかけて荒れた天気となる恐れが指摘されています。各気象機関は、今後の積雪や交通機関への影響について最新の情報を確認するよう注意を促しています。"
+    "2027年正月の三が日は、北陸地方から北海道にかけて広い範囲で大雪となる恐れがあります。気象庁や各メディアの報道によると、特に日本海側を中心に警報級の大雪となる可能性があり、大規模な立ち往生や通行止めなど、交通機関への影響が懸念されています。",
+    "北海道宗谷地方では数年に一度の猛吹雪が予想されるほか、北陸から北海道の山沿いでは180センチの大雪となる見込みです。JR北海道では特急列車を含む多数の運休が発生するなど、帰省やUターンの足に大きな影響が出ており、最新の気象情報や交通情報を確認するよう呼びかけられています。"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
+    1,
+    2,
     3,
-    4
+    4,
+    7,
+    11
   ],
   "sources": [
     {
-      "title": "tenki.jp - 元日は全国的に冬の嵐 新春寒波がUターンラッシュを直撃か 日本海側で大雪のおそれ(気象予報士 堂本 幸代)",
-      "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/12/28/41810.html"
+      "title": "テレ朝NEWS - 【速報】北海道宗谷地方で数年に一度の猛吹雪の恐れ 気象庁",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000559196.html"
     },
     {
-      "title": "TBS NEWS DIG - 【警報級大雪のおそれ】気象庁週間天気予報（29⽇～1⽉4⽇）強い冬型の気圧配置に31⽇から1⽉2⽇ごろにかけ北⽇本と東⽇本、⻄⽇本では「警報級大雪」の可能性...1月2日（土）にかけて3時間ごとの雪と雨のシミュレーション【28日発表】 | TBS NEWS DIG - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Sb0s5TTJfeURSOGNxb09zSTZHbF9sbnl4Z3FiQXpKRExpX3pXMjlsdE4xeW9JZWNRcFdjUXpMODN0dDhOMTNyczlxT2pFVU9qQUNSZXNmMA?oc=5"
+      "title": "Yahoo!ニュース - 元日に東京で1時間7.5度も急降下 三が日は北陸から北海道の山沿いで多い所で180センチの大雪おそれ",
+      "url": "https://news.yahoo.co.jp/expert/articles/a8ea3f65581d3307e6ebf25d5f1e81540d26171b"
+    },
+    {
+      "title": "ウェザーニュース - 正月三が日は大雪に警戒 Uターンへの影響にも注意を",
+      "url": "https://weathernews.jp/news/202701/010171/"
+    },
+    {
+      "title": "tenki.jp - 7日頃まで北陸～北の日本海側は大雪のおそれ 大規模な立ち往生や通行止めに警戒(気象予報士 日直主任) - tenki.jp",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QMDhhNllWRDAzLVNrLWhmaFZmZEwwaHV4U1d0d2QtUHQxSVFVVGZxQ0IyTFhScTBBUGtPOXpNb080bWJFY01qOC1HeVFJWVIzcEN2MlRNYnpacEt1Q3JYRjJUNm5JTVpJX1E?oc=5"
+    },
+    {
+      "title": "TBS NEWS DIG - 【北陸・Ｕターン直撃か】ＪＰＣＺ形成で「ドカ雪」のおそれ…1日夕方～5日頃「警報級の大雪の可能性」Ｕターンに影響も 新潟・富山・石川・福井の雪や風は？雪・風のシミュレーション（～1月5日）・全国各地の天気予報（～1月16日）も掲載【気象庁・気象解説情報】 | TBS NEWS DIG - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZLW9PeU85OEc4NVhtSU4xLXN3VV81enJScUh3MlRRM1k4Qk9HTDNTaUhOMy1VY1h2T1RPcVhIME5DeWR2MmdKRWhtZjlPSnp5TEE2dDFjbw?oc=5"
+    },
+    {
+      "title": "HTB 北海道テレビ - 「これから家に帰ったら…」雪に慣れてる道民も不安な暴風雪予報…JR北海道は特急など３００本運休 - HTB 北海道テレビ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wSFBhWFBSamNfd0oyS3EwT005OEMyVGFMbEVTazQzWVNMUW9nME5TUVFraGxhd281TUd5c1ZZZWQ2SnZOZXpvaF9KckN3Z1o5TjRrTmNfZy00UQ?oc=5"
     }
   ],
   "published": false,
@@ -36,32 +56,32 @@
   "geo": "JP",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "天気予報 雪",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Mon, 28 Dec 2026 11:30:00 -0800",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 1 Jan 2027 12:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN_9r1jGMrs5957dy3fqeQteUUBWbLKMzUy3T0Q2hBWFo4WEIE0DAKlASqsnA",
-    "source": "ウェザーニュース",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFtsBcNaD6bLZVYJs9MBFBo_81jbX9L97Vo2Rp7FxiP79PDBgJygEALdjXTBo",
+    "source": "テレ朝NEWS",
     "publish_allowed": false,
     "related": [
       {
-        "title": "年越しは強い雨に注意 正月三が日は強い冬型の気圧配置",
-        "source": "ウェザーニュース",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN_9r1jGMrs5957dy3fqeQteUUBWbLKMzUy3T0Q2hBWFo4WEIE0DAKlASqsnA"
+        "title": "【速報】北海道宗谷地方で数年に一度の猛吹雪の恐れ 気象庁",
+        "source": "テレ朝NEWS",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFtsBcNaD6bLZVYJs9MBFBo_81jbX9L97Vo2Rp7FxiP79PDBgJygEALdjXTBo"
       },
       {
-        "title": "大みそかから元日にかけて発達しながら日本列島を縦断する低気圧に注意（饒村曜） - エキスパート",
+        "title": "元日に東京で1時間7.5度も急降下 三が日は北陸から北海道の山沿いで多い所で180センチの大雪おそれ",
         "source": "Yahoo!ニュース",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVvQ-l8Sq5kkie-5inV0MUdwDaEXMhIBhhCMVqsqdQB4PL90KtMC2dfXSkF2M"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS52_peH8rXQGqM8dHOplFW01sZIaUVq3_bpoXzMsfjDefOqez9--fUON1GbbU"
       },
       {
-        "title": "元日は全国的に冬の嵐 新春寒波がUターンラッシュを直撃か 日本海側で大雪のおそれ(気象予報士 堂本 幸代)",
-        "source": "tenki.jp",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCGLjN8yO5aQGtaiFUsQewPkDH3rge37OlHgLpHYxwdcjs0XXYQIWwl8q64_o"
+        "title": "正月三が日は大雪に警戒 Uターンへの影響にも注意を",
+        "source": "ウェザーニュース",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOR91IkLsRPzxFIiNoYmhD_vL6tI4IMwMXO0ot7MeFloNMYMvZxwIfZ-sb9Dg"
       }
     ]
   },
-  "date": "2026-12-29",
+  "date": "2027-01-02",
   "slug": "1ca2993bc980809b",
-  "created_at": "2026-12-29T02:39:06.931096+05:30"
+  "created_at": "2027-01-02T02:08:28.148863+05:30"
 }

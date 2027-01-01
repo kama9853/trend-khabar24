@@ -1,0 +1,90 @@
+{
+  "title": "Dick Vitale Topic Verification Status",
+  "description": "An analysis of current sports news reports confirms no information regarding Dick Vitale is available in the provided sources.",
+  "category": "Sports",
+  "image_query": "Dick Vitale ESPN broadcaster",
+  "keywords": [
+    "Dick Vitale news",
+    "Dick Vitale updates",
+    "sports media news"
+  ],
+  "paragraphs": [
+    "A review of recent sports headlines and reports from various media outlets, including Bleacher Report, 247Sports, and Sports Media Watch, contains no information or updates regarding Dick Vitale.",
+    "The provided source material focuses exclusively on college football coaching rumors, team lineups, and sports media business news, leaving the topic of Dick Vitale unaddressed."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources": [
+    {
+      "title": "Bleacher Report - New Cowboys Rumors on Bill Belichick, Mike Tomlin, Potential HC Targets Amid Schottenheimer Buzz",
+      "url": "https://bleacherreport.com/articles/25551816-new-cowboys-rumors-bill-belichick-mike-tomlin-potential-hc-targets-amid-schottenheimer-buzz"
+    },
+    {
+      "title": "247Sports - AJ: UNC Should be in Just-In-Case Mode",
+      "url": "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-football-coach-bill-belichick-294993495/"
+    },
+    {
+      "title": "FOX8 WGHP - Will Bill Belichick leave UNC Chapel Hill for the NFL?",
+      "url": "https://myfox8.com/sports/football/college-football/will-bill-belichick-leave-unc-chapel-hill-for-the-nfl/"
+    },
+    {
+      "title": "Sports Illustrated - Bizjack Considered \"Doubtful\" vs. Kansas; Amir Jenkins Will Be Available - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTU9FZ2lwU21qenRRQ1kzOFlxeEs5UFdFWlJQMXBJdHBMYWFTYzl0cnNZMUZKYl9ueklOUTBGN3BKYWFKemxTdnZnMVo3T1hBRHg2eGhUd09MNmEzMlpHU3ZyVHhyOUd3YTBxdVZZaC1kX0stcTNmVFZHUnRpVFU4T2VYVkdqNTk3NlJ1ZDFqSDlaMi13SEtobG8tVnEtZ1ZES01pQ1BXN2Fkd2xGSEVjX3BvYU9YWWp3bGpJ?oc=5"
+    },
+    {
+      "title": "Tar Heel Tribune - UNC at Boston College: TV info, stats, scouting Eagles, notes, lineup combinations, UNC’s NCAA résumé and more - Tar Heel Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbU9EVnZxZFpKNXdkY2w5NzhpZ0ZPVjRiY2tYSWM4eV9qd2JlanlLOFN4TUVfVFNQYjVZYk9yd1dxbjhqTncybnFxQUNuUXJ1Uk5VRkFxa3BTQ0lKUmx5SjY2ekNjQ2NCS0hocV9sX0hMU0M4MFRlbFJrc3g0SjhMVkdFMWVuMndlVkF5UzlaUVlHdjR5THFVUUFybnpGVjhsdm5nWjMxNkprSGhzWXRyQjE0OXJoTmNCeGZDVEpfS2pRWVItcWNiUEdWaTV0VEU1OWJ6THlqellhZw?oc=5"
+    },
+    {
+      "title": "Sports Media Watch - News: Disney+, LIV Golf, ESPN and more - Sports Media Watch",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTkthTjhtdnhnUFB4bjhHbmFYYXA1TmhCYzd6OXlvNVM5bHd1Q0UxYncwaFRaY2xyUWNtNmxpQWlmMmxWMEppM3l4WnFuNE5VVS1BMzZUSzhyemVuYjFBcW1rams0aWtpM0NJRXVmYlJFVWlubjJST0pOUlpSRlgweDZtcHlsUktzTHJERWE2eHFfSXkyWXJTc3RwS0w?oc=5"
+    },
+    {
+      "title": "Yahoo Sports - Will Bill Belichick leave UNC Chapel Hill for the NFL? - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFFfbU9naVdaRE5yLWFJcXRJTzJnN0JnWURXajJ2bTZITENTSUlzeEkzM211OFRSNzluTncxSUpIU01NM3ZocnlKcVByMGZibWZ1bGZMTXVXREEyWVJBazFKd2tXbTVKLTg4aDMyYkxSVGRHTV9KbndETDJHS0RGRGJCUlRZU0FpWTFiSWlTY2hOMi1XR2RJVTFvOFcyUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United States",
+  "geo": "US",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dick vitale",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 12:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT1yRx3g2PgPGwKshgc8XkbuCSs50yqNVq_NaUglCIHM6oXUqVB_CuRlCmeo",
+    "source": "Bleacher Report",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "New Cowboys Rumors on Bill Belichick, Mike Tomlin, Potential HC Targets Amid Schottenheimer Buzz",
+        "source": "Bleacher Report",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT1yRx3g2PgPGwKshgc8XkbuCSs50yqNVq_NaUglCIHM6oXUqVB_CuRlCmeo"
+      },
+      {
+        "title": "AJ: UNC Should be in Just-In-Case Mode",
+        "source": "247Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBEpbvQSKpf8Ys95-zcd-3nl85cxqTafGNAnUvG8UXGpscptS8RjjsyBzgy1A"
+      },
+      {
+        "title": "Will Bill Belichick leave UNC Chapel Hill for the NFL?",
+        "source": "FOX8 WGHP",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYt9rflWwTqp2aCxpio9BOODUSkByLpNNyh8exr-4ZifSWmclCt4s-D-d4r0Y"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "fff18d3540d2eea9",
+  "created_at": "2027-01-02T02:08:51.150718+05:30"
+}
