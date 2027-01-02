@@ -1,0 +1,89 @@
+{
+  "title": "CNN: Cobertura de Año Nuevo y reportajes destacados",
+  "description": "Un repaso a la programación especial de CNN por Año Nuevo, incluyendo la transmisión de Andy Cohen y Anderson Cooper, junto a otros reportajes de la cadena.",
+  "category": "Medios de comunicación",
+  "image_query": "CNN New Year's Eve Live broadcast studio",
+  "keywords": [
+    "CNN Año Nuevo",
+    "Andy Cohen Anderson Cooper CNN",
+    "programación CNN",
+    "noticias CNN"
+  ],
+  "paragraphs": [
+    "La cadena CNN celebró la llegada del nuevo año con su tradicional especial 'New Year’s Eve Live', conducido por Andy Cohen y Anderson Cooper, un evento que fue ampliamente cubierto por diversos medios internacionales.",
+    "Además de su programación festiva, CNN ha sido foco de atención por otros contenidos, incluyendo un reportaje exclusivo sobre la detección tardía de cáncer en un director de un centro oncológico estadounidense, así como por las declaraciones de Andy Cohen durante su participación en la cadena."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "People.com - Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+      "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882"
+    },
+    {
+      "title": "CNN - Ringing in the New Year with Andy Cohen and Anderson Cooper",
+      "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid"
+    },
+    {
+      "title": "Forbes - What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+      "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "cnn",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAg_4jrF8_x5sPH8z_SBLUX21k9unPFAW7iPsz3xoC7BWz_r8HVf-3VCJPgg",
+    "source": "People.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+        "source": "People.com",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAg_4jrF8_x5sPH8z_SBLUX21k9unPFAW7iPsz3xoC7BWz_r8HVf-3VCJPgg"
+      },
+      {
+        "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+        "source": "CNN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQ7nWZ3t-geyIvLcpWH3PTM58U1ZayN7zdMD4fRA3SdDurVHfZ6Af8uszsCc"
+      },
+      {
+        "title": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+        "source": "Forbes",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF2zZ3VlTSpmWWvaRcXHdm23ohVaKcC19wmzwrbLm4NqbTs7fvl4gGKyrw9j4"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "624ab9cd64db19f0",
+  "created_at": "2027-01-02T06:32:17.228736+05:30",
+  "image": {
+    "path": "images/624ab9cd64db19f0.jpg",
+    "image_version": 18,
+    "alt": "CNN: Cobertura de Año Nuevo y reportajes destacados",
+    "source": "People.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

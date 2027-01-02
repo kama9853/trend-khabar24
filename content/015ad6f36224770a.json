@@ -1,37 +1,72 @@
 {
-  "title": "Diplomatie : des responsables américains sollicitent des pourparlers directs avec l'Iran",
-  "description": "Selon plusieurs sources, des responsables américains, dont J.D. Vance et Scott Bessent, auraient entamé des démarches pour engager des discussions directes avec l'Iran afin de prévenir une escalade régionale.",
+  "title": "Frappes américaines et israéliennes contre l'Iran : une escalade militaire majeure",
+  "description": "Les États-Unis et Israël ont mené des frappes militaires contre plusieurs cibles en Iran, provoquant des explosions dans plusieurs villes du pays.",
   "category": "International",
-  "image_query": "J.D. Vance, Scott Bessent, Iran flag, diplomatic meeting",
+  "image_query": "military airstrikes, Tehran skyline, US and Israel flags, Middle East conflict",
   "keywords": [
-    "diplomatie Iran États-Unis",
-    "J.D. Vance Iran",
-    "pourparlers directs Iran",
-    "tension Iran États-Unis"
+    "frappes Iran",
+    "conflit Iran États-Unis",
+    "actualité Moyen-Orient",
+    "explosions Téhéran"
   ],
   "paragraphs": [
-    "Des responsables américains, incluant J.D. Vance et Scott Bessent, auraient adressé une demande de pourparlers directs aux dirigeants iraniens. Selon Axios et le New York Times, cette initiative viserait explicitement à éviter une escalade des tensions dans la région.",
-    "De son côté, Reuters rapporte qu'un haut responsable iranien a confirmé que les États-Unis avaient sollicité ces échanges directs. Ces informations concordantes soulignent une tentative de dialogue diplomatique entre Washington et Téhéran."
+    "Les États-Unis et Israël ont lancé une série de frappes militaires contre l'Iran, selon plusieurs sources internationales. Des explosions ont été rapportées dans plusieurs villes iraniennes, notamment à Téhéran et Machhad, marquant une intensification significative des tensions dans la région.",
+    "Le président américain Donald Trump a confirmé que les États-Unis ont mené des opérations majeures contre Téhéran, qualifiant l'attaque d'inédite dans l'ère militaire moderne. Parallèlement, des rapports font état d'explosions signalées à Tel-Aviv et Jérusalem, présentées comme des représailles aux opérations américaines et israéliennes."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
     2,
-    3
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
   ],
   "sources": [
     {
-      "title": "Axios - Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-      "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+      "title": "CNN - US and Israel launch renewed airstrikes against Iran: Live updates",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
     },
     {
-      "title": "Reuters - US asked Iran for direct talks, says senior Iranian official",
-      "url": "https://www.reuters.com/world/middle-east/us-asked-iran-direct-talks-says-senior-iranian-official-2026-12-27/"
+      "title": "The Guardian - (3) Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
     },
     {
-      "title": "The New York Times - Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+      "title": "Al Jazeera - Iran war updates: Explosions heard in Tehran and Mashhad",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+      "title": "Le Parisien - Guerre en Iran : Donald Trump confirme une attaque contre Téhéran comme « rarement vue dans l’ère militaire moderne - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNmlwb0VLS0tjV2RVLVNSRnZkNFozbGZXRmxjOEppNVV3Z0laeVRtWU83dHcxR1daejlQYmNxSHJQYmJ6UFpocmxrN2ZTMURRN18tQVk2V3gwT1FnZkVJQ0w3dHk4MTNwbkk5QnpRanBzV0thOUZMWEtYZTFiSXZWRFdmQnY1TW11WXVXQWR0Z0FKbVgwaXVLTC01TlJXdmZOelNEeEVmTHI2cHFSNzZ1ZDAxb0FYcGloRndRWFVvNEtTUTVIck1PRGlSMkM2bVpUMTBTUmlfZlp4NEh1SXZUQTgtbGdNb2FRajdVWi1sQVloUHZibmREeFItUW1kdDVFRHNNR3BGVFZIRkg1emZ1MG1WczB1R1ZmM2dBTW8tR0VkSE0?oc=5"
+    },
+    {
+      "title": "Noovo Info - Les États-Unis et Israël frappent l’Iran - Noovo Info",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVlJReld2MXlGRDBHazNOeGsxdDNCSUhXdGM0b1hFVDNkVnlVWUJSUkozNjg4QUlSeEx0NWNBN2V4eUl1RjJNZ1NRSmNOWjNEMUFaeVJEZ3BsZERQekVXMFFZUUJVZm80anowQ0tTY1dTVlNiNGgyTG9HbDkwV3hPTlNVUkJfSnRjdGYycERKeDRXbmN0UFhlaGxHZFRKZktmVUdJVzcyeEU4MGpGZzVtTjA4QUc3MEE?oc=5"
+    },
+    {
+      "title": "BFM - Guerre en Iran: les États-Unis et Israël ont mené des frappes contre plusieurs cibles du pays, des explosions entendues à Téhéran et Machhad - BFM",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMS0yWjhHZzZKRUxfUnVzWnotR0dxeFFEbmNKT2oxbWZnYk56cERxWEVFQ1A4LW1HSGNnNlVwdFNkSXBmMTVHaVRsTzNkWFMyWlRKUUE2WS1XSXE5S1JQMzN2OHE4QmtiRklXVDN2TF90cXBjQlczSHZHektfZ09yTUxiVm9UYTFIWVM1RzQwSmNJZGdUMHVSLVZSVWZYS0VCa3d0ZjFGZ1lXSlhhRS1qbUVxTkpnT2FwTDdXWXBQYW56ZEpSaDRzSGw1cldmZUw1a1ZKWm84eFBSWnl6WXJ6N1BGRjlHdGtQUXlvNHA2OGdwUUFJUHZlNkVFRHFfZVlNUnRkR2t6RkJQVi15SzVtRWRoNUNQalo3UGltNFpoOExKQ0xnZkZ3emFRQ2Y5eGVfbHhkT2k4dHg?oc=5"
+    },
+    {
+      "title": "Paris Match - Guerre en Iran : des explosions entendus à Tel-Aviv et Jérusalem, en représailles aux frappes américaines et israéliennes - Paris Match",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaHJVSzJHT1ZrbF9WNzFJcTJKXzVhRXd0RGxIY1BMRzlWLVdMX2VnYXZaemlqRW85U3dTTk1hQlQwbi1od1R0Ni13aVphZ25jdklnV3JpX0R3NURtMnFMXzVTXzVGeGdRbzBjbWRsSk11ZGFOcUNJb3hGcjBXRzk2UzdLdzViUlZwVTA3QmctX1F6MVAtamRkTlRUdXQ0YjhpLXliTkZLWVdRSXVaMlp5SHRMbHRLY3Z4WHM5cmh1cnhmRXBIWUs0ZGYxVlpUMXV2MG51UzB0NVA5REN2UnA0N1ZSTE8wSmpCSUxlcg?oc=5"
+    },
+    {
+      "title": "Ici Beyrouth - Iran: des explosions signalées dans une dizaine de villes, Israël en état d'alerte - Ici Beyrouth",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTUc3am9XSk5FQW5XV205XzFsalgzeTlVOGp5Q0U1ODV1aDF6UnNEbWpuQ3drcW9waVpuMzNyandHNXNrOXBnZUFwR2drZTZLcHhmd0FGZm93dXg1N05UMWlZcW5Kdk9nSGxzMXprdWdPSTM3MW5EN1lMVThraXQydjNJWWVDc1Nma0RqdUVLZVI5YmJ2cHRBWE5Ha1pVM0h3N2ZuTDZDcmJwYmR0UHdKUjczajJGYkgxU1B3VXotMHdpTlh3ZVFoNDF4ZjFRdVdmUW1ZNU1qZnJ1bVEteTlKbzNmMElHazlXNkE?oc=5"
+    },
+    {
+      "title": "La Libre.be - Les États-Unis et Israël frappent l'Iran, des explosions entendues dans plusieurs villes du pays - La Libre.be",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaHBHb2xVUXRXSnJTazI3N08xczZvNkoxV1czTHdEYmRtbTlJdkdERXdLOHI5X0FhSWl3T0JYRDlIbDg0TElxbjJ4Tm13NWwzRTRWX1YzZ1p4eEhfNThMaFk2Rm5RSXhLZlFwM0dtb1E2UFliODBsTXhXS3VTSEJ4eERDalVXTkd5Vm15NEVrd3EyT1BZcE5WaDFHZUJZSjZ0WXFickR2VWZ5dGE5ZzRVOUtOY0lxQW9tMV9QbUVVQlpXMjF5ZmNFeXJHZ3VOY2JvR2RBOVZRT2xPa3ZPVzlpbUR6Vm00OXpTUG93Yy1wdzdvdjBOTGc?oc=5"
+    },
+    {
+      "title": "Le Figaro - Les États-Unis et Israël ont lancé de nouvelles frappes contre l’Iran - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlptRmVCend5RUJackJzQzUza3VaeHl4dlpySmFtazNEWUJ0R0ZYM2otVm5aOThkclJ6cXAwenBMdU5TUWlNTjFjSG1Wc21ybFdjVGdHUG1oRGt2V0JTcjBhV1U0aVJhU1hBZ2RGWUc4dDRxdXYzbnBlZkdocno5alltMFpESTZKam1wejllTVJPRVMwZk9RazI5RHJDbWhuZUpjY0tOV21yWDhWTFQzb0x1VQ?oc=5"
     }
   ],
   "published": false,
@@ -40,32 +75,32 @@
   "geo": "FR",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "iran",
-  "trend_search_volume": "1000+",
-  "trend_search_min": 1000,
-  "trend_date": "Mon, 28 Dec 2026 04:40:00 -0800",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Fri, 1 Jan 2027 14:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYEPWM9N-n0k3orXReK0KEHiss0vY0MSSwBEbejaCoOQUofZls2gCLKzZIi5A",
-    "source": "Axios",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE",
+    "source": "CNN",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-        "source": "Axios",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYEPWM9N-n0k3orXReK0KEHiss0vY0MSSwBEbejaCoOQUofZls2gCLKzZIi5A"
+        "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+        "source": "CNN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
       },
       {
-        "title": "US asked Iran for direct talks, says senior Iranian official",
-        "source": "Reuters",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnker97gKXEM6XBztf40TWXhjrN23BpvPe2OhV4yQNtlPxYE_mtP02LLl-Pes"
+        "title": "(3) Middle East crisis live: Trump says US conducted major strikes on Iran",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHnUHg0mV2JBeYHdN1EvBP63pe-fu4_v4xXOMVsNWKyvq8f4zDUYiBuL-qg7E"
       },
       {
-        "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-        "source": "The New York Times",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKBEMy5yuiFn1RKUnxYu9zIgnu2onxVXBNfUIttJ8LpOPSqTbTbJyZlgWjU6o"
+        "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaNeTyA7EyaLXerVjlJ8Vk3kRGLca8IGOWQJU5v1tV-DzAdT35kdMedtlZlO8"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2027-01-02",
   "slug": "015ad6f36224770a",
-  "created_at": "2026-12-28T18:32:49.009380+05:30"
+  "created_at": "2027-01-02T06:24:52.336993+05:30"
 }

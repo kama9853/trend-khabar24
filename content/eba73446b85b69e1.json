@@ -1,0 +1,87 @@
+{
+  "title": "Sicherheitslücke d0wnp0ur: Millionen iPhones durch Exploit gefährdet",
+  "description": "Eine neue Sicherheitslücke namens d0wnp0ur bedroht Millionen von iPhones. Experten warnen vor Angriffen über manipulierte Webseiten.",
+  "category": "Technologie",
+  "image_query": "iPhone security vulnerability, hacker concept, smartphone safety, cyber security",
+  "keywords": [
+    "d0wnp0ur Sicherheitslücke",
+    "iPhone Exploit",
+    "iOS Sicherheit",
+    "Apple Hacker Angriff",
+    "iPhone Sicherheitswarnung"
+  ],
+  "paragraphs": [
+    "Eine neu entdeckte Sicherheitslücke mit dem Namen „d0wnp0ur“ stellt derzeit ein erhebliches Risiko für Millionen von iPhone-Nutzern dar. Laut Berichten von Sicherheitsforschern nutzen Angreifer manipulierte Webseiten, um gezielte Exploits gegen Geräte durchzuführen, die nicht auf die neueste iOS-Version aktualisiert wurden.",
+    "Während erste Schätzungen von etwa 350 Millionen betroffenen Geräten ausgingen, deuten neuere Analysen von iVerify darauf hin, dass die Zahl der gefährdeten iPhones auf über 500 Millionen steigen könnte. Experten und Plattformen wie Binance haben bereits Sicherheitswarnungen für Nutzer ausgesprochen, da die Schwachstelle eine Kompromittierung von Konten ermöglichen könnte."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "sources": [
+    {
+      "title": "iVerify - d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
+      "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+      "title": "T-Online - 350 Millionen iPhones gefährdet: Hacker testen Angriff über manipulierte Webseiten - T-Online",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjdCQ21Pek0zUVg1Y3JrSFZXVHVoUUlzbEpZdVZJUG9fYXRNNC1RV1gwN2c0Y00taDhsYlROcUF2aHNvRWo5SklqaUpiZy1GeUZVT0FmQlR6WkRTWjBwby1IRVZ5YmVGOUxLV3dBb2poLWk0S3MtYTdhV1dtbEJ0SmNOejhzODZ2UGtSNERRdGpEWkFJLXVYZGJBVmtLMzVpbVZDNGpfM2JMNXZZTDNmVDl6eEhQZnBtWmozLW1VZExhWFl4b2lsQg?oc=5"
+    },
+    {
+      "title": "BornCity - d0wnp0ur: Safari-Angriff bedroht bis zu 350 Millionen iPhones - BornCity",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdE9uaFh1dzk3aTZma2JxNGllb29VMFdvMDloaklHS2xXZ1RXcWdtLWQ3R3dIbDVIZlMxLUpzOVVVZjRRX2hLelFiUGRiRGNXWGIwQTVmbEVuSDlOR2dGNW51YmFsa0pqWFJManBRaS05TUxIdTRYWk10V3hJajhxNHJzcEoya1BMLXRkeGRoRXE?oc=5"
+    },
+    {
+      "title": "WinFuture - iPhone -Sicherheitslücke: Millionen Geräte durch Exploit gefährdet - WinFuture",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDZmt4TldyektwTlhwb0Z2LVJvOVRlUFMwYkN5bWNDV0w5VFdnQTBuYTZQS3NUbFZULXI5OGNweVFyNlZRSGItbnU5bTVVdw?oc=5"
+    },
+    {
+      "title": "KarloBag.eu - iVerify: Schätzung gefährdeter iPhones steigt auf 504 Millionen - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmhfTW1IM1F4S0haTmpzamVBMUJ1NHpiZzNHRVFhVWJlNE03b0FBRTdwbXhvZE40R3ZwRlRBaDAxY1Bmd2ZrSEFhb2JSUE41TEhPRDR2b1pmMUFMYUYwd0FxekF4eEtkNG9BZ0ZPMklWZlVxcmVoekpLb0ZfeUNkRVBYQzgxU0tXSTVYTFVlTWxjeWhNa2k3dHRYV3lmTENsZ1gwQXJEQ21zb1RMRXZZSmxJR3Y4QVZjNEE?oc=5"
+    },
+    {
+      "title": "Vietnam.vn - iPhone downp0ur-Sicherheitslücke: 350 Millionen Geräte, die nicht auf iOS 27.3 aktualisiert wurden, sind von einer Kontokompromittierung bedroht. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOel9KNllWVHhsY2M0dzBzV1BJcGtoVmxBZlFjdVdITE1Yb2VQNlJtOFQzNkhJUkExS0ZnMG5iVUZpM2xpdUpQNGtudm9zdmljdVN4cTI2N1NabXgzNTRNR1BwRksyS0FDeG1VNFdGQlNLRUtNcDIySmhQczI4NmlGdmpraGI3aWN0Vlo0WTJMcnJDWThtQnptSGs3cHo2SHlzTGExMFFkTk9UWkdKbU5IV3BBTGk1S3c?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "apple hacker",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsjBrMK5snH5Uq0qHx_fiKgU4kzXJzn5wM2dVV9F1_HOzimr5BXTOUmqLzZNw",
+    "source": "iVerify",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
+        "source": "iVerify",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsjBrMK5snH5Uq0qHx_fiKgU4kzXJzn5wM2dVV9F1_HOzimr5BXTOUmqLzZNw"
+      },
+      {
+        "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfLeif6o8vMIwNmCuf4X--svelTwdLqP2ow3e5oaxso-jZub-q3vQeqYIbv2o"
+      },
+      {
+        "title": "Binance Issues Critical Security Warning for iPhone Users",
+        "source": "BeInCrypto",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8IqQPZ0HkxvEbzbpIBD7iVOibPQMC559ZJTT0xesUdku4hRBfb1YOmEtjD-I"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "eba73446b85b69e1",
+  "created_at": "2027-01-02T06:27:56.661817+05:30"
+}

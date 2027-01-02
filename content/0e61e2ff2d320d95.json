@@ -1,0 +1,90 @@
+{
+  "title": "إقرار قانون سلامة الطيران الأمريكي الجديد بعد حادثة اصطدام عام 2025",
+  "description": "صدور قانون سلامة الطيران الجديد في الولايات المتحدة، والمعروف باسم قانون ROTOR، وذلك في أعقاب حادثة التصادم الجوي التي وقعت عام 2025 فوق نهر بوتوماك.",
+  "category": "أخبار الطيران",
+  "image_query": "aviation safety legislation, US Capitol, airplane flight safety",
+  "keywords": [
+    "قانون سلامة الطيران",
+    "ROTOR Act",
+    "سلامة الطيران الأمريكي",
+    "حادثة نهر بوتوماك 2025",
+    "تشريعات الطيران"
+  ],
+  "paragraphs": [
+    "أفادت تقارير إعلامية، بما في ذلك منصة Flightradar24 وصحيفة ذا غارديان، بأن الولايات المتحدة أقرت تشريعاً جديداً لسلامة الطيران يُعرف باسم قانون 'ROTOR'. يأتي هذا القانون في أعقاب حادثة التصادم الجوي المميتة التي شهدتها العاصمة واشنطن فوق نهر بوتوماك في عام 2025.",
+    "وقد تم التوقيع على مشروع القانون ليصبح قانوناً نافذاً، بهدف تعزيز معايير السلامة الجوية وتجنب تكرار مثل هذه الحوادث مستقبلاً، وذلك وفقاً لما أوردته المصادر الإخبارية المتابعة لهذا الملف التشريعي."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+      "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law"
+    },
+    {
+      "title": "Flightradar24 - ROTOR Act becomes law",
+      "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/"
+    },
+    {
+      "title": "The Guardian - Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "flightradar24",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 15:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk"
+      },
+      {
+        "title": "ROTOR Act becomes law",
+        "source": "Flightradar24",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwOXiON_CHegq1yEWJuh39DbxkRblVIKZ_47SHMEEhVWhBWI3-Vt0iMtjclBM"
+      },
+      {
+        "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz6OcYE_UXD7gZzpnePWzCJL7ewVj81I6vN_FFAM_LXpH3duoYt_4IrAvwBuA"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "0e61e2ff2d320d95",
+  "created_at": "2027-01-02T06:29:49.534218+05:30",
+  "image": {
+    "path": "images/0e61e2ff2d320d95.jpg",
+    "image_version": 18,
+    "alt": "إقرار قانون سلامة الطيران الأمريكي الجديد بعد حادثة اصطدام عام 2025",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

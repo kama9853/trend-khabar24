@@ -1,0 +1,76 @@
+{
+  "title": "ইরানে যুক্তরাষ্ট্র ও ইসরায়েলের নতুন বিমান হামলা",
+  "description": "ইরানের বিভিন্ন শহরে নতুন করে বিমান হামলা চালিয়েছে যুক্তরাষ্ট্র ও ইসরায়েল। এই হামলার ফলে দেশটিতে তীব্র উত্তেজনার সৃষ্টি হয়েছে।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "Iran airstrikes explosions Tehran",
+  "keywords": [
+    "ইরান হামলা",
+    "যুক্তরাষ্ট্র ইসরায়েল ইরান",
+    "তেহরানে বিস্ফোরণ",
+    "ইরান পরিস্থিতি"
+  ],
+  "paragraphs": [
+    "আন্তর্জাতিক সংবাদমাধ্যম আল জাজিরা, সিএনএন এবং বিবিসির প্রতিবেদন অনুযায়ী, ইরানজুড়ে নতুন করে বিমান হামলা চালিয়েছে যুক্তরাষ্ট্র ও ইসরায়েল। হামলার পর তেহরানসহ ইরানের বিভিন্ন শহরে বিস্ফোরণের শব্দ শোনা গেছে বলে জানা গেছে।",
+    "বিভিন্ন গণমাধ্যমের তথ্যমতে, এই হামলার দায় স্বীকার করেছেন ডোনাল্ড ট্রাম্প। এর আগে থেকেই ইরান ‘বাড়াবাড়ি’ করছে বলে অভিযোগ করেছিলেন তিনি। এই পরিস্থিতির প্রেক্ষাপটে ইরান পাঁচ মুসলিম দেশের পররাষ্ট্রমন্ত্রীদের নিয়ে একটি বৈঠকের আয়োজন করছে বলেও খবর পাওয়া গেছে।"
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera - Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+    },
+    {
+      "title": "CNN - US and Israel launch renewed airstrikes against Iran: Live updates",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+    },
+    {
+      "title": "BBC - US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+      "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t"
+    },
+    {
+      "title": "Amar Desh - ইরানে নতুন হামলার দায় স্বীকার ট্রাম্পের - Amar Desh",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBORC1NclFQY1dERXQ3dXIxTldMN09DMTNHVWN2WkE2VHNiendOaExPaS0wLVhPV2hOVkhTUFNLYkVMMWZrcW1sY25TNkFYb1NWUGxwMjhIOGRsZFUweHp2SUNuNEMzUlR2QndueFJ30gFzQVVfeXFMTlJ2dDRXTWk0TWcxVG1fQUJLTE9WWTVYeUV1bkRMSWc5c3dWWWNOUTlpYWtYLU1zVnpZTGN4ZmotY1Z4WjU1ZzZLZ3J4alVpSFJoYXBTdC1TLXBXTVgxLURzU3hoZEVhQU5kWEhSc2M2N21DZw?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "iran",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Bkg01Y8COAot-0BRBwQSgAUCIOGHyS_drSfxiTh6I7oObopbSD3QKRJLdag",
+    "source": "Al Jazeera",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Bkg01Y8COAot-0BRBwQSgAUCIOGHyS_drSfxiTh6I7oObopbSD3QKRJLdag"
+      },
+      {
+        "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+        "source": "CNN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE"
+      },
+      {
+        "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+        "source": "BBC",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZiPq8ndunfFcA9cQFjDfyENICSGjuyqcMvAU2ffO_AomCUvgItFG4gSTyImA"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "267a157a98214fc8",
+  "created_at": "2027-01-02T06:28:32.083415+05:30"
+}

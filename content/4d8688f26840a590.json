@@ -1,0 +1,66 @@
+{
+  "title": "i24news : actualités et débats sur la scène internationale",
+  "description": "Retrouvez les dernières informations et analyses diffusées par i24news, couvrant les enjeux géopolitiques au Proche-Orient et les débats médiatiques actuels.",
+  "category": "Actualités",
+  "image_query": "i24news studio, television broadcast, news media logo",
+  "keywords": [
+    "i24news",
+    "actualités i24news",
+    "débat i24news",
+    "chaîne d'information i24news"
+  ],
+  "paragraphs": [
+    "La chaîne i24news continue de couvrir l'actualité internationale, notamment à travers des analyses sur la situation au Proche-Orient. Récemment, la chaîne a relayé des déclarations marquantes concernant la gestion des otages et les dynamiques politiques régionales impliquant l'Iran.",
+    "En parallèle de sa couverture informative, i24news est également au cœur de collaborations médiatiques, comme en témoigne son partenariat pour des débats diffusés en lien avec CANAL+."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    4
+  ],
+  "sources": [
+    {
+      "title": "i24NEWS - « D'autres otages auraient pu revenir vivants », affirme David Barnea, l'ancien chef du Mossad",
+      "url": "https://www.i24news.tv/fr/actu/israel-en-guerre/artc-d-autres-otages-auraient-pu-revenir-vivants-affirme-david-barnea-l-ancien-chef-du-mossad"
+    },
+    {
+      "title": "CANAL+ - Le débat i24news - CANAL+",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXFXR0d2WUV3SVlqQ2FzeUN3eDVJNVZPcVdCRXhIQUxBRnB1a2F5bHY3ckptM3k0aW52aUJwR0p6ZGtHaXdlMEQ0STBRZ0JOQVFsWHo0LThyVkVFR2pWQkdHeUkwdHJwbXRVOWRiT3p4RGx3YUp1MlVKNng1OVcyY0ZNbTcxVXFUOTF4UGJCUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "i24news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqeaS1sQNHKPYee_6V9CwLWsCOb-_0URKIjP4Zxnu917Fsn1Bk7atJ0lNqB7E",
+    "source": "i24NEWS",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "« D'autres otages auraient pu revenir vivants », affirme David Barnea, l'ancien chef du Mossad",
+        "source": "i24NEWS",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqeaS1sQNHKPYee_6V9CwLWsCOb-_0URKIjP4Zxnu917Fsn1Bk7atJ0lNqB7E"
+      },
+      {
+        "title": "Ex-chef du Mossad : Sans Trump, le changement de régime en Iran aurait marché",
+        "source": "The Times of Israël",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlyaG6WQErgABq4ItsWOV6dmR5ByZZnq3dCTryZfNQ5egnCiw5b-CwVlGgpr0"
+      },
+      {
+        "title": "Élimination de Nasrallah : quand Israël décide de passer outre Washington",
+        "source": "IsraJ",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWL573l8BCrQfZxXhA3NgHxZb-9jnN5_QcnlD949_oXTsr1oY1NJkpE-HvE4o"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "4d8688f26840a590",
+  "created_at": "2027-01-02T06:35:10.952394+05:30"
+}

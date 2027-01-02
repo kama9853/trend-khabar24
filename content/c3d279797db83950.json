@@ -1,0 +1,94 @@
+{
+  "title": "Fire reported at Longview paper mill following previous industrial accident",
+  "description": "Emergency crews have responded to an oil tank fire at a Longview paper mill, months after a fatal chemical tank failure occurred at the same industrial site.",
+  "category": "News",
+  "image_query": "industrial fire emergency response, oil tank fire, Longview paper mill",
+  "keywords": [
+    "Longview paper mill fire",
+    "Longview industrial accident",
+    "oil tank fire Longview",
+    "Nippon Dynawave Longview fire"
+  ],
+  "paragraphs": [
+    "Emergency services in Longview, Washington, have responded to an oil tank fire at a local paper mill. The incident occurred at the site of a previous industrial accident involving a chemical tank failure that resulted in fatalities.",
+    "According to reports from The Seattle Times, KATU, and Oregon Public Broadcasting, the fire was successfully extinguished. The site, identified as the Nippon Dynawave paper plant, had previously experienced a fatal tank implosion several months prior."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The Seattle Times - Fire erupts at Longview mill months after deadly chemical tank failure",
+      "url": "https://www.seattletimes.com/seattle-news/law-justice/fire-at-longview-mill-months-after-deadly-chemical-tank-failure/"
+    },
+    {
+      "title": "KATU - Longview Fire Department responds to oil tank fire at site of deadly industrial accident",
+      "url": "https://katu.com/news/local/longview-fire-department-responds-to-oil-tank-fire-at-site-of-deadly-industrial-accident"
+    },
+    {
+      "title": "FOX 13 Seattle - Oil tank fire extinguished at Longview, WA paper mill, months after implosion",
+      "url": "https://www.fox13seattle.com/news/oil-tank-fire-longview-wa-paper-mill"
+    },
+    {
+      "title": "Oregon Public Broadcasting - OPB - Crews respond to oil tank fire at Nippon Dynawave Longview paper plant - Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkM2anA1alM5NzdDc1d3b2JkZjFUTGUteF9OTl8tUUJqWEIxZV9qWUFlRklhRlV4M1RQWnNBWmF1RF9pbDU4LTcwR3NiVFl3SnFvS1o5anAxRmJZdVh2Sm85aXN3Z05RYUNnQUdNMFVuVjBodG9KUUxDOGhmVTl3aDZBRUI?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tank",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbUPD-LiN8jphzKTlqAYYqntsFHyN4CRxOobVjLeDpqgERRnGFxMJzJ6t3pHY",
+    "source": "The Seattle Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Fire erupts at Longview mill months after deadly chemical tank failure",
+        "source": "The Seattle Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbUPD-LiN8jphzKTlqAYYqntsFHyN4CRxOobVjLeDpqgERRnGFxMJzJ6t3pHY"
+      },
+      {
+        "title": "Longview Fire Department responds to oil tank fire at site of deadly industrial accident",
+        "source": "KATU",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUN7cly_HyTjvtZMWI9KRjv3S3WLmzZ6fJFrsPlj4omEKR9VCq36n-USmfl10"
+      },
+      {
+        "title": "Oil tank fire extinguished at Longview, WA paper mill, months after implosion",
+        "source": "FOX 13 Seattle",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiAqPhgiePEfBm_OP0DfNzMeye2xsDqnSyHV4ZRLv6XaIvwoYY5tv6P4_MfdI"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "c3d279797db83950",
+  "created_at": "2027-01-02T06:36:28.785205+05:30",
+  "image": {
+    "path": "images/c3d279797db83950.jpg",
+    "image_version": 18,
+    "alt": "Fire reported at Longview paper mill following previous industrial accident",
+    "source": "The Seattle Times",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
+}

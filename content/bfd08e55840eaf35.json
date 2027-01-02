@@ -1,0 +1,71 @@
+{
+  "title": "Explosions reported in Tel Aviv amid Iranian missile attack",
+  "description": "Reports indicate explosions in Tel Aviv as Iran launches ballistic missiles toward Israel, with interceptions observed by journalists on the ground.",
+  "category": "World News",
+  "image_query": "Tel Aviv skyline, missile defense system, Iron Dome interception",
+  "keywords": [
+    "Tel Aviv explosions",
+    "Iran missile attack Israel",
+    "ballistic missiles fired at Israel",
+    "Middle East security update"
+  ],
+  "paragraphs": [
+    "Explosions have been reported in Tel Aviv as part of a wider aerial attack on Israel. According to Middle East Eye, the sounds were heard in the city following reports of incoming projectiles.",
+    "The Times of Israel reports that approximately 30 ballistic missiles have been launched by Iran toward Israeli territory. Sky News correspondents on the ground have confirmed witnessing missile interceptions taking place across the country as air raid sirens sounded."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "The Times of Israel - Some 30 ballistic missiles fired by Iran at Israel so far",
+      "url": "https://www.timesofisrael.com/liveblog_entry/some-30-ballistic-missiles-fired-by-iran-at-israel-so-far/"
+    },
+    {
+      "title": "Sky News - Sky correspondent witnesses missile interceptions over Israel",
+      "url": "https://news.sky.com/story/sky-correspondent-witnesses-missiles-interceptions-over-israel-13629257"
+    },
+    {
+      "title": "Middle East Eye - Explosions heard in Tel Aviv, report says",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-report-says"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tel aviv",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 16:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiJZgBSPspjQhTYj3pR51KylKmiocAEQWEZUxQWKARImNtu6a9MsrearV71Qc",
+    "source": "The Times of Israel",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Some 30 ballistic missiles fired by Iran at Israel so far",
+        "source": "The Times of Israel",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiJZgBSPspjQhTYj3pR51KylKmiocAEQWEZUxQWKARImNtu6a9MsrearV71Qc"
+      },
+      {
+        "title": "Sky correspondent witnesses missile interceptions over Israel",
+        "source": "Sky News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH8_AOnLpqvS6IqCuN0DdPSBTKAEc6-PEnjJyYvhudiz9vQbge574TOdMiM1Q"
+      },
+      {
+        "title": "Explosions heard in Tel Aviv, report says",
+        "source": "Middle East Eye",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD_1mBcgmgAEwv3KEJwPlYEmOK8M2tjjkla4jle6pcWJPelhf5KF6GZLML_bk"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "bfd08e55840eaf35",
+  "created_at": "2027-01-02T06:31:33.508093+05:30"
+}

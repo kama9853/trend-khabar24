@@ -1,0 +1,92 @@
+{
+  "title": "Global Oil Prices Surge Amid Renewed US-Iran Tensions",
+  "description": "Oil prices have recorded significant gains as markets react to reports of potential new US airstrikes on Iran and ongoing regional instability.",
+  "category": "Economy",
+  "image_query": "oil refinery, crude oil barrels, global stock market, oil price chart",
+  "keywords": [
+    "oil price",
+    "Brent Crude",
+    "US Iran strikes",
+    "energy market",
+    "crude oil"
+  ],
+  "paragraphs": [
+    "Global oil prices have experienced a sharp increase, with Brent Crude reaching $90.33 per barrel following reports that the US is considering new airstrikes against Iran. Reuters and CNBC report that the surge, which saw oil prices rise by approximately 7%, marks the largest annual gain in five years as markets respond to the heightened geopolitical uncertainty in the region.",
+    "The volatility follows reports from The Daily Telegraph and The Guardian regarding potential military action, while Al Jazeera notes warnings from Iranian officials that any US attack threatens the stability of the entire region. Amid these developments, industry analysts are monitoring the impact on energy markets, with some forecasts suggesting continued upward pressure on prices."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+    },
+    {
+      "title": "The Daily Telegraph - President Trump orders major new round of US airstrikes on Iran",
+      "url": "https://www.dailytelegraph.com.au/news/world/donald-trump-orders-fresh-us-airstrikes-on-iran-ahead-of-congress-power-shift/live-coverage/1037fd52ac7a2b7be3f92c9826b7195e"
+    },
+    {
+      "title": "Al Jazeera - Iran war updates: Araghchi warns any US attack threatens the entire region",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+      "title": "globaloilshock.com - Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff - globaloilshock.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEdDajY2RmZMOGFhRDFQRFQ3NHRDU0tscFZZZl9RUW5LeHV2R0FfWUV0ZzFER0x2YUZFZnJQYTRXcFp6Sld4Q1AwMEtqcEdKbG9SSnp1WlhEMFpQRjR0RkdwN0prMDFFR1VLdFgtRVlVR0NrYjNyQUtUbjIxWTAxc0p2YVl2bV9yZm85RDdIaGdyV3JnRUhN?oc=5"
+    },
+    {
+      "title": "TradingNEWS - Oil Price Forecast — WTI +5.9% at $80.87 Eyes $86.11, Brent +7.1% at $90.33 Targets $94.80 - TradingNEWS",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHBiSW5RbGlRaFlRRnVMVlVDQ2s0VWNTakVUd3VNbVRvMzJsYWxCaW5tWkFDLVFxMy1wblJ1MUV3N3ozay1KMmZ5dEctc3N5Rzhxc1kyVjMyRFhvRDZOUllwQTRoX2ZWNDUwSFh4T1RlbHpuYmRiQjl0WDhGZ0x3SFJCcEtkdElZMDg1N184QW5uZWYyaWZWT2IxcE1uSm1wZ1pRaUJxY3BPSUVzNGc?oc=5"
+    },
+    {
+      "title": "Reuters - Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
+    },
+    {
+      "title": "CNBC - Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "oil price",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsfD46Yf255rWQLNqn0EY_P613QQlsUBccwrZaqnTq4oEbA16cpK-XaA726Yk",
+    "source": "The Guardian",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsfD46Yf255rWQLNqn0EY_P613QQlsUBccwrZaqnTq4oEbA16cpK-XaA726Yk"
+      },
+      {
+        "title": "President Trump orders major new round of US airstrikes on Iran",
+        "source": "The Daily Telegraph",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHpxj6G_VCj_4YL-HAjm9S3b59iPdUuLSoQUnOXaFof-NyJ1R8RJO0Mkzmnhg"
+      },
+      {
+        "title": "Iran war updates: Araghchi warns any US attack threatens the entire region",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0_rZwHQ3_MBfZY2MGZ1yz6ouU6iIKVO3yrZA3iH-otTy-dChh9bucAppOG3M"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "c6900224e7f19750",
+  "created_at": "2027-01-02T06:34:53.798541+05:30"
+}

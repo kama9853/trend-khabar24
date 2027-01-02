@@ -1,0 +1,84 @@
+{
+  "title": "লিডস ইউনাইটেড বনাম এভারটন: প্রিমিয়ার লিগ পয়েন্ট টেবিলে লিডসের উন্নতি",
+  "description": "প্রিমিয়ার লিগের ম্যাচে এভারটনকে হারিয়ে পয়েন্ট টেবিলের চতুর্থ স্থানে উঠে এসেছে লিডস ইউনাইটেড। ম্যাচটির ফলাফল ও অবস্থান সম্পর্কে বিস্তারিত জানুন।",
+  "category": "Sports",
+  "image_query": "Leeds United vs Everton football match action",
+  "keywords": [
+    "লিডস ইউনাইটেড বনাম এভারটন",
+    "প্রিমিয়ার লিগ পয়েন্ট টেবিল",
+    "লিডস ইউনাইটেড ফুটবল সংবাদ",
+    "প্রিমিয়ার লিগ ফলাফল"
+  ],
+  "paragraphs": [
+    "বিবিসি এবং স্কাই স্পোর্টসের প্রতিবেদন অনুযায়ী, প্রিমিয়ার লিগের সাম্প্রতিক ম্যাচে এভারটনকে ৩-১ গোলে পরাজিত করেছে লিডস ইউনাইটেড। এই জয়ের ফলে ড্যানিয়েল ফার্কের শিষ্যরা পয়েন্ট টেবিলের চতুর্থ স্থানে উঠে এসেছে।",
+    "ম্যাচটিতে লিডস ইউনাইটেড তাদের আধিপত্য বজায় রেখে জয় তুলে নেয়। অন্যদিকে, এভারটনের গোলরক্ষক জর্ডান পিকফোর্ডের জন্য ম্যাচটি বেশ চ্যালেঞ্জিং ছিল বলে স্কাই স্পোর্টস উল্লেখ করেছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - Leeds cruise past Everton to go fourth in Premier League",
+      "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt"
+    },
+    {
+      "title": "Sky Sports - Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+      "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "leeds united f.c. vs everton f.c. standings",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Fri, 1 Jan 2027 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Leeds cruise past Everton to go fourth in Premier League",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM"
+      },
+      {
+        "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+        "source": "Sky Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqofKLlx4Qt471oXh_lnC1vYfDxptNSsCWwrbqtl6gqk7WnlBGJlLqeY3m_Do"
+      },
+      {
+        "title": "(LIVESTREAMs!FREE)! EPL Live Football Premier League Coverage 2027",
+        "source": "Buttondown",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn_YIit8kwbgj3t8Iy1b0Og9YuRIbr5k3wQQHNE67-6Yqetsp9IKQTPlYaSME"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6300a3877efd3e0a",
+  "created_at": "2027-01-02T06:25:36.655659+05:30",
+  "image": {
+    "path": "images/6300a3877efd3e0a.jpg",
+    "image_version": 18,
+    "alt": "লিডস ইউনাইটেড বনাম এভারটন: প্রিমিয়ার লিগ পয়েন্ট টেবিলে লিডসের উন্নতি",
+    "source": "BBC",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

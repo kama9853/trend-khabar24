@@ -1,0 +1,89 @@
+{
+  "title": "Inmet emite alerta de tempestade para 21 estados brasileiros neste sábado",
+  "description": "O Instituto Nacional de Meteorologia (Inmet) colocou 21 estados sob alerta de perigo para tempestades neste sábado, 2 de janeiro de 2027.",
+  "category": "Clima",
+  "image_query": "heavy rain storm clouds Brazil weather map",
+  "keywords": [
+    "alerta de tempestade Inmet",
+    "previsão do tempo Brasil",
+    "tempestade 21 estados",
+    "alerta meteorológico Inmet"
+  ],
+  "paragraphs": [
+    "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de perigo para a ocorrência de tempestades em 21 estados brasileiros neste sábado, 2 de janeiro de 2027. A informação foi confirmada por diversos veículos de comunicação, incluindo a Agência Brasil, o SBT News e o Canal Rural.",
+    "Além do alerta nacional, órgãos de Defesa Civil e veículos regionais reportaram condições meteorológicas adversas em áreas específicas, como o risco de granizo e ventos fortes em Minas Gerais e no Rio Grande do Sul, além de registros recentes de tornado e microexplosões em Laguna, Santa Catarina, confirmados pela prefeitura local e pela Defesa Civil estadual."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    8,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Agência Brasil - Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+    },
+    {
+      "title": "SBT News - Inmet emite alerta de tempestade para 21 estados neste sábado (2) - SBT News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUFHdWRpMC1icVk5RGs0NW1zLTBXLVNBaWI1eS11ZWszR01HOHlreVlXeUlUcDZTRlJjWk1LaUd5aGdvSXNWVk85NkJpb0MwVjItRDJvSDYxVHEtSGVRNTVraFZfLXczYTdxR3lhQUVYbTV3RDEweVYyRHJ3N0RhdWdXVVFNLXF3YklfWUZDUXRscnV2LVNrd1J2VnhHWjQzMXZLNXBIZ0s?oc=5"
+    },
+    {
+      "title": "Canal Rural - Inmet coloca 21 estados sob alerta de tempestade neste sábado - Canal Rural",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXJ0S0h6WkE0N04zMGNyQWozZC02QjRmOXItZHFRUWw4S1oxMkJQbmJQdnNCaDB5UkxuZ183OHlBMTA5LXR0aDhZTW5aVEJFcV8wd25IM3JZVnlaYlpvQUVDaHVCZk5lRzVtVVYxRjNySXZvS19aaHhON3dGdjkza18zWlE4clZLMmJPV2ItMWw2Y3JjVEJxd0Q2M2RmZUx6R0pnRkNPVVJaTnNCSlhr?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tempestade",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkbbDgbUYk1TkShlSXM6w1xiEB_uz4WkO8K4N9m2AbYlmzeTJ3spOHcvJv_1s",
+    "source": "Agência Brasil",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+        "source": "Agência Brasil",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkbbDgbUYk1TkShlSXM6w1xiEB_uz4WkO8K4N9m2AbYlmzeTJ3spOHcvJv_1s"
+      },
+      {
+        "title": "Inmet emite alerta de tempestade para o próximo domingo nos estados de SP, MG, Goiás e outros nove estados",
+        "source": "O GLOBO",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHgHpeU3bC3C_368q_V6Df3VYdhU3GAqessDTYDuhOEeY2lr_bRXhXhqcsT8"
+      },
+      {
+        "title": "Inmet emite alerta de tempestades para a Bahia e outros 20 estados",
+        "source": "Jornal Correio",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW3dVd8fmNmhFSAcHMX_BFqlfEk_MT3L6cVcjbE8_L9_wUfg_ILJRdMAxCbgg"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6ef5bda2901cae18",
+  "created_at": "2027-01-02T06:25:10.312612+05:30",
+  "image": {
+    "path": "images/6ef5bda2901cae18.jpg",
+    "image_version": 18,
+    "alt": "Inmet emite alerta de tempestade para 21 estados brasileiros neste sábado",
+    "source": "Agência Brasil",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 290,
+    "original_height": 174,
+    "output_width": 290,
+    "output_height": 174
+  }
+}

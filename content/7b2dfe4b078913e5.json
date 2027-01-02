@@ -1,0 +1,66 @@
+{
+  "title": "Fox News Reports on US Military Strikes Against Iran",
+  "description": "Fox News reports that the United States has launched new military strikes against Iran following discussions between Donald Trump and Gadi Eisenkot.",
+  "category": "World News",
+  "image_query": "Fox News logo, US military aircraft, Iran conflict",
+  "keywords": [
+    "Fox News",
+    "US strikes on Iran",
+    "Middle East conflict",
+    "Trump Iran policy"
+  ],
+  "paragraphs": [
+    "Fox News reported that the United States has initiated new military strikes against Iran. According to the network, these actions follow discussions between Donald Trump and Gadi Eisenkot, as part of an effort to increase pressure on Tehran.",
+    "The report comes amid broader international coverage of escalating military activity in the region, with various outlets monitoring the situation involving US and Israeli operations."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "The Guardian - (3) Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+      "title": "Fox News - US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDZESDJFM0lNb0Z2cFV6TDdFTkxxdUtaeVRGeFJJWHJaem9lQ2hXY0g3U0FSZGlsTktfc1V2M1NlcDdtcG9NYjZtaUprdmJQZ3lEa1BRZS1XSkFiakFuaGtkR0RWOWRnNVZkT1BxdHgxQ1h4WGMzdmJEc1djMjl2VU11elU3VU1TUHZ2WHBUazFodVdzdy0xbnAyRkZDRVZFLUpZaTRoWW9PMHRCRzFCb1JmZzUyRm15TUdrQ9IBwgFBVV95cUxOLXFQQ19zNGVuQzRpTVo3NzI3RXRzYjFXMUJwV0RzYzFWLTBGOWF5Q2xuMjluc0hXY09EVjdEZThhS3lmZDNrSmxSSnlqQzUzYV9WQmhaNllTUkJzUDNqaDRpUHRVanpZeFBaRVViTFlLT2kxbHU3NlplSU54cFZfZS1QN3FUSG9kemVSMnhUTjVhSG9nUk1jQ1JjSDVFSjNJTWN1emtEd3RqQjdZUDdxWFVTODNLTy1pS3lPempYV1FXUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "fox news",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 15:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnvUgNM0ssnb_BVrOkJpPubq-xz8hBmjV5z8L_y4L9HkKiIVYA8Zm0ucUsJp8",
+    "source": "The Hutchinson News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Watching one TV network isn't enough to understand issues | Opinion",
+        "source": "The Hutchinson News",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnvUgNM0ssnb_BVrOkJpPubq-xz8hBmjV5z8L_y4L9HkKiIVYA8Zm0ucUsJp8"
+      },
+      {
+        "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Bkg01Y8COAot-0BRBwQSgAUCIOGHyS_drSfxiTh6I7oObopbSD3QKRJLdag"
+      },
+      {
+        "title": "(3) Middle East crisis live: Trump says US conducted major strikes on Iran",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHnUHg0mV2JBeYHdN1EvBP63pe-fu4_v4xXOMVsNWKyvq8f4zDUYiBuL-qg7E"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "7b2dfe4b078913e5",
+  "created_at": "2027-01-02T06:37:55.839497+05:30"
+}

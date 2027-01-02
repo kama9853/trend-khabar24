@@ -1,0 +1,71 @@
+{
+  "title": "Boeing 737 Landing Gear Incident Reported in Kaliningrad",
+  "description": "Nearly 200 passengers were evacuated from a Boeing 737 in Kaliningrad following a landing gear collapse, according to reports.",
+  "category": "Aviation News",
+  "image_query": "Boeing 737 aircraft on runway, airport emergency response, landing gear inspection",
+  "keywords": [
+    "Boeing 737 incident",
+    "Pobeda Airlines landing gear",
+    "Kaliningrad airport emergency",
+    "Boeing 737 safety"
+  ],
+  "paragraphs": [
+    "Nearly 200 passengers were forced to evacuate a Boeing 737 aircraft after the plane's landing gear reportedly gave way upon touchdown. The incident occurred in Kaliningrad, involving a Pobeda Airlines Boeing 737-800, according to reports from Fox News and AOL.",
+    "Emergency responders were deployed to the airfield to assist with the disabled aircraft. While the incident caused a significant disruption for those on board, no further details regarding injuries were immediately provided in the reports."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    10,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Fox News - Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
+      "url": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way"
+    },
+    {
+      "title": "AOL.com - Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGE4ZkpLM2RpZVpySGszZ29fUkFaT0tzNlpUeFRoQ3dVSU1wMUh4MFdhR2F3bEJsUFpGQWdOQmFCZnBCX3puclBueGVldVdwY2JJQ3p0V0ZxalhIVDAzVGVkQnM2blBQMVdGcmFORmRfT19VcnZ4a3phUDZxY19iOEFjcw?oc=5"
+    },
+    {
+      "title": "cwibc.co.id - Pobeda Boeing 737-800 Suffers Landing Gear Collapse in Kaliningrad - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iUkQzZjdWZS1kLUpWZkd2NDdkcWxDRmdtTzN0LUVNUkZONTZoMWJNUFJXV24xWW1BVm8tU3ctMHFDMkkwUHZ6ZXlBX0xySVZCN1VXRVNGQk5rM2xDaWcwdEFPN1l2alYtSG5abHJB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "boeing 737",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 16:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnB6xkEPdM2t0JUW-MEVuMRDkGbmYNTo4U27Sl8cXhnCASPM2QWujsESbZR3c",
+    "source": "Fox News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
+        "source": "Fox News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnB6xkEPdM2t0JUW-MEVuMRDkGbmYNTo4U27Sl8cXhnCASPM2QWujsESbZR3c"
+      },
+      {
+        "title": "Emergency responders tend to disabled passenger plane sitting on the airfield",
+        "source": "Yahoo",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTualzJ0hSuHIdj85vi6vGgNm9hyjlrkcnlSerdNQY3BAmnzIwl7Q7gaDUdk8"
+      },
+      {
+        "title": "Two state of emergency with passenger aircraft in Russian cities recognized as serious incidents",
+        "source": "eia.media",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5R68HC0AI6a17lDKruYBVpsetuIsDXaVR3mmCMWEuKJTl0t8Xlmlld2dcgI4"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "d38cff7007a9b5c8",
+  "created_at": "2027-01-02T06:36:20.269742+05:30"
+}

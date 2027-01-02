@@ -1,0 +1,81 @@
+{
+  "title": "Bancos europeos limitan servicios online ante el aumento de ciberataques",
+  "description": "Diversas entidades bancarias en Europa han restringido sus servicios de banca online debido a un incremento en los ciberataques, afectando a millones de clientes.",
+  "category": "Economía",
+  "image_query": "European bank building, cyber security, digital banking, server room",
+  "keywords": [
+    "bancos europeos banca online",
+    "ciberataques bancos europeos",
+    "seguridad banca digital",
+    "restricciones servicios bancarios"
+  ],
+  "paragraphs": [
+    "Diversas entidades bancarias en Europa han optado por limitar o interrumpir sus servicios de banca online como medida de precaución ante un notable incremento de los ciberataques. Según reportes de medios como Reuters y Bloomberg, la situación ha afectado especialmente a instituciones en los Países Bajos y Bélgica, donde las autoridades han confirmado un aumento significativo en los incidentes de seguridad digital.",
+    "Por su parte, medios como La Razón y Moncloa.com señalan que la preocupación por el uso de inteligencia artificial en estas amenazas ha llevado a bancos de al menos seis países europeos a restringir el acceso a sus plataformas digitales. Esta situación ha impactado a millones de usuarios, quienes han experimentado dificultades para realizar operaciones habituales a través de internet."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "The Record from Recorded Future News - European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      "title": "Reuters - Belgian and Dutch banks continue to limit services due to cyber threats",
+      "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+    },
+    {
+      "title": "Bloomberg - Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/dutch-banks-facing-sharp-increase-in-cyber-incidents-dnb-says"
+    },
+    {
+      "title": "La Razón - Al menos 18 bancos europeos cortan su banca online por miedo a los ciberataques con IA: millones de clientes afectados y pagos en efectivo - La Razón",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPRXFWMm82RmtPVWtfUkVwTmhOLVdadUZBNHBvRlViYkw3U0RTVlpvdzFReUhReW9saml2VEdJbmlma0V2dmdGbjB3NjQ1MHF6SlM2dmkxX2wtMTllQXdQRnYxekN6SUZha2d6VjBacGlaRW50cHlzSm1VOFhvaXFvR2szZ2Z5a0N3SkdfYmxHdzNoMTZTdlMyMW0ydHpvOVVYandLWGNKZnJoOXM3cXhITEd2SjBWN0ZNZjMtVDRWUTRQMWd2akV1QVhuR3d6b3NfR29CWU9DbUJvcnp6YkVfZmJubkpMdTNfVi05RTUxVVJRMFVVbXNIT0dKcHNrNFNJdmJmLTNkT0Q0eXJ4TU9fSXNZanVyLXhXMFBzOGRCVEw4WWNMdTY2Qg?oc=5"
+    },
+    {
+      "title": "MONCLOA.COM - Ciberataques con IA fuerzan a bancos europeos de seis países a cortar servicios online - MONCLOA.COM",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeEdMUi1LejlVbnlldVRzV2pJUlN6cVNmWXlvNTA5OVZ4M3k4V2l5S0xLVnZ2ZDlmMzhNU3RqZjBsczBkWkNvQVNkZGdNa2xJTVhIS1lPOFFLOW9vLTZveEhUZHdsVlJ2X2xNdy1XYXQtNkxQc2JDSE0yeWpZM0FaMTJtckFDN1lV?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "bancos europeos cortan banca online",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 15:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtZ32tzPAXDad5FCLkWndZx6FhfRyf5MdUD-zkglxgZSf5vKMj3KvJwGK8Yos",
+    "source": "The Record from Recorded Future News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "European banks shut off online services as cyberattacks surge",
+        "source": "The Record from Recorded Future News",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtZ32tzPAXDad5FCLkWndZx6FhfRyf5MdUD-zkglxgZSf5vKMj3KvJwGK8Yos"
+      },
+      {
+        "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsHXWna8MsNEO2hq7rmoEB3z9g2FKrVW5eXsMSOF2u0Yg5MUpyGRFnl66-i4M"
+      },
+      {
+        "title": "Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
+        "source": "Bloomberg",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPr3Jxyi7ANF0VrsGSuDjjWmNELyNZtfk_9XoUNRQ8RZhAKjLEQ0PNXWoiM7g"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "79600aadb5f25149",
+  "created_at": "2027-01-02T06:30:41.150457+05:30"
+}

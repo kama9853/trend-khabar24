@@ -1,0 +1,89 @@
+{
+  "title": "El éxito de las películas de acción en streaming: 'Top Gun: Maverick' lidera la audiencia",
+  "description": "Las películas de acción, encabezadas por el éxito de 'Top Gun: Maverick', continúan dominando las plataformas de streaming a nivel mundial.",
+  "category": "Entretenimiento",
+  "image_query": "Top Gun Maverick movie poster streaming",
+  "keywords": [
+    "Top Gun Maverick streaming",
+    "películas de acción Netflix",
+    "cine de acción éxito",
+    "streaming películas"
+  ],
+  "paragraphs": [
+    "El género de acción sigue consolidándose como uno de los favoritos de la audiencia en las plataformas digitales. Según reportes de Comic Book Resources, la película 'Top Gun: Maverick', protagonizada por Jennifer Connelly, ha registrado un notable éxito en streaming a nivel mundial, acumulando cifras significativas de audiencia tras su paso por las salas de cine.",
+    "Por su parte, 3DVF destaca que esta secuela de 2022, protagonizada por Tom Cruise, se mantiene como una de las opciones más valoradas por los usuarios en Netflix. La cinta, que alcanzó una audiencia de 732.000 espectadores en su estreno cinematográfico según Metro Mode, continúa atrayendo a una gran base de seguidores en el entorno digital."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Comic Book Resources - Jennifer Connelly's $1.5B Action Thriller Surges on Streaming Worldwide Ahead of Sequel",
+      "url": "https://www.cbr.com/top-gun-maverick-action-paramount-plus-success-december-2026/"
+    },
+    {
+      "title": "3DVF - On Netflix, this 2022 Tom Cruise action sequel is among the best movies to stream",
+      "url": "https://3dvf.com/en/on-netflix-this-2022-tom-cruise-action-sequel-is-among-the-best-movies-to-stream/"
+    },
+    {
+      "title": "Metro Mode - Top Gun: Maverick is now available on Netflix – 732,000 people saw it at the cinema",
+      "url": "https://metromode.se/en/film-och-tv/top-gun-maverick-finns-nu-pa-netflix-arets-mysigaste-actionkvall/"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "action",
+  "trend_search_volume": "2000+",
+  "trend_search_min": 2000,
+  "trend_date": "Fri, 1 Jan 2027 14:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgpfirCHOibjcDn9cZxCir_SI39hU8x9zekcEA0cuqy5773Lqk2qr2SmR2OmU",
+    "source": "Comic Book Resources",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Jennifer Connelly's $1.5B Action Thriller Surges on Streaming Worldwide Ahead of Sequel",
+        "source": "Comic Book Resources",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgpfirCHOibjcDn9cZxCir_SI39hU8x9zekcEA0cuqy5773Lqk2qr2SmR2OmU"
+      },
+      {
+        "title": "On Netflix, this 2022 Tom Cruise action sequel is among the best movies to stream",
+        "source": "3DVF",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlhQgsotP9xABZiuS-qUT7RzRSTPkBqWWbPLUs_VvL1sTqWN4EF0VWGCZ4-1M"
+      },
+      {
+        "title": "Top Gun: Maverick is now available on Netflix – 732,000 people saw it at the cinema",
+        "source": "Metro Mode",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOVpLLR3v9w1IqKOAkgydIi49ioX8c_RRJbRBSpPMTH12ixIjf9pgdb8nWNQQ"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "718f03678d5f3881",
+  "created_at": "2027-01-02T06:26:37.779366+05:30",
+  "image": {
+    "path": "images/718f03678d5f3881.jpg",
+    "image_version": 18,
+    "alt": "El éxito de las películas de acción en streaming: 'Top Gun: Maverick' lidera la audiencia",
+    "source": "Comic Book Resources",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

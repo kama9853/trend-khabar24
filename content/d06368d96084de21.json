@@ -1,0 +1,92 @@
+{
+  "title": "Al-Jazeera-Kameramann bei Drohnenangriff im Sudan getötet",
+  "description": "Ein Kameramann des Senders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan ums Leben gekommen. Die UN fordern eine Untersuchung des Vorfalls.",
+  "category": "Nachrichten",
+  "image_query": "Sudan conflict, drone strike, Al Jazeera logo, news reporting",
+  "keywords": [
+    "Al Jazeera Kameramann Sudan",
+    "Drohnenangriff Sudan",
+    "Al-Tayeb Hassan",
+    "UN Untersuchung Sudan",
+    "Al Jazeera Journalist getötet"
+  ],
+  "paragraphs": [
+    "Ein Kameramann des Nachrichtensenders Al Jazeera ist bei einem Drohnenangriff auf ein Hotel im Sudan ums Leben gekommen. Wie unter anderem die BBC und Reuters berichten, handelte es sich bei dem Opfer um Al-Tayeb Hassan.",
+    "Die Menschenrechtsbeauftragten der Vereinten Nationen haben infolge des Vorfalls eine Untersuchung des Angriffs gefordert. Der Sender Al Jazeera bestätigte den Tod seines Mitarbeiters, der sich zum Zeitpunkt des Angriffs in einem Hotel in der Region aufgehalten hatte."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Reuters - UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+      "url": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/"
+    },
+    {
+      "title": "BBC - Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o"
+    },
+    {
+      "title": "The New York Times - Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+    },
+    {
+      "title": "Watson - Al Jazeera: Kameramann bei Drohnenangriff auf Hotel im Sudan getötet - Watson",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdjBTNU9HWmNFTTdUdHp3UDdwWVRDUlljSVZfYVctYzEyVy1iOURUdUxBdXljdExmWXhCaTNyeDJKaGF1U3NMaEZMSjJCSGdYOGdqemlrb3FjR0J3a2JRbzB0aWExVi1NMzF0cFZvRFUwT0szTEpXLTZZUVZHVXpOMWVsRG1IQVJHU3lxZ0FFTmFwbGVLNHNQZVplbnRleV9ONXRLMFVtYUN4b1FpSzNMVE40enk4VkVN?oc=5"
+    },
+    {
+      "title": "Nau.ch - Al Jazeera: Kameramann bei Drohnenangriff auf Hotel im Sudan getötet - Nau.ch",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHdqblJpT2pUVXJpc293TDJ3T0UzLWdaU1E5TklYV1dacTJYeDdXM1kyc2ItV25jT3FRWFN1dm5oMHdEM2lJVTJSTVVhUHJ2T0hWOGN6b0dXb3ZGbDRGZGI3LUZuNks1X3lsVGZfVnQxR3FHNEY0RWhTeXhCeFBDR2RQTXdmWWtpc2FjUlRON2FNdnFxMVJhUDROdzhZWURfanhKaTluVkZIMkhJ?oc=5"
+    },
+    {
+      "title": "Vietnam.vn - Al-Jazeera-Reporter bei Drohnenangriff im Sudan getötet. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazdydDhVOThFeFFLVkpoajhfaDUwMkROMWJZRWNua1BmMUlQMTBqY3F5VC12YVBDaWRkLW1uaVM0UzBTYU1GSFRJTUk2bFQycGRLNG8xMjd2a3BBNEZUeDRWSzg0dFl4TzR4U3pfNnItUkp1dVBIdURaVGJ1UHV1ZjlhS0FBMW8tcTJkUEFSS2YxUQ?oc=5"
+    },
+    {
+      "title": "Le Temps - Drohnenangriff auf Gedaref im Sudan, Kameramann von Al Jazeera getötet - Le Temps",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV2FxUDVXMWI4QUxzX0d1TmJtWVR2SzZpWENBSExlV0djLUNMa1pjUVltdk00YjRfWWpWNm53VXJnLXZ6NFVIOXNobnFwa1F2NVZLNlJmZ2hOeEw3MFVueWI0VXBfQ042LU9DMllJb0FsOThUY0VST0UyaGZxSmVtOWZjLWpzcUFYcjlNSWVyeHB2RkJzMzlFVXNSVVVvRFVNVFE?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "al jazeera",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 15:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0"
+      },
+      {
+        "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+        "source": "BBC",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq1gJPN7KF2Iu5TEGiVI29kTe3bbNbDtXmHscgRj36RjyoMVSu849aGsdVJrU"
+      },
+      {
+        "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU2v5Cr_UcQT8z5Ki3i8rcs9N6z0mHbUZ8Dp1jP6mqD038F51r8RHUAeGO8M8"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "d06368d96084de21",
+  "created_at": "2027-01-02T06:33:26.471985+05:30"
+}
