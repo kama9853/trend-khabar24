@@ -1,0 +1,66 @@
+{
+  "title": "Naufrage d'une embarcation de migrants en direction de Mayotte : un mort et 17 disparus",
+  "description": "Un drame migratoire s'est produit au large des Comores, où une embarcation en route vers Mayotte a chaviré, faisant au moins un mort et 17 disparus.",
+  "category": "Actualités",
+  "image_query": "rescue boat ocean maritime accident",
+  "keywords": [
+    "naufrage migrants Mayotte",
+    "drame maritime Comores",
+    "migrants Mayotte",
+    "actualités Mayotte"
+  ],
+  "paragraphs": [
+    "Un naufrage survenu au large des Comores a coûté la vie à au moins une personne, tandis que 17 autres sont portées disparues. L'embarcation, qui transportait des migrants, tentait de rejoindre le département français de Mayotte.",
+    "Plusieurs sources, dont Le Figaro et Comores Infos, confirment ce bilan tragique. Les autorités locales et les services de secours sont mobilisés suite à cet incident maritime survenu sur une route migratoire régulièrement empruntée."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    11
+  ],
+  "sources": [
+    {
+      "title": "Le Figaro - Comores : un mort et au moins 17 disparus dans le naufrage d’une embarcation de migrants à destination de Mayotte",
+      "url": "https://www.lefigaro.fr/flash-actu/comores-un-mort-et-au-moins-17-disparus-dans-le-naufrage-d-une-embarcation-de-migrants-a-destination-de-mayotte-20270101"
+    },
+    {
+      "title": "Comores Infos - Drame en mer à Anjouan : un mort et 17 disparus dans une embarcation à destination de Mayotte - Comores Infos",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZEFyTm1aYnppYU9PYXE1Q0VKWk9NRDhlNFR5dzc1Y3o5NVo5cHJrbVZkY2xzczFaR0xia0t1VUJJRDc2SkJNT21jOFhDSmFDUF8zOU1lczdDUHhiS0ttRUYwZ3kwNko2eUdvU1VpQXJUWjFYUWRpOGJkTnIxWnNkdXM4VEF1WExQd0xYTlI3NUpWc3YwWmZkVXZpd1pFdl9yWENONHZibWJLTmFlbWp4VEpYVGJ0NGRzYkFxZHdB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "mayotte",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 2 Jan 2027 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO_bdTmhbMQaHTZ4lCbW5ts3Dhqsx8RDkd_95IEF1reBk0hb8sOQwkBqjHdSY",
+    "source": "Ouest-France",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Un bateau transportant des migrants en direction de Mayotte chavire au large des Comores",
+        "source": "Ouest-France",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO_bdTmhbMQaHTZ4lCbW5ts3Dhqsx8RDkd_95IEF1reBk0hb8sOQwkBqjHdSY"
+      },
+      {
+        "title": "Comores : un mort et au moins 17 disparus dans le naufrage d’une embarcation de migrants à destination de Mayotte",
+        "source": "Le Figaro",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXvLkzA3Vl1SzXO_FjRcbdilNXeoAfcXXGqPkaW23zwE7jA4OTISrn87vObxY"
+      },
+      {
+        "title": "Anjouan – Mayotte : une tentative de traversée maritime interceptée par la gendarmerie comorienne",
+        "source": "Free Dom",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeGq5-OzvgcsjcnkjQgnm2NA7oKvgCYAlZLw-SQysE34XWsgvoVKhi_lPyWsI"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "9cc05297e5dcc2f7",
+  "created_at": "2027-01-02T14:15:16.837075+05:30"
+}

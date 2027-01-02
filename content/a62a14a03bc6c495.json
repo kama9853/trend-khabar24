@@ -1,17 +1,17 @@
 {
-  "title": "تقارير حول دور غامض في مفاوضات الولايات المتحدة وإيران",
-  "description": "تتناول تقارير إعلامية تساؤلات حول دور شخصية هندية في كواليس المفاوضات الأمريكية الإيرانية وتأثير ذلك على المشهد الدبلوماسي.",
-  "category": "سياسة دولية",
-  "image_query": "US Iran diplomatic talks, White House, international relations",
+  "title": "تطورات عسكرية متسارعة في المنطقة: تقارير عن ضربات أمريكية وإيرانية",
+  "description": "تتابع الأنباء تصاعد التوترات العسكرية في الشرق الأوسط، مع تقارير حول ضربات أمريكية في إيران واعتراض صواريخ في السعودية.",
+  "category": "أخبار دولية",
+  "image_query": "Middle East military conflict, missile defense system, geopolitical tension",
   "keywords": [
-    "المفاوضات الأمريكية الإيرانية",
-    "إيران والولايات المتحدة",
-    "دبلوماسية إيران",
-    "تطورات العلاقات الأمريكية الإيرانية"
+    "التوترات في إيران",
+    "الوضع العسكري في الشرق الأوسط",
+    "اعتراض صواريخ في السعودية",
+    "أخبار إيران اليوم"
   ],
   "paragraphs": [
-    "أشارت تقارير إعلامية إلى وجود تساؤلات حول دور شخصية هندية تدعى 'غوراف سريفاستافا' في كواليس المحادثات بين الولايات المتحدة وإيران، مما أثار حالة من الجدل حول طبيعة هذه المشاركة.",
-    "وتشير المصادر إلى أن هذه التحركات الدبلوماسية تزامنت مع تساؤلات أوسع حول مراكز صنع القرار في إيران، وسط تقارير تتحدث عن مخاوف وتكهنات في أوساط دول الخليج بشأن المسارات الدبلوماسية الحالية."
+    "أفادت تقارير إعلامية عن تصاعد التوترات العسكرية في المنطقة، حيث أشارت مصادر إلى استخدام الولايات المتحدة لقنبلة ضخمة في عمليات داخل إيران. وفي سياق متصل، ذكرت تقارير أخرى وقوع انفجارات في العراق، بما في ذلك مدينة كربلاء، وسط تنديد رسمي عراقي.",
+    "من جانبها، أشارت تقارير إلى رد فعل إيراني تمثل في هجمات طالت إسرائيل ومناطق في الخليج. وفي هذا الإطار، أعلنت السلطات السعودية عن تمكنها من اعتراض وتدمير خمسة صواريخ، وذلك في ظل حالة من التصعيد العسكري المستمر في المنطقة."
   ],
   "verified": false,
   "requires_review": true,
@@ -22,16 +22,16 @@
   ],
   "sources": [
     {
-      "title": "Manorama Online - യുഎസ്–ഇറാൻ ചർച്ചകളുടെ അണിയറയിൽ വിവാദ ഇന്ത്യക്കാരൻ- Gaurav Srivastava’s Role in US–Iran Talks",
-      "url": "https://www.manoramaonline.com/news/latest-news/2026/12/18/gaurav-srivastava-reported-us-iran-talks-role-questions.html"
+      "title": "Manorama Online - ‘മദർ ഓഫ് ഓൾ ബോംബ്‌സ്’ ഇറാനിൽ പ്രയോഗിച്ച് അമേരിക്ക; ഏറ്റവും വലിയ ആണവേതര ബോംബ്, യുദ്ധചരിത്രത്തിൽ രണ്ടാമത്",
+      "url": "https://www.manoramaonline.com/news/latest-news/2027/01/02/us-drops-moab-mother-of-all-bombs-iran-operation-epic-fury.html"
     },
     {
-      "title": "Express Kerala - ഇറാനിലെ യഥാർത്ഥ 'ബോസ്' ആര്? അമേരിക്കയെ കുഴയ്ക്കുന്ന ഇറാൻ നയതന്ത്ര സമസ്യ!",
-      "url": "https://www.expresskerala.com/news/who-is-the-real-boss-in-iran-an-iranian-diplomatic-puzzle-that-confounds-america.html"
+      "title": "Mathrubhumi - ആക്രമണം ഷിയാക്കളുടെ പുണ്യനഗരമായ കർബലയിലും; അപലപിച്ച് ഇറാഖ്, മേഖലയിൽ സംഘർഷം തുടരുന്നു",
+      "url": "https://www.mathrubhumi.com/news/world/explosions-heard-baghdad-karbala-us-strikes-iraq-tuyfhdwf"
     },
     {
-      "title": "Brave India News - ഇറാൻ ചർച്ചകൾക്ക് ട്രംപിന്റെ വക 'വ്യാജ സിഐഎ ചാരൻ'? വൈറ്റ് ഹൗസിൽ ഞെട്ടിപ്പിക്കുന്ന നീക്കം, അങ്കലാപ്പിലായി ഗൾഫ് രാജ്യങ്ങൾ!",
-      "url": "https://braveindianews.com/624474/trumps-fake-cia-spy-for-iran-talks-shocking-move-in-the-white-house-gulf"
+      "title": "Deepika.com - തിരിച്ചടിച്ച് ഇറാൻ; ഇസ്രയേലിലും ഗൾഫിലും ആക്രമണം;അഞ്ച് മിസൈലുകൾ തകർത്തെന്ന് സൗദി",
+      "url": "https://www.deepika.com/international/work-life/us-israel-attack/iran-retaliates-strikes-in-israel-gulf-strikes-five-missiles-intercepted-saudi-arabia-middle-east-escalation-237501"
     }
   ],
   "published": false,
@@ -40,32 +40,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "ഇറാന്",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Fri, 18 Dec 2026 22:20:00 -0800",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 23:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVgK6Ur5AWPL0yc5tyqq2MddNXjFfqUK1eCrV9EymKEUQVNP6JUwyHZd7sQuA",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyyQ7TIdKFcBAyeAp6fSwgjKBcnQMbCh7-rrktSGntcne4BwAInMI0WZ8d9LQ",
     "source": "Manorama Online",
     "publish_allowed": false,
     "related": [
       {
-        "title": "യുഎസ്–ഇറാൻ ചർച്ചകളുടെ അണിയറയിൽ വിവാദ ഇന്ത്യക്കാരൻ- Gaurav Srivastava’s Role in US–Iran Talks",
+        "title": "‘മദർ ഓഫ് ഓൾ ബോംബ്‌സ്’ ഇറാനിൽ പ്രയോഗിച്ച് അമേരിക്ക; ഏറ്റവും വലിയ ആണവേതര ബോംബ്, യുദ്ധചരിത്രത്തിൽ രണ്ടാമത്",
         "source": "Manorama Online",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVgK6Ur5AWPL0yc5tyqq2MddNXjFfqUK1eCrV9EymKEUQVNP6JUwyHZd7sQuA"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyyQ7TIdKFcBAyeAp6fSwgjKBcnQMbCh7-rrktSGntcne4BwAInMI0WZ8d9LQ"
       },
       {
-        "title": "ഇറാനിലെ യഥാർത്ഥ 'ബോസ്' ആര്? അമേരിക്കയെ കുഴയ്ക്കുന്ന ഇറാൻ നയതന്ത്ര സമസ്യ!",
-        "source": "Express Kerala",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSV2ymDngCoMxsqwlN_Ot5dVmLOpq7FAof1cz8MJsFFN2WDHs4zZzv94A3hKys"
+        "title": "ആക്രമണം ഷിയാക്കളുടെ പുണ്യനഗരമായ കർബലയിലും; അപലപിച്ച് ഇറാഖ്, മേഖലയിൽ സംഘർഷം തുടരുന്നു",
+        "source": "Mathrubhumi",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoWXGxQbLA3NovJDcAHyi9TsaeJhCJWdtO0p0HWGuK5AlW4otjqnUdj8nojsE"
       },
       {
-        "title": "ഇറാൻ ചർച്ചകൾക്ക് ട്രംപിന്റെ വക 'വ്യാജ സിഐഎ ചാരൻ'? വൈറ്റ് ഹൗസിൽ ഞെട്ടിപ്പിക്കുന്ന നീക്കം, അങ്കലാപ്പിലായി ഗൾഫ് രാജ്യങ്ങൾ!",
-        "source": "Brave India News",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaxbSXO5kMEsP7bjqy3dfg4Q48EEa1ojEkwaIE-MTOqD-yVUBKtwKGfMhDpzI"
+        "title": "തിരിച്ചടിച്ച് ഇറാൻ; ഇസ്രയേലിലും ഗൾഫിലും ആക്രമണം;അഞ്ച് മിസൈലുകൾ തകർത്തെന്ന് സൗദി",
+        "source": "Deepika.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxm3MMoWxWmdRwgYSd7PbGog_xXPNBVcyq9gTOo0wfB8Q8po3cEUja-7lZKgg"
       }
     ]
   },
-  "date": "2026-12-19",
+  "date": "2027-01-02",
   "slug": "a62a14a03bc6c495",
-  "created_at": "2026-12-19T14:21:02.002839+05:30"
+  "created_at": "2027-01-02T14:10:50.725578+05:30"
 }

@@ -1,0 +1,54 @@
+{
+  "title": "Jutarnji list: Keine Informationen zur kroatischen Tageszeitung",
+  "description": "Die vorliegenden Quellen enthalten keine Informationen über die kroatische Tageszeitung Jutarnji list. Die Berichterstattung konzentriert sich auf andere Themen.",
+  "category": "Medien",
+  "image_query": "newspaper, journalism, news media",
+  "keywords": [
+    "Jutarnji list",
+    "Kroatische Medien",
+    "Nachrichten Kroatien"
+  ],
+  "paragraphs": [
+    "Die zur Verfügung stehenden Quellen liefern keine Informationen über die kroatische Tageszeitung Jutarnji list. Die vorliegenden Berichte thematisieren stattdessen IT-Sicherheitsmaßnahmen bei Banken, Investitionen der Reederei Jadrolinija sowie Strukturreformen im kroatischen Transportsektor.",
+    "Da keine der Quellen einen inhaltlichen Bezug zu dem genannten Thema herstellt, kann keine verifizierte Berichterstattung zu diesem spezifischen Suchbegriff erfolgen."
+  ],
+  "verified": false,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "vreme.com - Da Banken immer wieder Hackerangriffen ausgesetzt sind, sind IT-Teams rund um die Uhr im Einsatz. - vreme.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5od1pDeV90ejY5cXhHQ2RROGRGRmowUlpfQS15RXFnQ2xPUEZQYnhwaEtKXy0yd0M1LXhnMGh1TTBSa25MbkhJLU9YM0puWnVxR0hrRlcwcWhyUTFlN1BQVVZmd3hmV3NHTjJRdw?oc=5"
+    },
+    {
+      "title": "Kleine Zeitung - Kroatien: Jadrolinija investiert 200 Millionen Euro in neue Fähren - Kleine Zeitung",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0luNmh0RlVtakk3cWdyei15a2h5QzZSUHFLT1ZFS0d2UHphaXZJenhRcjFpMjRrRF9XcEZXR00wY0pXNmJHYW9RQUttQWlmanFxdk1rbGEyaTFIWDJnZW50NmpyRkVoUGZXTmxTdW53YzhRRlUzRzl2TDY5bEltRnVJUWhCeUV2LWhhdlhkOGRXNldzR3dFQUNURS1XR2NWTnU4UzQ1QWsyRExLSHQ4UDln?oc=5"
+    },
+    {
+      "title": "Portal.hr - Umfassende Reform des Transportsektors: Die Regierung fusioniert HAC und Croatian Roads, Flughäfen werden mit Croatia Airlines unter ein Dach vereint. - Portal.hr",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUxmaFU1NnAzSlJ1cl94eW9IUmhmNHRHUlN5TXVHbWN6Qkd3M0kxRGgwMVNVdTJNYnF2VUhSSjdRM2VLSjQzeUItMDBWM0NrLTRSb1pKMTY3VzgtZFVYLWE0eWxoV1JKdFZZRnpzVVdwLVRBNXM5eENIUjEtcnlZTnE3NzN0cm5FMVFDWXVfXzA?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jutarnji list",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 2 Jan 2027 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "",
+    "source": "",
+    "publish_allowed": false,
+    "related": []
+  },
+  "date": "2027-01-02",
+  "slug": "67b782f49a6b7da0",
+  "created_at": "2027-01-02T14:16:25.620086+05:30"
+}

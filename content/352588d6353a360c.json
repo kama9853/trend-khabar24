@@ -1,0 +1,89 @@
+{
+  "title": "DSV-Sportdirektor stärkt Bundestrainer Andreas Mitter den Rücken",
+  "description": "Trotz sportlicher Herausforderungen bei der Vierschanzentournee hält der Deutsche Skiverband an Bundestrainer Andreas Mitter fest.",
+  "category": "Sport",
+  "image_query": "Andreas Mitter ski jumping coach",
+  "keywords": [
+    "Andreas Mitter",
+    "DSV Skispringen",
+    "Vierschanzentournee",
+    "Bundestrainer Skispringen"
+  ],
+  "paragraphs": [
+    "Der Deutsche Skiverband (DSV) hält trotz der sportlich schwierigen Phase bei der laufenden Vierschanzentournee an Bundestrainer Andreas Mitter fest. Wie unter anderem SPORT1 und Eurosport berichten, hat DSV-Sportdirektor Horst Hüttel dem Trainer das Vertrauen ausgesprochen.",
+    "Hüttel betonte, dass es keine sogenannten „Harakiri-Maßnahmen“ geben werde. Zuvor war über mögliche personelle Konsequenzen spekuliert worden, nachdem die Leistungen des deutschen Teams bei den bisherigen Springen, darunter das Neujahrsspringen in Garmisch-Partenkirchen, hinter den Erwartungen zurückgeblieben waren."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    4
+  ],
+  "sources": [
+    {
+      "title": "SPORT1 - Entscheidung um Skisprung-Bundestrainer gefallen!",
+      "url": "https://www.sport1.de/news/wintersport/skispringen/2027/01/huettel-staerkt-bundestrainer-mitter-den-ruecken-kein-harakiri"
+    },
+    {
+      "title": "Eurosport - DSV-Sportdirektor bei Tournee mit klarer Kante: \"Ernüchternd\"",
+      "url": "https://www.eurosport.de/skispringen/vierschanzentournee/2026-2027/vierschanzentournee-dsv-sportdirektor-horst-huettel-zieht-halbzeit-bilanz-und-staerkt-bundestrainer-andreas-mitter_sto23368896/story.shtml"
+    },
+    {
+      "title": "Kicker - \"Keine Harakiri-Maßnahmen\": Hüttel stärkt Mitter den Rücken - Kicker",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTTVkTFlkLXV5ekFfd3JQc0JiUHprMGhlaDFNU2ZmcGdERVZtUjNHVzNTbnVxdDZOVVNqaW4wUkpKRFp2bjVsa2Vna0tLUXRUVER3R1VKTU9lbHdVM3Z0ZkhwdW11UVc4ZTRjMExjUW95eHduODBrQVN6enM4X3NoNk5IbVEzX0RkVEp6OVFwdXpxYU1aNU81eVhzOGtMcFk?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "andreas mitter",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 2 Jan 2027 00:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROAXOCaXWacDe8sC8RTV7GIAoUEAW8uCrlTA1V_EMfVF97gDwKg5FheuytLxk",
+    "source": "sport.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Vierschanzentournee: Trainer-Beben beim DSV? Sportdirektor lässt aufhorchen",
+        "source": "sport.de",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROAXOCaXWacDe8sC8RTV7GIAoUEAW8uCrlTA1V_EMfVF97gDwKg5FheuytLxk"
+      },
+      {
+        "title": "Entscheidung um Skisprung-Bundestrainer gefallen!",
+        "source": "SPORT1",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnIxrRMGuUDXuTdCAjMQyAt0vZNQRiH9ITscwR7Ck4Wypb6WeUyr1aQQvkdAo"
+      },
+      {
+        "title": "DSV-Sportdirektor bei Tournee mit klarer Kante: \"Ernüchternd\"",
+        "source": "Eurosport",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTee21tk0Zfzq42VXuYGGH9EHeWWqIuETrToHiAm6oam22hoMHA0QySjfCekY"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "352588d6353a360c",
+  "created_at": "2027-01-02T14:09:32.430551+05:30",
+  "image": {
+    "path": "images/352588d6353a360c.jpg",
+    "image_version": 18,
+    "alt": "DSV-Sportdirektor stärkt Bundestrainer Andreas Mitter den Rücken",
+    "source": "sport.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

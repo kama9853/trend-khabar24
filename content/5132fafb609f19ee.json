@@ -1,0 +1,90 @@
+{
+  "title": "La musculation : un levier de bien-être et d'autonomie pour les femmes",
+  "description": "De plus en plus de femmes se tournent vers la musculation pour gagner en force et préserver leur autonomie avec l'âge, une tendance confirmée par les experts.",
+  "category": "Santé et Bien-être",
+  "image_query": "woman lifting weights in gym, strength training, healthy aging",
+  "keywords": [
+    "musculation femme",
+    "bienfaits musculation",
+    "musculation après 40 ans",
+    "autonomie et sport",
+    "renforcement musculaire"
+  ],
+  "paragraphs": [
+    "La pratique de la musculation connaît un regain d'intérêt auprès des femmes, qui privilégient désormais la recherche de force physique plutôt que la simple perte de poids. Selon Madame Figaro, cette discipline est particulièrement recommandée après 40 ans, nécessitant une approche adaptée en termes de fréquence, de charges et de répétitions pour être efficace.",
+    "Au-delà de l'aspect esthétique, les entraîneurs s'accordent à dire que le renforcement musculaire joue un rôle crucial dans le maintien de l'autonomie à mesure que l'on avance en âge. Cette tendance à la musculation, qui valorise la puissance physique, s'inscrit dans une volonté croissante de bien-être durable, comme le souligne 98.5 Montréal et les experts cités par Periskopi."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Madame Figaro - Femmes et musculation après 40 ans : combien de séances, quelles charges, quelles répétitions ?",
+      "url": "https://madame.lefigaro.fr/bien-etre/forme-detente/femmes-et-musculation-apres-40-ans-combien-de-seances-quelles-charges-quelles-repetitions-20270101"
+    },
+    {
+      "title": "98.5 Montréal - «Plus forte, pas plus mince»: le virage musculation séduit les femmes",
+      "url": "https://www.985fm.ca/audio/824512/plus-forte-pas-plus-mince-le-virage-musculation-seduit-les-femmes"
+    },
+    {
+      "title": "Periskopi - Les entraîneurs sont unanimes : la musculation peut faciliter l’autonomie avec l’âge",
+      "url": "https://periskopi.com/fr/2027/1/entraineurs-unanimes-musculation-faciliter-lautonomie-lage"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "musculation",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBlbcVGjR2I1BKnorSlXqyxINj6HgRxZs50n5UEFDym107cvpAsx1wTmDVqZk",
+    "source": "Madame Figaro",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Femmes et musculation après 40 ans : combien de séances, quelles charges, quelles répétitions ?",
+        "source": "Madame Figaro",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBlbcVGjR2I1BKnorSlXqyxINj6HgRxZs50n5UEFDym107cvpAsx1wTmDVqZk"
+      },
+      {
+        "title": "«Plus forte, pas plus mince»: le virage musculation séduit les femmes",
+        "source": "98.5 Montréal",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmcKcsuAQkyThDlHB2hrA0XxKoRJYA55udkX5CKlekXKyXP-raw9ucGw6OFw0"
+      },
+      {
+        "title": "Les entraîneurs sont unanimes : la musculation peut faciliter l’autonomie avec l’âge",
+        "source": "Periskopi",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMuHfVXmm_nla6xMoaFNAo9ESaG9eHpSVwUW3KktGdefOoWQnAiK8X3gMZpYY"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "5132fafb609f19ee",
+  "created_at": "2027-01-02T14:11:33.788211+05:30",
+  "image": {
+    "path": "images/5132fafb609f19ee.jpg",
+    "image_version": 18,
+    "alt": "La musculation : un levier de bien-être et d'autonomie pour les femmes",
+    "source": "Madame Figaro",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

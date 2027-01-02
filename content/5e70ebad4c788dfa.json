@@ -1,0 +1,84 @@
+{
+  "title": "El gasto en pensiones contributivas supera los 200.000 millones de euros en 2026",
+  "description": "La factura de las pensiones contributivas en España alcanza un nuevo récord anual, superando la barrera de los 200.000 millones de euros según datos de la Seguridad Social.",
+  "category": "Economía",
+  "image_query": "Spanish social security office building, pension payment concept",
+  "keywords": [
+    "gasto pensiones España",
+    "Seguridad Social pensiones 2026",
+    "pensiones contributivas récord",
+    "gasto público pensiones"
+  ],
+  "paragraphs": [
+    "La Seguridad Social ha destinado más de 200.000 millones de euros a costear las pensiones durante el año 2026, según reportan El Economista y El País. Esta cifra marca un nuevo récord histórico en la factura de las pensiones contributivas en España.",
+    "El incremento en el gasto destinado a estas prestaciones se produce en un contexto donde se plantean posibles ajustes en el sistema, incluyendo cambios en la pensión de viudedad, tal como señalan fuentes de La Nueva España sobre la necesidad de adaptar el modelo actual."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "El Economista - Seguridad Social dedica más de 200.000 millones de euros a costear las pensiones en 2026",
+      "url": "https://www.eleconomista.es/economia/noticias/14040996/12/26/seguridad-social-dedica-mas-de-200000-millones-de-euros-a-costear-las-pensiones-en-2026.html"
+    },
+    {
+      "title": "EL PAÍS - La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
+      "url": "https://elpais.com/economia/2026-12-29/la-factura-de-las-pensiones-contributivas-marca-un-nuevo-record-y-rebasa-los-200000-millones-al-ano.html"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "gasto",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 00:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_7O7VJ0LjAP27MkSoSCyLzKW6djCAP2cPKYIQl9ONrH-LVqvoAchhcAG3X2A",
+    "source": "La Nueva España",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cambios en la pensión de viudedad y en lo que se recibe al final de mes: \"Habrá muchas cosas que cambiar\"",
+        "source": "La Nueva España",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_7O7VJ0LjAP27MkSoSCyLzKW6djCAP2cPKYIQl9ONrH-LVqvoAchhcAG3X2A"
+      },
+      {
+        "title": "Seguridad Social dedica más de 200.000 millones de euros a costear las pensiones en 2026",
+        "source": "El Economista",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFDEPJwQgU7b2WFGrEEI5winW7Z7XUHFNcAEH3OoPaP1LsBCcGfZRFjwSmik8"
+      },
+      {
+        "title": "La factura de las pensiones contributivas marca un nuevo récord y rebasa los 200.000 millones al año",
+        "source": "EL PAÍS",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxnKVbNyX8AdwWa8OLmr_nLyQ24CPM7HLLmH1HyXgpW8mF-f84Vktyl0QPKRE"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "5e70ebad4c788dfa",
+  "created_at": "2027-01-02T14:11:42.366642+05:30",
+  "image": {
+    "path": "images/5e70ebad4c788dfa.jpg",
+    "image_version": 18,
+    "alt": "El gasto en pensiones contributivas supera los 200.000 millones de euros en 2026",
+    "source": "La Nueva España",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Noticias de hoy: Resumen de la actualidad del 1 de enero de 2027",
+  "description": "Consulta las noticias de hoy, 1 de enero de 2027, incluyendo eventos internacionales, sucesos locales y actualidad deportiva en España.",
+  "category": "Actualidad",
+  "image_query": "news headlines, newspaper, world events, Spain news",
+  "keywords": [
+    "noticias de hoy",
+    "actualidad España",
+    "resumen noticias 1 enero",
+    "eventos internacionales hoy"
+  ],
+  "paragraphs": [
+    "La jornada del 1 de enero de 2027 ha estado marcada por diversos acontecimientos tanto en el ámbito internacional como en el territorio español. Según reporta elDiario.es, se ha registrado una nueva oleada de bombardeos por parte de Estados Unidos e Israel contra Irán.",
+    "En el plano nacional, la actualidad se ha diversificado con sucesos como el robo perpetrado por cinco encapuchados en una gasolinera de la A-5 en Talavera, reportado por el diario Hoy, y la apertura del Belén Viviente de Ismael Olivas en Albacete, según La Tribuna de Albacete. Por otro lado, RTVE ha informado sobre la programación del Concierto de Año Nuevo desde Viena."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    6,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "La Tribuna de Albacete - El Belén Viviente de Ismael Olivas abre hoy sus puertas - La Tribuna de Albacete",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdUhtRTBZaGhVZGFwMWhSb0lfV291TlFHVFA2ZlRvT25ReURKV19UekNWTElsTXVlZDBwMGJibVRuakUtYmhrUnplY0RDcncxQzNETzBOaGJtdDFWZktRVmg5aUo3UUZpaWdGdUY1VVVGeWdlRC1CYm5nRVg5MGxQVnB5REcxUlJ6YXJmSGJVakdEOVFpcHlhUmVmcjZNRHYybFdray1IRHAwVW9GX3pHQ2h6VGNDdXNudFhRc2h3VW1rNDVpT2U0Y0JHVTBqRF9jSWpBb202RTZYZw?oc=5"
+    },
+    {
+      "title": "elDiario.es - EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán - elDiario.es",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeGR1XzdTVllpN2NnOGRhT2drcUcyZ2JLMVc4SmJsaUdxYk1LOFdRcDhQVldHOHJDcTFtTm9fVHFoN1I5cExGOHJDaW5FRVhubUpzS0dDMmtWS3RIbjhkQWZvbExBZHUwM1BDWHFqUGtLT05TWlNBdkdYYzlLbXVHZTVEN0I4RS01c2JSNDJLVURWRGQ3cnhOUmxVSy1GN3FTTWQzYmhB0gGrAUFVX3lxTFBBTzlGaEdpRjVGZGlfQkMtV2p2RFJ2OEhqTXF0OWFCRVduQ2swRVR6eDZFVVk2REJabjBKX09qVnRXSlRBZU9xWUR2cXF5Rl8tWjRoMFJUTzI2T25ER0N6YUVZRi1FeDZfbG0wanNhS2FkUUs2eUZUdjhucDZsZzhuUTAxVTJzTjd2dXRTU2NzRW5jSmQ2NE85N3ZuU3NXZ283Mks5TVhrMXI2OA?oc=5"
+    },
+    {
+      "title": "Hoy - Cinco encapuchados se llevan jamones, navajas y dinero del bar de una gasolinera de la A-5 en Talavera - Hoy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWtBUmhybEJuWm0zM3kzQTRqekt6SUQ3QlFzeFIyckx4OHRUQU03WGFBbUxMWEdCVGMtVmNQejFqM3NVTDR3Sk05ZHlRZUxxdTl0T25wR00weUlvekUzSEhnX1N4OWxTVUJTQ1ZfdjM3dzhLVXBTd09hYVBOLVpGaVFiczhvMHRvMDhFU0UyWDNqLXdGZ3JBelhsNTlrLTFvUVdmNEtWN20wdHA1Y2pB0gG0AUFVX3lxTFBEVVlWaHlpOHpYb2NWTDFISTd0Vjh5RFNhQ0dyRzFacWpWbXFaMHh2bnRyVEVtZE9mU3hLNzFtTEtMTjFmeGZpc2FQSnRuRFRDcDZOdUVhWDRsdkVZUWVwV1lablo3ZHoxMEl2OXJmYXpnSnFzTG9wd3U4V3ZKdUVsWFRJOXR3cmJhWHZvdmxiM19tTzlVX2pjV1FXdDdZcDNaRTV1VFNka1JTeGp4YnhxMGFxVQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "noticias hoy",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 23:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO-cV94ZGQmtRfLBPZ5a4V8CpVFwkjjVjC1fhdSVppygz7nhJWKciRcI9RY0s",
+    "source": "El Economista",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Cuarta jornada de caídas en Wall Street para despedir 2026",
+        "source": "El Economista",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO-cV94ZGQmtRfLBPZ5a4V8CpVFwkjjVjC1fhdSVppygz7nhJWKciRcI9RY0s"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6a119e2827ceed23",
+  "created_at": "2027-01-02T14:09:50.500855+05:30"
+}

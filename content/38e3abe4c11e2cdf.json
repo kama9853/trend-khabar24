@@ -1,37 +1,33 @@
 {
-  "title": "إدانات دولية واسعة لهجوم الحوثيين على الرياض",
-  "description": "تنديد دولي وإقليمي واسع بالهجوم الصاروخي الذي شنته جماعة الحوثي على العاصمة السعودية الرياض، وسط تقارير عن وقوع ضحايا وإصابات.",
+  "title": "السعودية تدين الهجمات الإيرانية وتؤكد حقها في الرد",
+  "description": "أدانت المملكة العربية السعودية الهجمات الإيرانية التي استهدفت منطقة الخرج، مؤكدة احتفاظها بحقها في الرد على هذه الاعتداءات.",
   "category": "أخبار دولية",
-  "image_query": "Riyadh city skyline, Saudi Arabia flag, international condemnation",
+  "image_query": "Saudi Arabia flag, diplomatic meeting, regional security",
   "keywords": [
-    "هجوم الحوثيين على الرياض",
     "السعودية",
-    "إدانات دولية لهجوم الرياض",
-    "أخبار السعودية"
+    "الهجمات الإيرانية",
+    "الخرج",
+    "أمن المنطقة",
+    "السياسة الخارجية السعودية"
   ],
   "paragraphs": [
-    "أدانت دول ومنظمات دولية الهجوم الصاروخي الذي شنته جماعة الحوثي واستهدف العاصمة السعودية الرياض، حيث قوبلت هذه العملية باستنكار واسع النطاق.",
-    "وأشارت تقارير إعلامية إلى وقوع ضحايا جراء الهجوم، حيث أفادت مصادر بمقتل امرأتين وإصابة 24 شخصاً آخرين، وسط تضامن إقليمي ودولي مع المملكة العربية السعودية ضد هذه الاعتداءات."
+    "أدانت المملكة العربية السعودية بشدة الهجمات التي نُسبت إلى إيران واستهدفت منطقة الخرج، وذلك في ظل تصاعد التوترات الإقليمية التي شهدت أيضاً سقوط بقايا مقذوفات في مواقع متفرقة.",
+    "وأكدت المملكة في أعقاب هذه التطورات احتفاظها بحقها الكامل في الرد على الهجمات الصاروخية الإيرانية، مشددة على موقفها الثابت في حماية أمنها واستقرارها."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2,
     3
   ],
   "sources": [
     {
-      "title": "Madhyamam - റിയാദിന് നേരെ ഹൂതി ഭീകരാക്രമണം: വിവിധ രാജ്യങ്ങളും അന്താരാഷ്​ട്ര സംഘടനകളും ശക്തമായി അപലപിച്ചു | Madhyamam",
-      "url": "https://www.madhyamam.com/gulf-news/saudi-arabia/houthi-attack-on-riyadh-countries-and-global-bodies-condemn-strike-1585917"
+      "title": "Madhyamam - അൽ ഖർജിന് നേരെ ഇറാൻ ആക്രമണങ്ങൾ; ശക്തമായി അപലപിച്ച് സൗദി അറേബ്യ | Madhyamam",
+      "url": "https://www.madhyamam.com/gulf-news/saudi-arabia/saudi-condemns-iranian-attacks-on-al-kharj-1587521"
     },
     {
-      "title": "Kerala Kaumudi - സൗദിയിലേക്ക് ഹൂതികളുടെ മിസൈലാക്രമണം; രണ്ട് സ്ത്രീകൾ കൊല്ലപ്പെട്ടു,​ 24പേർ‌ക്ക് പരിക്ക്",
-      "url": "https://www.keralakaumudi.com/news-360/gulf/gulf-1841291"
-    },
-    {
-      "title": "Express Kerala - സൗദിയെ തൊട്ടാൽ കളി മാറും! റിയാദിലെ മിസൈൽ ആക്രമണത്തിനെതിരെ ഒന്നടങ്കം ആഞ്ഞടിച്ച് ഗൾഫ് രാജ്യങ്ങൾ",
-      "url": "https://www.expresskerala.com/news/touch-saudi-arabia-and-the-rules-of-the-game-will-change-gulf-nations-lash-out-collectively-against-the-missile-attack-in-riyadh.html"
+      "title": "Thejas News - ഇറാന്റെ മിസൈൽ ആക്രമണത്തിന് തിരിച്ചടി നൽകാൻ അവകാശമുണ്ടെന്ന് സൗദി അറേബ്യ",
+      "url": "https://www.thejasnews.com/latestnews/saudi-arabia-reserves-right-to-retaliate-against-iranian-missile-attack-279743"
     }
   ],
   "published": false,
@@ -42,30 +38,25 @@
   "topic": "സൗദി അറേബ്യ",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Mon, 28 Dec 2026 01:50:00 -0800",
+  "trend_date": "Sat, 2 Jan 2027 00:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxsI_OoTTi_-H-ejAXAGMItrsZb15Mw3ZNf5-tZxuULAJKWBKod82yeqx5bK4",
     "source": "Madhyamam",
     "publish_allowed": false,
     "related": [
       {
-        "title": "റിയാദിന് നേരെ ഹൂതി ഭീകരാക്രമണം: വിവിധ രാജ്യങ്ങളും അന്താരാഷ്​ട്ര സംഘടനകളും ശക്തമായി അപലപിച്ചു | Madhyamam",
+        "title": "അൽ ഖർജിന് നേരെ ഇറാൻ ആക്രമണങ്ങൾ; ശക്തമായി അപലപിച്ച് സൗദി അറേബ്യ | Madhyamam",
         "source": "Madhyamam",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxsI_OoTTi_-H-ejAXAGMItrsZb15Mw3ZNf5-tZxuULAJKWBKod82yeqx5bK4"
       },
       {
-        "title": "സൗദിയിലേക്ക് ഹൂതികളുടെ മിസൈലാക്രമണം; രണ്ട് സ്ത്രീകൾ കൊല്ലപ്പെട്ടു,​ 24പേർ‌ക്ക് പരിക്ക്",
-        "source": "Kerala Kaumudi",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmxx2QCzGaiVOd6JOiBxZMy2rLkszS4bzdFCOmOcdHhJk1FMlRa7V65sHYjso"
-      },
-      {
-        "title": "സൗദിയെ തൊട്ടാൽ കളി മാറും! റിയാദിലെ മിസൈൽ ആക്രമണത്തിനെതിരെ ഒന്നടങ്കം ആഞ്ഞടിച്ച് ഗൾഫ് രാജ്യങ്ങൾ",
-        "source": "Express Kerala",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRw8GmGn98TY7AY8f96ZRj2bl0FeKcFkPpgOoq_oCDB2epQKqv_Tm9y-yJ8xM"
+        "title": "ഒമാനിലും ആക്രമണം; വിവിധയിടങ്ങളില്‍ മിസൈല്‍ അവശിഷ്ടങ്ങളും പ്രൊജക്ടൈലുകളും പതിച്ചു",
+        "source": "Suprabhaatham Online",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhAiN075FCB4IBbfge9v1XKqbMYCNt8FLrbI752Uk_imfJsgVWSVdPT_seAQ0"
       }
     ]
   },
-  "date": "2026-12-28",
+  "date": "2027-01-02",
   "slug": "38e3abe4c11e2cdf",
-  "created_at": "2026-12-28T15:59:17.749563+05:30"
+  "created_at": "2027-01-02T14:13:17.208170+05:30"
 }

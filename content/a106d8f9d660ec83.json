@@ -1,37 +1,33 @@
 {
-  "title": "تحذيرات أمنية أمريكية من تصاعد التوترات والهجمات الإيرانية",
-  "description": "أصدرت السفارات الأمريكية تحذيرات أمنية للمواطنين في الشرق الأوسط بشأن احتمالية وقوع هجمات إيرانية في ظل تصاعد التوترات في مضيق هرمز.",
+  "title": "تحذيرات دولية للمواطنين بشأن السفر إلى دول الخليج",
+  "description": "تزايد التحذيرات الدولية الصادرة عن الولايات المتحدة وبريطانيا للمواطنين بشأن السفر إلى دول الخليج والشرق الأوسط في ظل التوترات الإقليمية الراهنة.",
   "category": "أخبار دولية",
-  "image_query": "US embassy security alert, Middle East geopolitical tension, Hormuz Strait",
+  "image_query": "Middle East travel advisory, airport security, international travel warning",
   "keywords": [
-    "تحذير سفر أمريكي",
-    "التوترات في مضيق هرمز",
-    "أمن الشرق الأوسط",
-    "هجمات إيرانية محتملة"
+    "تحذير سفر للخليج",
+    "تنبيهات أمنية للمسافرين",
+    "الولايات المتحدة تحذر من السفر",
+    "توترات إقليمية في الشرق الأوسط",
+    "نصائح السفر الدولية"
   ],
   "paragraphs": [
-    "أصدرت السفارة الأمريكية الافتراضية في إيران تحذيراً أمنياً بتاريخ 22 ديسمبر 2026، بالتزامن مع قيام السفارات الأمريكية في منطقة الشرق الأوسط بإعادة إصدار تنبيهات أمنية تحذر من احتمالية وقوع هجمات إيرانية، وفقاً لما نقلته صحيفة تايمز أوف إسرائيل.",
-    "تأتي هذه التحذيرات في ظل تقارير عن تصاعد الاشتباكات في مضيق هرمز وتزايد الهجمات الإيرانية، حيث حذرت الولايات المتحدة من إمكانية تصاعد الأعمال العدائية بشكل سريع، وذلك حسبما أفادت يورونيوز."
+    "أصدرت الولايات المتحدة وبريطانيا تحذيرات لمواطنيهما بشأن السفر إلى دول منطقة الخليج والشرق الأوسط، وذلك في ظل تصاعد التوترات الإقليمية. وقد دعت السلطات المعنية رعاياها إلى توخي الحذر الشديد ومتابعة التحديثات الأمنية الصادرة عن السفارات والقنصليات.",
+    "تأتي هذه التحذيرات في وقت تشهد فيه المنطقة حالة من التأهب، حيث أشارت تقارير إعلامية إلى رصد تهديدات أمنية في بعض المناطق، مما دفع دولاً خليجية إلى إصدار تنبيهات طارئة لضمان سلامة المواطنين والمقيمين."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2,
     3
   ],
   "sources": [
     {
-      "title": "Euronews - New Iran attacks, Hormuz clashes intensify as UN announces progress",
-      "url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+      "title": "WSJ - U.S. Warns Citizens Not To Travel to Gulf Countries",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-warns-citizens-not-to-travel-to-gulf-countries-z5oAFsOlNOQU5uaVImN7"
     },
     {
-      "title": "U.S. Virtual Embassy Iran (.gov) - Security Alert: Iran – December 22, 2026",
-      "url": "https://ir.usembassy.gov/security-alert-iran-december-22-2026/"
-    },
-    {
-      "title": "The Times of Israel - US embassies in Mideast reissue security alerts warning of possible Iran attacks",
-      "url": "https://www.timesofisrael.com/liveblog_entry/us-embassies-in-mideast-reissue-security-alerts-warning-of-possible-iran-attacks/"
+      "title": "Reuters - Britain advises against travel to Middle Eastern countries",
+      "url": "https://www.reuters.com/business/aerospace-defense/britain-advises-against-travel-middle-eastern-countries-2027-01-02/"
     }
   ],
   "published": false,
@@ -42,30 +38,30 @@
   "topic": "travel warning",
   "trend_search_volume": "200+",
   "trend_search_min": 200,
-  "trend_date": "Wed, 23 Dec 2026 02:30:00 -0800",
+  "trend_date": "Sat, 2 Jan 2027 00:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOmen4LYdqloyD_8h_aF9sWflAaypDFChgCfCcvSgRiqhltyfy9ohAAOkQ5VE",
-    "source": "Euronews",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo",
+    "source": "WSJ",
     "publish_allowed": false,
     "related": [
       {
-        "title": "New Iran attacks, Hormuz clashes intensify as UN announces progress",
-        "source": "Euronews",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOmen4LYdqloyD_8h_aF9sWflAaypDFChgCfCcvSgRiqhltyfy9ohAAOkQ5VE"
+        "title": "U.S. Warns Citizens Not To Travel to Gulf Countries",
+        "source": "WSJ",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo"
       },
       {
-        "title": "Security Alert: Iran – December 22, 2026",
-        "source": "U.S. Virtual Embassy Iran (.gov)",
+        "title": "Security Alert: U.S. Embassy Kuwait, January 2, 2027",
+        "source": "U.S. Embassy in Kuwait (.gov)",
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkAh8lpzELDU_DyWAEGaMzBiYphMZMJCa-Tvjxgg2y-3tHG03Goh9XgygqDQM"
       },
       {
-        "title": "US embassies in Mideast reissue security alerts warning of possible Iran attacks",
-        "source": "The Times of Israel",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY"
+        "title": "Britain advises against travel to Middle Eastern countries",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwn_Y2yMnGneLHS1F-PFxhTaXHlManaH_C4qXRTPIgFBxgLH0xSjceEiDSMac"
       }
     ]
   },
-  "date": "2026-12-23",
+  "date": "2027-01-02",
   "slug": "a106d8f9d660ec83",
-  "created_at": "2026-12-23T17:42:07.134078+05:30"
+  "created_at": "2027-01-02T14:11:51.001093+05:30"
 }

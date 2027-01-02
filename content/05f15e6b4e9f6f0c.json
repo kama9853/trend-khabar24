@@ -1,52 +1,52 @@
 {
-  "title": "গোপালগঞ্জে সড়ক অবরোধ: ১১ জেলায় যান চলাচল বন্ধ",
-  "description": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সড়ক অবরোধের কারণে ১১ জেলায় যান চলাচল বন্ধ হয়ে জনদুর্ভোগ সৃষ্টি হয়েছে।",
-  "category": "বাংলাদেশ",
-  "image_query": "Gopalganj road blockade, traffic jam in Bangladesh, highway protest",
+  "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৬, ১৪৪ ধারা জারি ও যান চলাচল বন্ধ",
+  "description": "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনী ও আওয়ামী লীগের মধ্যে সংঘর্ষে ছয়জন নিহত হয়েছেন। পরিস্থিতি নিয়ন্ত্রণে ১৪৪ ধারা জারি করা হয়েছে এবং ঢাকার সঙ্গে ১১ জেলার যান চলাচল বন্ধ রয়েছে।",
+  "category": "জাতীয়",
+  "image_query": "Gopalganj district police security situation",
   "keywords": [
-    "গোপালগঞ্জ সড়ক অবরোধ",
-    "গোপালগঞ্জে যান চলাচল বন্ধ",
-    "আওয়ামী লীগের অবরোধ",
-    "গোপালগঞ্জ খবর"
+    "গোপালগঞ্জ সংঘর্ষ",
+    "গোপালগঞ্জে ১৪৪ ধারা",
+    "গোপালগঞ্জ নিহত",
+    "গোপালগঞ্জ যান চলাচল"
   ],
   "paragraphs": [
-    "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ ঘোষিত আওয়ামী লীগের নেতাকর্মীদের সড়ক ও মহাসড়ক অবরোধের কারণে ১১টি জেলায় যান চলাচল বন্ধ হয়ে পড়েছে। প্রথম আলো ও বাংলা ট্রিবিউনের প্রতিবেদন অনুযায়ী, এই অবরোধের ফলে গোপালগঞ্জের ওপর দিয়ে যাতায়াতকারী পরিবহন ব্যবস্থা অচল হয়ে পড়েছে, যা সাধারণ মানুষের জনজীবনে চরম ভোগান্তি সৃষ্টি করেছে।",
-    "বিভিন্ন সংবাদমাধ্যমের তথ্যমতে, সড়ক যোগাযোগ বিচ্ছিন্ন থাকায় পরিবহন শ্রমিকদের জীবনযাত্রা থমকে গেছে এবং অনেক এলাকায় জ্বালানি সংকট দেখা দিয়েছে। একাধিক গণমাধ্যমের প্রতিবেদনে নিশ্চিত করা হয়েছে যে, এই অবরোধের প্রভাবে সংশ্লিষ্ট জেলাগুলোর মধ্যে সড়ক যোগাযোগ ব্যবস্থা বর্তমানে ব্যাহত অবস্থায় রয়েছে।"
+    "গোপালগঞ্জে আইনশৃঙ্খলা বাহিনী ও আওয়ামী লীগের মধ্যে সংঘর্ষের ঘটনায় ছয়জন নিহত হয়েছেন। এই সংঘাতের পর পরিস্থিতি নিয়ন্ত্রণে জেলা প্রশাসন অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি করেছে।",
+    "সংঘর্ষের জেরে ঢাকার সঙ্গে ১১ জেলার যান চলাচল বন্ধ রয়েছে এবং পুরো এলাকায় থমথমে পরিস্থিতি বিরাজ করছে। এছাড়া গোপালগঞ্জ ও আশপাশের জেলা থেকে আইনশৃঙ্খলা রক্ষাকারী বাহিনী ২৯ জনকে গ্রেফতার করেছে বলে বিভিন্ন গণমাধ্যমে উঠে এসেছে।"
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
+    1,
     2,
+    3,
     4,
-    5,
-    6,
-    7,
-    8
+    9,
+    10
   ],
   "sources": [
     {
-      "title": "প্রথম আলো - গোপালগঞ্জে আবার সড়ক–মহাসড়ক অবরোধ করল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ",
-      "url": "https://www.prothomalo.com/bangladesh/district/ddb9kg2iis"
+      "title": "BBC - গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
+      "url": "https://www.bbc.com/bengali/articles/crwyy67lde4do"
     },
     {
-      "title": "Bangla Tribune - গোপালগঞ্জ দিয়ে ১১ জেলায় যান চলাচল বন্ধ - Bangla Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNdHZ4Z1ZMYjFpb1ZraDJkN3lkamFtZktYbXJvUzdRMTN2WHB6Ujh2aERLX2RJcjRtYW9ZR3A5UjhVMzkzaHBnZ1l6dmFpc3ZITHZrQXNGcUxSSGstZFY4TWlTWXpuWXFubUZibEZxUjFDdi1VRHhTMmZpUkVMM3FWcmR4VEFQRGZpcWRsMHN2SUxsWVVPTllKaXluazRkYVRoRUt6UHBhd084M1dJbFU5Y2QtTHhRb2stUFFCMF9XSnpKR2hOV2FTNHRVbVhIU2N0RjJvV2pzSmFRdm5qT2hDQmFrNElXc0NZLVY0b3BSQk5FMEljczZDMWxkQ29TS2tBN0tMTlN5Q2pEUGRPd2ZJUWtzUG9mNFBYWm95Z1JlQ20xenNaeVJaS0R2a2NCRlVwdVhiUGtFX2lwdXJ0VjJibHVWNFF1Y3ZGbUJLQ1ZXSXJsM1NxaWZOeHdMcDVuOEJScVNyVTdUc3lDZTRKbTloSU5sc0hSa0M5ZE52ZjJ0SWo1Qlp5TFJLZk5QVmpRa3dET1FoNUEwTUtseWhNbk90dV82X1FlRFF0UUx3WnVfcjRFbTJPQzN6R0NUV3Y5b3lxMXhSU2d0SFFVa3oyU3VZTWktWXl2THhOU2hjNldjLWxxejdObV9VYllZNHRIUHBSX3pSdNIB-gNBVV95cUxNNm5vYjZxZGdtYm52a1ZyUzd6LWtFb2RSbmlzQm42WFVQeHpiamc3N0ttRzVzNXBwaDRYS1Q2UnZzUk1rR3habUpTN3lfOFgySkVnY2hzTFJFQkgwLXlFSTRaUV9PNkJYYXhKMGJHOHV4VHBWNmpxX25XWTJwZDhsS3hSWUFYMFVWQVk3a3JyWXFWTUlDME13R191dS1GNnJHMXl2WWdPdUhITVNkWkRZSUNMMjh0VW04dlZybXVxeTlUdE4wZ2ZDb09YLUVrclg4aW5MUXhZQ0FiTm9hcENlaHpkelNXZGNiZ1J5ZkVjUEd1aFhmRmlMSGxzdG10TW8xUnZSQnM3WkRDTzhpYmhmMHgySTRkRmtkUDhKQWFtMS1mQ1Z3NmhkWkwzRDdZdGZRUXBja0wtN0ROSkx5bG50SUZlYTFtN2ZfcmJTTXFjUXNhMDduYjhidzBFdnN6azd2R0VnTWVFR1dWSFJuRFJ5WmJIeHdLcFg4RmJPVW5aY1VVU0E3Y18zNXg2RlNXRE9OM2tvTUl4N3JMRkJZOUszWTBjUklzRTg1MDBldFFvemZQUjlGMkRLSWtfN3ViT0xjNUhtdWpNeHN4MkNmVHRmd0ZDNF9hUlF3bHhLX0dVb3puNVU0NXgzVHQtQ3g4Q3ljVlVfZlcyTnpnQQ?oc=5"
+      "title": "bdnews24.com - আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ ও হতাহতের পর গোপালগঞ্জে ১৪৪ ধারা",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%89%E0%A6%AA%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE"
     },
     {
-      "title": "Dhaka Tribune Bangla - গোপালগঞ্জের ওপর দিয়ে ১১ জেলায় চলছে না যানবাহন, জ্বালানি সংকট চরমে - Dhaka Tribune Bangla",
-      "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxNdzNWRXJwOHA1S2pzN3B1eEZIOHVWSWgtYnowbWZGWVFxMnVwdjdMZU1HTlN0LXpBT3JNY3p2S0FDekhNa1dqb1o4clNOXzdqd2FVcXNZWE9Edl8yeDgwakhiUGdhRmtkUGNwR2o5U3Z1UVFFb1Znbm0wazNQWi1LX0xFR2drZVlBd1I0UWo3dnVSRjVYX0pPN0hEZGZ4YmxSZWNNODh5VWVtREx1amF3Tk9VRDR0eDBMZXdsdGxpY2MyUDJTQnE2NnFaUVNPTDEzMGZmZXhBdlNGR1hVVV9HcDRCYWJlQ3J5ZkdaSUxTT1FQNHF4el9aRWZYblZCRDcwSDdaaXhHcFF5SHl3cjg5dHR3U0JaeS14RHlPeGJYYmlLM0xIR005MXlDUl9BNFhMRDBmNm5IUEdzYzVBaXZ5aTNVaWhIekthcWdOaHRIMERMSlp0VE80bXJzaWQ4N1o5RHQ3R3M2VnFiOVVFOGlEMVRRSHhYMWJ0TThsRVNWdVdBZmZRZ29sUmEtVklqUktObVF0UnRDNzlOTDhMcklhOVFTdTktamFleG5XbXFWYTRiaGF6aHJwNHlZTm5rQXRhNG5URFNxQ3RSWF9FNmtvOUVQVGdVcGxfalMyMmJzVi0zc1JsQ2RxaFdhbmZ2a2RpYjhNcGxMaFNxRllLQThLZHc0NFM5NkpnQkJQd1Z3Wno4N2dqcDFLdFdmZzFZYmhzT2NnY1JPN3ppbnVudkxBVjBXcndiVHFteUZ0MzE0ZzVPbTVUcncyS2FWajNESTBVUHJXUGVId0J1Qk02T3dEMdIB5gRBVV95cUxQNFlRZUJfMWgwblVxTDVoeHAyaEt5VndqVWhXX2RseEZWZFFJN2E5Mm1vd1hUYnhWWENYLTVTSkRUdWM1Vkc4S3lQTkg2eTVoczN1dXVRYnpaRExiZ2tkcE85X2M0UV9ocFNEb09kcl93eU9ESExYdHA5THZJZG9SNXhVekpKRnp6SXpXX0FGOWFRN2VPNzVhM1JLalhqU1ZjV3MtbWRlNFFBSjRRT1VVSWk4NDhTNVpTemNFNkNMNlBoTjVhaUVzaW1sazh3ZzJUYmVPVTVXWFp5OEpsWWFybTVoUWJ3ZTRfbmI2VXNqZUluTmFBZlJmU2VVZC0tTlVFYWhCR0o1cTRXaTRSczNVY09YbnFvaGQyOEVtM09kQ095QXI1ZUFZR2QzbXdFcGtscFpfRElUQXdRM2U4MjYwRnJYell6TzhFbDJKV2FoN0RJRHROR0VkdmYxbTk5T0l5MklUbnlDY2dtQlRmU2xSa3NfWUxhTC1uSllhTlRFQVJiQS1yWXJ1bHRJVVZ6UGhlQnFaX21EWTBOSHdvaHA0YTB2b1NSRndjY1pNWnZKYXR0dU93bWJQYkZ3SWVDRFRiWHE4alBteW5qTmpqT2t0Qzl6TXBjUlJGYmRrclNQSEtZR2ZTS1lDZDNVOVhoVC0tcWh6cV9LUW56dHBYY2ZtcTRRRkFiRHRiNHF6OE5JcUxLbEtCS2tGM1hsQlpyMWxRYWJMVVJkYmV4cnpCNGowVFNNeXlHTklzQ2VDRVlBZ3VvUURUQnRjdjljdHVqS1VqbVotSjVqTnJtbm9JUmREOGlXVFRYZw?oc=5"
+      "title": "দ্য ডেইলি স্টার বাংলা - গোপালগঞ্জে সংঘর্ষ: নিহত বেড়ে ৬, আহত অন্তত ২০ | দ্য ডেইলি স্টার বাংলা",
+      "url": "https://bangla.thedailystar.net/news/bangladesh/news-3995401"
     },
     {
-      "title": "The Daily Ittefaq - কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সড়ক অবরোধ, গোপালগঞ্জে দিয়ে ১১ জেলায় যান চলাচল বন্ধ - The Daily Ittefaq",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOHNQVERVdy1CeFBtdnplVkdaT29vQ0dEOWdRRmFVV20xVmdyZUpRYVQ0XzF1Y3BteFZQV3BjNHpGZlBMUkpsXzRhUEtfdG5Kd0FibTFPaFplcTI2SjdaNkRqLUl5SE1xWDJyT2NjMEU1SHEyb1pSaEh2RXRpZ0xMODBoQUZ3RkxSXzhBSmNPWm4wYXlSZVoxbkhQenRBaFFKUE4tT3JBYmZ1ZmJqUm0yS0JYZGRwWkJvb1ZCc2VnTUNDWXBnOWlUc295NDU2OGJQOGxKZ2tFWnZOSDRWTU9NVW9YYWd0d2JaRWVqeE40MTVPaFkzRUtXRlVRNjBDM2VLd0hLNEROYVBNd2o2Qk9TemUtVUhXRHp3ZWtvVkFZbVVxdmh1XzdnOWlEblVlR1FlcHNZWXgwdHdiVklBYUdmS2x5anRTM0xDSDZLcFNEaXRHMDlvVkZhOWpKdzdkVERUOEdWa0ZwSW9MczNYdlYxZU5yY08ybGc3bU85Z2hZSDdsdVRjaXpDeFBJU2NnYk53M1E3eUYxUV92angyMm9zZjhqUFZQLXVfZVNDQ3pfS1FXU2pKcHdJQ1FUYTlKQmdmTHo0QUU0WU8xNkJBR1FwRl84ODgwaWtHcVpjT0lPWnhxb2MtTmViaGlKb0tNQl9HcndHatIB-gNBVV95cUxPZ1MyaFRHZGU0SmJQUF9ONkhrdFNnQnRVQXY5TDVCSXVrNHRUWE1BcEFZS1Z6MV90UVctektuczBCcEczWkhuVDRnd0lZLXVKX0tzV2pyYm1nSDZ0cUlPNVZQRk5IV0k2STVNRmtZMTJ2NzY1dm9ORnFzek10M3pkcWdxTEY5LURBZzJTbjI5UzNWZ3lzUXdfU1g2eVlhQUN2NWdsTzhJbDNxNnhWTGhHMzhFZDBwXzVjcGxuaFFOSW5RQ0xiQlRkRzVidzhhRGRocGg4czlnclhuZVJ0VW1nU0IwemRLbUd6TnNyZjBRSmRWNVdfT0tOVkVSY2c4enFvaWF5NGwwY3dQVEZTUVc5elBkTmkxbjhoQUszVEZDWk1YSlUycmpzUk92SHBjWmJZbncteGhXSHlFdVh1WTJuemZaQ1pzajgwV3pCbEVqTHVDTFYzalZ5b2EwaDZTWDVBOXgyN1NvYk5zdlJXUWVWWE93X0J1LW84QTkzZWRLeXlRNEd5WFhnSThYTXNES3A5S3NVcnM2QUNYMHZuOVprbTZ2RkNVaHRFaUtMTTlHU3BPbW04TUFpSE8xUTZuMDMzbl8zaG5jcnFvZXRaOUdIaEhRU3UwT2VMSUtqWGJ4bUVqa3o5QlN3T1lnUThKN21kV1JaYnE2dHU4UQ?oc=5"
+      "title": "প্রথম আলো - গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের জন্য ১৪৪ ধারা জারি - প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuQXdrRkR4OVFpb0lwckxzLV9uMXhHX1BVR3M1TmthYVhVR0hYNFJBWG9nRTZOWU9ZOFhPbkUzajh5cTh0NmRzX0RydkNYMmZnRGFzR3lLdVQ4TGlFWGZWSWZPcDNDb3Z30gF2QVVfeXFMTlExVWJvQXlVSkFHbU43bEJ4eUt6UUxUejQ0Qjh5WkNCNk5vRU1NTE94aXptcDFKYUNDTldDdlRnUDR3blBpT2w4eHNIdi1yWFRtVGhSWDcwbTFXeFRvX2lpSDJZUlN4X09TaTg2UmRLdjZqcU5ZQQ?oc=5"
     },
     {
-      "title": "দেশ রূপান্তর - অবরোধে অচল গোপালগঞ্জ, ১১ জেলার যান চলাচল ব্যাহত - দেশ রূপান্তর",
-      "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOdTVOZlgxWDdkTTB2b1A3R2NXNkhSZ0N1RmJRMjZITnFxckV3N3AxSnlhNGRwRGdEdHh3VmRKNWNuekVydUIxUjBrUEFheHoweVBJNGRiTHVZTHRXTjY4SmFZX0hIX3FUUzhqLVNISC01OHgwcDkzd1o4MWQzdk9aeTBKTjFfaXlvX0psNWluRDFBUkJwSklqRlBmVF9vSXRBbkVwQ2ViVW5yMVRZUGZvWkJRTG9HU1hQT0N3Y0UySFBEZU5jTFBEWXRKVEtfbmE2cUtpbm50MlpUTFd4M082N0pxcTdZeHhVeE1VQjlLMkpGSm1fTHlVNUFLQnZsYXNGS2JRRmEwZHBlQkhxZVJ0TFlUVWNSQnhueGhYbjBSWkJSc25Fd0VWaVZwTzlmcUo2aFNJMlVxczYtOEtlMkVnV2JDcmxsOUJEUkNzS1h1bE52aTUzd0h6R1dxdmNIT2x6LU5oVjg2cDFBR2Q5eHh4dmJjaTBJQ2dTNEhiVjVnck1YMktMa3pyUFFkRUxUZDdqNHBBQmg0WWRRRHM1dm9OdjFPanc2NUl0cG1xUzdzSW12dEs1WUduTTcwNzFBZmxqRnJSekVWVlpMR3k4YS1GOGZKazZpQWRicW1TYUZKeGZyMlpuV2RhbUR1UFFPbE5nYlFaRnQ4LWhxT2VfRVlIdzI1UXVoajlIbEg5a2VOak1XUm9NZ3VFUmFLMFZULVRMQUllSmx0QnRDd9IBrwRBVV95cUxQelQwWnlHM1RVbTdTUFVqamNDdWRxRFhraFJDczV3cnRvQUdxdzJyTEVTQVByTkgwdUJzNXhkS2hQdlBBWl9xZnpUYUFVWklpZ1F6ZG4yMHhUTXpHMnkyWkE0YW1maWF4b1BwdzduNWkxanVRZUEtakM0QzBwTlRORFVlNEhNQ2F1cEN0T1hoOXVIYnF5by1FYms0QjZkZVlkM1FLSFFvR1J5RFBMMHZzN3BxV3Z4UDhyX0pOTjJ5ZGxha0RXdXV5TVNiZXdUQlhPM3BvalhUbmRKZnpyQU0xdjBPeEg4VTFYbTBOUE82aVdKRExQQlVnVDJpelMzOFNabHdGWFBPUEF4b3d6eEVEZjBzZ3g2bW5QV0J5N2RKemVNcld2Tm5uczVCZUthMEM0MFBSc2xGQVN6TTRGYXBMcHQyeUVjcWEtZlRxelU5Vm9kZk92a2hvZjFLb3l3RlFpdVBXWTZlVzVvNjRxSV9BSVlOeTFaMm1VMHAxT0swcElVY2xEMHU3Mzc2ZE15T0otSk95Rkt2SlBud29RZTJJb0RrSFJ6UzlzT2ZoeEotWGRaZXN2S2ltbjJCQnRBeEhIZFZ5MXgxVmZSLUdreEpBOEVMREpnWmxUZGFzdm5mQTRrYnpBTVNxeDhmYWxzdmlVMzF3Zy1mRGlWOExRQTFVOFB6eGtxeFQ4MzhYN3Z3ejBTTFdoS3BkY3E1ZHQ1UTFhY012SUFUQ1hIZmo0aUo4?oc=5"
+      "title": "agrajatrapratidin.com - গোপালগঞ্জে ১৪৪ ধারা, ঢাকার সঙ্গে ১১ জেলার যান চলাচল বন্ধ - agrajatrapratidin.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GTlltT1hQVjZwcmtBcFJjdERCVEhJZHdjeEt1ZXpTVXhHajNEY3dBS0ZIME10dXJtNzE2bDFnYTJXTFRFNF9rSHJWaXBCcE1kVlAwanQ5dzd1Y2NqNk1UWTlqRQ?oc=5"
     },
     {
-      "title": "AmaderShomoy.com - গোপালগঞ্জে আওয়ামী লীগের অবরোধ, ১১ জেলায় যান চলাচল বন্ধ - AmaderShomoy.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOU3VpbTUyMjZaN19ZOEJJUXhpb05fc0g0NmdNdnBFVVZZeHhJY280YkFyanV1ZWlLOW9JNUJoMjg2TUFtTnBvdzQ4VDVuRy1FQXIzMENDZEFXLW9TcUNKWGNrVF9oWWRXQ09rSXRFUm05MjNsNDN2eHMyRDVkNDVmN25IbXZuMnhyblBZcDFsN2YxTm9YaDgzNElnSTJFYkREMEcwQ0EtWjBsbVVia0VnVWNPeVlKczJ6ZjYwS1BoSllJUFhFNzNhVlhuNEEyMDNWWVdxTERwNV9oaTBzRTlLTF9GWkl1ME5QX3lYdk1HY1g4ZWxPU2FqSDlrRzhlWXp1eG9DbXBweUJzMGpmQXdfVk1Tck5jQ1paZ3ROMTFrcV9aa0RVWmdIcGFyNlVNZUVnQXRidjFPYXNuRldsYV8xQVptWk8xcTc0N1VEV1RmUWpHVDlnLTU0bVlPUDdOcm14Rm8zaEtVcVU?oc=5"
+      "title": "bbarta24.net - গোপালগঞ্জে ১৪৪ ধারা: ঢাকার সঙ্গে ১১ জেলার যান চলাচল বন্ধ - bbarta24.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lWmxhVkdGcEo0a3lqV2RlN1dHbWNPdWo5bjFvbkFvczdPQmU0S3YyWEdlR3p3bXR6QVZPWDVjYnQ3cUdRMUUyYTZYV3c3VjlnTjd3ZUxRc0I?oc=5"
     }
   ],
   "published": false,
@@ -55,32 +55,32 @@
   "geo": "BD",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "গোপালগঞ্জ জেলা",
-  "trend_search_volume": "100+",
-  "trend_search_min": 100,
-  "trend_date": "Tue, 29 Dec 2026 23:40:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 23:50:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIbVuohgU7yH6XQEPXUpQ6rQ8KsMGktTwdyFUzFEYh2gRDa5N9zbhEvE9DRFY",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOlF7vjaDqxfrVRV8l52ROCX1o00epz_yy12ORCHgiZsXDVpmDip8qfxLPIjU",
     "source": "BBC",
     "publish_allowed": false,
     "related": [
       {
-        "title": "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
+        "title": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
         "source": "BBC",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIbVuohgU7yH6XQEPXUpQ6rQ8KsMGktTwdyFUzFEYh2gRDa5N9zbhEvE9DRFY"
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOlF7vjaDqxfrVRV8l52ROCX1o00epz_yy12ORCHgiZsXDVpmDip8qfxLPIjU"
       },
       {
-        "title": "গোপালগঞ্জে আবার সড়ক–মহাসড়ক অবরোধ করল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ",
-        "source": "প্রথম আলো",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbsjOtiiffNWe5gbSGKvls4WvXqRru8O9tkcAKyxvJNUVT5zwe-_OehTUgXSQ"
-      },
-      {
-        "title": "গোপালগঞ্জ হয়ে যান চলাচল বন্ধ: থমকে গেছে পরিবহন শ্রমিকদের জীবন",
+        "title": "আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ ও হতাহতের পর গোপালগঞ্জে ১৪৪ ধারা",
         "source": "bdnews24.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1JFJS2g0IuQLt_wYq_kJoh6vYptM-xz5KfejPwJT6rXkPPW-EDmt0EVtD3Pg"
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR496Buh5wvAFODjrd2Dhs-5PfebRnrYCVSOm4PKAYSv0nuZm5YkLxAgPDj2Ac"
+      },
+      {
+        "title": "গোপালগঞ্জে সংঘর্ষ: নিহত বেড়ে ৬, আহত অন্তত ২০ | দ্য ডেইলি স্টার বাংলা",
+        "source": "দ্য ডেইলি স্টার বাংলা",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHD6g9Lbc5L6_Tqn6r0DzKy8058mMxLVNsDBCv-dMTg7dzO3zPGGXbZBmJGls"
       }
     ]
   },
-  "date": "2026-12-30",
+  "date": "2027-01-02",
   "slug": "05f15e6b4e9f6f0c",
-  "created_at": "2026-12-30T13:35:55.345163+05:30"
+  "created_at": "2027-01-02T14:13:34.387688+05:30"
 }
