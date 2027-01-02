@@ -1,0 +1,72 @@
+{
+  "title": "دول الخليج العربي تواجه تهديدات أمنية عقب هجمات صاروخية إيرانية",
+  "description": "تتابع دول الخليج العربي التطورات الأمنية والتهديدات الصاروخية في المنطقة عقب هجمات إيرانية، وسط إدانات رسمية ودعوات للتعامل مع تداعيات التصعيد.",
+  "category": "أخبار سياسية",
+  "image_query": "Gulf Cooperation Council flags, regional security, missile defense system, Middle East geopolitical tension",
+  "keywords": [
+    "دول الخليج العربي",
+    "التصعيد في الشرق الأوسط",
+    "الهجمات الصاروخية الإيرانية",
+    "أمن الخليج",
+    "تطورات المنطقة"
+  ],
+  "paragraphs": [
+    "تواجه دول الخليج العربي تحديات أمنية متزايدة في أعقاب هجمات صاروخية شنتها إيران، والتي جاءت كرد فعل على ضربات أمريكية وإسرائيلية في المنطقة. وقد أدت هذه التطورات إلى إصدار تنبيهات أمنية واسعة النطاق في دول الخليج للتعامل مع التهديدات المحتملة.",
+    "من جانبها، أدانت دولة الإمارات العربية المتحدة ما وصفته بالعدوان الإيراني، مؤكدة على حقها في الرد على الهجمات التي تسببت في وقوع إصابات وخسائر بشرية. وتأتي هذه الأحداث في ظل حالة من التوتر الإقليمي المتصاعد الذي يثير مخاوف دولية بشأن استقرار المنطقة."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Arab News - Middle East nations deal with missile threats after US, Israel attack Iran",
+      "url": "https://www.arabnews.com/saudi-arabia/middle-east-nations-deal-with-missile-threats-after-us-israel-attack-iran-3018543"
+    },
+    {
+      "title": "صحيفة سبق الإلكترونية - UAE Condemns 'Treacherous Iranian Aggression' in Ballistic Missile Attack That Killed One, Injured 13; Asserts Right to Respond",
+      "url": "https://sabq.org/en/article/uae-condemns-treacherous-iranian-aggression-in-ballistic-missile-attack-that"
+    },
+    {
+      "title": "Al Jazeera - Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
+    }
+  ],
+  "published": false,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "arab states of the persian gulf",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 05:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiPHSnsc9tISobuHGNGYRC58iJqpinOxF-0OfdkLG8wdiQDBWYtxei8guJsyE",
+    "source": "Arab News",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Middle East nations deal with missile threats after US, Israel attack Iran",
+        "source": "Arab News",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiPHSnsc9tISobuHGNGYRC58iJqpinOxF-0OfdkLG8wdiQDBWYtxei8guJsyE"
+      },
+      {
+        "title": "UAE Condemns 'Treacherous Iranian Aggression' in Ballistic Missile Attack That Killed One, Injured 13; Asserts Right to Respond",
+        "source": "صحيفة سبق الإلكترونية",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9fZ4pOlZ-BkhqEjZYiTf1JChsf38tA_BLzTOHqwPqn8mrVU3I1HoejmyXGKI"
+      },
+      {
+        "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7ZOnahTh2RkrsHrmEBJz_zI-zFidXfppY4Jrd1lKlyMaY3tRBPGU4QTLStWw"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "73abb4cd8ec20118",
+  "created_at": "2027-01-02T20:32:12.618579+05:30"
+}

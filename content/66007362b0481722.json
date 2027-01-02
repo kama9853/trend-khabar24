@@ -1,0 +1,76 @@
+{
+  "title": "Severe Winter Storm Triggers Flash Flooding and Tornadoes Across California",
+  "description": "A powerful winter storm has brought flash flooding, tornadoes, and blizzard conditions to California, causing significant disruptions on New Year's Day.",
+  "category": "World News",
+  "image_query": "California flash flooding storm damage",
+  "keywords": [
+    "California flash flooding",
+    "California winter storm",
+    "Southern California floods",
+    "California weather update"
+  ],
+  "paragraphs": [
+    "A major winter storm system has battered California, resulting in widespread flash flooding, tornadoes, and blizzard conditions. According to reports from Reuters and Al Jazeera, the severe weather intensified on New Year's Day, leading to power outages and significant environmental hazards across the state.",
+    "The storm's impact has been extensive, with FOX Weather noting that an atmospheric river triggered flash flood warnings throughout Southern California. The BBC reported that the severe conditions, including heavy rain and a tornado, forced the first-ever halt to the Rose Bowl in Los Angeles. Authorities continue to monitor the situation as the storm system moves through the region."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    6,
+    7,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Reuters - Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+      "url": "https://www.reuters.com/business/environment/prolonged-winter-storm-drenches-california-new-years-day-2027-01-01/"
+    },
+    {
+      "title": "FOX Weather - Major atmospheric river triggers flash flood warnings across Southern California - FOX Weather",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kdXJ3WFM5YWZFRFN0RW1NMGlWVmFKSHZUNWF4NGJsNUhiMGEtTUR4OWRia1FrSjFhcFNfVGhHV2tKbkFUcnAxMWFPZ09ZdmpmTVR1Q0xxRjZldnUzLVR0X2NtWQ?oc=5"
+    },
+    {
+      "title": "Al Jazeera - California hit by flash floods on New Year’s Day - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1VzQUFZV0ZlTVQxSlU1ZElUN2ZlVG83SFlpYlE2OE9wZm5uS0hWc1hIczJvRVBVdHVYQ2pTanNON0F0X19PcjlSRVN1NmVXamU0bmNHbzNFZlR2VUw2a3dUSHd6VTNCWVJBOWoxNzhKZVd4RzNlUDVEdHJvMHFVOENiWU9iemRHaFJhOUVIYzhLemlBd2dFRVVkamlxZ9IBowFBVV95cUxOZGhiNkRTSXEzZlJpRjJYa2Q0U3RKU0lhMHFjVTRiQ2dGZHFLaklSUGtVQ0dwVUhMSEIwYmFPZy13a1BwWGhwNGtQbUxXaFJ0Z1BkaUlMTk5hOW9TTU9ZdVlUQVR1VUhsOWJYMVZJZDJFWXNCWnZWdXFOLUpKSEFDM25LTDlDd1NCai1vdmtZZDZBYkloT2V6cHhEMkdsT2VzUk9j?oc=5"
+    },
+    {
+      "title": "BBC - Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "flash flooding california",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 05:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTguzNNzeIjoZapUhhxoWrfEwuH5L_IFNwXemQuMoKVFbn-E_Vuja6BiFnAr-s",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTguzNNzeIjoZapUhhxoWrfEwuH5L_IFNwXemQuMoKVFbn-E_Vuja6BiFnAr-s"
+      },
+      {
+        "title": "Destructive weather hammering California",
+        "source": "CityNews Toronto",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT87WDwUH_IruDU9kYKodOUWK409Djs6MU_EO9TKWcFBbMKY_1mGH4CTPhOV2M"
+      },
+      {
+        "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoIJa0e0stleGNoRQ7I0hVQC857BwtDmNMbe_oGeoa28qrU79zjkckMk3WDyw"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "66007362b0481722",
+  "created_at": "2027-01-02T20:29:11.512392+05:30"
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Brighton Defeats Manchester United 4-2 in Premier League Clash",
+  "description": "Brighton and Hove Albion secured a 4-2 victory over Manchester United in their Premier League encounter held on January 2, 2027.",
+  "category": "Sports",
+  "image_query": "Brighton vs Manchester United football match 2027",
+  "keywords": [
+    "Brighton vs Man Utd",
+    "Premier League results",
+    "Manchester United match report",
+    "Brighton 4-2 Man Utd"
+  ],
+  "paragraphs": [
+    "Brighton and Hove Albion defeated Manchester United 4-2 in their Premier League fixture played on January 2, 2027. The match, which saw Manchester United manager Mauricio Pochettino name his starting XI earlier in the day, concluded with a decisive result for the home side.",
+    "The outcome was confirmed by reports from ESPN and The Guardian, which documented the final scoreline following the conclusion of the match."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "ESPN - Brighton 4-2 Man Utd (2 Jan, 2027) Game Analysis",
+      "url": "https://www.espn.com.au/football/report/_/gameId/401878728"
+    },
+    {
+      "title": "The Guardian - Brighton v Manchester United: Premier League – live",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates?page=with:block-6b3907898f0848269f6e77e9"
+    }
+  ],
+  "published": true,
+  "language": "en",
+  "country": "Australia",
+  "geo": "AU",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "brighton vs man utd",
+  "trend_search_volume": "20000+",
+  "trend_search_min": 20000,
+  "trend_date": "Sat, 2 Jan 2027 03:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxwBQq9HSOJPHn8sICk_wsOxTwtYWT2x9YKDzbXQtN9bKaABxhOuLCMVf_K_c",
+    "source": "ESPN",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Brighton 4-2 Man Utd (2 Jan, 2027) Game Analysis",
+        "source": "ESPN",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxwBQq9HSOJPHn8sICk_wsOxTwtYWT2x9YKDzbXQtN9bKaABxhOuLCMVf_K_c"
+      },
+      {
+        "title": "Brighton v Manchester United: Premier League – live",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIAuHjwkIglDD1so2DKTxoSmKcmE35SNRNQMrzZpgrOruUN6etVcY3H9GKA8Q"
+      },
+      {
+        "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbyN0dLq0OOH3XdtoCtPMwJzxOvd5TCIFSrirDJH3oPpWaSmdK2GoJ4uLI6d0"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "90badb078416823e",
+  "created_at": "2027-01-02T20:16:39.726126+05:30",
+  "image": {
+    "path": "images/90badb078416823e.jpg",
+    "image_version": 18,
+    "alt": "Brighton Defeats Manchester United 4-2 in Premier League Clash",
+    "source": "ESPN",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Juventus se prepara para confronto contra o Bologna na Serie A TIM",
+  "description": "A Juventus ajusta sua estratégia e avalia opções táticas, incluindo o papel de Yildiz, para o próximo compromisso contra o Bologna pela Serie A TIM.",
+  "category": "Esportes",
+  "image_query": "Juventus football team training Serie A",
+  "keywords": [
+    "Juventus Serie A TIM",
+    "Juventus vs Bologna",
+    "Yildiz Juventus",
+    "futebol italiano"
+  ],
+  "paragraphs": [
+    "A Juventus intensifica os preparativos para o seu próximo desafio na Serie A TIM contra o Bologna. Segundo o portal Tuttosport, a equipe técnica avalia questões táticas e o aproveitamento de jogadores como Yildiz para o confronto.",
+    "Além das movimentações no elenco principal, o clube também mantém foco nas categorias de base, conforme registrado em recentes atividades da equipe sub-20 contra o Bologna, destacando a continuidade do trabalho de formação da Juventus."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Juventus.com - Under 20 | Juventus-Bologna | Gallery",
+      "url": "https://www.juventus.com/it/news/gallerie/under-20-juventus-bologna-gallery"
+    },
+    {
+      "title": "Tuttosport - Svolta Kolo Muani, quanto può giocare Yildiz e un ballottaggio: Juve pronta per Bologna",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2027/01/02-153620786/svolta_kolo_muani_quanto_pu_giocare_yildiz_e_un_ballottaggio_juve_pronta_per_bologna"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "serie a tim",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Sat, 2 Jan 2027 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ8SOi2SwXCJ3gYUefKsvmhMmhk8iCXuAEoGk2j9l1S-8mvCodwbSTRFIYH04",
+    "source": "Juventus.com",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Under 20 | Juventus-Bologna | Gallery",
+        "source": "Juventus.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ8SOi2SwXCJ3gYUefKsvmhMmhk8iCXuAEoGk2j9l1S-8mvCodwbSTRFIYH04"
+      },
+      {
+        "title": "Svolta Kolo Muani, quanto può giocare Yildiz e un ballottaggio: Juve pronta per Bologna",
+        "source": "Tuttosport",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0B5c4ECC9iA2iHiH69_8OYO05Md4V9mKbpsb6F1BD_OD8ybZadp_I7c0CW90"
+      },
+      {
+        "title": "Calciomercato: Yildiz al centro del dilemma tattico di Spalletti",
+        "source": "MondoBiancoNero.com",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCqbNXS5zaUFiPVFRVvhnZ_Yv4usos-E7XW10MeeKwSNwmqOSHVeWBWfVE5w"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "43551cfe88bf1649",
+  "created_at": "2027-01-02T20:25:07.008941+05:30",
+  "image": {
+    "path": "images/43551cfe88bf1649.jpg",
+    "image_version": 18,
+    "alt": "Juventus se prepara para confronto contra o Bologna na Serie A TIM",
+    "source": "Juventus.com",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 295,
+    "original_height": 171,
+    "output_width": 295,
+    "output_height": 171
+  }
+}

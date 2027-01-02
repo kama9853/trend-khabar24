@@ -1,0 +1,76 @@
+{
+  "title": "Notlandung von JetBlue-Flug in Fort Lauderdale: Airbus A320 setzt ohne Bugfahrwerk auf",
+  "description": "Ein JetBlue-Airbus musste am Flughafen Fort Lauderdale-Hollywood eine Notlandung ohne ausgefahrenes Bugfahrwerk durchführen. Passagiere wurden evakuiert, mehrere Personen kamen in ein Krankenhaus.",
+  "category": "Nachrichten",
+  "image_query": "JetBlue airplane emergency landing Fort Lauderdale airport",
+  "keywords": [
+    "JetBlue Notlandung Fort Lauderdale",
+    "Airbus A320 Bugfahrwerk",
+    "JetBlue Zwischenfall Florida",
+    "Notlandung Flughafen Fort Lauderdale"
+  ],
+  "paragraphs": [
+    "Am Flughafen Fort Lauderdale-Hollywood in Florida ist es zu einer dramatischen Notlandung gekommen. Ein Airbus A320 der Fluggesellschaft JetBlue setzte auf der Landebahn auf, ohne dass das Bugfahrwerk ausgefahren war, wie unter anderem CNN und die New York Times berichten. Videoaufnahmen zeigen, wie das Flugzeug auf der Nase über die Piste rutschte.",
+    "Nach der Landung wurden die 135 Passagiere an Bord evakuiert. Laut Medienberichten, darunter BILD und upday, mussten fünf Passagiere zur medizinischen Behandlung in ein Krankenhaus gebracht werden. Die genauen Hintergründe des technischen Defekts sind Gegenstand der laufenden Untersuchungen."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    2,
+    3,
+    5,
+    12
+  ],
+  "sources": [
+    {
+      "title": "CNN - Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+      "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale"
+    },
+    {
+      "title": "The New York Times - JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+    },
+    {
+      "title": "BILD - JetBlue-Airbus landet auf Nase: Fünf Passagiere in Klinik - BILD",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODBDN0RRTWlPRUJ1WWdxckpTTmlJZEtyamtOT1RLWnZ1UnNzSzNXVXlQRXB5a3lFVUQ2UVBGeS0wMFo2XzU1X3lmSkFJTmp6ZU1Yc2R1THN1Uld0QzM3QjAya3ZmVXFIYVZkMnBoMHU4emZjR09MS0h3c0w4SU82VDNEcnQxanN2ejBDUHVZSkktam5uWjVVb2tWUEJId0VZTjVGX2VaSlRFMHgyaThnaFd2Q0tWQQ?oc=5"
+    },
+    {
+      "title": "upday News - JetBlue-Airbus landet ohne Bugfahrwerk in Florida - fünf Passagiere im Krankenhaus - upday News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1hMUVNFNmxBM3VNLTUzUGJmaWNiOVNTRm91UHpiZzgzUGNUdWdwcHlZVWRKcWFXNzNDSkI2SGdESGNNOVZoQmJ2SExEZkl3VzVJWTNLeWJNeG40VnRJU1RYc2VxRUpuMy1XQ0R0TUloUk5HWENJLXlYc0M3R3VUVXV0WENXWng0NjZkZkViSzRlcGxJVVZ0TEt0SUhhNU8wOF9qc1NBV2lvSTdBeHdHQzFySQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "jetblue fort lauderdale",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 06:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTyn7FEoJOzlcJSr8OsasNL54GQ7QAHYuDjvRVp8t9wWlOOSho2P4cRUEAeL8",
+    "source": "NBC 6 South Florida",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Video shows JetBlue plane's crash-landing at Fort Lauderdale-Hollywood International Airport",
+        "source": "NBC 6 South Florida",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTyn7FEoJOzlcJSr8OsasNL54GQ7QAHYuDjvRVp8t9wWlOOSho2P4cRUEAeL8"
+      },
+      {
+        "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport",
+        "source": "CNN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI"
+      },
+      {
+        "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ntkXoDqE3eIJLeiz4YUCI-X4_RVyJJVqDvUSSRL_IpfOHXb0t5V-8OjPM54"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "923ec6030b33bdd6",
+  "created_at": "2027-01-02T20:33:30.747057+05:30"
+}

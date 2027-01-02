@@ -1,0 +1,72 @@
+{
+  "title": "Farbanschlag auf van Goghs Sternennacht im MoMA New York",
+  "description": "Im New Yorker Museum of Modern Art wurde das berühmte Gemälde Sternennacht von Vincent van Gogh Ziel eines Farbanschlags durch einen Aktivisten.",
+  "category": "Kultur",
+  "image_query": "Vincent van Gogh The Starry Night MoMA New York",
+  "keywords": [
+    "Sternennacht",
+    "MoMA New York",
+    "Van Gogh Farbanschlag",
+    "Protest MoMA",
+    "Vincent van Gogh Gemälde"
+  ],
+  "paragraphs": [
+    "Im New Yorker Museum of Modern Art (MoMA) ist es zu einem Zwischenfall gekommen, bei dem das berühmte Gemälde „Sternennacht“ von Vincent van Gogh mit roter Farbe bespritzt wurde. Wie unter anderem die Süddeutsche Zeitung und die Berliner Zeitung berichten, handelte es sich bei der Aktion um einen Protest.",
+    "Der Vorfall ereignete sich im Rahmen einer politischen Protestaktion, bei der ein Mann das Kunstwerk attackierte. Die Berichterstattung über den Angriff auf das Meisterwerk wird von verschiedenen Medien übereinstimmend bestätigt, wobei die Hintergründe der Tat als politisch motivierter Protest eingeordnet werden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "SZ.de - Farbanschlag auf van Goghs \"Sternennacht\" im MoMa New York – Aktivist protestiert - Kultur - SZ.de",
+      "url": "https://www.sueddeutsche.de/kultur/farbanschlag-van-gogh-museum-new-york-aktivist-gaza-li.3603907"
+    },
+    {
+      "title": "BILD - Anti-Israel-Protest im MoMa: Mann attackiert van Gogh-Gemälde mit Farbe",
+      "url": "https://www.bild.de/news/ausland/anti-israel-protest-im-moma-mann-attackiert-van-gogh-gemaelde-mit-farbe-6b389163aab48ad0a3b91704"
+    },
+    {
+      "title": "Berliner Zeitung - Protest im MoMA: Aktivist bespritzt van Goghs berühmtes Gemälde „Sternennacht“ mit roter Farbe",
+      "url": "https://www.berliner-zeitung.de/article/protest-im-moma-aktivist-bespritzt-van-goghs-beruehmtes-gemaelde-sternennacht-mit-roter-farbe-10752277"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "sternennacht",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq5Og9sCTguLhtXAx4olqrIpXCjYjITxjojTA_Ecq3s3XRKIG_4wgJh3xtA0k",
+    "source": "SZ.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Farbanschlag auf van Goghs \"Sternennacht\" im MoMa New York – Aktivist protestiert - Kultur - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq5Og9sCTguLhtXAx4olqrIpXCjYjITxjojTA_Ecq3s3XRKIG_4wgJh3xtA0k"
+      },
+      {
+        "title": "Anti-Israel-Protest im MoMa: Mann attackiert van Gogh-Gemälde mit Farbe",
+        "source": "BILD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnvq_vSV45teqtEkZEzEfTW09C_LH1tstZS-OaBSWfWVoyRtbQDeiivHZhKhY"
+      },
+      {
+        "title": "Protest im MoMA: Aktivist bespritzt van Goghs berühmtes Gemälde „Sternennacht“ mit roter Farbe",
+        "source": "Berliner Zeitung",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6f2bY1txRfUCWUykYrwYBA2ICVy_A4P2JYOwU6jnBTWPLOphRoncQwuJO0Fk"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "ece584c988999ac1",
+  "created_at": "2027-01-02T20:24:38.767494+05:30"
+}

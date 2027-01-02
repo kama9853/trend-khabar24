@@ -1,0 +1,90 @@
+{
+  "title": "東京ディズニーランドのトゥモローランドが2027年にリニューアルへ",
+  "description": "東京ディズニーランドのトゥモローランドが2027年にリニューアルオープンすることが発表されました。新スペース・マウンテンや『シュガー・ラッシュ』のアトラクション導入が予定されています。",
+  "category": "エンターテインメント",
+  "image_query": "Tokyo Disneyland Tomorrowland construction",
+  "keywords": [
+    "東京ディズニーランド",
+    "トゥモローランド",
+    "2027年リニューアル",
+    "新スペース・マウンテン",
+    "シュガー・ラッシュ"
+  ],
+  "paragraphs": [
+    "東京ディズニーランドは、トゥモローランドエリアを2027年にリニューアルオープンすることを明らかにしました。今回の刷新では、新たな「スペース・マウンテン」の導入に加え、映画『シュガー・ラッシュ』をテーマにしたアトラクションが登場する予定です。",
+    "このリニューアル計画については、日テレNEWS NNNやau Webポータル、TRAICYなどの複数のメディアが報じており、パークの新たな見どころとして注目されています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "日テレNEWS NNN - 【ディズニーまとめ】世界初のアトラクション誕生 米パークとの初コラボも 2027年の見どころ",
+      "url": "https://news.ntv.co.jp/category/culture/3520e3d4cf574d52978d9464a7685950"
+    },
+    {
+      "title": "au Webポータル - 東京ディズニーランド、トゥモローランドを2027年リニューアルオープン 新スペース・マウンテンやシュガー・ラッシュのアトラクションも",
+      "url": "https://article.auone.jp/26ffef04-86dd-4de5-be68-e7559ec57837"
+    },
+    {
+      "title": "TRAICY（トライシー） - 東京ディズニーランド、トゥモローランドを2027年リニューアルオープン 新スペース・マウンテンやシュガー・ラッシュのアトラクションも - TRAICY（トライシー）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0WG9fT2JEOTlkVlNCdXNPNkx3bGZZUl9IajQ2YlQ3c3JLaHJCWF9GRVhza0VRZGhkRjdFUGRtWUJRX01FS2FucTBqUTFucmxoVS1CVjB3Yw?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "アトラクション",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Sat, 2 Jan 2027 06:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnE-xjzNdD4IdyHdmP39PFztkMc1mzE0pyPqo8Uz8rhR_RFDSAX7q1i2Ctm-k",
+    "source": "Yahoo!ニュース",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "TDL 新アトラクションの仕掛けは",
+        "source": "Yahoo!ニュース",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnE-xjzNdD4IdyHdmP39PFztkMc1mzE0pyPqo8Uz8rhR_RFDSAX7q1i2Ctm-k"
+      },
+      {
+        "title": "【ディズニーまとめ】世界初のアトラクション誕生 米パークとの初コラボも 2027年の見どころ",
+        "source": "日テレNEWS NNN",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF17tOJMxbSx0M1kvC_VbprnpTZIUXySieSLjgq0B_kCrMZqai38WJn5saxzw"
+      },
+      {
+        "title": "東京ディズニーランド、トゥモローランドを2027年リニューアルオープン 新スペース・マウンテンやシュガー・ラッシュのアトラクションも",
+        "source": "au Webポータル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlQCWh3fGnueAvI5zEQS-oZzlZyLdTYrEqi2tR65e7RTYckXP5Vxb4cXYvB3g"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "9ef4260f83b40917",
+  "created_at": "2027-01-02T20:30:17.568595+05:30",
+  "image": {
+    "path": "images/9ef4260f83b40917.jpg",
+    "image_version": 18,
+    "alt": "東京ディズニーランドのトゥモローランドが2027年にリニューアルへ",
+    "source": "Yahoo!ニュース",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 350,
+    "original_height": 144,
+    "output_width": 350,
+    "output_height": 144
+  }
+}

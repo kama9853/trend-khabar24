@@ -1,0 +1,84 @@
+{
+  "title": "El futuro de la gestión del estadio del Rayo Vallecano",
+  "description": "El Rayo Vallecano podría perder la gestión de su estadio en marzo de 2027, mientras el club se enfrenta a retos administrativos y deportivos.",
+  "category": "Deportes",
+  "image_query": "Rayo Vallecano stadium Vallecas",
+  "keywords": [
+    "Rayo Vallecano",
+    "estadio de Vallecas",
+    "gestión estadio Rayo Vallecano",
+    "LaLiga 2026/27"
+  ],
+  "paragraphs": [
+    "El Rayo Vallecano se enfrenta a una incertidumbre sobre el futuro de su estadio, ya que, según informa Demócrata, el club podría perder la gestión de las instalaciones en marzo de 2027. Ante esta situación, fuentes como jadwallive.com señalan que el presidente de la federación madrileña estaría dispuesto a asumir el control y liderar una posible remodelación del recinto de Vallecas.",
+    "Paralelamente, el equipo continúa su actividad competitiva en LaLiga EA Sports. En la jornada 18 de la temporada 2026/27, el Rayo Vallecano se midió ante el Club Atlético de Madrid, un encuentro que ha sido objeto de seguimiento por diversos medios deportivos nacionales."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Demócrata - Rayo Vallecano could lose management of its stadium in March 2027",
+      "url": "https://www.democrata.es/en/sports/rayo-vallecano-could-lose-management-of-its-stadium-in-march-2027/"
+    },
+    {
+      "title": "jadwallive.com - Madrid federation president ready to take over and rebuild Vallecas",
+      "url": "https://jadwallive.com/en/news/23508"
+    }
+  ],
+  "published": true,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rayo vallecano",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 2 Jan 2027 05:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuijhdTcjnOgol8w3ERf_ziegw-ZqFCCrgCngIQqf_U4cP0DHwJWzJcLFALOw",
+    "source": "Demócrata",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Rayo Vallecano could lose management of its stadium in March 2027",
+        "source": "Demócrata",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuijhdTcjnOgol8w3ERf_ziegw-ZqFCCrgCngIQqf_U4cP0DHwJWzJcLFALOw"
+      },
+      {
+        "title": "Madrid federation president ready to take over and rebuild Vallecas",
+        "source": "jadwallive.com",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3rfNbbeTqGhVOpvU0VqAjuaTfv-UijBhTR_tg1d7ZBzZ9aU6QO3swQIyY-Z4"
+      },
+      {
+        "title": "Club Atlético de Madrid - The best from our match at Vallecas",
+        "source": "Club Atlético de Madrid",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQN8YYWrLM-ap86rlaEm1M6PjJRNHZil_b91xbiBa2ebllV-nrgG4BPxl-i0Q"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "c7a05c4903385fbe",
+  "created_at": "2027-01-02T20:24:57.596407+05:30",
+  "image": {
+    "path": "images/c7a05c4903385fbe.jpg",
+    "image_version": 18,
+    "alt": "El futuro de la gestión del estadio del Rayo Vallecano",
+    "source": "Demócrata",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 225,
+    "original_height": 225,
+    "output_width": 225,
+    "output_height": 225
+  }
+}

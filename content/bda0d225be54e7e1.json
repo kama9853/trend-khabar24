@@ -1,0 +1,81 @@
+{
+  "title": "Vincent van Gogh's The Starry Night Targeted in New York Museum Protest",
+  "description": "A man was arrested after throwing red paint at Vincent van Gogh's 'The Starry Night' at the Museum of Modern Art in New York City during a protest.",
+  "category": "Arts and Culture",
+  "image_query": "The Starry Night painting MoMA, Museum of Modern Art New York, Vincent van Gogh art",
+  "keywords": [
+    "The Starry Night painting",
+    "MoMA vandalism",
+    "Vincent van Gogh",
+    "New York City museum protest"
+  ],
+  "paragraphs": [
+    "A man was arrested at the Museum of Modern Art (MoMA) in New York City after throwing red paint at Vincent van Gogh’s iconic 1889 masterpiece, 'The Starry Night.' Multiple news outlets, including The New York Times and ABC7 Chicago, reported that the incident occurred as part of a protest.",
+    "While the painting was targeted in what reports described as a protest against U.S. support for Israel, sources such as Hyperallergic have indicated that the artwork itself remains unharmed. Authorities have taken the individual into custody following the incident."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "sources": [
+    {
+      "title": "The New York Times - Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
+      "url": "https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html"
+    },
+    {
+      "title": "ABC7 Chicago - Man throws red paint onto Vincent van Gogh's 'The Starry Night' painting at Museum of Modern Art in New York City",
+      "url": "https://abc7chicago.com/post/man-throws-red-paint-vincent-van-goghs-starry-night-painting-museum-modern-art-new-york-city/20220648/"
+    },
+    {
+      "title": "New York Post - Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA",
+      "url": "https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/"
+    },
+    {
+      "title": "ARTnews.com - Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel - ARTnews.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSkU4QjZZM3k1NkE1WVA2UGpWZVlqZld4R1pJUDF5cXpLYnZJWWhJY2VjdTdoeThnZHg2Mjhjb3B2ZXo3MmdPb0lyVDRxRU1SQUJ3N1lqd0NIdlFBQkFBZ19DUHd1WGhlc0NLQkNVSS1TWFlIUmtOakJjZ3NQZnlKVUM3d01LSUtIS0xqX3VETWp3T3dibjdpMDd2S29HRW1n?oc=5"
+    },
+    {
+      "title": "Hyperallergic - The Painting Is Fine - Hyperallergic",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLYXUzVTV6WFFQN2pXbjJPNWlVRzVqQ1NycUtDdEZVQkxQZUdxWUVCcWwzenM3NkxDeFJIMktwcXpwQWRCWGI5bGpBYkktd2ZpTFUxQl96amtFV0U?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "Canada",
+  "geo": "CA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "van gogh paintings starry night",
+  "trend_search_volume": "5000+",
+  "trend_search_min": 5000,
+  "trend_date": "Sat, 2 Jan 2027 05:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQASri-6dyfqGwbsUuT9TOFdiFpr4X_BBoR66GqTkaoEFyt_ZQFvFSHTKf34ME",
+    "source": "The New York Times",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQASri-6dyfqGwbsUuT9TOFdiFpr4X_BBoR66GqTkaoEFyt_ZQFvFSHTKf34ME"
+      },
+      {
+        "title": "Man throws red paint onto Vincent van Gogh's 'The Starry Night' painting at Museum of Modern Art in New York City",
+        "source": "ABC7 Chicago",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG7Bzo9dFTq87qPy3IhIy2YVMiuznd3g_-ZvG59f1KYNlXZCakM5B8gJq-G8g"
+      },
+      {
+        "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA",
+        "source": "New York Post",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl1ZEdN8xcvCuguosZSv1gq7z9qzR7l8j-kTaE-a_kH4DOW-1xQSjm5s5VubA"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "bda0d225be54e7e1",
+  "created_at": "2027-01-02T20:16:30.803443+05:30"
+}

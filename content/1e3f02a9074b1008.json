@@ -1,86 +1,99 @@
 {
-  "title": "SpaceX confirms Starlink speed restrictions in Ukraine due to drone use",
-  "description": "SpaceX has acknowledged implementing speed restrictions on Starlink services in Ukraine, citing the unauthorized use of the network for drone operations.",
-  "category": "Technology",
-  "image_query": "SpaceX Starlink satellite, Ukraine drone technology, Elon Musk",
+  "title": "Pentagon Awards SpaceX $2.84 Billion No-Bid Contract",
+  "description": "The U.S. Department of Defense has entered into a no-bid agreement with SpaceX worth up to $2.84 billion, with reports identifying the deal as experimental purchases.",
+  "category": "Technology and Defense",
+  "image_query": "SpaceX Starship rocket launch pad",
   "keywords": [
-    "SpaceX",
-    "Starlink Ukraine",
-    "Starlink drone use",
-    "SpaceX speed restrictions"
+    "SpaceX Pentagon contract",
+    "SpaceX no-bid deal",
+    "Pentagon AI office SpaceX",
+    "SpaceX experimental purchases"
   ],
   "paragraphs": [
-    "SpaceX has confirmed that it implemented speed restrictions on its Starlink satellite internet service in Ukraine. The company stated that these measures were taken in response to what it described as the unauthorized use of the network for drone operations.",
-    "Multiple news outlets, including Reuters, The Guardian, and The Wall Street Journal, reported that the company acknowledged the throttling of services to Ukrainian drone forces. The decision to limit connectivity follows concerns regarding how the satellite network was being utilized in the ongoing conflict."
+    "The U.S. Department of Defense has awarded SpaceX a no-bid contract valued at up to $2.84 billion. According to reports from Fortune, The Next Web, and MLQ.ai, the agreement was finalized shortly before Elon Musk joined a government war panel. The specific nature of the procurement remains largely undisclosed, though 24/7 Wall St. reports that the deal is officially categorized as \"experimental purchases.\"",
+    "While the Pentagon has not provided detailed specifics regarding the scope of the agreement, the contract has drawn attention due to its significant value and the timing of its issuance. The deal is linked to the Pentagon's AI office, as noted by multiple sources including MLQ.ai and The Next Web."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
-    4,
-    5,
-    6,
-    9,
-    11,
-    12
+    1,
+    2,
+    3,
+    7,
+    11
   ],
   "sources": [
     {
-      "title": "The Guardian - SpaceX says it slowed Starlink in Ukraine over unauthorised drone use - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5"
+      "title": "Fortune - SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+      "url": "https://fortune.com/article/spacex-pentagon-no-bid-deal-elon-musk-project-meridian/"
     },
     {
-      "title": "Reuters - SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5"
+      "title": "The Next Web - Pentagon hasn’t said what it is buying in a SpaceX deal worth up to $2.84B",
+      "url": "https://thenextweb.com/news/spacex-pentagon-deal-no-bid-2-84bn-ai-office"
     },
     {
-      "title": "The Kyiv Independent - SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZnBlWHAwVktGNk9ZMEx6TXZnNV8tVk41bi1Ib2c5ampvWFBqOVhjYUE2c3E1NjZBeWdlbTF0SXlqMUwyRWJkVVlfSkpvWGhhb2wzbkZRSjctWTdIeHBVOEdvYWJYcE5HSlczMmFCY3lfLUFZWWN2ZHhyNjY4TUJXMDlUNms0Z1JoRXkzSDB6Z3BZdkhkVHh4dFNkSmRONWhlc2FBdk54eDdIbkZmeHNLT1FB?oc=5"
+      "title": "MLQ.ai - Pentagon AI office signed a SpaceX no-bid deal worth up to $2.84 billion",
+      "url": "https://mlq.ai/news/pentagon-ai-office-signed-a-spacex-no-bid-deal-worth-up-to-284-billion/"
     },
     {
-      "title": "CNBC - SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oa0djNFJNLUwweDVtUS14UmZtNHNUYmRacGRTTWFzSDFidHhhZlRuMFhOQlBGRWo0bWNZeHRPelBrZjVUY3VtWW9NWHdGMUZsdmc5TzNDQ1c2SXhQVWFUcVphTHVEaEVudHl2WXFIanhtc2t4dUFnS3hR0gF_QVVfeXFMTkhLSGdXVVQwb1I5TmxmUzFNZmVqdVlqSF9wdE4tekVsWl9WVkdIbXpMd3V1OVlObmg2VEotcWV5NVlKYU52UHl4SEZvWEFzX0VBU183YVhvZ3JxcGhiQjB2encycXZmQ1hBS2hRX09USnFFZi02aTZVcHZxalR4aw?oc=5"
+      "title": "ClashReport - Pentagon SpaceX Deal: $2.84 Billion No-Bid Award Precedes Musk Role - ClashReport",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0xNdkRhUVEyMWd2OUZZeVRFd0hXQ3dtSndvTFh0bE5kaU5iTWdJQV93b0xzUWM5RFhQVmdTMkJXTDZueWNkdlI4RnQ5bjlvNlg1cDZ3WEdCb2xXa3ROMWJUSjlDVU5GekZCVWxXVTJqYjZRVnl2NGU0TzdLUFMxa29zR2NLNnNRVlFCZWdQLXVUaFBKTVVNWEdiWnoyR0k5TmFMOGI5XzJvT2thUXZuYmsyVm8?oc=5"
     },
     {
-      "title": "WSJ - SpaceX Acknowledges Throttling Ukraine Drone Forces - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHlzSjVtR0EtU1c2TWJyN3pxeElXTU50T0ZsdUFxNEowZnY5ckttaEtMNC16NmowY09sWVJKV2lLLVh1M1dTVGVzRVB0RGFVamNoS20xMi0wbzYyUVZVdVhNVjhYM2RucUJsendGenA5LV9HblRKYkJiSmEtT2ZGTk9JT1hWZ3h6RjExcFhIZw?oc=5"
-    },
-    {
-      "title": "Politico - SpaceX says it throttled Ukraine’s drone forces - Politico",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5"
+      "title": "24/7 Wall St. - The Pentagon’s $2.84 Billion SpaceX AI Deal Is Listed as “Experimental Purchases” - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0pxdjU5aXBTZUVpSUFKcVBmTlFvYmNyanF2T204MXN3ZWx3M0dpZWllYm01NUUzZTJmNlpCYlJCQ25NaUZWTTZ1YnJ4c05oQUJENnRpNFBaRXp0SmF1MHkwWHFmZnZYU0lPS1ZXbjFEUDlKWkFnbGllcW1tNkNSak9BVjNZaEljNm4wV2tJVm1HRGRyaHRPdXBRX256a0xYa3Z2Q0JpOTVpS2M4MkNFZVVlbDk4NEZpbnE4dFJn?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "en",
   "country": "Australia",
   "geo": "AU",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "spacex",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Wed, 23 Dec 2026 14:10:00 -0800",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Sat, 2 Jan 2027 05:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRci_Z8rBd8m1X8QPD4b4JIyPNV4qxT8XpE3eNMwjYKHx7Pxl64RGl_hRDd_d8",
-    "source": "Forbes",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW4kqZcDwJiDrh2aYOWijIiPGdx8L5dLgQi7wWovB2l6Y1RLBFwfU0Lt7097c",
+    "source": "Fortune",
     "publish_allowed": false,
     "related": [
       {
-        "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
-        "source": "Forbes",
-        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRci_Z8rBd8m1X8QPD4b4JIyPNV4qxT8XpE3eNMwjYKHx7Pxl64RGl_hRDd_d8"
+        "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+        "source": "Fortune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW4kqZcDwJiDrh2aYOWijIiPGdx8L5dLgQi7wWovB2l6Y1RLBFwfU0Lt7097c"
       },
       {
-        "title": "Nvidia gives Elon Musk the friends-and-family discount",
-        "source": "marketscreener.com",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDiS20BhFBphcat8E-RKWhpm31vFINNwv-8zQydVmWGyL6sjqQfHJLGqWAW4s"
+        "title": "Pentagon hasn’t said what it is buying in a SpaceX deal worth up to $2.84B",
+        "source": "The Next Web",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgcK1dIaN7npnrUeLqTO2ZToUkxQGEBvxFnzEI1tf0dRSuwNw02TuxBIi03Tw"
       },
       {
-        "title": "How Musk's relationship with Huang evolved: from chip supplier to $250B partnership",
-        "source": "Invezz",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkUfP6JHSMMVUFuG-mXs3Y9lLU57NNkQo4rU2WyCiOurFyaIzJDMcCMxqLiiY"
+        "title": "Pentagon AI office signed a SpaceX no-bid deal worth up to $2.84 billion",
+        "source": "MLQ.ai",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR0WPHWPcdAQJi9hDV3-17Yu4KfD8IeWVlx8vv-7SmNcKaeZBR2lX0uG4n5OM"
       }
     ]
   },
-  "date": "2026-12-24",
+  "date": "2027-01-02",
   "slug": "1e3f02a9074b1008",
-  "created_at": "2026-12-24T05:03:54.850864+05:30"
+  "created_at": "2027-01-02T20:29:20.520990+05:30",
+  "image": {
+    "path": "images/1e3f02a9074b1008.jpg",
+    "image_version": 18,
+    "alt": "Pentagon Awards SpaceX $2.84 Billion No-Bid Contract",
+    "source": "Fortune",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 275,
+    "original_height": 183,
+    "output_width": 275,
+    "output_height": 183
+  }
 }

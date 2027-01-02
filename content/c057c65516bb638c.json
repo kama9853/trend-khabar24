@@ -1,32 +1,57 @@
 {
-  "title": "Pete Hegseth Authorizes Military Support for ICE Deportation Flights",
-  "description": "Secretary of Defense Pete Hegseth has authorized the use of military assistance to support ICE deportation flights, according to reports.",
+  "title": "Pete Hegseth Faces Scrutiny Over Military Recruitment and Iran Conflict Strategy",
+  "description": "Defense Secretary Pete Hegseth faces criticism regarding military recruitment management and the justification for recent U.S. strikes against Iran.",
   "category": "Politics",
-  "image_query": "Pete Hegseth, Pentagon, US military, ICE deportation",
+  "image_query": "Pete Hegseth Pentagon press conference",
   "keywords": [
     "Pete Hegseth",
-    "Pentagon ICE support",
-    "military deportation flights",
-    "Secretary of Defense Hegseth"
+    "military recruitment",
+    "US strikes on Iran",
+    "Pentagon management"
   ],
   "paragraphs": [
-    "Secretary of Defense Pete Hegseth has authorized the Pentagon to provide assistance to U.S. Immigration and Customs Enforcement (ICE) for deportation flights. Reports from The Hill and Military Times indicate that this move involves utilizing military resources to support federal immigration enforcement operations.",
-    "The authorization comes amid broader activities involving the Secretary of Defense, who recently visited Fort Bliss, Texas, to address troops. While the administration's immigration policies continue to be a focal point, the specific directive regarding military support for ICE has been highlighted by multiple outlets as a significant development in inter-agency cooperation."
+    "Pete Hegseth is facing mounting criticism regarding his management of the Department of Defense. While Hegseth has touted a surge in military recruitment, reports indicate that the Pentagon is struggling to manage the associated costs, leading to accusations of mismanagement.",
+    "Simultaneously, Hegseth and the Trump administration have justified recent U.S. military strikes against Iran by citing alleged plots to deploy chemical weapons on American soil. However, these claims have faced scrutiny, with reports noting that public evidence supporting the threat remains heavily redacted."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
     1,
-    2
+    2,
+    3,
+    4,
+    6,
+    9,
+    12
   ],
   "sources": [
     {
-      "title": "The Hill - Hegseth approves Pentagon assistance to ICE for deportation flights",
-      "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
+      "title": "Fortune - Pete Hegseth said recruiting is 'through the roof.' The Pentagon may struggle to cover the cost",
+      "url": "https://fortune.com/2027/01/02/hegseth-military-recruiting-boom-pentagon-budget-iran-war/"
     },
     {
-      "title": "Military Times - Hegseth authorizes more military flights for ICE deportations",
-      "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
+      "title": "The Independent - Hegseth accused of mismanagement after military recruitment soars",
+      "url": "https://www.the-independent.com/news/world/americas/us-politics/pete-hegseth-pentagon-finances-iran-war-b3108696.html"
+    },
+    {
+      "title": "The Washington Post - Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/"
+    },
+    {
+      "title": "VOA - Voice of America English News - Hegseth Cites Iranian Attack Plots as US, Israel Launch Strikes on Iran - VOA - Voice of America English News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnRrakMzZnNSYnMzN3QzRDJ5SU9lczlxMlhLbVZzZjlwRFo3Vm41SUtLd3RXRXl0NjJCMnpPX3EtX2s2WFpVcTVUa1ZCT0M1LXp5QmlPbEpTc1V6WkE2N0ZubjZoUjV3a0dmTkdUR0UwTjJPVFBUTS1uWmtPQmsxUlZJSXcxS28yeHJENkNuRjRsYjlfRERYamJxLWZ1U3NqNEZnaldOZkczOFlsaFHSAbABQVVfeXFMTnFrdDZWd3luenNpWTl3aGhzUHBDNVY0eWViZ0haOEJaQTZ6bGxuWXFUZjNidWFzOHhjZFA1TWJ3c1o1Y29zNy1fZmM1c0xFYXZLc3NHTTNmMmJNeUN4UzdLa0ptV0ItdzFZYjNnWnh0c0M0QVFhcVRabjVZRmpKdWQ3QTVNZExSc3JOdGsyTl84eC1OM01Eem8zUXduUFQwblFiSkt0S3JXRmhBWUYwZTc?oc=5"
+    },
+    {
+      "title": "The Jerusalem Post - Donald Trump, Pete Hegseth claim Iran planned chemical attacks on US soil using fentanyl - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yV2JxV3JfczQ4R0toaV9pOEdjUTV5SWU3T1dHR3R0NFdIVThhRzN0RGRtNFk4VDlUdjlCcG01cWExdXRDdTZIdkxfS1oyRFkxNjE1WnVROHVKWjY4Z1ZJQ05yblpqam9ieHc?oc=5"
+    },
+    {
+      "title": "The Times of Israel - Hegseth: Iran was plotting 'chemical weapons in American cities'; now it's finding out what happens when you threaten our homeland - The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeC1HS0pxWFpFSnpsdHdBZDdqM1JDc1hubHowWmhKSERQS0w2S2RkS3Z2UHhhT2xISldpcE9xQ01xTERSMnUtb0ljOXdRTlRYbkd0Q29sTWdjQ1BmSmExVkxmUzBpczh6QUpmekZnZExjWVZDOWRuYmFfTXBZWEpiTy0xbGpqSTUtSDhJWTVDRnZ0UDNlWTM3ZW9iTmx3aEJ6QlFBTDhjMEpuWmFGLXpOZXlVU2lqVmZJSVZFcVg1eWhYMnpvZUduZkJUQjdNR0tK?oc=5"
+    },
+    {
+      "title": "Latin Times - Hegseth cites alleged Iranian chemical plots to justify strikes, but the public evidence is heavily redacted - Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1l1Y211OEREUEVPODFSa2Nmc2VibS0zS1VmaEVkMmJxcUhVdWhJckNFOWRlY3BlWGJWMExkTU5rSDY3dE1LbU9mclh6M3lDcVVoN0lFVm9GeU14UUlhdkFSZzc3bGlDaGc3NEhVOHJXY0U2ZG82akJnZ0VGOXVra3FSanE?oc=5"
     }
   ],
   "published": false,
@@ -35,32 +60,32 @@
   "geo": "US",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "pete hegseth",
-  "trend_search_volume": "500+",
-  "trend_search_min": 500,
-  "trend_date": "Thu, 24 Dec 2026 10:40:00 -0800",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Sat, 2 Jan 2027 06:20:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWYB17txdyuFNx8ez4AMI7vemZwp1M4_6BvinaAXQ-YKOtjwCasd_0rcs26CU",
-    "source": "The Hill",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl-i-inw6ufJmtvvDzO3BLeL5hTmApzKVqcZhMIOUDT0VhJwGbHkQ3Rv5n0Xk",
+    "source": "Fortune",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
-        "source": "The Hill",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWYB17txdyuFNx8ez4AMI7vemZwp1M4_6BvinaAXQ-YKOtjwCasd_0rcs26CU"
+        "title": "Pete Hegseth said recruiting is 'through the roof.' The Pentagon may struggle to cover the cost",
+        "source": "Fortune",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl-i-inw6ufJmtvvDzO3BLeL5hTmApzKVqcZhMIOUDT0VhJwGbHkQ3Rv5n0Xk"
       },
       {
-        "title": "Hegseth authorizes more military flights for ICE deportations",
-        "source": "Military Times",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTePBhD8yWQ_fO1LLOXB5JvXtwttSZWgfniyDzBRFI2sStivcm5-a2Ci1KyxGY"
+        "title": "Hegseth accused of mismanagement after military recruitment soars",
+        "source": "The Independent",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkZiENB6hgzFQL8ICX5rsDXoA9wCG8UMGVF9uJyLzX63U2OpoBMxn6RC2r9GM"
       },
       {
-        "title": "Leaked memo reveals Hegseth's new Pentagon partnership with ICE: report",
-        "source": "Raw Story",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDNX32WBNYIPLfeOb4XIK7wMeDnHsX09O7VvEzI6acHX6F6OEpu33-wW-6yZs"
+        "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+        "source": "The Washington Post",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStuaoDWrLBqPhn-z8wTpadPTSc1IFKvLF5zjgYfiXHeFh4YiDr5ZVEmBfsvVw"
       }
     ]
   },
-  "date": "2026-12-25",
+  "date": "2027-01-02",
   "slug": "c057c65516bb638c",
-  "created_at": "2026-12-25T01:22:12.525808+05:30"
+  "created_at": "2027-01-02T20:17:59.039045+05:30"
 }
