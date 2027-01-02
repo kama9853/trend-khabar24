@@ -1,0 +1,89 @@
+{
+  "title": "সুদানে ড্রোন হামলায় আল জাজিরার ক্যামেরাম্যান নিহত",
+  "description": "সুদানের একটি হোটেলে ড্রোন হামলায় আল জাজিরার ক্যামেরাম্যান ইতায়িব হাসান নিহত হয়েছেন। এই ঘটনার সুষ্ঠু তদন্তের আহ্বান জানিয়েছে জাতিসংঘ।",
+  "category": "আন্তর্জাতিক সংবাদ",
+  "image_query": "Al Jazeera journalist Sudan drone strike",
+  "keywords": [
+    "আল জাজিরা",
+    "সুদান",
+    "ড্রোন হামলা",
+    "ইতায়িব হাসান"
+  ],
+  "paragraphs": [
+    "সুদানের একটি হোটেলে ড্রোন হামলায় আল জাজিরার ক্যামেরাম্যান ইতায়িব হাসান নিহত হয়েছেন। রয়টার্স এবং আল জাজিরার প্রতিবেদন অনুযায়ী, এই হামলার ঘটনায় আন্তর্জাতিক মহলে উদ্বেগ সৃষ্টি হয়েছে।",
+    "জাতিসংঘের মানবাধিকার প্রধান এই হামলার ঘটনার সুষ্ঠু তদন্তের আহ্বান জানিয়েছেন। নিউ ইয়র্ক টাইমসের তথ্য অনুযায়ী, সুদানে হোটেল লক্ষ্য করে চালানো এই হামলায় সাংবাদিকের মৃত্যুর বিষয়টি নিশ্চিত করা হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "Reuters - UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+      "url": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/"
+    },
+    {
+      "title": "Al Jazeera - Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan"
+    },
+    {
+      "title": "The New York Times - Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "al jazeera",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0",
+    "source": "Reuters",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+        "source": "Reuters",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0"
+      },
+      {
+        "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+        "source": "Al Jazeera",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzDa6qkmvivF98YDNyqsiclaolLHc7wE4fblRj_LLsutfYKTkWVpHrjdJrO1s"
+      },
+      {
+        "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU2v5Cr_UcQT8z5Ki3i8rcs9N6z0mHbUZ8Dp1jP6mqD038F51r8RHUAeGO8M8"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "8675b52c2ae892d4",
+  "created_at": "2027-01-02T13:09:52.250300+05:30",
+  "image": {
+    "path": "images/8675b52c2ae892d4.jpg",
+    "image_version": 18,
+    "alt": "সুদানে ড্রোন হামলায় আল জাজিরার ক্যামেরাম্যান নিহত",
+    "source": "Reuters",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

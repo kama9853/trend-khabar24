@@ -1,0 +1,105 @@
+{
+  "title": "ঢাকার আবহাওয়া ও বায়ুদূষণের বর্তমান পরিস্থিতি",
+  "description": "ঢাকার বর্তমান আবহাওয়া, ঘন কুয়াশা এবং বায়ুদূষণের শীর্ষ অবস্থানের সর্বশেষ তথ্য।",
+  "category": "আবহাওয়া",
+  "image_query": "Dhaka city air pollution, dense fog in Dhaka, winter weather Bangladesh",
+  "keywords": [
+    "ঢাকার আবহাওয়া",
+    "ঢাকার বায়ুদূষণ",
+    "ঘন কুয়াশা ঢাকা",
+    "শৈত্যপ্রবাহ পূর্বাভাস",
+    "ঢাকার তাপমাত্রা"
+  ],
+  "paragraphs": [
+    "ঢাকার আবহাওয়া ও পরিবেশগত পরিস্থিতি নিয়ে বিভিন্ন তথ্য পাওয়া গেছে। প্রথমা আলো ও ডেইলি সকালবেলার প্রতিবেদন অনুযায়ী, ঢাকায় তাপমাত্রা কিছুটা বৃদ্ধি পেতে পারে এবং আকাশ মেঘলা থাকতে পারে। তবে সামগ্রিকভাবে দেশে ঘন কুয়াশার দাপট অব্যাহত রয়েছে, যা বুধবার পর্যন্ত স্থায়ী হতে পারে বলে ঢাকা মেইল জানিয়েছে।",
+    "আবহাওয়ার পাশাপাশি ঢাকার বায়ুদূষণ নিয়েও উদ্বেগজনক তথ্য উঠে এসেছে। সিজেডএন২৪ এবং ডেইলি বাংলা পোস্টের তথ্যমতে, বায়ুদূষণের দিক থেকে ১২৪টি দেশের মধ্যে ঢাকা বর্তমানে শীর্ষে অবস্থান করছে এবং বাতাসের মান 'দুর্যোগপূর্ণ' হিসেবে চিহ্নিত হয়েছে।"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    2,
+    5,
+    6,
+    8,
+    9,
+    10
+  ],
+  "sources": [
+    {
+      "title": "Prothom Alo English - Temperatures fall across country but rise in Dhaka, cold wave forecasted",
+      "url": "https://en.prothomalo.com/environment/pejznjudol"
+    },
+    {
+      "title": "Dhaka Mail - বুধবার পর্যন্ত থাকতে পারে ঘন কুয়াশার দাপট - Dhaka Mail",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmdXBFTERRcm13MTlBcjNfX3VIM2JNRmN5cm9HSkpEOVh5allOT2lnZHY2amJyejFvTU85T1hFb3AwOTJnb1dYbFUteXc?oc=5"
+    },
+    {
+      "title": "Boishakhi Online - ঢাকার বাতাস আজ ‘দুর্যোগপূর্ণ’ - Boishakhi Online",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02WjZBdUU2LXpFd3Z3LUZXQ2JXMGtZWmJodXBuVUZaY3F4ejYxVThxOFRXaXNXVjdnUmhBYTQtYUlmTHQ0OEVpYUZCbkNBYTZWeGtYaQ?oc=5"
+    },
+    {
+      "title": "CZN24 - বায়ুদূষণে ১২৪ দেশের মধ্যে শীর্ষে ঢাকা - CZN24",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UbklqanR1a3ZqNk03TGh2enljZjl4LUxtcGFidDgtb3o3YjNxZlF6aXphVDlRc2xTS0NuY3JBMGNqN0psS2d2a0pYZHIxWUdKdW94dA?oc=5"
+    },
+    {
+      "title": "Daily Bangla Post - দূষণের দৌড়ে সবাইকে ছাড়িয়ে শীর্ষে ঢাকা - Daily Bangla Post",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01R04wX3VhbDgzTGt3bFROQXBDWmRuc0ViZkFoUmtpUWZXNFpqaHU1T2xMOHNudjJiNTI0ZDg2RnZaajBWWjJoVDZ3ZWZIUHRVVk1OZDFyMEp2R2J3MXVPYUEwTVhZSDIz?oc=5"
+    },
+    {
+      "title": "https://www.dailysakalbela.com/ - ঢাকায় আজ মেঘলা আকাশ, বাড়তে পারে তাপমাত্রা - https://www.dailysakalbela.com/",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05d1N6eFFYRy0xcldReGFna25HOV9TSElXU0gyNnVLdGtIZUd1dEdUXzdFMEIxV00wSENyajZnN3hRTno1YnR3ZVd0OE5MNm1hX2gteFdCc3YwZWp1TEZhU0p3c3JjdWpXOVp0RGREMXVXWXpBQW5z?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "bn",
+  "country": "Bangladesh",
+  "geo": "BD",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "weather dhaka",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 20:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-9-604L7QX-y5SPxAbNS9165NuUyY884XPRkh-hMtltlrkHU_HwhJKqxgyM",
+    "source": "Dainik Shiksha",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Dry weather likely across country",
+        "source": "Dainik Shiksha",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg-9-604L7QX-y5SPxAbNS9165NuUyY884XPRkh-hMtltlrkHU_HwhJKqxgyM"
+      },
+      {
+        "title": "Temperatures fall across country but rise in Dhaka, cold wave forecasted",
+        "source": "Prothom Alo English",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQry6LggUOPHT5AVzmujjSdB13nqX6j48SRdhOkZc5coHdvektN1ecMw4HxGWA"
+      },
+      {
+        "title": "Dense fog blankets country, may persist for more days",
+        "source": "Banglanews24",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOvTuxSR7yZMkYiQp08iZzlux7SWnYHb4a41vm54h2dGoXDJ5R1lUt-0Surkc"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "775925654aad6bc1",
+  "created_at": "2027-01-02T13:13:17.350399+05:30",
+  "image": {
+    "path": "images/775925654aad6bc1.jpg",
+    "image_version": 18,
+    "alt": "ঢাকার আবহাওয়া ও বায়ুদূষণের বর্তমান পরিস্থিতি",
+    "source": "Dainik Shiksha",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 310,
+    "original_height": 163,
+    "output_width": 310,
+    "output_height": 163
+  }
+}

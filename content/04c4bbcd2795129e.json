@@ -1,0 +1,86 @@
+{
+  "title": "Aktuelle Entwicklungen und Herausforderungen für Passagiere im Flugverkehr",
+  "description": "Ein Überblick über aktuelle Themen für Passagiere, von neuen Regelungen bei Fluggesellschaften bis hin zu betrieblichen Vorfällen im Luftverkehr.",
+  "category": "Reise & Luftfahrt",
+  "image_query": "commercial airplane cabin passengers airport terminal",
+  "keywords": [
+    "Passagiere Flugverkehr",
+    "Flugreisen Aktuell",
+    "Passagierrechte Luftfahrt",
+    "Flughafen Passagieraufkommen"
+  ],
+  "paragraphs": [
+    "Der Luftverkehr steht derzeit vor verschiedenen Herausforderungen und Veränderungen. Während Fluggesellschaften wie Vietjet zum Jahreswechsel 2027 besondere Aktionen für ihre Passagiere anboten, berichten Medien über operative Zwischenfälle, wie etwa eine Notrutschen-Evakuierung bei einer JetBlue-Maschine in Florida oder technische Probleme bei Ryanair und TUI.",
+    "Zudem gibt es regulatorische Neuerungen: Laut Travelbook soll die EU ab Oktober 2027 Passagiere bei sogenannten No-Show-Regelungen besser schützen, um den Rückflug bei Nichtantritt des Hinflugs zu sichern. Gleichzeitig beschäftigen sich Flugbegleiter mit neuen Verhaltensweisen von Passagieren beim Einsteigen, während Experten auf häufige Fehler beim Handgepäck hinweisen."
+  ],
+  "verified": false,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    6,
+    7,
+    9,
+    12
+  ],
+  "sources": [
+    {
+      "title": "Merkur.de - „Weigern sich“: Flugbegleiter ärgern sich über neue Marotte der Passagiere beim Einsteigen",
+      "url": "https://www.merkur.de/welt/weigern-sich-flugbegleiter-aergern-sich-ueber-neue-marotte-der-passagiere-beim-einsteigen-94630874.html"
+    },
+    {
+      "title": "Watson.de - Viele Passagiere machen diesen Fehler beim Handgepäck",
+      "url": "https://www.watson.de/leben/urlaub-freizeit/839263114-viele-passagiere-machen-diesen-fehler-beim-handgepaeck"
+    },
+    {
+      "title": "www.aktu.news - JetBlue-Maschine liegt in Florida mit der Nase auf dem Boden. Passagiere verließen das Flugzeug über Notrutschen - www.aktu.news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkpmc0lDS0N5aFROUm5kRldlbWhwMlZ2TzNPVk5YV2g2SDZqZjUtMUpISFdmR1RKZVZQQWNudmRrakhkNkNHUkUxZXN5M2wtU0kwS0ZrRlBtU2kxY0hLeVpUbTFjcVhHbGtUMzZwMFpwZm1uZXg4THdRelpOZHZmSXFaN2tuMkd1SFMxblVvU0dud0xXanV3QnVXN3RGT0FZbldiS0NHeWR3VXpTeXhVWmg2NHJQQlU?oc=5"
+    },
+    {
+      "title": "Teneriffa News - Ryanair kehrt über Marokko um, bei TUI überhitzen die Bremsen - Teneriffa News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnBkbXBxcHlLNDlGX0hOZHFQU0xXTTNFLWxRMVBLM1F6RzdTTGxNUkhQcVRfNWhzVHlEZ0d4bi1ILWtnU3FnMGswSEJLbHpZd0EtQmcyRVVXdUNVQ3g3ampQMzU4bjRhZFN4RWpOX2gwYnZHZDZlOEdVVHFwS21tcGlZX0FGeFRSTGFxYXFoUWVld0pySkRnN2p1eXp1S2tMaHZpd0NzeC1xeVVka1hqcjFLUXlNc0MwNUp2OEpvMWY1Slk?oc=5"
+    },
+    {
+      "title": "Travelbook - No-Show-Regel: EU schützt Rückflug ab Oktober 2027 - Travelbook",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkNlVjdnYUhmbXJJdE1ETUpLNHUxVUtsRUVIdGNaQWJiWFFvOVMxbXpaalN4NUFEYy01X0ZLbVcwSXgyZngxRjZZZS1iU0xXQkYyeEVZejdqNXNjMGdwUmkzWUQ1RWtxcGJrb2VCdG9XWHZzRDZRYWFGMG1iUk5CV1kwU3YtclBtM25mZDFJVnJTTGdjMld3cWVCUTNEcGJzT01tZWlhcGVIVzdxLS1z?oc=5"
+    },
+    {
+      "title": "Vietnam.vn - Vietjet beschert seinen Passagieren ein besonderes Geschenk zum Jahreswechsel 2027. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1JFMXdtMjctblpkSW9GUkRUZ2xobzhNZmZhUV9YQjRLaEllbjlzTy1lQ3NNallMbE1YekQ5c3ZYX3JHdDFjUHlETDU0cEV1VlA0RjQ1Y2lUem1lTjItTHhWTFhhTm1aU3VDS0JjbkxCV3gzSUtKN2MzNVVHb2VfUTQwTFFta3NFWDg2YzRodl9iUQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "passagier",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 22:40:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf4Kje5jlA7wADtGu8fIGzM59s8vLCWkHZ9K1GlAgcqqZrvxxAd4tHb9xK4R0",
+    "source": "Merkur.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "„Weigern sich“: Flugbegleiter ärgern sich über neue Marotte der Passagiere beim Einsteigen",
+        "source": "Merkur.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf4Kje5jlA7wADtGu8fIGzM59s8vLCWkHZ9K1GlAgcqqZrvxxAd4tHb9xK4R0"
+      },
+      {
+        "title": "Viele Passagiere machen diesen Fehler beim Handgepäck",
+        "source": "Watson.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgSiBJs3Pj6UTfLun73WgUJUxvsnGEgPqaRlsKhcDeFaXlcGPRtdvYJrZkYVU"
+      },
+      {
+        "title": "Crew spürt es sofort: Pilot verrät, wie viele Passagiere mit der Angst kämpfen",
+        "source": "TZ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5VlOur0WEGGTSPCr0BxEkIUrCxVjQL3h7mro4qpkagn4Q7yIODEPh-SCohGE"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "04c4bbcd2795129e",
+  "created_at": "2027-01-02T12:59:33.035082+05:30"
+}

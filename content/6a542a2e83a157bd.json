@@ -1,0 +1,77 @@
+{
+  "title": "Digitale Identität: Was Sie über die neue Ausweis-App d-you wissen müssen",
+  "description": "Die neue App d-you bringt den Personalausweis auf das Smartphone. Während die Anwendung als EUDI-Wallet startet, gibt es Diskussionen über Sicherheitsaspekte.",
+  "category": "Technologie",
+  "image_query": "smartphone digital identity card app, EUDI wallet, digital government services",
+  "keywords": [
+    "d-you App",
+    "EUDI-Wallet Deutschland",
+    "Personalausweis auf dem Handy",
+    "digitale Identität",
+    "d-you Sicherheit"
+  ],
+  "paragraphs": [
+    "Mit der App „d-you“ führt Deutschland eine neue digitale Brieftasche ein, die es Bürgern ermöglicht, ihren Personalausweis auf dem Smartphone zu nutzen. Wie unter anderem WDR und BR berichten, fungiert die Anwendung als EUDI-Wallet und soll den digitalen Identitätsnachweis im Alltag erleichtern. Die Nutzung der App ist dabei freiwillig.",
+    "Der Start der Anwendung wird von einer Debatte über Sicherheitsfragen begleitet. Laut Berichten von heise online und upday haben Experten vor potenziellen Risiken wie der unbefugten Weitergabe oder dem Diebstahl von Identitäten gewarnt. Nutzer werden daher dazu angehalten, sich über die Sicherheitsvorkehrungen und Auflagen der Bundesregierung zu informieren, bevor sie die App verwenden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "WDR - Neue App \"d-you\" holt die EUDI-Wallet nach Deutschland: So kommt der Personalausweis aufs Handy",
+      "url": "https://www1.wdr.de/politik/dyou-d-you-app-eudi-wallet-personalausweis-digital-100.html"
+    },
+    {
+      "title": "BR - Digitale Brieftasche: Was kann die neue Ausweis-App d-you?",
+      "url": "https://www.br.de/nachrichten/netzwelt/digitale-brieftasche-was-kann-die-neue-ausweis-app-d-you,VfGkEoY"
+    },
+    {
+      "title": "heise online - 40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+      "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html"
+    },
+    {
+      "title": "upday News - Ausweis-App d-you startet Samstag: Experten warnen vor Datenklau - upday News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGF2Zk9fTnpTZGUyVW1pdllIX3ZYZ3hRdXVXQWIydjlRb3RjZFFTMkhxZHBGVE9yZ21NaXpPZzNGOVNnY0ZLZVpDSVpkVUlkZVlzYnF5aXFMUVE5QTZUUkNiRnJ1SS1FaXJ3TDRIcGREZndpSl9nQVRuQjhBRUQyekF5bWxYRWtrOUR4N1FvYV9DSFM3c0JMTVhNOHNranRobmdB?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "d you ausweisapp",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzxn8mk2Ybk6rMThSUXEuT-RKRzZq825AYyh8eMQAC7d-0C_7aR87wjDOCFtM",
+    "source": "WDR",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Neue App \"d-you\" holt die EUDI-Wallet nach Deutschland: So kommt der Personalausweis aufs Handy",
+        "source": "WDR",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzxn8mk2Ybk6rMThSUXEuT-RKRzZq825AYyh8eMQAC7d-0C_7aR87wjDOCFtM"
+      },
+      {
+        "title": "Digitale Brieftasche: Was kann die neue Ausweis-App d-you?",
+        "source": "BR",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG7JEy1pK-zx2Oj4bCDkftwQOjUJ87e2TJkwt9eP3SMDleyOEFkZWtcSGXrrE"
+      },
+      {
+        "title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+        "source": "heise online",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT16hy7tbNLa-vDVVzzkFMBri_5yqU0_wWqDE9gbw2DsUMvf67SwGBWRqgNJ0Q"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "6a542a2e83a157bd",
+  "created_at": "2027-01-02T13:07:20.706804+05:30"
+}

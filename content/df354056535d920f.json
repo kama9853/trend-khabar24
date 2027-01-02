@@ -1,0 +1,89 @@
+{
+  "title": "Dean Wade é confirmado como titular no Philadelphia 76ers",
+  "description": "O jogador Dean Wade foi escalado como titular pelo Philadelphia 76ers em partida recente, conforme reportado por veículos especializados em esportes.",
+  "category": "Esportes",
+  "image_query": "Dean Wade Philadelphia 76ers basketball player",
+  "keywords": [
+    "Dean Wade",
+    "Philadelphia 76ers",
+    "NBA escalação",
+    "Dean Wade titular"
+  ],
+  "paragraphs": [
+    "O jogador Dean Wade foi confirmado como parte da equipe titular do Philadelphia 76ers em compromissos recentes da NBA. A informação foi divulgada por diversos veículos de cobertura esportiva, incluindo NBC Sports, RotoWire e CBS Sports.",
+    "A escalação de Wade ocorreu em um contexto de mudanças na formação inicial da equipe, sendo destacado como um dos nomes presentes no quinteto principal em partidas recentes da liga."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "NBC Sports - PHI starts Maxey, Brown, James, Wade, Embiid",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/phi-starts-maxey-brown-james-wade-embiid"
+    },
+    {
+      "title": "RotoWire - Dean Wade News: Starting sans Edgecombe",
+      "url": "https://www.rotowire.com/basketball/headlines/dean-wade-news-starting-sans-edgecombe-546724"
+    },
+    {
+      "title": "CBS Sports - 76ers' Dean Wade: Starting Wednesday",
+      "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-dean-wade-starting-wednesday/"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dean wade",
+  "trend_search_volume": "500+",
+  "trend_search_min": 500,
+  "trend_date": "Fri, 1 Jan 2027 18:20:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPR1nYOa7rxjpjProgCYh9I2VGxmNxl0rdHJ2AP6gUodYJBz6j8DAsGvcw8Dg",
+    "source": "NBC Sports",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "PHI starts Maxey, Brown, James, Wade, Embiid",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPR1nYOa7rxjpjProgCYh9I2VGxmNxl0rdHJ2AP6gUodYJBz6j8DAsGvcw8Dg"
+      },
+      {
+        "title": "Dean Wade News: Starting sans Edgecombe",
+        "source": "RotoWire",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnbAjJLwEWGY6xZTRQBSzt4TluSb8AmlwXaV1A-NdPJEAB4bYual6B5jPWTp4"
+      },
+      {
+        "title": "76ers' Dean Wade: Starting Wednesday",
+        "source": "CBS Sports",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyASwozQ1V9vE2HUG5dN6JL6D3r68XIVPp9tbv2K3FbkSzYCbBaCb1RVrHV1E"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "df354056535d920f",
+  "created_at": "2027-01-02T13:04:29.960497+05:30",
+  "image": {
+    "path": "images/df354056535d920f.jpg",
+    "image_version": 18,
+    "alt": "Dean Wade é confirmado como titular no Philadelphia 76ers",
+    "source": "NBC Sports",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

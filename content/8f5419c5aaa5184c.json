@@ -1,27 +1,37 @@
 {
-  "title": "حالة الطقس في السعودية: أمطار رعدية وخفيفة على عدة مناطق",
-  "description": "تشهد المملكة العربية السعودية تقلبات جوية، حيث توقعت التقارير هطول أمطار رعدية على مناطق جازان وعسير والباحة ومكة المكرمة، مع فرص لأمطار خفيفة في الرياض والشرقية.",
+  "title": "حالة الطقس: تحذيرات من تقلبات جوية وأمطار في عدة مناطق",
+  "description": "متابعة لأحدث تقارير الأرصاد الجوية حول العالم، بما في ذلك تحذيرات من الأمطار والرياح القوية في مناطق متفرقة، مع استمرار الطقس البارد في بعض الدول.",
   "category": "أخبار الطقس",
-  "image_query": "Saudi Arabia weather rain clouds",
+  "image_query": "weather forecast storm clouds rain",
   "keywords": [
-    "طقس السعودية",
-    "أمطار السعودية",
-    "حالة الطقس اليوم",
-    "توقعات الطقس في المملكة"
+    "حالة الطقس",
+    "توقعات الأرصاد الجوية",
+    "تحذيرات الطقس",
+    "أمطار ورياح"
   ],
   "paragraphs": [
-    "أفادت وكالة \"Mea News\" بأن حالة الطقس في المملكة العربية السعودية اليوم الثلاثاء تشهد هطول أمطار رعدية على مناطق جازان وعسير والباحة ومكة المكرمة.",
-    "كما أشارت التقارير إلى وجود فرص لهطول أمطار خفيفة على مناطق الرياض والمنطقة الشرقية، وذلك في ظل التقلبات الجوية التي تشهدها البلاد."
+    "تشير تقارير الأرصاد الجوية إلى استمرار حالة من عدم الاستقرار في الطقس بعدة مناطق، حيث أصدرت هيئات الأرصاد تحذيرات من نشاط الرياح القوية التي قد تصل سرعتها إلى مستويات قياسية، بالإضافة إلى توقعات بهطول أمطار في بعض المناطق.",
+    "وفي سياق متصل، أفادت مصادر إخبارية باستمرار الأجواء الباردة خلال عطلة نهاية الأسبوع في بعض الدول، مع عودة الرياح الشرقية، بينما تسببت الأمطار الغزيرة في بعض المناطق الدولية في اتخاذ إجراءات احترازية وتأجيل بعض الفعاليات."
   ],
   "verified": false,
-  "requires_review": false,
+  "requires_review": true,
   "source_ids": [
-    7
+    6,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "وكالة Mea News - طقس السعودية اليوم الثلاثاء.. أمطار رعدية على جازان وعسير والباحة ومكة وأمطار خفيفة على الرياض والشرقية - وكالة Mea News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWV9pNS1jZXV5WUFvSzhhTHhWUWVhLWFRZlFVUWlaQkJNMC02OUNRbWhyc0VqUUZOY1dOYzY5aWFqaFhpMkJyTm5BT1R1T19ZQ2R5NTZsMzFac1B2N3FNdm5XWXVOSkxwcGdtdHR0eHFWQndERGxLeGJ6c1RqcFZaTGE4OTVNZ1VFZjV1S094eVNOMDF3ekVSQXJfNXd0S05rOURDNzJR?oc=5"
+      "title": "طقس العرب - Jordan: Cold weather to continue through the weekend with the return of easterly winds. - طقس العرب",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOSkZjYWhWRTAxSnE5czdmeDc1aUk5cmNjcm5XcGh6b3lqdmFKWm55SFZEcVdRU0NXakRrV0VCM1NVQU1VN3BDZXp1LWJjYl9RNnQ3NHBKYjR4UzVoUWN1Sm1MU05WUFYtekRqRFEwWEFWdW0tZDNFbVJCdVNJUFlwMnloRm1PUmp4OUktWW5NSWhRU0ROSGNwMThEQlpwWkpXTUh0VzJmWDUtTXdqblN6TmRKOWk1R2VBNkpDQmxtMTExUWtjNmRidHd6TUVqTTBXbXFWLW9LRjl1Y0FrcG9KMW5TeFBHS3FjMFNaYmJOeE9rZ3lZNFl5amVUVmt4NlVKX0FYM0otOGIwLVhOMENHQndDYncwMm5zTXFybEE4aWlLX3NKazIxNnR4LWgwa2ozTThhaTgxdmM2MUEtR2x3anZvM252cjcyU0lZWXhzNXB0cGRUTVhkZWZVVGNia3hyNWVWZGVfa3ZGR2ZnZTBqaW1yTDU1QXc1Z0kxUF8yZVdwdzZVLW1Ualphb2VLZF8zQ2w5ZUFiRGNjYTAzenNnRVBtanpfTmdoWHBMYWd0Rmo4UW9FVEpHZ19RWmVtVGZENHZxb2FfdEYxeDlOc0E3Y0stUklvWEhKVHlkTExJZGstcy14RjBiOVVodThhVWN2VlMxeDdBRklRSjRUNzNTX05fUjloOTdaOUNiZUNzOXlkLXBWdEtjUmtzRWRCNElBNm1nUGJiTXhIRGdjZjF1RkhqRGIwR2J4QmlpSDVsY1hRM241YjQ0ZEZ1b0tUZDFVbHZwVk5pSFp2bHlnTVNJWHpmT2JJV3JMdDRQMzBORmFWRmNHWGU3VnRPRXE3dTIwOGdGYm1kY0hpaVRmY09z0gGUBUFVX3lxTE9fcjFoWFQtbldTREt6MXhwWnA2d05tRUpjRzJ1M3RnV2swZngtQXFab1RpUWZxZWF2TnIxbHh0dDQ5X0haZ1VhV0hCb3ZVaE5jQ2NjazFNUUVMaV91NlktTHMxN2dRbm41Z2doQ3doUTZhMDl2a1ZpdG1xVlpKU0k0SG91YzhMd3lXbnhNbHdCTG9HbVB5aGdFZWZtek9oeTVtQ0JVcWFSRFZxODNSMjY0SWVldjNzQjN0aVZER0FoTVFiaGxwakp0Y0pLdk9ya2R5SGt4elZFanV2eFhrUEJCMVA2aDFTbG1kRnVCMVR4NEdja2ZHYjZ6aHloaHRRU1FaVnkzMElWUkdWRk1ka2pHVTdjQnFpUU9qZjYzeTlGNkk1MnFySmFOMnhyUm1XZmRoLXd3RkxqMTBfSlhRdGNCdk5wVnFiUDB0NEEtOUM0U3Y3TXUwUkVjUTBkdWlfYWFKY3NHaFhFM0pjWF94SzdKUU5Jc25iTEdpek82Sm5vaVJxSG0zVW55WHNTN2U0ZXlZbEs3LTRRMmJuX3UwQWxfNlRpQWZrN1ZocGlXZnpPYnRhcUxBMDN1X1UwVVUyV0RfeWZiQlBhdzRwbFUzdlVqbUdGYTdGLUdhbnItRExIcUNzc2s5Tk4yMkFna2Yxb3RRRGcweFZDVmVlOG1BaGYxRkxJSWJPNjZyN21UTFBpaW00enRqTnk3UmNfNXVubzJxRXVVdkJoR2hPeFdBaXdGbjZfVXA3Vm5PdzJTTW1ieTZKNVpWdTU3RDFvVVM2T0RqRFhYYk8zTnkwT1VyRVdjVDV1ZkJUb3c3aC1IaEN2OFM1a2Y4b25jbUd6Ynk2eEh2T2ZkVmVoMmdjbWJpMXBISkdNdg?oc=5"
+    },
+    {
+      "title": "اليوم السابع - فرص أمطار ونشاط رياح وسحب.. الأرصاد تكشف الظواهر الجوية أول أيام 2027 - اليوم السابع",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNajFpTUNmNkszR2U4LWNqTjlYR1FtOF9ubm9hcHE2Z0MtdHVUdVFfc2tvMU11bFk5cXQ2R3E2Rkx1MTE0ZEhucmtFVUJTUGl2Q3FhbnlMckRRemZ3X3lXVXZQZmY4SEEzNDRyd2dLMXg3VzJJdkhSWXpVQ0FsamtZRDJpblFleDdFb3FReDlyX1dlbTA1S25FbmYwVkVJOW00ZXEzYzJtRVQ2ay1ESXJYNlFiQXU1cFVtTDhQSFl1dG1Bbi1FSkpfY2s5TVl3c0tQeVFnZzVQcHhQbm51TVk0cHJMNXZLQnRlRlNHUEtSWlo4VEJKQ205WEdfSTlEeDdjeFMtc0pIakdOTHdodjBoN1c5TU5sUVBISFZjb0p6bG1DMnMyd1lWblU5THZ3S21OMy1pSHVPd0FPTXNmS2VLWHBaSmN3TFRVOXZkcm1yMURmTXNyaWJXdEgzLWpDb0s3ekMxS3VQdEtzZTNMSTF2OVoyd0hpOUJ6Y2FTb1lpRXpTVmVZeHpyUE91cEdxUnlZMkVUbDNiYmo3RklJRERkWDRVbF9COEZrVXJXRHRHN28zUlhZWTgxOS1GaXN1MTRGWUtwZ2pBLXhqOE5tak11SWd0cW1YVHJvNFkwSElpUdIB3wNBVV95cUxNajFpTUNmNkszR2U4LWNqTjlYR1FtOF9ubm9hcHE2Z0MtdHVUdVFfc2tvMU11bFk5cXQ2R3E2Rkx1MTE0ZEhucmtFVUJTUGl2Q3FhbnlMckRRemZ3X3lXVXZQZmY4SEEzNDRyd2dLMXg3VzJJdkhSWXpVQ0FsamtZRDJpblFleDdFb3FReDlyX1dlbTA1S25FbmYwVkVJOW00ZXEzYzJtRVQ2ay1ESXJYNlFiQXU1cFVtTDhQSFl1dG1Bbi1FSkpfY2s5TVl3c0tQeVFnZzVQcHhQbm51TVk0cHJMNXZLQnRlRlNHUEtSWlo4VEJKQ205WEdfSTlEeDdjeFMtc0pIakdOTHdodjBoN1c5TU5sUVBISFZjb0p6bG1DMnMyd1lWblU5THZ3S21OMy1pSHVPd0FPTXNmS2VLWHBaSmN3TFRVOXZkcm1yMURmTXNyaWJXdEgzLWpDb0s3ekMxS3VQdEtzZTNMSTF2OVoyd0hpOUJ6Y2FTb1lpRXpTVmVZeHpyUE91cEdxUnlZMkVUbDNiYmo3RklJRERkWDRVbF9COEZrVXJXRHRHN28zUlhZWTgxOS1GaXN1MTRGWUtwZ2pBLXhqOE5tak11SWd0cW1YVHJvNFkwSElpUQ?oc=5"
+    },
+    {
+      "title": "المهرية نت - Yemen Weather: Thunderstorms, Strong Winds, & Flood Warnings - المهرية نت",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGNmang2Z1pNQV80TDNCZVg2Y1JKNE5HcHJlLUxYR2V1VXNXVlloVVpEcV9wWmZCWG9kNUNWeERCZEI5MWdzenZ4czJEemtqdDgwOHlwWnk0bi1VNjdpMkQxU2x3dWJ2YmFzc0NrelBHUkxGSk04Wm9jcVl5RE9Ib2lLRjJpWEpNUEFz?oc=5"
     }
   ],
   "published": false,
@@ -32,30 +42,30 @@
   "topic": "weather",
   "trend_search_volume": "20000+",
   "trend_search_min": 20000,
-  "trend_date": "Mon, 7 Dec 2026 19:40:00 -0800",
+  "trend_date": "Fri, 1 Jan 2027 20:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhkwb6LBDFO_id_Xp7tfufYsasNccEnc-dMU7p1PhFWt-7TefxA_Kq_PUc2TE",
-    "source": "Kauai Now",
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwmS5mcmGH_pSyFgola-6SJIEo3NQhwmS7M3bxqQ-3m6S8Qy5WDggBPAH8SR8",
+    "source": "Daily Bulletin",
     "publish_allowed": false,
     "related": [
       {
-        "title": "Kauai Weather Forecast for December 08, 2026",
-        "source": "Kauai Now",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhkwb6LBDFO_id_Xp7tfufYsasNccEnc-dMU7p1PhFWt-7TefxA_Kq_PUc2TE"
+        "title": "Update: High wind warning active for 5 Freeway north of LA until Saturday morning – wind gusts up to 60 mph",
+        "source": "Daily Bulletin",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwmS5mcmGH_pSyFgola-6SJIEo3NQhwmS7M3bxqQ-3m6S8Qy5WDggBPAH8SR8"
       },
       {
-        "title": "Kauai Weather Forecast for December 01, 2026",
-        "source": "Kauai Now",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh78CYaO2TkyqODySkbZCOvWJmQSSi_C9qpBMC8Zh9xu0W6F6YGJTOemRTWhU"
+        "title": "Be prepared for showers in Inland Empire Thursday afternoon – winds gusting up to 50 mph",
+        "source": "Redlands Daily Facts",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6D7Akjr8_eEo2cDSV2oRktXIAZd8YVbXKVTdCH-BzUhowKyDEU0iSSKGjSzU"
       },
       {
-        "title": "Kauai Weather Forecast for December 06, 2026",
-        "source": "Kauai Now",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiNYf55yawzWJ-E-Xpmsj9z-8vo9CIk6f0wGjZpT-ErnmxW0YJvV_FA5SRgc8"
+        "title": "Wind advisory issued for Southern Monterey Bay and Big Sur Coast for Saturday – wind gusts reaching 45 mph",
+        "source": "East Bay Times",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlIS--8BZw_PNSTR3dEFh-inSJpuzrBYS1MRaavOSo8PGKGRR_Sp6trXipgLE"
       }
     ]
   },
-  "date": "2026-12-08",
+  "date": "2027-01-02",
   "slug": "8f5419c5aaa5184c",
-  "created_at": "2026-12-08T13:18:00.057422+05:30"
+  "created_at": "2027-01-02T12:58:24.165317+05:30"
 }

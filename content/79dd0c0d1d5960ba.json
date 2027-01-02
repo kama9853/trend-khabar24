@@ -1,0 +1,77 @@
+{
+  "title": "Pfefferspray-Attacke in Regionalzug bei Elmshorn: 14 Verletzte an Silvester",
+  "description": "Bei einem Zwischenfall in einem Regionalzug nahe Elmshorn wurden an Silvester 14 Fahrgäste durch den Einsatz von Pfefferspray verletzt.",
+  "category": "Nachrichten",
+  "image_query": "regional train station platform Germany",
+  "keywords": [
+    "Elmshorn",
+    "Pfefferspray-Attacke",
+    "Regionalzug",
+    "Silvester",
+    "Polizeimeldung Elmshorn"
+  ],
+  "paragraphs": [
+    "Am Silvesterabend kam es in einem Regionalzug in der Nähe von Elmshorn zu einem Zwischenfall, bei dem 14 Reisende durch Pfefferspray verletzt wurden. Wie unter anderem der NDR und die Welt berichten, löste der Einsatz des Reizgases einen größeren Rettungseinsatz aus.",
+    "Die Hintergründe der Tat sind Gegenstand polizeilicher Ermittlungen. Der Vorfall ereignete sich im Rahmen einer Reihe von Einsätzen, zu denen die Feuerwehren im Kreis Pinneberg zum Jahreswechsel gerufen wurden."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "sources": [
+    {
+      "title": "shz - Pfefferspray-Attacke im Zug bei Elmshorn: 19-Jähriger verletzt 14 Fahrgäste an Silvester",
+      "url": "https://www.shz.de/lokales/elmshorn-barmstedt/artikel/pfefferspray-attacke-im-zug-bei-elmshorn-14-fahrgaeste-verletzt-51964641"
+    },
+    {
+      "title": "WELT - Mann verletzt 14 Reisende in Regionalzug mit Pfefferspray",
+      "url": "https://www.welt.de/regionales/hamburg/article6b36ef3e5a25007e0a373297/mann-verletzt-14-reisende-in-regionalzug-mit-pfefferspray.html"
+    },
+    {
+      "title": "NDR.de - Pfefferspray-Attacke am Silvesterabend: 14 Verletzte im Regionalzug",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/regionalzug-nach-elmshorn-mann-verletzt-14-reisende-mit-pfefferspray,bahnangriff-100.html"
+    },
+    {
+      "title": "STERN.de - Kriminalität: Mann verletzt 14 Reisende in Regionalzug mit Pfefferspray - STERN.de",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ3h5ekhwUjNnclNLanlBaS0zVWRSTHkwUExXZUxDeFExVXhkV1NJaE1KMnV3T2FCcmtTUF9FT3ZrNWxuaGd0YXNWVGpaSlN6ZVA5OVFLT0NEM1Z4bkYwVEIyYUtqaXlqRzl1NWw4eG1QU2RhaVlCSnNNbGxpUk5BVWVGQWNKYlR3ODhQZHNINjFLR2hZVUxiWUZVVm1zZ2Z2RjhyYXVnOG9pTjdEZS01MUxCOHRlcV9NeWt2WWtaUjBBUXZQRl9KbTZoYm9RZmx4YTQ0elpTMUJzRHV2VWtQbTlFUC1pSDAwSjRVQQ?oc=5"
+    }
+  ],
+  "published": false,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "elmshorn",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 23:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqoFRVavxj0OaiNVnM1JS5vdWFqrXy4W3EPh4F7TF27XWUJ5VDoSN2rxI7xjU",
+    "source": "shz",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Pfefferspray-Attacke im Zug bei Elmshorn: 19-Jähriger verletzt 14 Fahrgäste an Silvester",
+        "source": "shz",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqoFRVavxj0OaiNVnM1JS5vdWFqrXy4W3EPh4F7TF27XWUJ5VDoSN2rxI7xjU"
+      },
+      {
+        "title": "Mann verletzt 14 Reisende in Regionalzug mit Pfefferspray",
+        "source": "WELT",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmLstmWWnycR_NPH4BHuE2SYUmRb39Hzs8vd842d-haDp5bWn_HAMx7ml6B54"
+      },
+      {
+        "title": "Pfefferspray-Attacke am Silvesterabend: 14 Verletzte im Regionalzug",
+        "source": "NDR.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjtocTjm7WT7Js35J7Fh4W8CDFSY7q5Jr04zMaEU_MtW4PJR_RhyeBx7WOt0s"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "79dd0c0d1d5960ba",
+  "created_at": "2027-01-02T13:01:08.337442+05:30"
+}

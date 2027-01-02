@@ -1,0 +1,84 @@
+{
+  "title": "مشاركة رينكو سينغ في ربع نهائي كأس فيجاي هزاري",
+  "description": "تغطية لمشاركة اللاعب رينكو سينغ في مباراة ربع النهائي بين فريقي مومباي وأوتار براديش ضمن منافسات كأس فيجاي هزاري.",
+  "category": "رياضة",
+  "image_query": "Rinku Singh cricket player match action",
+  "keywords": [
+    "رينكو سينغ",
+    "كأس فيجاي هزاري",
+    "مباراة مومباي وأوتار براديش",
+    "أخبار الكريكيت"
+  ],
+  "paragraphs": [
+    "شهدت منافسات ربع النهائي في بطولة كأس فيجاي هزاري لموسم 2026-2027 مواجهة جمعت بين فريقي مومباي وأوتار براديش، حيث تواجد اللاعب رينكو سينغ ضمن قائمة المشاركين في المباراة.",
+    "أشارت تقارير كل من Cricbuzz والموقع الرسمي لمجلس مراقبة الكريكيت في الهند (BCCI) إلى تفاصيل المواجهة التي أقيمت في فيزياناغارام بتاريخ 2 يناير 2027، والتي ضمت رينكو سينغ في إطار منافسات البطولة."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Cricbuzz - MUM vs UP, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27 - Commentary",
+      "url": "https://m.cricbuzz.com/live-cricket-scores/166447/up-vs-mum-2nd-quarter-final-b1-v-d2-vijay-hazare-trophy-elite-2026-27"
+    },
+    {
+      "title": "BCCI - Mumbai vs Uttar Pradesh at Vizianagaram, Vijay Hazare Trophy Elite, Quarter-Final, 2 Jan 2027",
+      "url": "https://www.bcci.tv/matches/7ccef913-e2c6-401f-98b0-6270d2fed33e/mumbai-vs-uttar-pradesh/commentary"
+    }
+  ],
+  "published": true,
+  "language": "ar",
+  "country": "Saudi Arabia",
+  "geo": "SA",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "rinku singh",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrc8oyrCY8CTfh_hM43pSn2h4i9vq_fG5qH5Qyp36N9M8TZvZZqmD8guUj8Vg",
+    "source": "Cricbuzz",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "MUM vs UP, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27 - Commentary",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrc8oyrCY8CTfh_hM43pSn2h4i9vq_fG5qH5Qyp36N9M8TZvZZqmD8guUj8Vg"
+      },
+      {
+        "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+        "source": "Cricbuzz",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrc8oyrCY8CTfh_hM43pSn2h4i9vq_fG5qH5Qyp36N9M8TZvZZqmD8guUj8Vg"
+      },
+      {
+        "title": "Mumbai vs Uttar Pradesh at Vizianagaram, Vijay Hazare Trophy Elite, Quarter-Final, 2 Jan 2027",
+        "source": "BCCI",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwZ5ij_oFzIjBGBXa02srn2qSql9E41B7jcK_e6s76NrEYthvBoQGb1VdCb0A"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "55e9290c3e030965",
+  "created_at": "2027-01-02T13:07:45.881776+05:30",
+  "image": {
+    "path": "images/55e9290c3e030965.jpg",
+    "image_version": 18,
+    "alt": "مشاركة رينكو سينغ في ربع نهائي كأس فيجاي هزاري",
+    "source": "Cricbuzz",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

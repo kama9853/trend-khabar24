@@ -1,0 +1,90 @@
+{
+  "title": "レバンガ北海道、年内最終戦で今季最少失点の快勝を記録",
+  "description": "Bリーグのレバンガ北海道は、12月30日に行われた大阪エヴェッサとの年内最終戦において、今季最少失点で勝利を収めました。",
+  "category": "スポーツ",
+  "image_query": "Levanga Hokkaido basketball game",
+  "keywords": [
+    "レバンガ北海道",
+    "Bリーグ",
+    "B.PREMIER",
+    "大阪エヴェッサ",
+    "バスケットボール"
+  ],
+  "paragraphs": [
+    "Bリーグに所属するレバンガ北海道は、12月30日に行われた大阪エヴェッサとの試合で快勝しました。この試合はレバンガ北海道にとって年内最後の公式戦となりました。",
+    "スポーツナビおよび北海道新聞デジタルの報道によると、レバンガ北海道はこの試合で今季最少失点を記録する堅守を見せました。道新スポーツのインタビューに対し、PF/Cのボールデン選手は守備面での貢献について言及しています。"
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "スポーツナビ - 【ハイライト】12/30 大阪 vs 北海道（26-27 B.PREMIER）",
+      "url": "https://sports.yahoo.co.jp/video/player/29371995"
+    },
+    {
+      "title": "北海道新聞デジタル - ＜Ｂリーグ＞30日 レバンガ 大阪に快勝 今季最少失点",
+      "url": "https://www.hokkaido-np.co.jp/article/1435632/"
+    },
+    {
+      "title": "道新スポーツ - 【一問一答】レバンガ年内最終戦は今季最少失点で快勝 ＰＦ／Ｃボールデン「インサイドでの守護神ではあるけど…」",
+      "url": "https://www.doshinsports.com/article_detail/id=27853"
+    }
+  ],
+  "published": true,
+  "language": "ja",
+  "country": "Japan",
+  "geo": "JP",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "レバンガ北海道",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 23:10:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzjOmdFzL3myrkq0NXFW-7DAEsityyIyq9ODv6yq4ckTKyhS3UTfGsrrLGSr0",
+    "source": "スポーツナビ",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "【ハイライト】12/30 大阪 vs 北海道（26-27 B.PREMIER）",
+        "source": "スポーツナビ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzjOmdFzL3myrkq0NXFW-7DAEsityyIyq9ODv6yq4ckTKyhS3UTfGsrrLGSr0"
+      },
+      {
+        "title": "＜Ｂリーグ＞30日 レバンガ 大阪に快勝 今季最少失点",
+        "source": "北海道新聞デジタル",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7IH8gFhUhBV_bQZItpAFtbfccdZHF4AMqwpuyaappmn4vzStzmnNIsHcq-FQ"
+      },
+      {
+        "title": "【一問一答】レバンガ年内最終戦は今季最少失点で快勝 ＰＦ／Ｃボールデン「インサイドでの守護神ではあるけど…」",
+        "source": "道新スポーツ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnrDZlfnxobyk2yNeZQdfmFv10JqimG0vcWHybnt6gYFbdrYJ91UPX-r6yBwA"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "7cca004aa25f1383",
+  "created_at": "2027-01-02T13:09:43.852518+05:30",
+  "image": {
+    "path": "images/7cca004aa25f1383.jpg",
+    "image_version": 18,
+    "alt": "レバンガ北海道、年内最終戦で今季最少失点の快勝を記録",
+    "source": "スポーツナビ",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}

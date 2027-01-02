@@ -1,41 +1,41 @@
 {
-  "title": "Joel Embiid avalia medidas legais após menção em documentos divulgados por DJ Akademiks",
-  "description": "O jogador da NBA Joel Embiid está considerando ações legais após ser citado em documentos lidos pelo influenciador DJ Akademiks, que sugerem alegações de tráfico sexual.",
+  "title": "Joel Embiid registra double-double e atualiza estado de saúde após jogo contra os Kings",
+  "description": "O pivô Joel Embiid, do Philadelphia 76ers, teve um desempenho de double-double contra o Sacramento Kings e forneceu informações sobre sua condição física.",
   "category": "Esportes",
-  "image_query": "Joel Embiid Philadelphia 76ers basketball court",
+  "image_query": "Joel Embiid Philadelphia 76ers basketball game",
   "keywords": [
     "Joel Embiid",
-    "Joel Embiid escândalo",
-    "Joel Embiid DJ Akademiks",
-    "NBA Joel Embiid",
-    "Philadelphia 76ers"
+    "Philadelphia 76ers",
+    "NBA",
+    "Joel Embiid saúde",
+    "estatísticas Joel Embiid"
   ],
   "paragraphs": [
-    "O astro da NBA Joel Embiid, pivô do Philadelphia 76ers, está avaliando a possibilidade de tomar medidas legais após ter seu nome citado em documentos lidos pelo influenciador DJ Akademiks. As publicações, que ganharam repercussão após serem compartilhadas em redes sociais, fazem menção a alegações de tráfico sexual.",
-    "Segundo informações do portal Complex, a equipe de Embiid nega as acusações e considera as declarações difamatórias. O caso ganhou destaque após o influenciador sugerir, em vídeo, o envolvimento de um jogador da NBA em um escândalo, levando à identificação do nome do atleta nos documentos citados."
+    "O astro do Philadelphia 76ers, Joel Embiid, registrou um double-double em sua recente atuação contra o Sacramento Kings. Após a partida, o jogador compartilhou uma atualização sobre sua saúde com a imprensa.",
+    "Além do desempenho individual, a equipe dos 76ers segue sendo observada pela crítica especializada, que utiliza confrontos contra times como o Boston Celtics como parâmetro para avaliar o nível competitivo do elenco de Embiid na temporada atual da NBA."
   ],
   "verified": true,
-  "requires_review": true,
+  "requires_review": false,
   "source_ids": [
     1,
     3,
-    7
+    6
   ],
   "sources": [
     {
-      "title": "TMZ - DJ Akademiks Reads Court Documents Mentioning Joel Embiid",
-      "url": "https://www.tmz.com/watch/dj-akademiks-court-documents-joel-embiid-12-17-2026/"
+      "title": "NBC Sports - Joel Embiid turns in double-double vs. Kings",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/joel-embiid-turns-in-double-double-vs-kings"
     },
     {
-      "title": "Complex - Joel Embiid's Team Considering Legal Action Over 'Defamatory' Sex Trafficking Claims",
-      "url": "https://www.complex.com/sports/a/jaelaniturnerwilliams/joel-embiid-toronto-trafficking-claims-denial"
+      "title": "Centre Daily Times - Sixers star Joel Embiid gives health update following win over Kings",
+      "url": "https://www.centredaily.com/sports/article318797831.html"
     },
     {
-      "title": "Mix Vale - Joel Embiid é citado em documentos lidos por DJ Akademiks - Mix Vale",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkNLUWlsZFYwTXlXSkMwcU9maDRoWW9CRW5vWkx2eHVyNl8xUENjYWFjMklkNFN4NEZGQXhGVFRsVDlCWlhZNXEzd0g0SEJkMXNVMlpwbFJvd3VKRnVOOWZjdllQalVub3dSOVI3UzMtcHQ1ejBFMjlBR093WGZTaEhzcDY5dDlVNjRYLWpQYl83aVNTSVZjSXNtY0I?oc=5"
+      "title": "SpaceMoney - Embiid faz double-double contra Kings e fica fora na quarta - SpaceMoney",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbUJ5M2RBTzI5Nk45RWJjVTFKSFhCSENKN240MGlWVlBLSGJVMlp3M0cxbHdpM0xOaG1FVVI0NDVZaVdZUlZhMExOdDNIdWNXVDk4Wk1kZ3hIOElheHdtSW9xZ1YzaC01ZzVLdlN0cGlxRWxlajFKaEszbC00S2x2OXp4MHJJZG5jUjZnbA?oc=5"
     }
   ],
-  "published": false,
+  "published": true,
   "language": "pt",
   "country": "Brazil",
   "geo": "BR",
@@ -43,30 +43,48 @@
   "topic": "joel embiid",
   "trend_search_volume": "100+",
   "trend_search_min": 100,
-  "trend_date": "Thu, 17 Dec 2026 18:10:00 -0800",
+  "trend_date": "Fri, 1 Jan 2027 19:30:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPF0Whcav59y6pz2dC0v9hjMiTAq1Jx3jxsU0Am4FiG0gx_1HZbX6GTo1KgtM",
-    "source": "TMZ",
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ktedc2ZRjm13nP5yCJsLNYm8paDt-Ci5qzbVKKhs53SDsm-HL8SXy8KjSQg",
+    "source": "NBC Sports",
     "publish_allowed": false,
     "related": [
       {
-        "title": "DJ Akademiks Reads Court Documents Mentioning Joel Embiid",
-        "source": "TMZ",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPF0Whcav59y6pz2dC0v9hjMiTAq1Jx3jxsU0Am4FiG0gx_1HZbX6GTo1KgtM"
+        "title": "Joel Embiid turns in double-double vs. Kings",
+        "source": "NBC Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ktedc2ZRjm13nP5yCJsLNYm8paDt-Ci5qzbVKKhs53SDsm-HL8SXy8KjSQg"
       },
       {
-        "title": "DJ Akademiks Teases Major Scandal Involving Married Top-10 NBA Star [VIDEO]",
-        "source": "NewsBreak: Local News & Alerts",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTdbo7JNgeXypJvSLK41IPEb3hve_K4v3puCW4RF70l4w7LE4nAZT_UPlsSdE"
+        "title": "Boston Celtics serve as measuring stick for Philadelphia 76ers, Joel Embiid",
+        "source": "Yahoo Sports",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8CvvzxzRgSgM-TaAP6QC4S3VkrUM0UDwSaZ73EduuNRIXAkeAUiqvhyL7MTs"
       },
       {
-        "title": "Joel Embiid's Team Considering Legal Action Over 'Defamatory' Sex Trafficking Claims",
-        "source": "Complex",
-        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS8Eakgj4WIB4m4NmH6k2i3D9pmy4ungtJ7DJOK_m_7vA_Pq2o5WgTF3u0O6Q"
+        "title": "Sixers star Joel Embiid gives health update following win over Kings",
+        "source": "Centre Daily Times",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNOMi0pOXuLLDOazLSu653C6uLtCTrnrpFuXo-cZmLJfm-hF2DufmKyCRj-mU"
       }
     ]
   },
-  "date": "2026-12-18",
+  "date": "2027-01-02",
   "slug": "0cfe709eb613d764",
-  "created_at": "2026-12-18T08:27:28.065227+05:30"
+  "created_at": "2027-01-02T13:12:51.595883+05:30",
+  "image": {
+    "path": "images/0cfe709eb613d764.jpg",
+    "image_version": 18,
+    "alt": "Joel Embiid registra double-double e atualiza estado de saúde após jogo contra os Kings",
+    "source": "NBC Sports",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 193,
+    "original_height": 261,
+    "output_width": 193,
+    "output_height": 261
+  }
 }

@@ -1,0 +1,71 @@
+{
+  "title": "Dificultades en las labores de rescate tras la avalancha en Cachemira",
+  "description": "Las intensas nevadas complican las operaciones de rescate en Cachemira tras una avalancha, mientras los residentes locales ayudan a los turistas atrapados.",
+  "category": "Internacional",
+  "image_query": "Kashmir avalanche rescue operation, heavy snowfall in Kashmir",
+  "keywords": [
+    "avalancha en Cachemira",
+    "rescate en Cachemira",
+    "nevadas en Cachemira",
+    "situación en Cachemira"
+  ],
+  "paragraphs": [
+    "Las labores de rescate en la región de Cachemira se han visto gravemente obstaculizadas por la acumulación de nieve profunda tras una avalancha, según informa The Guardian. La situación ha generado una emergencia en la zona, donde los equipos de rescate enfrentan condiciones meteorológicas adversas.",
+    "Por su parte, la BBC destaca que los residentes locales se han convertido en un apoyo fundamental para los turistas que han quedado atrapados debido a las intensas nevadas. Paralelamente, The New York Times señala que, antes de que ocurriera el desastre, algunos habitantes de la zona ya habían advertido sobre el peligro de avalanchas en las áreas afectadas."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2,
+    3
+  ],
+  "sources": [
+    {
+      "title": "BBC - Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.com/news/articles/c5x220xz21k4o"
+    },
+    {
+      "title": "The New York Times - Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
+    },
+    {
+      "title": "The Guardian - Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+      "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+    }
+  ],
+  "published": false,
+  "language": "es",
+  "country": "Spain",
+  "geo": "ES",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "天气",
+  "trend_search_volume": "1000+",
+  "trend_search_min": 1000,
+  "trend_date": "Fri, 1 Jan 2027 22:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_H6HMBUorDcsv9MlKl2iV8kgtyDARUfKKdnfK5mPKKEloB73zDOkbMZL74Ak",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_H6HMBUorDcsv9MlKl2iV8kgtyDARUfKKdnfK5mPKKEloB73zDOkbMZL74Ak"
+      },
+      {
+        "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+        "source": "The New York Times",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5fevbEsodouydu9FDvSi1HzyAAbtD_eQjccOaA36_uHfITS0_T9CsIdPEnuM"
+      },
+      {
+        "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+        "source": "The Guardian",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFgvanU93fd-wFszKrNpfzArHUFSYADxSUayXxPZza9MGIJQr0tku-z7LcGxo"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "1950115834f8eb7f",
+  "created_at": "2027-01-02T12:59:50.222417+05:30"
+}

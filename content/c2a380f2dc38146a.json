@@ -1,0 +1,85 @@
+{
+  "title": "Newcastle Jets vence Wellington Phoenix por 3 a 2 na A-League",
+  "description": "Em partida válida pela A-League, o Newcastle Jets superou o Wellington Phoenix com um placar de 3 a 2.",
+  "category": "Esportes",
+  "image_query": "Newcastle Jets vs Wellington Phoenix A-League match",
+  "keywords": [
+    "Newcastle Jets",
+    "Wellington Phoenix",
+    "A-League",
+    "resultado A-League",
+    "futebol australiano"
+  ],
+  "paragraphs": [
+    "O Newcastle Jets derrotou o Wellington Phoenix pelo placar de 3 a 2 em confronto válido pela A-League, conforme reportado pelo portal Tribuna do Sertão.",
+    "Antes da realização da partida, que ocorreu neste sábado, 2 de janeiro de 2027, o Wellington Phoenix enfrentava expectativas de desfalques em seu elenco para o duelo contra o Newcastle Jets."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "Tribuna do Sertão - Newcastle Jets vence Wellington Phoenix por 3 a 2 na A-League",
+      "url": "https://www.tribunadosertao.com.br/esportes/2027/01/02/1057936-newcastle-jets-vence-wellington-phoenix-por-3-a-2-na-a-league"
+    },
+    {
+      "title": "Tu Futbolero - Wellington-Newcastle, sábado: o líder recebe com dois desfalques",
+      "url": "https://www.tufutbolero.com/pt/noticias/wellington-newcastle-sabado-o-lider-recebe-com-dois-000a2f"
+    }
+  ],
+  "published": true,
+  "language": "pt",
+  "country": "Brazil",
+  "geo": "BR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "wellington phoenix x newcastle jets",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 20:50:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-AafrF7hmuoOWs_Tcid75ImUW3djgbi0UFs8tmiwLaUov8UO55Ek2r788VY",
+    "source": "Tribuna do Sertão",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Newcastle Jets vence Wellington Phoenix por 3 a 2 na A-League",
+        "source": "Tribuna do Sertão",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-AafrF7hmuoOWs_Tcid75ImUW3djgbi0UFs8tmiwLaUov8UO55Ek2r788VY"
+      },
+      {
+        "title": "Wellington-Newcastle, sábado: o líder recebe com dois desfalques",
+        "source": "Tu Futbolero",
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKoK8DAbNy5V-aPtz4jvpiACSkSJFebk_gNbgvdoYPhFwCoUgI1nY9faiuqOk"
+      },
+      {
+        "title": "Newcastle Jets Women x Wellington Phoenix Women ao vivo",
+        "source": "懂球帝",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROEpcra1uUKvkgXzyirpjEDoyqvZFwnqLD4dvQKu2rmc8Kal3_kdWsCJi1RVQ"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "c2a380f2dc38146a",
+  "created_at": "2027-01-02T13:06:03.280241+05:30",
+  "image": {
+    "path": "images/c2a380f2dc38146a.jpg",
+    "image_version": 18,
+    "alt": "Newcastle Jets vence Wellington Phoenix por 3 a 2 na A-League",
+    "source": "Tribuna do Sertão",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 300,
+    "original_height": 168,
+    "output_width": 300,
+    "output_height": 168
+  }
+}
