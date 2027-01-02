@@ -1,0 +1,84 @@
+{
+  "title": "Bourse de Dacca (DSE) : les investisseurs étrangers se retirent",
+  "description": "La Bourse de Dacca (DSE) enregistre une baisse de la participation des investisseurs étrangers, tandis que les secteurs textile et bancaire dynamisent la fin d'année 2026.",
+  "category": "Économie",
+  "image_query": "Dhaka Stock Exchange building, stock market trading floor, Bangladesh financial district",
+  "keywords": [
+    "Bourse de Dacca",
+    "DSE investisseurs étrangers",
+    "marché boursier Bangladesh",
+    "actualités économiques DSE"
+  ],
+  "paragraphs": [
+    "La Bourse de Dacca (DSE) fait face à une tendance persistante de désengagement des investisseurs étrangers. Selon The Business Standard, la part de ces investisseurs dans le volume total des transactions de la DSE a chuté pour atteindre seulement 3 %.",
+    "Parallèlement, le marché a connu une dynamique différente en fin d'année 2026. D'après New Age BD, les secteurs du textile et de la banque ont été les principaux moteurs d'une hausse observée lors de la dernière semaine de l'année."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "The Business Standard - Foreign investors' retreat continues, share in DSE turnover falls to 3%",
+      "url": "https://www.tbsnews.net/economy/stocks/foreign-investors-retreat-continues-share-dse-turnover-falls-3-1648521"
+    },
+    {
+      "title": "New Age BD - Textile, banking lead rally in final week of 2026",
+      "url": "https://www.newagebd.net/post/stocks/329672/textile-banking-lead-rally-in-final-week-of-2026"
+    }
+  ],
+  "published": true,
+  "language": "fr",
+  "country": "France",
+  "geo": "FR",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "dse",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 17:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyv3RK4eRdHv5wOLA3ZF4AAD7JF7dIq2bt_WjvfnzmVeKNAawiqeXuY5FccaM",
+    "source": "The Business Standard",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Foreign investors' retreat continues, share in DSE turnover falls to 3%",
+        "source": "The Business Standard",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyv3RK4eRdHv5wOLA3ZF4AAD7JF7dIq2bt_WjvfnzmVeKNAawiqeXuY5FccaM"
+      },
+      {
+        "title": "DSE may climb to 6,500 points in 2027 as market recovery gathers pace",
+        "source": "The Business Standard",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxfIEwQHbOpmG0z9LaKSVcHjB50MNKRM-olIwpg323bSLkve9PfWoq44oF9CQ"
+      },
+      {
+        "title": "Textile, banking lead rally in final week of 2026",
+        "source": "New Age BD",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvd8ayoUW61-j8agVZYiw5uLZ8xIARHbFhPDRZXNRnbHIRZscOuv2GjjX-fG0"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "5e8a8550edbb7358",
+  "created_at": "2027-01-02T07:22:45.657563+05:30",
+  "image": {
+    "path": "images/5e8a8550edbb7358.jpg",
+    "image_version": 18,
+    "alt": "Bourse de Dacca (DSE) : les investisseurs étrangers se retirent",
+    "source": "The Business Standard",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 299,
+    "original_height": 168,
+    "output_width": 299,
+    "output_height": 168
+  }
+}

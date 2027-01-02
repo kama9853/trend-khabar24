@@ -1,0 +1,66 @@
+{
+  "title": "Al Jazeera network banned from operating in Pakistan",
+  "description": "The Al Jazeera media network has been ordered to cease operations in Pakistan, prompting condemnation from the broadcaster.",
+  "category": "World News",
+  "image_query": "Al Jazeera logo, Pakistan media, news broadcast equipment",
+  "keywords": [
+    "Al Jazeera Pakistan ban",
+    "Al Jazeera bureau closure",
+    "Pakistan media restrictions",
+    "Al Jazeera news network"
+  ],
+  "paragraphs": [
+    "The Al Jazeera media network has been banned from operating within Pakistan, according to reports from the BBC. The network has officially condemned the closure of its bureau and is calling for an immediate reversal of the decision.",
+    "While Al Jazeera has issued a statement regarding the shutdown, the broader context of the situation has been linked by Le Monde diplomatique to an escalating crackdown on the press within the country. The network continues to advocate for the restoration of its operational status."
+  ],
+  "verified": true,
+  "requires_review": true,
+  "source_ids": [
+    1,
+    2
+  ],
+  "sources": [
+    {
+      "title": "BBC - Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+    },
+    {
+      "title": "Al Jazeera Media Network - Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+      "url": "https://network.aljazeera.net/en/press-releases/al-jazeera-condemns-closure-its-bureau-pakistan-and-calls-immediate-reversal"
+    }
+  ],
+  "published": false,
+  "language": "en",
+  "country": "United Kingdom",
+  "geo": "GB",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "aljazeera",
+  "trend_search_volume": "100+",
+  "trend_search_min": 100,
+  "trend_date": "Fri, 1 Jan 2027 16:30:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL7IT-TFK0gIaxXoUaoaBox8nLSst28N5cdbUCX1Hb8_gTmlbO5VWn251Z_m8",
+    "source": "BBC",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Al Jazeera network banned from operating in Pakistan",
+        "source": "BBC",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL7IT-TFK0gIaxXoUaoaBox8nLSst28N5cdbUCX1Hb8_gTmlbO5VWn251Z_m8"
+      },
+      {
+        "title": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+        "source": "Al Jazeera Media Network",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS06oUutiWVXgoVswq8QZ1RYs1mbAFk-frwx-GxO-Lvh7QZf4cgrxZoR2YNr-Q"
+      },
+      {
+        "title": "Pakistan’s escalating press crackdown",
+        "source": "Le Monde diplomatique - English edition",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtxJwgvi-FgmkrOkNlLzwTLKYQXBLnOw4AO62CIe9yezvFBCsYjws2XmeqLCg"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "7cc3a97b99c36162",
+  "created_at": "2027-01-02T07:26:21.236518+05:30"
+}

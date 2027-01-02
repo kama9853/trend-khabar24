@@ -1,0 +1,84 @@
+{
+  "title": "ARD stellt tagesschau24 ein und startet tagesschau live",
+  "description": "Die ARD beendet den Betrieb von tagesschau24 und führt stattdessen das neue digitale Angebot tagesschau live ein.",
+  "category": "Medien",
+  "image_query": "ARD tagesschau logo television studio",
+  "keywords": [
+    "tagesschau24",
+    "tagesschau live",
+    "ARD Medienangebot",
+    "tagesschau Änderungen"
+  ],
+  "paragraphs": [
+    "Die ARD strukturiert ihr Informationsangebot um und stellt den Sender tagesschau24 ein. Wie der Deutschlandfunk berichtet, wird das bisherige Programm durch ein neues Angebot namens „tagesschau live“ ersetzt.",
+    "Die Umstellung markiert eine Veränderung in der digitalen Strategie der ARD. Weitere Details zum Umfang und zur Ausrichtung des neuen Formats wurden im Rahmen der Ankündigung bekannt gegeben."
+  ],
+  "verified": true,
+  "requires_review": false,
+  "source_ids": [
+    4,
+    5
+  ],
+  "sources": [
+    {
+      "title": "Deutschlandfunk - Medien - Nach Aus für \"tagesschau24\" - ARD startet neues Angebot \"tagesschau live\" - Deutschlandfunk",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWllYTTBVTVdBOVA1eHF5T01EaFZuTUpXNTNZMHdWSVNYaXB1Y3lxZ09mV0dDdExrLVhSclJLM0xrb1BVdDhHMVh3WHNXRDg4STh4WHBZTFFkVjRRRkNmNk5ycXlRblZmd05JTWxFYS1ybGxaUENOVGIwZ2ZFOWxab3pHbFF2a0thcnEyX0tPNElnd1N0M1ZyRWp5UDVzandsR1dKbHFLSlBWekUx?oc=5"
+    },
+    {
+      "title": "Deutschlandfunk Kultur - Nach Aus für „tagesschau24“ – ARD startet neues Angebot „tagesschau live“ - Deutschlandfunk Kultur",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLW82aUZZN2pya3hNU1h4SERzM2pUSFVtMGNIRTFsdUR5b1liLUlKcDlYbkV3QVRhb0diZ1J5U0FYd1NucFhCb2xReGRlYlhXakVNalIzWGpZTDNQMFdEdzd1NzRkYVJPZUlZQTlHV1ZIbFUwX3g2YnVZNHhXMXNtcjdfVVBtOHAyYU0wMzhrMHRXN1B6YkVWcUc5SEdHcHVaSm1NcXNuYjNhdWx5ZEZHdjFWYng?oc=5"
+    }
+  ],
+  "published": true,
+  "language": "de",
+  "country": "Germany",
+  "geo": "DE",
+  "verification_method": "RSS headline comparison; not full-text fact-checking",
+  "topic": "tagesschau.de",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 16:00:00 -0800",
+  "trend_image_reference": {
+    "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ25IF0gyhEGkm3i2rnY8iExLtUHeeHBJId9zHeFUbAmoMVk6a4XtQDE9GmOxA",
+    "source": "tagesschau.de",
+    "publish_allowed": false,
+    "related": [
+      {
+        "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+        "source": "tagesschau.de",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ25IF0gyhEGkm3i2rnY8iExLtUHeeHBJId9zHeFUbAmoMVk6a4XtQDE9GmOxA"
+      },
+      {
+        "title": "Venezuelas Öl-Boom verliert an Schwung",
+        "source": "FAZ",
+        "url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTK3XYKeJQndxDsoUbzPlua-lvqiMrNbS43y3g60R5wNm3opGhkbI6N3gePg4"
+      },
+      {
+        "title": "Venezuela: Ein Jahr nach Maduros Entführung – wie frei ist das Land wirklich? - Politik - SZ.de",
+        "source": "SZ.de",
+        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEiC3jNBAmifKJa-aJRsUvrsqKFqjcXHoxwD_plC_b1LBiZnHHG32CKFvUvZs"
+      }
+    ]
+  },
+  "date": "2027-01-02",
+  "slug": "47d770dc84d2b50f",
+  "created_at": "2027-01-02T07:23:46.522245+05:30",
+  "image": {
+    "path": "images/47d770dc84d2b50f.jpg",
+    "image_version": 18,
+    "alt": "ARD stellt tagesschau24 ein und startet tagesschau live",
+    "source": "tagesschau.de",
+    "author": "मूल समाचार फ़ीड",
+    "license": "",
+    "license_url": "",
+    "fallback": false,
+    "generated": false,
+    "graphic": false,
+    "modified": false,
+    "ai_enhanced": false,
+    "original_width": 340,
+    "original_height": 148,
+    "output_width": 340,
+    "output_height": 148
+  }
+}

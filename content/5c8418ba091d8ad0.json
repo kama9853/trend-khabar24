@@ -1,48 +1,58 @@
 {
-  "title": "محسن رضائي يتوعد بـ\"انتقام مؤلم\" عقب عمليات اغتيال في إيران والعراق",
-  "description": "توعد محسن رضائي أعداء إيران برد قاسٍ وانتقام مؤلم، وذلك في أعقاب تقارير عن عمليات اغتيال استهدفت إيرانيين وقيادياً في الحشد الشعبي جنوب العراق.",
+  "title": "محسن رضائي يحذر من رد إيراني غير مسبوق في حال وقوع عدوان جديد",
+  "description": "حذر محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، من أن أي عدوان جديد على إيران سيواجه بقدرات هجومية غير مسبوقة، مشيراً إلى تداعيات اقتصادية عالمية.",
   "category": "أخبار دولية",
-  "image_query": "Mohsen Rezaei, Iranian official, Middle East security, Tehran",
+  "image_query": "Mohsen Rezaee Iran official",
   "keywords": [
     "محسن رضائي",
-    "اغتيالات إيران والعراق",
-    "انتقام مؤلم",
-    "أمن إقليمي",
-    "السياسة الإيرانية"
+    "إيران",
+    "الأمن القومي الإيراني",
+    "العدوان على إيران",
+    "تصريحات محسن رضائي"
   ],
   "paragraphs": [
-    "أطلق محسن رضائي تصريحات توعد فيها بـ\"انتقام مؤلم\" ضد أعداء إيران، وذلك في أعقاب تقارير أفادت بوقوع عمليات اغتيال استهدفت مواطنين إيرانيين وقيادياً في الحشد الشعبي جنوب العراق.",
-    "وتأتي هذه التصريحات في وقت تشهد فيه المنطقة توترات أمنية، حيث أشارت مصادر إعلامية متعددة إلى أن طهران وجهت اتهامات لأطراف خارجية بالوقوف وراء هذه العمليات، مؤكدة عزمها على الرد."
+    "أكد محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، أن بلاده سترد بقوة هجومية غير مسبوقة في حال تعرضها لأي عدوان جديد. وأشار رضائي في تصريحاته إلى أن أي تصعيد عسكري ضد إيران سيؤدي إلى أزمة اقتصادية عالمية واسعة النطاق.",
+    "تأتي هذه التحذيرات في ظل توترات إقليمية متصاعدة، حيث تتوعد إيران بردود قاسية على أي هجمات محتملة، وسط تقارير إعلامية تشير إلى دراسة الولايات المتحدة لتجديد ضرباتها في المنطقة، وهو ما يضع إيران أمام احتمالية تجدد المواجهات العسكرية."
   ],
   "verified": true,
   "requires_review": true,
   "source_ids": [
-    1,
     4,
     5,
-    6,
-    8
+    7,
+    9,
+    10,
+    11,
+    12
   ],
   "sources": [
     {
-      "title": "CNN Arabic - توعّد بـ\"انتقام موجع\".. محسن رضائي يعلق بعد الاغتيالات في إيران والعراق",
-      "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/mohsen-rezaei-comments-following-the-assassinations-in-iran-and-iraq"
+      "title": "قناة نبأ الفضائية - محسن رضائي يحذّر من عدوان جديد على إيران: قدرات هجومية غير مسبوقة وأزمة اقتصادية عالمية - قناة نبأ الفضائية",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQ3F2b0o3YktGczlqYXFsRG9jSUNoSlNtSXdMZGN3bnhxa2s4Z3hPb3NjY3ZING1lSDVlM0l1TVJtaUl5dWliOGdabw?oc=5"
     },
     {
-      "title": "سكاي نيوز عربية - بعد ضربتين في إيران والعراق.. طهران تتوعد بـ\"انتقام موجع\" - سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNaHlWVG5ueW1WZEZMNi11MkRIaWx1ZlZDd3lfdldGejFWOGdhcEFzNmMybkYtLV84ckZoSEsyS25OYVJJSlpsOGhUNi1uS3Zfc0VoMENISVJ1SFUzQVFpZGs5eGJNWFg3UmZwWjVhekYwWE5FWWp6ZFhXc3IwUzVNUWtJYUcxMi13TUtwUzlqTkhOQ21EaFNMUnFMenBuYkpjZWNacGlMYWtqNm1qUmpxOGdxWGt2a1piUlZiNzVEN2I1RFN0d2drUnVFclR4UFZMSnJsUEFYOTBWOEdiTXpSMDVRdnExN1JrWVVhRV9SSGhKTmNlRjZJa2psRlJ0ajR3b2VteGxmY2xBX1g0dVI0OXdRd1NhLUtXekpUbFg5V3lVVlVRRmt6azBjYXVjWDlUeWR6YnB6VnRmTE5kdE5VRnRfcUFhSVVwOW9Wb0xjRXZiZmJhYVowRFE2TVhieVJCaWo2MkI3OFRYZVE1b21kZ2ttUml3d0lueGRNc2JDOUxuZERBc1dYempFTHhfVW1nMjZub3hEZnXSAZ4DQVVfeXFMTzZvYkpwSU1xSE9yc1ZUVW1qUUpqbmp4RHhmSEIzRXlVV3RyMFM0TFNWck5raGxQSFlJQV9oUzRFSlk4eGk3OWVxTkQ1cGNOR1lNbFNNTkI4c1VNWGVackIyUFVZNEU5SzJkSE9qM1VfQl82RlB0NDNLa2xFV3pLWGoteXRpbDVtYlZrT1d3UFI3MEhTd2lNVGpXOFJielJfUUNaMGlRYmNqSXFBMUZreVUyRV9uQ3ItYnNQenBxVUN0VGV0LWx1c2R5S1k2TVJ4b0JrVGswbzNxbmFDNU5MY0RRSVM1cmZ3cWhBeHRUeUlkY0w2NlRRcmMyTS00R3ZLTVg2eDc0UGNuR0lKVGhnU2tiRVdFQ2RScFpDTnBHN1VJTEpBVGJhbnNvakhpcW1wajk2SmZjaUtSeVVzVlV5Y2N4eFJ3RmFsSnFzb0V5VWRfTUZzRW54ZnFXcENPRjNVWXNjMm5SU0FLamliWnhiNFM2c04tSEk2V3dfaVZuZ0lqTjhBaGhRcGJDalVGOHQteDc5dW16SGZSSE9JQlNR?oc=5"
+      "title": "Masrawy - محسن رضائي: أي عدوان جديد على إيران سيُقابل بقوة هجومية غير مسبوقة - Masrawy",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQM1ZDS2Y1MVhkSFkzNjVMc01OR2p4blBCYWhVdVl6bFdoV0NPWlk3MXBCckhtdEVDWjl1eGhicDdiLUpJX0tvbUhDOGQ0X19qRlVSYUhTM3BfV3FLaDlNSzRMS3RrOHRjN0J0RF9HclFiNVdGSHNGMzI3R3h4WE9MekV4THBFTkE2YnhHRDdkazVVSGU3MFN6WnBSZmxwOFFZLUx2TmdUM2dzTFdhd0ZGMS0xa2lUTTJmaUhhcDFyZmVfZFpkTV83dGt6RUZNaVk1QnY2aUt5bnRFOGlCWjFGLWJWNU4zM3pFY3VsS3kwTU9WOGRkVWxCbjZadUJqeU9VYklsV09YWWxnQUNoT2IzSHYzbnpJNFN3SmJkdWZZQU9VWWtGVThkMmxFNUg4M180aGpCZjEtS1FaZ2Z5ZU95dlpOcVl5YlRwbVdLQWlfNlJKdndhZjFXYXI5akZoUVVjLWZsY0MyaG1pWFNOVDA1eXN6TDBVMHpvTnNKdmNSUEtmaFI1ZHgzSEFodVBXbXNOOXhHdUt6eDZTS1BoMUJXOXZrTThpTmY1NjVpYndtNTFaUFdHMzhKOFh4dkJmNk9fcHdxNmg0eXpvaFkzdG50QkFGdkduRjY0TnF1VmFlYW1MdXNSNFQ2M2toOUItX2kxcnU0c3hEQlB1NWRaZ0NYQ1VpWEh6YnVCdnRFMHFFa1pXQkF2OWRjXy0wb2MzanQ3dkk1aXlfV0JRMjRGQ1BpRjhIVVNvd9IBuwRBVV95cUxPQ0dVN0Y0bjhxalFyMGNYekFmaGQwNnJDNjlLMVpSbnRXaFJIcllSVDlTMy1pQlZkVHBVMW8tQTQxVFN6V1NFMWljNHVqWFAwbmF1TTh4cVFTSjNHcExCcW1manFuRTRtTlEyQmNqTHQ0SVVsZ1hMZGdUVE1vSU9sSEFIN1ItZS1OOXl1RmtCN2tJX24wUk8yV1IwcEkyNDVyX3VSdVg4dy1aeWRnU2hQYjJGTGJBbmFQaTVQMkZxWFN3Y01ZZlV6emJGNkMySFFqOTRBazZYbkw1ZlpCVk9wNmYxR2c2dEpVdkZ6YWc2bDVaSGNTcnhUMjlCSUZfaEpYZndRTFdVd1paN1V1NTZJSEkxMXdJZ3IyNElUd2dmcnBnY2ZGaFVSWFhiZEZKckZ0MElMTGJ3OXZFNnhrdlBPSS1pc1RMUXMxUl9GSW04NU1FOC1iTDJ2R09hbV9FcE1obVpvNFFTb1ZNemJlUHB1ZWxTdlBBZXJ6LWZhbzVUWi1laXV3cDhoSHFRdkppdVhTcE1rRmFYNVlkcWVBd1VhUGg4ZXJkTmpzbS1veUJSWnlMRHI5LW96OGhGcmZhLVA3SVE4T2tTMlJmclIwdWdHUXI0a0p5VDJpbWh5ei1xeTR6bGQyMVlpQnlVR2xqckhYVXE1LVVMWkNsc05IU29EVFB0UDRxYUNOd2ZhQnhHa1pkM1RPRWxnaTQ3Qk8zVmQzbHdKNmNjZjZxQ1hDeXZUbFhhdjhWVHoxTVJj?oc=5"
     },
     {
-      "title": "Al Akhbar - رضائي يتوعّد أعداء إيران بـ«انتقام مؤلم» ردّاً على عمليات الاغتيال... و«الكتائب» تعلن أسماء شهداء اعتداء ذي قار - Al Akhbar",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPbkhSWTdvME5uMXZfM2ttRTl3ZUlMYlczNGNEQnRjdWRlVm1OX1NMSUZueUNKaDJ3b1g1TUFlWUNRUWVNTkJ5WUQzVmR0WDUyR1lMdzlfZFhlM2c2aDlRSl92M3BDQmJnSGFJSHZYU1pLYk1LN1VtdnVCNmRUUVdLempCNkt0bGVQVVVXRHV1M2puZkxHR0dfd0V5eVdhczFnM2lvbnZBc2NrMTJaVU50emQ0MUhWcnpqTngyWGJsXzZvNldDMVBKdDJIR05qQ0Y5ZEdGb0t3RWRVdmp4RWFPRUx1aWR3NG5RSmdHdUZJbnZfWnE5MzlvZFg2RkJuc0VrTlVleEFGVXpWMXBzUi1JX1hSLWk3YV9TTHV2dGt3NTlXbUhSZkNkdUNveHlfWDNTUlVEX3VvOVNXaVEzZnNaZkcta1ZFZWYwbE54dGRlUG0yX0xfMXdmSlpKbkdsTkh2a3FzSFMxRk5La2pmNjRLMWtnUGxaQXVzUVIyMjE0eGozSm9UZURsakRTRVViZHZqWlQ4ZlpPWWJRc0IxTGR3cXNpdjdYb2x4TXBoZ0pxYjNOV1lVd0o2TDAtZl9Mei13bGFoLS1IY2NnVUFhVUJOWlAyVW9TU296LWtZNzVkR0VVMEtSSTlfZ3BUOHBJbnpabWpGTQ?oc=5"
+      "title": "Elnashra - محسن رضائي: على العدو أن يعلم أنه في حال شنّ أي عدوان جديد على إيران فسيواجه قوة لم يسبق له أن واجهها - Elnashra",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOdTdfLTBxZVc2dmtaRldtbGY0MHpYWFphMEl1VmhrQmQ5dDhjUXFqbmFMWEFoQmM4QU43c0I5Vy1PM1FwMVo5YkZhV1pWcEtpdVZxeEY5R0t4eVZTV1prVXlqb3pnenlJZ29ENmJEUWdoYnNUTnM3NU95dzQ0RDh0YV9Fa2s1aFp3TnhSUGdMdE9oWkRrYXdQOUdTeGdmYWxJc1A2TTN5VHhseks5T05QU01sZ2xXUkZEY0hSMnBYV2h6VGxIN0EzNm04OEs4YmZNTVFmeFZXWVhkci1rRXV1SnQ1dVlodjVOQjVGRThtV052WjBvZFRCeGRCdVZhZXBwMnRtdDlnOXA2dWhJVmF1MUp6SlRCNjYtMzVaU0lZQkh5OUI2MnQ5RFVtdDNzQkZFNHF6bDRMZFFFQlhmV29HMEwwOUtmLWZ4Tms2M1hYTWdJeE91TnlCSFVGTkdvSHhNY294V1BwU3VXTnBtblNkdnBHaXgwdUNfYWNCQS1MaGdibWQ3WTdBNndIT193NkY2alpzMjlFSlJlRmlvQnVkUWFhQQ?oc=5"
     },
     {
-      "title": "صحيفة عاجل - رداً على اغتيالات في طهران والعراق.. «رضائي» يتوعد بـ«انتقام مؤلم» - صحيفة عاجل",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWTFlFVkVVNnk2cU5GQ0ktbkNRb0VYbmlCYVZ0andNQUFaNmJQMEJBZk16Q3RMbjFrWXRGMm5zUnFjdGd2VmdiWlJiTVNOWmVt?oc=5"
+      "title": "Tasnim - اللواء رضائي: أي عدوان جديد سيُقابل بردّ غير مسبوق - Tasnim",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOSk90LVlsSXRvQThvRWZ0YmFtVkE4T1laelRac3BzQll0dElKZ3pIQTFHeTRDb2s5MkpOYTJ0dW4xVjgxTERiUlFsZmV3MVM0TTU4ekpJamJfYVFKMjlNVGRUV2g4RzlSeWhkZlRnMDRYSGF1TEt2YXZUUmNWZ3FpckRPaDhSTEFXZHJJT212OHRNTGYxX3Bvcmc0dFNwWEEtTHc1b2pNWm5jbmg2RERoeG1HSFhlLUlVZ1diTEttQXZLal81Rl9QcmpVcmZNTDZsN1JoaGJCLVM3MGFsSUJvbVN0RmxldWtKQmpmVTd2eENIcU9uZmM5b0N5X3NrXzFua2d2alBMbG1yWXNzWG1tQUY0ZXpvZEdyb0xfQkNyczFWdUM5LWVaU3R4aFZsN0VpdHJpOU8wbl93OHlUWHdFUWlRMmZSRzJGbjJlSHhIU3FRUThqajItNENULVJueU12YmdFNktxZEFHWTdIRlJsSEtwZjVtcTNmenRKZmdnUmE5WnlQWEprU3JwSUlXeWFJVG5oYUJvNC1NUnEzMUNOV0h0VDlNbTlDMHQtS3dkYkFPMm9sdGfSAbsDQVVfeXFMTk9nTTVkN1c4M0J6dzQ0WU03REdjQVI4LTkzOXRBbEcxV1JpS2tOakNaMm5JQVlVODY2M3kteHNCcTdYOEVPSVhUQzd3S3I5SVJ0MmEwUERLRnhLamFNTDdKRmItVmFxU29zY3hXNlEwamFJZm1UN0c4TXpUVk92S3Y5cjh2UUR2TGFBSXFiaDFoMDRHdXdmNEI4ZVFEOWl5LUtHZjJCM3JteFJQMlNwWVh6STI3eEQ0WFhmUUFXa0p3WGVNN3FUZ2x3YkZaSVNMLVpzOW9haUNpZXBla0M1aWZ5bTNzNm51TFVtTTdEUmgyaEhaSml4a3IyZGhWa1MyMzFHUWRqcXkydVlmUzdkUngzSU1BY05ZNHptY3ZnTUV2MEh5V3h6Zi1RWHQ3ZWxVR2tkM2ZXSXpUX3BJRFM3bVhjMS13R2pBR0FNbUV0UzFBc0JjUXpTR1pWdkNFcmcza3E5bGNnYy1qV3daY210bjVfYmdRcmtyb2pKZTJKMXNCcEFZQ215ZHg1Ynkxd1lycnZpa0pWTnI2Mmo5TmFBZFpJY2Yxd2FiN3FHa21XVW5LQWEwemJvLWRzQTA?oc=5"
     },
     {
-      "title": "العربية - رداً على اغتيالات في طهران والعراق.. رضائي يتوعد بالانتقام - العربية",
-      "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxOVHE2Z3Y4N1Y4VXBlV2RkTTFaUzRfNGVHaWFrYXVUVnZGLXVTSFlqeHpUMzM5SktLT24wYTBvZ2tPUTc0QUxOc2lTT1Uxek40QWFwQl82WGJqRUxmSjRmY0Q3dVFkWkYxRzJzeVdBb1QwOUxTNGRnSkQ5NS0yblRCelNoeHV5bnpzLUJpWDJCTXdRV1lKbjd0N0RLdFNMNi1nTjNoaEpwUTJJUXZJbm56VWsyQ0YxR2JXXzE1YmNFT3Q3Q0oxYVdONUFjeUxBckhuZHRQTFg1dGdzSDItY3I2d295UzZ1Nm8zaU8td0pwcERGaFhJQS1ZZkU2THJ0OHZOZlpydkxMclJDRmwwN1IwSUJuaC03LVNpMUVxajZNVEtlMTMwVzJ2MnltLVB3TzdYTFp5cXVWenQtRmIxd3ZTc3FWRTdnWjR0VUcxXzlwUVRRdTdZOUt2djFTdmxEYU9lSnlBUzFkX2t1dW1KTWFySHJDbGxfaUtqN3V4dmpSVTBtVDE2S3dyU2JfNE9PU01CendnYmx3Z3pULXZqeEpNZEVzRVJlVjJrZkV2NW9WYnZoNGFUU2hjaW11YlF6RVdWeWlUR25aSGp6dFZpbVBSNURTYTJIOEQw0gHeA0FVX3lxTE5ZYl9XUThFVUlRMG1IeHo0bmVnTDhxaktzdThNSEhaV25FdTJtbUpuRThHVGx2dlhOSWJrc2ozQmdtT3pjdGFQaDY0OHgtWlZIUGpIQ1k5QjRtY3VZZGRwMGhwdVE4dEdVbDk5Y0hJc0hRRXY0QVdjMk9Ob2lWTTBrZ0h3cWQwVExGZWhuanpjSGJWSHFUZmtaMHd6Sks3UHlkMWE0R29uUlBwcHRkUnZCaEhmblZLV0pBX2lMa2tKNWFrUllDZnZUeXBXbFRrQnEzWVBkUnIydXVFTURnbWJ2MVdHYy1hbk9qUXE3MGE4ZkdzWlJBSm1DVlRJTmxCOHNtYXpvdWdaN3N5NUg2QllvSlNEckxPNEN3MzNfZVNFa1F0b1EtaXNvSF9PMWxxZEl0ZlJXN2dqN18tU015UHg0REJIaGgyR3djbDhXUkczMFYzeDhaX3pkaXBLX0M3S1RObmhPM3RaeGR0cmt1TnhwYklDb0ltZWVFRnlLQlF6emNVVDVBWGl4MEFDbXMxRUVrcHdGVkZsZXREODBfYzVtXzVuWlpaR3FuSUlKWTluNXpOU2YxWXZDUlFMU2VfX2RJZERTTHVsTkVrTUx6TU9ZZ01ybzhkM1RnQzMzT3c?oc=5"
+      "title": "عربي21 - رضائي يهدد: أي عدوان على إيران سيواجه بقدرات هجومية جديدة - عربي21",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxORUltZTZ4YjBXZUEyaU5lX2VOc3JTUW5tVjIwNl8yMzdhVE5oajJDR0lhRHBTV3daaWhLWlMzalVnb3VLTG9QX2N6dlBSTkxYamlEcS1LMG1Jc015Y0Roc2xHSDMwaFA0UUJYazJZYWlJVG1vazFZMFlveVN2V19ET1F2QUtGWlhCRlVuYTBaQVNlNGUwV25sZGJMU2xiVXpONkJiYXlwSjlicElFQ2U1WU5zT3NGNEIyMGk3MVdhZXpOT01BamFsLXdtOVcxYnRkLVpJdEZqLUlrYzFQWkZxenlXRkJrcGxDWkVUOENaWWJZcWRQX2ZOMUpkUlYzbnVZa1ZBbkl1aFlDOWVBZmxaYmZTUWhQMEVjbkV6QVRaazc2LUlLSjNxc0xucGVpTV9TekljTjY5c3AzbTd6YTRqXzJuZW5lTkI0M1BtMFAxLWVGMmZ4QmliN3pwcHhXR1kwUkdYSFZTSHo4UkNCSnluNEgyUUVIcDY5bUJwdjRkTHVMSmgyODVXeXFQY3BVYndOc0tDWjdZMkZ1ODVJQzhlRlhVUHVKWTZuNWZJeFBlU04yaFFTajJCZXdwcmdIZUNsMmYzNFNQLVV1SGdlMmc?oc=5"
+    },
+    {
+      "title": "https://www.akhbaralyawm.com/ - 🔴أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي: أي عدوان جديد على إيران سيُواجَه بقدرات هجومية غير مسبوقة وستتحملون مسؤولية أزمة اقتصادية غير مسبوقة في العالم - https://www.akhbaralyawm.com/",
+      "url": "https://news.google.com/rss/articles/CBMizglBVV95cUxQcHhXZXpTdEdlYTRGNmpVaTZLUlhXMm1pRHFDdTB0V1M3LXpGSWdoZWU4OWxCTkVpOGY5STRhSzJnOVVvLTBTT1o0VEZtZ2ZoWUlzTkh4QV94MWktVm9CUWYxY1ZtaUtydDFpWHBscWN6ME8tcVgtSG9HRTk2QlJsTjVkbXdMT1lKSS1rcTVvSDZyUnNUV0ZjMXhWaUFwQ3pBSER1dG5Md1A4VFVLeHJoRVljZnZ1RnNqaWVqV1hzSEVvQzA5RDBMckZ5ellUbGMxRWdVRUlQdnRuZW5yZFMybDVieUg3SmhkQ1hHalU3QjFDWWVPRnJnQWxWaThJNVNYTXpiT0UyMmFrLXFCclNpaHR4NVJpQWpISUhlV0tRMjREZjcwMFN4Ymt5QUNCQVdtYzNQRGx6dHlCNHB6a2RHRnY0ZjlxV3lKV2F4YXgwQVM2YnBfLWRZeEtyUW13UmNQSzdHUVBaelEyOXVNQ2FWMERmaFhIcy1sOHVkdDRid0Q4UnNZeXdBOWVJZXY3QllPTVNzZFFqUUhja2RiMnhyNGxGU2hlLVBNSDE2SkFmLU45LXE3YXdWSUNQRHNpME5oU3dwekN5ZXdqZVBEcERYbFdZVXJjenhaNER6MmQxLUlJYlFmdU1ZNUlqY0cycHZTd1dFSzVwbzlWT0JseVpjX2o1ckY3RlgtOUZGYVQ2MzFmbThxNlBmbmpXalpNcUdVOVk5OVZCU05SQzJIdDZ4SDFRdVFCcU1EcXp0YWI2cThLRDFkTDRZOF9sTEFraENERzBIcjFtbzAzRC03TVlxcEQtMTVJWkNVTEZzY0QtbEU1UFdzQUJPZUJYeERWX19rXzR5TERwbUl1eWlIV18wems3YXNTQ2wwQVpfV29Ick92NnVOcVcxS3JFcGxtVVowalhla3RtNFZIUTB5QnBmVHM3aUxsTWtYdW8taUV4N3BUa1BzTnpoV1pTV25Hcno4SVByYW1OZzViV25zMllYODhKUUpJTlNwX2RGd2VzcjR2TVVaZVhOVTVvaUEtTmd4bjNGNXRqcXFaTnctS0g2OURRTy1JeTYyZ2FRbFhoUlJhdGlYcmtLMmVnUUI3M3NFcFdEb1BaYmNmbmxJRXJkSE5UNnZ0aXVlNGFoU2xuLTRtZ1pCcHFwTWN1bl9yck1LZ0pVTWZKQVlUSXRCaWhNRFRXUmtMajQ0OHBvdFJiNVRyblFYLVRHdVk4RXVabEJyQzRVbE1VUGRmLXRKSFV2T2R1SmNFYmc2RTRlVk45TDgzSTVpUUthM1VhZkt6aUR4OElSRk5CMkRKYWJKakU4cHZrWTdoamZsc2pzN1JTbjBlbkhxNXI2Z0NKMUNMUkNZQzVHcmlTOG1SSzFVYm1ZYnVacDNNd3JhQU13LURPWUFHVWphcGhJai1qcjAycHlXTFA5TTVyem9KYWNXeXlrX0VwS0pFUEowcS1hUGpYOUNFWHIxSUVYakljNDdLUkkxVmhsdFJRWlhCQm9wcGN5ZGtMeVY1SkI3VmwyNWlRV21wVno3NF9saFVKWXFzejdiZ05TVzB5UXFjVU5sUXd3czRiV0FjUTgwbkNoVkU5LXZ0a2RXSG9ka1NIOVg1ODRLVnMzR0h6aVQ1N184Tmc?oc=5"
+    },
+    {
+      "title": "新华网 - (وسائط متعددة) مسؤول إيراني: أي عدوان جديد على إيران سيُقابل برد غير مسبوق - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NRV9PTkxqS0VfU3E1bHFtWGctOUlLT1psdGJWU0VYbl9tVVgzb2VaRDlFY3lxOFNlTVo0dnMwUGlfX1lYcXV3TzNrS08xUmc1X1FPRDJackZmR0JvdTcwZXc0WnNDOWNWdENnRTNuQVp6WkNhamxEMU93?oc=5"
     }
   ],
   "published": false,
@@ -51,32 +61,32 @@
   "geo": "SA",
   "verification_method": "RSS headline comparison; not full-text fact-checking",
   "topic": "محسن رضائي",
-  "trend_search_volume": "2000+",
-  "trend_search_min": 2000,
-  "trend_date": "Tue, 22 Dec 2026 02:10:00 -0800",
+  "trend_search_volume": "200+",
+  "trend_search_min": 200,
+  "trend_date": "Fri, 1 Jan 2027 17:00:00 -0800",
   "trend_image_reference": {
-    "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiqsQ5qVS0-DFuI71T-eGiBLD9bmxSy2EhohuRlBMRZZwNbFJPRoOphElAkiw",
+    "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQidBmc-3BB7UOeKAPEHjd8wwrb-I1X0q74IEMMmjBj4CgOnENEY98tW4X_K3M",
     "source": "CNN Arabic",
     "publish_allowed": false,
     "related": [
       {
-        "title": "توعّد بـ\"انتقام موجع\".. محسن رضائي يعلق بعد الاغتيالات في إيران والعراق",
+        "title": "\"سنردّ بضربة أشد إيلامًا\".. إيران تتوعد بحرب \"شاملة\" إذا استأنفت أمريكا هجماتها",
         "source": "CNN Arabic",
-        "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiqsQ5qVS0-DFuI71T-eGiBLD9bmxSy2EhohuRlBMRZZwNbFJPRoOphElAkiw"
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQidBmc-3BB7UOeKAPEHjd8wwrb-I1X0q74IEMMmjBj4CgOnENEY98tW4X_K3M"
       },
       {
-        "title": "العراق: طهران تتهم واشنطن بالوقوف وراء ضربة ذي قار وتتوعد بالرد.. التفاصيل",
-        "source": "مونت كارلو الدولية",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAEu2rgaae8d-v6o_hGKYQUP_tT_aRiSIJGp_WQQ-WiKF2Uhdm_qf6uy69XOI"
-      },
-      {
-        "title": "استهداف قيادي في «الحشد الشعبي» وثلاثة إيرانيين جنوب العراق",
+        "title": "إيران أمام شبح تجدد الحرب",
         "source": "الشرق الأوسط",
-        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8QBPUN_pX2ySvrDvKjbYd2hCHWDNHRVzOIp72xuzAHDqf6DFEa9YwHPXM5JA"
+        "url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx_MP1eJ2fVIeh9f_uWfhs5bkWqV3IUqQzUBNHCiRfx9vVgzV0GDQom-uz2iE"
+      },
+      {
+        "title": "إيران تتوعد بحرب إقليمية «مؤلمة».. وترامب يدرس تجديد الضربات",
+        "source": "صحيفة سبق الإلكترونية",
+        "url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD-p0x1iE5h4_TRRColh8P-nn-6PTJHxHKOIQEBkJiwgbJaAYLa8wTe3y2cM8"
       }
     ]
   },
-  "date": "2026-12-22",
+  "date": "2027-01-02",
   "slug": "5c8418ba091d8ad0",
-  "created_at": "2026-12-22T17:38:56.573293+05:30"
+  "created_at": "2027-01-02T07:19:53.564443+05:30"
 }
